@@ -1,0 +1,332 @@
+[
+ {
+  "id": "press-1913-arsenal-move-to-highbury",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-09-06",
+  "effective": "1913-09-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-arsenal-move-to-highbury",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)",
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_Woolwich_Arsenal_F.C._season",
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League",
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League"
+  ],
+  "notes": "Woolwich Arsenal, bottom of the First Division and relegated in 1912-13, left the Manor Ground, Plumstead (last match 26 April 1913, 1-1 v Middlesbrough) for Highbury, north London, in the 1913 close season. Chairman Henry Norris leased the recreation fields of St John's College of Divinity (21 years, 20,000 pounds as the ground page words it); Archibald Leitch designed the ground, built hurriedly over the summer and not finished. Highbury opened on 6 September 1913 with Arsenal 2-1 Leicester Fosse in the Second Division (see the staged ground highbury). The 1913-14 Arsenal page names manager George Morrell, chairman Norris and Highbury as the ground. Arsenal finished 3rd in 1913-14 (49 points, 54-38) and missed promotion on goal average to Bradford (Park Avenue) (1.511 v 1.421 as the League page prints), then 5th in 1914-15 (6th in the original records; a 1975 goal-average correction made them 5th and Birmingham 6th) - the club history page says the League voted Arsenal into the First Division over Tottenham in 1919 (18 votes to 8). The club name 'Woolwich Arsenal' was still printed on the 1913-14 League page. No Arsenal squad for 1913-15 is staged: the Wikipedia season page has no player names."
+ },
+ {
+  "id": "press-1914-blackburn-rovers-league-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1914-04-01",
+  "effective": "1914-04-01",
+  "dateCertainty": "month",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-blackburn-rovers-league-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League"
+  ],
+  "notes": "Blackburn Rovers won the 1913-14 First Division with 51 points (20 won, 11 drawn, 7 lost, 78-42), seven ahead of Aston Villa: their second English title (the League page counts two). 38 games each. Preston North End (19th, 30) and Derby County (20th, 27) relegated. Full table as printed (W-D-L GF-GA Pts): 1 Blackburn Rovers 20-11-7 78-42 51 (champions); 2 Aston Villa 19-6-13 65-50 44; 3 Middlesbrough 19-5-14 77-60 43; 4 Oldham Athletic 17-9-12 55-45 43; 5 West Bromwich Albion 15-13-10 46-42 43; 6 Bolton Wanderers 16-10-12 65-52 42; 7 Sunderland 17-6-15 63-52 40; 8 Chelsea 16-7-15 46-55 39; 9 Bradford City 12-14-12 40-40 38; 10 Sheffield United 16-5-17 63-60 37; 11 Newcastle United 13-11-14 39-48 37; 12 Burnley 12-12-14 61-53 36; 13 Manchester City 14-8-16 51-53 36; 14 Manchester United 15-6-17 52-62 36; 15 Everton 12-11-15 46-55 35; 16 Liverpool 14-7-17 46-62 35; 17 Tottenham Hotspur 12-10-16 50-62 34; 18 The Wednesday 13-8-17 53-70 34; 19 Preston North End 12-6-20 52-69 30 (relegated); 20 Derby County 8-11-19 55-71 27 (relegated). Month only: the title date is not on the page. The page marks the First Division table with a World Football citation."
+ },
+ {
+  "id": "press-1914-notts-county-second-division-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1914-04-01",
+  "effective": "1914-04-01",
+  "dateCertainty": "month",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-notts-county-second-division-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League"
+  ],
+  "notes": "Notts County won the 1913-14 Second Division (their second title as the page counts) with 53 points (23-7-8, 77-36) and went up with runners-up Bradford (Park Avenue), 49 points: Bradford (Park Avenue) were promoted ahead of Arsenal on goal average (1.511 v 1.421). 38 games each. Full table as printed (W-D-L GF-GA Pts): 1 Notts County 23-7-8 77-36 53 (champions, promoted); 2 Bradford (Park Avenue) 23-3-12 71-47 49 (promoted); 3 Woolwich Arsenal 20-9-9 54-38 49; 4 Leeds City 20-7-11 76-46 47; 5 Barnsley 19-7-12 51-45 45; 6 Clapton Orient 16-11-11 47-35 43; 7 Hull City 16-9-13 53-37 41; 8 Bristol City 16-9-13 52-50 41; 9 Wolverhampton Wanderers 18-5-15 51-52 41; 10 Bury 15-10-13 39-40 40; 11 Fulham 16-6-16 46-43 38; 12 Stockport County 13-10-15 55-57 36; 13 Huddersfield Town 13-8-17 47-53 34; 14 Birmingham 12-10-16 48-60 34; 15 Grimsby Town 13-8-17 42-58 34; 16 Blackpool 9-14-15 33-44 32; 17 Glossop 11-6-21 51-67 28; 18 Leicester Fosse 11-4-23 45-61 26; 19 Lincoln City 10-6-22 36-66 26; 20 Nottingham Forest 7-9-22 37-76 23 (re-elected). The page marks the Second Division table 'citation needed' and states Nottingham Forest (bottom) as re-elected; it prints no other re-election results. Month only."
+ },
+ {
+  "id": "league-1914-promotion-relegation-reelection",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1914-06-01",
+  "effective": "1914-06-01",
+  "dateCertainty": "month",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.league-1914-promotion-relegation-reelection",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League",
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League"
+  ],
+  "notes": "End of 1913-14: First Division Preston North End and Derby County relegated; Second Division Notts County (champions) and Bradford (Park Avenue) promoted (Bradford (Park Avenue) played their first First Division season in 1914-15). Nottingham Forest, bottom of the Second Division (23 points), were re-elected; no vote counts or meeting date are on the page and the page names no new club elected. Nottingham Forest finished 18th in 1914-15; the three bottom clubs of 1913-14 (Leicester Fosse 18th, Lincoln City 19th, Forest 20th) faced re-election under the usual rule from 1894-95 (the page states the rule for 1894-95 to 1920-21) but only Forest's result is printed. June is the month by the usual calendar of the annual meeting, not a source."
+ },
+ {
+  "id": "press-1915-everton-league-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1915-04-01",
+  "effective": "1915-04-01",
+  "dateCertainty": "month",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-everton-league-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League"
+  ],
+  "notes": "Everton won the 1914-15 First Division with 46 points (19 won, 8 drawn, 11 lost, 76-47), one ahead of Oldham Athletic: their second English title (the page counts two). 38 games each. Tottenham Hotspur (20th, 28) relegated. Full table as printed (W-D-L GF-GA Pts): 1 Everton 19-8-11 76-47 46 (champions); 2 Oldham Athletic 17-11-10 70-56 45; 3 Blackburn Rovers 18-7-13 83-61 43; 4 Burnley 18-7-13 61-47 43; 5 Manchester City 15-13-10 49-39 43; 6 Sheffield United 15-13-10 49-41 43; 7 The Wednesday 15-13-10 61-54 43; 8 Sunderland 18-5-15 81-72 41; 9 Bradford (Park Avenue) 17-7-14 69-65 41; 10 West Bromwich Albion 15-10-13 49-43 40; 11 Bradford City 13-14-11 55-49 40; 12 Middlesbrough 13-12-13 62-74 38; 13 Liverpool 14-9-15 65-75 37; 14 Aston Villa 13-11-14 62-72 37; 15 Newcastle United 11-10-17 46-48 32; 16 Notts County 9-13-16 41-57 31; 17 Bolton Wanderers 11-8-19 68-84 30; 18 Manchester United 9-12-17 46-62 30; 19 Chelsea 8-13-17 51-65 29; 20 Tottenham Hotspur 8-12-18 57-90 28 (relegated). This was the last League season before the First World War suspension (the page's words: 'the final season before football was suspended'). Month only: the title date is not on the page."
+ },
+ {
+  "id": "press-1915-derby-county-second-division-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1915-04-01",
+  "effective": "1915-04-01",
+  "dateCertainty": "month",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-derby-county-second-division-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League"
+  ],
+  "notes": "Derby County won the 1914-15 Second Division (their second title as the page counts) with 53 points (23-7-8, 71-33), three ahead of Preston North End, 50. 38 games each. Full table as printed (W-D-L GF-GA Pts): 1 Derby County 23-7-8 71-33 53 (champions, promoted); 2 Preston North End 20-10-8 61-42 50 (promoted); 3 Barnsley 22-3-13 51-51 47; 4 Wolverhampton Wanderers 19-7-12 77-52 45; 5 Arsenal 19-5-14 69-41 43; 6 Birmingham 17-9-12 62-39 43; 7 Hull City 19-5-14 65-54 43; 8 Huddersfield Town 17-8-13 61-42 42; 9 Clapton Orient 16-9-13 50-48 41; 10 Blackpool 17-5-16 58-57 39; 11 Bury 15-8-15 61-56 38; 12 Fulham 15-7-16 53-47 37; 13 Bristol City 15-7-16 62-56 37; 14 Stockport County 15-7-16 54-60 37; 15 Leeds City 14-4-20 65-64 32; 16 Lincoln City 11-9-18 46-65 31; 17 Grimsby Town 11-9-18 48-76 31; 18 Nottingham Forest 10-9-19 43-77 29; 19 Leicester Fosse 10-4-24 47-88 24; 20 Glossop 6-6-26 31-87 18 (relegated). The page's marks on the table are inconsistent: it marks Derby (C, P), Preston (P), Arsenal (P) and, by a footnote, Birmingham as promoted, and Glossop both 'Re-elected' and relegated; the two promotions that mean anything for 1915 are Derby and Preston, but football did not resume until 1919-20 (see league-1915-promotion-relegation-suspension). Arsenal and Birmingham both had 43 points: the original records had Birmingham 5th and Arsenal 6th, and a 1975 goal-average calculation reversed them (the order printed here follows the page, Arsenal 5th). Month only."
+ },
+ {
+  "id": "league-1915-promotion-relegation-suspension",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1915-05-01",
+  "effective": "1915-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.league-1915-promotion-relegation-suspension",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League",
+   "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal",
+   "https://en.wikipedia.org/wiki/Association_football_during_World_War_I",
+   "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+  ],
+  "notes": "End of 1914-15 on the table: First Division Tottenham Hotspur (20th, 28 points) marked relegated; Second Division Derby County (champions) and Preston North End up on the table, Glossop (20th, 18 points) marked relegated. Manchester United finished 18th, one point clear of Chelsea (19th); the match-fixing page says Chelsea were nominally relegated (the League table marks only Tottenham: the two pages disagree) and that Chelsea and Arsenal were in the First Division when it expanded by two clubs for 1919-20; the 1914-15 League page does not mention a reprieve. The League played no competitive season in 1915-16 to 1918-19 (regional wartime competitions replaced it; appearances in them are not in official records). Meeting dates and votes are not on the pages read; the 1919 vote that put Arsenal ahead of Tottenham (18 votes to 8) is on the Arsenal history page."
+ },
+ {
+  "id": "press-1914-fa-cup-final-burnley-liverpool",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1914-04-25",
+  "effective": "1914-04-25",
+  "dateCertainty": "day",
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-fa-cup-final-burnley-liverpool",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1914_FA_Cup_final"
+  ],
+  "notes": "1914 FA Cup final, 25 April 1914, 15:30, Crystal Palace, attendance 72,778, referee Herbert Bamlett (Gateshead): Burnley 1-0 Liverpool, Bert Freeman 58' (the only goal). King George V attended, the first reigning monarch at an FA Cup final, and presented the Cup to the Burnley captain Tommy Boyle, the first footballer to receive it from a reigning monarch; he also presented the medals. Burnley (manager John Haworth): Ronnie Sewell; Tom Bamford, David Taylor; George Halley, Tommy Boyle (captain), Billy Watson; Billy Nesbitt, Dick Lindley, Bert Freeman, Teddy Hodgson, Eddie Mosscrop. Liverpool (manager Tom Watson): Kenny Campbell; Ephraim Longworth, Bob Pursell; Tom Fairfoul, Bob Ferguson (captain), Donald McKinlay; Jackie Sheldon, Arthur Metcalf, Tom Miller, Bill Lacey, James Nicholl. The page prints the blocks under swapped kit labels; assigned by the scorer (Freeman) and the text (Sewell in goal, Lacey's earlier goals). Burnley's route: R1 3-1 South Shields (h); R2 3-2 Derby County (h); R3 3-0 Bolton Wanderers (h); R4 0-0 Sunderland (a), replay 2-1 (h); semi-final 0-0 Sheffield United (Old Trafford), replay 1-0 (Goodison Park). Liverpool's route: R1 1-1 Barnsley (h), replay 1-0 (a); R2 2-0 Gillingham (h); R3 1-1 West Ham United (a), replay 5-1 (h); R4 2-1 Queens Park Rangers (h); semi-final 2-0 Aston Villa (White Hart Lane). Burnley's only FA Cup. Re-check the XI headings if the page is edited."
+ },
+ {
+  "id": "press-1915-fa-cup-final-sheffield-united-chelsea",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1915-04-24",
+  "effective": "1915-04-24",
+  "dateCertainty": "day",
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-fa-cup-final-sheffield-united-chelsea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_FA_Cup"
+  ],
+  "notes": "1915 FA Cup final, the 'Khaki Cup Final', 24 April 1915, Old Trafford, Manchester (moved from Crystal Palace to avoid disruption to travel in and around London), attendance 49,557 (the page also says about 50,000), referee H. H. Taylor: Sheffield United 3-0 Chelsea, Jimmy Simmons 36', Stan Fazackerley 84', Joe Kitchen 88'. Named for the many uniformed soldiers in the crowd; attendance was held down by wartime travel limits and conscription. The Earl of Derby presented the Cup; his speech, urging everyone to play 'a sterner game for England', was largely drowned out. The last FA Cup final before the suspension of competitive football. Sheffield United (no manager: John Nicholson was secretary, the committee picked the side): Harold Gough; Billy Cook, Jack English; Albert Sturgess, Bill Brelsford, George Utley (captain); Jimmy Simmons, Stan Fazackerley, Joe Kitchen, Wally Masterman, Bob Evans. Chelsea (manager David Calderhead): Jim Molyneux; Walter Bettridge, Jack Harrow; Fred Taylor (captain), Tommy Logan, Andy Walker; Harry Ford, Harold Halse, Bob Thomson, Jimmy Croal, Bob McNeil. The page puts the 'Chelsea' heading above Sheffield United's block; assigned by the scorers, captaincy and the goalkeepers. Vivian Woodward and Laurence Abrams were in Chelsea's programme but did not play. Sheffield United's route: R1 2-1 Blackpool (a), then 1-0 Liverpool, 1-0 after extra time Bradford (h), 0-0 Oldham Athletic, replay 3-0; semi-final 2-1 Bolton Wanderers (Ewood Park). Chelsea's route: 1-1 Swindon Town, replay 5-2; 1-0 Arsenal; 1-0 Manchester City (a); 1-1 Newcastle United, replay 1-0 (a); semi-final 2-0 Everton (Villa Park). The page prints rounds without numbers, so the order within the route is as printed; check the home/away of the middle ties."
+ },
+ {
+  "id": "press-1914-football-continues-despite-war",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1914-09-01",
+  "effective": "1914-09-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-football-continues-despite-war",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_in_English_football",
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_FA_Cup",
+   "https://en.wikipedia.org/wiki/Association_football_during_World_War_I",
+   "https://en.wikipedia.org/wiki/Footballers%27_Battalion"
+  ],
+  "notes": "After Britain entered the First World War (4 August 1914) the Football Association and the Football League decided to play the 1914-15 season. The decision is not described on the pages read: what they show is the result - the 1914-15 FA Cup ran from the extra preliminary round on 12 September 1914 to the final on 24 April 1915 (more than 90 ties in the early qualifying rounds were not contested, linked to travel limits and men lost to the fighting; the FA reintroduced a sixth qualifying round), the League season was played in full (38 games per club) and the 1914 Charity Shield was not contested. Punch was 'critical of the decision to allow competitive football to continue after the outbreak of war'; the press and public turned against professionals who played on while eligible men fought (a soldier wrote of 'hirelings playing football'). King George V was patron of the FA and some suggested he stop. Scotland kept its League going for morale (the Scottish Cup was not held for five years). The meeting date, the votes and the names of those who decided are NOT in the sources read: September 1914 is the start of the season, not a sourced meeting date. See press-1914-footballers-battalion-formed and press-1915-football-suspended-first-world-war."
+ },
+ {
+  "id": "press-1915-football-suspended-first-world-war",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1915-05-01",
+  "effective": "1915-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-football-suspended-first-world-war",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Association_football_during_World_War_I",
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_FA_Cup",
+   "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal",
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season"
+  ],
+  "notes": "Competitive English football was suspended after the 1914-15 season: the 1915 FA Cup final (24 April 1915, 'Khaki Cup Final') was the last before the break, the League played no season from 1915-16 to 1918-19 and regional wartime leagues replaced it (appearances in them do not count in players' records); the FA Cup and the League did not resume until 1919-20 (Croydon Common was wound up before 'the resumption of full competitive football in 1919'). Aston Villa played a League match on 26 April 1915 (0-3 v Newcastle United), so the season ended after the final. The Football Association banned the seven players of the 1915 match-fixing scandal on 27 December 1915 (see press-1915-match-fixing-players-banned); the bans had little immediate effect because the League was already suspended. The exact date and body of the suspension decision are NOT on the pages read; May 1915 is the end of the last season, not a sourced meeting date."
+ },
+ {
+  "id": "press-1915-manchester-united-liverpool-match-fixing",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1915-04-02",
+  "effective": "1915-04-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-manchester-united-liverpool-match-fixing",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal",
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_United_F.C._season",
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Liverpool_F.C._season"
+  ],
+  "notes": "Good Friday, 2 April 1915, First Division, Old Trafford: Manchester United 2-0 Liverpool, George Anderson both goals. Handbills afterwards alleged that a large sum had been bet at 7-1 on a 2-0 United win; Liverpool missed a penalty and Fred Pagnam hit the bar late on, which his team-mates criticised in public. The FA inquiry found seven players involved: Manchester United - Sandy Turnbull (id sandy-turnbull-1865-2), Arthur Whalley (arthur-whalley-1865), Enoch West (enoch-west-1865); Liverpool - Jackie Sheldon (jackie-sheldon-1865; the ringleader and a former United player), Tom Miller (tom-miller-1865), Bob Pursell (bob-pursell-1865), Tom Fairfoul (tom-fairfoul-1865). Did not take part: George Anderson (george-anderson-1865-7) and Fred Pagnam (fred-pagnam-1865), who refused, Pagnam later testifying against his team-mates; Billy Meredith (billy-meredith-1874) denied any knowledge. Motives: money (uncited on the page) and the likelihood the League would be suspended. Neither club was fined or lost points; no club official was found guilty. The result lifted United to 18th (30 points), one point clear of Chelsea (19th, 29). Attendance not on the page. Bans: see press-1915-match-fixing-players-banned."
+ },
+ {
+  "id": "press-1915-match-fixing-players-banned",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1915-12-27",
+  "effective": "1915-12-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-match-fixing-players-banned",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal"
+  ],
+  "notes": "On 27 December 1915 the Football Association banned for life the seven players of the 2 April 1915 Manchester United-Liverpool match fix: Sandy Turnbull, Arthur Whalley, Enoch West (Manchester United); Jackie Sheldon, Tom Miller, Bob Pursell, Tom Fairfoul (Liverpool); ids in press-1915-manchester-united-liverpool-match-fixing. The bans had little immediate effect because the League was suspended; they did not apply in Scotland, where four of the men were based, and the Scottish FA never ruled on their eligibility. Sandy Turnbull was killed in the war and was reinstated after his death; in 1919 the FA lifted the bans of all the others except West in recognition of their war service (no date given on the page); Fairfoul was reinstated but did not return to football; the other four resumed their careers. Enoch West protested his innocence and sued the FA for libel, lost, and his ban stood until 1945 when he was 59."
+ },
+ {
+  "id": "press-1914-footballers-battalion-formed",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-12-12",
+  "effective": "1914-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-footballers-battalion-formed",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Footballers%27_Battalion",
+   "https://en.wikipedia.org/wiki/Association_football_during_World_War_I"
+  ],
+  "notes": "The Footballers' Battalion, formally the 17th (Service) Battalion, Middlesex Regiment (1st Football), was formed on 12 December 1914 at Fulham Town Hall and announced publicly on 1 January 1915, a Pals battalion raised by William Joynson-Hicks on the suggestion of Lord Kitchener (the war-time football page ties it to Arthur Conan Doyle's appeal of 6 September 1914). Frank Buckley was the first player to join, one of 30 who signed on the first day; by March 1915 122 professional footballers had enlisted, which drew press complaints because about 1,800 were eligible; many players enlisted in other regiments, so the War Office struggled at first to fill the battalion. Officials, referees and fans also joined. A 23rd (Service) Battalion (2nd Football) followed in June 1915 (Alan Haig-Brown its commanding officer from September 1916; Vivian Woodward and Walter Tull served). The battalion took heavy losses at Delville Wood and Guillemont on the Somme and 462 men at Arras in 1917; over a thousand dead in all. The page gives Buckley as the later leader (his estimate: over 500 of its original 600 died). Clubs found they had to pay soldiers' train fares to Saturday games."
+ }
+]
