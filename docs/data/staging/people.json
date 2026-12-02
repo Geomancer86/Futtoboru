@@ -206469,9 +206469,11 @@
       "https://www.wikidata.org/wiki/Q1336611",
       "https://www.londonhearts.com/scotland/games/19690921.html",
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
-      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Shay_Brennan",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-183: birth 1937-05-06 from Wikidata Q1336611 (exact English label, footballer, club in his Wikidata club list: Manchester United). Named in: press-1969-0921-republic-of-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). R-182: birth 1937-05-06, birthplace Manchester from Wikidata Q1336611 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
+    "notes": "R-183: birth 1937-05-06 from Wikidata Q1336611 (exact English label, footballer, club in his Wikidata club list: Manchester United). Named in: press-1969-0921-republic-of-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). R-182: birth 1937-05-06, birthplace Manchester from Wikidata Q1336611 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read). R-184: birth from Wikidata (exact label, footballer, club list checked: Manchester United). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, second leg."
   },
   {
     "id": "steve-derrett-1947",
@@ -206638,9 +206640,11 @@
       "https://www.londonhearts.com/scotland/games/19670603.html",
       "https://www.londonhearts.com/scotland/games/19670613.html",
       "https://www.londonhearts.com/scotland/games/19671021.html",
-      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Willie_Morgan",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-183: birth 1944-10-02 from Wikidata Q2618161 (exact English label, footballer, club in his Wikidata club list: Burnley). Named in: press-1967-0516-israel-v-scotland; press-1967-0528-australia-v-scotland; press-1967-0531-australia-v-scotland-2; press-1967-0603-australia-v-scotland-3; press-1967-0613-canada-olympic-team-v-scotland; press-1967-1021-northern-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-183: birth 1944-10-02 from Wikidata Q2618161 (exact English label, footballer, club in his Wikidata club list: Burnley). Named in: press-1967-0516-israel-v-scotland; press-1967-0528-australia-v-scotland; press-1967-0531-australia-v-scotland-2; press-1967-0603-australia-v-scotland-3; press-1967-0613-canada-olympic-team-v-scotland; press-1967-1021-northern-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). R-184: birth from Wikidata (exact label, footballer, club list checked: Manchester United). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, first leg."
   },
   {
     "id": "willie-okane-1865",
@@ -207303,9 +207307,11 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q380205"
+      "https://www.wikidata.org/wiki/Q380205",
+      "https://en.wikipedia.org/wiki/Alex_Stepney",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-182: birth 1942-09-18, birthplace London from Wikidata Q380205 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
+    "notes": "R-182: birth 1942-09-18, birthplace London from Wikidata Q380205 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read). R-184: birth from Wikidata (exact label, footballer, club list checked: Manchester United). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, first leg."
   },
   {
     "id": "brian-kidd-1949",
@@ -207315,9 +207321,11 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q562532"
+      "https://www.wikidata.org/wiki/Q562532",
+      "https://en.wikipedia.org/wiki/Brian_Kidd",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-182: birth 1949-05-29, birthplace Manchester from Wikidata Q562532 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
+    "notes": "R-182: birth 1949-05-29, birthplace Manchester from Wikidata Q562532 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read). R-184: birth from Wikidata (exact label, footballer, club list checked: Manchester United). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, second leg."
   },
   {
     "id": "david-sadler-1946",
@@ -207327,9 +207335,11 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q1179620"
+      "https://www.wikidata.org/wiki/Q1179620",
+      "https://en.wikipedia.org/wiki/David_Sadler_(footballer)",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-182: birth 1946-02-05, birthplace England from Wikidata Q1179620 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
+    "notes": "R-182: birth 1946-02-05, birthplace England from Wikidata Q1179620 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read). R-184: birth from Wikidata (exact label, footballer, club list checked: Manchester United). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, first leg."
   },
   {
     "id": "john-aston-manchester-united-1865",
@@ -208242,5 +208252,1088 @@
       "https://www.wikidata.org/wiki/Q2178440"
     ],
     "notes": "R-182: birth 1946-04-26, birthplace Hetton-le-Hole from Wikidata Q2178440 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
+  },
+  {
+    "id": "agustin-cejas-1945",
+    "firstName": "Agustín",
+    "lastName": "Cejas",
+    "born": "1945-03-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Cejas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Racing Club). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1967, first leg."
+  },
+  {
+    "id": "ruben-oswaldo-diaz-1865",
+    "firstName": "Rubén Oswaldo",
+    "lastName": "Díaz",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1967, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "oscar-martin-1865",
+    "firstName": "Oscar",
+    "lastName": "Martín",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1967, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "alfio-basile-1943",
+    "firstName": "Alfio",
+    "lastName": "Basile",
+    "born": "1943-11-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfio_Basile",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Racing Club). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1967, first leg."
+  },
+  {
+    "id": "norberto-raffo-1939",
+    "firstName": "Norberto",
+    "lastName": "Raffo",
+    "born": "1939-04-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norberto_Raffo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Racing Club). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1967, first leg."
+  },
+  {
+    "id": "juan-carlos-rulli-1865",
+    "firstName": "Juan Carlos",
+    "lastName": "Rulli",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1967, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-carlos-cardenas-1945",
+    "firstName": "Juan Carlos",
+    "lastName": "Cárdenas",
+    "born": "1945-07-25",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Racing Club). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1967, first leg."
+  },
+  {
+    "id": "nelson-chabay-1865",
+    "firstName": "Nelson",
+    "lastName": "Chabay",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1967, second leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "joao-cardoso-1865",
+    "firstName": "João",
+    "lastName": "Cardoso",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1967, second leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "alberto-jose-poletti-1865",
+    "firstName": "Alberto José",
+    "lastName": "Poletti",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1968, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "oscar-malbernat-1944",
+    "firstName": "Oscar",
+    "lastName": "Malbernat",
+    "born": "1944-02-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oscar_Malbernat",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Estudiantes de La Plata). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, first leg."
+  },
+  {
+    "id": "ramon-aguirre-suarez-1944",
+    "firstName": "Ramón",
+    "lastName": "Aguirre Suárez",
+    "born": "1944-10-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ram%C3%B3n_Aguirre_Su%C3%A1rez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Estudiantes de La Plata). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, first leg."
+  },
+  {
+    "id": "raul-madero-1865",
+    "firstName": "Raúl",
+    "lastName": "Madero",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1968, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jose-hugo-medina-1945",
+    "firstName": "José Hugo",
+    "lastName": "Medina",
+    "born": "1945-07-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tato_Medina",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Estudiantes de La Plata). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, first leg."
+  },
+  {
+    "id": "carlos-bilardo-1865",
+    "firstName": "Carlos",
+    "lastName": "Bilardo",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1968, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "carlos-pachame-1944",
+    "firstName": "Carlos",
+    "lastName": "Pachamé",
+    "born": "1944-02-25",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Pacham%C3%A9",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Estudiantes de La Plata). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, first leg."
+  },
+  {
+    "id": "nestor-togneri-1942",
+    "firstName": "Néstor",
+    "lastName": "Togneri",
+    "born": "1942-11-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/N%C3%A9stor_Togneri",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Estudiantes de La Plata). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, first leg."
+  },
+  {
+    "id": "felipe-ribaudo-1865",
+    "firstName": "Felipe",
+    "lastName": "Ribaudo",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1968, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "marcos-conigliaro-1942",
+    "firstName": "Marcos",
+    "lastName": "Conigliaro",
+    "born": "1942-12-09",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcos_Conigliaro",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Estudiantes de La Plata). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, first leg."
+  },
+  {
+    "id": "juan-ramon-veron-1944",
+    "firstName": "Juan Ramón",
+    "lastName": "Verón",
+    "born": "1944-03-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Ram%C3%B3n_Ver%C3%B3n",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Estudiantes de La Plata). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, first leg."
+  },
+  {
+    "id": "francis-burns-1948",
+    "firstName": "Francis",
+    "lastName": "Burns",
+    "born": "1948-10-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francis_Burns_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Manchester United). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, first leg."
+  },
+  {
+    "id": "carlo-sartori-1948",
+    "firstName": "Carlo",
+    "lastName": "Sartori",
+    "born": "1948-02-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlo_Sartori",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Manchester United). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, second leg (substitute)."
+  },
+  {
+    "id": "juan-echecopar-1946",
+    "firstName": "Juan",
+    "lastName": "Echecopar",
+    "born": "1946-10-16",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Estudiantes de La Plata). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, second leg (substitute)."
+  },
+  {
+    "id": "fabio-cudicini-1935",
+    "firstName": "Fabio",
+    "lastName": "Cudicini",
+    "born": "1935-10-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fabio_Cudicini",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: AC Milan). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg."
+  },
+  {
+    "id": "angelo-anquilletti-1943",
+    "firstName": "Angelo",
+    "lastName": "Anquilletti",
+    "born": "1943-04-25",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Angelo_Anquilletti",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: AC Milan). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg."
+  },
+  {
+    "id": "pierino-prati-1946",
+    "firstName": "Pierino",
+    "lastName": "Prati",
+    "born": "1946-12-13",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pierino_Prati",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: AC Milan). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg."
+  },
+  {
+    "id": "giorgio-rognoni-1946",
+    "firstName": "Giorgio",
+    "lastName": "Rognoni",
+    "born": "1946-10-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giorgio_Rognoni",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: AC Milan). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg (substitute)."
+  },
+  {
+    "id": "eduardo-flores-1944",
+    "firstName": "Eduardo",
+    "lastName": "Flores",
+    "born": "1944-04-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eduardo_Flores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Estudiantes de La Plata). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg."
+  },
+  {
+    "id": "eduardo-lujan-manera-1865",
+    "firstName": "Eduardo Luján",
+    "lastName": "Manera",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1969, second leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "daniel-romeo-1865",
+    "firstName": "Daniel",
+    "lastName": "Romeo",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1969, second leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-taverna-1865",
+    "firstName": "Juan",
+    "lastName": "Taverna",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1969, second leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "luigi-maldera-1946",
+    "firstName": "Luigi",
+    "lastName": "Maldera",
+    "born": "1946-01-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luigi_Maldera",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: AC Milan). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, second leg (substitute)."
+  },
+  {
+    "id": "ruben-pagnanini-1949",
+    "firstName": "Rubén",
+    "lastName": "Pagnanini",
+    "born": "1949-01-31",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rub%C3%A9n_Pagnanini",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Estudiantes de La Plata). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg."
+  },
+  {
+    "id": "hugo-spadaro-1865",
+    "firstName": "Hugo",
+    "lastName": "Spadaro",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1970, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "christian-rudzki-1865",
+    "firstName": "Christian",
+    "lastName": "Rudzki",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1970, first leg (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "eddy-treijtel-1946",
+    "firstName": "Eddy",
+    "lastName": "Treijtel",
+    "born": "1946-05-28",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eddy_Treijtel",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg."
+  },
+  {
+    "id": "piet-romeijn-1939",
+    "firstName": "Piet",
+    "lastName": "Romeijn",
+    "born": "1939-09-10",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Piet_Romeijn",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg."
+  },
+  {
+    "id": "rinus-israel-1942",
+    "firstName": "Rinus",
+    "lastName": "Israël",
+    "born": "1942-03-19",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rinus_Isra%C3%ABl",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg."
+  },
+  {
+    "id": "theo-laseroms-1940",
+    "firstName": "Theo",
+    "lastName": "Laseroms",
+    "born": "1940-03-08",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theo_Laseroms",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg."
+  },
+  {
+    "id": "theo-van-duivenbode-1943",
+    "firstName": "Theo",
+    "lastName": "van Duivenbode",
+    "born": "1943-11-01",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theo_van_Duivenbode",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg."
+  },
+  {
+    "id": "franz-hasil-1944",
+    "firstName": "Franz",
+    "lastName": "Hasil",
+    "born": "1944-07-28",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Franz_Hasil",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg."
+  },
+  {
+    "id": "wim-jansen-1946",
+    "firstName": "Wim",
+    "lastName": "Jansen",
+    "born": "1946-10-28",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wim_Jansen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg."
+  },
+  {
+    "id": "willem-van-hanegem-1944",
+    "firstName": "Willem",
+    "lastName": "van Hanegem",
+    "born": "1944-02-20",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willem_van_Hanegem",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg."
+  },
+  {
+    "id": "henk-wery-1865",
+    "firstName": "Henk",
+    "lastName": "Wery",
+    "born": "1865-01-01",
+    "country": "netherlands",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Intercontinental_Cup"
+    ],
+    "notes": "R-184: printed in Intercontinental Cup 1970, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ove-kindvall-1943",
+    "firstName": "Ove",
+    "lastName": "Kindvall",
+    "born": "1943-05-16",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ove_Kindvall",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg."
+  },
+  {
+    "id": "coen-moulijn-1937",
+    "firstName": "Coen",
+    "lastName": "Moulijn",
+    "born": "1937-02-15",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coen_Moulijn",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg."
+  },
+  {
+    "id": "johan-boskamp-1948",
+    "firstName": "Johan",
+    "lastName": "Boskamp",
+    "born": "1948-10-21",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johan_Boskamp",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, first leg (substitute)."
+  },
+  {
+    "id": "joop-van-daele-1947",
+    "firstName": "Joop",
+    "lastName": "van Daele",
+    "born": "1947-08-14",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joop_van_Daele",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Feyenoord Rotterdam). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, second leg (substitute)."
+  },
+  {
+    "id": "oscar-pezzano-1949",
+    "firstName": "Oscar",
+    "lastName": "Pezzano",
+    "born": "1949-05-03",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oscar_Pezzano",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Estudiantes de La Plata). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1970, second leg."
+  },
+  {
+    "id": "jaime-martinoli-1865",
+    "firstName": "Jaime",
+    "lastName": "Martinoli",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1967 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "juan-mujica-1865",
+    "firstName": "Juan",
+    "lastName": "Mujica",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1967 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "julio-montero-castillo-1944",
+    "firstName": "Julio",
+    "lastName": "Montero Castillo",
+    "born": "1944-04-25",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Julio_Montero_Castillo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Club Nacional de Football). Country = the club's country (nationality not printed on the match pages). Printed in Copa Libertadores 1967 final, first leg."
+  },
+  {
+    "id": "celio-1865-2",
+    "firstName": "",
+    "lastName": "Célio",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1967 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "fernando-parenti-1865",
+    "firstName": "Fernando",
+    "lastName": "Parenti",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1967 final, play-off (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "julio-morales-1865",
+    "firstName": "Julio",
+    "lastName": "Morales",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1967"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1967 final, play-off; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "rodolfo-fucceneco-1865",
+    "firstName": "Rodolfo",
+    "lastName": "Fucceneco",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "luis-lavezzi-1865",
+    "firstName": "Luis",
+    "lastName": "Lavezzi",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, first leg (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "valdir-1865",
+    "firstName": "",
+    "lastName": "Valdir",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "geraldo-scalera-1865",
+    "firstName": "Geraldo",
+    "lastName": "Scalera",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "baldocchi-1865",
+    "firstName": "",
+    "lastName": "Baldocchi",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "osmar-1865",
+    "firstName": "",
+    "lastName": "Osmar",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ferrari-1865",
+    "firstName": "",
+    "lastName": "Ferrari",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ademir-1865",
+    "firstName": "",
+    "lastName": "Ademir",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "dudu-1865",
+    "firstName": "",
+    "lastName": "Dudú",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "suingue-1865",
+    "firstName": "",
+    "lastName": "Suingue",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "tupazinho-1865",
+    "firstName": "",
+    "lastName": "Tupãzinho",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "servilio-1865",
+    "firstName": "",
+    "lastName": "Servílio",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "rinaldo-1865",
+    "firstName": "",
+    "lastName": "Rinaldo",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "china-1865",
+    "firstName": "",
+    "lastName": "China",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1968 final, second leg (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "manga-1865-2",
+    "firstName": "",
+    "lastName": "Manga",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1969_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1969"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1969 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "atilio-ancheta-1948",
+    "firstName": "Atilio",
+    "lastName": "Ancheta",
+    "born": "1948-07-19",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atilio_Ancheta",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Club Nacional de Football). Country = the club's country (nationality not printed on the match pages). Printed in Copa Libertadores 1969 final, first leg."
+  },
+  {
+    "id": "ildo-maneiro-1947",
+    "firstName": "Ildo",
+    "lastName": "Maneiro",
+    "born": "1947-08-04",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ildo_Maneiro",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Club Nacional de Football). Country = the club's country (nationality not printed on the match pages). Printed in Copa Libertadores 1969 final, first leg."
+  },
+  {
+    "id": "ruben-garcia-1865",
+    "firstName": "Rubén",
+    "lastName": "García",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1969_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1969"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1969 final, second leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ariel-pintos-1865",
+    "firstName": "Ariel",
+    "lastName": "Pintos",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1970 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ricardo-soria-1865",
+    "firstName": "Ricardo",
+    "lastName": "Soria",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1970 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "jorge-peralta-1865",
+    "firstName": "Jorge",
+    "lastName": "Peralta",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1970 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "alberto-martinez-1865",
+    "firstName": "Alberto",
+    "lastName": "Martínez",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1970 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "alfredo-lamas-1865",
+    "firstName": "Alfredo",
+    "lastName": "Lamas",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1970 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "nilo-acuna-1943",
+    "firstName": "Nilo",
+    "lastName": "Acuña",
+    "born": "1943-09-26",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nilo_Acu%C3%B1a",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Club Atletico Penarol). Country = the club's country (nationality not printed on the match pages). Printed in Copa Libertadores 1970 final, first leg."
+  },
+  {
+    "id": "luis-lamberck-1865",
+    "firstName": "Luis",
+    "lastName": "Lamberck",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1970 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "mario-gonzalez-1865",
+    "firstName": "Mario",
+    "lastName": "González",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1970 final, first leg (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "waldemar-caceres-1865",
+    "firstName": "Waldemar",
+    "lastName": "Caceres",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1970 final, first leg (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "luis-speranza-1865",
+    "firstName": "Luis",
+    "lastName": "Speranza",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1970 final, second leg (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "camilo-aguilar-1865",
+    "firstName": "Camilo",
+    "lastName": "Aguilar",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
+    ],
+    "notes": "R-184: printed in Copa Libertadores 1970 final, second leg (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   }
 ]

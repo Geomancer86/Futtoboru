@@ -508,3 +508,4 @@
 - 2026-12-02 · MERGE · R-181 @ f831c2d5, folded · rest of the world 1962-66; validate 0 errors. CLAIM R-184 South America 1967-70.
 - 2026-12-02 · MERGE · R-183 @ 7bf34d3e, folded · Scotland/Wales/Ireland 1966-70; validate 0 errors. CLAIM R-185 continental Europe 1966-70.
 - 2026-12-02 · MERGE · R-182 @ 4cdc5020, folded · England 1966-70; validate 0 errors. CLAIM R-186 1970 World Cup.
+- 2026-12-02 · MERGE · R-184 @ 24489fc8, folded · South America 1967-70; a scan found 234 same-surname same-birthdate people groups (parallel-lane duplicates) — list in proposed/dup_candidates_2026-12-02.txt; validate 0 errors. CLAIM R-187 duplicate review.

@@ -34,3 +34,26 @@ Libertadores 1967 and 1969-70 scorers, referees and attendance for the group mat
 1. RSSSF-style pages for the 1967-70 Libertadores group scorers, and the es 1968 page's last third; Paraguay, Bolivia and Peru 1967-70 season tables from another page form.
 2. Club records and es/pt histories for the remaining first-round clubs of 1967-70 (Defensor Arica, Deportivo Italia, Deportivo Galicia, Deportivo Portugués, Canarias, Valencia, Rangers, Sport Boys, Sud América, Liga de Quito already staged) and grounds with coordinates for the Intercontinental venues.
 3. Brazil 1971-75 (Brasileirão 1971, Taça de Prata) and the Argentina 1971-75 Metropolitano/Nacional, then Copa América 1975.
+
+## Fold (R-184, 2026-12-02)
+- `incoming/R-184/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 451 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 84 new, 0 identical, 5 differing, 0 squads unioned
+- `seasons/1967-68/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1967/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1968-69/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1968/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1969-70/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1969/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1970-71/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1970/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `alex-stepney-1942` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `willie-morgan-1944` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `david-sadler-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `shay-brennan-1937` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `brian-kidd-1949` differs from the top-level record (top-level kept, sources/notes merged)
