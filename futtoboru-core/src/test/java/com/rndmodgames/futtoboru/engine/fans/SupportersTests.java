@@ -178,6 +178,18 @@ class SupportersTests extends BaseTest {
     }
 
     @Test
+    void theCauseLineDoesNotRepeatTheMoodWord() {
+        SupportersMood s = Supporters.of(mine);
+        s.setMood(85);
+        String word = LanguageModLoader.getValue(Supporters.bandKey(85));
+        assertFalse(Supporters.causeLine(s, 2).contains(word), "nothing yet: " + Supporters.causeLine(s, 2));
+        s.getCauses().add(new CommitteeMover(to, Supporters.WIN, true, 4, 1L));
+        String line = Supporters.causeLine(s, 2);
+        assertFalse(line.contains(word), line);
+        assertTrue(line.contains(LanguageModLoader.getValue("supporters_cause_win")), line);
+    }
+
+    @Test
     void theAnnualMeetingHearsTheSupporters() {
         SupportersMood s = Supporters.of(mine);
         s.setMood(85);

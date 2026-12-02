@@ -115,15 +115,16 @@ public class CommitteeScreenTable extends VisTable {
         // FAN-01: the supporters' mood in words, with its causes (read only)
         VisTable supporters = Cards.card();
         Cards.section(supporters, LanguageModLoader.getValue("supporters_heading"), 1);
-        supporters.add(Cards.prose(com.rndmodgames.futtoboru.engine.fans.Supporters.line(
-                club.getSupporters() != null ? club.getSupporters() : new com.rndmodgames.futtoboru.data.SupportersMood(),
-                3), "text.primary")).left().width(UiTheme.size("text.wrap")).row();
-        // D46: their mood as stars (exact: the crowd is heard at the gate); the figure only with "Show figures"
+        // D46: their mood as word + stars (exact: the crowd is heard at the gate); the figure only with "Show figures"
         int mood = club.getSupporters() != null ? club.getSupporters().getMood()
                 : com.rndmodgames.futtoboru.data.SupportersMood.EVEN;
         supporters.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
                 LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.fans.Supporters.bandKey(mood)),
                 com.rndmodgames.futtoboru.engine.fans.Supporters.stars(mood), String.valueOf(mood), false)).left().row();
+        // the cause line states the why only; the mood word is not repeated
+        supporters.add(Cards.prose(com.rndmodgames.futtoboru.engine.fans.Supporters.causeLine(
+                club.getSupporters() != null ? club.getSupporters() : new com.rndmodgames.futtoboru.data.SupportersMood(),
+                3), "text.primary")).left().width(UiTheme.size("text.wrap")).row();
         add(supporters).colspan(2).top().left().growX().pad(gap).row();
 
         // COM-01: a motion to the committee, one a month; the minute book keeps each vote by name
