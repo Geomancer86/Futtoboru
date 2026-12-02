@@ -1,0 +1,73 @@
+[
+  {
+    "club": "newcastle-united",
+    "players": [
+      "ronnie-simpson-1930",
+      "bobby-cowell-1922",
+      "ron-batty-1925",
+      "jimmy-scoular-1925",
+      "bob-stokoe-1930",
+      "tommy-casey-1930",
+      "len-white-1930",
+      "jackie-milburn-1924",
+      "vic-keeble-1930",
+      "george-hannah-1928",
+      "bobby-mitchell-1924"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-162: the XI of the 1955 FA Cup final only (the page's XI; Doug Livingstone; Jimmy Scoular captain). Winners Newcastle United 3-1 Manchester City. The headings of the page's XIs are swapped or missing where noted in the event `fa-1955-cup-final-newcastle-united-manchester-city`; assigned by scorers and managers."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "bert-trautmann-1923",
+      "jimmy-meadows-1931",
+      "roy-little-1931",
+      "ken-barnes-1929",
+      "dave-ewing-1929",
+      "roy-paul-1920",
+      "billy-spurdle-1926",
+      "joe-hayes-1936",
+      "don-revie-1927",
+      "bobby-johnstone-1929",
+      "paddy-fagan-1930"
+    ],
+    "ground": "maine-road",
+    "notes": "R-162: the XI of the 1955 FA Cup final only (the page's XI; Les McDowall; Roy Paul captain). Winners Newcastle United 3-1 Manchester City. The headings of the page's XIs are swapped or missing where noted in the event `fa-1955-cup-final-newcastle-united-manchester-city`; assigned by scorers and managers."
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "bert-williams-1920",
+      "eddie-stuart-1931",
+      "bill-shorthouse-1922",
+      "bill-slater-1927",
+      "billy-wright-1924",
+      "ron-flowers-1934",
+      "johnny-hancocks-1919",
+      "peter-broadbent-1933",
+      "roy-swinbourne-1929",
+      "dennis-wilshaw-1926",
+      "les-smith-1927"
+    ],
+    "ground": "molineux",
+    "notes": "R-162: the XI v Budapest Honvéd, floodlit friendly at Molineux, 1954-12-13 (3-2); manager Stan Cullis, captain Billy Wright. `les-smith-1927` is the left-winger Les Smith as printed (see his record)."
+  },
+  {
+    "club": "budapest-honved",
+    "players": [
+      "lajos-farago-1932",
+      "tibor-palicsko-1928",
+      "janos-kovacs-1924",
+      "jozsef-bozsik-1925",
+      "gyula-lorant-1923",
+      "nandor-banyai-1928",
+      "laszlo-budai-1928",
+      "sandor-kocsis-1929",
+      "ferenc-machos-1932",
+      "ferenc-puskas-1927",
+      "zoltan-czibor-1929"
+    ],
+    "notes": "R-162: the Honvéd XI v Wolverhampton Wanderers, friendly at Molineux, 1954-12-13 (2-3); manager Jenő Kalmár; Lajos Tichy (not in the XI list) replaced Ferenc Machos. No ground: the match was played at Molineux."
+  }
+]

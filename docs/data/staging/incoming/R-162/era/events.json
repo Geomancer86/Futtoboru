@@ -1,0 +1,1558 @@
+[
+  {
+    "id": "press-1955-chelsea-first-champions-1954-55",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1955-04-30",
+    "effective": "1955-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-chelsea-first-champions-1954-55",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954%E2%80%9355_Football_League"
+    ],
+    "notes": "R-162: Chelsea won the 1954-55 First Division: 20-12-10, 81-57, 52 points. Chelsea won their first English title. Relegated: Leicester City and Sheffield Wednesday. Top scorer: Ronnie Allen (West Bromwich Albion), 27. Level on points, ordered by goal average: Wolverhampton Wanderers 1.271 over Portsmouth 1.194; Portsmouth 1.194 over Sunderland 1.185; Manchester United 1.135 over Aston Villa 0.986; Newcastle United 1.156 over Arsenal 1.095; Arsenal 1.095 over Burnley 1.062; Huddersfield Town 0.926 over Sheffield United 0.814. The day of the last match is not on the page read; staged as season, 1955-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Chelsea 20-12-10 81-57 52; 2 Wolverhampton Wanderers 19-10-13 89-70 48; 3 Portsmouth 18-12-12 74-62 48; 4 Sunderland 15-18-9 64-54 48; 5 Manchester United 20-7-15 84-74 47; 6 Aston Villa 20-7-15 72-73 47; 7 Manchester City 18-10-14 76-69 46; 8 Newcastle United 17-9-16 89-77 43; 9 Arsenal 17-9-16 69-63 43; 10 Burnley 17-9-16 51-48 43; 11 Everton 16-10-16 62-68 42; 12 Huddersfield Town 14-13-15 63-68 41; 13 Sheffield United 17-7-18 70-86 41; 14 Preston North End 16-8-18 83-64 40; 15 Charlton Athletic 15-10-17 76-75 40; 16 Tottenham Hotspur 16-8-18 72-73 40; 17 West Bromwich Albion 16-8-18 76-96 40; 18 Bolton Wanderers 13-13-16 62-69 39; 19 Blackpool 14-10-18 60-64 38; 20 Cardiff City 13-11-18 62-76 37; 21 Leicester City 12-11-19 74-86 35; 22 Sheffield Wednesday 8-10-24 63-100 26. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1955-birmingham-city-second-champions-1954-55",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1955-04-30",
+    "effective": "1955-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-birmingham-city-second-champions-1954-55",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954%E2%80%9355_Football_League"
+    ],
+    "notes": "R-162: Birmingham City won the 1954-55 Second Division: 22-10-10, 92-47, 54 points. Birmingham City won the title and, with Luton Town, were promoted (Rotherham United, level on 54 points, missed promotion on goal average, 1.469 against Luton 1.660 and Birmingham 1.957). Relegated: Ipswich Town and Derby County. Top scorer: Tommy Briggs, 33. Level on points, ordered by goal average: Birmingham City 1.957 over Luton Town 1.660; Luton Town 1.660 over Rotherham United 1.469; Liverpool 0.958 over Middlesbrough 0.890; Fulham 0.962 over Nottingham Forest 0.935; Port Vale 0.676 over Doncaster Rovers 0.611. The day of the last match is not on the page read; staged as season, 1955-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Birmingham City 22-10-10 92-47 54; 2 Luton Town 23-8-11 88-53 54; 3 Rotherham United 25-4-13 94-64 54; 4 Leeds United 23-7-12 70-53 53; 5 Stoke City 21-10-11 69-46 52; 6 Blackburn Rovers 22-6-14 114-79 50; 7 Notts County 21-6-15 74-71 48; 8 West Ham United 18-10-14 74-70 46; 9 Bristol Rovers 19-7-16 75-70 45; 10 Swansea Town 17-9-16 86-83 43; 11 Liverpool 16-10-16 92-96 42; 12 Middlesbrough 18-6-18 73-82 42; 13 Bury 15-11-16 77-72 41; 14 Fulham 14-11-17 76-79 39; 15 Nottingham Forest 16-7-19 58-62 39; 16 Lincoln City 13-10-19 68-79 36; 17 Port Vale 12-11-19 48-71 35; 18 Doncaster Rovers 14-7-21 58-95 35; 19 Hull City 12-10-20 44-69 34; 20 Plymouth Argyle 12-7-23 57-82 31; 21 Ipswich Town 11-6-25 57-92 28; 22 Derby County 7-9-26 53-82 23. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1955-barnsley-third-north-champions-1954-55",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1955-04-30",
+    "effective": "1955-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-barnsley-third-north-champions-1954-55",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954%E2%80%9355_Football_League"
+    ],
+    "notes": "R-162: Barnsley won the 1954-55 Third Division North: 30-5-11, 86-46, 65 points. Barnsley won the section (third title) and were promoted. Chester finished bottom and were re-elected; no club failed re-election. Top scorers (30 each): Don Travis (Oldham Athletic), Jack Connor (Stockport County), Arthur Bottom (York City). Level on points, ordered by goal average: Scunthorpe & Lindsey United 1.528 over York City 1.460; Stockport County 1.200 over Oldham Athletic 1.088; Oldham Athletic 1.088 over Southport 1.068; Southport 1.068 over Rochdale 1.045; Carlisle United 0.876 over Bradford City 0.855; Crewe Alexandra 0.747 over Grimsby Town 0.603. The day of the last match is not on the page read; staged as season, 1955-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Barnsley 30-5-11 86-46 65; 2 Accrington Stanley 25-11-10 96-67 61; 3 Scunthorpe & Lindsey United 23-12-11 81-53 58; 4 York City 24-10-12 92-63 58; 5 Hartlepools United 25-5-16 64-49 55; 6 Chesterfield 24-6-16 81-70 54; 7 Gateshead 20-12-14 65-69 52; 8 Workington 18-14-14 68-55 50; 9 Stockport County 18-12-16 84-70 48; 10 Oldham Athletic 19-10-17 74-68 48; 11 Southport 16-16-14 47-44 48; 12 Rochdale 17-14-15 69-66 48; 13 Mansfield Town 18-9-19 65-71 45; 14 Halifax Town 15-13-18 63-67 43; 15 Darlington 14-14-18 62-73 42; 16 Bradford (Park Avenue) 15-11-20 56-70 41; 17 Barrow 17-6-23 70-89 40; 18 Wrexham 13-12-21 65-77 38; 19 Tranmere Rovers 13-11-22 55-70 37; 20 Carlisle United 15-6-25 78-89 36; 21 Bradford City 13-10-23 47-55 36; 22 Crewe Alexandra 10-14-22 68-91 34; 23 Grimsby Town 13-8-25 47-78 34; 24 Chester 12-9-25 44-77 33. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1955-bristol-city-third-south-champions-1954-55",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1955-04-30",
+    "effective": "1955-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-bristol-city-third-south-champions-1954-55",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954%E2%80%9355_Football_League"
+    ],
+    "notes": "R-162: Bristol City won the 1954-55 Third Division South: 30-10-6, 101-47, 70 points. Bristol City won the section (third title) and were promoted. Colchester United finished bottom and were re-elected; no club failed re-election. Top scorer: Ernie Morgan (Gillingham), 31. Level on points, ordered by goal average: Brighton & Hove Albion 1.206 over Watford 1.145; Southend United 1.038 over Brentford 1.000; Brentford 1.000 over Norwich City 1.000; Norwich City 1.000 over Northampton Town 0.901; Shrewsbury Town 0.897 over Bournemouth & Boscombe Athletic 0.877; Newport County 0.822 over Crystal Palace 0.650. The day of the last match is not on the page read; staged as season, 1955-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Bristol City 30-10-6 101-47 70; 2 Leyton Orient 26-9-11 89-47 61; 3 Southampton 24-11-11 75-51 59; 4 Gillingham 20-15-11 77-66 55; 5 Millwall 20-11-15 72-68 51; 6 Brighton & Hove Albion 20-10-16 76-63 50; 7 Watford 18-14-14 71-62 50; 8 Torquay United 18-12-16 82-82 48; 9 Coventry City 18-11-17 67-59 47; 10 Southend United 17-12-17 83-80 46; 11 Brentford 16-14-16 82-82 46; 12 Norwich City 18-10-18 60-60 46; 13 Northampton Town 19-8-19 73-81 46; 14 Aldershot 16-13-17 75-71 45; 15 Queens Park Rangers 15-14-17 69-75 44; 16 Shrewsbury Town 16-10-20 70-78 42; 17 Bournemouth & Boscombe Athletic 12-18-16 57-65 42; 18 Reading 13-15-18 65-73 41; 19 Newport County 11-16-19 60-73 38; 20 Crystal Palace 11-16-19 52-80 38; 21 Swindon Town 11-15-20 46-64 37; 22 Exeter City 11-15-20 47-73 37; 23 Walsall 10-14-22 75-86 34; 24 Colchester United 9-13-24 53-91 31. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1956-manchester-united-first-champions-1955-56",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1956-04-30",
+    "effective": "1956-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-manchester-united-first-champions-1955-56",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955%E2%80%9356_Football_League"
+    ],
+    "notes": "R-162: Manchester United won the 1955-56 First Division: 25-10-7, 83-51, 60 points. Manchester United won the title. Relegated: Huddersfield Town and Sheffield United. Top scorer: Nat Lofthouse, 32. Level on points, ordered by goal average: Blackpool 1.387 over Wolverhampton Wanderers 1.369; Manchester City 1.188 over Arsenal 0.984; Bolton Wanderers 1.224 over Sunderland 0.842; Newcastle United 1.214 over Portsmouth 0.918; Portsmouth 0.918 over West Bromwich Albion 0.829; Charlton Athletic 0.926 over Everton 0.797. The day of the last match is not on the page read; staged as season, 1956-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Manchester United 25-10-7 83-51 60; 2 Blackpool 20-9-13 86-62 49; 3 Wolverhampton Wanderers 20-9-13 89-65 49; 4 Manchester City 18-10-14 82-69 46; 5 Arsenal 18-10-14 60-61 46; 6 Birmingham City 18-9-15 75-57 45; 7 Burnley 18-8-16 64-54 44; 8 Bolton Wanderers 18-7-17 71-58 43; 9 Sunderland 17-9-16 80-95 43; 10 Luton Town 17-8-17 66-64 42; 11 Newcastle United 17-7-18 85-70 41; 12 Portsmouth 16-9-17 78-85 41; 13 West Bromwich Albion 18-5-19 58-70 41; 14 Charlton Athletic 17-6-19 75-81 40; 15 Everton 15-10-17 55-69 40; 16 Chelsea 14-11-17 64-77 39; 17 Cardiff City 15-9-18 55-69 39; 18 Tottenham Hotspur 15-7-20 61-71 37; 19 Preston North End 14-8-20 73-72 36; 20 Aston Villa 11-13-18 52-69 35; 21 Huddersfield Town 14-7-21 54-83 35; 22 Sheffield United 12-9-21 63-77 33. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1956-sheffield-wednesday-second-champions-1955-56",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1956-04-30",
+    "effective": "1956-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-sheffield-wednesday-second-champions-1955-56",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955%E2%80%9356_Football_League"
+    ],
+    "notes": "R-162: Sheffield Wednesday won the 1955-56 Second Division: 21-13-8, 101-62, 55 points. Sheffield Wednesday won the title; they and Leeds United were promoted. Relegated: Plymouth Argyle and Hull City. Top scorer: Willie Gardiner, 34. Level on points, ordered by goal average: Liverpool 1.349 over Blackburn Rovers 1.292; Blackburn Rovers 1.292 over Leicester City 1.205; Leicester City 1.205 over Bristol Rovers 1.200; Lincoln City 1.215 over Fulham 1.127; Fulham 1.127 over Swansea Town 1.025; Bristol City 1.250 over Port Vale 1.034. The day of the last match is not on the page read; staged as season, 1956-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Sheffield Wednesday 21-13-8 101-62 55; 2 Leeds United 23-6-13 80-60 52; 3 Liverpool 21-6-15 85-63 48; 4 Blackburn Rovers 21-6-15 84-65 48; 5 Leicester City 21-6-15 94-78 48; 6 Bristol Rovers 21-6-15 84-70 48; 7 Nottingham Forest 19-9-14 68-63 47; 8 Lincoln City 18-10-14 79-65 46; 9 Fulham 20-6-16 89-79 46; 10 Swansea Town 20-6-16 83-81 46; 11 Bristol City 19-7-16 80-64 45; 12 Port Vale 16-13-13 60-58 45; 13 Stoke City 20-4-18 71-62 44; 14 Middlesbrough 16-8-18 76-78 40; 15 Bury 16-8-18 86-90 40; 16 West Ham United 14-11-17 74-69 39; 17 Doncaster Rovers 12-11-19 69-96 35; 18 Barnsley 11-12-19 47-84 34; 19 Rotherham United 12-9-21 56-75 33; 20 Notts County 11-9-22 55-82 31; 21 Plymouth Argyle 10-8-24 54-87 28; 22 Hull City 10-6-26 53-97 26. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1956-grimsby-town-third-north-champions-1955-56",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1956-04-30",
+    "effective": "1956-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-grimsby-town-third-north-champions-1955-56",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955%E2%80%9356_Football_League"
+    ],
+    "notes": "R-162: Grimsby Town won the 1955-56 Third Division North: 31-6-9, 76-29, 68 points. Grimsby Town won the section and were promoted. Bradford (Park Avenue) and Crewe Alexandra were re-elected. Top scorer: Bob Crosbie (Grimsby Town), 36. Level on points, ordered by goal average: Hartlepools United 1.350 over Southport 1.245; Workington 1.190 over York City 1.181; York City 1.181 over Rochdale 0.786; Darlington 0.822 over Tranmere Rovers 0.702; Mansfield Town 1.037 over Halifax Town 0.868; Oldham Athletic 0.884 over Carlisle United 0.747. The day of the last match is not on the page read; staged as season, 1956-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Grimsby Town 31-6-9 76-29 68; 2 Derby County 28-7-11 110-55 63; 3 Accrington Stanley 25-9-12 92-57 59; 4 Hartlepools United 26-5-15 81-60 57; 5 Southport 23-11-12 66-53 57; 6 Chesterfield 25-4-17 94-66 54; 7 Stockport County 21-9-16 90-61 51; 8 Bradford City 18-13-15 78-64 49; 9 Scunthorpe & Lindsey United 20-8-18 75-63 48; 10 Workington 19-9-18 75-63 47; 11 York City 19-9-18 85-72 47; 12 Rochdale 17-13-16 66-84 47; 13 Gateshead 17-11-18 77-84 45; 14 Wrexham 16-10-20 66-73 42; 15 Darlington 16-9-21 60-73 41; 16 Tranmere Rovers 16-9-21 59-84 41; 17 Chester 13-14-19 52-82 40; 18 Mansfield Town 14-11-21 84-81 39; 19 Halifax Town 14-11-21 66-76 39; 20 Oldham Athletic 10-18-18 76-86 38; 21 Carlisle United 15-8-23 71-95 38; 22 Barrow 12-9-25 61-83 33; 23 Bradford (Park Avenue) 13-7-26 61-122 33; 24 Crewe Alexandra 9-10-27 50-105 28. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1956-leyton-orient-third-south-champions-1955-56",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1956-04-30",
+    "effective": "1956-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-leyton-orient-third-south-champions-1955-56",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955%E2%80%9356_Football_League"
+    ],
+    "notes": "R-162: Leyton Orient won the 1955-56 Third Division South: 29-8-9, 106-49, 66 points. Leyton Orient won the section and were promoted. Swindon Town were re-elected. Top scorer: Sammy Collins (Torquay United), 40. Level on points, ordered by goal average: Torquay United 1.365 over Brentford 1.045; Bournemouth & Boscombe Athletic 1.235 over Gillingham 0.972; Northampton Town 0.944 over Colchester United 0.938; Aldershot 0.778 over Exeter City 0.753; Reading 0.886 over Queens Park Rangers 0.744; Queens Park Rangers 0.744 over Newport County 0.734. The day of the last match is not on the page read; staged as season, 1956-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Leyton Orient 29-8-9 106-49 66; 2 Brighton & Hove Albion 29-7-10 112-50 65; 3 Ipswich Town 25-14-7 106-60 64; 4 Southend United 21-11-14 88-80 53; 5 Torquay United 20-12-14 86-63 52; 6 Brentford 19-14-13 69-66 52; 7 Norwich City 19-13-14 86-82 51; 8 Coventry City 20-9-17 73-60 49; 9 Bournemouth & Boscombe Athletic 19-10-17 63-51 48; 10 Gillingham 19-10-17 69-71 48; 11 Northampton Town 20-7-19 67-71 47; 12 Colchester United 18-11-17 76-81 47; 13 Shrewsbury Town 17-12-17 69-66 46; 14 Southampton 18-8-20 91-81 44; 15 Aldershot 12-16-18 70-90 40; 16 Exeter City 15-10-21 58-77 40; 17 Reading 15-9-22 70-79 39; 18 Queens Park Rangers 14-11-21 64-86 39; 19 Newport County 15-9-22 58-79 39; 20 Walsall 15-8-23 68-84 38; 21 Watford 13-11-22 52-85 37; 22 Millwall 15-6-25 83-100 36; 23 Crystal Palace 12-10-24 54-83 34; 24 Swindon Town 8-14-24 34-78 30. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1957-manchester-united-first-champions-1956-57",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1957-04-30",
+    "effective": "1957-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-manchester-united-first-champions-1956-57",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_Football_League"
+    ],
+    "notes": "R-162: Manchester United won the 1956-57 First Division: 28-8-6, 103-54, 64 points. Manchester United won the title (fifth English title on the page) and entered the next European Cup. Relegated: Cardiff City and Charlton Athletic. Top scorer: John Charles, 38. Level on points, ordered by goal average: Tottenham Hotspur 1.857 over Preston North End 1.500; Leeds United 1.143 over Bolton Wanderers 1.000; Birmingham City 1.000 over Chelsea 1.000; Sheffield Wednesday 0.932 over Everton 0.772. The day of the last match is not on the page read; staged as season, 1957-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Manchester United 28-8-6 103-54 64; 2 Tottenham Hotspur 22-12-8 104-56 56; 3 Preston North End 23-10-9 84-56 56; 4 Blackpool 22-9-11 93-65 53; 5 Arsenal 21-8-13 85-69 50; 6 Wolverhampton Wanderers 20-8-14 94-70 48; 7 Burnley 18-10-14 56-50 46; 8 Leeds United 15-14-13 72-63 44; 9 Bolton Wanderers 16-12-14 65-65 44; 10 Aston Villa 14-15-13 65-55 43; 11 West Bromwich Albion 14-14-14 59-61 42; 12 Birmingham City 15-9-18 69-69 39; 13 Chelsea 13-13-16 73-73 39; 14 Sheffield Wednesday 16-6-20 82-88 38; 15 Everton 14-10-18 61-79 38; 16 Luton Town 14-9-19 58-76 37; 17 Newcastle United 14-8-20 67-87 36; 18 Manchester City 13-9-20 78-88 35; 19 Portsmouth 10-13-19 62-92 33; 20 Sunderland 12-8-22 67-88 32; 21 Cardiff City 10-9-23 53-88 29; 22 Charlton Athletic 9-4-29 62-120 22. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1957-leicester-city-second-champions-1956-57",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1957-04-30",
+    "effective": "1957-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-leicester-city-second-champions-1956-57",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_Football_League"
+    ],
+    "notes": "R-162: Leicester City won the 1956-57 Second Division: 25-11-6, 109-67, 61 points. Leicester City won the title; they and Nottingham Forest were promoted. Relegated: Bury and Port Vale. Top scorer: Arthur Rowley, 44. Level on points, ordered by goal average: Stoke City 1.431 over Middlesbrough 1.400; Sheffield United 1.145 over West Ham United 0.937; Bristol Rovers 1.209 over Swansea Town 1.000; Fulham 1.105 over Huddersfield Town 0.919; Doncaster Rovers 1.000 over Leyton Orient 0.786; Lincoln City 0.675 over Barnsley 0.663. The day of the last match is not on the page read; staged as season, 1957-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Leicester City 25-11-6 109-67 61; 2 Nottingham Forest 22-10-10 94-55 54; 3 Liverpool 21-11-10 82-54 53; 4 Blackburn Rovers 21-10-11 83-75 52; 5 Stoke City 20-8-14 83-58 48; 6 Middlesbrough 19-10-13 84-60 48; 7 Sheffield United 19-8-15 87-76 46; 8 West Ham United 19-8-15 59-63 46; 9 Bristol Rovers 18-9-15 81-67 45; 10 Swansea Town 19-7-16 90-90 45; 11 Fulham 19-4-19 84-76 42; 12 Huddersfield Town 18-6-18 68-74 42; 13 Bristol City 16-9-17 74-79 41; 14 Doncaster Rovers 15-10-17 77-77 40; 15 Leyton Orient 15-10-17 66-84 40; 16 Grimsby Town 17-5-20 61-62 39; 17 Rotherham United 13-11-18 74-75 37; 18 Lincoln City 14-6-22 54-80 34; 19 Barnsley 12-10-20 59-89 34; 20 Notts County 9-12-21 58-86 30; 21 Bury 8-9-25 60-96 25; 22 Port Vale 8-6-28 57-101 22. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1957-derby-county-third-north-champions-1956-57",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1957-04-30",
+    "effective": "1957-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-derby-county-third-north-champions-1956-57",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_Football_League"
+    ],
+    "notes": "R-162: Derby County won the 1956-57 Third Division North: 26-11-9, 111-53, 63 points. Derby County won the section (first title) and were promoted. Crewe Alexandra were re-elected; no club failed re-election. Top scorer: Ray Straw, 37. Level on points, ordered by goal average: Accrington Stanley 1.484 over Workington 1.476; York City 1.230 over Hull City 1.217; Hull City 1.217 over Bradford City 1.147; Wrexham 1.311 over Rochdale 1.000; Scunthorpe & Lindsey United 1.029 over Carlisle United 0.894; Mansfield Town 1.011 over Gateshead 0.800. The day of the last match is not on the page read; staged as season, 1957-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Derby County 26-11-9 111-53 63; 2 Hartlepools United 25-9-12 90-63 59; 3 Accrington Stanley 25-8-13 95-64 58; 4 Workington 24-10-12 93-63 58; 5 Stockport County 23-8-15 91-75 54; 6 Chesterfield 22-9-15 96-79 53; 7 York City 21-10-15 75-61 52; 8 Hull City 21-10-15 84-69 52; 9 Bradford City 22-8-16 78-68 52; 10 Barrow 21-9-16 76-62 51; 11 Halifax Town 21-7-18 65-70 49; 12 Wrexham 19-10-17 97-74 48; 13 Rochdale 18-12-16 65-65 48; 14 Scunthorpe & Lindsey United 15-15-16 71-69 45; 15 Carlisle United 16-13-17 76-85 45; 16 Mansfield Town 17-10-19 91-90 44; 17 Gateshead 17-10-19 72-90 44; 18 Darlington 17-8-21 82-95 42; 19 Oldham Athletic 12-15-19 66-74 39; 20 Bradford (Park Avenue) 16-3-27 66-93 35; 21 Chester 10-13-23 55-84 33; 22 Southport 10-12-24 52-94 32; 23 Tranmere Rovers 7-13-26 51-91 27; 24 Crewe Alexandra 6-9-31 43-110 21. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1957-ipswich-town-third-south-champions-1956-57",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1957-04-30",
+    "effective": "1957-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-ipswich-town-third-south-champions-1956-57",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_Football_League"
+    ],
+    "notes": "R-162: Ipswich Town won the 1956-57 Third Division South: 25-9-12, 101-54, 59 points. Ipswich Town won the section (second title) and were promoted. Norwich City were re-elected; no club failed re-election. Top scorer: Ted Phillips, 42. Level on points, ordered by goal average: Ipswich Town 1.870 over Torquay United 1.391; Bournemouth & Boscombe Athletic 1.419 over Brighton & Hove Albion 1.323; Southend United 1.123 over Brentford 1.026; Brentford 1.026 over Shrewsbury Town 0.911; Newport County 1.048 over Reading 0.988; Reading 0.988 over Northampton Town 0.904. The day of the last match is not on the page read; staged as season, 1957-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Ipswich Town 25-9-12 101-54 59; 2 Torquay United 24-11-11 89-64 59; 3 Colchester United 22-14-10 84-56 58; 4 Southampton 22-10-14 76-52 54; 5 Bournemouth & Boscombe Athletic 19-14-13 88-62 52; 6 Brighton & Hove Albion 19-14-13 86-65 52; 7 Southend United 18-12-16 73-65 48; 8 Brentford 16-16-14 78-76 48; 9 Shrewsbury Town 15-18-13 72-79 48; 10 Queens Park Rangers 18-11-17 61-60 47; 11 Watford 18-10-18 72-75 46; 12 Newport County 16-13-17 65-62 45; 13 Reading 18-9-19 80-81 45; 14 Northampton Town 18-9-19 66-73 45; 15 Walsall 16-12-18 80-74 44; 16 Coventry City 16-12-18 74-84 44; 17 Millwall 16-12-18 64-84 44; 18 Plymouth Argyle 16-11-19 68-73 43; 19 Aldershot 15-12-19 79-92 42; 20 Crystal Palace 11-18-17 62-75 40; 21 Exeter City 12-13-21 61-79 37; 22 Gillingham 12-13-21 54-85 37; 23 Swindon Town 15-6-25 66-96 36; 24 Norwich City 8-15-23 61-94 31. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1958-wolverhampton-wanderers-first-champions-1957-58",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1958-04-30",
+    "effective": "1958-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-wolverhampton-wanderers-first-champions-1957-58",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Football_League"
+    ],
+    "notes": "R-162: Wolverhampton Wanderers won the 1957-58 First Division: 28-8-6, 103-47, 64 points. Wolverhampton Wanderers won their second English title. Relegated: Sunderland (their first relegation, after 57 consecutive top-flight seasons) and Sheffield Wednesday. Top scorer: Bobby Smith, 36. Level on points, ordered by goal average: Blackpool 1.194 over Luton Town 1.095; Nottingham Forest 1.095 over Chelsea 1.051; Arsenal 0.859 over Birmingham City 0.854; Birmingham City 0.854 over Aston Villa 0.849; Everton 0.867 over Leeds United 0.810; Newcastle United 0.901 over Portsmouth 0.830. The day of the last match is not on the page read; staged as season, 1958-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Wolverhampton Wanderers 28-8-6 103-47 64; 2 Preston North End 26-7-9 100-51 59; 3 Tottenham Hotspur 21-9-12 93-77 51; 4 West Bromwich Albion 18-14-10 92-70 50; 5 Manchester City 22-5-15 104-100 49; 6 Burnley 21-5-16 80-74 47; 7 Blackpool 19-6-17 80-67 44; 8 Luton Town 19-6-17 69-63 44; 9 Manchester United 16-11-15 85-75 43; 10 Nottingham Forest 16-10-16 69-63 42; 11 Chelsea 15-12-15 83-79 42; 12 Arsenal 16-7-19 73-85 39; 13 Birmingham City 14-11-17 76-89 39; 14 Aston Villa 16-7-19 73-86 39; 15 Bolton Wanderers 14-10-18 65-87 38; 16 Everton 13-11-18 65-75 37; 17 Leeds United 14-9-19 51-63 37; 18 Leicester City 14-5-23 91-112 33; 19 Newcastle United 12-8-22 73-81 32; 20 Portsmouth 12-8-22 73-88 32; 21 Sunderland 10-12-20 54-97 32; 22 Sheffield Wednesday 12-7-23 69-92 31. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1958-west-ham-united-second-champions-1957-58",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1958-04-30",
+    "effective": "1958-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-west-ham-united-second-champions-1957-58",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Football_League"
+    ],
+    "notes": "R-162: West Ham United won the 1957-58 Second Division: 23-11-8, 101-54, 57 points. West Ham United won the title; they and Blackburn Rovers were promoted. Relegated: Notts County and Doncaster Rovers. Top scorer: Tommy Johnston, 43. Level on points, ordered by goal average: Fulham 1.644 over Sheffield United 1.500; Ipswich Town 0.986 over Huddersfield Town 0.955; Bristol Rovers 1.062 over Stoke City 1.027; Grimsby Town 1.036 over Barnsley 0.946; Swansea Town 0.727 over Lincoln City 0.671. The day of the last match is not on the page read; staged as season, 1958-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 22 rows, W+D+L = 42 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 West Ham United 23-11-8 101-54 57; 2 Blackburn Rovers 22-12-8 93-57 56; 3 Charlton Athletic 24-7-11 107-69 55; 4 Liverpool 22-10-10 79-54 54; 5 Fulham 20-12-10 97-59 52; 6 Sheffield United 21-10-11 75-50 52; 7 Middlesbrough 19-7-16 83-74 45; 8 Ipswich Town 16-12-14 68-69 44; 9 Huddersfield Town 14-16-12 63-66 44; 10 Bristol Rovers 17-8-17 85-80 42; 11 Stoke City 18-6-18 75-73 42; 12 Leyton Orient 18-5-19 77-79 41; 13 Grimsby Town 17-6-19 86-83 40; 14 Barnsley 14-12-16 70-74 40; 15 Cardiff City 14-9-19 63-77 37; 16 Derby County 14-8-20 60-81 36; 17 Bristol City 13-9-20 63-88 35; 18 Rotherham United 14-5-23 65-101 33; 19 Swansea Town 11-9-22 72-99 31; 20 Lincoln City 11-9-22 55-82 31; 21 Notts County 12-6-24 44-80 30; 22 Doncaster Rovers 8-11-23 56-88 27. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1958-scunthorpe-lindsey-united-third-north-champions-1957-58",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1958-04-30",
+    "effective": "1958-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-scunthorpe-lindsey-united-third-north-champions-1957-58",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Football_League"
+    ],
+    "notes": "R-162: Scunthorpe & Lindsey United won the 1957-58 Third Division North: 29-8-9, 88-50, 66 points. Scunthorpe & Lindsey United won the section (first title) and were promoted. The last season of the Third Division North: the clubs from York City (13th) down (12 clubs) went into the new national Fourth Division, the 2nd to 12th went into the new national Third Division. Top scorer: Alf Ackerman (Carlisle United), 35. Level on points, ordered by goal average: Halifax Town 1.203 over Chesterfield 1.029; Rochdale 1.179 over Tranmere Rovers 1.079; Tranmere Rovers 1.079 over Wrexham 0.968; Wrexham 0.968 over York City 0.895; Gateshead 0.895 over Oldham Athletic 0.857; Carlisle United 1.026 over Hartlepools United 0.961. The day of the last match is not on the page read; staged as season, 1958-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Scunthorpe & Lindsey United 29-8-9 88-50 66; 2 Accrington Stanley 25-9-12 83-61 59; 3 Bradford City 21-15-10 73-49 57; 4 Bury 23-10-13 94-62 56; 5 Hull City 19-15-12 78-67 53; 6 Mansfield Town 22-8-16 100-92 52; 7 Halifax Town 20-11-15 83-69 51; 8 Chesterfield 18-15-13 71-69 51; 9 Stockport County 18-11-17 74-67 47; 10 Rochdale 19-8-19 79-67 46; 11 Tranmere Rovers 18-10-18 82-76 46; 12 Wrexham 17-12-17 61-63 46; 13 York City 17-12-17 68-76 46; 14 Gateshead 15-15-16 68-76 45; 15 Oldham Athletic 14-17-15 72-84 45; 16 Carlisle United 19-6-21 80-78 44; 17 Hartlepools United 16-12-18 73-76 44; 18 Barrow 13-15-18 66-74 41; 19 Workington 14-13-19 72-81 41; 20 Darlington 17-7-22 78-89 41; 21 Chester 13-13-20 73-81 39; 22 Bradford (Park Avenue) 13-11-22 68-95 37; 23 Southport 11-6-29 52-88 28; 24 Crewe Alexandra 8-7-31 47-93 23. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "press-1958-brighton-hove-albion-third-south-champions-1957-58",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1958-04-30",
+    "effective": "1958-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-brighton-hove-albion-third-south-champions-1957-58",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Football_League"
+    ],
+    "notes": "R-162: Brighton & Hove Albion won the 1957-58 Third Division South: 24-12-10, 88-64, 60 points. Brighton & Hove Albion won the section (first title) and were promoted. The last season of the Third Division South: the bottom twelve (Northampton Town to Exeter City) went into the new national Fourth Division, the 2nd to 12th into the new national Third Division. Top scorers (31 each): Derek Reeves (Southampton), Sammy McCrory (Southend United). Level on points, ordered by goal average: Brentford 1.464 over Plymouth Argyle 1.396; Southampton 1.556 over Southend United 1.552; Port Vale 1.155 over Watford 0.766; Shrewsbury Town 0.690 over Aldershot 0.663; Torquay United 0.662 over Gillingham 0.642; Millwall 0.692 over Exeter City 0.576. The day of the last match is not on the page read; staged as season, 1958-04-30. Full table (W-D-L GF-GA Pts; checked in code before writing: 24 rows, W+D+L = 46 for every club, 2W+D = points, goals for = goals against over the division, wins = losses, points descending, level clubs in goal-average order): 1 Brighton & Hove Albion 24-12-10 88-64 60; 2 Brentford 24-10-12 82-56 58; 3 Plymouth Argyle 25-8-13 67-48 58; 4 Swindon Town 21-15-10 79-50 57; 5 Reading 21-13-12 79-51 55; 6 Southampton 22-10-14 112-72 54; 7 Southend United 21-12-13 90-58 54; 8 Norwich City 19-15-12 75-70 53; 9 Bournemouth & Boscombe Athletic 21-9-16 81-74 51; 10 Queens Park Rangers 18-14-14 64-65 50; 11 Newport County 17-14-15 73-67 48; 12 Colchester United 17-13-16 77-79 47; 13 Northampton Town 19-6-21 87-79 44; 14 Crystal Palace 15-13-18 70-72 43; 15 Port Vale 16-10-20 67-58 42; 16 Watford 13-16-17 59-77 42; 17 Shrewsbury Town 15-10-21 49-71 40; 18 Aldershot 12-16-18 59-89 40; 19 Coventry City 13-13-20 61-81 39; 20 Walsall 14-9-23 61-75 37; 21 Torquay United 11-13-22 49-74 35; 22 Gillingham 13-9-24 52-81 35; 23 Millwall 11-9-26 63-91 31; 24 Exeter City 11-9-26 57-99 31. Sources: Wikipedia season page; the table as printed on the page (a small model's read of it, checked in code)."
+  },
+  {
+    "id": "fa-1955-cup-final-newcastle-united-manchester-city",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1955-05-07",
+    "effective": "1955-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1955-cup-final-newcastle-united-manchester-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_FA_Cup_final"
+    ],
+    "notes": "R-162: Newcastle United 3-1 Manchester City in the 1955 FA Cup final. Wembley Stadium, London, 1955-05-07, attendance 100,000, referee Reg Leafe (Mapperley). Scorers: Newcastle United: Jackie Milburn 1', Bobby Mitchell 52', George Hannah 59'. Manchester City: Bobby Johnstone 45'. Newcastle United (manager Doug Livingstone, captain Jimmy Scoular; shirts 1-11, the page labels no positions): Ronnie Simpson; Bobby Cowell; Ron Batty; Jimmy Scoular (c); Bob Stokoe; Tommy Casey; Len White; Jackie Milburn; Vic Keeble; George Hannah; Bobby Mitchell. Manchester City (manager Les McDowall, captain Roy Paul, same order): Bert Trautmann; Jimmy Meadows; Roy Little; Ken Barnes; Dave Ewing; Roy Paul (c); Billy Spurdle; Joe Hayes; Don Revie; Bobby Johnstone; Paddy Fagan. Headings: the page prints Newcastle's XI under the heading \"Manchester City\" and no heading above City's XI; assigned by the scorers and the managers (Milburn, Mitchell and Hannah scored for Newcastle; Johnstone for City). The page text describes City's full-back Jimmy Meadows as injured in the match (as read)."
+  },
+  {
+    "id": "fa-1956-cup-final-manchester-city-birmingham-city",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1956-05-05",
+    "effective": "1956-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1956-cup-final-manchester-city-birmingham-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956_FA_Cup_final"
+    ],
+    "notes": "R-162: Manchester City 3-1 Birmingham City in the 1956 FA Cup final. Wembley Stadium, London, 1956-05-05, attendance 100,000, referee Alf Bond (Fulham). Scorers: Manchester City: Joe Hayes 3', Jack Dyson 62', Bobby Johnstone 64'. Birmingham City: Noel Kinsey 15'. Manchester City (manager Les McDowall, captain Roy Paul; GK, backs, half-backs, forwards as the page lists them): Bert Trautmann; Bill Leivers; Roy Little; Ken Barnes; Dave Ewing; Roy Paul (c); Bobby Johnstone; Joe Hayes; Don Revie; Jack Dyson; Roy Clarke. Birmingham City (manager Arthur Turner, captain Len Boyd): Gil Merrick; Jeff Hall; Ken Green; Johnny Newman; Trevor Smith; Len Boyd (c); Gordon Astall; Noel Kinsey; Eddy Brown; Peter Murphy; Alex Govan. The page prints both XIs under one shared block with the two club headings together; assigned by the scorers and the narrative (Trautmann, Revie for City; Merrick, Brown for Birmingham); no swap found. Bert Trautmann's broken neck: with about 17 minutes left Trautmann dived at Peter Murphy's feet and Murphy's right knee struck his neck, knocking him unconscious; the trainer (Laurie Barnett) treated him on the pitch, no substitutes were allowed, and Trautmann insisted on staying in goal (captain Roy Paul had wanted Roy Little to go in goal) and made two more saves. The hospital first diagnosed a crick in the neck; a second opinion three days later found dislocated vertebrae (the second vertebra cracked, the third wedged against it). He missed much of 1956-57."
+  },
+  {
+    "id": "fa-1957-cup-final-aston-villa-manchester-united",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1957-05-04",
+    "effective": "1957-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1957-cup-final-aston-villa-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957_FA_Cup_final"
+    ],
+    "notes": "R-162: Aston Villa 2-1 Manchester United in the 1957 FA Cup final. Wembley Stadium, London, 1957-05-04, attendance 99,225, referee F. Coultas (Hull). Scorers: Aston Villa: Peter McParland 68', 73'. Manchester United: Tommy Taylor 83'. Aston Villa (manager Eric Houghton, captain Johnny Dixon; GK, RB, LB, RH, CH, LH, OR, IR, CF, IL, OL): Nigel Sims; Stan Lynn; Peter Aldis; Stan Crowther; Jimmy Dugdale; Pat Saward; Les Smith; Jackie Sewell; Bill Myerscough; Johnny Dixon (c); Peter McParland. Manchester United (manager Matt Busby, captain Roger Byrne, same order): Ray Wood; Bill Foulkes; Roger Byrne (c); Eddie Colman; Jackie Blanchflower; Duncan Edwards; Johnny Berry; Billy Whelan; Tommy Taylor; Bobby Charlton; David Pegg. Headings: the page prints the two XIs under swapped headings (Villa's under \"Manchester United\", United's under \"Aston Villa\"); assigned by the scorers and the managers. Ray Wood's injury: six minutes in Wood collided with Peter McParland and was knocked unconscious with a broken cheekbone; Jackie Blanchflower went in goal, Wood returned as an outfield player who took no active part and went back in goal for the last seven minutes (as the page reads)."
+  },
+  {
+    "id": "fa-1958-cup-final-bolton-wanderers-manchester-united",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1958-05-03",
+    "effective": "1958-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1958-cup-final-bolton-wanderers-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958_FA_Cup_final"
+    ],
+    "notes": "R-162: Bolton Wanderers 2-0 Manchester United in the 1958 FA Cup final. Wembley Stadium, London, 1958-05-03, attendance 99,756, referee Jack Sherlock (the page body text gives J. Sherlock). Scorers: Bolton Wanderers: Nat Lofthouse 3' and 50' in the match table (the article text says 3rd and 55th minutes; the page disagrees with itself on the second goal). Bolton Wanderers (manager Bill Ridding, captain Nat Lofthouse; GK, RB, LB, RH, CH, LH, OR, IR, CF, IL, OL): Eddie Hopkinson; Roy Hartle; Tommy Banks; Derek Hennin; John Higgins; Bryan Edwards; Brian Birch; Dennis Stevens; Nat Lofthouse (c); Ray Parry; Doug Holden. Manchester United (manager Jimmy Murphy, captain Bill Foulkes, same order; the first final after the Munich air disaster): Harry Gregg; Bill Foulkes (c); Ian Greaves; Freddie Goodwin; Ronnie Cope; Stan Crowther; Alex Dawson; Ernie Taylor; Bobby Charlton; Dennis Viollet; Colin Webster. Headings: Bolton's XI is printed under the heading \"Manchester United\" and United's XI has no heading of its own; assigned by the scorer and the managers."
+  },
+  {
+    "id": "press-1954-1213-wolves-v-budapest-honved-floodlit-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-12-13",
+    "effective": "1954-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-1213-wolves-v-budapest-honved-floodlit-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C._v_Budapest_Honv%C3%A9d_FC",
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    ],
+    "notes": "R-162: floodlit friendly, Wolverhampton Wanderers 3-2 Budapest Honvéd at Molineux, 1954-12-13, attendance 55,000, referee Reg Leafe (Nottinghamshire). Honvéd led 2-0 after 14 minutes. Scorers: Wolves: Johnny Hancocks 49' (penalty), Roy Swinbourne 76', 78'. Honvéd: Sándor Kocsis 10', Ferenc Machos 14' (the article summary says Honvéd led 2-0 \"after 14 minutes\"; its table gives Kocsis at 10'). Wolverhampton Wanderers (manager Stan Cullis, captain Billy Wright; GK, RB, LB, RH, CH, LH, OR, IR, CF, IL, OL): Bert Williams; Eddie Stuart; Bill Shorthouse; Bill Slater; Billy Wright (c); Ron Flowers; Johnny Hancocks; Peter Broadbent; Roy Swinbourne; Dennis Wilshaw; Les Smith. Budapest Honvéd (manager Jenő Kalmár, no captain named on the page, same order): Lajos Faragó; Tibor Palicskó; János Kovács; József Bozsik; Gyula Lóránt; Nándor Bányai; László Budai; Sándor Kocsis; Ferenc Machos; Ferenc Puskás; Zoltán Czibor. Honvéd substitute: Lajos Tichy (No. 12) replaced Ferenc Machos. The Wolverhampton Wanderers page says the Wolves win over a Honvéd side of many Hungarian internationals led the national media to proclaim Wolves \"Champions of the World\" and helped prompt the European Cup."
+  },
+  {
+    "id": "press-1954-wolves-v-spartak-moscow-floodlit-friendly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-12-01",
+    "effective": "1954-12-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-wolves-v-spartak-moscow-floodlit-friendly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C._v_Budapest_Honv%C3%A9d_FC"
+    ],
+    "notes": "R-162: floodlit friendly, Wolverhampton Wanderers 4-0 Spartak Moscow at Molineux under the new floodlights, all four goals in the last ten minutes. The only page read (the article on the Wolves-Honvéd match) gives no date, scorers, crowd or XIs; it places the match within the 14 months before the Honvéd match of 13 Dec 1954 (the month is not on the page; staged as season, 1954-12-01, the date is a placeholder before 13 Dec 1954). The Molineux Stadium page dates the first floodlit game 30 September 1953 (Wolves 3-1 South Africa)."
+  },
+  {
+    "id": "press-1956-0926-european-cup-preliminary-anderlecht-manchester-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-09-26",
+    "effective": "1956-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0926-european-cup-preliminary-anderlecht-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_European_Cup"
+    ],
+    "notes": "R-162: 1956-57 European Cup, preliminary round: Anderlecht 0-2 Manchester United (12 Sep 1956, Brussels, attendance 33,000; scorers as the page prints them: Viollet 25', Taylor 75') and Manchester United 10-0 Anderlecht (26 Sep 1956, Maine Road, attendance 43,635; Taylor 8', 20', 52'; Viollet 25', 38', 44', 65'; Whelan 61', 82'; Berry 77'); aggregate 12-0. Manchester United were the 1955-56 League champions; the page read does not itself say whether they were the first English club to enter (the batch brief says so). Flag: the page read gives Viollet at 25' in both legs; the first-leg minutes are unverified. The 10 goals tally with the scorers (3+4+2+1)."
+  },
+  {
+    "id": "press-1956-1121-european-cup-first-round-manchester-united-borussia-dortmund",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-11-21",
+    "effective": "1956-11-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-1121-european-cup-first-round-manchester-united-borussia-dortmund",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_European_Cup"
+    ],
+    "notes": "R-162: 1956-57 European Cup, first round: Manchester United 3-2 Borussia Dortmund (17 Oct 1956, Maine Road, attendance 75,568; Viollet 10', 25', Pegg 35'; Kapitulski 68', Preissler 75'; referee Leo Horn, Netherlands) and Borussia Dortmund 0-0 Manchester United (21 Nov 1956, Stadion Rote Erde, attendance 44,570; referee Johan Heinrich Martens, Netherlands); aggregate 3-2."
+  },
+  {
+    "id": "press-1957-0206-european-cup-quarter-final-athletic-bilbao-manchester-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-02-06",
+    "effective": "1957-02-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-0206-european-cup-quarter-final-athletic-bilbao-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_European_Cup"
+    ],
+    "notes": "R-162: 1956-57 European Cup, quarter-final: Athletic Bilbao 5-3 Manchester United (16 Jan 1957, San Mamés, attendance 36,737; Uribe 2', 28', Markaida 43', Merodio 73', Artetxe 78'; Taylor 48', Viollet 54', Whelan 85'; referee Albert Dusch, West Germany) and Manchester United 3-0 Athletic Bilbao (6 Feb 1957, Maine Road, attendance 70,000; Viollet 42', Taylor 70', Berry 85'; referee Albert Dusch); aggregate 6-5 to United."
+  },
+  {
+    "id": "press-1957-0425-european-cup-semi-final-real-madrid-manchester-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-04-25",
+    "effective": "1957-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-0425-european-cup-semi-final-real-madrid-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1956%E2%80%9357_European_Cup"
+    ],
+    "notes": "R-162: 1956-57 European Cup, semi-final: Real Madrid 3-1 Manchester United (11 Apr 1957, Santiago Bernabéu, attendance 120,000; Rial 61', Di Stéfano 73', Mateos 83'; Taylor 82'; referee Leo Horn) and Manchester United 2-2 Real Madrid (25 Apr 1957, Old Trafford, attendance 65,000; Taylor 52', Charlton 85'; Kopa 25', Rial 33'; referee Marcel Lequesne, France); aggregate 5-3 to Real Madrid, who won the final 2-0 against Fiorentina at the Bernabéu on 30 May 1957 (the Busby Babes' first European campaign ended in the semi-final)."
+  },
+  {
+    "id": "press-1957-1002-european-cup-preliminary-shamrock-rovers-manchester-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-10-02",
+    "effective": "1957-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-1002-european-cup-preliminary-shamrock-rovers-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_European_Cup"
+    ],
+    "notes": "R-162: 1957-58 European Cup, preliminary round: Shamrock Rovers 0-6 Manchester United (25 Sep 1957, Dalymount Park, Dublin; T. Taylor 36', 63', Whelan 51', 57', Berry 71', Pegg 72') and Manchester United 3-2 Shamrock Rovers (2 Oct 1957, Old Trafford; Viollet 5', 60', Pegg 20'; McCann 55', Hamilton 66'); aggregate 9-2."
+  },
+  {
+    "id": "press-1957-1204-european-cup-first-round-manchester-united-dukla-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-12-04",
+    "effective": "1957-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-1204-european-cup-first-round-manchester-united-dukla-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_European_Cup"
+    ],
+    "notes": "R-162: 1957-58 European Cup, first round: Manchester United 3-0 Dukla Prague (20 Nov 1957, Old Trafford, attendance 62,000; Webster 63', T. Taylor 65', Pegg 79') and Dukla Prague 1-0 Manchester United (4 Dec 1957, Strahov, Prague, attendance 30,000; Dvořák 17'); aggregate 3-1."
+  },
+  {
+    "id": "press-1958-0205-european-cup-quarter-final-manchester-united-red-star-belgrade",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-02-05",
+    "effective": "1958-02-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0205-european-cup-quarter-final-manchester-united-red-star-belgrade",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_European_Cup"
+    ],
+    "notes": "R-162: 1958 European Cup quarter-final: Manchester United 2-1 Red Star Belgrade (14 Jan 1958, Old Trafford, attendance 60,000; Charlton 65', Colman 81'; Tasić 35') and Red Star Belgrade 3-3 Manchester United (5 Feb 1958, Stadion JNA, attendance 52,000; Kostić 46', 58', Tasić 50'; Viollet 2', Charlton 30', 31'); aggregate 5-4 to United. United flew home from this tie; the Munich air disaster followed on 6 Feb 1958."
+  },
+  {
+    "id": "press-1958-0514-european-cup-semi-final-manchester-united-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-05-14",
+    "effective": "1958-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0514-european-cup-semi-final-manchester-united-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_European_Cup"
+    ],
+    "notes": "R-162: 1958 European Cup semi-final (the first after Munich, United led by Jimmy Murphy): Manchester United 2-1 Milan (8 May 1958, Old Trafford, attendance 44,882; Viollet 39', E. Taylor 80' (pen); Schiaffino 24') and Milan 4-0 Manchester United (14 May 1958, San Siro, attendance 60,000; Schiaffino 2', 76', Liedholm 51' (pen), Danova 67'); aggregate 5-2 to Milan, who were the beaten finalists (the page's introduction)."
+  },
+  {
+    "id": "press-1958-0206-munich-air-disaster",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-02-06",
+    "effective": "1958-02-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0206-munich-air-disaster",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Munich_air_disaster"
+    ],
+    "notes": "R-162: the Munich air disaster, 6 February 1958, Munich-Riem Airport, West Germany: British European Airways Flight 609, an Airspeed AS-57 Ambassador (G-ALZU), crashed on its third take-off attempt returning from Belgrade (the European Cup quarter-final second leg, 3-3 v Red Star, 5 Feb 1958). 44 people aboard (38 passengers, 6 crew); 23 died (20 at the scene, 3 later in hospital) and 21 survived. The eight Manchester United players who died, named: Geoff Bent, Roger Byrne, Eddie Colman, Duncan Edwards (survived the crash, died in hospital on 21 February 1958), Mark Jones, David Pegg, Tommy Taylor, Billy Whelan. Others who died (as the page names them): club secretary Walter Crickmer, trainer Tom Curry, chief coach Bert Whalley; journalists Frank Swift (News of the World; died on the way to hospital) and Donny Davies (as printed); co-pilot Kenneth Rayment (died 28 days later) and steward Tommy Cable. Survivors the page names: players Johnny Berry, Jackie Blanchflower, Bobby Charlton, Bill Foulkes, Harry Gregg, Kenny Morgans, Albert Scanlon, Dennis Viollet, Ray Wood; manager Matt Busby (seriously injured, in hospital over two months); pilot James Thain; journalist Frank Taylor. Berry and Blanchflower never played again; Gregg kicked open a hole in the cabin and helped others out. Flag: the page text is inconsistent (it lists Edwards among the dead and Rayment among those who survived the crash; it does not name all 21 survivors)."
+  },
+  {
+    "id": "press-1958-fourth-division-formed-football-league-restructuring",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1958-04-30",
+    "effective": "1958-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-fourth-division-formed-football-league-restructuring",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Football_League"
+    ],
+    "notes": "R-162: the 1957-58 season was the last with the Third Division split into North and South sections. The bottom twelve clubs of each section went into the new national Fourth Division; the clubs placed second to twelfth of each section, plus the two clubs relegated from the Second Division (Notts County and Doncaster Rovers), formed the reorganised national Third Division from 1958-59 (page text). Twelve North clubs (York City down to Crewe Alexandra) and twelve South clubs (Northampton Town down to Exeter City) are marked relegated in the tables. The date of the League's decision is not on the page read; staged as season, 1958-04-30."
+  },
+  {
+    "id": "press-1955-0402-england-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-04-02",
+    "effective": "1955-04-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-0402-england-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html",
+      "https://en.wikipedia.org/wiki/1954%E2%80%9355_in_English_football"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 7-2 Scotland, 1955-04-02, Wembley Stadium, London, attendance 96,847 (half-time 4-1). 1954-55 British Home Championship. Scorers: England: Dennis Wilshaw 1', 70', 73', 84'; Nat Lofthouse 7', 36'; Don Revie 24'. Scotland: Reilly 15', Docherty 85'. Referee: Griffiths (Wales). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Bert Williams (Wolverhampton Wanderers); Jimmy Meadows (Manchester City); Roger Byrne (Manchester United); Ken Armstrong (Chelsea); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Stanley Matthews (Blackpool); Don Revie (Manchester City); Nat Lofthouse (Bolton Wanderers); Dennis Wilshaw (Wolverhampton Wanderers); Frank Blunstone (Chelsea). Date: the RSSSF page as read printed 04/04/1955; the Wikipedia page '1954-55 in English football' gives 2 April 1955 (and the usual date of England 7-2 Scotland): staged 2 April, flag."
+  },
+  {
+    "id": "press-1955-0515-france-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-05-15",
+    "effective": "1955-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-0515-france-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): France 1-0 England, 1955-05-15, Colombes, France, attendance 54,696 (half-time 1-0). Friendly. Scorers: France: Kopa 37' (pen). Referee: Schmetzer (West Germany). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Bert Williams (Wolverhampton Wanderers); Peter Sillett (Chelsea); Roger Byrne (Manchester United); Ron Flowers (Wolverhampton Wanderers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Stanley Matthews (Blackpool); Don Revie (Manchester City); Nat Lofthouse (Bolton Wanderers); Dennis Wilshaw (Wolverhampton Wanderers); Frank Blunstone (Chelsea)."
+  },
+  {
+    "id": "press-1955-0518-spain-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-05-18",
+    "effective": "1955-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-0518-spain-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Spain 1-1 England, 1955-05-18, Madrid, attendance 125,000 (half-time 0-1). Friendly. Scorers: England: Roy Bentley 38'. Spain: Rial 65'. Referee: not listed in the read. England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Bert Williams (Wolverhampton Wanderers); Peter Sillett (Chelsea); Roger Byrne (Manchester United); Jimmy Dickinson (Portsmouth); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Stanley Matthews (Blackpool); Albert Quixall (Sheffield Wednesday); Nat Lofthouse (Bolton Wanderers); Dennis Wilshaw (Wolverhampton Wanderers); Roy Bentley (Chelsea)."
+  },
+  {
+    "id": "press-1955-0522-portugal-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-05-22",
+    "effective": "1955-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-0522-portugal-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Portugal 3-1 England, 1955-05-22, Oporto, attendance 52,000 (half-time 1-1). Friendly. Scorers: England: Roy Bentley 19'. Portugal: Aguas 24', 83'; Matateu 79'. Referee: Bernardi (Italy). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Bert Williams (Wolverhampton Wanderers); Peter Sillett (Chelsea); Roger Byrne (Manchester United); Jimmy Dickinson (Portsmouth); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Stanley Matthews (Blackpool); Nat Lofthouse (Bolton Wanderers); Dennis Wilshaw (Wolverhampton Wanderers); Roy Bentley (Chelsea); Frank Blunstone (Chelsea)."
+  },
+  {
+    "id": "press-1955-1002-denmark-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-10-02",
+    "effective": "1955-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-1002-denmark-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Denmark 1-5 England, 1955-10-02, Copenhagen, attendance 53,000 (half-time 0-3). Friendly. Scorers: England: Don Revie 26' (pen), 53'; Nat Lofthouse 31' (pen), 41'; Geoff Bradford 80'. Denmark: Lundberg 62'. Referee: Bernardi (Italy). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ronald Baynham (Luton Town); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Bill McGarry (Huddersfield Town); Billy Wright (Wolverhampton Wanderers) (c); Jimmy Dickinson (Portsmouth); Jackie Milburn (Newcastle United); Don Revie (Manchester City); Nat Lofthouse (Bolton Wanderers); Geoffrey Bradford (Bristol Rovers); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1955-1022-wales-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-10-22",
+    "effective": "1955-10-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-1022-wales-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Wales 2-1 England, 1955-10-22, Cardiff, attendance 60,000 (half-time 2-0). 1955-56 British Home Championship. Scorers: Wales: Tapscott 41', Jones 43'. England: Charles 51' (an own goal). Referee: Mitchell (Northern Ireland). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Bert Williams (Wolverhampton Wanderers); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Billy Wright (Wolverhampton Wanderers) (c); Bill McGarry (Huddersfield Town); Jimmy Dickinson (Portsmouth); Stanley Matthews (Blackpool); Don Revie (Manchester City); Nat Lofthouse (Bolton Wanderers); Dennis Wilshaw (Wolverhampton Wanderers); Tom Finney (Preston North End). England's only goal is an own goal by Charles (as read), the Wales scorers being Tapscott and Jones."
+  },
+  {
+    "id": "press-1955-1101-england-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-11-01",
+    "effective": "1955-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-1101-england-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 3-0 Northern Ireland, 1955-11-01, Wembley Stadium, London, attendance 60,000 (half-time 0-0). 1955-56 British Home Championship. Scorers: England: Dennis Wilshaw 50', 52'; Tom Finney 88'. Referee: Griffiths (Wales). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ronald Baynham (Luton Town); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Billy Wright (Wolverhampton Wanderers) (c); Ronnie Clayton (Blackburn Rovers); Jimmy Dickinson (Portsmouth); Johnny Haynes (Fulham); Bedford Jezzard (Fulham); Bill Perry (Blackpool); Dennis Wilshaw (Wolverhampton Wanderers); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1955-1130-england-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1955-11-30",
+    "effective": "1955-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1955-1130-england-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 4-1 Spain, 1955-11-30, Wembley Stadium, London, attendance 95,500 (half-time 2-0). Friendly. Scorers: England: John Atyeo 12'; Bill Perry 13', 60'; Tom Finney 59'. Spain: Arieta 80'. Referee: Guigue (France). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ronald Baynham (Luton Town); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Billy Wright (Wolverhampton Wanderers) (c); Ronnie Clayton (Blackburn Rovers); Jimmy Dickinson (Portsmouth); John Atyeo (Bristol City); Nat Lofthouse (Bolton Wanderers); Johnny Haynes (Fulham); Bill Perry (Blackpool); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1956-0414-scotland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-04-14",
+    "effective": "1956-04-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0414-scotland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Scotland 1-1 England, 1956-04-14, Hampden Park, Glasgow, attendance 132,817 (half-time 0-0). 1955-56 British Home Championship. Scorers: Scotland: Leggat 60'. England: Johnny Haynes 89'. Referee: Callaghan (Wales). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Reg Matthews (Coventry City); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Jimmy Dickinson (Portsmouth); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Tommy Taylor (Manchester United); Johnny Haynes (Fulham); Nat Lofthouse (Bolton Wanderers); Bill Perry (Blackpool); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1956-0509-england-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-05-09",
+    "effective": "1956-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0509-england-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 4-2 Brazil, 1956-05-09, Wembley Stadium, London, attendance 97,000 (half-time 2-0). Friendly. Scorers: England: Tommy Taylor 3', 65'; Colin Grainger 5', 83'. Brazil: Paulinho 53', Didi 55'. Referee: Guigue (France). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Reg Matthews (Coventry City); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); John Atyeo (Bristol City); Johnny Haynes (Fulham); Stanley Matthews (Blackpool); Tommy Taylor (Manchester United); Colin Grainger (Sheffield United)."
+  },
+  {
+    "id": "press-1956-0516-sweden-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-05-16",
+    "effective": "1956-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0516-sweden-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Sweden 0-0 England, 1956-05-16, Stockholm, attendance 35,000 (half-time 0-0). Friendly. Scorers: no goals. Referee: Horn (Netherlands). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Reg Matthews (Coventry City); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); John Atyeo (Bristol City); Johnny Haynes (Fulham); Tommy Taylor (Manchester United); Johnny Berry (Manchester United); Colin Grainger (Sheffield United)."
+  },
+  {
+    "id": "press-1956-0520-finland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-05-20",
+    "effective": "1956-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0520-finland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Finland 1-5 England, 1956-05-20, Helsinki, attendance 20,177 (half-time 0-3). Friendly. Scorers: Finland: Forsgren. England: Dennis Wilshaw 20'; Johnny Haynes 22'; Gordon Astall 29'; Nat Lofthouse 63', 82'. Referee: Jorgensen (Denmark). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ray Wood (Manchester United); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Gordon Astall (Birmingham City); Johnny Haynes (Fulham); Tommy Taylor (Manchester United); Nat Lofthouse (Bolton Wanderers); Dennis Wilshaw (Wolverhampton Wanderers); Colin Grainger (Sheffield United). Nat Lofthouse is printed as a substitute from the 44th minute (marked >44' in the printed list, printed after Tommy Taylor, so the list has 12 names; who he replaced is not marked in the read)."
+  },
+  {
+    "id": "press-1956-0526-west-germany-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-05-26",
+    "effective": "1956-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-0526-west-germany-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): West Germany 1-3 England, 1956-05-26, West Berlin, attendance 95,000 (half-time 0-1). Friendly. Scorers: West Germany: Walter 86'. England: Duncan Edwards 25'; Colin Grainger 63'; Johnny Haynes 69'. Referee: Zsolt (Hungary). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Reg Matthews (Coventry City); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Gordon Astall (Birmingham City); Johnny Haynes (Fulham); Tommy Taylor (Manchester United); Dennis Wilshaw (Wolverhampton Wanderers); Colin Grainger (Sheffield United)."
+  },
+  {
+    "id": "press-1956-1006-northern-ireland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-10-06",
+    "effective": "1956-10-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-1006-northern-ireland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Northern Ireland 1-1 England, 1956-10-06, Belfast, attendance 58,420 (half-time 1-1). 1956-57 British Home Championship. Scorers: Northern Ireland: McIlroy 10'. England: Stanley Matthews 2'. Referee: Phillips (Scotland). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Reg Matthews (Coventry City); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Billy Wright (Wolverhampton Wanderers) (c); Ronnie Clayton (Blackburn Rovers); Duncan Edwards (Manchester United); Stanley Matthews (Blackpool); Don Revie (Manchester City); Tommy Taylor (Manchester United); Dennis Wilshaw (Wolverhampton Wanderers); Colin Grainger (Sheffield United)."
+  },
+  {
+    "id": "press-1956-1114-england-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-11-14",
+    "effective": "1956-11-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-1114-england-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 3-1 Wales, 1956-11-14, Wembley Stadium, London, attendance 93,796 (half-time 0-1). 1956-57 British Home Championship. Scorers: England: Johnny Brooks 52'; Tom Finney 55'; Johnny Haynes 75'. Wales: Charles 8'. Referee: Phillips (Scotland). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ted Ditchburn (Tottenham Hotspur); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Billy Wright (Wolverhampton Wanderers) (c); Ronnie Clayton (Blackburn Rovers); Jimmy Dickinson (Portsmouth); Stanley Matthews (Blackpool); John Brooks (Tottenham Hotspur); Johnny Haynes (Fulham); Tom Finney (Preston North End); Colin Grainger (Sheffield United)."
+  },
+  {
+    "id": "press-1956-1128-england-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-11-28",
+    "effective": "1956-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-1128-england-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 3-0 Yugoslavia, 1956-11-28, Wembley Stadium, London, attendance 75,000 (half-time 1-0). Friendly. Scorers: England: Johnny Brooks 13'; Tommy Taylor 63', 88'. Referee: Harzic (France). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ted Ditchburn (Tottenham Hotspur); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Billy Wright (Wolverhampton Wanderers) (c); Ronnie Clayton (Blackburn Rovers); Jimmy Dickinson (Portsmouth); Stanley Matthews (Blackpool); John Brooks (Tottenham Hotspur); Johnny Haynes (Fulham); Tom Finney (Preston North End); Frank Blunstone (Chelsea)."
+  },
+  {
+    "id": "press-1956-1205-england-v-denmark",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-12-05",
+    "effective": "1956-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1956-1205-england-v-denmark",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 5-2 Denmark, 1956-12-05, Molineux, Wolverhampton, attendance 54,083 (half-time 2-1). 1958 World Cup qualifying. Scorers: England: Tommy Taylor 18', 20', 48'; Duncan Edwards 56', 77'. Denmark: Bech Nielsen 28', 52'. Referee: Guigue (France). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ted Ditchburn (Tottenham Hotspur); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Jimmy Dickinson (Portsmouth); Stanley Matthews (Blackpool); John Brooks (Tottenham Hotspur); Tommy Taylor (Manchester United); Duncan Edwards (Manchester United); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1957-0406-england-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-04-06",
+    "effective": "1957-04-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-0406-england-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 2-1 Scotland, 1957-04-06, Wembley Stadium, London, attendance 97,520 (half-time 0-1). 1956-57 British Home Championship. Scorers: England: Derek Kevan 64'; Duncan Edwards 84'. Scotland: Ring 1'. Referee: Roomer (Netherlands). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Alan Hodgkinson (Sheffield United); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Stanley Matthews (Blackpool); Thomas Thompson (Preston North End); Derek Kevan (West Bromwich Albion); Colin Grainger (Sunderland); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1957-0508-england-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-05-08",
+    "effective": "1957-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-0508-england-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 5-1 Ireland, 1957-05-08, Wembley Stadium, London, attendance 52,000 (half-time 4-0). 1958 World Cup qualifying. Scorers: England: Tommy Taylor 10', 19', 40'; John Atyeo 38', 90'. Ireland: Curtis 56'. Referee: Phillips (Scotland). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Alan Hodgkinson (Sheffield United); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Stanley Matthews (Blackpool); John Atyeo (Bristol City); Tommy Taylor (Manchester United); Johnny Haynes (Fulham); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1957-0515-denmark-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-05-15",
+    "effective": "1957-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-0515-denmark-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Denmark 1-4 England, 1957-05-15, Copenhagen, attendance 35,000 (half-time 1-1). 1958 World Cup qualifying. Scorers: Denmark: J. Jensen 27'. England: Johnny Haynes 28'; Tommy Taylor 71', 86'; John Atyeo 75'. Referee: Dusch (West Germany). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Alan Hodgkinson (Sheffield United); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Stanley Matthews (Blackpool); John Atyeo (Bristol City); Tommy Taylor (Manchester United); Johnny Haynes (Fulham); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1957-0519-ireland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-05-19",
+    "effective": "1957-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-0519-ireland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Ireland 1-1 England, 1957-05-19, Dublin, attendance 36,000 (half-time 1-0). 1958 World Cup qualifying. Scorers: Ireland: Ringstead 3'. England: John Atyeo 90'. Referee: Phillips (Scotland). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Alan Hodgkinson (Sheffield United); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Tom Finney (Preston North End); John Atyeo (Bristol City); Tommy Taylor (Manchester United); Johnny Haynes (Fulham); David Pegg (Manchester United)."
+  },
+  {
+    "id": "press-1957-1019-wales-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-10-19",
+    "effective": "1957-10-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-1019-wales-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Wales 0-4 England, 1957-10-19, Cardiff, attendance 58,000 (half-time 0-2). 1957-58 British Home Championship. Scorers: England: Hopkins 2' (an own goal); Johnny Haynes 44', 67'; Tom Finney 64'. Referee: Mitchell (Northern Ireland). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ted Hopkinson (Bolton Wanderers); Don Howe (West Bromwich Albion); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Bryan Douglas (Blackburn Rovers); Derek Kevan (West Bromwich Albion); Tommy Taylor (Manchester United); Johnny Haynes (Fulham); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1957-1106-england-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-11-06",
+    "effective": "1957-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-1106-england-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 2-3 Northern Ireland, 1957-11-06, Wembley Stadium, London, attendance 40,000 (half-time 0-1). 1957-58 British Home Championship. Scorers: England: Alan A'Court 60'; Duncan Edwards 80'. Northern Ireland: McIlroy (pen), McCrory, Simpson (the minutes are not on the page read). Referee: Griffiths (Wales). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ted Hopkinson (Bolton Wanderers); Don Howe (West Bromwich Albion); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Bryan Douglas (Blackburn Rovers); Derek Kevan (West Bromwich Albion); Tommy Taylor (Manchester United); Johnny Haynes (Fulham); Alan A'Court (Liverpool)."
+  },
+  {
+    "id": "press-1957-1127-england-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1957-11-27",
+    "effective": "1957-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1957-1127-england-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 4-0 France, 1957-11-27, Wembley Stadium, London, attendance 64,349 (half-time 3-0). Friendly. Scorers: England: Tommy Taylor 3', 33'; Bobby Robson 24', 84'. Referee: Latyshev (USSR). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ted Hopkinson (Bolton Wanderers); Don Howe (West Bromwich Albion); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Bryan Douglas (Blackburn Rovers); Bobby Robson (West Bromwich Albion); Tommy Taylor (Manchester United); Johnny Haynes (Fulham); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1958-0419-scotland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-04-19",
+    "effective": "1958-04-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0419-scotland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Scotland 0-4 England, 1958-04-19, Hampden Park, Glasgow, attendance 127,874 (half-time 0-2). 1957-58 British Home Championship. Scorers: England: Bryan Douglas 22'; Derek Kevan 35', 74'; Bobby Charlton 66'. Referee: Dusch (West Germany). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ted Hopkinson (Bolton Wanderers); Don Howe (West Bromwich Albion); Jimmy Langley (Fulham); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Bill Slater (Wolverhampton Wanderers); Bryan Douglas (Blackburn Rovers); Derek Kevan (West Bromwich Albion); Bobby Charlton (Manchester United); Johnny Haynes (Fulham); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1958-0507-england-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-05-07",
+    "effective": "1958-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0507-england-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 2-1 Portugal, 1958-05-07, Wembley Stadium, London, attendance 72,000 (half-time 1-0). Friendly. Scorers: England: Bobby Charlton 25', 62'. Portugal: Duarte 51'. Referee: Alsteen (Belgium). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ted Hopkinson (Bolton Wanderers); Don Howe (West Bromwich Albion); Jimmy Langley (Fulham); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Bill Slater (Wolverhampton Wanderers); Bryan Douglas (Blackburn Rovers); Derek Kevan (West Bromwich Albion); Bobby Charlton (Manchester United); Johnny Haynes (Fulham); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1958-0511-yugoslavia-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-05-11",
+    "effective": "1958-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0511-yugoslavia-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Yugoslavia 5-0 England, 1958-05-11, Belgrade, attendance 55,000 (half-time 1-0). Friendly. Scorers: Yugoslavia: Milutinovic 23'; Petakovic 56', 77', 83'; Veselinovic 86'. Referee: Zsolt (Hungary). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ted Hopkinson (Bolton Wanderers); Don Howe (West Bromwich Albion); Jimmy Langley (Fulham); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Bill Slater (Wolverhampton Wanderers); Bryan Douglas (Blackburn Rovers); Derek Kevan (West Bromwich Albion); Bobby Charlton (Manchester United); Johnny Haynes (Fulham); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1958-0518-ussr-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-05-18",
+    "effective": "1958-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-0518-ussr-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): USSR 1-1 England, 1958-05-18, Moscow, attendance 102,000 (half-time 0-1). Friendly. Scorers: USSR: Ivanov 58'. England: Derek Kevan 45'. Referee: Zajpel (Austria). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Colin McDonald (Burnley); Don Howe (West Bromwich Albion); Tommy Banks (Bolton Wanderers); Eddie Clamp (Wolverhampton Wanderers); Billy Wright (Wolverhampton Wanderers) (c); Bill Slater (Wolverhampton Wanderers); Bryan Douglas (Blackburn Rovers); Bobby Robson (West Bromwich Albion); Derek Kevan (West Bromwich Albion); Johnny Haynes (Fulham); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1958-1004-northern-ireland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-10-04",
+    "effective": "1958-10-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-1004-northern-ireland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Northern Ireland 3-3 England, 1958-10-04, Belfast, attendance 58,000 (half-time 1-1). 1958-59 British Home Championship. Scorers: Northern Ireland: Cush 16'; Peacock 54'; Casey 67'. England: Bobby Charlton 31', 77'; Tom Finney 61'. Referee: Davidson (Scotland). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Colin McDonald (Burnley); Don Howe (West Bromwich Albion); Tommy Banks (Bolton Wanderers); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Wilf McGuinness (Manchester United); Peter Brabrook (Chelsea); Peter Broadbent (Wolverhampton Wanderers); Bobby Charlton (Manchester United); Johnny Haynes (Fulham); Tom Finney (Preston North End)."
+  },
+  {
+    "id": "press-1958-1022-england-v-ussr",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-10-22",
+    "effective": "1958-10-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-1022-england-v-ussr",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 5-0 USSR, 1958-10-22, Wembley Stadium, London, attendance 100,000 (half-time 1-0). Friendly. Scorers: England: Johnny Haynes 45', 63', 80'; Bobby Charlton 84' (pen); Nat Lofthouse 89'. Referee: Guique (France; probably Guigue). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Colin McDonald (Burnley); Don Howe (West Bromwich Albion); Graham Shaw (Sheffield United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Bill Slater (Wolverhampton Wanderers); Bryan Douglas (Blackburn Rovers); Nat Lofthouse (Bolton Wanderers); Bobby Charlton (Manchester United); Johnny Haynes (Fulham); Tom Finney (Preston North End). The referee's name is printed Guique in the read."
+  },
+  {
+    "id": "press-1958-1126-england-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1958-11-26",
+    "effective": "1958-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1958-1126-england-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres50.html"
+    ],
+    "notes": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 2-2 Wales, 1958-11-26, Villa Park, Birmingham, attendance 41,581 (half-time 1-1). 1958-59 British Home Championship. Scorers: England: Peter Broadbent 42', 75'. Wales: Tapscott 15'; Allchurch 70'. Referee: Dusch (West Germany). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Colin McDonald (Burnley); Don Howe (West Bromwich Albion); Graham Shaw (Sheffield United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Ron Flowers (Wolverhampton Wanderers); Derek Clapton (Arsenal); Peter Broadbent (Wolverhampton Wanderers); Bobby Charlton (Manchester United); Nat Lofthouse (Bolton Wanderers); Alan A'Court (Liverpool)."
+  }
+]
