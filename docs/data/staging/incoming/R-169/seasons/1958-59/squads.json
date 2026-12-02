@@ -1,0 +1,37 @@
+[
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "chic-thomson-1930",
+      "bill-whare-1925",
+      "joe-mcdonald-1929",
+      "jeff-whitefoot-1933",
+      "bob-mckinlay-1932",
+      "jack-burkitt-1926",
+      "roy-dwight-1933",
+      "johnny-quigley-1935",
+      "tommy-wilson-1930",
+      "billy-gray-1927",
+      "stewart-imlach-1932"
+    ],
+    "ground": "city-ground-nottingham",
+    "notes": "R-169: the XI of the 1959 FA Cup final only (the page's XI; Billy Walker; Jack Burkitt captain. Winners Nottingham Forest 2-1 Luton Town). The headings of the page's XIs are swapped or missing as noted in the event `fa-1959-cup-final-nottingham-forest-luton-town`; assigned by scorers and managers."
+  },
+  {
+    "club": "luton-town",
+    "players": [
+      "ron-baynham-1929",
+      "brendan-mcnally-1935",
+      "ken-hawkes-1933",
+      "john-groves-1933",
+      "syd-owen-1922",
+      "dave-pacey-1936",
+      "billy-bingham-1931",
+      "allan-brown-1926",
+      "bob-morton-1927",
+      "george-cummins-1931",
+      "tony-gregory-1937"
+    ],
+    "notes": "R-169: the XI of the 1959 FA Cup final only (the page's XI; Syd Owen player-manager and captain. Winners Nottingham Forest 2-1 Luton Town). The headings of the page's XIs are swapped or missing as noted in the event `fa-1959-cup-final-nottingham-forest-luton-town`; assigned by scorers and managers."
+  }
+]
