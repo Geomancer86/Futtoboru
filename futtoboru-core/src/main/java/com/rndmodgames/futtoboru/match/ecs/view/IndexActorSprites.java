@@ -25,8 +25,11 @@ import com.rndmodgames.futtoboru.ui.gfx.atlas.RuntimeAtlas;
  * {@code charge} while charging), its frame rate from the speed ({@link #RUN_REFERENCE_MPS} = the baked rate);
  * otherwise {@code idle}. Slot 0 uses the keeper set (G2; no charge or injured frames there: run, and the last fall
  * frame). Officials walk (rate from speed) or stand.</li>
- * <li><b>Direction</b> ({@link #direction(double)}): from the body's facing, else the motion, else toward the ball;
- * 8 directions, 0 = S (camera).</li>
+ * <li><b>Direction</b> ({@link #direction(ActorSprites.Pose, int, boolean)}): a scene's locked facing (pre-match), else
+ * his running direction (the velocity, not the body's lagging facing), else toward the ball when standing, else the
+ * last one kept; 8 directions, 0 = S (camera). Hysteresis: running starts above {@link #FACE_MOVE_MPS} and lasts
+ * while above {@link #IDLE_SPEED_MPS}, and a sector is only left {@link #TURN_HYSTERESIS_RAD} past its edge, so a man
+ * at a boundary does not flicker.</li>
  * <li><b>Kits</b>: one sheet per side from the match's clubs ({@link SpriteIndex#resolveKit}: a missing kit falls back
  * to another club's, never the same as the other side's). MD-02b: when the two shirts clash ({@link KitColours}) the
  * visitors wear their change sheet, or their own with the shirt recoloured to a neutral at load.</li>
@@ -44,6 +47,10 @@ public final class IndexActorSprites implements ActorSprites {
     public static final String ART_ROOT = "art/match/";
     /** Below this speed an actor stands (idle). */
     public static final double IDLE_SPEED_MPS = 0.3;
+    /** A standing man starts facing his running direction from this speed (hysteresis; he keeps it down to {@link #IDLE_SPEED_MPS}). */
+    public static final double FACE_MOVE_MPS = 0.8;
+    /** A direction sector is left only this far (rad) past its edge. */
+    public static final double TURN_HYSTERESIS_RAD = Math.toRadians(10);
     /** Speed at which the run cycle plays at its baked rate. */
     public static final double RUN_REFERENCE_MPS = 6.0;
     /** Speed at which officials' walk cycle plays at its baked rate. */
@@ -86,6 +93,8 @@ public final class IndexActorSprites implements ActorSprites {
     private double[] phase = new double[64];
     private double[] downSince = new double[64];
     private boolean[] wasDown = new boolean[64];
+    private int[] lastDir = filled(64, -1);
+    private boolean[] facingMove = new boolean[64];
     private double[] upSince = negativeInfinity(64); // never stood up yet: no get-up pose at kick-off
     private double ballPhase;
 
@@ -254,7 +263,9 @@ public final class IndexActorSprites implements ActorSprites {
             case INJURED -> f = keeper ? frames - 1 : loopFrame(viewSeconds, anim.info.fps(), frames, 0);
             default -> f = loopFrame(viewSeconds, anim.info.fps(), frames, offset(p.key));
         }
-        int dir = direction(p);
+        int dir = direction(p, lastDir[p.key], facingMove[p.key]);
+        lastDir[p.key] = dir;
+        facingMove[p.key] = speed > (facingMove[p.key] ? IDLE_SPEED_MPS : FACE_MOVE_MPS);
         if (!official && !down) {
             // F-20: action poses over run / idle, from view-side cues only
             Anim over = null;
@@ -267,7 +278,7 @@ public final class IndexActorSprites implements ActorSprites {
                 if (over != null) {
                     of = cueFrame(p.cue, p.cueAge, over.info.fps(), over.info.frames());
                     if (p.cue == PoseCues.Cue.DIVE && !Double.isNaN(p.cueHeading)) {
-                        dir = direction(p.cueHeading);
+                        dir = direction(p.cueHeading); // the pose's own facing; the walking direction is kept
                     }
                 }
             } else if (p.windup) {
@@ -405,17 +416,45 @@ public final class IndexActorSprites implements ActorSprites {
         return Math.floorMod(d + 2, ActorSprites.DIRECTIONS);
     }
 
-    /** Direction of an actor: facing, else motion, else toward the ball (S when on it). */
+    /** Direction of an actor with no history (placeholder figures, tests): see {@link #direction(ActorSprites.Pose, int, boolean)}. */
     public static int direction(Pose p) {
-        if (p.hasFacing) {
-            return direction(p.facing);
+        return direction(p, -1, false);
+    }
+
+    /**
+     * Direction of an actor: a locked facing (pre-match scene), else his running direction, else toward the ball
+     * (unless he is on it), else {@code last} kept, else his body's facing, else S.
+     *
+     * @param last      the direction drawn last frame, -1 for none (hysteresis, and what a standing man keeps)
+     * @param wasMoving whether he was facing his run last frame (hysteresis of the speed threshold)
+     */
+    public static int direction(Pose p, int last, boolean wasMoving) {
+        if (p.facingLocked) {
+            return direction(p.facing, last);
         }
-        if (p.speed() > IDLE_SPEED_MPS) {
-            return direction(Math.atan2(p.vy, p.vx));
+        if (p.speed() > (wasMoving ? IDLE_SPEED_MPS : FACE_MOVE_MPS)) {
+            return direction(Math.atan2(p.vy, p.vx), last);
         }
         double dx = p.ballX - p.x;
         double dy = p.ballY - p.y;
-        return dx * dx + dy * dy < 0.25 ? 0 : direction(Math.atan2(dy, dx));
+        if (dx * dx + dy * dy >= 0.25) {
+            return direction(Math.atan2(dy, dx), last);
+        }
+        if (last >= 0) {
+            return last;
+        }
+        return p.hasFacing ? direction(p.facing) : 0;
+    }
+
+    /** Direction 0..7 for a heading, but {@code last} while the heading is within {@link #TURN_HYSTERESIS_RAD} of its sector. */
+    public static int direction(double headingRad, int last) {
+        int d = direction(headingRad);
+        if (last < 0 || d == last) {
+            return d;
+        }
+        double centre = (last - 2) * (Math.PI / 4); // inverse of direction(double)
+        double diff = Math.abs(Math.IEEEremainder(headingRad - centre, 2 * Math.PI));
+        return diff <= Math.PI / 8 + TURN_HYSTERESIS_RAD ? last : d;
     }
 
     /** Frame-rate multiplier from speed: the baked rate at the reference speed, clamped to 0.4..1.6. */
@@ -450,6 +489,12 @@ public final class IndexActorSprites implements ActorSprites {
         return ((key * 0.6180339887) % 1.0) * 2.0;
     }
 
+    private static int[] filled(int n, int v) {
+        int[] a = new int[n];
+        Arrays.fill(a, v);
+        return a;
+    }
+
     private static double[] negativeInfinity(int n) {
         double[] a = new double[n];
         Arrays.fill(a, Double.NEGATIVE_INFINITY);
@@ -467,6 +512,10 @@ public final class IndexActorSprites implements ActorSprites {
             phase = Arrays.copyOf(phase, n);
             downSince = Arrays.copyOf(downSince, n);
             wasDown = Arrays.copyOf(wasDown, n);
+            int oldDirs = lastDir.length;
+            lastDir = Arrays.copyOf(lastDir, n);
+            Arrays.fill(lastDir, oldDirs, n, -1);
+            facingMove = Arrays.copyOf(facingMove, n);
             int old = upSince.length;
             upSince = Arrays.copyOf(upSince, n);
             Arrays.fill(upSince, old, n, Double.NEGATIVE_INFINITY);

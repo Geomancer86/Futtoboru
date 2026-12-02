@@ -33,22 +33,78 @@ class SpriteSelectionTest {
     }
 
     @Test
-    void directionComesFromFacingThenMotionThenTheBall() {
+    void directionComesFromTheRunThenTheBallThenWhatWasKept() {
         ActorSprites.Pose p = new ActorSprites.Pose().clear();
         p.hasFacing = true;
         p.facing = Math.PI;
         p.vx = 5;
-        assertEquals(6, IndexActorSprites.direction(p), "a body's facing wins");
-        p.hasFacing = false;
-        assertEquals(2, IndexActorSprites.direction(p), "no facing: motion");
+        assertEquals(2, IndexActorSprites.direction(p), "running east: the east sprite, whatever the body faces");
+        p.vx = -5;
+        assertEquals(6, IndexActorSprites.direction(p), "running west");
         p.vx = 0;
+        p.vy = -4;
+        assertEquals(0, IndexActorSprites.direction(p), "running toward the camera");
+        p.vy = 0;
         p.x = 0;
         p.y = 0;
         p.ballX = 0;
         p.ballY = 10;
         assertEquals(4, IndexActorSprites.direction(p), "standing: faces the ball");
         p.ballY = 0.1;
-        assertEquals(0, IndexActorSprites.direction(p), "on the ball: faces the camera");
+        assertEquals(6, IndexActorSprites.direction(p), "on the ball, no history: his body's facing");
+        assertEquals(3, IndexActorSprites.direction(p, 3, false), "on the ball: keeps the last direction");
+        p.hasFacing = false;
+        assertEquals(0, IndexActorSprites.direction(p), "nothing known: the camera");
+    }
+
+    @Test
+    void aLockedSceneFacingBeatsTheRunAndTheBall() {
+        ActorSprites.Pose p = new ActorSprites.Pose().clear();
+        p.hasFacing = true;
+        p.facingLocked = true;
+        p.facing = Math.PI;
+        p.vx = 5;
+        p.ballY = 10;
+        assertEquals(6, IndexActorSprites.direction(p));
+    }
+
+    @Test
+    void slowSpeedAndSectorEdgesDoNotFlicker() {
+        ActorSprites.Pose p = new ActorSprites.Pose().clear();
+        p.ballY = 10; // standing faces N
+        p.vx = 0.5;
+        assertEquals(4, IndexActorSprites.direction(p, 4, false), "below the start speed: still standing");
+        assertEquals(2, IndexActorSprites.direction(p, 4, true), "already running: keeps his run direction down to idle");
+        p.vx = 0.2;
+        assertEquals(4, IndexActorSprites.direction(p, 2, true), "stopped: turns to the ball");
+        // the edge between E (0 rad) and NE (pi/4) is at 22.5 degrees: 25 degrees stays E, 40 degrees turns NE
+        assertEquals(2, IndexActorSprites.direction(Math.toRadians(25), 2));
+        assertEquals(3, IndexActorSprites.direction(Math.toRadians(40), 2));
+        assertEquals(3, IndexActorSprites.direction(Math.toRadians(25), -1), "no history: the plain sector");
+        assertEquals(6, IndexActorSprites.direction(Math.toRadians(-170), 6), "across the +-pi seam");
+        assertEquals(6, IndexActorSprites.direction(Math.toRadians(175), 6));
+    }
+
+    @Test
+    void aMovingSpriteFacesItsVelocityAndKeepsItWhenStanding() {
+        IndexActorSprites sprites = new IndexActorSprites();
+        ActorSprites.Pose p = new ActorSprites.Pose().clear();
+        p.role = com.rndmodgames.futtoboru.match.ecs.SpawnRole.HOME_PLAYER;
+        p.index = 3;
+        p.key = 5;
+        p.hasFacing = true;
+        p.facing = Math.PI; // the body still faces west
+        p.vx = 5;
+        p.pixelsPerMetre = 10;
+        p.viewPixelsPerMetre = 10;
+        // not loaded (no atlas): actor() declines, so check the rule it uses
+        int d = IndexActorSprites.direction(p, -1, false);
+        assertEquals(2, d);
+        p.vx = 0;
+        p.ballX = p.x;
+        p.ballY = p.y;
+        assertEquals(2, IndexActorSprites.direction(p, d, true), "standing on the ball keeps the last facing");
+        assertEquals(false, sprites.loaded());
     }
 
     @Test

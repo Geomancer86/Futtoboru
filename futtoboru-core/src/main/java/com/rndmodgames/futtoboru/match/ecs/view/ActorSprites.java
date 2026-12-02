@@ -106,6 +106,8 @@ public interface ActorSprites {
         /** Facing, rad (0 = +x, counter-clockwise), when {@link #hasFacing}; otherwise from motion or the ball. */
         public double facing;
         public boolean hasFacing;
+        /** A scene sets the facing (pre-match line-up): it wins over the running direction and the ball. */
+        public boolean facingLocked;
         /** On the ground after a knock-down. */
         public boolean down;
         /** Injury state (0 none, 1 knock, 2 passenger, 3 off: {@code InjuryComponent}). */
@@ -139,7 +141,7 @@ public interface ActorSprites {
             role = null;
             index = 0;
             x = y = z = vx = vy = vz = facing = spin = saturation = ballX = ballY = 0;
-            hasFacing = down = charge = celebrate = windup = stumble = false;
+            hasFacing = facingLocked = down = charge = celebrate = windup = stumble = false;
             cue = PoseCues.Cue.NONE;
             cueAge = 0;
             cueHeading = Double.NaN;
