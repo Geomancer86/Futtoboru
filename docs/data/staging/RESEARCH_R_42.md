@@ -26,3 +26,24 @@ No squad was copied from another season. Squads of fewer than 11 are the men a s
 1. Peñarol/CURCC, River Plate FC, Dublin and Wanderers of Montevideo 1906-1914 (club records for the clubs of the Uruguayan XIs) and births of the 1911-14 Uruguayan men (Romano, Foglino, Gorla, Vallarino, Duran...).
 2. Argentine capped men 1911-1914 as people (about 120): pl Wikipedia births, with Racing, Boca, Newell's, Rosario Central, Independiente, Estudiantes (LP), Platense club records for 1913-14.
 3. San Martin and Belgrano Extra, Hispano Argentino, Kimberley, Atlanta, Floresta, Huracan (1906-1914 Argentine clubs still missing).
+
+## Fold (R-42, 2026-12-01)
+- `incoming/R-42/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 29 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 72 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1902/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1903/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1905/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1906/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1907/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1911/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1912/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1913/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1914/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

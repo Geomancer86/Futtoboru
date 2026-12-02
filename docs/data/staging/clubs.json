@@ -520,9 +520,11 @@
       "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n",
       "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n",
       "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n",
-      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html"
+      "http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html",
+      "https://es.wikipedia.org/wiki/Flores_Athletic_Club",
+      "https://www.rsssf.org/tablesa/arg1903.html"
     ],
-    "notes": "Founding assembly 13 Sep 1892 (Teatro Flores), football colours light blue, yellow and dark blue with narrow white stripes (1893), magenta, black and blue (1897); ground in Caballito by the B.A. Western Railway workshops on calle Segí between Bogota and Avellaneda, about 5.7 ha, donated by the railway; Ferro Carril Oeste bought the remains in 1907."
+    "notes": "R-42 (es Wikipedia): founded 1892-93 as a cricket and polo club, later football and rugby; white and black; Primera 1893-1897 and 1903 (promoted by the AAFL, scored in few matches, forfeited points three times; debut lost 5-1 to Quilmes on 26 Apr, last match 10-1 to Lomas on 9 Aug; relegated two categories); dissolved about 1907 after selling part of the facilities to Ferro Carril Oeste for 700 pesos. The 1903 XI of the Alumni title clincher (5 Jul 1903, 0-10) is staged in seasons/1903."
   },
   {
     "id": "quilmes-rovers",
@@ -1947,9 +1949,12 @@
     "origin": "other",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_de_Segunda_Divisi%C3%B3n_1899_(Argentina)",
-      "https://es.wikipedia.org/wiki/Campeonato_de_Segunda_Divisi%C3%B3n_1900_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_de_Segunda_Divisi%C3%B3n_1900_(Argentina)",
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Porte%C3%B1o",
+      "https://en.wikipedia.org/wiki/1911_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "Second Division 1899 (sixth of nine, 17 points) and 1900 (last, 3 points). Founding and origin not sourced."
+    "notes": "Second Division 1899 (sixth of nine, 17 points) and 1900 (last, 3 points). R-42 (es Wikipedia): founded 28 Jul 1895 as Club Atletico Capital, then Porteno Athletic Club, then Club Atletico Porteno; football colours blue and white vertical stripes. Grounds: near Chacarita cemetery from 1895; Boedo (Av. La Plata and Convencion, now Jose Bonifacio) at the end of the century; Palermo (Fray Justo Santa Maria de Oro and Av. del Libertador, where the Rosedal stands) 1901-1909; Av. Valentin Alsina and Los Paraisos, Palermo, 1915-1945. Primera 1907-1928 (22 seasons): champion 1912 and 1914 (FAF), runner-up 1910 and 1911 (1911 playoff lost 2-1 to Alumni), last in 1919, 1921, 1923, 1926, 1927, 1928. Copa de Competencia Jockey Club 1915 and 1918; first Copa Bullrich cited in 1906. Relegated 1928, left the association in 1931 when football turned professional; evicted from Palermo in 1945.",
+    "founded": 1895
   },
   {
     "id": "maldonado-athletic-club",
@@ -3172,5 +3177,108 @@
       "https://en.wikipedia.org/wiki/Port_Glasgow_Athletic_F.C."
     ],
     "notes": "R-40: founded 1878 as Broadfield and renamed Port Glasgow Athletic in 1881. Grounds Bardrainney (1878-79), Dubbs Farm (1879-80), Devol Farm (1880-83), Clune Park (1883-1912). One season in the Scottish Football Alliance 1891-92, back in 1893-94 as it became Division Two of the Scottish League; Division Two champions 1901-02 and eight years in Division One; relegated 1909-10; did not seek re-election in 1911 and dissolved January 1912. No Hearts match page names them 1888-96 (only a league-table line in 1893-94), so no men are staged."
+  },
+  {
+    "id": "barracas-athletic-club",
+    "name": "Barracas Athletic",
+    "fullName": "Barracas Athletic Club",
+    "founded": 1901,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barracas_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Barracas_Athletic_Club",
+      "https://www.rsssf.org/tablesa/arg1902.html"
+    ],
+    "notes": "Founded 1901 (es Wikipedia: in Lanus; the en page says origin Lanus, Greater Buenos Aires), won the Segunda Division in 1901 and debuted in the Primera in 1902 as runner-up to Alumni. Finishes: 1902 2nd, 1903 3rd, 1904 4th, 1905 7th, 1906 6th, 1907 11th and last (left the championship with the last four rounds unplayed, relegated). Believed dissolved in 1907. Kit pictures show black stripes (no colours in the text). The Uruguayan brothers Carlos and Bolivar Cespedes played for it after leaving Uruguay in the 1904 civil war; both died of smallpox in 1905, aged 21 and 20 (en Wikipedia). No ground sourced. Not to be confused with the Barracas district of Buenos Aires."
+  },
+  {
+    "id": "estudiantes-buenos-aires",
+    "name": "Estudiantes (Buenos Aires)",
+    "fullName": "Club Atletico Estudiantes",
+    "founded": 1898,
+    "country": "argentina",
+    "origin": "school",
+    "nameHistory": [
+      {
+        "name": "Colegio Nacional Sur",
+        "from": 1898,
+        "to": 1899,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires"
+        ]
+      }
+    ],
+    "sources": [
+      "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires",
+      "https://www.rsssf.org/tablesa/arg1905.html",
+      "https://www.rsssf.org/tablesa/arg1907.html"
+    ],
+    "notes": "Founded 15 Aug 1898 by students of the Colegio Mariano Moreno and the Colegio Nacional de Buenos Aires; the English residents Hansen, McCarthy and Fitz Simon helped; first called Colegio Nacional Sur, Club de los Estudiantes from 1899 (es Wikipedia). Colours white and black (stripes linked to a 1903 exchange with Montevideo Wanderers). Segunda runner-up 1902, promoted 1903, Primera debut 1904; 1905 third, 1907 runner-up, 1914 runner-up; Copa de Competencia El Diario 1904 and Jockey Club 1910. RSSSF names it 'Atletico Estudiantes' in 1905. Not the Estudiantes of La Plata."
+  },
+  {
+    "id": "club-atletico-san-isidro",
+    "name": "San Isidro",
+    "fullName": "Club Atletico San Isidro",
+    "founded": 1902,
+    "country": "argentina",
+    "origin": "merger",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Isidro",
+      "https://www.rsssf.org/tablesa/arg1907.html"
+    ],
+    "notes": "Founded 24 Oct 1902 in San Isidro (Buenos Aires province) by the merger of Club de Foot-ball San Isidro and San Isidro Athletic Club; football and cricket on land ceded by Manuel Aguirre and his daughter Victoria Aguirre. Celeste shirt in its Primera years; promoted in 1906, runner-up 1912, 1913 and 1915 (tied first with Racing in 1915, lost the final 1-0); Copa de Competencia Jockey Club 1911-13, Copa de Honor Municipalidad 1909, Cup Tie Competition 1912. Left the amateur association in 1931 (es Wikipedia). RSSSF 1907 prints its XI as 'San Isidro'."
+  },
+  {
+    "id": "river-plate-buenos-aires",
+    "name": "River Plate",
+    "fullName": "Club Atletico River Plate",
+    "founded": 1901,
+    "country": "argentina",
+    "origin": "merger",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
+      "https://en.wikipedia.org/wiki/1911_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Founded 25 May 1901 in La Boca, Buenos Aires, by the merger of Santa Rosa and La Rosales; first president and captain Leopoldo Bard; shirt colours taken from the flag of Genoa. A poor first season, then the Segunda; beat Racing 2-1 on 13 Dec 1908 (void, spectators on the pitch) and 7-0 on 27 Dec 1908 to go up; Primera debut 2 May 1909, 7-3 v Argentino de Quilmes. 1909 runner-up (24 points); 1911 fifth of nine. First ground east of the Darsena Sur behind Wilson's coal yards, briefly in Sarandi, then back in La Boca; covered stand and terrace on calle Gaboto in 1914."
+  },
+  {
+    "id": "reformer-athletic-club",
+    "name": "Reformer",
+    "fullName": "Reformer Athletic Club",
+    "founded": 1904,
+    "country": "argentina",
+    "origin": "works",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Reformer_Athletic_Club",
+      "https://en.wikipedia.org/wiki/1905_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Founded 1 Nov 1904 by workers of the British-owned meat packer The River Plate Fresh Meat Co. at Campana (Buenos Aires province). Primera 1905 fifth of seven, 1906 fifth in Group A, 1907 seventh, 1908 eighth, 1909 ninth and relegated; 1910 in the Segunda (lost 4-1 to Racing in the Copa Bullrich semi-final). Dissolved after the 1910 season (es Wikipedia)."
+  },
+  {
+    "id": "argentino-de-quilmes",
+    "name": "Argentino de Quilmes",
+    "fullName": "Club Atletico Argentino de Quilmes",
+    "founded": 1899,
+    "country": "argentina",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentino_de_Quilmes",
+      "https://en.wikipedia.org/wiki/1912_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Founded 1 Dec 1899 by students of the Colegio Nacional de Buenos Aires, as a reaction to the British dominance of Quilmes Athletic Club, which kept natives out (en Wikipedia). Affiliated to the Argentine Association in 1902; Primera debut 1912 (with the Federacion Argentina de Football, 1912: 5th of eight; 1913: third, 27 points). Relegated 1918. Distinct from Quilmes Athletic (the British club)."
+  },
+  {
+    "id": "gimnasia-y-esgrima-buenos-aires",
+    "name": "Gimnasia y Esgrima (BA)",
+    "fullName": "Club de Gimnasia y Esgrima de Buenos Aires",
+    "founded": 1880,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Buenos_Aires",
+      "https://en.wikipedia.org/wiki/1912_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Founded 11 Nov 1880 in Buenos Aires at the Confiteria del Aguila as Club Cosmopolita de Gimnasia y Esgrima (renamed 1883). Football: won the Segunda in 1909, Primera 1910-17; lost the Copa Jockey Club final 3-1 to Estudiantes in 1910. White shirt with a horizontal light-blue band. Its ground (Estadio GEBA) hosted Argentina's home matches from 1910. In July 1912 it left the Association over ticket sales and founded the Federacion Argentina de Football (rival league); the leagues merged in 1915; it left all football associations in 1920."
   }
 ]

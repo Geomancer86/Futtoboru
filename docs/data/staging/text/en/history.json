@@ -1771,6 +1771,85 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Port_Glasgow_Athletic_F.C."
       ]
+    },
+    "barracas-athletic-club": {
+      "hook": "A short-lived Primera club that finished second in its first season and was gone five years later.",
+      "history": [
+        "Barracas Athletic was founded in 1901 at Lanus, won the Segunda Division that year and entered the Primera in 1902, finishing second to Alumni; the Argentine first-division table of 1902 shows 10 points to Alumni's 15. Its goalkeeper, Jose Buruca Laforia, kept goal for Argentina against Uruguay in 1902 and 1905.",
+        "Third in 1903, fourth in 1904 and seventh in 1905, it slipped to eleventh and last in 1907, left the championship with the last four rounds unplayed and was relegated. The club is believed to have dissolved that year. The Uruguayan brothers Carlos and Bolivar Cespedes, refugees of the 1904 civil war, played for it and died of smallpox in 1905."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Barracas_Athletic_Club",
+        "https://es.wikipedia.org/wiki/Barracas_Athletic_Club",
+        "https://www.rsssf.org/tablesa/arg1902.html"
+      ]
+    },
+    "estudiantes-buenos-aires": {
+      "hook": "Schoolboys of the Colegio Nacional who built one of Palermo's best grounds and the black-and-white stripes of a Montevideo gift.",
+      "history": [
+        "Estudiantes began on 15 August 1898 among students of the Colegio Mariano Moreno and the Colegio Nacional de Buenos Aires, helped by English residents named Hansen, McCarthy and Fitz Simon; it was first the 'Colegio Nacional Sur' and became the Club de los Estudiantes in 1899. Its first ground lay on the Avenida Blandengues in Palermo, on land now part of the Rosedal.",
+        "Runner-up in the Segunda in 1902 and promoted in 1903, it debuted in the Primera in 1904, won the Copa de Competencia El Diario that year, finished third in 1905 (it drew 1-1 with Alumni in the decider at its own ground) and second in 1907 and 1914. Its black and white stripes are traced to a 1903 exchange with Montevideo Wanderers."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires",
+        "https://www.rsssf.org/tablesa/arg1905.html",
+        "https://www.rsssf.org/tablesa/arg1907.html"
+      ]
+    },
+    "club-atletico-san-isidro": {
+      "hook": "A cricket and football club of the northern suburb that reached the Primera in 1906 and chased Alumni and Racing.",
+      "history": [
+        "Club Atletico San Isidro was formed on 24 October 1902 when the Club de Foot-ball San Isidro joined the San Isidro Athletic Club, on land given by Manuel Aguirre and his daughter Victoria. Its celeste shirt is the one of its Primera years, which began with promotion in 1906.",
+        "It ended third in 1907 (it lost 5-0 to Alumni at Ferro Carril Oeste on 22 September); it was runner-up in 1912, 1913 and 1915 (tying Racing on points in 1915 and losing the final 1-0) and won the Copa Jockey Club three years running, 1911-13. Football ended when it left the amateur association in 1931."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Isidro",
+        "https://www.rsssf.org/tablesa/arg1907.html"
+      ]
+    },
+    "river-plate-buenos-aires": {
+      "hook": "Two La Boca teams, Santa Rosa and La Rosales, joined in 1901 and climbed to the Primera in December 1908.",
+      "history": [
+        "River Plate was founded on 25 May 1901 in La Boca by the fusion of Santa Rosa and La Rosales, two neighbourhood teams with a friendly rivalry; Leopoldo Bard was its first president and first captain. Its shirt colours came from the flag of Genoa, as Boca's did. The first ground lay east of the Darsena Sur behind Wilson's coal yards.",
+        "A poor first season sent it to the Segunda; it won its promotion match against Racing on 13 December 1908 (2-1, void after spectators entered the pitch) and the replay on 27 December (7-0), and made its Primera debut on 2 May 1909 with a 7-3 win over Argentino de Quilmes. It finished second in 1909 and, in 1914, raised a covered stand on calle Gaboto."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_River_Plate",
+        "https://en.wikipedia.org/wiki/1911_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "reformer-athletic-club": {
+      "hook": "A frozen-meat works team from Campana that played five seasons in the Primera.",
+      "history": [
+        "Reformer Athletic Club was founded on 1 November 1904 by workers of the British-owned The River Plate Fresh Meat Company at Campana, in Buenos Aires province, and played on calle Chiclana, where the Club Ciudad de Campana stands today.",
+        "It entered the Primera in 1905 (fifth of seven), was fifth in Group A in 1906, seventh in 1907, eighth in 1908 and ninth, and relegated, in 1909. In the Segunda in 1910 it reached the semi-final of the Copa Bullrich and lost 4-1 to Racing, then disappeared at the end of the season."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Reformer_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1905_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "argentino-de-quilmes": {
+      "hook": "Schoolboys who founded a club of their own because the British one at Quilmes would not take natives.",
+      "history": [
+        "Argentino de Quilmes was founded on 1 December 1899 by students of the Colegio Nacional de Buenos Aires, as a reaction to Quilmes Athletic Club, where the British members did not let Argentine-born men play. It affiliated to the Argentine Association in 1902.",
+        "It reached the Primera only in 1912, with the Federacion Argentina de Football: fifth of eight that year, third in 1913, and relegated in 1918."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Argentino_de_Quilmes",
+        "https://en.wikipedia.org/wiki/1912_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "gimnasia-y-esgrima-buenos-aires": {
+      "hook": "A gymnastics club of 1880 that took football seriously from 1909 and split the Association in 1912.",
+      "history": [
+        "The Club Cosmopolita de Gimnasia y Esgrima was founded on 11 November 1880 at the Confiteria del Aguila in Buenos Aires and took its shorter name in 1883. Its football side, in a white shirt with a light-blue band, won the Segunda in 1909 and played in the Primera from 1910 to 1917; its ground served the national team for home matches from 1910.",
+        "In July 1912 it left the Asociacion over gate money and founded the Federacion Argentina de Football with Estudiantes of La Plata, Porteno and four promoted clubs; the leagues merged again in 1915. It left every football association in 1920."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Buenos_Aires",
+        "https://en.wikipedia.org/wiki/1912_Argentine_Primera_Divisi%C3%B3n"
+      ]
     }
   },
   "person": {
