@@ -206,7 +206,10 @@ public final class SigningForm {
         int counter = a.getOfferedPence() + COUNTER_OVER * 12;
         t.add(button(LanguageModLoader.format("poach_counter", money(counter)),
                 () -> {
-                    String text = Poaching.counterAnswer(Poaching.counter(save, a, counter, today), counter);
+                    String result = Poaching.counter(save, a, counter, today);
+                    int shown = Signings.SENT_BAND.equals(result) && a.getCounterPence() != null
+                            ? a.getCounterPence() : counter;
+                    String text = Poaching.counterAnswer(result, shown);
                     ANSWERS.put(a.getId(), text);
                     if (toaster != null) {
                         toaster.accept(text);
