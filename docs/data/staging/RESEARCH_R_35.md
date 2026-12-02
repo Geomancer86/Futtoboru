@@ -21,3 +21,16 @@ Wikipedia (plain fetch tool): the club pages, Queen's Club, Crystal Palace Natio
 ## Next
 1. Single-cap clubs above (Falkirk, Arbroath, Ayr, Alloa, Newmilns...) and the Welsh village clubs via Welsh Soccer Archive.
 2. Christ Church ground and Oxford/Cambridge grounds from university or Historic England sources; Corinthian tour venues.
+
+## Fold (R-35, 2026-12-01)
+- `incoming/R-35/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1888-89/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1889-90/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1890-91/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1891-92/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -1005,5 +1005,75 @@
       "https://en.wikipedia.org/wiki/Queen_of_the_South_Wanderers_F.C."
     ],
     "notes": "R-29: no capacity found."
+  },
+  {
+    "id": "merchiston-park",
+    "name": "Merchiston Park",
+    "opened": 1881,
+    "description": "Bainsford, Falkirk ground of East Stirlingshire for many late-19th-century matches; thought to stand on the Burnhouse site of the club's first known match (a 0-7 friendly defeat by Falkirk's second XI, December 1880). Some home games were at Randyford Park. Firs Park only from 1921. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_Stirlingshire_F.C."
+    ],
+    "notes": "R-35: opening year 1881 is an interpretation (club formed 1881; page gives no date). No capacity or rent."
+  },
+  {
+    "id": "links-park-1887",
+    "name": "Links Park",
+    "opened": 1887,
+    "description": "Montrose ground on rented Auld Kirk land, moved to in 1887 after the first Links Park east of Dorward House proved unsuitable for football. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montrose_F.C."
+    ],
+    "notes": "R-35: the present ground, in use from 1887; the earlier site had no separate name beyond 'Links Park'. No capacity or rent."
+  },
+  {
+    "id": "faulkner-street",
+    "name": "Faulkner Street",
+    "opened": 1885,
+    "description": "Chester's first ground from the 1885 merger; the club left the Old Showground in 1899 (its Faulkner Street years are not dated further). Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chester_City_F.C."
+    ],
+    "notes": "R-35: opening 1885 = the club's formation; the page names Faulkner Street 'its initial home' and gives no capacity."
+  },
+  {
+    "id": "queens-club",
+    "name": "Queen's Club",
+    "opened": 1887,
+    "description": "West Kensington, London: tennis and racquets club founded as a company on 19 August 1886 (first lawn tennis courts 19 May 1887, buildings January 1888). Corinthian FC used it as its main football ground until 1922, and the Oxford-Cambridge sports meeting was held there from 1888 to 1928. England v Wales was played there on 18 March 1895.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Queen%27s_Club"
+    ],
+    "notes": "R-35: Wikipedia says only 'main ground until 1922'; whether Corinthians played there as early as 1888-92 is not shown (R-29 found no fixed ground). Capacity not stated. 51.4875 N, 0.2117 W."
+  },
+  {
+    "id": "crystal-palace-ground",
+    "name": "Crystal Palace Ground",
+    "opened": 1895,
+    "description": "Sydenham, south London: the Crystal Palace Company's cricket ground (Crystal Palace CC 1857; an amateur Crystal Palace FC founded 1861 played there). A football ground on the same land hosted the FA Cup final 1895-1914 (20 finals). Nothing about 1888-92 was found on the page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crystal_Palace_National_Sports_Centre"
+    ],
+    "notes": "R-35: opened = first FA Cup final 1895 (as a football venue, an interpretation; 1895 is after the 1.0 seasons). Not a Corinthian ground in the sources read. 51.4191 N, 0.0688 W."
+  },
+  {
+    "id": "fenners",
+    "name": "Fenner's",
+    "opened": 1848,
+    "description": "Cambridge cricket ground leased by Francis Fenner in 1846; first first-class match 1848 (Cambridge University v MCC). Owned since 1894 by the Cambridge University Cricket and Athletic Company. The page does not mention Cambridge University AFC.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fenner%27s"
+    ],
+    "notes": "R-35: use for University football in 1888-92 is not shown by the sources read; staged as a ground of the period only. 52.2000 N, 0.1319 E. Capacity not given."
+  },
+  {
+    "id": "parkers-piece",
+    "name": "Parker's Piece",
+    "opened": 1587,
+    "description": "About 25 acres of common in central Cambridge (Edward Parker leased 15 acres from 1587; town property since 1613), site of early tests of the Cambridge Rules (1848, 1856) and of 49 first-class cricket matches 1817-64. Cambridge University AFC left the park in 1882.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parker%27s_Piece"
+    ],
+    "notes": "R-35: 'opened' is the 1587 lease, an interpretation; 1888-92 use by the University not shown (it left in 1882). 52.2022 N, 0.1278 E."
   }
 ]

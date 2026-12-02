@@ -846,5 +846,58 @@
       "valentine-smith-1865"
     ],
     "notes": "R-33: men named with a first name in the Loughborough Athletic Grounds 1890-91 FA Cup text (v Derby Midland 18 Oct 1890, Burton Wanderers 25 Oct, Sheffield United): https://leicestershirefootballarchive.com/wp-content/uploads/2025/04/1890-91-FA-Cup-pub.pdf"
+  },
+  {
+    "club": "partick-thistle",
+    "players": [
+      "john-mccorkindale-1865",
+      "roddy-mcleod-1865"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad. Roddy McLeod: Partick Thistle 1889-91 per his Wikipedia page (not capped)."
+  },
+  {
+    "club": "east-stirlingshire",
+    "ground": "merchiston-park",
+    "players": [
+      "archibald-ritchie-1868"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "kilbirnie",
+    "players": [
+      "frank-watt-1865"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "chester",
+    "ground": "faulkner-street",
+    "players": [
+      "ben-lewis-1865"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "builth",
+    "players": [
+      "edmund-howell-1867"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "montrose",
+    "ground": "links-park-1887",
+    "players": [
+      "alexander-keiller-1867"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "hurlford",
+    "players": [
+      "thomas-hamilton-1872"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
   }
 ]

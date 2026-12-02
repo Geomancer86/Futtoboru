@@ -1401,6 +1401,78 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Queen%27s_Park_F.C."
       ]
+    },
+    "partick-thistle": {
+      "hook": "Los Jags de Maryhill: un equipo en el borde de Glasgow, fuera de la Liga.",
+      "history": [
+        "El Partick Thistle se formó en 1876 en Partick, entonces un burgo independiente junto a Glasgow, y jugó su primer partido conocido en Overnewton Park. En sus primeros años el club cambió de campo una y otra vez y quedó fuera de la nueva Liga escocesa de 1890; en 1891 ingresó en la Scottish Football Alliance. Sus jugadores siguieron siendo internacionales: William Paul jugó con Escocia contra Gales en 1889 y 1890, y John McCorkindale en 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Partick_Thistle_F.C."
+      ]
+    },
+    "east-stirlingshire": {
+      "hook": "La Shire: cricketistas de Bainsford que ganaron cuatro veces seguidas la Stirlingshire Cup.",
+      "history": [
+        "El East Stirlingshire nació como Bainsford Britannia, equipo de fútbol del club de cricket Bainsford Bluebonnets de Falkirk, y adoptó su nombre en 1881. Ganó las cuatro primeras Stirlingshire Cup, con un 9-0 al Falkirk en 1888, y llegó a cuartos de la Copa de Escocia en 1888-89 y 1890-91. Excluido de la Liga escocesa, jugó en ligas regionales hasta 1900. Dio a Gales al medio Humphrey Jones y a Escocia a Archibald Ritchie en 1891."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/East_Stirlingshire_F.C."
+      ]
+    },
+    "chester": {
+      "hook": "Chester: una fusión de 1885 que ingresó en The Combination en 1890.",
+      "history": [
+        "El Chester FC se formó en agosto de 1885 por la fusión del Chester Rovers y el Old King's Scholars, y jugó en Faulkner Street. Sus primeros años fueron de amistosos y alguna eliminatoria de copa; en 1890 ingresó en The Combination. Tres de sus hombres fueron internacionales con Gales en 1890-91: Bob Lee Roberts, Sam Jones y Ben Lewis."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chester_City_F.C."
+      ]
+    },
+    "kilbirnie": {
+      "hook": "Kilbirnie: el club ayrshire de Frank Watt.",
+      "history": [
+        "Kilbirnie, en el norte de Ayrshire, era el club de Frank Watt, que fue internacional con Escocia en 1889, 1890 y 1891 y más tarde jugó en el Queen's Park y el Rangers. Poco más se sabe del club en estos años."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kilbirnie"
+      ]
+    },
+    "montrose": {
+      "hook": "Los Gable Endies: primer internacional en 1891, primer trofeo en 1892.",
+      "history": [
+        "El Montrose adoptó las reglas del fútbol en 1879 y se instaló en Links Park en 1887. En pocos años se contó entre los equipos fuertes de Escocia y superó al Aberdeen antes de 1890. Alexander Keiller fue su primer internacional con Escocia en 1891 y George Bowman le siguió en 1892, el año en que el club ganó su primer trofeo, la Forfarshire Cup. No ingresó en la Liga escocesa hasta 1923."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Montrose_F.C."
+      ]
+    },
+    "hurlford": {
+      "hook": "Hurlford: un equipo de pueblo de Ayrshire que dio dos internacionales a Escocia.",
+      "history": [
+        "Hurlford, un pueblo cerca de Kilmarnock, dio dos internacionales a Escocia en estos años: David Black en 1889 y Thomas Hamilton en 1891. No se ha hallado nada más del club."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hurlford"
+      ]
+    },
+    "builth": {
+      "hook": "Builth: un equipo del centro de Gales con un delantero internacional.",
+      "history": [
+        "Builth, en Breconshire, envió al delantero Edmund Gwynne Howell a la selección de Gales en 1890 y 1891, con tres goles en sus partidos. No se ha hallado historia del club."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Builth_Wells"
+      ]
+    },
+    "kettering": {
+      "hook": "Los Poppies de Kettering: el club de Northamptonshire desde 1872.",
+      "history": [
+        "El Kettering FC se fundó en 1872 y jugó en North Park y luego en Green Lane; el traslado a Rockingham Road llegó en 1897. Ganó la Northamptonshire Senior Cup en 1883-84 e ingresó en la Midland League a comienzos de la década de 1890, de la que fue campeón en 1895-96."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kettering_Town_F.C."
+      ]
     }
   },
   "person": {
