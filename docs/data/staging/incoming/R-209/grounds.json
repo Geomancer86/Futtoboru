@@ -1,0 +1,101 @@
+[
+ {
+  "id": "camp-nou-barcelona",
+  "name": "Camp Nou",
+  "description": "Camp Nou, Barcelona: venue of 5 matches of the 1982 FIFA World Cup (1982-06-13 Argentina 0-1 Belgium (Group 3); 1982-06-28 Poland 3-0 Belgium (Second round Group A); 1982-07-01 Belgium 0-1 Soviet Union (Second round Group A); 1982-07-04 Soviet Union 0-0 Poland (Second round Group A); 1982-07-08 Poland 0-2 Italy (Semi-final)).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup"
+  ],
+  "notes": "R-209: named from the tournament page venue table (17 stadiums in 14 cities); opening date, capacity and coordinates not staged (the page text relayed the venue table by layout order, so no figure is taken from it)."
+ },
+ {
+  "id": "nuevo-estadio-elche",
+  "name": "Nuevo Estadio (Elche)",
+  "description": "Nuevo Estadio (Elche), Elche: venue of 3 matches of the 1982 FIFA World Cup (1982-06-15 Hungary 10-1 El Salvador (Group 3); 1982-06-19 Belgium 1-0 El Salvador (Group 3); 1982-06-22 Belgium 1-1 Hungary (Group 3)).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup"
+  ],
+  "notes": "R-209: named from the tournament page venue table (17 stadiums in 14 cities); opening date, capacity and coordinates not staged (the page text relayed the venue table by layout order, so no figure is taken from it)."
+ },
+ {
+  "id": "el-molinon-gijon",
+  "name": "El Molinón",
+  "description": "El Molinón, Gijón: venue of 3 matches of the 1982 FIFA World Cup (1982-06-16 West Germany 1-2 Algeria (Group 2); 1982-06-20 West Germany 4-1 Chile (Group 2); 1982-06-25 West Germany 1-0 Austria (Group 2)).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup"
+  ],
+  "notes": "R-209: named from the tournament page venue table (17 stadiums in 14 cities); opening date, capacity and coordinates not staged (the page text relayed the venue table by layout order, so no figure is taken from it)."
+ },
+ {
+  "id": "carlos-tartiere-oviedo",
+  "name": "Estadio Carlos Tartiere",
+  "description": "Estadio Carlos Tartiere, Oviedo: venue of 3 matches of the 1982 FIFA World Cup (1982-06-17 Chile 0-1 Austria (Group 2); 1982-06-21 Algeria 0-2 Austria (Group 2); 1982-06-24 Algeria 3-2 Chile (Group 2)).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup"
+  ],
+  "notes": "R-209: named from the tournament page venue table (17 stadiums in 14 cities); opening date, capacity and coordinates not staged (the page text relayed the venue table by layout order, so no figure is taken from it)."
+ },
+ {
+  "id": "jose-rico-perez-alicante",
+  "name": "Estadio José Rico Pérez",
+  "description": "Estadio José Rico Pérez, Alicante: venue of 3 matches of the 1982 FIFA World Cup (1982-06-18 Argentina 4-1 Hungary (Group 3); 1982-06-23 Argentina 2-0 El Salvador (Group 3); 1982-07-10 Poland 3-2 France (Third place)).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup"
+  ],
+  "notes": "R-209: named from the tournament page venue table (17 stadiums in 14 cities); opening date, capacity and coordinates not staged (the page text relayed the venue table by layout order, so no figure is taken from it)."
+ },
+ {
+  "id": "jose-zorrilla-valladolid",
+  "name": "Estadio José Zorrilla",
+  "description": "Estadio José Zorrilla, Valladolid: venue of 3 matches of the 1982 FIFA World Cup (1982-06-17 Czechoslovakia 1-1 Kuwait (Group 4); 1982-06-21 France 4-1 Kuwait (Group 4); 1982-06-24 France 1-1 Czechoslovakia (Group 4)).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup"
+  ],
+  "notes": "R-209: named from the tournament page venue table (17 stadiums in 14 cities); opening date, capacity and coordinates not staged (the page text relayed the venue table by layout order, so no figure is taken from it)."
+ },
+ {
+  "id": "la-romareda-zaragoza",
+  "name": "La Romareda",
+  "description": "La Romareda, Zaragoza: venue of 3 matches of the 1982 FIFA World Cup (1982-06-17 Yugoslavia 0-0 Northern Ireland (Group 5); 1982-06-21 Honduras 1-1 Northern Ireland (Group 5); 1982-06-24 Honduras 0-1 Yugoslavia (Group 5)).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup"
+  ],
+  "notes": "R-209: named from the tournament page venue table (17 stadiums in 14 cities); opening date, capacity and coordinates not staged (the page text relayed the venue table by layout order, so no figure is taken from it)."
+ },
+ {
+  "id": "ramon-sanchez-pizjuan-sevilla",
+  "name": "Estadio Ramón Sánchez Pizjuán",
+  "description": "Estadio Ramón Sánchez Pizjuán, Seville: venue of 2 matches of the 1982 FIFA World Cup (1982-06-14 Brazil 2-1 Soviet Union (Group 6); 1982-07-08 West Germany 3-3 France (Semi-final)).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup"
+  ],
+  "notes": "R-209: named from the tournament page venue table (17 stadiums in 14 cities); opening date, capacity and coordinates not staged (the page text relayed the venue table by layout order, so no figure is taken from it)."
+ },
+ {
+  "id": "la-rosaleda-malaga",
+  "name": "La Rosaleda",
+  "description": "La Rosaleda, Málaga: venue of 3 matches of the 1982 FIFA World Cup (1982-06-15 Scotland 5-2 New Zealand (Group 6); 1982-06-19 Soviet Union 3-0 New Zealand (Group 6); 1982-06-22 Soviet Union 2-2 Scotland (Group 6)).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup"
+  ],
+  "notes": "R-209: named from the tournament page venue table (17 stadiums in 14 cities); opening date, capacity and coordinates not staged (the page text relayed the venue table by layout order, so no figure is taken from it)."
+ },
+ {
+  "id": "benito-villamarin-sevilla",
+  "name": "Estadio Benito Villamarín",
+  "description": "Estadio Benito Villamarín, Seville: venue of 2 matches of the 1982 FIFA World Cup (1982-06-18 Brazil 4-1 Scotland (Group 6); 1982-06-23 Brazil 4-0 New Zealand (Group 6)).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup"
+  ],
+  "notes": "R-209: named from the tournament page venue table (17 stadiums in 14 cities); opening date, capacity and coordinates not staged (the page text relayed the venue table by layout order, so no figure is taken from it)."
+ },
+ {
+  "id": "vicente-calderon-madrid",
+  "name": "Estadio Vicente Calderón",
+  "description": "Estadio Vicente Calderón, Madrid: venue of 3 matches of the 1982 FIFA World Cup (1982-06-28 Austria 0-1 France (Second round Group D); 1982-07-01 Austria 2-2 Northern Ireland (Second round Group D); 1982-07-04 France 4-1 Northern Ireland (Second round Group D)).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup"
+  ],
+  "notes": "R-209: named from the tournament page venue table (17 stadiums in 14 cities); opening date, capacity and coordinates not staged (the page text relayed the venue table by layout order, so no figure is taken from it)."
+ }
+]
