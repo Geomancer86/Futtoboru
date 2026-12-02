@@ -29,3 +29,16 @@ All 20 tables: W+D+L = games, 2W+D = points, wins = losses, points descending, u
 1. Scotland squads 1978-82 (Celtic, Rangers, Aberdeen, Dundee United, Hibernian, St Mirren) from club-season pages; Wales XIs from welshsoccerarchive.co.uk.
 2. Second-leg dates and venues of the 1978-82 European ties from UEFA/RSSSF pages; Scottish clubs' later-round UEFA Cup ties.
 3. Welsh League and Irish League/Cup rounds before the finals; Cardiff, Wrexham, Swansea and Newport league seasons 1978-82.
+
+## Fold (R-205, 2026-12-02)
+- `incoming/R-205/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 155 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 75 new, 0 identical, 7 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `alan-brazil-1959` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `allan-evans-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alan-hansen-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ian-rush-1961` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `paul-price-1954` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `steve-archibald-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ray-stewart-1959` differs from the top-level record (top-level kept, sources/notes merged)
