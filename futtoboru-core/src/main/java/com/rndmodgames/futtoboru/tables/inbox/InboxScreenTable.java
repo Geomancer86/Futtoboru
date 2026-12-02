@@ -636,6 +636,13 @@ public class InboxScreenTable extends VisTable {
             }
         }
 
+        // DIS-01: a discipline case (Accept his apology / Fine him / Leave him out)
+        VisTable discipline = com.rndmodgames.futtoboru.tables.discipline.DisciplineLetterActions.of(currentGame,
+                message, ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
+        if (discipline != null) {
+            messageDetailTable.add(discipline).left().pad(UiTheme.space("xs")).row();
+        }
+
         // G-13: an AI club's invitation to a friendly (Accept / Decline)
         if (FriendlyArranger.MESSAGE_INVITATION.equals(message.getMessageType())
                 && message.getActionData() instanceof Number) {

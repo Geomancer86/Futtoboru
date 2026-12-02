@@ -5,6 +5,7 @@ import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.LinkedHashMap;
+import java.util.List;
 import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -110,6 +111,11 @@ public final class Spirits {
         add(rules(), p, rules().get(FINE));
     }
 
+    /** DIS-01: a one-off change of his spirits (kept within min..max). */
+    public static void shift(Player p, double delta) {
+        add(rules(), p, delta);
+    }
+
     private static void add(Map<String, Double> rules, Player p, double delta) {
         double v = of(rules, p) + delta;
         p.setSpirits(Math.max(rules.get(MIN), Math.min(rules.get(MAX), v)));
@@ -166,8 +172,10 @@ public final class Spirits {
             return 0;
         }
         if (sheet.slotOf(p.getId()) < 0) {
-            // left out: only when he was fit to play (a hurt man is not slighted)
-            return Availability.isAvailable(p) ? rules.get(LEFT_OUT) : 0;
+            // left out: only when he was fit to play ON MATCH DAY (a hurt man is not slighted, even if fit by Monday)
+            List<Long> out = home ? m.getHomeOutIds() : m.getAwayOutIds();
+            boolean fit = out != null ? !out.contains(p.getId()) : Availability.isAvailable(p); // old saves: today's
+            return fit ? rules.get(LEFT_OUT) : 0;
         }
         double d = rules.get(PICKED);
         int mine = home ? goals(m.getHomeGoals()) : goals(m.getAwayGoals());

@@ -74,6 +74,13 @@ public class Match implements Serializable {
     private java.util.List<MatchInjury> homeInjuries = new java.util.ArrayList<>();
     private java.util.List<MatchInjury> awayInjuries = new java.util.ArrayList<>();
     // PT-C02b: why the match went as it did, per side (MatchWhy cause codes; optional, null before)
+    /**
+     * MOR-01a fix: ids of the home side's men who could not play at kick-off (hurt, unregistered, suspended by the
+     * club); null for a match played before this field. Spirits reads it, not the man's availability on Monday.
+     */
+    private java.util.List<Long> homeOutIds;
+    private java.util.List<Long> awayOutIds;
+
     private java.util.List<String> homeWhy;
     private java.util.List<String> awayWhy;
     // D36-8a: the one place the committee changed on each side's sheet at kick-off (optional, null when none)
@@ -287,6 +294,22 @@ public class Match implements Serializable {
 
     public void setAwayCommitteeChange(CommitteeChange awayCommitteeChange) {
         this.awayCommitteeChange = awayCommitteeChange;
+    }
+
+    public java.util.List<Long> getHomeOutIds() {
+        return homeOutIds;
+    }
+
+    public void setHomeOutIds(java.util.List<Long> homeOutIds) {
+        this.homeOutIds = homeOutIds;
+    }
+
+    public java.util.List<Long> getAwayOutIds() {
+        return awayOutIds;
+    }
+
+    public void setAwayOutIds(java.util.List<Long> awayOutIds) {
+        this.awayOutIds = awayOutIds;
     }
 
     /** PT-C02b: the home side's cause codes ({@code MatchWhy}); null for a match recorded before them. */

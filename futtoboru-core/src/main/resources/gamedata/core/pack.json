@@ -14,6 +14,7 @@
     "committee/rules.json",
     "continents.json",
     "morale/rules.json",
+    "discipline/rules.json",
     "countries.json",
     "era/baseline.json",
     "era/events.json",

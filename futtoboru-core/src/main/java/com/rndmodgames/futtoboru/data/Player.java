@@ -131,6 +131,20 @@ public class Player implements Serializable {
      */
     private Double spirits;
 
+    /**
+     * DIS-01: the club has left him out; he cannot play until the end of this day ({@code Availability}). Cleared the
+     * day after by {@code DisciplineCases.daily}. Optional in saves.
+     */
+    private java.time.LocalDateTime suspendedUntil;
+
+    public java.time.LocalDateTime getSuspendedUntil() {
+        return suspendedUntil;
+    }
+
+    public void setSuspendedUntil(java.time.LocalDateTime suspendedUntil) {
+        this.suspendedUntil = suspendedUntil;
+    }
+
     public Double getSpirits() {
         return spirits;
     }

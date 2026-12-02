@@ -78,6 +78,41 @@ class SpiritsTests extends BaseTest {
     }
 
     @Test
+    void aManHurtOnMatchDayAndFitByMondayIsNotSlighted() {
+        // MOR-01a fix: the Monday reading of availability must be the match day's, not today's
+        Match m = played(MONDAY.minusDays(2), 1, 1);
+        m.setHomeOutIds(new ArrayList<>(List.of(benched.getId()))); // he could not play on Saturday; fit again now
+        Spirits.weekly(game, MONDAY);
+        double hurt = Spirits.of(benched);
+        benched.setSpirits(null);
+        m.setHomeOutIds(new ArrayList<>()); // fit on the day and left out: slighted
+        Spirits.weekly(game, MONDAY);
+        assertEquals(hurt - 3.0 * 0.9, Spirits.of(benched), 0.0001, "slighted by left-out only when fit on the day");
+    }
+
+    @Test
+    void kickOffRecordsWhoCouldNotPlay() {
+        PlayerInjury inj = new PlayerInjury();
+        inj.setDaysOut(5);
+        inj.setUntil(MONDAY.minusDays(1));
+        benched.setInjury(inj);
+        Match m = new Match();
+        m.setHomeClubId(preston.getId());
+        m.setAwayClubId(game.getAllClubs().stream().filter(c -> !c.getId().equals(preston.getId())).findFirst().get().getId());
+        m.setMatchDateTime(MONDAY.minusDays(2));
+        com.rndmodgames.futtoboru.engine.team.TeamSheets.kickOff(m, preston, true, game, application.random());
+        assertTrue(m.getHomeOutIds().contains(benched.getId()));
+        preston.getPlayedMatches().add(m);
+        benched.setInjury(null); // fit by Monday
+        Spirits.weekly(game, MONDAY);
+        double hurt = Spirits.of(benched);
+        m.setHomeOutIds(new ArrayList<>()); // the control: had he been fit on the day he would be slighted
+        benched.setSpirits(null);
+        Spirits.weekly(game, MONDAY);
+        assertEquals(hurt - 3.0 * 0.9, Spirits.of(benched), 0.0001);
+    }
+
+    @Test
     void aWinLiftsTheEleven() {
         played(MONDAY.minusDays(2), 3, 0);
         Spirits.weekly(game, MONDAY);

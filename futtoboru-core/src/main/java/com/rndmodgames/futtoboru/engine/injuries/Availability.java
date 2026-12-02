@@ -24,7 +24,9 @@ public final class Availability {
         AVAILABLE("availability_available"),
         INJURED("availability_injured"),
         /** R-07: signed, his registration not yet approved */
-        UNREGISTERED("availability_unregistered");
+        UNREGISTERED("availability_unregistered"),
+        /** DIS-01: left out by the club (a discipline case) */
+        SUSPENDED("availability_suspended");
 
         private final String labelKey;
 
@@ -87,6 +89,10 @@ public final class Availability {
                     player.getRegistrationDue().toLocalDate());
             return new Status(Reason.UNREGISTERED, null, (int) Math.max(1, left));
         }
+        if (player != null && player.getSuspendedUntil() != null && (date == null
+                || !date.toLocalDate().isAfter(player.getSuspendedUntil().toLocalDate()))) {
+            return new Status(Reason.SUSPENDED, null, 1);
+        }
         if (injury == null || injury.getUntil() == null || date == null) {
             return AVAILABLE;
         }
@@ -100,11 +106,13 @@ public final class Availability {
 
     /**
      * Today's availability without a date: he is out while he has an injury record (the daily recovery clears it on
-     * the day he is fit, before that day's matches) or his registration is pending (R-07: approved on the day, before
+     * the day he is fit, before that day's matches), he is suspended by the club (DIS-01, cleared the day after the
+     * match he is left out of) or his registration is pending (R-07: approved on the day, before
      * that day's matches). Used by G-01 {@code TeamSheets.isAvailable}.
      */
     public static boolean isAvailable(Player player) {
-        return player != null && player.getInjury() == null && player.getRegistrationDue() == null;
+        return player != null && player.getInjury() == null && player.getRegistrationDue() == null
+                && player.getSuspendedUntil() == null;
     }
 
     /** @return the club's men available on that day, in squad order */

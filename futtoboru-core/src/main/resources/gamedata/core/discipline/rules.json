@@ -1,0 +1,17 @@
+[
+  {"id": "man-week-rate", "value": 0.004, "confidence": "placeholder", "sources": [], "notes": "DIS-01 (D30): chance per man per Wednesday of an offence; about one case per club every 16 weeks. Never in the first month of the game."},
+  {"id": "low-spirits-weight", "value": 3, "confidence": "placeholder", "sources": [], "notes": "DIS-01: the chance is multiplied by 1 + this x (how far his spirits are under level, as a share of level)."},
+  {"id": "low-spirits-below", "value": 40, "confidence": "placeholder", "sources": [], "notes": "DIS-01: below these spirits the AI secretary (and the bot) forgives a first offence."},
+  {"id": "first-month-days", "value": 30, "confidence": "placeholder", "sources": [], "notes": "DIS-01: days from the start of the game with no offence."},
+  {"id": "reply-days", "value": 4, "confidence": "placeholder", "sources": [], "notes": "DIS-01: days the letter waits for an answer; unanswered, the apology is taken as accepted."},
+  {"id": "fine-min", "value": 0.25, "confidence": "placeholder", "sources": [], "notes": "DIS-01: lowest fine, in pounds (five shillings)."},
+  {"id": "fine-max", "value": 1, "confidence": "placeholder", "sources": [], "notes": "DIS-01: highest fine, in pounds. Fines for drink are attested in club rules of the 1880s (medium confidence); the amounts here are placeholders."},
+  {"id": "fine-step", "value": 0.25, "confidence": "placeholder", "sources": [], "notes": "DIS-01: fines come in steps of this many pounds."},
+  {"id": "repeat-days", "value": 365, "confidence": "placeholder", "sources": [], "notes": "DIS-01: an earlier case for the same man within this many days makes this one a repeat."},
+  {"id": "accept-gain", "value": 1, "confidence": "placeholder", "sources": [], "notes": "DIS-01: his spirits when the secretary accepts the apology."},
+  {"id": "out-spirits", "value": -4, "confidence": "placeholder", "sources": [], "notes": "DIS-01: his spirits when left out of the next match (a fine is Spirits fine)."},
+  {"id": "lenient", "value": 0.2, "confidence": "placeholder", "sources": [], "notes": "DIS-01: share of secretaries (AI clubs, bot) who accept the apology when they would fine or leave out."},
+  {"id": "kind-absence", "value": 5, "confidence": "placeholder", "sources": [], "notes": "DIS-01 offence kind, weight: absent from training with a written apology (sourced in kind: club minute books of the 1880s)."},
+  {"id": "kind-late-train", "value": 3, "confidence": "placeholder", "sources": [], "notes": "DIS-01 offence kind, weight: missed the train to the ground (sourced in kind)."},
+  {"id": "kind-drink", "value": 2, "confidence": "placeholder", "sources": [], "notes": "DIS-01 offence kind, weight: seen the worse for drink (fines attested, medium confidence)."}
+]

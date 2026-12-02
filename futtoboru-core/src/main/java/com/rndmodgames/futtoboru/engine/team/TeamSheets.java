@@ -168,12 +168,22 @@ public final class TeamSheets {
         // D36-8a: the committee ratifies the eleven; when uneasy it may change one place (every club, D31)
         CommitteeChange change = committeeChange(match, club, frozen, game, root);
         CommitteeNight.apply(frozen, change);
+        List<Long> outIds = new ArrayList<>(); // MOR-01a: who could not play today (read by Spirits on Monday)
+        if (club != null && club.getPlayers() != null) {
+            for (Player p : club.getPlayers()) {
+                if (p != null && p.getId() != null && !isAvailable(p)) {
+                    outIds.add(p.getId());
+                }
+            }
+        }
         if (home) {
             match.setHomeSheet(frozen);
             match.setHomeCommitteeChange(change);
+            match.setHomeOutIds(outIds);
         } else {
             match.setAwaySheet(frozen);
             match.setAwayCommitteeChange(change);
+            match.setAwayOutIds(outIds);
         }
         return frozen;
     }
@@ -258,6 +268,9 @@ public final class TeamSheets {
         }
         if (p.getRegistrationDue() != null) {
             return Availability.Reason.UNREGISTERED;
+        }
+        if (p.getSuspendedUntil() != null) {
+            return Availability.Reason.SUSPENDED; // DIS-01
         }
         return p.getInjury() != null ? Availability.Reason.INJURED : Availability.Reason.AVAILABLE;
     }
