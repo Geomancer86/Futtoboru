@@ -117,7 +117,10 @@ public class ExpenseCalculator {
         // little: no paid trainer or groundsman) and takes its members' subscriptions (economy.json)
         ClubEconomy economy = ClubEconomies.of(game != null ? game.getCurrentGame() : null, club,
                 gameDate.toLocalDate());
-        BigDecimal share = BigDecimal.valueOf(economy.getOverheads());
+        // CRAM-INFLATION: running costs drift with the season's price level (1.0 unless the world has inflation)
+        BigDecimal share = BigDecimal.valueOf(economy.getOverheads()).multiply(
+                com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(
+                        game != null ? game.getCurrentGame() : null, gameDate.toLocalDate()));
 
         // FIX-ECO: the close season (May-August) costs only what a club paid without football; every draw is still
         // made, so the playing season's figures and the month's stream stay as they were

@@ -230,3 +230,6 @@
 - 2026-12-02 · MERGE · VH-1 @ 3f047305 · docs/data/history/VICES_HEALTH_1888-92.md (research note; no data records).
 - 2026-12-02 · NOTE · BOOK3PRO laptop: Windows Update 26H2 restarted it overnight; GitHub fetches failed (curl 18) → repo git config http.version HTTP/1.1; Wi-Fi now fixed public DNS + IPv6 on (fiber).
 - 2026-12-02 · CLAIM · HL-B3a, HL-B3b (D46: headless layout/flow tests for every B3 screen added this week, before the Fri 4 Dec playtest).
+- 2026-12-02 · MERGE · HL-B3a @ 41dd7e6c · tables/ScreenHarness (shared headless base) + RecruitmentScreensLayoutTest (14: Candidates opinions/sort/compare/trial, Shortlist offer/remove/watch/withdraw/trial, Registrations) + ClubOfficeScreensLayoutTest (7: Authorities, Personal details, Signing proposal) at 1280x720 and 2560x1440 @1/@2. Bug fixed: Shortlist row with an open offer ran 149 px past the panel at 1280x720 (status + 4 buttons side by side) → stacked.
+- 2026-12-02 · FIX · develop red on BundleDuplicateKeysTest: 9 CRAM-WORLD keys (settings_tab_world, settings_world_*, newcareer_sum_*) appeared twice in all four bundles with identical values (a sync merge appended the block twice) → second copies removed. B3 now runs BundleDuplicateKeysTest after every develop sync.
+- 2026-12-02 · CLAIM · D46-B3 (stars on B3's rating surfaces, reusing WS's PerceptionStars/StarRating/FiguresMode).

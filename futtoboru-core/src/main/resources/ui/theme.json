@@ -202,6 +202,8 @@
     "settings.label.w": 220,
     "settings.select.w": 240,
     "settings.help.w": 600,
+    "soundtest.w": 384,
+    "soundtest.h": 216,
     "settings.dialog.w": 460,
     "newcareer.margin.x": 64,
     "newcareer.margin.top": 32,

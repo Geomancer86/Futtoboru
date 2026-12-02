@@ -31,6 +31,7 @@ import com.rndmodgames.PreferencesManager;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
@@ -114,6 +115,7 @@ public class SettingsScreen implements Screen {
     private final Futtoboru game;
     private final Stage stage;
     private ShellSkin skin;
+    private SoundTestPanel soundTest;
 
     /**
      * Screen that Back (and Esc) returns to: the main menu, or {@link Futtoboru#GAME_SCREEN} when opened from the
@@ -499,7 +501,10 @@ public class SettingsScreen implements Screen {
         if (current.getSeed() != null) {
             worldRow(pane, text("settings_world_seed"), Long.toString(current.getSeed()), help);
         }
-        // TODO(post-1.0): divergence, world source, economy / inflation, institution backing (one worldRow each)
+        String inflation = world.get(WorldOptions.INFLATION);
+        worldRow(pane, text("inflation"), inflation == null ? text("settings_world_unknown")
+                : text(Inflation.labelKey(inflation)), help);
+        // TODO(post-1.0): divergence, world source, institution backing (one worldRow each)
     }
 
     /** CRAM-WORLD: one static row of the World tab: label, value, "set when the career began" line */
@@ -540,6 +545,11 @@ public class SettingsScreen implements Screen {
                 Math.max(0, MatchGraphics.PIXEL_CHOICES.indexOf(model.get(MatchGraphics.PIXEL_SIZE))),
                 i -> change(MatchGraphics.PIXEL_SIZE, MatchGraphics.PIXEL_CHOICES.get(i)));
         row(pane, MatchGraphics.PIXEL_SIZE, text("settings_match_pixel"), pixel, text("settings_match_pixel_help"));
+
+        // CRAM-AUDIO-TEST: audition the candidate samples with their animation (never switches match audio on)
+        soundTest = new SoundTestPanel(skin);
+        pane.add();
+        pane.add(soundTest).colspan(2).left().padTop(UiTheme.space("md")).row();
     }
 
     /** a Match switch row: the label key, and its help line under the key plus {@code _help} */
@@ -1051,6 +1061,9 @@ public class SettingsScreen implements Screen {
     @Override
     public void dispose() {
         closeKeepDialog();
+        if (soundTest != null) {
+            soundTest.disposeSounds();
+        }
         stage.dispose();
         ShellSkin.release(skin);
         skin = null;

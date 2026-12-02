@@ -11112,9 +11112,10 @@
       "https://en.wikipedia.org/wiki/1892_Scottish_Cup_final",
       "https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players",
       "https://en.wikipedia.org/wiki/Willie_Maley",
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season"
     ],
-    "notes": "Born Newry Barracks, County Down; birth date from his own Wikipedia page. Seen in: celtic 1890-91, celtic 1891-92. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (2): 25 Mar 1893 v Ireland (Celtic Park) for Celtic; 1 Apr 1893 v England (Richmond Athletic Ground) for Celtic."
+    "notes": "Born Newry Barracks, County Down; birth date from his own Wikipedia page. Seen in: celtic 1890-91, celtic 1891-92. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (2): 25 Mar 1893 v Ireland (Celtic Park) for Celtic; 1 Apr 1893 v England (Richmond Athletic Ground) for Celtic. Merged duplicate willie-maley-1865. R-60: name as printed on the 1895-96 Manchester City season page; first name and birth not given there; placeholder 1865."
   },
   {
     "id": "willie-mason-1865",
@@ -39115,19 +39116,6 @@
       "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season"
     ],
     "notes": "R-60: name as printed on the 1895-96 Manchester City season page; first name and birth not given there; placeholder 1865. Nationality not shown on the page; the club's country is used."
-  },
-  {
-    "id": "willie-maley-1865",
-    "firstName": "Willie",
-    "lastName": "Maley",
-    "born": "1868-04-25",
-    "country": "ireland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season",
-      "https://en.wikipedia.org/wiki/Willie_Maley"
-    ],
-    "notes": "R-60: name as printed on the 1895-96 Manchester City season page; first name and birth not given there; placeholder 1865."
   },
   {
     "id": "arthur-mccabe-1865-2",
@@ -260214,22 +260202,6 @@
     "notes": "R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
-    "id": "sergio-vazquez-1865",
-    "firstName": "Sergio",
-    "lastName": "Vázquez",
-    "born": "1965-11-23",
-    "country": "chile",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
-      "https://en.wikipedia.org/wiki/Sergio_V%C3%A1zquez",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica; press-19930526-copa-libertadores-1993-final-second-leg-universidad-catolica-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
     "id": "andres-romero-1865",
     "firstName": "Andrés",
     "lastName": "Romero",
@@ -260432,22 +260404,6 @@
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
-    "id": "christian-bassedas-1865",
-    "firstName": "Christian",
-    "lastName": "Bassedas",
-    "born": "1973-02-16",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Christian_Bassedas",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
     "id": "marcelo-gomez-1865",
     "firstName": "Marcelo",
     "lastName": "Gómez",
@@ -260553,22 +260509,6 @@
     "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
-    "id": "juninho-paulista-1865",
-    "firstName": "Juninho",
-    "lastName": "Paulista",
-    "born": "1973-02-22",
-    "country": "brazil",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/Juninho_Paulista",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19931212-intercontinental-cup-1993-milan-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
     "id": "hector-almandoz-1865",
     "firstName": "Héctor",
     "lastName": "Almandoz",
@@ -260628,20 +260568,6 @@
     "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
-    "id": "ilija-najdoski-1865",
-    "firstName": "Ilija",
-    "lastName": "Najdoski",
-    "born": "1964-03-26",
-    "country": "serbia",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Ilija_Najdoski",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
     "id": "goran-vasilijevic-1865",
     "firstName": "Goran",
     "lastName": "Vasilijević",
@@ -260651,48 +260577,6 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
       "https://en.wikipedia.org/wiki/Goran_Vasilijevi%C4%87",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "sinisa-mihajlovic-1865",
-    "firstName": "Siniša",
-    "lastName": "Mihajlović",
-    "born": "1969-02-20",
-    "country": "serbia",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Sini%C5%A1a_Mihajlovi%C4%87",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "vlada-stosic-1865",
-    "firstName": "Vlada",
-    "lastName": "Stošić",
-    "born": "1965-01-31",
-    "country": "serbia",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Vlada_Sto%C5%A1i%C4%87",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "vladimir-jugovic-1865",
-    "firstName": "Vladimir",
-    "lastName": "Jugović",
-    "born": "1969-08-30",
-    "country": "serbia",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Vladimir_Jugovi%C4%87",
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
@@ -260739,164 +260623,6 @@
     "notes": "R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
-    "id": "albert-ferrer-1865",
-    "firstName": "Albert",
-    "lastName": "Ferrer",
-    "born": "1970-06-06",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Albert_Ferrer",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "guillermo-amor-1865",
-    "firstName": "Guillermo",
-    "lastName": "Amor",
-    "born": "1967-12-04",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Guillermo_Amor",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "pep-guardiola-1865",
-    "firstName": "Pep",
-    "lastName": "Guardiola",
-    "born": "1971-01-18",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Pep_Guardiola",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "txiki-begiristain-1865",
-    "firstName": "Txiki",
-    "lastName": "Begiristain",
-    "born": "1964-08-12",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Txiki_Begiristain",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "hristo-stoichkov-1865",
-    "firstName": "Hristo",
-    "lastName": "Stoichkov",
-    "born": "1966-02-08",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Hristo_Stoichkov",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "jon-andoni-goikoetxea-1865",
-    "firstName": "Jon",
-    "lastName": "Andoni Goikoetxea",
-    "born": "1965-10-21",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Jon_Andoni_Goikoetxea",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "miguel-angel-nadal-1865",
-    "firstName": "Miguel",
-    "lastName": "Ángel Nadal",
-    "born": "1966-07-28",
-    "country": "spain",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_Nadal",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "sebastiano-rossi-1865",
-    "firstName": "Sebastiano",
-    "lastName": "Rossi",
-    "born": "1964-07-20",
-    "country": "italy",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Sebastiano_Rossi",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "christian-panucci-1865",
-    "firstName": "Christian",
-    "lastName": "Panucci",
-    "born": "1973-04-12",
-    "country": "italy",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Christian_Panucci",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "demetrio-albertini-1865",
-    "firstName": "Demetrio",
-    "lastName": "Albertini",
-    "born": "1971-08-23",
-    "country": "italy",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Demetrio_Albertini",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "marcel-desailly-1865",
-    "firstName": "Marcel",
-    "lastName": "Desailly",
-    "born": "1968-09-07",
-    "country": "italy",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Marcel_Desailly",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
     "id": "alessandro-orlando-1865",
     "firstName": "Alessandro",
     "lastName": "Orlando",
@@ -260909,20 +260635,6 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
-  },
-  {
-    "id": "zvonimir-boban-1865",
-    "firstName": "Zvonimir",
-    "lastName": "Boban",
-    "born": "1968-10-08",
-    "country": "italy",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Zvonimir_Boban",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-226: named in the XI or substitutes of the staged events press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "stevan-stojanovic-1964",
@@ -260948,9 +260660,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Ilija_Najdoski",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup"
     ],
-    "notes": "R-227: birth 1964-03-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+    "notes": "R-227: birth 1964-03-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final. Merged duplicate ilija-najdoski-1865. R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "sinisa-mihajlovic-1969",
@@ -260962,9 +260675,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Siniša_Mihajlović",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Sini%C5%A1a_Mihajlovi%C4%87"
     ],
-    "notes": "R-227: birth 1969-02-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+    "notes": "R-227: birth 1969-02-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final. Merged duplicate sinisa-mihajlovic-1865. R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "slobodan-marovic-1964",
@@ -261004,9 +260719,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Vladimir_Jugović",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Vladimir_Jugovi%C4%87"
     ],
-    "notes": "R-227: birth 1969-08-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+    "notes": "R-227: birth 1969-08-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final. Merged duplicate vladimir-jugovic-1865. R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "vlada-stosic-1965",
@@ -261018,9 +260735,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Vlada_Stošić",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Vlada_Sto%C5%A1i%C4%87"
     ],
-    "notes": "R-227: birth 1965-01-31 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+    "notes": "R-227: birth 1965-01-31 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final. Merged duplicate vlada-stosic-1865. R-226: named in the XI or substitutes of the staged events press-19911208-intercontinental-cup-1991-red-star-belgrade-v-colo-colo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "pascal-olmeta-1961",
@@ -261158,9 +260877,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Marcel_Desailly",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final",
+      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
     ],
-    "notes": "R-227: birth 1968-09-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+    "notes": "R-227: birth 1968-09-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final. Merged duplicate marcel-desailly-1865. R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "franck-sauzee-1965",
@@ -261242,9 +260963,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Pep_Guardiola",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup"
     ],
-    "notes": "R-227: birth 1971-01-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+    "notes": "R-227: birth 1971-01-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final. Merged duplicate pep-guardiola-1865. R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "hristo-stoichkov-1966",
@@ -261256,9 +260978,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Hristo_Stoichkov",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup"
     ],
-    "notes": "R-227: birth 1966-02-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+    "notes": "R-227: birth 1966-02-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final. Merged duplicate hristo-stoichkov-1865. R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "albert-ferrer-1970",
@@ -261272,9 +260995,10 @@
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/1992_European_Cup_final",
       "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics",
-      "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+      "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup"
     ],
-    "notes": "R-227: birth 1970-06-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final. R-228: 1992 Barcelona Olympic football squad of Spain (gold); birth date as printed on the squads page, club as printed: Barcelona. Country = the national team."
+    "notes": "R-227: birth 1970-06-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final. R-228: 1992 Barcelona Olympic football squad of Spain (gold); birth date as printed on the squads page, club as printed: Barcelona. Country = the national team. Merged duplicate albert-ferrer-1865. R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "txiki-begiristain-1964",
@@ -261286,9 +261010,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Txiki_Begiristain",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup"
     ],
-    "notes": "R-227: birth 1964-08-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+    "notes": "R-227: birth 1964-08-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final. Merged duplicate txiki-begiristain-1865. R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "guillermo-amor-1967",
@@ -261300,9 +261025,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Guillermo_Amor",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1994_Champions_League_final"
+      "https://en.wikipedia.org/wiki/1994_Champions_League_final",
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup"
     ],
-    "notes": "R-227: birth 1967-12-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final."
+    "notes": "R-227: birth 1967-12-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final. Merged duplicate guillermo-amor-1865. R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "eusebio-sacristan-1964",
@@ -261328,9 +261054,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Miguel_Ángel_Nadal",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1994_Champions_League_final"
+      "https://en.wikipedia.org/wiki/1994_Champions_League_final",
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_Nadal"
     ],
-    "notes": "R-227: birth 1966-07-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final."
+    "notes": "R-227: birth 1966-07-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final. Merged duplicate miguel-angel-nadal-1865. R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "jon-andoni-goikoetxea-1965",
@@ -261342,9 +261070,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Jon_Andoni_Goikoetxea",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final",
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup"
     ],
-    "notes": "R-227: birth 1965-10-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+    "notes": "R-227: birth 1965-10-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final. Merged duplicate jon-andoni-goikoetxea-1865. R-226: named in the XI or substitutes of the staged events press-19921212-intercontinental-cup-1992-barcelona-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "quique-estebaranz-1965",
@@ -261468,9 +261197,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Sebastiano_Rossi",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final",
+      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
     ],
-    "notes": "R-227: birth 1964-07-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+    "notes": "R-227: birth 1964-07-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final. Merged duplicate sebastiano-rossi-1865. R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "demetrio-albertini-1971",
@@ -261482,9 +261213,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Demetrio_Albertini",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final",
+      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
     ],
-    "notes": "R-227: birth 1971-08-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+    "notes": "R-227: birth 1971-08-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final. Merged duplicate demetrio-albertini-1865. R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "gianluigi-lentini-1969",
@@ -261510,9 +261243,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Christian_Panucci",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1994_Champions_League_final"
+      "https://en.wikipedia.org/wiki/1994_Champions_League_final",
+      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
     ],
-    "notes": "R-227: birth 1973-04-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final."
+    "notes": "R-227: birth 1973-04-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final. Merged duplicate christian-panucci-1865. R-226: named in the XI or substitutes of the staged events press-19931212-intercontinental-cup-1993-milan-v-sao-paulo; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "zvonimir-boban-1968",
@@ -261524,9 +261259,10 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Zvonimir_Boban",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1994_Champions_League_final"
+      "https://en.wikipedia.org/wiki/1994_Champions_League_final",
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
     ],
-    "notes": "R-227: birth 1968-10-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final."
+    "notes": "R-227: birth 1968-10-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final. Merged duplicate zvonimir-boban-1865. R-226: named in the XI or substitutes of the staged events press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "stefano-eranio-1966",
@@ -264190,9 +263926,14 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1993",
+      "https://en.wikipedia.org/wiki/Sergio_V%C3%A1zquez",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Universidad Católica as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team."
+    "notes": "R-230: 1994 FIFA World Cup squad of Argentina (club Universidad Católica as printed; birth date as printed on the squads page, read through the fetch tool; a small model summarised the page). Country = the national team. Merged duplicate sergio-vazquez-1865. R-226: named in the XI or substitutes of the staged events press-19930519-copa-libertadores-1993-final-first-leg-sao-paulo-v-universidad-catolica; press-19930526-copa-libertadores-1993-final-second-leg-universidad-catolica-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "jose-chamot-1969",
@@ -267141,9 +266882,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Juninho_Paulista",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals"
     ],
-    "notes": "R-231: Wikidata birth date (SPARQL, exact English label, footballer, with Middlesbrough F.C. in his Wikidata club list as the page places him there); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the nation of his club (nationality not read). Seen at: middlesbrough 1996-97."
+    "notes": "R-231: Wikidata birth date (SPARQL, exact English label, footballer, with Middlesbrough F.C. in his Wikidata club list as the page places him there); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the nation of his club (nationality not read). Seen at: middlesbrough 1996-97. Merged duplicate juninho-paulista-1865. R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19931212-intercontinental-cup-1993-milan-v-sao-paulo. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "keith-branagan-1966",
@@ -268564,22 +268308,6 @@
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "matias-almeyda-1865",
-    "firstName": "Matías",
-    "lastName": "Almeyda",
-    "born": "1973-12-21",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Mat%C3%ADas_Almeyda"
-    ],
-    "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
     "id": "leonardo-astrada-1865",
     "firstName": "Leonardo",
     "lastName": "Astrada",
@@ -268612,22 +268340,6 @@
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "hernan-crespo-1865",
-    "firstName": "Hernán",
-    "lastName": "Crespo",
-    "born": "1975-07-05",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo"
-    ],
-    "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
     "id": "pablo-lavallen-1865",
     "firstName": "Pablo",
     "lastName": "Lavallén",
@@ -268640,22 +268352,6 @@
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/Pablo_Lavall%C3%A9n"
-    ],
-    "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "marcelo-gallardo-1865",
-    "firstName": "Marcelo",
-    "lastName": "Gallardo",
-    "born": "1976-01-18",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Marcelo_Gallardo"
     ],
     "notes": "R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -269814,20 +269510,6 @@
       "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
       "https://query.wikidata.org/sparql",
       "https://en.wikipedia.org/wiki/Martijn_Reuser"
-    ],
-    "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "nwankwo-kanu-1865",
-    "firstName": "Nwankwo",
-    "lastName": "Kanu",
-    "born": "1976-08-01",
-    "country": "nigeria",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Nwankwo_Kanu"
     ],
     "notes": "R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
@@ -272536,19 +272218,6 @@
     "notes": "R-236: birth not sourced (no unambiguous Wikidata row with a matching club): placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "taribo-west-1865",
-    "firstName": "Taribo",
-    "lastName": "West",
-    "born": "1974-03-26",
-    "country": "italy",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1998_UEFA_Cup_final",
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
-    ],
-    "notes": "R-236: birth not sourced (no unambiguous Wikidata row with a matching club): placeholder; nationality not printed (country of his club)."
-  },
-  {
     "id": "vincent-guerin-1965",
     "firstName": "Vincent",
     "lastName": "Guérin",
@@ -272672,9 +272341,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
-      "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+      "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/1998_UEFA_Cup_final",
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
     ],
-    "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 3, DF, birth date as printed on the squads page, club as printed: Auxerre. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+    "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 3, DF, birth date as printed on the squads page, club as printed: Auxerre. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event. Merged duplicate taribo-west-1865. R-236: birth not sourced (no unambiguous Wikidata row with a matching club): placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "nwankwo-kanu-1976",
@@ -272685,9 +272356,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
-      "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+      "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Nwankwo_Kanu"
     ],
-    "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 4, FW, birth date as printed on the squads page, club as printed: Ajax. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+    "notes": "R-237: 1996 Atlanta Olympic football squad of Nigeria (gold); no. 4, FW, birth date as printed on the squads page, club as printed: Ajax. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event. Merged duplicate nwankwo-kanu-1865. R-232: Intercontinental Cup 1995, Ajax (1995-11-28). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "tijani-babangida-1973",
@@ -272833,9 +272507,14 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
-      "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+      "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mat%C3%ADas_Almeyda"
     ],
-    "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 5, MF, birth date as printed on the squads page, club as printed: River Plate. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+    "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 5, MF, birth date as printed on the squads page, club as printed: River Plate. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event. Merged duplicate matias-almeyda-1865. R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "claudio-lopez-1974",
@@ -272860,9 +272539,14 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
-      "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+      "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Hern%C3%A1n_Crespo"
     ],
-    "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 9, FW, birth date as printed on the squads page, club as printed: Parma. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+    "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 9, FW, birth date as printed on the squads page, club as printed: Parma. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event. Merged duplicate hernan-crespo-1865. R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "hugo-morales-1974",
@@ -272927,9 +272611,14 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
-      "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+      "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Christian_Bassedas",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 15, MF, birth date as printed on the squads page, club as printed: Velez Sarsfield. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event."
+    "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 15, MF, birth date as printed on the squads page, club as printed: Velez Sarsfield. Country = the national team. Named in the XI or as a used substitute in the staged gold medal match event. Merged duplicate christian-bassedas-1865. R-226: named in the XI or substitutes of the staged events press-19940824-copa-libertadores-1994-final-first-leg-velez-sarsfield-v-sao-paulo; press-19940831-copa-libertadores-1994-final-second-leg-sao-paulo-v-velez-sarsfield; press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
   },
   {
     "id": "gustavo-lopez-1973",
@@ -272967,9 +272656,14 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
-      "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+      "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1996",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marcelo_Gallardo"
     ],
-    "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 18, MF, birth date as printed on the squads page, club as printed: River Plate. Country = the national team."
+    "notes": "R-237: 1996 Atlanta Olympic football squad of Argentina (silver); no. 18, MF, birth date as printed on the squads page, club as printed: River Plate. Country = the national team. Merged duplicate marcelo-gallardo-1865. R-232: Copa Libertadores 1996, Final, first leg, River Plate (1996-06-19). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "roy-lassiter-1969",
@@ -273377,22 +273071,6 @@
     "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "cesar-sampaio-1865",
-    "firstName": "César",
-    "lastName": "Sampaio",
-    "born": "1968-03-31",
-    "country": "brazil",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/C%C3%A9sar_Sampaio"
-    ],
-    "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
     "id": "chininha-sao-caetano-1865",
     "firstName": "",
     "lastName": "Chininha",
@@ -273519,36 +273197,6 @@
       "https://es.wikipedia.org/wiki/Copa_Libertadores_2002"
     ],
     "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (São Caetano). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "danilo-aceval-1865",
-    "firstName": "Danilo",
-    "lastName": "Aceval",
-    "born": "1975-09-15",
-    "country": "paraguay",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
-      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Danilo_Aceval"
-    ],
-    "notes": "R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "danny-higginbotham-1865",
-    "firstName": "Danny",
-    "lastName": "Higginbotham",
-    "born": "1978-12-29",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Danny_Higginbotham"
-    ],
-    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "dininho-sao-caetano-1865",
@@ -274003,20 +273651,6 @@
     "notes": "R-241: in the XI or bench printed for intercontinental-cup-2000-real-madrid-v-boca-juniors (2000-11-28) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "jaap-stam-1865",
-    "firstName": "Jaap",
-    "lastName": "Stam",
-    "born": "1972-07-17",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Jaap_Stam"
-    ],
-    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
     "id": "jackson-palmeiras-1865",
     "firstName": "",
     "lastName": "Jackson",
@@ -274273,20 +273907,6 @@
     "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "julio-cesar-enciso-1865",
-    "firstName": "Julio César",
-    "lastName": "Enciso",
-    "born": "1974-08-05",
-    "country": "paraguay",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Julio_C%C3%A9sar_Enciso_(footballer,_born_1974)"
-    ],
-    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
     "id": "julio-enciso-1865",
     "firstName": "Julio",
     "lastName": "Enciso",
@@ -274481,20 +274101,6 @@
     "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "massimo-taibi-1865",
-    "firstName": "Massimo",
-    "lastName": "Taibi",
-    "born": "1970-02-18",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Massimo_Taibi"
-    ],
-    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
     "id": "mauro-caballero-1865",
     "firstName": "Mauro",
     "lastName": "Caballero",
@@ -274553,20 +274159,6 @@
     "notes": "R-241: in the XI or bench printed for intercontinental-cup-2000-real-madrid-v-boca-juniors (2000-11-28) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "miguel-angel-benitez-1865",
-    "firstName": "Miguel Ángel",
-    "lastName": "Benítez",
-    "born": "1970-05-19",
-    "country": "paraguay",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_Ben%C3%ADtez_(footballer)"
-    ],
-    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
     "id": "miguel-benitez-1865",
     "firstName": "Miguel",
     "lastName": "Benítez",
@@ -274593,20 +274185,6 @@
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1999"
     ],
     "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Deportivo Cali). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "mikael-silvestre-1865",
-    "firstName": "Mikaël",
-    "lastName": "Silvestre",
-    "born": "1977-08-09",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Mika%C3%ABl_Silvestre"
-    ],
-    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "nelson-zelaya-1865",
@@ -274794,20 +274372,6 @@
     "notes": "R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
-    "id": "owen-hargreaves-1865",
-    "firstName": "Owen",
-    "lastName": "Hargreaves",
-    "born": "1981-01-20",
-    "country": "germany",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Owen_Hargreaves"
-    ],
-    "notes": "R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
     "id": "pablo-galdames-1865",
     "firstName": "Pablo",
     "lastName": "Galdames",
@@ -274850,20 +274414,6 @@
       "https://es.wikipedia.org/wiki/Copa_Libertadores_2000"
     ],
     "notes": "R-241: in the XI or bench printed for copa-libertadores-2000-final-first-leg-boca-juniors-v-palmei (2000-06-14) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "quinton-fortune-1865",
-    "firstName": "Quinton",
-    "lastName": "Fortune",
-    "born": "1977-05-21",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Quinton_Fortune"
-    ],
-    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "rafael-dudamel-1865",
@@ -275048,20 +274598,6 @@
       "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup"
     ],
     "notes": "R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Real Madrid). Birth not sourced yet: placeholder; nationality not printed (country of his club). Other staged men with this exact name were not merged (ronaldo-1865, ronaldo-1976)."
-  },
-  {
-    "id": "ronnie-wallwork-1865",
-    "firstName": "Ronnie",
-    "lastName": "Wallwork",
-    "born": "1977-09-10",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
-      "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/Ronnie_Wallwork"
-    ],
-    "notes": "R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "roque-junior-1865",
@@ -275497,9 +275033,14 @@
     "country": "brazil",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1999",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/C%C3%A9sar_Sampaio"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of Brazil, shirt 5 (club Yokohama Flügels as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of Brazil, shirt 5 (club Yokohama Flügels as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. Merged duplicate cesar-sampaio-1865. R-241: in the XI or bench printed for copa-libertadores-1999-final-first-leg-deportivo-cali-v-palm (1999-06-02) (Palmeiras). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "giovanni-1972",
@@ -275785,9 +275326,11 @@
     "country": "norway",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Ronny_Johnsen",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of Norway, shirt 3 (club Manchester United as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of Norway, shirt 3 (club Manchester United as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-242: birth 1969-06-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
   },
   {
     "id": "stale-solbakken-1968",
@@ -275821,9 +275364,11 @@
     "country": "norway",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Espen_Baardsen",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of Norway, shirt 13 (club Tottenham Hotspur as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of Norway, shirt 13 (club Tottenham Hotspur as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-242: birth 1977-12-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
   },
   {
     "id": "vegard-heggem-1975",
@@ -275917,9 +275462,11 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Matt_Elliott",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of Scotland, shirt 18 (club Leicester City as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of Scotland, shirt 18 (club Leicester City as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-242: birth 1968-11-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
   },
   {
     "id": "jonathan-gould-1968",
@@ -276613,9 +276160,11 @@
     "country": "denmark",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Allan_Nielsen",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of Denmark, shirt 7 (club Tottenham Hotspur as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of Denmark, shirt 7 (club Tottenham Hotspur as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-242: birth 1971-03-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
   },
   {
     "id": "per-frandsen-1970",
@@ -276817,9 +276366,11 @@
     "country": "france",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Robert_Pires",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of France, shirt 11 (club Metz as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of France, shirt 11 (club Metz as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-242: birth 1973-10-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
   },
   {
     "id": "thierry-henry-1977",
@@ -276829,9 +276380,11 @@
     "country": "france",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Thierry_Henry",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of France, shirt 12 (club Monaco as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of France, shirt 12 (club Monaco as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-242: birth 1977-08-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
   },
   {
     "id": "bernard-diomede-1974",
@@ -277213,9 +276766,12 @@
     "country": "south-africa",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Quinton_Fortune",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of South Africa, shirt 7 (club Atlético Madrid as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of South Africa, shirt 7 (club Atlético Madrid as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-242: birth 1977-05-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231. Merged duplicate quinton-fortune-1865. R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "alfred-phiri-1974",
@@ -277681,9 +277237,14 @@
     "country": "paraguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2002",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Danilo_Aceval"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of Paraguay, shirt 12 (club Unión de Santa Fe as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of Paraguay, shirt 12 (club Unión de Santa Fe as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. Merged duplicate danilo-aceval-1865. R-241: in the XI or bench printed for copa-libertadores-2002-final-first-leg-olimpia-v-sao-caetano (2002-07-24) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "carlos-paredes-1976",
@@ -277717,9 +277278,12 @@
     "country": "paraguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_Ben%C3%ADtez_(footballer)"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of Paraguay, shirt 15 (club Espanyol as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of Paraguay, shirt 15 (club Espanyol as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. Merged duplicate miguel-angel-benitez-1865. R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "julio-cesar-enciso-1974",
@@ -277729,9 +277293,12 @@
     "country": "paraguay",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Julio_C%C3%A9sar_Enciso_(footballer,_born_1974)"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of Paraguay, shirt 16 (club Internacional as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of Paraguay, shirt 16 (club Internacional as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. Merged duplicate julio-cesar-enciso-1865. R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "hugo-brizuela-1969",
@@ -278197,9 +277764,12 @@
     "country": "netherlands",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Jaap_Stam",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of Netherlands, shirt 3 (club PSV Eindhoven as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of Netherlands, shirt 3 (club PSV Eindhoven as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-242: birth 1972-07-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231. Merged duplicate jaap-stam-1865. R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "phillip-cocu-1970",
@@ -278221,9 +277791,11 @@
     "country": "netherlands",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Boudewijn_Zenden",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of Netherlands, shirt 12 (club PSV Eindhoven as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of Netherlands, shirt 12 (club PSV Eindhoven as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-242: birth 1976-08-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
   },
   {
     "id": "andre-ooijer-1974",
@@ -278269,9 +277841,11 @@
     "country": "netherlands",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Jimmy_Floyd_Hasselbaink",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of Netherlands, shirt 21 (club Leeds United as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of Netherlands, shirt 21 (club Leeds United as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-242: birth 1972-03-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
   },
   {
     "id": "kim-byung-ji-1970",
@@ -278917,9 +278491,11 @@
     "country": "serbia",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Slavisa_Jokanovic",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of FR Yugoslavia, shirt 4 (club Tenerife as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of FR Yugoslavia, shirt 4 (club Tenerife as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-242: birth 1968-08-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
   },
   {
     "id": "miroslav-ukic-1966",
@@ -279685,9 +279261,11 @@
     "country": "croatia",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Silvio_Maric",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-239: 1998 FIFA World Cup squad of Croatia, shirt 11 (club Croatia Zagreb as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+    "notes": "R-239: 1998 FIFA World Cup squad of Croatia, shirt 11 (club Croatia Zagreb as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-242: birth 1975-03-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Newcastle United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
   },
   {
     "id": "marijan-mrmic-1965",
@@ -280324,5 +279902,1693 @@
       "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
     ],
     "notes": "R-239: 1998 FIFA World Cup squad of Japan, shirt 22 (club Nagoya Grampus Eight as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team."
+  },
+  {
+    "id": "alan-mahon-1978",
+    "firstName": "Alan",
+    "lastName": "Mahon",
+    "born": "1978-04-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Mahon",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1978-04-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "alan-morgan-1973",
+    "firstName": "Alan",
+    "lastName": "Morgan",
+    "born": "1973-11-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Morgan",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-11-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "andrew-johnson-1981",
+    "firstName": "Andrew",
+    "lastName": "Johnson",
+    "born": "1981-02-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Johnson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1981-02-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "andy-griffin-1979",
+    "firstName": "Andy",
+    "lastName": "Griffin",
+    "born": "1979-03-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Griffin",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1979-03-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Newcastle United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "andy-impey-1971",
+    "firstName": "Andy",
+    "lastName": "Impey",
+    "born": "1971-09-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Impey",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1971-09-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "andy-parkinson-1979",
+    "firstName": "Andy",
+    "lastName": "Parkinson",
+    "born": "1979-05-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Parkinson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1979-05-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "andy-sinton-1966",
+    "firstName": "Andy",
+    "lastName": "Sinton",
+    "born": "1966-03-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Sinton",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1966-03-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "andy-thompson-1967",
+    "firstName": "Andy",
+    "lastName": "Thompson",
+    "born": "1967-11-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Thompson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1967-11-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "anthony-gardner-1980",
+    "firstName": "Anthony",
+    "lastName": "Gardner",
+    "born": "1980-09-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anthony_Gardner",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1980-09-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "ashley-cole-1980",
+    "firstName": "Ashley",
+    "lastName": "Cole",
+    "born": "1980-12-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashley_Cole",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1980-12-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, Arsenal (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "ben-thatcher-1975",
+    "firstName": "Ben",
+    "lastName": "Thatcher",
+    "born": "1975-11-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ben_Thatcher",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1975-11-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "benito-carbone-1971",
+    "firstName": "Benito",
+    "lastName": "Carbone",
+    "born": "1971-08-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Benito_Carbone",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1971-08-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "bernard-lambourde-1971",
+    "firstName": "Bernard",
+    "lastName": "Lambourde",
+    "born": "1971-05-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bernard_Lambourde",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1971-05-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "bryan-hughes-1976",
+    "firstName": "Bryan",
+    "lastName": "Hughes",
+    "born": "1976-06-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bryan_Hughes",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1976-06-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "carlo-cudicini-1973",
+    "firstName": "Carlo",
+    "lastName": "Cudicini",
+    "born": "1973-09-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlo_Cudicini",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-09-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "chris-armstrong-1971",
+    "firstName": "Chris",
+    "lastName": "Armstrong",
+    "born": "1971-06-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chris_Armstrong",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1971-06-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "chris-perry-1973",
+    "firstName": "Chris",
+    "lastName": "Perry",
+    "born": "1973-04-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chris_Perry",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-04-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "chris-powell-1969",
+    "firstName": "Chris",
+    "lastName": "Powell",
+    "born": "1969-09-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chris_Powell",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1969-09-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Charlton Athletic (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "clint-hill-1978",
+    "firstName": "Clint",
+    "lastName": "Hill",
+    "born": "1978-10-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clint_Hill",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1978-10-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "damien-duff-1979",
+    "firstName": "Damien",
+    "lastName": "Duff",
+    "born": "1979-03-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Damien_Duff",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1979-03-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "danny-higginbotham-1978",
+    "firstName": "Danny",
+    "lastName": "Higginbotham",
+    "born": "1978-12-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_Higginbotham",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup"
+    ],
+    "notes": "R-242: birth 1978-12-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231. Merged duplicate danny-higginbotham-1865. R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "danny-mills-1977",
+    "firstName": "Danny",
+    "lastName": "Mills",
+    "born": "1977-05-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_Mills",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1977-05-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leeds United (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "danny-murphy-1977",
+    "firstName": "Danny",
+    "lastName": "Murphy",
+    "born": "1977-03-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_Murphy",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1977-03-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, Liverpool (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "danny-sonner-1972",
+    "firstName": "Danny",
+    "lastName": "Sonner",
+    "born": "1972-01-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_Sonner",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1972-01-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "darius-vassell-1980",
+    "firstName": "Darius",
+    "lastName": "Vassell",
+    "born": "1980-06-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darius_Vassell",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1980-06-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "darren-purse-1977",
+    "firstName": "Darren",
+    "lastName": "Purse",
+    "born": "1977-02-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darren_Purse",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1977-02-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "dave-challinor-1975",
+    "firstName": "Dave",
+    "lastName": "Challinor",
+    "born": "1975-10-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Challinor",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1975-10-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "david-dunn-1979",
+    "firstName": "David",
+    "lastName": "Dunn",
+    "born": "1979-12-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Dunn",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1979-12-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "david-ginola-1967",
+    "firstName": "David",
+    "lastName": "Ginola",
+    "born": "1967-01-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Ginola",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1967-01-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "david-holdsworth-1968",
+    "firstName": "David",
+    "lastName": "Holdsworth",
+    "born": "1968-11-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Holdsworth",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1968-11-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "dele-adebola-1975",
+    "firstName": "Dele",
+    "lastName": "Adebola",
+    "born": "1975-06-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dele_Adebola",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1975-06-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "eidur-gudjohnsen-1978",
+    "firstName": "Eidur",
+    "lastName": "Gudjohnsen",
+    "born": "1978-09-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eidur_Gudjohnsen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1978-09-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "freddie-ljungberg-1977",
+    "firstName": "Freddie",
+    "lastName": "Ljungberg",
+    "born": "1977-04-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Freddie_Ljungberg",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1977-04-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "gareth-barry-1981",
+    "firstName": "Gareth",
+    "lastName": "Barry",
+    "born": "1981-02-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gareth_Barry",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1981-02-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, Aston Villa (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "gareth-roberts-1978",
+    "firstName": "Gareth",
+    "lastName": "Roberts",
+    "born": "1978-02-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gareth_Roberts",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1978-02-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "gary-jones-1975",
+    "firstName": "Gary",
+    "lastName": "Jones",
+    "born": "1975-05-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gary_Jones",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1975-05-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "geoff-horsfield-1973",
+    "firstName": "Geoff",
+    "lastName": "Horsfield",
+    "born": "1973-11-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geoff_Horsfield",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-11-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "george-boateng-1975",
+    "firstName": "George",
+    "lastName": "Boateng",
+    "born": "1975-09-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Boateng",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1975-09-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "george-weah-1966",
+    "firstName": "George",
+    "lastName": "Weah",
+    "born": "1966-10-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Weah",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1966-10-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "gerry-taggart-1970",
+    "firstName": "Gerry",
+    "lastName": "Taggart",
+    "born": "1970-10-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gerry_Taggart",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1970-10-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "gregory-vignal-1981",
+    "firstName": "Gregory",
+    "lastName": "Vignal",
+    "born": "1981-07-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gregory_Vignal",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1981-07-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "ian-bennett-1971",
+    "firstName": "Ian",
+    "lastName": "Bennett",
+    "born": "1971-10-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ian_Bennett",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1971-10-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "ian-marshall-1966",
+    "firstName": "Ian",
+    "lastName": "Marshall",
+    "born": "1966-03-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ian_Marshall",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1966-03-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "igor-biscan-1978",
+    "firstName": "Igor",
+    "lastName": "Biscan",
+    "born": "1978-05-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Igor_Biscan",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1978-05-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "jamie-carragher-1978",
+    "firstName": "Jamie",
+    "lastName": "Carragher",
+    "born": "1978-01-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jamie_Carragher",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1978-01-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, Liverpool (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "jesper-blomqvist-1974",
+    "firstName": "Jesper",
+    "lastName": "Blomqvist",
+    "born": "1974-02-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jesper_Blomqvist",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1974-02-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "jesper-gronkjaer-1977",
+    "firstName": "Jesper",
+    "lastName": "Gronkjaer",
+    "born": "1977-08-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jesper_Gronkjaer",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1977-08-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "jlloyd-samuel-1981",
+    "firstName": "Jlloyd",
+    "lastName": "Samuel",
+    "born": "1981-03-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jlloyd_Samuel",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1981-03-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "joe-cole-1981",
+    "firstName": "Joe",
+    "lastName": "Cole",
+    "born": "1981-11-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Cole",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1981-11-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds West Ham United (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "joe-murphy-1981",
+    "firstName": "Joe",
+    "lastName": "Murphy",
+    "born": "1981-08-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Murphy",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1981-08-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "john-achterberg-1971",
+    "firstName": "John",
+    "lastName": "Achterberg",
+    "born": "1971-07-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Achterberg",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1971-07-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "john-arne-riise-1980",
+    "firstName": "John Arne",
+    "lastName": "Riise",
+    "born": "1980-09-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Arne_Riise",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1980-09-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "john-curtis-1978",
+    "firstName": "John",
+    "lastName": "Curtis",
+    "born": "1978-09-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Curtis",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1978-09-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "john-terry-1980",
+    "firstName": "John",
+    "lastName": "Terry",
+    "born": "1980-12-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Terry",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1980-12-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "jon-harley-1979",
+    "firstName": "Jon",
+    "lastName": "Harley",
+    "born": "1979-09-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jon_Harley",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1979-09-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "jon-mccarthy-1970",
+    "firstName": "Jon",
+    "lastName": "McCarthy",
+    "born": "1970-08-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jon_McCarthy",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1970-08-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "jonathan-greening-1979",
+    "firstName": "Jonathan",
+    "lastName": "Greening",
+    "born": "1979-01-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jonathan_Greening",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1979-01-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "jonathan-woodgate-1865",
+    "firstName": "Jonathan",
+    "lastName": "Woodgate",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jonathan_Woodgate"
+    ],
+    "notes": "R-242: no birth staged: no usable Wikidata row for the exact label with a club a page places him at, or no page places him at a club; 1865 placeholder as in core."
+  },
+  {
+    "id": "jordi-cruyff-1974",
+    "firstName": "Jordi",
+    "lastName": "Cruyff",
+    "born": "1974-02-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jordi_Cruyff",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1974-02-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "jose-dominguez-1974",
+    "firstName": "Jose",
+    "lastName": "Dominguez",
+    "born": "1974-02-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jose_Dominguez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1974-02-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "julian-joachim-1974",
+    "firstName": "Julian",
+    "lastName": "Joachim",
+    "born": "1974-09-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Julian_Joachim",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1974-09-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "kanu-1865",
+    "firstName": "",
+    "lastName": "Kanu",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kanu"
+    ],
+    "notes": "R-242: no birth staged: a one-name player printed without a given name (not inferred); 1865 placeholder as in core."
+  },
+  {
+    "id": "keith-gillespie-1975",
+    "firstName": "Keith",
+    "lastName": "Gillespie",
+    "born": "1975-02-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Keith_Gillespie",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1975-02-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "kevin-phillips-1973",
+    "firstName": "Kevin",
+    "lastName": "Phillips",
+    "born": "1973-07-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kevin_Phillips",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-07-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Sunderland (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "kieron-dyer-1978",
+    "firstName": "Kieron",
+    "lastName": "Dyer",
+    "born": "1978-12-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kieron_Dyer",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1978-12-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Newcastle United (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "lauren-1865",
+    "firstName": "",
+    "lastName": "Lauren",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lauren"
+    ],
+    "notes": "R-242: no birth staged: a one-name player printed without a given name (not inferred); 1865 placeholder as in core."
+  },
+  {
+    "id": "ledley-king-1980",
+    "firstName": "Ledley",
+    "lastName": "King",
+    "born": "1980-10-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ledley_King",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1980-10-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, Tottenham Hotspur (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "lee-hendrie-1977",
+    "firstName": "Lee",
+    "lastName": "Hendrie",
+    "born": "1977-05-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lee_Hendrie",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1977-05-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "luke-young-1979",
+    "firstName": "Luke",
+    "lastName": "Young",
+    "born": "1979-07-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luke_Young",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1979-07-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "marcelo-1865",
+    "firstName": "",
+    "lastName": "Marcelo",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcelo"
+    ],
+    "notes": "R-242: no birth staged: a one-name player printed without a given name (not inferred); 1865 placeholder as in core."
+  },
+  {
+    "id": "mario-melchiot-1976",
+    "firstName": "Mario",
+    "lastName": "Melchiot",
+    "born": "1976-11-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Melchiot",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1976-11-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "mark-delaney-1976",
+    "firstName": "Mark",
+    "lastName": "Delaney",
+    "born": "1976-05-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mark_Delaney",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1976-05-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "mark-wilson-1979",
+    "firstName": "Mark",
+    "lastName": "Wilson",
+    "born": "1979-02-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mark_Wilson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1979-02-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "martin-grainger-1972",
+    "firstName": "Martin",
+    "lastName": "Grainger",
+    "born": "1972-08-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Grainger",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1972-08-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "martin-o-connor-1967",
+    "firstName": "Martin",
+    "lastName": "O'Connor",
+    "born": "1967-12-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_O'Connor",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1967-12-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "martin-taylor-1979",
+    "firstName": "Martin",
+    "lastName": "Taylor",
+    "born": "1979-11-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Taylor",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1979-11-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "massimo-taibi-1970",
+    "firstName": "Massimo",
+    "lastName": "Taibi",
+    "born": "1970-02-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Massimo_Taibi",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup"
+    ],
+    "notes": "R-242: birth 1970-02-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231. Merged duplicate massimo-taibi-1865. R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "matt-jansen-1977",
+    "firstName": "Matt",
+    "lastName": "Jansen",
+    "born": "1977-10-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_Jansen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1977-10-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "mauricio-taricco-1973",
+    "firstName": "Mauricio",
+    "lastName": "Taricco",
+    "born": "1973-03-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mauricio_Taricco",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-03-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "michael-black-1976",
+    "firstName": "Michael",
+    "lastName": "Black",
+    "born": "1976-10-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Black",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1976-10-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "michael-carrick-1981",
+    "firstName": "Michael",
+    "lastName": "Carrick",
+    "born": "1981-07-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Carrick",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1981-07-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds West Ham United (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "michael-gray-1865",
+    "firstName": "Michael",
+    "lastName": "Gray",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Gray"
+    ],
+    "notes": "R-242: no birth staged: no usable Wikidata row for the exact label with a club a page places him at, or no page places him at a club; 1865 placeholder as in core."
+  },
+  {
+    "id": "michael-johnson-1973",
+    "firstName": "Michael",
+    "lastName": "Johnson",
+    "born": "1973-07-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Johnson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-07-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "michael-ricketts-1978",
+    "firstName": "Michael",
+    "lastName": "Ricketts",
+    "born": "1978-12-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Ricketts",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1978-12-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Bolton Wanderers (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "mikael-silvestre-1977",
+    "firstName": "Mikael",
+    "lastName": "Silvestre",
+    "born": "1977-08-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mikael_Silvestre",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Mika%C3%ABl_Silvestre"
+    ],
+    "notes": "R-242: birth 1977-08-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231. Merged duplicate mikael-silvestre-1865. R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "nick-culkin-1978",
+    "firstName": "Nick",
+    "lastName": "Culkin",
+    "born": "1978-07-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nick_Culkin",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1978-07-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "nicky-eaden-1972",
+    "firstName": "Nicky",
+    "lastName": "Eaden",
+    "born": "1972-12-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicky_Eaden",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1972-12-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "nils-eric-johansson-1980",
+    "firstName": "Nils-Eric",
+    "lastName": "Johansson",
+    "born": "1980-01-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nils-Eric_Johansson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1980-01-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "ole-gunnar-solskjaer-1973",
+    "firstName": "Ole Gunnar",
+    "lastName": "Solskjaer",
+    "born": "1973-02-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ole_Gunnar_Solskjaer",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-02-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "oleh-luzhnyi-1968",
+    "firstName": "Oleh",
+    "lastName": "Luzhnyi",
+    "born": "1968-08-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oleh_Luzhnyi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1968-08-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "owen-hargreaves-1981",
+    "firstName": "Owen",
+    "lastName": "Hargreaves",
+    "born": "1981-01-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Owen_Hargreaves",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup"
+    ],
+    "notes": "R-242: birth 1981-01-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Bayern Munich (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231. Merged duplicate owen-hargreaves-1865. R-241: in the XI or bench printed for intercontinental-cup-2001-bayern-munich-v-boca-juniors (2001-11-27) (Bayern Munich). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "patrik-berger-1973",
+    "firstName": "Patrik",
+    "lastName": "Berger",
+    "born": "1973-11-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Patrik_Berger",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-11-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "pegguy-arphexad-1973",
+    "firstName": "Pegguy",
+    "lastName": "Arphexad",
+    "born": "1973-05-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pegguy_Arphexad",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-05-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "peter-enckelman-1977",
+    "firstName": "Peter",
+    "lastName": "Enckelman",
+    "born": "1977-03-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Enckelman",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1977-03-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "phil-gilchrist-1973",
+    "firstName": "Phil",
+    "lastName": "Gilchrist",
+    "born": "1973-08-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phil_Gilchrist",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-08-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "raimond-van-der-gouw-1963",
+    "firstName": "Raimond",
+    "lastName": "van der Gouw",
+    "born": "1963-03-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raimond_van_der_Gouw",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1963-03-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "ramon-vega-1971",
+    "firstName": "Ramon",
+    "lastName": "Vega",
+    "born": "1971-06-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ramon_Vega",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1971-06-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "reuben-hazell-1979",
+    "firstName": "Reuben",
+    "lastName": "Hazell",
+    "born": "1979-04-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reuben_Hazell",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1979-04-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "richard-wright-1977",
+    "firstName": "Richard",
+    "lastName": "Wright",
+    "born": "1977-11-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_Wright",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1977-11-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, Ipswich Town (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "robbie-savage-1974",
+    "firstName": "Robbie",
+    "lastName": "Savage",
+    "born": "1974-10-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robbie_Savage",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1974-10-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "robert-ullathorne-1971",
+    "firstName": "Robert",
+    "lastName": "Ullathorne",
+    "born": "1971-10-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Ullathorne",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1971-10-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "ronnie-wallwork-1977",
+    "firstName": "Ronnie",
+    "lastName": "Wallwork",
+    "born": "1977-09-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ronnie_Wallwork",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup"
+    ],
+    "notes": "R-242: birth 1977-09-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231. Merged duplicate ronnie-wallwork-1865. R-241: in the XI or bench printed for intercontinental-cup-1999-manchester-united-v-palmeiras (1999-11-30) (Manchester United). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "sami-hyypia-1973",
+    "firstName": "Sami",
+    "lastName": "Hyypia",
+    "born": "1973-10-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sami_Hyypia",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-10-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "sander-westerveld-1974",
+    "firstName": "Sander",
+    "lastName": "Westerveld",
+    "born": "1974-10-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sander_Westerveld",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1974-10-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "serhii-rebrov-1974",
+    "firstName": "Serhii",
+    "lastName": "Rebrov",
+    "born": "1974-06-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Serhii_Rebrov",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1974-06-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "seth-johnson-1865",
+    "firstName": "Seth",
+    "lastName": "Johnson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seth_Johnson"
+    ],
+    "notes": "R-242: no birth staged: no usable Wikidata row for the exact label with a club a page places him at, or no page places him at a club; 1865 placeholder as in core."
+  },
+  {
+    "id": "simon-davies-1979",
+    "firstName": "Simon",
+    "lastName": "Davies",
+    "born": "1979-10-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Simon_Davies",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1979-10-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "stan-lazaridis-1972",
+    "firstName": "Stan",
+    "lastName": "Lazaridis",
+    "born": "1972-08-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stan_Lazaridis",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1972-08-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "stefan-malz-1972",
+    "firstName": "Stefan",
+    "lastName": "Malz",
+    "born": "1972-06-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stefan_Malz",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1972-06-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "stefan-oakes-1978",
+    "firstName": "Stefan",
+    "lastName": "Oakes",
+    "born": "1978-09-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stefan_Oakes",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1978-09-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "steffen-iversen-1976",
+    "firstName": "Steffen",
+    "lastName": "Iversen",
+    "born": "1976-11-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steffen_Iversen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1976-11-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "stephane-henchoz-1974",
+    "firstName": "Stephane",
+    "lastName": "Henchoz",
+    "born": "1974-09-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stephane_Henchoz",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1974-09-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "stephen-carr-1976",
+    "firstName": "Stephen",
+    "lastName": "Carr",
+    "born": "1976-08-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stephen_Carr",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1976-08-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "stephen-glass-1976",
+    "firstName": "Stephen",
+    "lastName": "Glass",
+    "born": "1976-05-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stephen_Glass",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1976-05-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Newcastle United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "steve-guppy-1969",
+    "firstName": "Steve",
+    "lastName": "Guppy",
+    "born": "1969-03-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steve_Guppy",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1969-03-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "steve-harper-1975",
+    "firstName": "Steve",
+    "lastName": "Harper",
+    "born": "1975-03-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steve_Harper",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1975-03-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Newcastle United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "steve-yates-1970",
+    "firstName": "Steve",
+    "lastName": "Yates",
+    "born": "1970-01-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steve_Yates",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1970-01-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "steven-gerrard-1980",
+    "firstName": "Steven",
+    "lastName": "Gerrard",
+    "born": "1980-05-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steven_Gerrard",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1980-05-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, Liverpool (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "stig-inge-bjornebye-1969-2",
+    "firstName": "Stig Inge",
+    "lastName": "Bjornebye",
+    "born": "1969-12-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stig_Inge_Bjornebye",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1969-12-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "stuart-campbell-1977",
+    "firstName": "Stuart",
+    "lastName": "Campbell",
+    "born": "1977-12-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stuart_Campbell",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1977-12-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "sylvain-wiltord-1974",
+    "firstName": "Sylvain",
+    "lastName": "Wiltord",
+    "born": "1974-05-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sylvain_Wiltord",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1974-05-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "sylvinho-1865",
+    "firstName": "",
+    "lastName": "Sylvinho",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sylvinho"
+    ],
+    "notes": "R-242: no birth staged: a one-name player printed without a given name (not inferred); 1865 placeholder as in core."
+  },
+  {
+    "id": "theodoros-zagorakis-1971",
+    "firstName": "Theodoros",
+    "lastName": "Zagorakis",
+    "born": "1971-10-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theodoros_Zagorakis",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1971-10-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "tim-sherwood-1969",
+    "firstName": "Tim",
+    "lastName": "Sherwood",
+    "born": "1969-02-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tim_Sherwood",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1969-02-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "trevor-sinclair-1973",
+    "firstName": "Trevor",
+    "lastName": "Sinclair",
+    "born": "1973-03-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trevor_Sinclair",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-03-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds West Ham United (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "vladimir-smicer-1973",
+    "firstName": "Vladimir",
+    "lastName": "Smicer",
+    "born": "1973-05-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vladimir_Smicer",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1973-05-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "wayne-bridge-1980",
+    "firstName": "Wayne",
+    "lastName": "Bridge",
+    "born": "1980-08-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wayne_Bridge",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1980-08-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Southampton (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "wes-brown-1979",
+    "firstName": "Wes",
+    "lastName": "Brown",
+    "born": "1979-10-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wes_Brown",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1979-10-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, Manchester United (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "william-gallas-1977",
+    "firstName": "William",
+    "lastName": "Gallas",
+    "born": "1977-08-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Gallas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-242: birth 1977-08-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+  },
+  {
+    "id": "yordi-1865",
+    "firstName": "",
+    "lastName": "Yordi",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yordi"
+    ],
+    "notes": "R-242: no birth staged: a one-name player printed without a given name (not inferred); 1865 placeholder as in core."
   }
 ]
