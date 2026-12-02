@@ -36,3 +36,11 @@ Note: several strings are one club (Beroe and Beroe Stara Zagora, Jiul Petroșan
 
 ## Sources (fetch tool)
 en.wikipedia club pages (URL in each record's `sources`).
+
+## Fold (R-268, 2026-12-02)
+- `incoming/R-268/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 64 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 63 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 64 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 64 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

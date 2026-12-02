@@ -26,3 +26,9 @@ Validated: `python tools/data/staging.py validate --incoming R-267` -> 0 errors.
 1. Wikidata births for MLS Cup 2007/2008/2010 and A-League Grand Final men; club pages en + es (Pachuca, Toluca, Monterrey, Jeonbuk, Seongnam, Sydney FC, Melbourne Victory, Urawa, Gamba Osaka, Etoile du Sahel, TP Mazembe).
 2. MLS playoffs 2007-10, Mexican liguilla 2008-09 to 2009-10, K League playoffs, A-League finals series pages.
 3. CONCACAF Champions League 2007-10, Israeli 2009-10 playoff tables.
+
+## Fold (R-267, 2026-12-02)
+- `incoming/R-267/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 254 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 49 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -629,3 +629,4 @@
 - 2026-12-02 · MERGE · R-264 @ 4128b685, folded · Scotland/Wales/Ireland 2006-10; age check pulled 2 wrong-namesake entries (Danny Wilson) to review; validate 0 errors; branch deleted (D49). CLAIM R-267 rest of the world 2006-10.
 - 2026-12-02 · MERGE · R-266 @ 1b554d1c, folded · Europe's other leagues + cup finals 2006-10; validate 0 errors; branch deleted (D49). CLAIM R-268 European club gap fill 2.
 - 2026-12-02 · MERGE · R-265 @ 03462ce7 (partial), folded (6 merges, 1 age-review pull) · South America 2007-10; validate 0 errors; branch deleted (D49). CLAIM R-269 South America tables 2007-10 + clubs + 2 age-review men.
+- 2026-12-02 · MERGE · R-268 @ 2790312a and R-267 @ 922575fa (partial), folded · 63 European clubs + rest of the world 2006-10; schema proposal §9 (refounded clubs) for the producer; validate 0 errors; branches deleted (D49). CLAIM R-270 England 2010-14, R-271 2010 World Cup.

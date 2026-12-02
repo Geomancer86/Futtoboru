@@ -121,3 +121,13 @@ Core `countries.json` has no Yugoslavia (Kingdom of Serbs, Croats and Slovenes 1
 (`yugoslavia` 1918-1992, later also `czechoslovakia`, `ussr`, `irish-free-state`, `dutch-east-indies`) and repoint those staged records at
 promotion. Until then a staged `serbia` on a 1918-1992 record means Yugoslavia.
 Also staged this way: Czechoslovakia as `czech-republic` (R-120, R-122, R-130) and the Dutch East Indies 1938 team as `indonesia` (R-130). The USSR (1952 Olympics, R-150) is staged as `russia` with a note, and Great Britain Olympic sides as `england`. Hong Kong has no core slug (R-168 left it out of event scopes) and Curaçao is staged under `netherlands` (R-167, R-168); both need entries. Albania and Cyprus have no core slug either (R-176 skipped their clubs' European ties).
+
+## 9. Refounded and rebranded clubs: one id or two (open, producer call)
+
+Staging keeps **two ids** where a club was refounded or taken over and the sources disagree on continuity, and links them
+in each record's notes. Examples: `sv-austria-salzburg` (the 1933 club, refounded by supporters in 2005) vs
+`red-bull-salzburg` (the 2005 Red Bull club, whose page says the 1933 history was restored while the owner called it a new
+club); `fc-swarovski-tirol` vs `fc-tirol-innsbruck`; `universitatea-craiova` vs FC U Craiova; Kayserispor vs Kayseri
+Erciyesspor (names swapped in 2004). Two ids can be merged later by an alias (`aliases.json`), never split, so this is the
+safe default. **Decide:** keep two ids (default), or merge per case into the successor the game shows.
+
