@@ -812,5 +812,1301 @@
    "https://en.wikipedia.org/wiki/1998_Copa_Mercosur"
   ],
   "notes": "R-232: Palmeiras (Brazil) won the first Copa Mercosur, 29 July to 29 December 1998, 20 teams from five associations in five groups of four; the five group winners (Cruzeiro A, Palmeiras B, Racing C, Vélez Sarsfield D, River Plate E) and the three best runners-up (San Lorenzo, Olimpia, Boca Juniors) played the quarter-finals. Quarter-finals: Palmeiras 4-2 Boca Juniors; Cruzeiro 4-1 River Plate; Olimpia 6-4 Vélez Sarsfield; San Lorenzo beat Racing on penalties after 1-1. Semi-finals: Palmeiras 3-0 Olimpia (second leg abandoned after 69 minutes for crowd trouble, the result stood); Cruzeiro 2-1 San Lorenzo. Final: Cruzeiro 2-1 Palmeiras (16 December), Palmeiras 3-1 Cruzeiro (26 December), play-off Palmeiras 1-0 Cruzeiro (29 December). Top scorers Alex (Palmeiras) and Fábio Júnior (Cruzeiro), 6 each. Group matches (75 on the page) are not staged: the page read lists group tables only in the full article."
+ },
+ {
+  "id": "press-19950705-copa-america-1995-uruguay-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-05",
+  "effective": "1995-07-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950705-copa-america-1995-uruguay-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group A: Uruguay 4-1 Venezuela at Estadio Centenario, Montevideo, 5 July 1995. Goals: Fonseca 14', Otero 25', Francescoli 75' (penalty), Poyet 84' (Uruguay); Dolgetta 53' (Venezuela). Attendance 32,000. Referee Imperatore (Chile)."
+ },
+ {
+  "id": "press-19950706-copa-america-1995-paraguay-v-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-06",
+  "effective": "1995-07-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950706-copa-america-1995-paraguay-v-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group A: Paraguay 2-1 Mexico at Estadio Campus Municipal, Maldonado, 6 July 1995. Goals: Cardozo 63', Samaniego 73' (Paraguay); García 44' (Mexico). Attendance 5,000. Referee Rodas (Ecuador)."
+ },
+ {
+  "id": "press-19950709-copa-america-1995-uruguay-v-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-09",
+  "effective": "1995-07-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950709-copa-america-1995-uruguay-v-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group A: Uruguay 1-0 Paraguay at Estadio Centenario, Montevideo, 9 July 1995. Goals: Francescoli 13'. Attendance 45,000. Referee Rezende (Brazil)."
+ },
+ {
+  "id": "press-19950709-copa-america-1995-mexico-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-09",
+  "effective": "1995-07-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950709-copa-america-1995-mexico-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group A: Mexico 3-1 Venezuela at Estadio Campus Municipal, Maldonado, 9 July 1995. Goals: García 41' (penalty), 57' (penalty), Espinoza 76' (Mexico); Campos 65' (own goal by a Mexico player) (Venezuela). Attendance 700. Referee Domínguez (USA)."
+ },
+ {
+  "id": "press-19950712-copa-america-1995-paraguay-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-12",
+  "effective": "1995-07-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950712-copa-america-1995-paraguay-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group A: Paraguay 3-2 Venezuela at Estadio Campus Municipal, Maldonado, 12 July 1995. Goals: Cardozo 35', Villamayor 64', Gamarra 83' (Paraguay); Miranda 13', Dolgetta 68' (Venezuela). Attendance 2,000. Referee Ruiz (Colombia)."
+ },
+ {
+  "id": "press-19950713-copa-america-1995-uruguay-v-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-13",
+  "effective": "1995-07-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950713-copa-america-1995-uruguay-v-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group A: Uruguay 1-1 Mexico at Estadio Centenario, Montevideo, 13 July 1995. Goals: Saralegui 79' (Uruguay); García 67' (Mexico). Attendance 15,000. Referee Castrilli (Argentina)."
+ },
+ {
+  "id": "press-19950707-copa-america-1995-colombia-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-07",
+  "effective": "1995-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950707-copa-america-1995-colombia-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group B: Colombia 1-1 Peru at Estadio Atilio Paiva Olivera, Rivera, 7 July 1995. Goals: Asprilla 68' (Colombia); Palacios 80' (Peru). Attendance 8,000. Referee Filippi (Uruguay)."
+ },
+ {
+  "id": "press-19950707-copa-america-1995-brazil-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-07",
+  "effective": "1995-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950707-copa-america-1995-brazil-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group B: Brazil 1-0 Ecuador at Estadio Atilio Paiva Olivera, Rivera, 7 July 1995. Goals: Ronaldão 73'. Attendance 20,000. Referee Castrilli (Argentina)."
+ },
+ {
+  "id": "press-19950710-copa-america-1995-colombia-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-10",
+  "effective": "1995-07-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950710-copa-america-1995-colombia-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group B: Colombia 1-0 Ecuador at Estadio Atilio Paiva Olivera, Rivera, 10 July 1995. Goals: Rincón 44'. Attendance 4,000. Referee Peña (Bolivia)."
+ },
+ {
+  "id": "press-19950710-copa-america-1995-brazil-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-10",
+  "effective": "1995-07-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950710-copa-america-1995-brazil-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group B: Brazil 2-0 Peru at Estadio Atilio Paiva Olivera, Rivera, 10 July 1995. Goals: Zinho 77' (penalty), Edmundo 82'. Attendance 20,000. Referee Benegas (Paraguay)."
+ },
+ {
+  "id": "press-19950713-copa-america-1995-ecuador-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-13",
+  "effective": "1995-07-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950713-copa-america-1995-ecuador-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group B: Ecuador 2-1 Peru at Estadio Atilio Paiva Olivera, Rivera, 13 July 1995. Goals: Díaz 61', Mora 75' (Ecuador); I. Hurtado 82' (own goal by an Ecuador player) (Peru). Attendance 10,000. Referee Dluzniewski (Uruguay)."
+ },
+ {
+  "id": "press-19950713-copa-america-1995-brazil-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-13",
+  "effective": "1995-07-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950713-copa-america-1995-brazil-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group B: Brazil 3-0 Colombia at Estadio Atilio Paiva Olivera, Rivera, 13 July 1995. Goals: Leonardo 30', Túlio 76', Higuita 85' (own goal by a Colombia player). Attendance 15,000. Referee Filippi (Uruguay)."
+ },
+ {
+  "id": "press-19950708-copa-america-1995-usa-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-08",
+  "effective": "1995-07-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950708-copa-america-1995-usa-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group C: USA 2-1 Chile at Estadio Parque Artigas, Paysandú, 8 July 1995. Goals: Wynalda 14', 20' (USA); Rozental 63' (Chile). Attendance 16,000. Referee Tejada (Peru)."
+ },
+ {
+  "id": "press-19950708-copa-america-1995-argentina-v-bolivia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-08",
+  "effective": "1995-07-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950708-copa-america-1995-argentina-v-bolivia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group C: Argentina 2-1 Bolivia at Estadio Parque Artigas, Paysandú, 8 July 1995. Goals: Batistuta 70', Balbo 81' (Argentina); Angola 75' (Bolivia). Attendance 20,000. Referee Dluzniewski (Uruguay)."
+ },
+ {
+  "id": "press-19950711-copa-america-1995-bolivia-v-usa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-11",
+  "effective": "1995-07-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950711-copa-america-1995-bolivia-v-usa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group C: Bolivia 1-0 USA at Estadio Parque Artigas, Paysandú, 11 July 1995. Goals: Etcheverry 23'. Attendance 8,000. Referee Borgosano (Venezuela)."
+ },
+ {
+  "id": "press-19950711-copa-america-1995-argentina-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-11",
+  "effective": "1995-07-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950711-copa-america-1995-argentina-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group C: Argentina 4-0 Chile at Estadio Parque Artigas, Paysandú, 11 July 1995. Goals: Batistuta 1', 51', Simeone 6', Balbo 54'. Attendance 17,000. Referee Carter (Mexico)."
+ },
+ {
+  "id": "press-19950714-copa-america-1995-bolivia-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-14",
+  "effective": "1995-07-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950714-copa-america-1995-bolivia-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group C: Bolivia 2-2 Chile at Estadio Parque Artigas, Paysandú, 14 July 1995. Goals: Mercado 78', Ramos 87' (Bolivia); Basay 55', 61' (Chile). Attendance 11,000. Referee Tejada (Peru)."
+ },
+ {
+  "id": "press-19950714-copa-america-1995-usa-v-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-14",
+  "effective": "1995-07-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950714-copa-america-1995-usa-v-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Group C: USA 3-0 Argentina at Estadio Parque Artigas, Paysandú, 14 July 1995. Goals: Klopas 20', Lalas 31', Wynalda 58'. Attendance 12,000. Referee Rezende (Brazil)."
+ },
+ {
+  "id": "press-19950716-copa-america-1995-colombia-v-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-16",
+  "effective": "1995-07-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950716-copa-america-1995-colombia-v-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Quarter-final: Colombia 1-1 Paraguay at Estadio Centenario, Montevideo, 16 July 1995. Goals: Rincón 53' (Colombia); Villamayor 26' (Paraguay). Attendance 25,000. Referee Imperatore (Chile). Colombia won 5-4 on penalties (kicks not printed on the page read)."
+ },
+ {
+  "id": "press-19950716-copa-america-1995-uruguay-v-bolivia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-16",
+  "effective": "1995-07-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay",
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950716-copa-america-1995-uruguay-v-bolivia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Quarter-final: Uruguay 2-1 Bolivia at Estadio Centenario, Montevideo, 16 July 1995. Goals: Otero 1', Fonseca 30' (Uruguay); Sánchez 71' (Bolivia). Attendance 40,000. Referee Rodas (Ecuador)."
+ },
+ {
+  "id": "press-19950717-copa-america-1995-usa-v-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-17",
+  "effective": "1995-07-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950717-copa-america-1995-usa-v-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Quarter-final: USA 0-0 Mexico at Estadio Parque Artigas, Paysandú, 17 July 1995. Goals: none. Attendance 6,500. Referee Ruiz (Colombia). USA won 4-1 on penalties (kicks not printed on the page read)."
+ },
+ {
+  "id": "press-19950717-copa-america-1995-brazil-v-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-17",
+  "effective": "1995-07-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950717-copa-america-1995-brazil-v-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Quarter-final: Brazil 2-2 Argentina at Estadio Atilio Paiva Olivera, Rivera, 17 July 1995. Goals: Edmundo 9', Túlio 81' (Brazil); Balbo 2', Batistuta 29' (Argentina). Attendance 18,000. Referee Tejada (Peru). Brazil won 4-2 on penalties (kicks not printed on the page read)."
+ },
+ {
+  "id": "press-19950719-copa-america-1995-uruguay-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-19",
+  "effective": "1995-07-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950719-copa-america-1995-uruguay-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Semi-final: Uruguay 2-0 Colombia at Estadio Centenario, Montevideo, 19 July 1995. Goals: Adinolfi 51', Otero 70'. Attendance 25,000. Referee Benegas (Paraguay)."
+ },
+ {
+  "id": "press-19950720-copa-america-1995-brazil-v-usa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-20",
+  "effective": "1995-07-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950720-copa-america-1995-brazil-v-usa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Semi-final: Brazil 1-0 USA at Estadio Campus Municipal, Maldonado, 20 July 1995. Goals: Aldair 13'. Attendance 8,000. Referee Rodas (Ecuador)."
+ },
+ {
+  "id": "press-19950722-copa-america-1995-colombia-v-usa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-22",
+  "effective": "1995-07-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950722-copa-america-1995-colombia-v-usa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Third place: Colombia 4-1 USA at Estadio Campus Municipal, Maldonado, 22 July 1995. Goals: Quiñónez 30', Valderrama 38', Asprilla 50', Rincón 76' (Colombia); Moore 52' (penalty) (USA). Attendance 2,500. Referee Imperatore (Chile)."
+ },
+ {
+  "id": "press-19950723-copa-america-1995-uruguay-v-brazil",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-23",
+  "effective": "1995-07-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950723-copa-america-1995-uruguay-v-brazil",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1995, Final: Uruguay 1-1 Brazil at Estadio Centenario, Montevideo, 23 July 1995. Goals: Bengoechea 51' (Uruguay); Túlio 30' (Brazil). Attendance 64,900. Referee Brizio Carter (Mexico). Uruguay won 5-3 on penalties: Francescoli, Bengoechea, Herrera, Gutiérrez and Martínez scored for Uruguay; Roberto Carlos, Zinho and Dunga scored and Túlio missed for Brazil. Kick-off 17:00 local. Line-ups and assistants are not printed on the pages read."
+ },
+ {
+  "id": "press-19950723-uruguay-champions-copa-america-1995",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-07-23",
+  "effective": "1995-07-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19950723-uruguay-champions-copa-america-1995",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Uruguay won the 1995 Copa América, their 14th title, at home (5 to 23 July 1995, 12 teams: 10 CONMEBOL members plus invited Mexico and the United States), beating Brazil 5-3 on penalties after a 1-1 draw in the final at the Estadio Centenario, Montevideo. Third place Colombia (4-1 over the USA). Enzo Francescoli best player; Gabriel Batistuta and Luis García top scorers with 4 goals each. 26 matches, 69 goals (2.65 per match), attendance 450,600. Own goals: Higuita (Colombia v Brazil), Iván Hurtado (Ecuador v Peru), Jorge Campos (Mexico v Venezuela; the English page lists the match 3-1 Mexico with the Venezuelan scorers' own goal credited to Campos). Group tables (3 points a win; recomputed from the match events, columns: team, played, W-D-L, GF:GA, points): Group A: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Uruguay 3 2-1-0 6:2 7; 2. Paraguay 3 2-0-1 5:4 6; 3. Mexico 3 1-1-1 5:4 4; 4. Venezuela 3 0-0-3 4:10 0. Matches (home first): 5 Jul Uruguay 4-1 Venezuela; 6 Jul Paraguay 2-1 Mexico; 9 Jul Uruguay 1-0 Paraguay; 9 Jul Mexico 3-1 Venezuela; 12 Jul Paraguay 3-2 Venezuela; 13 Jul Uruguay 1-1 Mexico. Group B: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Brazil 3 3-0-0 6:0 9; 2. Colombia 3 1-1-1 2:4 4; 3. Ecuador 3 1-0-2 2:3 3; 4. Peru 3 0-1-2 2:5 1. Matches (home first): 7 Jul Colombia 1-1 Peru; 7 Jul Brazil 1-0 Ecuador; 10 Jul Colombia 1-0 Ecuador; 10 Jul Brazil 2-0 Peru; 13 Jul Ecuador 2-1 Peru; 13 Jul Brazil 3-0 Colombia. Group C: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. USA 3 2-0-1 5:2 6; 2. Argentina 3 2-0-1 6:4 6; 3. Bolivia 3 1-1-1 4:4 4; 4. Chile 3 0-1-2 3:8 1. Matches (home first): 8 Jul USA 2-1 Chile; 8 Jul Argentina 2-1 Bolivia; 11 Jul Bolivia 1-0 USA; 11 Jul Argentina 4-0 Chile; 14 Jul Bolivia 2-2 Chile; 14 Jul USA 3-0 Argentina. Third-placed teams: Mexico (4 points, +1) and Bolivia (4 points, 0) advanced, Ecuador (3 points) did not. Quarter-finals: Colombia 1-1 Paraguay (5-4 pens), Uruguay 2-1 Bolivia, USA 0-0 Mexico (4-1 pens), Brazil 2-2 Argentina (4-2 pens). Semi-finals: Uruguay 2-0 Colombia, Brazil 1-0 USA. Third place Colombia 4-1 USA. Final Uruguay 1-1 Brazil (5-3 pens). The English page was read to 100,000 of 138,158 characters plus two windows; no line-ups were found."
+ },
+ {
+  "id": "press-19970611-copa-america-1997-paraguay-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-11",
+  "effective": "1997-06-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970611-copa-america-1997-paraguay-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group A: Paraguay 1-0 Chile at Estadio Félix Capriles, Cochabamba, 11 June 1997. Goals: Acuña 28'. Attendance 15,000. Referee René Ortubé (Bolivia)."
+ },
+ {
+  "id": "press-19970611-copa-america-1997-ecuador-v-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-11",
+  "effective": "1997-06-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970611-copa-america-1997-ecuador-v-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group A: Ecuador 0-0 Argentina at Estadio Félix Capriles, Cochabamba, 11 June 1997. Goals: none. Attendance 16,200. Referee Jorge Nieves (Uruguay)."
+ },
+ {
+  "id": "press-19970614-copa-america-1997-paraguay-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-14",
+  "effective": "1997-06-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970614-copa-america-1997-paraguay-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group A: Paraguay 0-2 Ecuador at Estadio Félix Capriles, Cochabamba, 14 June 1997. Goals: Sánchez 71', Graziani 86' (Ecuador). Attendance 5,000. Referee Paolo Borgosano (Venezuela)."
+ },
+ {
+  "id": "press-19970614-copa-america-1997-argentina-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-14",
+  "effective": "1997-06-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970614-copa-america-1997-argentina-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group A: Argentina 2-0 Chile at Estadio Félix Capriles, Cochabamba, 14 June 1997. Goals: Berti 83', Gallardo 86'. Attendance 6,000. Referee Antônio Pereira (Brazil)."
+ },
+ {
+  "id": "press-19970617-copa-america-1997-chile-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-17",
+  "effective": "1997-06-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970617-copa-america-1997-chile-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group A: Chile 1-2 Ecuador at Estadio Félix Capriles, Cochabamba, 17 June 1997. Goals: Vergara 52' (Chile); Graziani 32', Gavica 55' (Ecuador). Attendance 7,000. Referee Rafael Sanabria (Colombia)."
+ },
+ {
+  "id": "press-19970617-copa-america-1997-paraguay-v-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-17",
+  "effective": "1997-06-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970617-copa-america-1997-paraguay-v-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group A: Paraguay 1-1 Argentina at Estadio Félix Capriles, Cochabamba, 17 June 1997. Goals: Chilavert 73' (penalty) (Paraguay); Gallardo 90' (penalty) (Argentina). Attendance 8,000. Referee Jorge Nieves (Uruguay)."
+ },
+ {
+  "id": "press-19970612-copa-america-1997-peru-v-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-12",
+  "effective": "1997-06-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970612-copa-america-1997-peru-v-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group B: Peru 1-0 Uruguay at Estadio Olímpico Patria, Sucre, 12 June 1997. Goals: Hidalgo 75'. Attendance 4,000. Referee Antonio Marrufo (Mexico)."
+ },
+ {
+  "id": "press-19970612-copa-america-1997-bolivia-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-12",
+  "effective": "1997-06-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970612-copa-america-1997-bolivia-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group B: Bolivia 1-0 Venezuela at Estadio Hernando Siles, La Paz, 12 June 1997. Goals: Coimbra 60'. Attendance 11,000. Referee Byron Moreno (Ecuador)."
+ },
+ {
+  "id": "press-19970615-copa-america-1997-uruguay-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-15",
+  "effective": "1997-06-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970615-copa-america-1997-uruguay-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group B: Uruguay 2-0 Venezuela at Estadio Olímpico Patria, Sucre, 15 June 1997. Goals: Recoba 19', Saralegui 47'. Attendance 1,000. Referee Eduardo Gamboa (Chile)."
+ },
+ {
+  "id": "press-19970615-copa-america-1997-bolivia-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-15",
+  "effective": "1997-06-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970615-copa-america-1997-bolivia-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group B: Bolivia 2-0 Peru at Estadio Hernando Siles, La Paz, 15 June 1997. Goals: Etcheverry 45', Baldivieso 50'. Attendance 15,000. Referee Rodrigo Badilla (Costa Rica)."
+ },
+ {
+  "id": "press-19970618-copa-america-1997-peru-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-18",
+  "effective": "1997-06-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970618-copa-america-1997-peru-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group B: Peru 2-0 Venezuela at Estadio Olímpico Patria, Sucre, 18 June 1997. Goals: Cominges 13', 59'. Attendance 3,500. Referee Byron Moreno (Ecuador)."
+ },
+ {
+  "id": "press-19970618-copa-america-1997-bolivia-v-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-18",
+  "effective": "1997-06-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970618-copa-america-1997-bolivia-v-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group B: Bolivia 1-0 Uruguay at Estadio Hernando Siles, La Paz, 18 June 1997. Goals: Baldivieso 29'. Attendance 30,000. Referee Antonio Marrufo (Mexico)."
+ },
+ {
+  "id": "press-19970613-copa-america-1997-mexico-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-13",
+  "effective": "1997-06-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970613-copa-america-1997-mexico-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group C: Mexico 2-1 Colombia at Estadio Ramón Tahuichi Aguilera, Santa Cruz, 13 June 1997. Goals: Hernández 7', 11' (Mexico); Ricard 58' (Colombia). Attendance 25,000. Referee Horacio Elizondo (Argentina)."
+ },
+ {
+  "id": "press-19970613-copa-america-1997-brazil-v-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-13",
+  "effective": "1997-06-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970613-copa-america-1997-brazil-v-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group C: Brazil 5-0 Costa Rica at Estadio Ramón Tahuichi Aguilera, Santa Cruz, 13 June 1997. Goals: Djalminha 20', González 34' (own goal, Costa Rica), Ronaldo 47', 54', Romário 60'. Attendance 25,000. Referee Epifanio González (Paraguay)."
+ },
+ {
+  "id": "press-19970616-copa-america-1997-colombia-v-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-16",
+  "effective": "1997-06-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970616-copa-america-1997-colombia-v-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group C: Colombia 4-1 Costa Rica at Estadio Ramón Tahuichi Aguilera, Santa Cruz, 16 June 1997. Goals: Morantes 13', 23', Cabrera 62' (penalty), Aristizábal 78' (Colombia); Wright 66' (Costa Rica). Attendance 25,000. Referee Esfandiar Baharmast (United States)."
+ },
+ {
+  "id": "press-19970616-copa-america-1997-brazil-v-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-16",
+  "effective": "1997-06-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970616-copa-america-1997-brazil-v-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group C: Brazil 3-2 Mexico at Estadio Ramón Tahuichi Aguilera, Santa Cruz, 16 June 1997. Goals: Aldair 47', Romero 59' (own goal, Colombia), Leonardo 77' (Brazil); Hernández 13', 31' (Mexico). Attendance 30,000. Referee José Arana (Peru). The page assigns the scorer Romero (own goal) to Colombia although the match is Brazil v Mexico; staged as printed."
+ },
+ {
+  "id": "press-19970619-copa-america-1997-mexico-v-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-19",
+  "effective": "1997-06-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970619-copa-america-1997-mexico-v-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group C: Mexico 1-1 Costa Rica at Estadio Ramón Tahuichi Aguilera, Santa Cruz, 19 June 1997. Goals: Hernández 14' (penalty) (Mexico); Medford 60' (Costa Rica). Attendance 15,000. Referee Epifanio González (Paraguay)."
+ },
+ {
+  "id": "press-19970619-copa-america-1997-brazil-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-19",
+  "effective": "1997-06-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970619-copa-america-1997-brazil-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Group C: Brazil 2-0 Colombia at Estadio Ramón Tahuichi Aguilera, Santa Cruz, 19 June 1997. Goals: Dunga 11', Edmundo 67'. Attendance 30,567. Referee Juan Carlos Paniagua (Bolivia)."
+ },
+ {
+  "id": "press-19970621-copa-america-1997-peru-v-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-21",
+  "effective": "1997-06-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970621-copa-america-1997-peru-v-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Quarter-final: Peru 2-1 Argentina at Estadio Olímpico Patria, Sucre, 21 June 1997. Goals: Eddy Carazas 30', Martín Hidalgo 61' (Peru); Marcelo Gallardo 66' (penalty) (Argentina). Attendance 9,000. Referee Byron Moreno (Ecuador)."
+ },
+ {
+  "id": "press-19970621-copa-america-1997-bolivia-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-21",
+  "effective": "1997-06-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970621-copa-america-1997-bolivia-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Quarter-final: Bolivia 2-1 Colombia at Estadio Hernando Siles, La Paz, 21 June 1997. Goals: Marco Etcheverry 3', Erwin Sánchez 24' (Bolivia); Hernán Gaviria 57' (Colombia). Attendance 21,000. Referee Horacio Elizondo (Argentina)."
+ },
+ {
+  "id": "press-19970622-copa-america-1997-mexico-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-22",
+  "effective": "1997-06-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970622-copa-america-1997-mexico-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Quarter-final: Mexico 1-1 Ecuador at Estadio Félix Capriles, Cochabamba, 22 June 1997. Goals: Cuauhtémoc Blanco 17' (Mexico); Luis Capurro 6' (penalty) (Ecuador). Attendance 7,000. Referee Antônio Pereira (Brazil). Mexico won 4-3 on penalties: Luis Hernández, Claudio Suárez, Paulo Chávez and Joel Sánchez scored, Cuauhtémoc Blanco and Germán Villa missed; Ecuador Alberto Montaño, Ariel Graziani and Ángel Fernández scored, Luis Capurro, Ulises de la Cruz and Hidrobo Rosero missed."
+ },
+ {
+  "id": "press-19970622-copa-america-1997-brazil-v-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-22",
+  "effective": "1997-06-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970622-copa-america-1997-brazil-v-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Quarter-final: Brazil 2-0 Paraguay at Estadio Ramón Tahuichi Aguilera, Santa Cruz, 22 June 1997. Goals: Ronaldo 9', 34'. Attendance 35,000. Referee Rafael Sanabria (Colombia). Kick-off 17:30."
+ },
+ {
+  "id": "press-19970625-copa-america-1997-bolivia-v-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-25",
+  "effective": "1997-06-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970625-copa-america-1997-bolivia-v-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Semi-final: Bolivia 3-1 Mexico at Estadio Hernando Siles, La Paz, 25 June 1997. Goals: Erwin Sánchez 27', Ramiro Castillo 39', Jaime Moreno 79' (Bolivia); Nicolás Ramírez 8' (Mexico). Attendance 39,000. Referee Epifanio González (Paraguay)."
+ },
+ {
+  "id": "press-19970626-copa-america-1997-brazil-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-26",
+  "effective": "1997-06-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970626-copa-america-1997-brazil-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Semi-final: Brazil 7-0 Peru at Estadio Ramón Tahuichi Aguilera, Santa Cruz, 26 June 1997. Goals: Denílson 1', Flávio Conceição 20', Romário 36', 49', Leonardo 45', 55', Djalminha 77'. Attendance 21,000. Referee Rodrigo Badilla (Costa Rica)."
+ },
+ {
+  "id": "press-19970628-copa-america-1997-mexico-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-28",
+  "effective": "1997-06-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970628-copa-america-1997-mexico-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Third place: Mexico 1-0 Peru at Estadio Jesús Bermúdez, Oruro, 28 June 1997. Goals: Luis Hernández 82'. Attendance 8,000. Referee Paolo Borgosano (Venezuela). Kick-off 19:00."
+ },
+ {
+  "id": "press-19970629-copa-america-1997-brazil-v-bolivia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-29",
+  "effective": "1997-06-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970629-copa-america-1997-brazil-v-bolivia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Copa América 1997, Final: Brazil 3-1 Bolivia at Estadio Hernando Siles, La Paz, 29 June 1997. Goals: Denilson 40', Ronaldo 79', Zé Roberto 90' (Brazil); Erwin Sánchez 45' (Bolivia). Attendance 43,753. Referee Jorge Nieves (Uruguay). Kick-off 17:10 local. Line-ups, coaches, substitutes, cards and assistants are not printed on the page read."
+ },
+ {
+  "id": "press-19970629-brazil-champions-copa-america-1997",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-29",
+  "effective": "1997-06-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-19970629-brazil-champions-copa-america-1997",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997_Copa_Am%C3%A9rica"
+  ],
+  "notes": "R-232: Brazil won the 1997 Copa América, their fifth title and the first won outside Brazil (and the first time one team held the Copa and the World Cup together), beating hosts Bolivia 3-1 in the final at the Estadio Hernando Siles, La Paz, on 29 June 1997 (11 to 29 June; 12 teams: 10 CONMEBOL members plus invited Costa Rica and Mexico; group winners, runners-up and the two best third-placed teams, Paraguay and Colombia, advanced). Third place Mexico (1-0 over Peru). Top scorer Luis Hernández (Mexico), 6 goals; best player Ronaldo (Brazil). 26 matches, 67 goals (2.58 per match), attendance 456,020. Group tables (3 points a win; recomputed from the match events, columns: team, played, W-D-L, GF:GA, points): Group A: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Ecuador 3 2-1-0 4:1 7; 2. Argentina 3 1-2-0 3:1 5; 3. Paraguay 3 1-1-1 2:3 4; 4. Chile 3 0-0-3 1:5 0. Matches (home first): 11 Jun Paraguay 1-0 Chile; 11 Jun Ecuador 0-0 Argentina; 14 Jun Paraguay 0-2 Ecuador; 14 Jun Argentina 2-0 Chile; 17 Jun Chile 1-2 Ecuador; 17 Jun Paraguay 1-1 Argentina. Group B: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Bolivia 3 3-0-0 4:0 9; 2. Peru 3 2-0-1 3:2 6; 3. Uruguay 3 1-0-2 2:2 3; 4. Venezuela 3 0-0-3 0:5 0. Matches (home first): 12 Jun Peru 1-0 Uruguay; 12 Jun Bolivia 1-0 Venezuela; 15 Jun Uruguay 2-0 Venezuela; 15 Jun Bolivia 2-0 Peru; 18 Jun Peru 2-0 Venezuela; 18 Jun Bolivia 1-0 Uruguay. Group C: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Brazil 3 3-0-0 10:2 9; 2. Mexico 3 1-1-1 5:5 4; 3. Colombia 3 1-0-2 5:5 3; 4. Costa Rica 3 0-1-2 2:10 1. Matches (home first): 13 Jun Mexico 2-1 Colombia; 13 Jun Brazil 5-0 Costa Rica; 16 Jun Colombia 4-1 Costa Rica; 16 Jun Brazil 3-2 Mexico; 19 Jun Mexico 1-1 Costa Rica; 19 Jun Brazil 2-0 Colombia. Quarter-finals: Peru 2-1 Argentina, Bolivia 2-1 Colombia, Mexico 1-1 Ecuador (4-3 pens), Brazil 2-0 Paraguay. Semi-finals: Bolivia 3-1 Mexico, Brazil 7-0 Peru. Third place Mexico 1-0 Peru. Final Brazil 3-1 Bolivia."
  }
 ]
