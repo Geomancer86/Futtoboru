@@ -1,0 +1,3876 @@
+[
+  {
+    "id": "press-1936-0101-division-1-racing-paris-champions-1935-36",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-01-01",
+    "effective": "1936-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0101-division-1-racing-paris-champions-1935-36",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_French_Division_1",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: French Division 1 1935-36: Racing Paris champion with 44 points (20-4-6, 81-45); Valenciennes and Ales relegated; top scorer Roger Courtois (Sochaux) 34; Rouen and Roubaix promoted. 16 clubs, 30 matches each, 2 points a win. Final table (position, club, W-D-L, goals, points; checked in code: wins, draws and losses add to the matches played, 2W+D equals the points, goals for equal goals against = 913): 1 Racing Paris 20-4-6 81-45 44; 2 Lillois 17-7-6 62-32 41; 3 Strasbourg 18-3-9 67-37 39; 4 Sochaux 12-11-7 81-38 35; 5 Cannes 15-5-10 53-46 35; 6 Marseille 14-5-11 61-55 33; 7 Sete 14-4-12 49-48 32; 8 Fives 14-3-13 51-41 31; 9 Excelsior 13-5-12 65-56 31; 10 Rennes 10-8-12 44-62 28; 11 Metz 12-3-15 54-69 27; 12 Antibes 10-5-15 47-68 25; 13 Mulhouse 8-6-16 53-89 22; 14 Red Star 8-3-19 49-68 19; 15 Valenciennes 7-5-18 57-87 19; 16 Ales 5-9-16 39-72 19."
+  },
+  {
+    "id": "press-1937-0101-division-1-marseille-champions-1936-37",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-01-01",
+    "effective": "1937-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0101-division-1-marseille-champions-1936-37",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_French_Division_1",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: French Division 1 1936-37: Marseille champion with 38 points, level with Sochaux and ahead on goal average (1.769 v 1.333); Rennes and Mulhouse relegated; top scorer Oskar Rohr (Strasbourg) 30. 16 clubs, 30 matches each, 2 points a win. Final table (position, club, W-D-L, goals, points; checked in code: wins, draws and losses add to the matches played, 2W+D equals the points, goals for equal goals against = 870): 1 Marseille 17-4-9 69-39 38; 2 Sochaux 16-6-8 56-42 38; 3 Racing Paris 17-3-10 57-47 37; 4 Rouen 15-5-10 62-48 35; 5 Lillois 14-6-10 51-43 34; 6 Strasbourg 12-9-9 62-39 33; 7 Metz 13-6-11 60-61 32; 8 Excelsior 13-5-12 72-60 31; 9 Red Star 12-7-11 47-58 31; 10 Sete 11-8-11 46-48 30; 11 Fives 12-4-14 54-45 28; 12 Roubaix 11-5-14 50-61 27; 13 Antibes 11-4-15 50-64 26; 14 Cannes 8-9-13 48-55 25; 15 Rennes 8-4-18 38-58 20; 16 Mulhouse 6-3-21 48-102 15."
+  },
+  {
+    "id": "press-1938-0101-division-1-sochaux-champions-1937-38",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-01-01",
+    "effective": "1938-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0101-division-1-sochaux-champions-1937-38",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_French_Division_1",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: French Division 1 1937-38: Sochaux champion with 44 points (18-8-4, 69-26); Red Star and Valenciennes relegated (the page marks both, the note sits beside Red Star only); top scorer Jean Nicolas (Rouen) 26; Le Havre and Saint-Etienne promoted. 16 clubs, 30 matches each, 2 points a win. Final table (position, club, W-D-L, goals, points; checked in code: wins, draws and losses add to the matches played, 2W+D equals the points, goals for equal goals against = 793): 1 Sochaux 18-8-4 69-26 44; 2 Marseille 15-12-3 61-35 42; 3 Sete 16-9-5 52-28 41; 4 Rouen 14-8-8 57-44 36; 5 Strasbourg 12-9-9 66-54 33; 6 Excelsior 10-11-9 59-57 31; 7 Lillois 10-9-11 39-33 29; 8 Roubaix 11-6-13 39-60 28; 9 Cannes 8-11-11 56-47 27; 10 Antibes 9-9-12 38-40 27; 11 Metz 8-11-11 45-56 27; 12 Fives 7-12-11 42-43 26; 13 Racing Paris 9-8-13 48-59 26; 14 Lens 9-8-13 45-63 26; 15 Red Star 6-7-17 47-71 19; 16 Valenciennes 6-6-18 30-77 18."
+  },
+  {
+    "id": "press-1939-0101-division-1-sete-champions-1938-39",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-01-01",
+    "effective": "1939-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0101-division-1-sete-champions-1938-39",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_French_Division_1",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: French Division 1 1938-39: Sete champion with 42 points, its second title; Antibes and Roubaix relegated; Excelsior and Roubaix merged into Roubaix-Tourcoing; top scorers Roger Courtois (Sochaux) and Desire Koranyi (Sete) 27 each. 16 clubs, 30 matches each, 2 points a win. Final table (position, club, W-D-L, goals, points; checked in code: wins, draws and losses add to the matches played, 2W+D equals the points, goals for equal goals against = 766): 1 Sete 19-4-7 65-36 42; 2 Marseille 18-4-8 56-34 40; 3 Racing Paris 15-8-7 58-43 38; 4 Saint-Etienne 14-7-9 46-30 35; 5 Lillois 14-6-10 42-38 34; 6 Sochaux 14-4-12 65-39 32; 7 Lens 11-9-10 51-42 31; 8 Metz 12-7-11 49-46 31; 9 Fives 13-5-12 57-54 31; 10 Strasbourg 10-8-12 39-43 28; 11 Le Havre 11-6-13 48-59 28; 12 Cannes 11-5-14 47-62 27; 13 Excelsior 8-8-14 60-71 24; 14 Rouen 6-9-15 31-48 21; 15 Antibes 6-9-15 21-54 21; 16 Roubaix 4-9-17 31-67 17."
+  },
+  {
+    "id": "press-1946-0101-division-1-lille-champions-1945-46",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-01-01",
+    "effective": "1946-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0101-division-1-lille-champions-1945-46",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945%E2%80%9346_French_Division_1",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: French Division 1 1945-46: Lille champion with 45 points, its first title, one ahead of Saint-Etienne (44); Lyon OU and Sochaux went down, while Le Havre and Metz were spared because of war damage; top scorer Rene Bihel (Lille) 28; 18 clubs. 18 clubs, 34 matches each, 2 points a win. Final table (position, club, W-D-L, goals, points; checked in code: wins, draws and losses add to the matches played, 2W+D equals the points, goals for equal goals against = 1080): 1 Lille 19-7-8 89-44 45; 2 Saint-Etienne 20-4-10 86-68 44; 3 Roubaix-Tourcoing 15-11-8 60-38 41; 4 Reims 15-10-9 68-48 40; 5 Rennes 13-11-10 57-52 37; 6 Lens 14-8-12 72-57 36; 7 Rouen 14-8-12 53-47 36; 8 Racing Paris 16-3-15 56-52 35; 9 Marseille 12-10-12 70-65 34; 10 Cannes 12-10-12 51-55 34; 11 Red Star 12-9-13 62-59 33; 12 Strasbourg 13-7-14 53-62 33; 13 Sete 13-6-15 63-65 32; 14 Bordeaux 11-9-14 65-66 31; 15 Lyon OU 11-9-14 52-78 31; 16 Le Havre 13-4-17 48-68 30; 17 Metz 10-5-19 40-77 25; 18 Sochaux 4-7-23 35-79 15."
+  },
+  {
+    "id": "press-1947-0101-division-1-roubaix-tourcoing-champions-1946-47",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-01-01",
+    "effective": "1947-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0101-division-1-roubaix-tourcoing-champions-1946-47",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_French_Division_1",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: French Division 1 1946-47: Roubaix-Tourcoing champion with 53 points, its first title; Reims and Strasbourg 49; 20 clubs and 38 matches; Lens, Bordeaux, Le Havre and Rouen relegated; top scorer Pierre Sinibaldi (Reims) 33. 20 clubs, 38 matches each, 2 points a win. Final table (position, club, W-D-L, goals, points; checked in code: wins, draws and losses add to the matches played, 2W+D equals the points, goals for equal goals against = 1334): 1 Roubaix-Tourcoing 24-5-9 71-47 53; 2 Reims 22-5-11 72-40 49; 3 Strasbourg 21-7-10 79-50 49; 4 Lille 20-7-11 89-52 47; 5 Stade Francais 19-8-11 72-58 46; 6 Marseille 17-11-10 69-55 45; 7 Red Star 15-9-14 56-61 39; 8 Cannes 17-4-17 57-66 38; 9 Rennes 16-6-16 67-78 38; 10 Metz 12-13-13 93-75 37; 11 Saint-Etienne 13-11-14 71-84 37; 12 Nancy 13-10-15 62-59 36; 13 Sete 12-11-15 65-79 35; 14 Toulouse 15-4-19 70-80 34; 15 Racing Paris 14-5-19 76-80 33; 16 Montpellier 14-5-19 59-71 33; 17 Lens 12-7-19 67-72 31; 18 Bordeaux 12-7-19 58-81 31; 19 Le Havre 9-7-22 44-83 25; 20 Rouen 7-10-21 37-63 24."
+  },
+  {
+    "id": "press-1948-0101-division-1-marseille-champions-1947-48",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-01-01",
+    "effective": "1948-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0101-division-1-marseille-champions-1947-48",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_French_Division_1",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: French Division 1 1947-48: Marseille champion with 48 points, its second title; Alès and Red Star relegated, Red Star merging into Stade Francais (the page says it did not return until 1950); top scorer Jean Baratte (Lille) 31; Nice and Colmar promoted. 18 clubs, 34 matches each, 2 points a win. Final table (position, club, W-D-L, goals, points; checked in code: wins, draws and losses add to the matches played, 2W+D equals the points, goals for equal goals against = 1126): 1 Marseille 20-8-6 83-43 48; 2 Lille 20-7-7 82-51 47; 3 Reims 20-6-8 73-34 46; 4 Saint-Etienne 16-9-9 72-58 41; 5 Stade Francais 15-8-11 68-58 38; 6 Strasbourg 13-11-10 82-58 37; 7 Racing Paris 16-5-13 79-64 37; 8 Roubaix-Tourcoing 15-7-12 62-60 37; 9 Sochaux 13-8-13 63-59 34; 10 Rennes 13-8-13 56-59 34; 11 Metz 13-4-17 70-82 30; 12 Nancy 11-8-15 49-64 30; 13 Toulouse 13-3-18 50-62 29; 14 Cannes 10-9-15 47-66 29; 15 Montpellier 10-8-16 52-67 28; 16 Sete 11-4-19 59-85 26; 17 Ales 7-11-16 49-79 25; 18 Red Star 6-4-24 30-77 16."
+  },
+  {
+    "id": "press-1949-0101-division-1-reims-champions-1948-49",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-01-01",
+    "effective": "1949-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0101-division-1-reims-champions-1948-49",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_French_Division_1",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: French Division 1 1948-49: Reims champion with 48 points, its first title, one ahead of Lille (47); Colmar relegated to the CFA because the club gave up its professional status, Cannes relegated to Division 2; top scorer Jean Baratte (Lille) 26; the Stade Francais-Red Star merger appears in the table. 18 clubs, 34 matches each, 2 points a win. Final table (position, club, W-D-L, goals, points; checked in code: wins, draws and losses add to the matches played, 2W+D equals the points, goals for equal goals against = 1138): 1 Reims 22-4-8 90-54 48; 2 Lille 21-5-8 102-40 47; 3 Marseille 18-6-10 95-58 42; 4 Rennes 16-9-9 61-49 41; 5 Sochaux 16-6-12 74-52 38; 6 Racing Paris 14-8-12 71-56 36; 7 Nice 13-10-11 60-58 36; 8 Saint-Etienne 13-9-12 68-72 35; 9 Toulouse 16-2-16 56-53 34; 10 Stade Francais-Red Star 10-12-12 59-72 32; 11 Colmar 12-7-15 61-78 31; 12 Montpellier 12-5-17 57-71 29; 13 Roubaix-Tourcoing 11-7-16 55-89 29; 14 Sete 10-9-15 34-58 29; 15 Nancy 11-6-17 53-69 28; 16 Metz 10-6-18 60-79 26; 17 Strasbourg 10-6-18 40-68 26; 18 Cannes 10-5-19 42-62 25."
+  },
+  {
+    "id": "press-1950-0101-division-1-bordeaux-champions-1949-50",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-01-01",
+    "effective": "1950-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0101-division-1-bordeaux-champions-1949-50",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_French_Division_1",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: French Division 1 1949-50: Bordeaux champion with 51 points; Montpellier and Metz relegated; top scorer Jean Grumellon (Rennes) 24; Nimes and Le Havre promoted. 18 clubs, 34 matches each, 2 points a win. Final table (position, club, W-D-L, goals, points; checked in code: wins, draws and losses add to the matches played, 2W+D equals the points, goals for equal goals against = 1082): 1 Bordeaux 21-9-4 88-40 51; 2 Lille 20-5-9 79-44 45; 3 Reims 18-8-8 62-47 44; 4 Toulouse 16-10-8 65-41 42; 5 Nice 16-7-11 67-52 39; 6 Sochaux 16-6-12 65-51 38; 7 Racing Paris 14-8-12 67-56 36; 8 Marseille 13-9-12 56-60 35; 9 Rennes 12-10-12 64-58 34; 10 Roubaix-Tourcoing 9-15-10 49-46 33; 11 Saint-Etienne 12-8-14 60-58 32; 12 Nancy 12-7-15 52-58 31; 13 Strasbourg 11-9-14 46-73 31; 14 Sete 12-5-17 59-72 29; 15 Lens 9-8-17 49-68 26; 16 Stade Francais-Red Star 9-8-17 51-71 26; 17 Montpellier 10-3-21 50-87 23; 18 Metz 5-7-22 53-100 17."
+  },
+  {
+    "id": "press-1939-1203-france-wartime-championship-1939-40",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-12-03",
+    "effective": "1939-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-1203-france-wartime-championship-1939-40",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1939-1940",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: France, wartime championship 1939-40: interregional wartime championship, eighth professional edition: a ten-club Nord group and a Sud group split into Est and Ouest pools; the start was delayed to 3 December 1939 and the Battle of France stopped play on 10 May 1940 before a national final, so the page lists \"championnat inachevé\" (no champion); in the Sud the page has Bordeaux beating Nice 3-0 in the final at Sete (an unreferenced remark there says the result was later reversed on paper). The Ligue 1 page adds that the LFP and the FFF do not recognise the 1939-45 competitions as official."
+  },
+  {
+    "id": "press-1941-0101-france-wartime-championship-1940-41",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-01-01",
+    "effective": "1941-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0101-france-wartime-championship-1940-41",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1940-1941",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: France, wartime championship 1940-41: wartime championship of 21 clubs in three zones, each with its own table: occupied zone 7 clubs (Red Star first, 20 points), free zone 9 clubs (Marseille first on goal average, level with Toulouse on 24), forbidden zone 5 clubs (Lens named, no official table published); no national champion. The Ligue 1 page adds that the LFP and the FFF do not recognise the 1939-45 competitions as official."
+  },
+  {
+    "id": "press-1942-0101-france-wartime-championship-1941-42",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-01-01",
+    "effective": "1942-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-0101-france-wartime-championship-1941-42",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1941-1942",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: France, wartime championship 1941-42: wartime championship in three zones, each its own round robin: occupied zone 9 clubs (Reims first), free zone 9 (Sete first), forbidden zone 12 (Lens first); the page says it crowned no national champion. The Ligue 1 page adds that the LFP and the FFF do not recognise the 1939-45 competitions as official."
+  },
+  {
+    "id": "press-1943-0101-france-wartime-championship-1942-43",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-01-01",
+    "effective": "1943-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-0101-france-wartime-championship-1942-43",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1942-1943",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: France, wartime championship 1942-43: wartime championship of 32 clubs in two groups of 16 playing 30 matches each: Nord won by Lens (50 points, 23-4-3, 98-39), Sud by Toulouse (47 points, 21-5-4, 93-31); two separate competitions and no national title. The Ligue 1 page adds that the LFP and the FFF do not recognise the 1939-45 competitions as official."
+  },
+  {
+    "id": "press-1944-0611-france-wartime-championship-1943-44",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-06-11",
+    "effective": "1944-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-0611-france-wartime-championship-1943-44",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1943-1944",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: France, wartime championship 1943-44: the federal championship: 16 federal teams, each for a city and its region (Bordeaux-Guyenne, Clermont-Auvergne, Grenoble-Dauphine, Lens-Artois, Lille-Flandres, Lyon-Lyonnais, Marseille-Provence, Montpellier-Languedoc, Nancy-Lorraine, Nice-Cote d'Azur, Paris-Capitale, Paris-Ile-de-France, Reims-Champagne, Rennes-Bretagne, Rouen-Normandie, Toulouse-Pyrenees), 30 matches each; Lens-Artois won with 41 points ahead of Lille-Flandres (40) and Paris-Capitale (39), the title settled by its 3-1 win over Lyon on 11 June 1944; the page says the single edition ended with the Liberation. The 1943 reorganisation under commissioner Joseph Pascot removed professional status and foreign players and made federal players state-paid instructors or contract workers. The Ligue 1 page adds that the LFP and the FFF do not recognise the 1939-45 competitions as official."
+  },
+  {
+    "id": "press-1945-0624-france-wartime-championship-1944-45",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-06-24",
+    "effective": "1945-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-0624-france-wartime-championship-1944-45",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_1944-1945",
+      "https://en.wikipedia.org/wiki/Ligue_1"
+    ],
+    "notes": "R-146: France, wartime championship 1944-45: the last wartime championship, played after the Liberation: Nord and Sud groups of 12 clubs, the group leaders Rouen and Lyon OU meeting in a final won 4-0 by Rouen on 24 June 1945; the page notes the final was not officially recognised while many appeals were unresolved. The Ligue 1 page adds that the LFP and the FFF do not recognise the 1939-45 competitions as official."
+  },
+  {
+    "id": "press-1936-0503-coupe-de-france-final-rc-paris",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-05-03",
+    "effective": "1936-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0503-coupe-de-france-final-rc-paris",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1935-1936",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1936: RC Paris 1-0 FCO Charleville (level 2), Stade Yves-du-Manoir, Colombes, attendance 39,275 in the fr text, 39,725 in the match box and the en list, referee Georges Capdeville. Scorers: Roger Couard 67. Captains: Edmond Delfour (RC Paris), Helenio Herrera (Charleville). RC Paris XI (George Kimpton coach): Rodolphe Hiden; Maurice Dupuis; Raoul Diagne; Maurice Banide; Auguste Jordan; Edmond Delfour; Henri Ozenne; Frederick Kennedy; Roger Couard; Émile Veinante; Jules Mathé. FCO Charleville XI (Erich Bieber (player-coach) coach): Julien Darui; Alphonse Languillat; Helenio Herrera; Pierre Brembilla; Karl Mrkvicka; Armand Frelin; Charles Woerth; Augustin Dujardin; Marcel Dufrasse; Erich Bieber; Georges Merveille."
+  },
+  {
+    "id": "press-1937-0509-coupe-de-france-final-fc-sochaux",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-05-09",
+    "effective": "1937-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0509-coupe-de-france-final-fc-sochaux",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1936-1937",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1937: FC Sochaux 2-1 RC Strasbourg, Stade Yves-du-Manoir, Colombes, attendance 39,520 on the fr page, 39,538 in the en list, referee Eugene Olive. Scorers: Oskar Rohr 31 (Strasbourg), Miguel Angel Lauri 38 and Bernard Williams 87 (Sochaux). Captains: Etienne Mattler (Sochaux), Lucien Halter (Strasbourg). FC Sochaux XI (Conrad Ross coach): Laurent Di Lorto; Gabriel Lalloué; Étienne Mattler; Maxime Lehmann; János Szabó; Roger Hug; Miguel Angel Lauri; Vojtěch Bradáč; Roger Courtois; André Abegglen; Bernard Williams. RC Strasbourg XI (Josef Blum coach): François Mayer; Alphonse Lohr; Lucien Halter; Alexander Schwartz; Karl Humenberger; Henri Roessler; Fritz Keller; Johann Hoffmann; Oskar Rohr; Oscar Heisserer; Ernest Waechter."
+  },
+  {
+    "id": "press-1938-0508-coupe-de-france-final-olympique-de-marseille",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-05-08",
+    "effective": "1938-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0508-coupe-de-france-final-olympique-de-marseille",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1937-1938",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1938: Olympique de Marseille 2-1 after extra time FC Metz, Parc des Princes, Paris, attendance 33,084 on the fr page, 33,044 in the en list, referee Charles Munsch. Scorers: Willy Kohut 49 and Emmanuel Aznar 118 (Marseille), Albert Rohrbacher 84 (Metz). Captains: Ferdinand Bruhin (Marseille), Nicolas Hibst (Metz). Olympique de Marseille XI (Jozsef Eisenhoffer coach): Jaguaré Vasconcellos; Abdelkader Ben Bouali; Henri Conchy; Jean Bastien; Ferdinand Bruhin; Joseph Gonzales; Émile Zermani; Franciszek Olejniczak; Mario Zatelli; Emmanuel Aznar; Willy Kohut. FC Metz XI (Ted Maghner coach): Charles Kappé; Henri Nock; Charles Zehren; Nicolas Hibst; Charles Fosset; Marcel Marchal; Jean Lauer; Ignace Kowalczyk; Marcel Muller; Karl Hes; Albert Rohrbacher."
+  },
+  {
+    "id": "press-1939-0514-coupe-de-france-final-rc-paris",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-05-14",
+    "effective": "1939-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0514-coupe-de-france-final-rc-paris",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1938-1939",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1939: RC Paris 3-1 Olympique Lillois, Stade Yves-du-Manoir, Colombes, attendance 52,431, referee Paul Marenco. Scorers: Jose Perez 4, Emile Veinante 25 and Jules Mathe 40 (RC Paris), Gerard Kalocsai 19 (Lille; the lineup prints Geza). Captains: Emile Veinante (RC Paris), Laurent Walczak (Lille). RC Paris XI (Elie Rous coach): Rodolphe Hiden; Maurice Dupuis; Raoul Diagne; Ramon De Zabalo; Auguste Jordan; Louis Wojtkowiak; José Perez; Oscar Heisserer; Henri Ozenne; Émile Veinante; Jules Mathé. Olympique Lillois XI (Eugene Conrad coach): Julien Darui; Jules Vandooren; Laurent Walczak; Jules Carly; Janos Moré; Jean Cléau; Jules Bigot; André Cheuva; Jacques Delannoy; Jean-Marie Prévost; Géza Kalocsai."
+  },
+  {
+    "id": "press-1940-0505-coupe-de-france-final-rc-paris",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-05-05",
+    "effective": "1940-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0505-coupe-de-france-final-rc-paris",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1939-1940",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1940: RC Paris 2-1 Olympique de Marseille, Parc des Princes, Paris, attendance 25,969, referee Charles de la Salle. Scorers: Rene Roulier 25 and Jules Mathe 70 (RC Paris), Emmanuel Aznar 16 (Marseille). Captains: Rene Roulier (RC Paris), Joseph Gonzales (Marseille). RC Paris XI (Elie Rous coach): Rodolphe Hiden; Maurice Dupuis; Raoul Diagne; Ramon De Zabalo; Auguste Jordan; Christian Rouellé; Jules Mathé; Heinrich Hiltl; René Roulier; Oscar Heisserer; Edmund Weiskopf. Olympique de Marseille XI (Jozsef Eisenhoffer coach): Jacques Delachet; Joseph Gonzales; Camille Malvy; Jean Bastien; Max Conchy; Raymond Durand; Georges Dard; Wilhelm Heiss; Emmanuel Aznar; József Eisenhoffer; Friedrich Donnenfeld. The first final with players sent off (Weiskopf and Ponchy, one each side); both Paris goals were disputed for offside. The cup was run as the Coupe Charles-Simon after the declaration of war: the page says it was the first cup since 1932 without professional clubs, and Lorraine and Alsace were not represented (evacuation zone)."
+  },
+  {
+    "id": "press-1941-0525-coupe-de-france-final-girondins-asp-bordeaux",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-05-25",
+    "effective": "1941-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0525-coupe-de-france-final-girondins-asp-bordeaux",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1940-1941",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1941: Girondins ASP Bordeaux 2-0 SC Fives, Stade de Paris (Stade Bauer), Saint-Ouen, attendance 15,230, referee Leon Boes. Scorers: Santiago Urtizberea 60 and 84. Captains: Jaime Mancisidor (Bordeaux), Francois Bourbotte (Fives). Girondins ASP Bordeaux XI (Benito Diaz coach): André Gérard; Michel Homar; Jaime Mancisidor; Nordine Ben Ali; Joseph Plesiak; Émile Rummelhardt; François Szego; Emmanuel Lopez; Santiago Urtizberea; Claude Pruvot; Henri Arnaudeau. SC Fives XI (George Berry coach): Tadeusz Juszczyk; Roger Pollet; Robert Gyselinck; André Trenelle; Joseph Jadrejak; François Bourbotte; Marceau Somerlinck; Albert Tancré; Norbert Van Caeneghem; Marius Dudziak; Édouard Wawrzeniak. Coupe Charles-Simon: each zone ran its own cup and the zone winners met in interzone finals; Bordeaux won the occupied/free interzone final and Fives came from the forbidden zone."
+  },
+  {
+    "id": "press-1942-0517-coupe-de-france-final-red-star-olympique",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-05-17",
+    "effective": "1942-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-0517-coupe-de-france-final-red-star-olympique",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1941-1942",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1942: Red Star Olympique 2-0 FC Sete, Stade Yves-du-Manoir, Colombes, attendance 44,654 on the fr page (gate 809,344 F), 40,000 in the en list, referee Georges Capdeville. Scorers: Henri Joncourt 45 and Alfred Aston 72. Captains: Georges Meuris (Red Star), Rene Franques (Sete). Red Star Olympique XI (M. Vuillemin coach): Julien Darui; Helenio Herrera; Henri Roessler; Georges Meuris; Gabriel Braun; René Sergent; Alfred Aston; André Simonyi; Paul Bersoullé; Henri Joncourt; Roger Vandevelde. FC Sete XI (Ely Rous coach): Arménak Erévanian; Jean Mathieu; René Franquès; Jules Robisco; Lucien Leduc; Charlie Laurent; Mohamed Laïd; Edmond Novicki; Désiré Koranyi; Pierre Danzelle; Jean Miramond. Red Star had reached the final by beating Lens 5-2 in the interzone final; the page adds that the federation limited match time to 80 minutes that year."
+  },
+  {
+    "id": "press-1943-0509-coupe-de-france-final-olympique-de-marseille",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-05-09",
+    "effective": "1943-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-0509-coupe-de-france-final-olympique-de-marseille",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1942-1943",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1943: drawn: Olympique de Marseille 2-2 after extra time (replay on 22 May: Marseille 4-0) Girondins ASP Bordeaux, Stade Yves-du-Manoir, Colombes, attendance 32,005 on the fr page, 32,500 in the en list; replay 32,212, referee Victor Sdez. Scorers: first match: Felix Pironti 4 and Jean Robin 55 (Marseille), Paul Patrone 56 (own goal) and Rene Persillon 82 (Girondins); replay: Emmanuel Aznar 32 and 62, Georges Dard 56, Felix Pironti 78 (Marseille). Captains: Emmanuel Aznar (Marseille), Andre Gerard (Girondins). Olympique de Marseille XI (Joseph Gonzales coach): Jacques Delachet; Paul Patrone; Joseph Gonzales; Jean Veneziano; Jean Bastien; Franciszek Olejniczak; Georges Dard; Roger Scotti; Emmanuel Aznar; Jean Robin; Félix Pironti. Girondins ASP Bordeaux XI (Santiago Urtizberea coach): André Gérard; Michel Homar; Michel Normand; Nordine Ben Ali; Francisco Mateo; Saïd Ben Arab; Alphonse Rolland; Ahmed Nemeur; Santiago Urtizberea; René Persillon; Henri Arnaudeau; Claude Pruvot. The Girondins side changed one man for the replay (Claude Pruvot for Ahmed Nemeur); the same eleven of Marseille played both matches."
+  },
+  {
+    "id": "press-1943-0522-coupe-de-france-final-replay-marseille",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-05-22",
+    "effective": "1943-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-0522-coupe-de-france-final-replay-marseille",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1942-1943",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final replay 1943: Olympique de Marseille 4-0 Girondins ASP Bordeaux, Stade Yves-du-Manoir, Colombes, attendance 32,212, referee Victor Sdez. Scorers: Emmanuel Aznar 32 and 62, Georges Dard 56, Felix Pironti 78. The XIs are those of the first match (see the 9 May entry) except Claude Pruvot for Ahmed Nemeur in the Girondins side."
+  },
+  {
+    "id": "press-1944-0507-coupe-de-france-final-ef-nancy-lorraine",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-05-07",
+    "effective": "1944-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-0507-coupe-de-france-final-ef-nancy-lorraine",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1943-1944",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1944: EF Nancy-Lorraine 4-0 EF Reims-Champagne, Parc des Princes, Paris, attendance 31,995, referee Charles Tibaldi. Scorers: Marcel Parmeggiani 2, Marcel Poblome 54 and 74, Michel Jacques 66. Captains: Roger Magnin (Nancy), Pierre Brembilla (Reims). EF Nancy-Lorraine XI (Paul Wartel coach): Roger Coulon; Lucien Rué; Jean Mathieu; Pierre Givert; Roger Magnin; Jean Grandidier; Georges Sesia; Jean Pessonneaux; Marcel Poblome; Marcel Parmeggiani; Michel Jacques. EF Reims-Champagne XI (Sarkis Garabedian coach): Alfred Dambach; Daniel Prince; Louis Carrara; Pierre Brembilla; Henri Roessler; Jean-Louis Pradel; Albert Batteux; Pierre Flamion; André Petitfils; François Szego. Both finalists were federal teams made up of the Division 1 players under the 1943 reorganisation; the holders Marseille had gone out in the round of 32."
+  },
+  {
+    "id": "press-1945-0506-coupe-de-france-final-rc-paris",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-05-06",
+    "effective": "1945-05-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-0506-coupe-de-france-final-rc-paris",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1944-1945",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1945: RC Paris 3-0 Lille OSC, Stade Yves-du-Manoir, Colombes, attendance 49,983, referee Georges Capdeville. Scorers: Andre Philippot 30, Pierre Ponsetti 40, Oscar Heisserer 65. Captains: Auguste Jordan (RC Paris), Francois Bourbotte (Lille). RC Paris XI (Paul Baron coach): José Molinuevo; Maurice Dupuis; Auguste Jordan; Marcel Salva; Jean-Claude Samuel; Lucien Jasseron; Oscar Heisserer; Pierre Ponsetti; André Philippot; Émile Bongiorni; Ernest Vaast. Lille OSC XI (George Berry coach): Julien Darui; Joseph Jadrejak; Casimir Stefaniak; Jean Cardon; François Bourbotte; Jules Bigot; Jean Baratte; Roger Carré; Roger Vandooren; René Bihel; Jean Lechantre."
+  },
+  {
+    "id": "press-1946-0526-coupe-de-france-final-lille-osc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-05-26",
+    "effective": "1946-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0526-coupe-de-france-final-lille-osc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1945-1946",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1946: Lille OSC 4-2 Red Star Olympique, Stade Yves-du-Manoir, Colombes, attendance 59,692, referee Pierre Virolle. Scorers: Bolek Tempowski 13, Rene Bihel 24, Roger Vandooren 51 and 85 (Lille), Albert Moulet 47 and Lucien Leduc 69 (Red Star). Captains: Francois Bourbotte (Lille), Paul Bersoulle (Red Star). Lille OSC XI (George Berry coach): Georges Hatz; Joseph Jadrejak; Jean-Marie Prévost; Marceau Somerlinck; François Bourbotte; Roger Carré; Jean Baratte; Bolek Tempowski; Roger Vandooren; René Bihel; Jean Lechantre. Red Star Olympique XI (Edmond Delfour coach): Robert Germain; Fernand Planquès; Roger Mindonnet; Justo Nuevo; Paul Bersoullé; Lucien Leduc; Ben Mohammed Kadmiri; René Lozia; Alfred Aston; André Simonyi; Albert Moulet. The page does not label the two lineups; each was matched to its goals and coach."
+  },
+  {
+    "id": "press-1947-0511-coupe-de-france-final-lille-osc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-05-11",
+    "effective": "1947-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0511-coupe-de-france-final-lille-osc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1946-1947",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1947: Lille OSC 2-0 RC Strasbourg, Stade Yves-du-Manoir, Colombes, attendance 59,852, referee Rene Tranchon. Scorers: Roger Vandooren 1 and Joseph Lang 70 (own goal, for Lille). Captains: Jules Bigot (Lille), Oscar Heisserer (Strasbourg). Lille OSC XI (Andre Cheuva coach): Robert Germain; Joseph Jadrejak; Jean-Marie Prévost; Marceau Somerlinck; Albert Dubreucq; Jules Bigot; Bolek Tempowski; Roger Carré; Roger Vandooren; Jean Baratte; Jean Lechantre. RC Strasbourg XI (Emile Veinante coach): Marcel Lergenmuller; Secundo Pascual; Paco Mateo; Gabriel Braun; Charles Heiné; Joseph Lang; Oscar Heisserer; Alexandre Vanags; Joseph Heckel; Frédéric Woehl; Alphonse Rolland."
+  },
+  {
+    "id": "press-1948-0510-coupe-de-france-final-lille-osc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-05-10",
+    "effective": "1948-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0510-coupe-de-france-final-lille-osc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1947-1948",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1948: Lille OSC 3-2 RC Lens (level 2), Stade Yves-du-Manoir, Colombes, attendance 60,739, referee Leon Boes. Scorers: Roger Vandooren 23, Jean Baratte 52 and 86 (Lille; the layout credits the third to Baratte), Stanis 39 and 77 (Lens). Captains: Jules Bigot (Lille), Marcel Ourdouillie (Lens). Lille OSC XI (Andre Cheuva coach): Félix Witkowski; Joseph Jadrejak; Jean-Marie Prévost; Marceau Somerlinck; Albert Dubreucq; Jules Bigot; Bolek Tempowski; Roger Carré; Roger Vandooren; Jean Baratte; Jean Lechantre. RC Lens XI (Nicolas Hibst coach): Georges Duffuler; René Gouillard; Stanislas Golinski; Elias Melul; Marcel Ourdouillié; Marian Pachurka; Jean Mankowski; Michel Habera. Lens's XI printed three men by one name only (Siklo, Marresch, Stanis), who are not staged."
+  },
+  {
+    "id": "press-1949-0508-coupe-de-france-final-rc-paris",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-05-08",
+    "effective": "1949-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0508-coupe-de-france-final-rc-paris",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1948-1949",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1949: RC Paris 5-2 Lille OSC, Stade Yves-du-Manoir, Colombes, attendance 61,473, referee Raymond Vincenti. Scorers: Roger Gabet 28 and 35, Roger Quenolle 30, Ernest Vaast 52, Joseph Jadrejak 59 (own goal) (RC Paris), Jean Lechantre 74 and Andre Strappe 83 (Lille). Captains: Lucien Leduc (RC Paris), Jean Baratte (Lille). RC Paris XI (Paul Baron coach): René Vignal; Karl Arens; Roger Lamy; Marcel Salva; Angelo Grizzetti; Lucien Leduc; Henri Tessier; Ernest Vaast; Roger Gabet; Roger Quenolle; Georges Moreel. Lille OSC XI (Andre Cheuva coach): Félix Witkowski; Joseph Jadrejak; Jean-Marie Prévost; Justo Nuevo; Albert Dubreucq; Roger Carré; Roger Vandooren; André Strappe; Marius Walter; Jean Baratte; Jean Lechantre. The page lists the coaches without naming clubs; matched in page order."
+  },
+  {
+    "id": "press-1950-0514-coupe-de-france-final-stade-de-reims",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-05-14",
+    "effective": "1950-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0514-coupe-de-france-final-stade-de-reims",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1949-1950",
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-146: Coupe de France final 1950: Stade de Reims 2-0 RC Paris, Stade Yves-du-Manoir, Colombes, attendance 61,722, referee Raymond Vincenti. Scorers: Francis Meano 81, Andre Petitfils 83. Captains: Albert Batteux (Reims), Roger Lamy (RC Paris). Stade de Reims XI (Henri Roessler or Paul Baron (the page does not label which) coach): Paul Sinibaldi; André Jacowski; Robert Jonquet; Roger Marche; Armand Penverne; Pierre Bini; Pierre Flamion; André Petitfils; Albert Batteux; Abraham Appel; Francis Méano. RC Paris XI (Henri Roessler or Paul Baron coach): René Vignal; André Grillon; Roger Lamy; Marcel Salva; Roger Gabet; Frédéric Nikitis; Henri Tessier; Albert Gudmundsson; Jean Courteaux; Roger Quenolle; Ernest Vaast. The page does not label the two lineups; the one containing both scorers was taken as Reims."
+  },
+  {
+    "id": "press-1936-0101-dutch-champion-feijenoord-1935-36",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-01-01",
+    "effective": "1936-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0101-dutch-champion-feijenoord-1935-36",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1935-36 (KNVB): Feijenoord, its third title; 50 teams in five divisions. Division winners (East SC Enschede, North Be Quick 1887, South NAC, West-I Ajax, West-II Feijenoord) met in a championship round of 8 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 Feijenoord 6-0-2 25-16 12; 2 Ajax 5-0-3 24-19 10; 3 SC Enschede 5-0-3 22-20 10; 4 Be Quick 1887 2-0-6 18-26 4; 5 NAC 2-0-6 10-18 4."
+  },
+  {
+    "id": "press-1937-0101-dutch-champion-ajax-1936-37",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-01-01",
+    "effective": "1937-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0101-dutch-champion-ajax-1936-37",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1936-37 (KNVB): Ajax, its sixth title; 50 teams in five divisions. Division winners (East Go Ahead, North Be Quick 1887, South PSV Eindhoven, West-I Ajax, West-II Feijenoord) met in a championship round of 8 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 Ajax 7-0-1 20-10 14; 2 Feijenoord 5-0-3 21-9 10; 3 PSV Eindhoven 3-0-5 15-22 6; 4 Be Quick 1887 3-0-5 12-21 6; 5 Go Ahead 2-0-6 8-14 4."
+  },
+  {
+    "id": "press-1938-0101-dutch-champion-feijenoord-1937-38",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-01-01",
+    "effective": "1938-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0101-dutch-champion-feijenoord-1937-38",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1937-38 (KNVB): Feijenoord, its fourth title; 51 teams in five divisions. Division winners (East Heracles, North Be Quick 1887, South PSV Eindhoven, West-I DWS, West-II Feijenoord) met in a championship round of 8 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 Feijenoord 6-2-0 20-7 14; 2 Heracles 6-0-2 21-11 12; 3 DWS 2-3-3 11-9 7; 4 Be Quick 1887 2-1-5 13-21 5; 5 PSV Eindhoven 0-2-6 8-25 2."
+  },
+  {
+    "id": "press-1939-0101-dutch-champion-ajax-1938-39",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-01-01",
+    "effective": "1939-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0101-dutch-champion-ajax-1938-39",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1938-39 (KNVB): Ajax, its seventh title; 51 teams in five divisions. Division winners (East NEC Nijmegen, North Achilles 1894, South FC Eindhoven, West-I DWS, West-II Ajax) met in a championship round of 8 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 Ajax 5-2-1 19-11 12; 2 DWS 3-4-1 20-11 10; 3 NEC Nijmegen 4-0-4 21-21 8; 4 FC Eindhoven 2-3-3 14-15 7; 5 Achilles 1894 1-1-6 12-28 3."
+  },
+  {
+    "id": "press-1940-0101-dutch-champion-feijenoord-1939-40",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-01-01",
+    "effective": "1940-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0101-dutch-champion-feijenoord-1939-40",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1939-40 (KNVB): Feijenoord, its fifth title; the page says the war meant the teams did not all play the same number of matches and the championship was not considered official. Division winners (East Heracles, North GVAV Rapiditas, South Juliana, West-I Blauw-Wit, West-II Feijenoord) met in a championship round of 8 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 Feijenoord 5-1-2 19-14 11; 2 Blauw-Wit 3-3-2 20-15 9; 3 Heracles 4-1-3 18-15 9; 4 Juliana 3-3-2 17-19 9; 5 GVAV Rapiditas 0-2-6 13-24 2."
+  },
+  {
+    "id": "press-1941-0101-dutch-champion-heracles-1940-41",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-01-01",
+    "effective": "1941-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0101-dutch-champion-heracles-1940-41",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940%E2%80%9341_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1940-41 (KNVB): Heracles, its second title; 52 teams in five divisions. Division winners (East Heracles, North Be Quick 1887, South PSV Eindhoven, West-I VSV, West-II ADO Den Haag) met in a championship round of 8 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 Heracles 6-1-1 27-9 13; 2 PSV Eindhoven 3-3-2 12-16 9; 3 ADO Den Haag 2-3-3 13-16 7; 4 Be Quick 1887 2-2-4 9-19 6; 5 VSV 1-3-4 12-13 5."
+  },
+  {
+    "id": "press-1942-0101-dutch-champion-ado-den-haag-1941-42",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-01-01",
+    "effective": "1942-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-0101-dutch-champion-ado-den-haag-1941-42",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941%E2%80%9342_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1941-42 (KNVB): ADO Den Haag, its first title; 52 teams in five divisions. Division winners (East AGOVV Apeldoorn (on goal average over Quick Nijmegen), North sc Heerenveen, South FC Eindhoven, West-I ADO Den Haag, West-II Blauw-Wit) met in a championship round of 8 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 ADO Den Haag 3-4-1 16-11 10; 2 FC Eindhoven 3-3-2 10-8 9; 3 AGOVV Apeldoorn 3-2-3 14-16 8; 4 Blauw-Wit 3-1-4 14-13 7; 5 sc Heerenveen 1-4-3 9-15 6."
+  },
+  {
+    "id": "press-1943-0101-dutch-champion-ado-den-haag-1942-43",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-01-01",
+    "effective": "1943-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-0101-dutch-champion-ado-den-haag-1942-43",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942%E2%80%9343_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1942-43 (KNVB): ADO Den Haag, its second title; Feijenoord had to play its home matches on neutral grounds because of the war. Division winners (East SC Enschede, North sc Heerenveen, South Willem II, West-I ADO Den Haag, West-II Feijenoord) met in a championship round of 8 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 ADO Den Haag 4-3-1 19-11 11; 2 Feijenoord 3-3-2 9-9 9; 3 Willem II 3-2-3 17-19 8; 4 SC Enschede 3-1-4 15-13 7; 5 sc Heerenveen 2-1-5 18-26 5."
+  },
+  {
+    "id": "press-1944-0101-dutch-champion-de-volewijckers-1943-44",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-01-01",
+    "effective": "1944-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-0101-dutch-champion-de-volewijckers-1943-44",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943%E2%80%9344_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1943-44 (KNVB): De Volewijckers, its first title; 52 teams in five divisions. Division winners (East Heracles, North sc Heerenveen, South LONGA, West-I De Volewijckers, West-II VUC) met in a championship round of 8 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 De Volewijckers 6-0-2 31-11 12; 2 VUC 4-2-2 17-15 10; 3 LONGA 4-1-3 19-17 9; 4 sc Heerenveen 2-2-4 16-23 6; 5 Heracles 0-3-5 9-26 3."
+  },
+  {
+    "id": "press-1946-0101-dutch-champion-hfc-haarlem-1945-46",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-01-01",
+    "effective": "1946-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0101-dutch-champion-hfc-haarlem-1945-46",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945%E2%80%9346_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1945-46 (KNVB): HFC Haarlem, its first title; 66 teams in six divisions. Division winners (East NEC Nijmegen, North sc Heerenveen, South-I NAC, South-II Limburgia, West-I Ajax, West-II HFC Haarlem (NAC and BVV Den Bosch level on points in South-I, settled by a single match)) met in a championship round of 10 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 HFC Haarlem 7-1-2 22-21 15; 2 Ajax 7-0-3 33-16 14; 3 sc Heerenveen 5-0-5 23-26 10; 4 NAC 4-0-6 15-20 8; 5 NEC Nijmegen 3-1-6 22-32 7; 6 Limburgia 3-0-7 22-22 6."
+  },
+  {
+    "id": "press-1947-0101-dutch-champion-ajax-1946-47",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-01-01",
+    "effective": "1947-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0101-dutch-champion-ajax-1946-47",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1946-47 (KNVB): Ajax, its eighth title; 66 teams in six divisions. Division winners (East NEC Nijmegen, North sc Heerenveen, South-I BVV Den Bosch, South-II MVV Maastricht, West-I Ajax, West-II Blauw-Wit) met in a championship round of 10 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 Ajax 8-1-1 32-16 17; 2 sc Heerenveen 6-2-2 35-22 14; 3 NEC Nijmegen 3-3-4 21-32 9; 4 MVV Maastricht 1-5-4 19-24 7; 5 BVV Den Bosch 3-1-6 14-20 7; 6 Blauw-Wit 1-4-5 17-24 6."
+  },
+  {
+    "id": "press-1948-0101-dutch-champion-bvv-den-bosch-1947-48",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-01-01",
+    "effective": "1948-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0101-dutch-champion-bvv-den-bosch-1947-48",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1947-48 (KNVB): BVV Den Bosch, its first title; 66 teams in six divisions. Division winners (East Go Ahead, North sc Heerenveen, South-I BVV Den Bosch, South-II PSV Eindhoven, West-I HFC Haarlem, West-II HFC EDO) met in a championship round of 10 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 BVV Den Bosch 6-2-2 18-10 14; 2 sc Heerenveen 6-1-3 26-20 13; 3 Go Ahead 5-2-3 21-20 12; 4 HFC EDO 3-4-3 16-19 10; 5 HFC Haarlem 3-0-7 18-22 6; 6 PSV Eindhoven 2-1-7 15-23 5."
+  },
+  {
+    "id": "press-1949-0101-dutch-champion-svv-1948-49",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-01-01",
+    "effective": "1949-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0101-dutch-champion-svv-1948-49",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1948-49 (KNVB): SVV, its first title; the SVV page says the decisive match was a 3-1 win over SC Heerenveen at the Feijenoord Stadion on 4 June 1949; the table as printed has goals for 120 and against 117, so a goal count is off by three on the page. Division winners (East AGOVV Apeldoorn, North sc Heerenveen, South-I BVV Den Bosch, South-II NOAD, West-I SVV, West-II VSV) met in a championship round of 10 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 SVV 6-3-1 20-13 15; 2 BVV Den Bosch 6-1-3 37-29 13; 3 AGOVV Apeldoorn 4-3-3 14-8 11; 4 sc Heerenveen 5-1-4 28-21 11; 5 VSV 4-0-6 16-18 8; 6 NOAD 0-2-8 5-28 2."
+  },
+  {
+    "id": "press-1950-0101-dutch-champion-limburgia-1949-50",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-01-01",
+    "effective": "1950-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0101-dutch-champion-limburgia-1949-50",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_Netherlands_Football_League_Championship",
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1949-50 (KNVB): Limburgia, its first title; 60 teams in six divisions; the Limburgia page says a 6-0 win over Ajax on 24 June 1950 clinched it. Division winners (East Enschedese Boys, North sc Heerenveen, South-I Limburgia, South-II Maurits, West-I Blauw-Wit, West-II Ajax) met in a championship round of 10 matches each. Table (club, W-D-L, goals, points; goals for equal goals against in code): 1 Limburgia 7-1-2 39-18 15; 2 Blauw-Wit 6-2-2 36-23 14; 3 Maurits 4-2-4 16-22 10; 4 Ajax 4-0-6 21-22 8; 5 sc Heerenveen 3-2-5 22-34 8; 6 Enschedese Boys 2-1-7 10-25 5."
+  },
+  {
+    "id": "press-1945-0101-dutch-championship-not-played-1944-45",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-01-01",
+    "effective": "1945-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-0101-dutch-championship-not-played-1944-45",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions"
+    ],
+    "notes": "R-146: Dutch championship 1944-45: not played because of worsening conditions in the war (the list of champions gives no winner). The national champion was otherwise decided by a play-off among the divisional winners until 1954."
+  },
+  {
+    "id": "press-1936-0101-knvb-cup-final-1935-36",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-01-01",
+    "effective": "1936-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0101-knvb-cup-final-1935-36",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KNVB_Cup"
+    ],
+    "notes": "R-146: KNVB Cup 1935-36: Roermond 4-2 KFC at Vught (en list of finals; score, runner-up and venue as printed, no date or line-ups)."
+  },
+  {
+    "id": "press-1937-0101-knvb-cup-final-1936-37",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-01-01",
+    "effective": "1937-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0101-knvb-cup-final-1936-37",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KNVB_Cup"
+    ],
+    "notes": "R-146: KNVB Cup 1936-37: FC Eindhoven 1-0 De Spartaan (Spaarndammerdijk ground) (en list of finals; score, runner-up and venue as printed, no date or line-ups)."
+  },
+  {
+    "id": "press-1938-0101-knvb-cup-final-1937-38",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-01-01",
+    "effective": "1938-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0101-knvb-cup-final-1937-38",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KNVB_Cup"
+    ],
+    "notes": "R-146: KNVB Cup 1937-38: VSV 4-1 AGOVV, Utrecht (en list of finals; score, runner-up and venue as printed, no date or line-ups)."
+  },
+  {
+    "id": "press-1939-0101-knvb-cup-final-1938-39",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-01-01",
+    "effective": "1939-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0101-knvb-cup-final-1938-39",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KNVB_Cup"
+    ],
+    "notes": "R-146: KNVB Cup 1938-39: FC Wageningen 2-1 after extra time over PSV, Stadium Eendracht, Arnhem (en list of finals; score, runner-up and venue as printed, no date or line-ups)."
+  },
+  {
+    "id": "press-1943-0101-knvb-cup-final-1942-43",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-01-01",
+    "effective": "1943-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-0101-knvb-cup-final-1942-43",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KNVB_Cup"
+    ],
+    "notes": "R-146: KNVB Cup 1942-43: Ajax 3-2 DFC, Olympic Stadium (en list of finals; score, runner-up and venue as printed, no date or line-ups)."
+  },
+  {
+    "id": "press-1944-0101-knvb-cup-final-1943-44",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-01-01",
+    "effective": "1944-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-0101-knvb-cup-final-1943-44",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KNVB_Cup"
+    ],
+    "notes": "R-146: KNVB Cup 1943-44: Willem II 9-2 Groene Ster, Sportpark Aalstenweg (en list of finals; score, runner-up and venue as printed, no date or line-ups)."
+  },
+  {
+    "id": "press-1948-0101-knvb-cup-final-1947-48",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-01-01",
+    "effective": "1948-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0101-knvb-cup-final-1947-48",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KNVB_Cup"
+    ],
+    "notes": "R-146: KNVB Cup 1947-48: FC Wageningen 0-0 DWV, won 2-1 on penalties, Olympic Stadium (en list of finals; score, runner-up and venue as printed, no date or line-ups)."
+  },
+  {
+    "id": "press-1949-0101-knvb-cup-final-1948-49",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-01-01",
+    "effective": "1949-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0101-knvb-cup-final-1948-49",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KNVB_Cup"
+    ],
+    "notes": "R-146: KNVB Cup 1948-49: Quick 1888 1-1 Helmondia, won 2-1 on penalties, Sportpark Aalstenweg (en list of finals; score, runner-up and venue as printed, no date or line-ups)."
+  },
+  {
+    "id": "press-1950-0101-knvb-cup-final-1949-50",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-01-01",
+    "effective": "1950-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0101-knvb-cup-final-1949-50",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KNVB_Cup"
+    ],
+    "notes": "R-146: KNVB Cup 1949-50: PSV 4-3 after extra time over Haarlem, De Kuip (en list of finals; score, runner-up and venue as printed, no date or line-ups)."
+  },
+  {
+    "id": "press-1942-0101-knvb-cup-not-played-1939-42",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-01-01",
+    "effective": "1942-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-0101-knvb-cup-not-played-1939-42",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KNVB_Cup"
+    ],
+    "notes": "R-146: KNVB Cup: not played 1939-40 to 1941-42 and 1944-45 to 1946-47 (the list of finals prints \"not played\" for those spans)."
+  },
+  {
+    "id": "press-1936-0101-belgian-champion-daring-club-de-bruxelles-1935-36",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-01-01",
+    "effective": "1936-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0101-belgian-champion-daring-club-de-bruxelles-1935-36",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "R-146: Belgian first division 1935-36: Daring Club de Bruxelles. Daring Club 37 points, Standard Liege 34; 14 clubs; K. Berchem Sport last with 8 points (2-4-20) and relegated. Single league table, two points a win; the pages print no top scorer (the Anderlecht page names Jef Mermans top scorer in 1946-47, 1947-48 and 1949-50)."
+  },
+  {
+    "id": "press-1937-0101-belgian-champion-daring-club-de-bruxelles-1936-37",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-01-01",
+    "effective": "1937-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0101-belgian-champion-daring-club-de-bruxelles-1936-37",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1936%E2%80%9337_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "R-146: Belgian first division 1936-37: Daring Club de Bruxelles. Daring Club 39 points (17-5-4, 61-20), Beerschot 38 (17-4-5, 75-32), Union Saint-Gilloise 36; 26 matches each; K.V. Turnhout (9) and K.R.C. Mechelen (7) at the foot, relegated. Single league table, two points a win; the pages print no top scorer (the Anderlecht page names Jef Mermans top scorer in 1946-47, 1947-48 and 1949-50)."
+  },
+  {
+    "id": "press-1938-0101-belgian-champion-beerschot-1937-38",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-01-01",
+    "effective": "1938-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0101-belgian-champion-beerschot-1937-38",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937%E2%80%9338_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "R-146: Belgian first division 1937-38: Beerschot. Beerschot 41 points (18-5-3, 83-31), Daring Club 36, Union Saint-Gilloise 31; K.V.K. Tienen last (14) and relegated. Single league table, two points a win; the pages print no top scorer (the Anderlecht page names Jef Mermans top scorer in 1946-47, 1947-48 and 1949-50)."
+  },
+  {
+    "id": "press-1939-0101-belgian-champion-beerschot-1938-39",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-01-01",
+    "effective": "1939-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0101-belgian-champion-beerschot-1938-39",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "R-146: Belgian first division 1938-39: Beerschot. Beerschot 41 points (19-3-4, 70-29), Lierse 34 (13-8-5, 67-37), Charleroi-Marchienne 33; Club Brugge last with 17 and relegated. Single league table, two points a win; the pages print no top scorer (the Anderlecht page names Jef Mermans top scorer in 1946-47, 1947-48 and 1949-50)."
+  },
+  {
+    "id": "press-1942-0101-belgian-champion-lierse-s-k-1941-42",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-01-01",
+    "effective": "1942-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-0101-belgian-champion-lierse-s-k-1941-42",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941%E2%80%9342_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "R-146: Belgian first division 1941-42: Lierse S.K.. Lierse 39 points (18-3-5, 92-41), Beerschot 35, Royal Antwerp 33; nobody relegated because the division grew from 14 to 16 clubs. Single league table, two points a win; the pages print no top scorer (the Anderlecht page names Jef Mermans top scorer in 1946-47, 1947-48 and 1949-50)."
+  },
+  {
+    "id": "press-1943-0101-belgian-champion-k-v-mechelen-1942-43",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-01-01",
+    "effective": "1943-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-0101-belgian-champion-k-v-mechelen-1942-43",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942%E2%80%9343_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "R-146: Belgian first division 1942-43: K.V. Mechelen. KV Mechelen 46 points (21-4-5, 83-31), Beerschot 44, Lierse 39; 16 clubs and 30 matches; K Boom last (17) and relegated. Single league table, two points a win; the pages print no top scorer (the Anderlecht page names Jef Mermans top scorer in 1946-47, 1947-48 and 1949-50)."
+  },
+  {
+    "id": "press-1944-0101-belgian-champion-royal-antwerp-fc-1943-44",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-01-01",
+    "effective": "1944-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-0101-belgian-champion-royal-antwerp-fc-1943-44",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943%E2%80%9344_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "R-146: Belgian first division 1943-44: Royal Antwerp FC. Royal Antwerp 49 points (23-3-4, 83-22), Anderlecht 42 (19-4-7, 84-52), Beerschot 37; 16 clubs; K. Lyra and Tilleur relegated; the White Star v Standard match was not played so both have 29. Single league table, two points a win; the pages print no top scorer (the Anderlecht page names Jef Mermans top scorer in 1946-47, 1947-48 and 1949-50)."
+  },
+  {
+    "id": "press-1946-0101-belgian-champion-k-v-mechelen-1945-46",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-01-01",
+    "effective": "1946-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0101-belgian-champion-k-v-mechelen-1945-46",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945%E2%80%9346_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "R-146: Belgian first division 1945-46: K.V. Mechelen. KV Mechelen 55 points (25-5-6, 108-41), Royal Antwerp 49, Anderlecht 46; 19 clubs and 36 matches; Cercle Brugge last (18) and relegated. Single league table, two points a win; the pages print no top scorer (the Anderlecht page names Jef Mermans top scorer in 1946-47, 1947-48 and 1949-50)."
+  },
+  {
+    "id": "press-1947-0101-belgian-champion-r-s-c-anderlecht-1946-47",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-01-01",
+    "effective": "1947-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0101-belgian-champion-r-s-c-anderlecht-1946-47",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "R-146: Belgian first division 1946-47: R.S.C. Anderlecht. Anderlecht 50 points (21-8-7, 112-59), its first title, Charleroi-Marchienne 48, Mechelen 45; 19 clubs; the bottom four (White Star, Eendracht Alost, Sint-Niklase, Club Brugge) went down as the division was cut to 16. Single league table, two points a win; the pages print no top scorer (the Anderlecht page names Jef Mermans top scorer in 1946-47, 1947-48 and 1949-50)."
+  },
+  {
+    "id": "press-1948-0101-belgian-champion-k-v-mechelen-1947-48",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-01-01",
+    "effective": "1948-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0101-belgian-champion-k-v-mechelen-1947-48",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "R-146: Belgian first division 1947-48: K.V. Mechelen. KV Mechelen 43 points (18-7-5, 70-39), Anderlecht 38, RFC Liege 36; 16 clubs; Lierse last (23, below the page's relegation marker). Single league table, two points a win; the pages print no top scorer (the Anderlecht page names Jef Mermans top scorer in 1946-47, 1947-48 and 1949-50)."
+  },
+  {
+    "id": "press-1949-0101-belgian-champion-r-s-c-anderlecht-1948-49",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-01-01",
+    "effective": "1949-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0101-belgian-champion-r-s-c-anderlecht-1948-49",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "R-146: Belgian first division 1948-49: R.S.C. Anderlecht. Anderlecht 41 points (20-1-9, 72-45), Berchem Sport 38 (second) and Standard Liege 38 (third on goal difference); K Boom and Union Saint-Gilloise relegated. Single league table, two points a win; the pages print no top scorer (the Anderlecht page names Jef Mermans top scorer in 1946-47, 1947-48 and 1949-50)."
+  },
+  {
+    "id": "press-1950-0101-belgian-champion-r-s-c-anderlecht-1949-50",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-01-01",
+    "effective": "1950-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0101-belgian-champion-r-s-c-anderlecht-1949-50",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "R-146: Belgian first division 1949-50: R.S.C. Anderlecht. Anderlecht 45 points (19-7-4, 75-44), Berchem Sport 40, KRC Mechelen 38; K. Lyra and Stade Louvain relegated. Single league table, two points a win; the pages print no top scorer (the Anderlecht page names Jef Mermans top scorer in 1946-47, 1947-48 and 1949-50)."
+  },
+  {
+    "id": "press-1941-0101-belgian-championship-not-played-1939-45",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-01-01",
+    "effective": "1941-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0101-belgian-championship-not-played-1939-45",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgian_First_Division_A"
+    ],
+    "notes": "R-146: Belgian first division: not played in 1939-40, 1940-41 and 1944-45 (the champions table marks them suspended)."
+  },
+  {
+    "id": "press-1936-0101-belgian-cup-1935",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-01-01",
+    "effective": "1936-01-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0101-belgian-cup-1935",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belgian_Cup"
+    ],
+    "notes": "R-146: Belgian Cup: the page lists one interwar edition in 1935 (Daring Bruxelles winner, K Lyra runner-up), no finals for 1936-50; the 1944 edition was never finished and the cup was revived in 1953."
+  },
+  {
+    "id": "press-1944-0923-lille-osc-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-09-23",
+    "effective": "1944-09-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-0923-lille-osc-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lille_OSC"
+    ],
+    "notes": "R-146: Lille OSC formed on 23 September 1944 by the merger of Olympique Lillois and SC Fives (registered under the new name on 25 November 1944)."
+  },
+  {
+    "id": "press-1936-0702-bordeaux-turn-professional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-07-02",
+    "effective": "1936-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0702-bordeaux-turn-professional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Girondins_de_Bordeaux"
+    ],
+    "notes": "R-146: Girondins de Bordeaux obtained professional status on 2 July 1936, partly through a merger with Girondins Guyenne Sport."
+  },
+  {
+    "id": "press-1945-0101-co-roubaix-tourcoing-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-01-01",
+    "effective": "1945-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-0101-co-roubaix-tourcoing-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CO_Roubaix-Tourcoing",
+      "https://en.wikipedia.org/wiki/Stade_Am%C3%A9d%C3%A9e-Prouvost"
+    ],
+    "notes": "R-146: CO Roubaix-Tourcoing formed in 1945 by the merger of Excelsior AC Roubaix, RC Roubaix and US Tourcoing; the day is not on the page (placeholder date)."
+  },
+  {
+    "id": "press-1938-0612-stade-chaban-delmas-opened",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-06-12",
+    "effective": "1938-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0612-stade-chaban-delmas-opened",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Chaban-Delmas"
+    ],
+    "notes": "R-146: The rebuilt Parc Lescure (later Stade Chaban-Delmas) in Bordeaux opened on 12 June 1938 for the World Cup (the infobox gives 30 March 1924 for the original cycle track); its quarter-final Brazil 1-1 Czechoslovakia (after extra time), replay 2-1 on 14 June, and the 19 June third-place match Brazil 4-2 Sweden; Girondins de Bordeaux tenant from 1938 to 2015."
+  },
+  {
+    "id": "press-1936-0112-france-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-01-12",
+    "effective": "1936-01-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0112-france-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1936"
+    ],
+    "notes": "R-146: France 1-6 Netherlands, 12 January 1936, Parc des Princes, Paris (friendly). Scorers (minutes): France: Roger Courtois 64. Netherlands: Beb Bakhuys 4, 50, 61; Frank Wels 34; Daaf Drok 84; Joop van Nellen 86. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1936-0209-france-v-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-02-09",
+    "effective": "1936-02-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0209-france-v-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1936"
+    ],
+    "notes": "R-146: France 0-3 Czechoslovakia, 09 February 1936, Parc des Princes, Paris (friendly). Scorers (minutes): Czechoslovakia: Antonín Puč 14, Jaroslav Bouček 20, Oldřich Nejedlý 35. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1936-0216-belgium-v-poland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-02-16",
+    "effective": "1936-02-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0216-belgium-v-poland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1936"
+    ],
+    "notes": "R-146: Belgium 0-2 Poland, 16 February 1936, Stade du Centenaire, Laeken (friendly). Scorers (minutes): Poland: Piec 3, Gad 76. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1936-0308-france-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-03-08",
+    "effective": "1936-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0308-france-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1936",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1936"
+    ],
+    "notes": "R-146: France 3-0 Belgium, 08 March 1936, Stade Yves-du-Manoir, Colombes (friendly). Scorers (minutes): France: Roger Courtois 37, 54; Roger Rio 48. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1936-0329-netherlands-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-03-29",
+    "effective": "1936-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0329-netherlands-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1936",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Netherlands 8-0 Belgium, 29 March 1936, Olympic Stadium, Amsterdam (friendly). Scorers (minutes): Netherlands: Drok 1, Smit 25, Bakhuys 27, 38, 85, van Nellen 74, 88, Wels 80. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1936-0503-belgium-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-05-03",
+    "effective": "1936-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0503-belgium-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1936",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Belgium 1-1 Netherlands, 03 May 1936, Stade du Centenaire, Laeken (friendly). Scorers (minutes): Belgium: Braine 89. Netherlands: Bakhuys 25. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1936-0524-switzerland-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-05-24",
+    "effective": "1936-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0524-switzerland-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1936"
+    ],
+    "notes": "R-146: Switzerland 1-1 Belgium, 24 May 1936, Landhof, Basel (friendly). Scorers (minutes): Scorers as printed: Paverick 3 (listed as an own goal) and Capelle 71; the page is unclear which side each goal counts for. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1936-1213-france-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-12-13",
+    "effective": "1936-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-1213-france-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1936"
+    ],
+    "notes": "R-146: France 1-0 Yugoslavia, 13 December 1936, Parc des Princes, Paris (friendly). Scorers (minutes): France: Fritz Keller 19. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1937-0221-belgium-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-02-21",
+    "effective": "1937-02-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0221-belgium-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1937",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1937"
+    ],
+    "notes": "R-146: Belgium 3-1 France, 21 February 1937, Stade du Centenaire, Laeken (friendly). Scorers (minutes): Belgium: Raymond Braine 43, Arthur Ceuleers 65, Stanley Van Den Eynde 78. France: Roger Rio 12. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1937-0321-germany-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-03-21",
+    "effective": "1937-03-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0321-germany-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1937"
+    ],
+    "notes": "R-146: Germany 4-0 France, 21 March 1937, Stuttgart (friendly). Scorers (minutes): Germany: Ernst Lehner 26, Adolf Urban 31, 76, August Lenz 87. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1937-0404-belgium-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-04-04",
+    "effective": "1937-04-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0404-belgium-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1937",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Belgium 2-1 Netherlands, 04 April 1937, Bosuilstadion, Deurne (friendly). Scorers (minutes): Belgium: Ceuleers 1, Fievez 75. Netherlands: Wels 40. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1937-0418-belgium-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-04-18",
+    "effective": "1937-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0418-belgium-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1937"
+    ],
+    "notes": "R-146: Belgium 1-2 Switzerland, 18 April 1937, Stade du Centenaire, Laeken (friendly). Scorers (minutes): Belgium: Voorhoof 74. Switzerland: Abegglen 11, Bickel 48. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1937-0425-germany-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-04-25",
+    "effective": "1937-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0425-germany-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1937"
+    ],
+    "notes": "R-146: Germany 1-0 Belgium, 25 April 1937, Hindenburg-Kampfbahn, Hanover (friendly). Scorers (minutes): Germany: Hohmann 17 (the page's prose says Belgium won; its match box and scorer list give Germany 1-0). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1937-0502-netherlands-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-05-02",
+    "effective": "1937-05-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0502-netherlands-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1937",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Netherlands 1-0 Belgium, 02 May 1937, Stadion Feyenoord, Rotterdam (friendly). Scorers (minutes): Netherlands: Vente 24. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1937-0523-france-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-05-23",
+    "effective": "1937-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0523-france-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1937"
+    ],
+    "notes": "R-146: France 0-2 Ireland, 23 May 1937, Stade Yves-du-Manoir, Colombes (friendly). Scorers (minutes): Ireland: David Jordan 51, John Brown 58. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1937-0606-yugoslavia-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-06-06",
+    "effective": "1937-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0606-yugoslavia-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1937"
+    ],
+    "notes": "R-146: Yugoslavia 1-1 Belgium, 06 June 1937, Belgrade (friendly). Scorers (minutes): Yugoslavia: Lešnik 34. Belgium: Capelle 52. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1937-0610-romania-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-06-10",
+    "effective": "1937-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0610-romania-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1937"
+    ],
+    "notes": "R-146: Romania 2-1 Belgium, 10 June 1937, Bucharest (friendly). Scorers (minutes): Romania: Barátky 34, 79 (penalty). Belgium: Voorhoof 87. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1937-1010-france-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-10-10",
+    "effective": "1937-10-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-1010-france-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1937"
+    ],
+    "notes": "R-146: France 2-1 Switzerland, 10 October 1937, Parc des Princes, Paris (friendly). Scorers (minutes): France: Émile Veinante 41, 82. Switzerland: Eugen Rupf 66. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1937-1031-netherlands-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-10-31",
+    "effective": "1937-10-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-1031-netherlands-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1937"
+    ],
+    "notes": "R-146: Netherlands 2-3 France, 31 October 1937, Olympic Stadium, Amsterdam (friendly). Scorers (minutes): Netherlands: Jaap Smit 56, 87. France: Jean Nicolas 12, Marcel Langiller 48, Roger Courtois 73. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1937-1205-france-v-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-12-05",
+    "effective": "1937-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-1205-france-v-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1937"
+    ],
+    "notes": "R-146: France 0-0 Italy, 05 December 1937, Parc des Princes, Paris (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1938-0130-france-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-01-30",
+    "effective": "1938-01-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0130-france-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1938",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1938"
+    ],
+    "notes": "R-146: France 5-3 Belgium, 30 January 1938, Parc des Princes, Paris (friendly). Scorers (minutes): France: Roger Courtois 8, Émile Veinante 41, 51, Oscar Heisserer 47, Ignace Kowalczyk 78. Belgium: Raymond Braine 22, Bernard Voorhoof 28, Stanley Van Den Eynde 76. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1938-0227-netherlands-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-02-27",
+    "effective": "1938-02-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0227-netherlands-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1938",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Netherlands 7-2 Belgium, 27 February 1938, Stadion Feyenoord, Rotterdam (friendly). Scorers (minutes): Netherlands: Smit 41, 53, 65, 74, Wels 59, Vente 79, van Spaandonck 83. Belgium: Braine 55, Voorhoof 68. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1938-0313-luxembourg-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-03-13",
+    "effective": "1938-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "luxembourg",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0313-luxembourg-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1938"
+    ],
+    "notes": "R-146: Luxembourg 2-3 Belgium, 13 March 1938, Luxembourg City (1938 World Cup qualifying). Scorers (minutes): Luxembourg: Libar 4, Kemp 32. Belgium: Voorhoof 18, Braine 55, De Vries 59. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1938-0324-france-v-bulgaria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-03-24",
+    "effective": "1938-03-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0324-france-v-bulgaria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1938"
+    ],
+    "notes": "R-146: France 6-1 Bulgaria, 24 March 1938, Parc des Princes, Paris (friendly). Scorers (minutes): France: Jean Nicolas 6, 87, Alfred Aston 29, 52, Emmanuel Aznar 79, Émile Veinante 83. Bulgaria: a goal at 67 printed as an own goal by Auguste Jordan, a French player (the page is inconsistent). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1938-0403-belgium-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-04-03",
+    "effective": "1938-04-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0403-belgium-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1938",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Belgium 1-1 Netherlands, 03 April 1938, Bosuilstadion, Deurne (1938 World Cup qualifying). Scorers (minutes): Belgium: Isemborghs 65. Netherlands: van Spaandonck 37. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1938-0508-switzerland-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-05-08",
+    "effective": "1938-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0508-switzerland-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1938"
+    ],
+    "notes": "R-146: Switzerland 0-3 Belgium, 08 May 1938, Stade de la Pontaise, Lausanne (friendly). Scorers (minutes): Belgium: Voorhoof 22, 48, Capelle 77. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1938-0515-italy-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-05-15",
+    "effective": "1938-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0515-italy-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1938"
+    ],
+    "notes": "R-146: Italy 6-1 Belgium, 15 May 1938, San Siro, Milan (friendly). Scorers (minutes): Italy: Meazza 17 (penalty), Andreolo 28, Pasinati 59, Piola 71, 79, 86. Belgium: Capelle 2. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1938-0529-belgium-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-05-29",
+    "effective": "1938-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0529-belgium-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1938"
+    ],
+    "notes": "R-146: Belgium 2-2 Yugoslavia, 29 May 1938, Stade du Centenaire, Laeken (friendly). Scorers (minutes): Belgium: Capelle 4, Vanden Wouwer 67. Yugoslavia: Petrović 26, Matošić 77. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1938-1204-italy-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-12-04",
+    "effective": "1938-12-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-1204-italy-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1938"
+    ],
+    "notes": "R-146: Italy 1-0 France, 04 December 1938, Stadio Giorgio Ascarelli, Naples (friendly). Scorers (minutes): Italy: Amedeo Biavati 32. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1939-0122-france-v-poland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-01-22",
+    "effective": "1939-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0122-france-v-poland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1939"
+    ],
+    "notes": "R-146: France 4-0 Poland, 22 January 1939, Parc des Princes, Paris (friendly). Scorers (minutes): France: Émile Veinante 16, 57, Oscar Heisserer 41, Mario Zatelli 70. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1939-0129-belgium-v-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-01-29",
+    "effective": "1939-01-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0129-belgium-v-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1939"
+    ],
+    "notes": "R-146: Belgium 1-4 Germany, 29 January 1939, Stade du Centenaire, Laeken (friendly). Scorers (minutes): Belgium: Stijnen 43 (penalty). Germany: Binder 12, Schön 18, Lehner 65, Hahnemann 90. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1939-0316-france-v-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-03-16",
+    "effective": "1939-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0316-france-v-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1939"
+    ],
+    "notes": "R-146: France 2-2 Hungary, 16 March 1939, Parc des Princes, Paris (friendly). Scorers (minutes): France: Larbi Benbarek 15, Oscar Heisserer 87. Hungary: István Kiszely 17, 56. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1939-0319-belgium-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-03-19",
+    "effective": "1939-03-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0319-belgium-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1939",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Belgium 5-4 Netherlands, 19 March 1939, Bosuilstadion, Deurne (friendly). Scorers (minutes): Belgium: Capelle 9, 39, 79, Fievez 33, R. Braine 72. Netherlands: Vente 26, 76, Smit 43 (penalty), Dräger 67. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1939-0423-netherlands-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-04-23",
+    "effective": "1939-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0423-netherlands-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1939",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Netherlands 3-2 Belgium, 23 April 1939, Olympic Stadium, Amsterdam (friendly). Scorers (minutes): Netherlands: Dräger 5, Vente 50, 71. Belgium: R. Braine 3, Buyle 70. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1939-0514-belgium-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-05-14",
+    "effective": "1939-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0514-belgium-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1939"
+    ],
+    "notes": "R-146: Belgium 1-2 Switzerland, 14 May 1939, Stade Vélodrome Oscar Flesch, Rocourt (friendly). Scorers (minutes): Belgium: Voorhoof 53. Switzerland: A. Abegglen 9, Lajo (Amadò) 64. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1939-0518-belgium-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-05-18",
+    "effective": "1939-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0518-belgium-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1939",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1939"
+    ],
+    "notes": "R-146: Belgium 1-3 France, 18 May 1939, Stade du Centenaire, Laeken (friendly). Scorers (minutes): Belgium: Robert Lamoot 62. France: Désiré Koranyi 28, 85, Jules Mathé 48. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1939-0527-poland-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-05-27",
+    "effective": "1939-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0527-poland-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1939"
+    ],
+    "notes": "R-146: Poland 3-3 Belgium, 27 May 1939, Stadion Miejski, Łódź (friendly). Scorers (minutes): Poland: Wilimowski 5, 26, Wostal 48. Belgium: Fievez 42, R. Braine 56, Isemborghs 89. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1940-0128-france-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-01-28",
+    "effective": "1940-01-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0128-france-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: France 3-2 Portugal, 28 January 1940, Parc des Princes, Paris (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1940-0317-belgium-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-03-17",
+    "effective": "1940-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0317-belgium-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1940",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Belgium 7-1 Netherlands, 17 March 1940, Bosuilstadion, Deurne (friendly). Scorers (minutes): Belgium: Nelis 19, Voorhoof 38, Van Craen 44, 51, 65, Van Den Wouwer 84, Wilders 77 (own goal). Netherlands: Smit 88. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1940-0421-netherlands-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-04-21",
+    "effective": "1940-04-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0421-netherlands-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1940",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Netherlands 4-2 Belgium, 21 April 1940, Olympic Stadium, Amsterdam (friendly). Scorers (minutes): Netherlands: van den Engel 11, de Harder 15, 30, Vente 58. Belgium: Van Craen 73, Nelis 83. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1942-0308-france-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-03-08",
+    "effective": "1942-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-0308-france-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: France 0-2 Switzerland, 08 March 1942, Stade Vélodrome, Marseille (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1942-0315-spain-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-03-15",
+    "effective": "1942-03-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-0315-spain-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: Spain 4-0 France, 15 March 1942, Estadio de Nervión, Seville (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1944-1224-france-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-12-24",
+    "effective": "1944-12-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-1224-france-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1940"
+    ],
+    "notes": "R-146: France 3-1 Belgium, 24 December 1944, Parc des Princes, Paris (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1945-0408-switzerland-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-04-08",
+    "effective": "1945-04-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-0408-switzerland-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: Switzerland 1-0 France, 08 April 1945, Stade de la Pontaise, Lausanne (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1945-0513-luxembourg-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-05-13",
+    "effective": "1945-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "luxembourg",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-0513-luxembourg-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1945"
+    ],
+    "notes": "R-146: Luxembourg 4-1 Belgium, 13 May 1945, Stade Municipal, Luxembourg City (friendly). Scorers (minutes): Luxembourg: Mart 5, 46, Libar 39, Kemp 71. Belgium: Gillaux 86. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1945-0526-england-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-05-26",
+    "effective": "1945-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-0526-england-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: England 2-2 France, 26 May 1945, Wembley Stadium, London (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1945-1206-austria-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-12-06",
+    "effective": "1945-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-1206-austria-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: Austria 4-1 France, 06 December 1945, Prater Stadium, Vienna (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1945-1215-belgium-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-12-15",
+    "effective": "1945-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-1215-belgium-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1945"
+    ],
+    "notes": "R-146: Belgium 2-1 France, 15 December 1945, Molenbeek Stadium, Brussels (friendly). Scorers (minutes): Belgium: Sermon 19, 33. France: Aston 77. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1946-0119-england-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-01-19",
+    "effective": "1946-01-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0119-england-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1946"
+    ],
+    "notes": "R-146: England 2-0 Belgium, 19 January 1946, Wembley Stadium, London (friendly). Scorers (minutes): England: Brown 13, Pye 24. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1946-0123-scotland-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-01-23",
+    "effective": "1946-01-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0123-scotland-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1946"
+    ],
+    "notes": "R-146: Scotland 2-2 Belgium, 23 January 1946, Hampden Park, Glasgow (friendly). Scorers (minutes): Scotland: Delaney 53, 89 (penalty). Belgium: Lemberechts 60, Chaves d'Aguilar 73. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1946-0223-belgium-v-luxembourg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-02-23",
+    "effective": "1946-02-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0223-belgium-v-luxembourg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1946"
+    ],
+    "notes": "R-146: Belgium 7-0 Luxembourg, 23 February 1946, Stade du Mambourg, Charleroi (friendly). Scorers (minutes): Belgium: De Cleyn 3, 29, 48, 64, 89, Coppens 32, Lemberechts 62. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1946-0407-france-v-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-04-07",
+    "effective": "1946-04-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0407-france-v-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: France 3-0 Czechoslovakia, 07 April 1946, Stade Yves-du-Manoir, Colombes (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1946-0414-portugal-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-04-14",
+    "effective": "1946-04-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0414-portugal-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: Portugal 2-1 France, 14 April 1946, Estádio Nacional, Lisbon (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1946-0505-france-v-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-05-05",
+    "effective": "1946-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0505-france-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: France 3-1 Austria, 05 May 1946, Stade Yves-du-Manoir, Colombes (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1946-0512-netherlands-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-05-12",
+    "effective": "1946-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0512-netherlands-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1946",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Netherlands 6-3 Belgium, 12 May 1946, Olympic Stadium, Amsterdam (friendly). Scorers (minutes): Netherlands: Wilkes 27, 70, 84, Smit 35, Dräger 62, Rijvers 69. Belgium: De Cleyn 3, 60, Coppens 52. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1946-0519-france-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-05-19",
+    "effective": "1946-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0519-france-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: France 2-1 England, 19 May 1946, Stade Yves-du-Manoir, Colombes (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1946-0530-belgium-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-05-30",
+    "effective": "1946-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0530-belgium-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1946",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Belgium 2-2 Netherlands, 30 May 1946, Bosuilstadion, Deurne (friendly). Scorers (minutes): Belgium: Lemberechts 46, Van Vaerenbergh 52. Netherlands: Wilkes 42, 43. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1947-0323-france-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-03-23",
+    "effective": "1947-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0323-france-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: France 1-0 Portugal, 23 March 1947, Stade Yves-du-Manoir, Colombes (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1947-0407-netherlands-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-04-07",
+    "effective": "1947-04-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0407-netherlands-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1947",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Netherlands 2-1 Belgium, 07 April 1947, Olympic Stadium, Amsterdam (friendly). Scorers (minutes): Netherlands: Bergman 6, 65. Belgium: Thirifays 8. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1947-0504-belgium-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-05-04",
+    "effective": "1947-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0504-belgium-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1947",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Belgium 1-2 Netherlands, 04 May 1947, Bosuilstadion, Deurne (friendly). Scorers (minutes): Belgium: Anoul 7. Netherlands: Roosen 21, Dräger 62. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1947-0526-france-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-05-26",
+    "effective": "1947-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0526-france-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: France 4-0 Netherlands, 26 May 1947, Stade Yves-du-Manoir, Colombes (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1947-0601-france-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-06-01",
+    "effective": "1947-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0601-france-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1947"
+    ],
+    "notes": "R-146: France 4-2 Belgium, 01 June 1947, Stade Yves-du-Manoir, Colombes (friendly). Scorers (minutes): France: Vaast 13, 84, Baratte 77, Dard 83. Belgium: De Cleyn 17, Coppens 76. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1947-0608-switzerland-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-06-08",
+    "effective": "1947-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0608-switzerland-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: Switzerland 1-2 France, 08 June 1947, Lausanne (as the en list's text gives it; the page flags the venue as uncertain) (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1947-1102-switzerland-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-11-02",
+    "effective": "1947-11-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-1102-switzerland-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1947"
+    ],
+    "notes": "R-146: Switzerland 4-0 Belgium, 02 November 1947, Stade des Charmilles, Geneva (friendly). Scorers (minutes): Switzerland: Lusenti 5, 27, Fatton 11, Tamini 28. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1947-1123-portugal-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-11-23",
+    "effective": "1947-11-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-1123-portugal-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: Portugal 2-4 France, 23 November 1947, Estádio Nacional, Lisbon (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1948-0314-belgium-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-14",
+    "effective": "1948-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0314-belgium-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1948",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Belgium 1-1 Netherlands, 14 March 1948, Bosuilstadion, Deurne (friendly). Scorers (minutes): Belgium: Van Steelant 54. Netherlands: Lenstra 10. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1948-0418-netherlands-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-04-18",
+    "effective": "1948-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0418-netherlands-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1948",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Netherlands 2-2 Belgium, 18 April 1948, Stadion Feyenoord, Rotterdam (friendly). Scorers (minutes): Netherlands: Engelsman 20, Lenstra 70. Belgium: Mermans 40, Van Steelant 47. The fr page dates it 18 April; the nl list prints 8 April 1948. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1948-0606-belgium-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-06-06",
+    "effective": "1948-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0606-belgium-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1948"
+    ],
+    "notes": "R-146: Belgium 4-2 France, 06 June 1948, Stade du Heysel, Laeken (friendly). Scorers (minutes): Belgium: Chaves d'Aguilar 10, 89, Govard 76, Mermans 85. France: Cuissard 47, Benbarek 74. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1948-0612-czechoslovakia-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-06-12",
+    "effective": "1948-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0612-czechoslovakia-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: Czechoslovakia 0-4 France, 12 June 1948, Stadion Letná, Prague (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1948-1017-france-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-10-17",
+    "effective": "1948-10-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-1017-france-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1948"
+    ],
+    "notes": "R-146: France 3-3 Belgium, 17 October 1948, Stade Yves-du-Manoir, Colombes (friendly). Scorers (minutes): France: Flamion 9, 50, Baratte 22. Belgium: Mermans 23, Anoul 52, Chaves d'Aguilar 66. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1948-1121-belgium-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-11-21",
+    "effective": "1948-11-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-1121-belgium-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1948",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Belgium 1-1 Netherlands, 21 November 1948, Bosuilstadion, Deurne (friendly). Scorers (minutes): Belgium: Chaves d'Aguilar 23. Netherlands: Clavan 85. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1949-0102-spain-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-01-02",
+    "effective": "1949-01-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0102-spain-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1949"
+    ],
+    "notes": "R-146: Spain 1-1 Belgium, 02 January 1949, Estadi Olímpic de Montjuïc, Barcelona (friendly). Scorers (minutes): Spain: Silva 29. Belgium: H. Coppens 61. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1949-0313-netherlands-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-03-13",
+    "effective": "1949-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0313-netherlands-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1949",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Netherlands 3-3 Belgium, 13 March 1949, Olympic Stadium, Amsterdam (friendly). Scorers (minutes): Netherlands: Clavan 53, Brandes 59, 86. Belgium: Möring 3 (printed as an own goal), Mermans 21, 90 (penalty). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1949-0423-netherlands-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-04-23",
+    "effective": "1949-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0423-netherlands-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: Netherlands 4-1 France, 23 April 1949, De Kuip, Rotterdam (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1949-0604-france-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-06-04",
+    "effective": "1949-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0604-france-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: France 4-2 Switzerland, 04 June 1949, Stade Yves-du-Manoir, Colombes (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1949-0619-france-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-06-19",
+    "effective": "1949-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0619-france-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: France 1-5 Spain, 19 June 1949, Stade Yves-du-Manoir, Colombes (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1949-1002-belgium-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-10-02",
+    "effective": "1949-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1002-belgium-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1949"
+    ],
+    "notes": "R-146: Belgium 3-0 Switzerland, 02 October 1949, Stade du Heysel, Laeken (friendly). Scorers (minutes): Belgium: Verbruggen 61, 68, Mermans 71. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1949-1009-yugoslavia-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-10-09",
+    "effective": "1949-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1009-yugoslavia-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: Yugoslavia 1-1 France, 09 October 1949, JNA Stadium, Belgrade (1950 World Cup qualifying). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1949-1030-france-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-10-30",
+    "effective": "1949-10-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1030-france-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: France 1-1 Yugoslavia, 30 October 1949, Stade Yves-du-Manoir, Colombes (1950 World Cup qualifying). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1949-1106-netherlands-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-11-06",
+    "effective": "1949-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1106-netherlands-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1949",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Netherlands 0-1 Belgium, 06 November 1949, Stadion Feyenoord, Rotterdam (friendly). Scorers (minutes): Belgium: Govard 22. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1949-1113-france-v-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-11-13",
+    "effective": "1949-11-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1113-france-v-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: France 1-0 Czechoslovakia, 13 November 1949, Stade Yves-du-Manoir, Colombes (friendly). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1949-1211-france-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-12-11",
+    "effective": "1949-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1211-france-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: France 2-3 Yugoslavia, 11 December 1949, Stadio Giovanni Berta, Florence (1950 World Cup qualifying (after extra time)). No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1950-0416-belgium-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-04-16",
+    "effective": "1950-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0416-belgium-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1950",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Belgium 2-0 Netherlands, 16 April 1950, Bosuilstadion, Deurne (friendly). Scorers (minutes): Belgium: Mermans 49, De Hert 65. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1950-0604-belgium-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-04",
+    "effective": "1950-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0604-belgium-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1950"
+    ],
+    "notes": "R-146: Belgium 4-1 France, 04 June 1950, Stade du Heysel, Laeken (friendly). Scorers (minutes): Belgium: Mermans 6, 62, 83, Mordant 9. France: Kargu 19. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1950-1101-france-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-11-01",
+    "effective": "1950-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-1101-france-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1950"
+    ],
+    "notes": "R-146: France 3-3 Belgium, 01 November 1950, Stade Yves-du-Manoir, Colombes (friendly). Scorers (minutes): France: Doye 18, Baratte 69, Kargu 87. Belgium: Lemberechts 3, Mermans 17, 36. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1950-1112-belgium-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-11-12",
+    "effective": "1950-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-1112-belgium-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_Belgique_de_football_en_1950",
+      "https://nl.wikipedia.org/wiki/Lijst_van_voetbalinterlands_Belgi%C3%AB_-_Nederland_(mannen)"
+    ],
+    "notes": "R-146: Belgium 7-2 Netherlands, 12 November 1950, Bosuilstadion, Deurne (friendly). Scorers (minutes): Belgium: Lemberechts 34, 48, 70, Mermans 35, 61, Anoul 39, 65. Netherlands: van Melis 60, de Graaf 63. No line-ups printed on the pages read."
+  },
+  {
+    "id": "press-1950-1210-france-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-12-10",
+    "effective": "1950-12-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-1210-france-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/France_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "R-146: France 5-2 Netherlands, 10 December 1950, Stade Yves-du-Manoir, Colombes (friendly). No line-ups printed on the pages read."
+  }
+]
