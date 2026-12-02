@@ -1,0 +1,1372 @@
+[
+ {
+  "id": "press-2003-0525-rangers-scottish-premier-league-champions-2002-03",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-05-25",
+  "effective": "2003-05-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0525-rangers-scottish-premier-league-champions-2002-03",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002%E2%80%9303_Scottish_Premier_League"
+  ],
+  "notes": "R-259: Rangers won the 2002-03 Scottish Premier League on the final day, 25 May 2003 (their 50th Scottish league title), on goal difference over Celtic with both on 97 points: Rangers 6-1 Dunfermline Athletic at Ibrox and Celtic 4-0 at Kilmarnock; the page calls it the closest finish in SPL history. Manager Alex McLeish. Top scorer Henrik Larsson (Celtic) 28. No relegation: bottom club Motherwell were spared after Falkirk, the First Division champions, were refused SPL entry. Awards: PFA Players' Player and SFWA Footballer of the Year Barry Ferguson (Rangers), PFA Young Player James McFadden (Motherwell), SFWA Young Player Zurab Khizanishvili (Dundee), SFWA Manager Alex McLeish. Ranking: points, goal difference, goals scored; no deductions printed. The table is printed in post-split order (Dundee 44 above Hibernian 51 and Aberdeen 49), so the order flags are print order, not data errors. The page text was read only to character 100000. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows; goals scored 669; W+D+L = games; 3W+D = points; wins = losses; goals for = goals against; points descending; flags: order: Dundee 44 above Hibernian 51): 1 Rangers 31-4-3 101-28 97; 2 Celtic 31-4-3 98-26 97; 3 Heart of Midlothian 18-9-11 57-51 63; 4 Kilmarnock 16-9-13 47-56 57; 5 Dunfermline Athletic 13-7-18 54-71 46; 6 Dundee 10-14-14 50-60 44; 7 Hibernian 15-6-17 56-64 51; 8 Aberdeen 13-10-15 41-54 49; 9 Livingston 9-8-21 48-62 35; 10 Partick Thistle 8-11-19 37-58 35; 11 Dundee United 7-11-20 35-68 32; 12 Motherwell 7-7-24 45-71 28. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-celtic-scottish-premier-league-champions-2003-04",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-05-01",
+  "effective": "2004-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-celtic-scottish-premier-league-champions-2003-04",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003%E2%80%9304_Scottish_Premier_League"
+  ],
+  "notes": "R-259: Celtic won the 2003-04 Scottish Premier League (the page does not print the clinching date; the effective date 1 May is a season stand-in) under Martin O'Neill, 98 points, 17 ahead of Rangers. Top scorer Henrik Larsson 30. Partick Thistle relegated to the First Division. Celtic also won the Scottish Cup, so the UEFA Cup place went to Dunfermline Athletic as cup runners-up; Hibernian took the Intertoto place. Awards: PFA Players' Player Chris Sutton, PFA Young Player Stephen Pearson, SFWA Footballer Jackie McNamara (all Celtic), SFWA Young Player Craig Gordon (Hearts), SFWA Manager Martin O'Neill. Ranking: points, goal difference, goals scored; no deductions printed. The page text was read only to character 100000. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows; goals scored 637; W+D+L = games; 3W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Celtic 31-5-2 105-25 98; 2 Rangers 25-6-7 76-33 81; 3 Heart of Midlothian 19-11-8 56-40 68; 4 Dunfermline Athletic 14-11-13 45-52 53; 5 Dundee United 13-10-15 47-60 49; 6 Motherwell 12-10-16 42-49 46; 7 Dundee 12-10-16 48-57 46; 8 Hibernian 11-11-16 41-60 44; 9 Livingston 10-13-15 48-57 43; 10 Kilmarnock 12-6-20 51-74 42; 11 Aberdeen 9-7-22 39-63 34; 12 Partick Thistle 6-8-24 39-67 26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-rangers-scottish-premier-league-champions-2004-05",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-05-22",
+  "effective": "2005-05-22",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-rangers-scottish-premier-league-champions-2004-05",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004%E2%80%9305_Scottish_Premier_League",
+   "https://en.wikipedia.org/wiki/Helicopter_Sunday"
+  ],
+  "notes": "R-259: Rangers won the 2004-05 Scottish Premier League on the last day by one point from Celtic: Motherwell 2-1 Celtic (Scott McDonald scored both Motherwell goals late on; the page cites it as 22 May 2005) and Hibernian 0-1 Rangers at Easter Road (cited as 21 May 2005; no scorer printed). The pages do not print venues for the two matches directly (Fir Park and Easter Road are the clubs' listed grounds). Manager of Rangers not printed on the page read. Top scorer John Hartson (Celtic) 25. Dundee relegated; Falkirk promoted. Dundee United took the UEFA Cup place passed on from Celtic, who won the Scottish Cup. Awards: PFA Players' Player (joint) Fernando Ricksen (Rangers) and John Hartson (Celtic), PFA and SFWA Young Player Derek Riordan (Hibernian), SFWA Footballer John Hartson, SFWA Manager Tony Mowbray (Hibernian). Ranking: points, goal difference, goals scored; no deductions printed. Hibernian (61) and Aberdeen (61) are separated by goal difference; the table is printed in post-split order, so Motherwell 48 stands above Kilmarnock 49 (print order flag). The page text was read only to character 100000. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows; goals scored 596; W+D+L = games; 3W+D = points; wins = losses; goals for = goals against; points descending; flags: order: Motherwell 48 above Kilmarnock 49): 1 Rangers 29-6-3 78-22 93; 2 Celtic 30-2-6 85-35 92; 3 Hibernian 18-7-13 64-57 61; 4 Aberdeen 18-7-13 44-39 61; 5 Heart of Midlothian 13-11-14 43-41 50; 6 Motherwell 13-9-16 46-49 48; 7 Kilmarnock 15-4-19 49-55 49; 8 Inverness Caledonian Thistle 11-11-16 41-47 44; 9 Dundee United 8-12-18 41-59 36; 10 Livingston 9-8-21 34-61 35; 11 Dunfermline Athletic 8-10-20 34-60 34; 12 Dundee 8-9-21 37-71 33. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2006-celtic-scottish-premier-league-champions-2005-06",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-05-07",
+  "effective": "2006-05-07",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-celtic-scottish-premier-league-champions-2005-06",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2005%E2%80%9306_Scottish_Premier_League"
+  ],
+  "notes": "R-259: Celtic won the 2005-06 Scottish Premier League (season 29 July 2005 to 7 May 2006; the page does not print the clinching date) under Gordon Strachan in his first season at Celtic, 91 points, 17 ahead of Hearts. Top scorer Kris Boyd 32 (17 for Rangers after 15 for Kilmarnock). Livingston relegated; St Mirren promoted. The league split into top and bottom six after 33 games. Hibernian took the 2006 Intertoto place. Awards: PFA Players' and Young Player Shaun Maloney (Celtic), SFWA Footballer Craig Gordon (Hearts), SFWA Young Player Steven Naismith (Kilmarnock), SFWA Manager Gordon Strachan. Ranking: points, goal difference, goals scored; no deductions printed. The table prints Inverness Caledonian Thistle on 58 points in 7th below Hibernian 56, Kilmarnock 55 and Aberdeen 54 (the page's order, probably the split print order; the order flag is that print). The page text was read only to character 100000. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows; goals scored 641; W+D+L = games; 3W+D = points; wins = losses; goals for = goals against; points descending; flags: order: Aberdeen 54 above Inverness Caledonian Thistle 58): 1 Celtic 28-7-3 93-37 91; 2 Heart of Midlothian 22-8-8 71-31 74; 3 Rangers 21-10-7 67-37 73; 4 Hibernian 17-5-16 61-56 56; 5 Kilmarnock 15-10-13 63-64 55; 6 Aberdeen 13-15-10 46-40 54; 7 Inverness Caledonian Thistle 15-13-10 51-38 58; 8 Motherwell 13-10-15 55-61 49; 9 Dundee United 7-12-19 41-66 33; 10 Falkirk 8-9-21 35-64 33; 11 Dunfermline Athletic 8-9-21 33-68 33; 12 Livingston 4-6-28 25-79 18. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-falkirk-scottish-first-division-champions-2002-03",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-05-01",
+  "effective": "2003-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-falkirk-scottish-first-division-champions-2002-03",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002%E2%80%9303_Scottish_First_Division"
+  ],
+  "notes": "R-259: Falkirk won the 2002-03 Scottish First Division but were not promoted to the SPL because Brockville Park did not meet SPL criteria (the page's reason). Alloa Athletic and Arbroath relegated to the Second Division. Top scorer Owen Coyle 20. Manager not printed. No deductions printed. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 10 rows; goals scored 501; W+D+L = games; 3W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Falkirk 25-6-5 80-32 81; 2 Clyde 21-9-6 66-37 72; 3 St Johnstone 20-7-9 49-29 67; 4 Inverness Caledonian Thistle 20-5-11 74-45 65; 5 Queen of the South 12-12-12 45-48 48; 6 Ayr United 12-9-15 34-44 45; 7 St Mirren 9-10-17 42-71 37; 8 Ross County 9-8-19 42-46 35; 9 Alloa Athletic 9-8-19 39-72 35; 10 Arbroath 3-6-27 30-77 15. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-inverness-caledonian-thistle-scottish-first-division-champions-2003-04",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-05-01",
+  "effective": "2004-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-inverness-caledonian-thistle-scottish-first-division-champions-2003-04",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003%E2%80%9304_Scottish_First_Division"
+  ],
+  "notes": "R-259: Inverness Caledonian Thistle won the 2003-04 Scottish First Division and were promoted to the SPL; Ayr United and Brechin City relegated to the Second Division. Top scorer Ian Harty (Clyde) 15. Managers not printed. No deductions printed. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 10 rows; goals scored 478; W+D+L = games; 3W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Inverness Caledonian Thistle 21-7-8 67-33 70; 2 Clyde 20-9-7 64-40 69; 3 St Johnstone 15-12-9 59-45 57; 4 Falkirk 15-10-11 43-37 55; 5 Queen of the South 15-9-12 46-48 54; 6 Ross County 12-13-11 49-41 49; 7 St Mirren 9-14-13 39-46 41; 8 Raith Rovers 8-10-18 37-57 34; 9 Ayr United 6-13-17 37-58 31; 10 Brechin City 6-9-21 37-73 27. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-falkirk-scottish-first-division-champions-2004-05",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-05-01",
+  "effective": "2005-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-falkirk-scottish-first-division-champions-2004-05",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004%E2%80%9305_Scottish_First_Division"
+  ],
+  "notes": "R-259: Falkirk won the 2004-05 Scottish First Division and were promoted to the SPL; Partick Thistle and Raith Rovers relegated; Brechin City and Stranraer promoted from the Second Division. Top scorer Darryl Duffy (Falkirk) 17. Ranking: points, goal difference, goals scored. Managers not printed. No deductions printed. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 10 rows; goals scored 399; W+D+L = games; 3W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 Falkirk 22-9-5 66-30 75; 2 St Mirren 15-15-6 41-23 60; 3 Clyde 16-12-8 35-29 60; 4 Queen of the South 14-9-13 36-38 51; 5 Airdrie United 14-8-14 44-48 50; 6 Ross County 13-8-15 40-37 47; 7 Hamilton Academical 12-11-13 35-36 47; 8 St Johnstone 12-10-14 38-39 46; 9 Partick Thistle 10-9-17 38-52 39; 10 Raith Rovers 3-7-26 26-67 16. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2006-st-mirren-scottish-first-division-champions-2005-06",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-05-01",
+  "effective": "2006-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-st-mirren-scottish-first-division-champions-2005-06",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2005%E2%80%9306_Scottish_First_Division"
+  ],
+  "notes": "R-259: St Mirren won the 2005-06 Scottish First Division and were promoted to the Premier League; Brechin City relegated, Stranraer (9th) lost the relegation play-off semi-final and also went down; Second Division winners Gretna promoted; Partick Thistle won the play-off final against Peterhead 3-3 on aggregate, 4-2 on penalties after extra time, and were promoted. Top scorers Bryan Prunty (Airdrie United) and Jason Scotland (St Johnstone) 15 each. Managers not printed. No deductions printed. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 10 rows; goals scored 457; W+D+L = games; 3W+D = points; wins = losses; goals for = goals against; points descending; no flags): 1 St Mirren 23-7-6 52-28 76; 2 St Johnstone 18-12-6 59-34 66; 3 Hamilton Academical 15-14-7 53-39 59; 4 Ross County 14-14-8 47-40 56; 5 Clyde 15-10-11 54-42 55; 6 Airdrie United 11-12-13 57-43 45; 7 Dundee 9-16-11 43-50 43; 8 Queen of the South 7-12-17 31-54 33; 9 Stranraer 5-14-17 33-53 29; 10 Brechin City 2-11-23 28-74 17. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-0531-scottish-cup-final-rangers-dundee",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-05-31",
+  "effective": "2003-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0531-scottish-cup-final-rangers-dundee",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003_Scottish_Cup_final"
+  ],
+  "notes": "R-259: Scottish Cup final 2002-03, 2003-05-31, Hampden Park, Glasgow, attendance 47,136, referee Kenny Clark: Rangers 1-0 Dundee (Rangers' 'double': league and cup). Scorer: Lorenzo Amoruso 66' (Rangers). No man of the match printed. Captains Barry Smith (Dundee) and Barry Ferguson (Rangers). Dundee (manager Jim Duffy): Julián Speroni (Dundee); Dave Mackay off 78' (Dundee); Zurab Khizanishvili (Dundee); Barry Smith (c); Jonay Hernández (Dundee); Gavin Rae off 85' (Dundee); Georgi Nemsadze (Dundee); Lee Mair (Dundee); Mark Burchill off 71' (Dundee); Fabián Caballero (Dundee); Steve Lovell (Dundee); substitutes Jamie Langfield (Dundee); Garry Brady on 85' (Dundee); Beto Carranza (Dundee); Steven Milne on 78' (Dundee); Nacho Novo on 71' (Dundee). Rangers (manager Alex McLeish): Stefan Klos (Rangers); Fernando Ricksen (Rangers); Lorenzo Amoruso (Rangers); Craig Moore (Rangers); Arthur Numan off 68' (Rangers); Barry Ferguson (c); Ronald de Boer (Rangers); Robert Malcolm (Rangers); Shota Arveladze off 56' (Rangers); Neil McCann (Rangers); Michael Mols off 45' (Rangers); substitutes Allan McGregor (Rangers); Kevin Muscat on 68' (Rangers); Maurice Ross on 45' (Rangers); Steven Thompson on 56' (Rangers); Steven MacLean (no minute printed). The page does not say who each substitute replaced; pairings by minute are a reading and are not staged as fact. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0522-scottish-cup-final-celtic-dunfermline-athletic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-05-22",
+  "effective": "2004-05-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0522-scottish-cup-final-celtic-dunfermline-athletic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_Scottish_Cup_final"
+  ],
+  "notes": "R-259: Scottish Cup final 2003-04, 2004-05-22, Hampden Park, Glasgow, attendance 50,846, referee Stuart Dougal: Dunfermline Athletic 1-3 Celtic; man of the match Henrik Larsson. Scorers: Andrius Skerla 40' (Dunfermline); Henrik Larsson 58' and 71', Stiliyan Petrov 84' (Celtic). Captains Barry Nicholson (Dunfermline) and Jackie McNamara (Celtic). Dunfermline Athletic (manager Jimmy Calderwood): Derek Stillie (Dunfermline Athletic); Richie Byrne off 88' (Dunfermline Athletic); Andrius Skerla (Dunfermline Athletic); Darren Young (Dunfermline Athletic); Aaron Labonte (Dunfermline Athletic); Gary Mason off 82' (Dunfermline Athletic); Barry Nicholson (c); Gary Dempsey off 60' (Dunfermline Athletic); Derek Young (Dunfermline Athletic); Craig Brewster (Dunfermline Athletic); Stephen Crawford (Dunfermline Athletic); substitutes Scott Thomson (Dunfermline Athletic); Andy Tod on 88' (Dunfermline Athletic); David Grondin on 82' (Dunfermline Athletic); Lee Bullen on 60' (Dunfermline Athletic); Billy Mehmet (no minute printed). Celtic (manager Martin O'Neill): David Marshall (Celtic); Didier Agathe (Celtic); Jackie McNamara (c); Stanislav Varga (Celtic); Bobo Baldé (Celtic); Neil Lennon (Celtic); Stiliyan Petrov (Celtic); Stephen Pearson off 58' (Celtic); Alan Thompson (Celtic); Henrik Larsson (Celtic); Chris Sutton (Celtic); substitutes Michael McGovern (Celtic); Johan Mjällby (Celtic); Paul Lambert (Celtic); Ross Wallace on 58' (Celtic); Craig Beattie (no minute printed). The substitute goalkeeper is printed as Scott Y. Thomson; Darren Young and Derek Young are two men on the page. The page does not say who each substitute replaced; pairings by minute are a reading and are not staged as fact. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0528-scottish-cup-final-celtic-dundee-united",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-05-28",
+  "effective": "2005-05-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0528-scottish-cup-final-celtic-dundee-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2005_Scottish_Cup_final"
+  ],
+  "notes": "R-259: Scottish Cup final 2004-05, 2005-05-28, Hampden Park, Glasgow, attendance 50,635, referee John Rowbotham: Celtic 1-0 Dundee United; man of the match Craig Bellamy. Scorer: Alan Thompson 11' (Celtic). Celtic (manager Martin O'Neill): Rab Douglas (Celtic); Didier Agathe (Celtic); Bobo Baldé (Celtic); Stanislav Varga (Celtic); Jackie McNamara (c); Stiliyan Petrov (Celtic); Neil Lennon (Celtic); Alan Thompson off 86' (Celtic); Chris Sutton (Celtic); Craig Bellamy (Celtic); John Hartson off 73' (Celtic); substitutes David Marshall (Celtic); Joos Valgaeren on 73' (Celtic); Paul Lambert on 73' (Celtic); Aiden McGeady on 86' (Celtic); Craig Beattie (no minute printed). Dundee United (manager Gordon Chisholm): Tony Bullock (Dundee United); Mark Wilson (Dundee United); Paul Ritchie (Dundee United); Garry Kenneth (Dundee United); Alan Archibald (Dundee United); Mark Kerr (Dundee United); Derek McInnes (c) off 76'; Grant Brebner off 83' (Dundee United); Barry Robson (Dundee United); Stephen Crawford off 83' (Dundee United); Jason Scotland (Dundee United); substitutes Nick Colgan (Dundee United); David McCracken (Dundee United); Stuart Duff on 83' (Dundee United); James Grady on 83' (Dundee United); Collin Samuel on 76' (Dundee United). The page does not say who each substitute replaced; pairings by minute are a reading and are not staged as fact. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2006-0513-scottish-cup-final-heart-of-midlothian-gretna",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-05-13",
+  "effective": "2006-05-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-0513-scottish-cup-final-heart-of-midlothian-gretna",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_Scottish_Cup_final"
+  ],
+  "notes": "R-259: Scottish Cup final 2005-06, 2006-05-13, Hampden Park, Glasgow, attendance 51,232, referee Dougie McDonald (printed 'D McDonald'): Heart of Midlothian 1-1 Gretna after extra time, Hearts won 4-2 on penalties. Scorers: Rudi Skácel 39' (Hearts), Ryan McGuffie 76' (Gretna). Penalties: Hearts Steven Pressley, Robbie Neilson, Rudi Skácel, Michal Pospíšil all scored; Gretna James Grady and Mark Birch scored, Derek Townsley and Gavin Skelton missed. Man of the match Derek Townsley (Gretna). Paul Hartley (Hearts) red card 120'. Hearts (manager Valdas Ivanauskas; captain Steven Pressley): Craig Gordon (Heart of Midlothian); Robbie Neilson (Heart of Midlothian); Steven Pressley (c); Ibrahim Tall (Heart of Midlothian); Takis Fyssas (Heart of Midlothian); Deividas Cesnauskis off 86' (Heart of Midlothian); Bruno Aguiar off 72' (Heart of Midlothian); Paul Hartley (Heart of Midlothian); Rudi Skácel (Heart of Midlothian); Roman Bednář off 70' (Heart of Midlothian); Edgaras Jankauskas (Heart of Midlothian); substitutes Steve Banks (unused); Christophe Berra (unused); Julien Brellier on 72' (Heart of Midlothian); Saulius Mikoliunas on 86' (Heart of Midlothian); Michal Pospíšil on 70' (Heart of Midlothian). Gretna (manager Rowan Alexander; captain Chris Innes): Alan Main (Gretna); Mark Birch (Gretna); Derek Townsley (Gretna); Chris Innes (c); Ryan McGuffie (Gretna); David Nicholls off 55' (Gretna); Steve Tosh (Gretna); John O'Neil (Gretna); Gavin Skelton (Gretna); James Grady (Gretna); Kenny Deuchar off 103' (Gretna); substitutes David Mathieson (unused); Jamie McQuilken on 103' (Gretna); Niall Henderson (unused); David Graham on 55' (Gretna); Matthew Berkeley (unused). The page's team labels were out of order in the extracted text, so the two line-ups were assigned to the clubs by manager and captain. The page does not say who each substitute replaced; pairings by minute are a reading and are not staged as fact. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-0316-scottish-league-cup-final-rangers-celtic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-03-16",
+  "effective": "2003-03-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0316-scottish-league-cup-final-rangers-celtic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: Scottish League Cup final 2002-03 (56th), 2003-03-16, Hampden Park, Glasgow, attendance 52,000, referee Kenny Clark: Celtic 1-2 Rangers. Scorers: Henrik Larsson 57' (Celtic); Claudio Caniggia 23' and Peter Løvenkrands 35' (Rangers). Neil Lennon (Celtic) sent off 88'. Celtic (manager Martin O'Neill): Robert Douglas (Celtic); Johan Mjällby off 88' (Celtic); Bobo Baldé (Celtic); Joos Valgaeren (Celtic); Jamie Smith off 66' (Celtic); Neil Lennon (Celtic); Paul Lambert (c); Chris Sutton off 80' (Celtic); Alan Thompson (Celtic); Henrik Larsson (Celtic); John Hartson (Celtic); substitutes David Marshall (Celtic); Jackie McNamara (Celtic); Stiliyan Petrov on 88' (Celtic); Momo Sylla on 66' (Celtic); Shaun Maloney on 80' (Celtic). Rangers (manager Alex McLeish): Stefan Klos (Rangers); Fernando Ricksen (Rangers); Lorenzo Amoruso (Rangers); Craig Moore (Rangers); Jérôme Bonnissel off 64' (Rangers); Claudio Caniggia (Rangers); Barry Ferguson (c); Mikel Arteta off 78' (Rangers); Peter Løvenkrands (Rangers); Ronald de Boer off 86' (Rangers); Michael Mols (Rangers); substitutes Allan McGregor (Rangers); Maurice Ross on 64' (Rangers); Bert Konterman on 78' (Rangers); Neil McCann (Rangers); Shota Arveladze on 86' (Rangers). No man of the match printed. The page does not say who each substitute replaced; pairings by minute are a reading and are not staged as fact. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0314-scottish-league-cup-final-livingston-hibernian",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-03-14",
+  "effective": "2004-03-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0314-scottish-league-cup-final-livingston-hibernian",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: Scottish League Cup final 2003-04, 2004-03-14, Hampden Park, Glasgow, attendance 45,500, referee Willie Young: Hibernian 0-2 Livingston; man of the match Stuart Lovell. Scorers: Derek Lilley 50' and Jamie McAllister 52' (Livingston). Hibernian (manager Bobby Williamson): Daniel Andersson (Hibernian); Gary Smith (c) off 63'; Mathias Kouo-Doumbé (Hibernian); Colin Murdock (Hibernian); Roland Edge (Hibernian); Scott Brown (Hibernian); Gary Caldwell (Hibernian); Kevin Thomson (Hibernian); Alan Reid off 70' (Hibernian); Garry O'Connor (Hibernian); Derek Riordan (Hibernian); substitutes Alistair Brown (Hibernian); Steven Whittaker (Hibernian); Kevin Nicol (Hibernian); Stephen Dobbie on 70' (Hibernian); Tam McManus on 63' (Hibernian). Livingston (manager David Hay): Roddy McKenzie (Livingston); David McNamee off 80' (Livingston); Óscar Rubio (Livingston); Marvin Andrews (Livingston); Emmanuel Dorado (Livingston); Jamie McAllister (Livingston); Lee Makel (Livingston); Stuart Lovell (c); Burton O'Brien off 89' (Livingston); David Fernández off 86' (Livingston); Derek Lilley (Livingston); substitutes Alan Main (Livingston); Scott McLaughlin on 80' (Livingston); William Snowdon (Livingston); Jon Paul McGovern on 89' (Livingston); Fernando Pasquinelli on 86' (Livingston). The page does not say who each substitute replaced; pairings by minute are a reading and are not staged as fact. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0320-scottish-league-cup-final-rangers-motherwell",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-03-20",
+  "effective": "2005-03-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0320-scottish-league-cup-final-rangers-motherwell",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2005_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: Scottish League Cup final 2004-05, 2005-03-20, Hampden Park, Glasgow, attendance 50,182, referee Mike McCurry: Rangers 5-1 Motherwell; man of the match Sotirios Kyrgiakos. Scorers: Maurice Ross 5', Sotirios Kyrgiakos 9' and 86', Fernando Ricksen 33', Nacho Novo 48' (Rangers); David Partridge 13' (Motherwell). Rangers (manager Alex McLeish): Ronald Waterreus (Rangers); Maurice Ross (Rangers); Sotirios Kyrgiakos (Rangers); Robert Malcolm (Rangers); Michael Ball (Rangers); Fernando Ricksen (c); Barry Ferguson (Rangers); Thomas Buffel (Rangers); Grégory Vignal off 79' (Rangers); Dado Pršo (Rangers); Nacho Novo off 84' (Rangers); substitutes Graeme Smith (Rangers); Zurab Khizanishvili (Rangers); Alex Rae on 79' (Rangers); Peter Løvenkrands (Rangers); Steven Thompson on 84' (Rangers). Motherwell (manager Terry Butcher): Gordon Marshall (Motherwell); Martyn Corrigan (Motherwell); Stephen Craigan (Motherwell); David Partridge (Motherwell); Steven Hammell (Motherwell); Kevin McBride off 83' (Motherwell); Scott Leitch (c); Phil O'Donnell (Motherwell); Jim Paterson off 65' (Motherwell); Scott McDonald (Motherwell); Richie Foran off 65' (Motherwell); substitutes Barry John Corr (Motherwell); Paul Quinn on 83' (Motherwell); Marc Fitzpatrick on 65' (Motherwell); Shaun Fagan (Motherwell); David Clarkson on 65' (Motherwell). The page does not say who each substitute replaced; pairings by minute are a reading and are not staged as fact. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2006-0319-scottish-league-cup-final-celtic-dunfermline-athletic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-03-19",
+  "effective": "2006-03-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-0319-scottish-league-cup-final-celtic-dunfermline-athletic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2006_Scottish_League_Cup_final"
+  ],
+  "notes": "R-259: Scottish League Cup final 2005-06, 2006-03-19, Hampden Park, Glasgow, attendance 50,090, referee Stuart Dougal: Dunfermline Athletic 0-3 Celtic. Scorers: Maciej Żurawski 43', Shaun Maloney 76', Dion Dublin 90' (Celtic). No man of the match printed. Dunfermline Athletic (manager Jim Leishman): Allan McGregor (Dunfermline Athletic); Greg Shields (c); Scott Wilson (Dunfermline Athletic); Aaron Labonte (Dunfermline Athletic); Iain Campbell off 62' (Dunfermline Athletic); Greg Ross off 77' (Dunfermline Athletic); Gary Mason (Dunfermline Athletic); Scott Thomson (Dunfermline Athletic); Frederic Daquin off 84' (Dunfermline Athletic); Lee Makel (Dunfermline Athletic); Mark Burchill (Dunfermline Athletic); substitutes Bryn Halliwell (Dunfermline Athletic); Andy Tod (Dunfermline Athletic); Derek Young on 62' (Dunfermline Athletic); Simon Donnelly on 77' (Dunfermline Athletic); Bartosz Tarachulski on 84' (Dunfermline Athletic). Celtic (manager Gordon Strachan): Artur Boruc (Celtic); Paul Telfer (Celtic); Stephen McManus (Celtic); Bobo Baldé (Celtic); Ross Wallace (Celtic); Shunsuke Nakamura (Celtic); Neil Lennon (c); Roy Keane off 61' (Celtic); Shaun Maloney (Celtic); Stiliyan Petrov (Celtic); Maciej Żurawski (Celtic); substitutes David Marshall (Celtic); Stanislav Varga (Celtic); Stephen Pearson (Celtic); Alan Thompson (Celtic); Dion Dublin on 61' (Celtic). The page does not say who each substitute replaced; pairings by minute are a reading and are not staged as fact. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-0521-uefa-cup-final-celtic-porto",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-05-21",
+  "effective": "2003-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "portugal",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0521-uefa-cup-final-celtic-porto",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003_UEFA_Cup_final"
+  ],
+  "notes": "R-259: UEFA Cup final 2002-03, 2003-05-21 (kick-off 20:45), Estadio Olímpico de Sevilla, Seville, attendance 52,140, referee Ľuboš Micheľ (Slovakia): Celtic 2-3 Porto after extra time (2-2 after 90 minutes and at the end of the first half of extra time; the silver goal rule is printed as not applying). Scorers: Henrik Larsson 47' and 57' (Celtic); Derlei 45+1' and 115', Dmitri Alenichev 54' (Porto). Man of the match Derlei (Porto). Managers Martin O'Neill (Celtic) and José Mourinho (Porto); captains Paul Lambert and Jorge Costa. Celtic: Rab Douglas (Celtic); Johan Mjällby (Celtic); Bobo Baldé (Celtic); Joos Valgaeren (Celtic); Paul Lambert (c); Didier Agathe (Celtic); Stiliyan Petrov (Celtic); Neil Lennon (Celtic); Alan Thompson (Celtic); Chris Sutton (Celtic); Henrik Larsson (Celtic); substitutes used Ulrik Laursen on 64', Jackie McNamara on 76', Shaun Maloney on 105'; unused Magnus Hedman, Mohammed Sylla, Jamie Smith, David Fernández (all Celtic). Porto: Vítor Baía (Porto); Paulo Ferreira (Porto); Jorge Costa (c); Ricardo Carvalho (Porto); Nuno Valente (Porto); Costinha (Porto); Dmitri Alenichev (Porto); Maniche (Porto); Deco (Porto); Capucho (Porto); Derlei (Porto); substitutes used Ricardo Costa on 9', Pedro Emanuel on 71', Marco Ferreira on 98'; unused Nuno, César Peixoto, Clayton, Tiago (all Porto). Cards: Celtic yellow Valgaeren 8', Lennon 59', Baldé 80' then second yellow (sent off) 96', Petrov 102'; Porto yellow Valente 63' then second yellow (sent off) 120+3', Derlei 116', Maniche 120', Marco Ferreira 120'. The page's replaced-player pairings are inferred by minute, not printed; not staged as fact. Celtic's other 2002-03 ties are in a separate event. The page text was read only to character 100000. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-0521-celtic-uefa-cup-2002-03",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-05-21",
+  "effective": "2003-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "switzerland",
+    "lithuania",
+    "england",
+    "spain",
+    "germany",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0521-celtic-uefa-cup-2002-03",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002%E2%80%9303_in_Scottish_football",
+   "https://en.wikipedia.org/wiki/2002%E2%80%9303_Celtic_F.C._season",
+   "https://en.wikipedia.org/wiki/2003_UEFA_Cup_final"
+  ],
+  "notes": "R-259: Celtic in 2002-03 Europe (Scottish club's score first as printed; the page prints dates without years, the year follows from the season; the page prints no aggregates, none staged) (scorers from the Celtic season page, which prints no attendances or rounds): Champions League third qualifying round v Basel 14 August 2002 3-1 home (Larsson pen., Sutton, Sylla) and 28 August 0-2 away at St Jakob-Park (the page then lists Celtic in the UEFA Cup). UEFA Cup first round v FK Sūduva 19 September 8-1 home (Larsson 3, Petrov, Sutton, Lambert, Hartson, Valgaeren) and 3 October 2-0 away (Fernández, Thompson); second round v Blackburn Rovers 31 October 1-0 home (Larsson) and 14 November 2-0 at Ewood Park (Larsson, Sutton); third round v Celta de Vigo 28 November 1-0 home (Larsson) and the return at Balaídos 1-2 (Hartson), dated 13 February 2003 on the 'in Scottish football' page and 12 December 2002 on the Celtic page (conflict, not resolved); fourth round v VfB Stuttgart 20 February 2003 (the other page prints 21 February) 3-1 home (Lambert, Maloney, Petrov) and 27 February 2-3 away (Thompson, Sutton); quarter-final v Liverpool 13 March 1-1 home (Larsson) and 20 March 2-0 at Anfield (Thompson, Hartson); semi-final v Boavista 10 April 1-1 home (Larsson) and 24 April 1-0 away at the Estádio do Bessa (Larsson); final v Porto 21 May 2003 at Seville 2-3 after extra time (own event). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2002-1003-rangers-uefa-cup-2002-03",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-03",
+  "effective": "2002-10-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1003-rangers-uefa-cup-2002-03",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002%E2%80%9303_in_Scottish_football"
+  ],
+  "notes": "R-259: Rangers in the 2002-03 UEFA Cup (Scottish club's score first as printed; the page prints dates without years, the year follows from the season; the page prints no aggregates, none staged) first round v Viktoria Žižkov 17 September 2002 0-2 away and 3 October 3-1 after extra time at Ibrox. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2002-1003-livingston-aberdeen-uefa-cup-2002-03",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-03",
+  "effective": "2002-10-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "liechtenstein",
+    "moldova",
+    "austria",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1003-livingston-aberdeen-uefa-cup-2002-03",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002%E2%80%9303_in_Scottish_football"
+  ],
+  "notes": "R-259: Livingston and Aberdeen in the 2002-03 UEFA Cup (Scottish club's score first as printed; the page prints dates without years, the year follows from the season; the page prints no aggregates, none staged) Livingston, qualifying round v FC Vaduz 13 August 2002 1-1 away and 29 August 0-0 at Almondvale, then first round v Sturm Graz 19 September 2-5 away and 3 October 4-3 home. Aberdeen, qualifying round v Nistru Otaci 15 August 1-0 home and 29 August 0-0 away, then first round v Hertha Berlin 17 September 0-0 home and 1 October 0-1 away. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-1209-rangers-champions-league-2003-04",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-12-09",
+  "effective": "2003-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "denmark",
+    "germany",
+    "greece",
+    "england"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1209-rangers-champions-league-2003-04",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003%E2%80%9304_in_Scottish_football"
+  ],
+  "notes": "R-259: Rangers in the 2003-04 Champions League (Scottish club's score first as printed; the page prints dates without years, the year follows from the season; the page prints no aggregates, none staged) third qualifying round v FC Copenhagen 13 August 2003 1-1 home and 27 August 2-1 away; group stage v VfB Stuttgart 16 September 2-1 home and 26 November 0-1 away, v Panathinaikos 1 October 1-1 away and 9 December 1-3 home, v Manchester United 22 October 0-1 home and 4 November 0-3 away. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0414-celtic-europe-2003-04",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-04-14",
+  "effective": "2004-04-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "lithuania",
+    "hungary",
+    "germany",
+    "france",
+    "belgium",
+    "czech-republic",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0414-celtic-europe-2003-04",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003%E2%80%9304_in_Scottish_football"
+  ],
+  "notes": "R-259: Celtic in 2003-04 Europe (Scottish club's score first as printed; the page prints dates without years, the year follows from the season; the page prints no aggregates, none staged) Champions League second qualifying round v FBK Kaunas 30 July 2003 4-0 away and 6 August 1-0 home; third qualifying round v MTK Hungária 13 August 4-0 away and 27 August 1-0 home; group stage v Bayern Munich 17 September 1-2 away and 25 November 0-0 home, v Lyon 30 September 2-0 home and 10 December 2-3 away, v Anderlecht 21 October 0-1 away and 5 November 3-1 home (the page then lists Celtic in the UEFA Cup). UEFA Cup third round v FK Teplice 26 February 2004 3-0 home and 3 March 0-1 away; fourth round v Barcelona 10 March 1-0 home and 24 March 0-0 away; quarter-final v Villarreal 8 April 1-1 home and 14 April 0-2 away. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-1106-hearts-dundee-uefa-cup-2003-04",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-06",
+  "effective": "2003-11-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "bosnia-and-herzegovina",
+    "france",
+    "albania",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1106-hearts-dundee-uefa-cup-2003-04",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2003%E2%80%9304_in_Scottish_football"
+  ],
+  "notes": "R-259: Hearts and Dundee in the 2003-04 UEFA Cup (Scottish club's score first as printed; the page prints dates without years, the year follows from the season; the page prints no aggregates, none staged) Hearts, first round v NK Željezničar 24 September 2003 2-0 home and 15 October 0-0 away; second round v Bordeaux, printed '6 November (A) 1-0' and '6 November (H) 0-2' (the same date twice: a page conflict, not resolved). Dundee, qualifying round v Vllaznia 14 August 2-0 away and 28 August 4-0 home; first round v Perugia 24 September 1-2 home and 15 October 0-1 away. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-1215-rangers-champions-league-uefa-cup-2004-05",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-15",
+  "effective": "2004-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "russia",
+    "portugal",
+    "poland",
+    "austria",
+    "netherlands",
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1215-rangers-champions-league-uefa-cup-2004-05",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004%E2%80%9305_in_Scottish_football"
+  ],
+  "notes": "R-259: Rangers in 2004-05 Europe (Scottish club's score first as printed; the page prints dates without years, the year follows from the season; the page prints no aggregates, none staged) Champions League third qualifying round v CSKA Moscow 10 August 2004 1-2 away and 25 August 1-1 home (the page then lists Rangers in the UEFA Cup). UEFA Cup first round v Marítimo 16 September 0-1 away and 30 September 1-0 home (4-2 on penalties); group stage v Amica Wronki 21 October 5-0 away, v Grazer AK 25 November 3-0 home, v AZ Alkmaar 2 December 0-1 away, v Auxerre 15 December 0-2 home. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-1207-celtic-champions-league-2004-05",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-07",
+  "effective": "2004-12-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "spain",
+    "italy",
+    "ukraine"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1207-celtic-champions-league-2004-05",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004%E2%80%9305_in_Scottish_football"
+  ],
+  "notes": "R-259: Celtic in the 2004-05 Champions League group stage (Scottish club's score first as printed; the page prints dates without years, the year follows from the season; the page prints no aggregates, none staged) v Barcelona 14 September 2004 1-3 home and 24 November 1-1 away; v AC Milan 29 September 1-3 away and 7 December 0-0 home; v Shakhtar Donetsk 20 October 0-3 away and 2 November 1-0 home. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-1216-hearts-dunfermline-hibernian-uefa-cup-2004-05",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-12-16",
+  "effective": "2004-12-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "portugal",
+    "netherlands",
+    "germany",
+    "switzerland",
+    "hungary",
+    "iceland",
+    "lithuania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1216-hearts-dunfermline-hibernian-uefa-cup-2004-05",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2004%E2%80%9305_in_Scottish_football"
+  ],
+  "notes": "R-259: Hearts, Dunfermline Athletic and Hibernian in 2004-05 Europe (Scottish club's score first as printed; the page prints dates without years, the year follows from the season; the page prints no aggregates, none staged) Hearts, UEFA Cup first round v Sporting Braga 16 September 2004 3-1 home and 30 September 2-2 away; group stage v Feyenoord 21 October 0-3 away, v Schalke 04 4 November 0-1 home, v FC Basel 25 November 2-1 away, v Ferencvárosi TC 16 December 0-1 home. Dunfermline Athletic, UEFA Cup second qualifying round v Hafnarfjarðar 12 August 2-2 away and 26 August 1-2 home. Hibernian, Intertoto Cup second round v FK Vėtra 3 July 1-1 home and 10 July 0-1 away. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2006-0307-rangers-champions-league-2005-06",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-03-07",
+  "effective": "2006-03-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "cyprus",
+    "portugal",
+    "italy",
+    "slovakia",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-0307-rangers-champions-league-2005-06",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2005%E2%80%9306_in_Scottish_football"
+  ],
+  "notes": "R-259: Rangers in the 2005-06 Champions League (Scottish club's score first as printed; the page prints dates without years, the year follows from the season; the page prints no aggregates, none staged) third qualifying round v Anorthosis Famagusta 9 August 2005 2-1 away (GSP, Nicosia) and 24 August 2-0 home; group stage v Porto 13 September 3-2 home and 23 November 1-1 away (Estádio do Dragão), v Internazionale 28 September 0-1 away (San Siro) and 6 December 1-1 home, v Artmedia Bratislava 19 October 0-0 home and 1 November 2-2 away (Tehelné pole); round of 16 v Villarreal 22 February 2006 2-2 home and 7 March 1-1 away at El Madrigal. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0929-celtic-hibernian-dundee-united-europe-2005-06",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-09-29",
+  "effective": "2005-09-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "slovakia",
+    "ukraine",
+    "finland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0929-celtic-hibernian-dundee-united-europe-2005-06",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2005%E2%80%9306_in_Scottish_football"
+  ],
+  "notes": "R-259: Celtic, Hibernian and Dundee United in 2005-06 Europe (Scottish club's score first as printed; the page prints dates without years, the year follows from the season; the page prints no aggregates, none staged) Celtic, Champions League second qualifying round v Artmedia Bratislava 27 July 2005 0-5 away (Tehelné pole) and 2 August 4-0 home. Hibernian, UEFA Cup first round v Dnipro 15 September 0-0 home and 29 September 1-5 away. Dundee United, UEFA Cup second qualifying round v MyPa 11 August 0-0 away (Saviniemi, Anjalankoski) and 25 August 2-2 home. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2002-0907-faroe-islands-v-scotland-euro-2004-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-09-07",
+  "effective": "2002-09-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0907-faroe-islands-v-scotland-euro-2004-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20020907.html"
+  ],
+  "notes": "R-259: UEFA Euro 2004 qualifying (round 1 of 8), 2002-09-07, Svangaskard Stadium, Toftir, attendance 4,200, referee Jacek Granat (Poland): Faroe Islands 2-2 Scotland (half-time 0-2 from Scotland's side as printed; the scorers are printed as John Petersen 6' and 12' for the Faroes, Paul Lambert 61' and Barry Ferguson 83' for Scotland). Scotland (manager Berti Vogts): Rab Douglas (Celtic); Maurice Ross (Rangers) off 75'; Stephen Crainey (Celtic); Christian Dailly (West Ham United); David Weir (Everton); Barry Ferguson (Rangers); Paul Dickov (Leicester City) off 46'; Scott Dobie (West Bromwich Albion) off 83'; Kevin Kyle (Sunderland); Paul Lambert (Celtic) (c); Allan Johnston (Middlesbrough); substitutes Graham Alexander (Preston North End), on 75' for Ross; Stevie Crawford (Dunfermline Athletic), on 46' for Dickov; Steven Thompson (Dundee United), on 83' for Dobie. Faroe Islands: Jens Martin Knudsen (NSI Runavik); Oli Johannesen (TB Tvoroyri) (c); Jens Kristian Hansen (B36 Torshavn); Pal Thorsteinsson (NSI Runavik); Jon Roi Jacobsen (HB Torshavn); Hjalgrim Elttor (KI Klaksvik) off 89'; Frodi Benjaminsen (B68 Toftir); Julian Johnsson (B36 Torshavn); Jakup a Borg (B36 Torshavn); John Petersen (B36 Torshavn) off 80'; Christian Jacobsen (Vejle BK) off 75'; substitutes Hedin a Lakjuni (KI Klaksvik) on 89', Andrew Flotum (HB Torshavn) on 80', Rogvi Jacobsen (HB Torshavn) on 75'. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2002-1012-iceland-v-scotland-euro-2004-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-12",
+  "effective": "2002-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "iceland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1012-iceland-v-scotland-euro-2004-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20021012.html"
+  ],
+  "notes": "R-259: UEFA Euro 2004 qualifying (round 2 of 8), 2002-10-12, Laugardalsvollur, Reykjavik, attendance 7,065, referee Alain Sars (France): Iceland 0-2 Scotland (half-time 1-0 from Scotland's side as printed; both goals are Scotland's: Christian Dailly 7' and Gary Naysmith 63'). Scotland (manager Berti Vogts): Rab Douglas (Celtic); Maurice Ross (Rangers); Lee Wilkie (Dundee); Steven Pressley (Heart of Midlothian); Christian Dailly (West Ham United); Barry Ferguson (Rangers); Jackie McNamara (Celtic) off 23'; Stevie Crawford (Dunfermline Athletic); Steven Thompson (Dundee United) off 87'; Paul Lambert (Celtic) (c); Gary Naysmith (Everton) off 90'; substitutes Callum Davidson (Leicester City), on 23' for McNamara; Scott Severin (Heart of Midlothian), on 87' for Thompson; Russell Anderson (Aberdeen), on 90' for Naysmith. Iceland (captain Runar Kristinsson): Arni Arason (Rosenborg); Bjarni Porsteinsson (Molde); Arnar Vidarsson (SK Lokeren); Brynjar Gunnarsson (Stoke City); Larus Sigurdsson (West Bromwich Albion); Runar Kristinsson (SK Lokeren) (c); Hermann Hreidarsson (Ipswich Town); Ivar Ingimarsson (Wolverhampton Wanderers); Eidur Gudjohnsen (Chelsea); Helgi Sigurdsson (FC Lyn Oslo); Haukur Gudnason (IUMFK Reykjanesbaer); substitutes Marel Baldvinsson (Stabaek IF), Heidar Helguson (Watford), Bjarni Gudjonsson (Stoke City), minutes not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2002-1015-scotland-v-canada-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-10-15",
+  "effective": "2002-10-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1015-scotland-v-canada-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20021015.html"
+  ],
+  "notes": "R-259: Friendly, 2002-10-15, Easter Road, Edinburgh, attendance 16,207, referee L Huyghe (Belgium): Scotland 3-1 Canada (half-time 1-1). Scorers: Dwayne De Rosario 9' pen. (Canada); Stevie Crawford 11' and 73', Steven Thompson 50' (Scotland). Scotland (manager Berti Vogts): Paul Gallacher (Dundee United); Christian Dailly (West Ham United) (c); Steven Pressley (Heart of Midlothian); Lee Wilkie (Dundee) off 75'; Russell Anderson (Aberdeen); Graham Alexander (Preston North End); Scot Gemmill (Everton) off 66'; Paul Devlin (Birmingham City); Maurice Ross (Rangers) off 45'; Stevie Crawford (Dunfermline Athletic) off 89' (printed 'Steven Crawford'); Steven Thompson (Rangers) off 81'; substitutes Ian Murray (Hibernian) on 75' for Wilkie; Scott Severin (Heart of Midlothian) on 66' for Gemmill; Callum Davidson (Leicester City) on 45' for Ross; Kevin Kyle (Sunderland) on 89' for Crawford; James McFadden (Motherwell) on 81' for Thompson. Canada: Lars Hirschfeld (Luton Town); Kevin McKenna (Heart of Midlothian); Richard Hastings (Grazer AK); Paul Stalteri (Werder Bremen); Chris Pozniak (Örebro); Tam Nsaliwa (1. FC Saarbrücken); Daniel Imhof (FC St. Gallen), replaced by Davide Xausa (Livingston) (no minute); Tomasz Radzinski (Everton); Dwayne De Rosario (San Jose Earthquakes); Paul Fenwick (Hibernian); Julian De Guzman (Hannover 96). The page marks no Canadian captain; the page's Steven Thompson club is Rangers here and Dundee United for the same man in other 2002 matches (as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2002-1120-portugal-v-scotland-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-11-20",
+  "effective": "2002-11-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1120-portugal-v-scotland-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20021120.html"
+  ],
+  "notes": "R-259: Friendly, 2002-11-20, Estadio Primeiro de Maio, Braga, attendance 8,000, referee Vierol Anghelieni (Romania): Portugal 2-0 Scotland (half-time 0-2, Scotland's score first as printed). Scorers: Pauleta 7' and 18' (Portugal). Scotland (manager Berti Vogts): Rab Douglas (Celtic); Russell Anderson (Aberdeen) off 23'; Maurice Ross (Rangers) off 46'; Steven Pressley (Heart of Midlothian); Christian Dailly (West Ham United); Lee Wilkie (Dundee) off 83'; Graham Alexander (Preston North End); Stevie Crawford (Dunfermline Athletic); Scott Dobie (West Bromwich Albion) off 78'; Paul Lambert (Celtic) (c) off 68'; Gary Naysmith (Everton); substitutes Derek McInnes (West Bromwich Albion) on 23' for Anderson; Paul Devlin (Birmingham City) on 46' for Ross; Scott Severin (Heart of Midlothian) on 83' for Wilkie; Kevin Kyle (Sunderland) on 78' for Dobie; Gareth Williams (Nottingham Forest) on 68' for Lambert. Portugal: Quim (Sporting Braga); Ricardo Sérgio Rocha Azevedo (Benfica); Rui Jorge (Sporting Lisbon); Fernando Meira (VfB Stuttgart); Tiago Mendes (Benfica); Fernando Couto (Lazio); Luis Figo (Real Madrid) (c); Pauleta (Bordeaux); Simão Sabrosa (Benfica); Rui Costa (AC Milan); Sérgio Conceição (Inter Milan); seven substitutes (Nélson Pereira, Jorge Ribeiro, Nuno Assis, Marco Ferreira, Nuno Gomes, Neca, Pedro Mendes) with no minutes printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-0212-scotland-v-republic-of-ireland-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-02-12",
+  "effective": "2003-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0212-scotland-v-republic-of-ireland-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20030212.html"
+  ],
+  "notes": "R-259: Friendly, 2003-02-12, Hampden Park, Glasgow, attendance 33,337, referee Eric Braamhaar (Netherlands, printed 'Holland'): Scotland 0-2 Republic of Ireland (half-time 0-2, Scotland's score first as printed). Scorers: Kevin Kilbane 7', Clinton Morrison 16' (Republic of Ireland). Scotland (manager Berti Vogts): Neil Sullivan (Tottenham Hotspur) off 46'; Russell Anderson (Aberdeen); Gary Naysmith (Everton); Stephen Caldwell (Newcastle United); Christian Dailly (West Ham United); Barry Ferguson (Rangers) off 64'; Graham Alexander (Preston North End); Stevie Crawford (Dunfermline Athletic) off 64'; Don Hutchison (West Ham United) off 46'; Paul Lambert (Celtic) (c) off 46'; Neil McCann (Rangers) off 64'; substitutes Paul Gallacher (Dundee United) on 46' for Sullivan; Colin Cameron (Wolverhampton Wanderers) on 64' for Ferguson; Steven Thompson (Rangers) on 64' for Crawford; Paul Devlin (Birmingham City) on 46' for Hutchison; Scot Gemmill (Everton) on 46' for Lambert; Jamie Smith (Celtic) on 64' for McCann. Republic of Ireland (manager not printed): Dean Kiely (Charlton Athletic); Stephen Carr (Tottenham Hotspur); Gary Breen (West Ham United); John O'Shea (Manchester United); Ian Harte (Leeds United); Steven Reid (Millwall); Mark Kinsella (Aston Villa); Matt Holland (Ipswich Town) (c); Kevin Kilbane (Sunderland); Gary Doherty (Tottenham Hotspur); Clinton Morrison (Birmingham City); substitutes Nick Colgan (Hibernian) for Kiely; Andy O'Brien (Newcastle United) for Breen; Richard Dunne (Manchester City) for O'Shea; Lee Carsley (Everton) for Reid; Colin Healy (Celtic) for Kinsella (no times printed); David Connolly (Wimbledon) for Doherty at 11'. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-0329-scotland-v-iceland-euro-2004-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-03-29",
+  "effective": "2003-03-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "iceland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0329-scotland-v-iceland-euro-2004-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20030329.html"
+  ],
+  "notes": "R-259: UEFA Euro 2004 qualifying (round 3 of 8), 2003-03-29, Hampden Park, Glasgow, attendance 37,548, referee Terje Hauge (Norway): Scotland 2-1 Iceland (half-time 1-0, Scotland's score first as printed). Scorers: Kenny Miller 10', Lee Wilkie 70' (Scotland); Eidur Gudjohnsen 48' (Iceland). Scotland (manager Berti Vogts): Rab Douglas (Celtic); Graham Alexander (Preston North End); Lee Wilkie (Dundee); Christian Dailly (West Ham United); Steven Pressley (Heart of Midlothian); Barry Ferguson (Rangers); Stevie Crawford (Dunfermline Athletic); Paul Lambert (Celtic) (c); Kenny Miller (Wolverhampton Wanderers) off 81'; Don Hutchison (West Ham United) off 65'; Gary Naysmith (Everton); substitutes Jackie McNamara (Celtic) on 81' for Miller; Paul Devlin (Birmingham City) on 65' for Hutchison. Iceland: Arni Arason (Rosenborg); Bjarni Porsteinsson (Molde); Arnar Vidarsson (SK Lokeren); Larus Sigurdsson (West Bromwich Albion); Runar Kristinsson (SK Lokeren); Gudni Bergsson (Bolton Wanderers) (c); Ivar Ingimarsson (Brighton and Hove Albion); Eidur Gudjohnsen (Chelsea); Joey Gudjonsson (Aston Villa); Arnar Gretarsson (SK Lokeren); Brynjar Gunnarsson (Stoke City); substitutes Indridi Sigurdsson (Lillestrom SK) 80', Tryggvi Gudmundsson (Stabaek IF) 85', Thordur Gudjonsson (VfL Bochum) 72' (who each replaced is not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-0402-lithuania-v-scotland-euro-2004-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-04-02",
+  "effective": "2003-04-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "lithuania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0402-lithuania-v-scotland-euro-2004-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20030402.html"
+  ],
+  "notes": "R-259: UEFA Euro 2004 qualifying (round 4 of 8), 2003-04-02, St Dariaus and St Gireno Stadium, Kaunas, attendance 6,400, referee Fritz Stuchlik (Austria): Lithuania 1-0 Scotland (half-time 0-0). Scorer: Tomas Razanauskas 73' (Lithuania). Scotland (manager Berti Vogts): Paul Gallacher (Dundee United); Graham Alexander (Preston North End); Lee Wilkie (Dundee); Christian Dailly (West Ham United); Steven Pressley (Heart of Midlothian); Jackie McNamara (Celtic) off 78'; Stevie Crawford (Dunfermline Athletic) off 57'; Paul Lambert (Celtic) (c); Kenny Miller (Wolverhampton Wanderers); Don Hutchison (West Ham United) off 85'; Gary Naysmith (Everton); substitutes Andy Gray (Bradford City) on 78' for McNamara; Paul Devlin (Birmingham City) on 57' for Crawford; Colin Cameron (Wolverhampton Wanderers) on 85' for Hutchison. Lithuania: Gintaras Stauce (GS Kallithea) (c); Deividas Semberas (CSKA Moscow); Ignas Dedura (Skonto Riga); Nerijus Barasa (Alania Vladikavkaz); Vadimas Petrenko (FBK Kaunas); Tomas Zvirgzdauskas (Halmstads); Igoris Morinas (SSV Jahn Regensburg); Saulius Mikalajunas (Atlantas Klaipeda); Edgaras Jankauskas (Porto); Tomas Razanauskas (Akratitos Ano Liosion); Dainius Gleveckas (Shakhtar Donetsk); substitutes Darius Maciulevicius (FBK Kaunas) for Petrenko, Rolandas Dziaukstas (Torpedo Moscow) for Mikalajunas, Arturas Fomenka (Volgar-Gazprom) for Jankauskas (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-0430-scotland-v-austria-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-04-30",
+  "effective": "2003-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0430-scotland-v-austria-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20030430.html"
+  ],
+  "notes": "R-259: Friendly, 2003-04-30, Hampden Park, Glasgow, attendance 12,189, referee Nicolai Vollquartz (Denmark): Scotland 0-2 Austria (half-time 0-2, Scotland's score first as printed). Scorers: Roland Kirchler 27', Mario Haas 32' (Austria). Scotland (manager Berti Vogts): Paul Gallacher (Dundee United); Lee Wilkie (Dundee); Andy Webster (Heart of Midlothian); Christian Dailly (West Ham United) (c) off 46'; Steven Pressley (Heart of Midlothian); Craig Burley (Derby County) off 63'; Paul Devlin (Birmingham City) off 84'; Don Hutchison (West Ham United) off 61'; Steven Thompson (Rangers) off 46'; James McFadden (Motherwell); Gary Naysmith (Everton); substitutes Scot Gemmill (Everton) on 46' for Dailly; Colin Cameron (Wolverhampton Wanderers) on 63' for Burley; Jamie Smith (Celtic) on 84' for Devlin; Kenny Miller (Wolverhampton Wanderers) on 61' for Hutchison; Stevie Crawford (Dunfermline Athletic) on 46' for Thompson. Austria: Thomas Mandl (Sturm Graz); Paul Scharner (SV Austria Salzburg); Anton Ehmann (Grazer AK); Martin Stranzl (TSV 1860 München); Ernst Dospel (Austria Wien); Markus Schopp (Brescia Calcio); Thomas Flögel (Austria Wien) (c); Rene Aufhauser (Grazer AK); Roland Kirchler (SV Pasching); Mario Haas (Sturm Graz); Michael Wagner (Austria Wien); substitutes Mario Hieblinger (FC Karnten), Andreas Herzog (Rapid Wien), Ronald Brunmayr (Sturm Graz) with no clear minutes printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-1119-netherlands-v-scotland-euro-2004-play-off",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-19",
+  "effective": "2003-11-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1119-netherlands-v-scotland-euro-2004-play-off",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20031119.html"
+  ],
+  "notes": "R-259: UEFA Euro 2004 play-off second leg, 2003-11-19, Amsterdam Arena, attendance 51,000, referee Lubos Michel (Slovakia): Netherlands 6-0 Scotland (half-time 0-3, Scotland's score first as printed), aggregate 6-1 as printed (Scotland won the first leg 1-0 at Hampden Park on 15 November 2003). Scorers: Wesley Sneijder 13', Andre Ooijer 32', Ruud van Nistelrooy 36', 50' and 66', Frank de Boer 64' (Netherlands). Scotland (manager Berti Vogts): Rab Douglas (Celtic); Jackie McNamara (Celtic); Steven Pressley (Heart of Midlothian); Lee Wilkie (Dundee); Gary Naysmith (Everton) off 46'; Darren Fletcher (Manchester United); Barry Ferguson (Blackburn Rovers) (c); Neil McCann (Southampton) off 62'; Gavin Rae (Dundee); James McFadden (Everton); Paul Dickov (Leicester City) off 46'; substitutes Maurice Ross (Rangers) on 46' for Naysmith; Kenny Miller (Wolverhampton Wanderers) on 62' for McCann; Stevie Crawford (Dunfermline Athletic) on 46' for Dickov. Netherlands (manager not printed): Edwin van der Sar (Fulham); Andre Ooijer (PSV Eindhoven); Michael Reiziger (Ajax Amsterdam); Wilfred Bouma (PSV Eindhoven); Andy van der Meyde (Inter Milan); Rafael van der Vaart (Ajax Amsterdam); Phillip Cocu (PSV Eindhoven) (c); Wesley Sneijder (Ajax Amsterdam); Edgar Davids (Ajax Amsterdam); Marc Overmars (Ajax Amsterdam); Ruud van Nistelrooy (PSV Eindhoven); substitutes Frank de Boer, Clarence Seedorf, Patrick Kluivert (all Ajax Amsterdam) for Ooijer, Bouma and van Nistelrooy (times not printed). The page prints Kenny Miller and Stevie Crawford with different first names between the XI and the substitutes (same men). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-0527-scotland-v-new-zealand-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-05-27",
+  "effective": "2003-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "new-zealand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0527-scotland-v-new-zealand-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20030527.html"
+  ],
+  "notes": "R-259: Friendly, 2003-05-27, Tynecastle Park, Edinburgh, attendance 10,016, referee Martin Ingvarsson (Sweden): Scotland 1-1 New Zealand (half-time 1-0, Scotland's score first as printed). Scorers: Stevie Crawford 10' (Scotland); Ryan Nelsen 47' (New Zealand). Scotland (manager Berti Vogts): Rab Douglas (Celtic); Maurice Ross (Rangers) off 46'; Gary Naysmith (Everton); Andy Webster (Heart of Midlothian); Steven Pressley (Heart of Midlothian); Christian Dailly (West Ham United) (c); Paul Devlin (Birmingham City); Jackie McNamara (Celtic) off 83'; Kevin Kyle (Sunderland) off 60'; Stevie Crawford (Dunfermline Athletic); James McFadden (Motherwell); substitutes Graham Alexander (Preston North End) on 46' for Ross; Andy Gray (Bradford City) on 60' for Kyle; Brian Kerr (Newcastle United) on 83' for McNamara. New Zealand: Michael Utting (Football Kingz Auckland); David Mulligan (Doncaster Rovers); Chris Zoricich (St Albans City) (c); Ryan Nelsen (DC United); Gerard Davis (Western Suburbs Porirua); Noah Hickey (Football Kingz Auckland); Chris Jackson (Football Kingz Auckland); Mark Burton (Football Kingz Auckland); Simon Elliott (Los Angeles Galaxy); Vaughan Coveny (South Melbourne); Aaran Lines (Arka Gdynia); substitutes Jason Batty (Caversham AFC), Duncan Oughton (Columbus Crew), Scott Smith (Kingstonian FC), Raf De Gregorio (Jokerit Helsinki), Kris Bouckenooghe (KSV Roeselare) (listed against numbers 1, 2, 3, 7 and 11; no times printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-0607-scotland-v-germany-euro-2004-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-06-07",
+  "effective": "2003-06-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0607-scotland-v-germany-euro-2004-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20030607.html"
+  ],
+  "notes": "R-259: UEFA Euro 2004 qualifying (round 5 of 8), 2003-06-07, Hampden Park, Glasgow, attendance 48,047, referee Domenico Messina (Italy): Scotland 1-1 Germany (half-time 0-1, Scotland's score first as printed). Scorers: Fredi Bobic 22' (Germany); Kenny Miller 68' (Scotland). Scotland (manager Berti Vogts, listed without a team on the page): Rab Douglas (Celtic); Maurice Ross (Rangers) off 73'; Gary Naysmith (Everton); Christian Dailly (West Ham United); Steven Pressley (Heart of Midlothian); Andy Webster (Heart of Midlothian); Paul Devlin (Birmingham City) off 59'; Paul Lambert (Celtic) (c); Kenny Miller (Wolverhampton Wanderers) off 88'; Stevie Crawford (Dunfermline Athletic); Colin Cameron (Wolverhampton Wanderers); substitutes Jackie McNamara (Celtic) for Ross 73'; Gavin Rae (Dundee) for Devlin 59'; Steven Thompson (Rangers) for Miller 88'. Germany: Oliver Kahn (Bayern Munich) (c); Arne Friedrich (Hertha Berlin); Christian Wörns (Borussia Dortmund); Carsten Ramelow (Bayer Leverkusen); Tobias Rau (VfL Wolfsburg); Bernd Schneider (Bayer Leverkusen); Jens Jeremies (Bayern Munich); Michael Ballack (Bayern Munich); Torsten Frings (Borussia Dortmund); Miroslav Klose (1. FC Kaiserslautern); Fredi Bobic (Hannover 96); substitutes Paul Freier (VfL Bochum) for Rau, Sebastian Kehl (Borussia Dortmund) for Schneider, Oliver Neuville (Bayer Leverkusen) for Klose (minutes not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-0906-scotland-v-faroe-islands-euro-2004-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-09-06",
+  "effective": "2003-09-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0906-scotland-v-faroe-islands-euro-2004-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20030906.html"
+  ],
+  "notes": "R-259: UEFA Euro 2004 qualifying (round 6 of 8), 2003-09-06, Hampden Park, Glasgow, attendance 40,109, referee Darko Ceferin (Slovenia): Scotland 3-1 Faroe Islands (half-time 2-1, Scotland's score first as printed). Scorers: Neil McCann 8', Paul Dickov 45', James McFadden 74' (Scotland); Julian Johnsson 36' (Faroe Islands). Scotland (manager Berti Vogts): Rab Douglas (Celtic); Jackie McNamara (Celtic); Andy Webster (Heart of Midlothian); Lee Wilkie (Dundee); Gary Naysmith (Everton); Paul Devlin (Birmingham City) off 59'; Barry Ferguson (Blackburn Rovers) (c); Colin Cameron (Wolverhampton Wanderers); Neil McCann (Southampton); Stevie Crawford (Dunfermline Athletic) off 75'; Paul Dickov (Leicester City) off 68'; substitutes James McFadden (Everton) for Devlin 59'; Gavin Rae (Dundee) for Dickov 68'; Steven Thompson (Rangers) for Crawford 75' (printed 'Steven Crawford'). Faroe Islands (captain Oli Johannesen): Jakup Mikkelsen (Partick Thistle); Jann Ingi Petersen (B68 Toftir); Pal Thorsteinsson (B36 Torshavn); Jon Roi Jacobsen (Brondby IF); Oli Johannesen (TB Tvoroyri); Helgi Lamhauge Petersen (NSI Runavik); Frodi Benjaminsen (B68 Toftir); Julian Johnsson (KFIA Akranes); Jakup a Borg (B36 Torshavn); Rogvi Jacobsen (HB Torshavn); John Petersen (B36 Torshavn); substitutes Tor-Ingar Akselsen (HB Torshavn) for H. L. Petersen 65'; Atli Danielsen (KI Klaksvik) for Johnsson 84'; Christian Holst (Lyngby BK) for a Borg 84'. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-0910-germany-v-scotland-euro-2004-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-09-10",
+  "effective": "2003-09-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-0910-germany-v-scotland-euro-2004-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20030910.html"
+  ],
+  "notes": "R-259: UEFA Euro 2004 qualifying (round 7 of 8), 2003-09-10, Westfalenstadion, Dortmund, attendance 67,000, referee Anders Frisk (Sweden): Germany 2-1 Scotland (half-time 0-1, Scotland's score first as printed). Scorers: Fredi Bobic 26' and Michael Ballack pen. 50' (Germany); Neil McCann 60' (Scotland). Scotland (manager Berti Vogts): Rab Douglas (Celtic); Jackie McNamara (Celtic); Steven Pressley (Heart of Midlothian); Christian Dailly (West Ham United); Gary Naysmith (Everton); James McFadden (Everton) off 57'; Colin Cameron (Wolverhampton Wanderers); Paul Lambert (Celtic) (c) off 46'; Barry Ferguson (Blackburn Rovers); Neil McCann (Southampton); Steven Thompson (Rangers); substitutes Gavin Rae (Dundee) for McFadden 57'; Maurice Ross (Rangers) for Lambert 46'. Germany: Oliver Kahn (Bayern Munich) (c); Arne Friedrich (Hertha Berlin); Christian Wörns (Borussia Dortmund); Carsten Ramelow (Bayer Leverkusen); Tobias Rau (Bayern Munich); Marko Rehmer (Hertha Berlin); Frank Baumann (Werder Bremen); Bernd Schneider (Bayer Leverkusen) off 81'; Michael Ballack (Bayern Munich); Kevin Kuranyi (VfB Stuttgart); Fredi Bobic (Hertha Berlin) off 76'; substitutes Sebastian Kehl (Borussia Dortmund) for Schneider 81'; Miroslav Klose (1. FC Kaiserslautern) for Bobic 76'. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-1011-scotland-v-lithuania-euro-2004-qualifier",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-10-11",
+  "effective": "2003-10-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "lithuania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1011-scotland-v-lithuania-euro-2004-qualifier",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20031011.html"
+  ],
+  "notes": "R-259: UEFA Euro 2004 qualifying (round 8 of 8), 2003-10-11, Hampden Park, Glasgow, attendance 50,343, referee Claude Colombo (France): Scotland 1-0 Lithuania (half-time 0-0). Scorer: Darren Fletcher 70' (Scotland). Scotland (manager Berti Vogts): Rab Douglas (Celtic); Jackie McNamara (Celtic); Steven Pressley (Heart of Midlothian); Christian Dailly (West Ham United); Gary Naysmith (Everton); Colin Cameron (Wolverhampton Wanderers) off 66'; Barry Ferguson (Blackburn Rovers) (c); Gavin Rae (Dundee); James McFadden (Everton) off 22'; Stevie Crawford (Dunfermline Athletic); Kenny Miller (Wolverhampton Wanderers) off 66'; substitutes Darren Fletcher (Manchester United) for Cameron 66'; Graham Alexander (Preston North End) for McFadden 22'; Don Hutchison (West Ham United) for Miller 66'. Lithuania: Gintaras Stauce (GS Kallithea) (c); Rolandas Dziaukstas (Torpedo Moscow); Ignas Dedura (Skonto Riga); Nerijus Barasa (Alania Vladikavkaz); Darius Regelskis (FBK Kaunas); Tomas Zvirgzdauskas (Halmstads); Donatas Vencevicius (Marsaxlokk); Giedrius Barevicius (FBK Kaunas); Edgaras Jankauskas (Porto); Tomas Razanauskas (Akratitos Ano Liosion); Robertas Poskus (Krylia Sovetov Samara); substitutes Ricardas Beniusis (FBK Kaunas) for Regelskis; Darius Maciulevicius (FBK Kaunas) for Vencevicius 27'; Deividas Cesnauskis (Dinamo Moscow) for Barevicius (other minutes not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2003-1115-scotland-v-netherlands-euro-2004-play-off",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2003-11-15",
+  "effective": "2003-11-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2003-1115-scotland-v-netherlands-euro-2004-play-off",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20031115.html"
+  ],
+  "notes": "R-259: UEFA Euro 2004 play-off first leg, 2003-11-15, Hampden Park, Glasgow, attendance 50,670, referee Terje Hauge (Norway): Scotland 1-0 Netherlands (half-time 1-0, Scotland's score first as printed). Scorer: James McFadden 22' (Scotland). Scotland (manager Berti Vogts): Rab Douglas (Celtic); Jackie McNamara (Celtic); Steven Pressley (Heart of Midlothian); Lee Wilkie (Dundee); Gary Naysmith (Everton); Darren Fletcher (Manchester United); Christian Dailly (West Ham United); Barry Ferguson (Blackburn Rovers) (c); Neil McCann (Southampton) off 71'; Paul Dickov (Leicester City) off 66'; James McFadden (Everton) off 90'; substitutes Stephen Pearson (Motherwell) for McCann 71'; Kenny Miller (Wolverhampton Wanderers) for Dickov 66'; Don Hutchison (West Ham United) for McFadden 90'. Netherlands: Edwin van der Sar (Fulham); Andre Ooijer (PSV Eindhoven); Jaap Stam (PSV Eindhoven); Frank de Boer (Ajax Amsterdam) (c); Giovanni van Bronckhorst (Feyenoord); Andy van der Meyde (Inter Milan); Phillip Cocu (PSV Eindhoven); Edgar Davids (Ajax Amsterdam); Marc Overmars (Ajax Amsterdam); Patrick Kluivert (Ajax Amsterdam); Ruud van Nistelrooy (PSV Eindhoven); substitutes Clarence Seedorf, Rafael van der Vaart (both Ajax Amsterdam), Roy Makaay (Vitesse Arnhem) listed after van Bronckhorst, Davids and Kluivert (no minutes printed). The return leg is a separate event (Netherlands 6-0, aggregate 6-1 as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0218-wales-v-scotland-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-02-18",
+  "effective": "2004-02-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0218-wales-v-scotland-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20040218.html"
+  ],
+  "notes": "R-259: Friendly, 2004-02-18, Millennium Stadium (printed 'Millenium Stadium'), Cardiff, attendance 47,124, referee M Ross (Northern Ireland): Wales 4-0 Scotland (half-time 0-2, Scotland's score first as printed). Scorers: Robert Earnshaw 1', 34' and 57', Gareth Taylor 77' (Wales). Scotland (manager Berti Vogts): Rab Douglas (Celtic); Jackie McNamara (Celtic); Stephen Caldwell (Newcastle United); Paul Ritchie (Walsall); Gary Naysmith (Everton) off 46'; Christian Dailly (West Ham United) (c); Darren Fletcher (Manchester United) off 86'; Colin Cameron (Wolverhampton Wanderers) off 68'; Stephen Pearson (Celtic) off 46'; Kenny Miller (Wolverhampton Wanderers); Paul Dickov (Leicester City); substitutes Graeme Murty (Reading) for Naysmith 46'; James McFadden (Everton) for Pearson 46'; Paul Gallagher (Blackburn Rovers) for Cameron 68'; Andy Webster (Heart of Midlothian) for Fletcher 86'. Wales (manager not printed; captain Gary Speed): Mark Crossley (Fulham); Robert Edwards (Derby County); Daniel Gabbidon (Cardiff City); Andrew Melville (West Ham United); Robert Page (Sheffield United); Simon Davies (Tottenham Hotspur); Robert Savage (Birmingham City); John Oster (Sunderland); Robert Earnshaw (Cardiff City); Gary Speed (Newcastle United) (c); Ryan Giggs (Manchester United); substitutes Darren Ward (Nottingham Forest) for Crossley; Kit Symons (Crystal Palace) for Melville; Paul Parry (Cardiff City) for Davies; Carl Fletcher (AFC Bournemouth) for Savage; Gareth Taylor (Nottingham Forest) for Giggs (minutes not printed). The page prints Welsh men with full middle names (e.g. Mark Geoffrey Crossley, Gary Andrew Speed, Christopher Jeremiah 'Kit' Symons, Paul Ian Parry, Carl Neil Fletcher). The 'in Scottish football' page prints this match 0-4 from Scotland's side. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0331-scotland-v-romania-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-03-31",
+  "effective": "2004-03-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0331-scotland-v-romania-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20040331.html"
+  ],
+  "notes": "R-259: Friendly, 2004-03-31, Hampden Park, Glasgow, attendance 20,433, referee Jouni Hyytia (Finland): Scotland 1-2 Romania (half-time 0-1, Scotland's score first as printed). Scorers: Cristian Chivu 36' and Daniel Pancu 50' (Romania); James McFadden 56' (Scotland). Scotland (manager Berti Vogts): Paul Gallacher (Dundee United); Graham Alexander (Preston North End); John Kennedy (Celtic) off 17'; Christian Dailly (West Ham United) (c); Steven Pressley (Heart of Midlothian); Gary Caldwell (Hibernian); Gavin Rae (Rangers); Colin Cameron (Wolverhampton Wanderers); Steven Thompson (Rangers) off 63'; Kenny Miller (Wolverhampton Wanderers) off 50'; Neil McCann (Southampton); substitutes Stephen Crainey (Southampton) on 17' for Kennedy; Stevie Crawford (Dunfermline Athletic) on 63' for Thompson; James McFadden (Everton) on 50' for Miller. Romania: Bogdan Stelea (UD Salamanca) off 46'; Flavius Stoican (Shakhtar Donetsk); Adrian Iencsi (Spartak Moscow); Cristian Chivu (Roma) (c); Razvan Rat (Shakhtar Donetsk); Florin Cernat (Dynamo Kyiv) off 66'; Florentin Petre (Dinamo Bucuresti); Ovidiu Petre (Galatasaray) off 46'; Daniel Pancu (Besiktas) off 88'; Adrian Mutu (Chelsea); Ionel Ganea (Wolverhampton Wanderers) off 81'; substitutes Bogdan Lobont (Ajax Amsterdam) 46' for Stelea; Florin Soava (Spartak Moscow) 66' for Cernat; Nicolae Mitea (Ajax Amsterdam) 46' for O. Petre; Ionel Danciulescu (Dinamo Bucuresti) 88' for Pancu; Andrei Cristea (FCM Bacau) 81' for Ganea. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0428-denmark-v-scotland-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-04-28",
+  "effective": "2004-04-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0428-denmark-v-scotland-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20040428.html"
+  ],
+  "notes": "R-259: Friendly, 2004-04-28, Parken Stadium, Copenhagen, attendance 22,885, referee Martin Ingvarsson (Sweden), replaced by Stefan Johannesson at half-time as printed: Denmark 1-0 Scotland (half-time 0-0; the page also prints '0-1' once in the score field, the header and scorer show Denmark 1). Scorer: Ebbe Sand 60' (Denmark). Scotland (manager Berti Vogts): Paul Gallacher (Dundee United); Gary Caldwell (Hibernian); Steven Pressley (Heart of Midlothian); Malky Mackay (Norwich City); Stephen Crainey (Southampton); Colin Cameron (Wolverhampton Wanderers) off 46'; Darren Fletcher (Manchester United); Christian Dailly (West Ham United) (c); Gary Holt (Norwich City) off 17'; Kevin Kyle (Sunderland); James McFadden (Everton); substitutes Neil McCann (Southampton) on 46' for Cameron; Peter Canero (Leicester City) on 17' for Holt. Denmark: Thomas Sorensen (Aston Villa); Morten Wieghorst (Brondby IF); Rene Henriksen (Panathinaikos) (c); Martin Laursen (AC Milan); Niclas Jensen (Borussia Dortmund); Thomas Helveg (Inter Milan); Daniel Jensen (Real Murcia); Jesper Gronkjaer (Chelsea); Jon Dahl Tomasson (AC Milan); Martin Jorgensen (Udinese); Claus Jensen (Charlton Athletic); substitutes Martin Retov (Brondby IF) for Wieghorst; Per Kroldrup (Udinese) for Henriksen; Asbjorn Sennels (Brondby IF) for N. Jensen; Thomas Rasmussen (FC Hansa) for Gronkjaer; Ebbe Sand (Schalke 04) for Tomasson; Dennis Rommedahl (PSV Eindhoven) for Jorgensen; Kenneth Perez (AZ Alkmaar) for C. Jensen (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0527-estonia-v-scotland-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-05-27",
+  "effective": "2004-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "estonia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0527-estonia-v-scotland-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20040527.html"
+  ],
+  "notes": "R-259: Friendly, 2004-05-27, Le Coq Arena, Tallinn, attendance 4,000, referee Tonny Poulsen (Denmark): Estonia 0-1 Scotland (half-time 0-0). Scorer: James McFadden 76' (Scotland). Scotland (manager Berti Vogts): Paul Gallacher (Dundee United); David McNamee (Livingston); Steven Pressley (Heart of Midlothian) off 46'; Malky Mackay (Norwich City); Richard Hughes (Portsmouth); Gary Caldwell (Hibernian); Gary Holt (Norwich City); Nigel Quashie (Portsmouth); Darren Fletcher (Manchester United) (c per the page); James McFadden (Everton) off 89'; Kenny Miller (Wolverhampton Wanderers) off 79'; substitutes Andy Webster (Heart of Midlothian) on 46' for Pressley; Brian Kerr (Motherwell) on 89' for McFadden; Stevie Crawford (Dunfermline Athletic) on 79' for Miller. The page marks Fletcher as captain and gives no mark for Pressley. Estonia: Martin Kaalma (Flora Tallinn); Teet Allas (Flora Tallinn); Andrei Stepanov (Torpedo Moscow); Enar Jaager (Flora Tallinn); Ragnar Klavan (Flora Tallinn); Taavi Rahn (Volyn Lutsk); Martin Reim (Flora Tallinn) (c); Kristen Viikmae (Flora Tallinn); Sergei Terehhov (Haka Valkeakoski) off 86'; Andres Oper (Torpedo Moscow); Joel Lindpere (Flora Tallinn) off 75'; substitutes Ott Reinumae (Flora Tallinn) 86' for Terehhov; Tarmo Kink (Spartak Moscow) 75' for Lindpere. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0530-scotland-v-trinidad-and-tobago-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-05-30",
+  "effective": "2004-05-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0530-scotland-v-trinidad-and-tobago-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20040530.html"
+  ],
+  "notes": "R-259: Friendly, 2004-05-30, Easter Road, Edinburgh, attendance 16,187, referee Pieter Vink (Netherlands): Scotland 4-1 Trinidad and Tobago (half-time 4-0, Scotland's score first as printed). Scorers: Darren Fletcher 6', Gary Holt 12', Gary Caldwell 23', Nigel Quashie 35' (Scotland); Stern John 55' (Trinidad and Tobago). Scotland (manager Berti Vogts): Craig Gordon (Heart of Midlothian); Jackie McNamara (Celtic); Jaimie McAllister (Livingston); Gary Caldwell (Hibernian) off 79'; Malky Mackay (Norwich City) off 85'; Steven Pressley (Heart of Midlothian) (c); Darren Fletcher (Manchester United); Gary Holt (Norwich City) off 54'; Stevie Crawford (Dunfermline Athletic) off 68'; James McFadden (Everton) off 86'; Nigel Quashie (Portsmouth) off 72'; substitutes Stephen Caldwell (Newcastle United) 79'; David McNamee (Livingston) 85'; Brian Kerr (Newcastle United) 54'; Kenny Miller (Wolves) 68'; Andy Webster (Heart of Midlothian) 86'; Richard Hughes (Portsmouth) 72' (each for the man printed with the matching minute). Trinidad and Tobago: Clayton Ince (Crewe Alexandra); Ian Cox (Gillingham); Marvin Andrews (Rangers); Brent Sancho (Dundee); Carlos Edwards (Wrexham); Arnold Dwarika (Guangzhou); Cornell Glen (NY/NJ MetroStars); Stern John (Coventry City); Stokely Mason (San Juan Jabloteh); Kenwyne Jones (Stoke City); Angus Eve (San Juan Jabloteh); substitutes Densill Theobald (Arima Fire Malabar), Jerren Nixon (North East Stars), André Boucaud (Peterborough United), Marlon Rojas (Joe Public Tunapuna), Kerwyn Jemmot (Williams Connection) listed next to Edwards, Dwarika, Glen, Jones and Eve (no minutes printed); no captain marked. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0818-scotland-v-hungary-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-08-18",
+  "effective": "2004-08-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0818-scotland-v-hungary-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20040818.html"
+  ],
+  "notes": "R-259: Friendly, 2004-08-18, Hampden Park, Glasgow, attendance 15,933, referee Laurent Duhamel (France): Scotland 0-3 Hungary (half-time 0-1, Scotland's score first as printed). Scorers: Szabolcs Huszti pen. 45' and 53', David Marshall own goal 72' (Hungary). Scotland (manager Berti Vogts): David Marshall (Celtic); Gary Caldwell (Hibernian) off 45'; Andy Webster (Heart of Midlothian); Steven Pressley (Heart of Midlothian); Gary Naysmith (Everton); Gary Holt (Norwich City); Darren Fletcher (Manchester United) off 74'; Barry Ferguson (Blackburn Rovers) (c) off 71'; Nigel Quashie (Portsmouth); James McFadden (Everton); Kenny Miller (Wolverhampton Wanderers) off 58'; substitutes Steven Thompson (Rangers) for Caldwell 45'; Stevie Crawford (Plymouth Argyle) for Miller 58'; Scott Severin (Aberdeen) for Ferguson 71'; Stephen Pearson (Celtic) for Fletcher 74'. Hungary: Gábor Király (Crystal Palace); Roland Juhász (MTK Budapest); Péter Stark (Győri ETO); András Tóth (Budapesti Vasas); László Bodnár (SV Roda); Balázs Molnár (Ankaraspor); Csaba Fehér (PSV Eindhoven); Péter Simek (Újpest Budapest); Szabolcs Huszti (Ferencvárosi); Sándor Torghelle (Crystal Palace); Zoltán Gera (West Bromwich Albion) (c); substitutes Gábor Gyepes (Ferencvárosi), Dénes Rósa (Ferencvárosi), Boldizsár Bodor (SV Roda), Péter Kovács (Viking Stavanger), Leandro de Almeida (Ferencvárosi) for Juhász, Fehér, Huszti, Torghelle and Gera (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-0903-spain-v-scotland-friendly-abandoned",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-09-03",
+  "effective": "2004-09-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-0903-spain-v-scotland-friendly-abandoned",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20040903.html"
+  ],
+  "notes": "R-259: Friendly, 2004-09-03, Levante Stadium (printed; Valencia), attendance 15,000, referee Stephane Bre (France): Spain 1-1 Scotland (half-time 1-0 as printed, Scotland's score first), with the page's note 'Match abandoned after 59 minutes following a floodlight failure'. Scorers: James McFadden 18' (Scotland); Raul pen. 57' (Spain). Scotland (manager Berti Vogts as listed): Craig Gordon (Heart of Midlothian); Gary Caldwell (Hibernian); Gary Naysmith (Everton); Andy Webster (Heart of Midlothian); Malky Mackay (Norwich City); Barry Ferguson (Blackburn Rovers) (c marker); Darren Fletcher (Manchester United) off 58'; Jackie McNamara (Celtic); Stevie Crawford (Plymouth Argyle) off 58'; Nigel Quashie (Portsmouth); James McFadden (Everton) off 46'; substitutes Colin Cameron (Wolverhampton Wanderers) on 58' for Fletcher; Kenny Miller (Wolverhampton Wanderers) on 58' for Crawford; Stephen Pearson (Motherwell) on 46' for McFadden. Spain: Iker Casillas (Real Madrid) (c marker); Aitor Lopez Rekarte (Real Sociedad); Carles Puyol (Barcelona); Carlos Marchena (Valencia); Del Horno (Athletic Bilbao); Joaquin (Real Betis); Xabi Alonso (Liverpool); Baraja (Valencia); Torres (Atletico Madrid); Reyes (Arsenal); Tamudo (Espanyol); substitutes Helguera (Real Madrid) for Marchena; Valeron (Deportivo La Coruna) for Baraja; Raul (Real Madrid) for Torres; Vicente (Valencia) for Tamudo (no minutes printed). The page's header '1-1' and Raul's penalty at 57' with a Raul substitution listed against Torres are kept as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2004-1117-scotland-v-sweden-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2004-11-17",
+  "effective": "2004-11-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2004-1117-scotland-v-sweden-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20041117.html"
+  ],
+  "notes": "R-259: Friendly, 2004-11-17, Easter Road, Edinburgh, attendance 15,071, referee Jaroslav Jara (Czech Republic): Scotland 1-4 Sweden (half-time 0-1, Scotland's score first as printed). Scorers: James McFadden pen. 78' (Scotland); Marcus Allback 27' and 49', Johan Elmander 72', Fredrik Berglund 73' (Sweden). Scotland (manager printed as Tommy Burns): David Marshall (Celtic); Kevin McNaughton (Aberdeen); Ian Murray (Hibernian); Russell Anderson (Aberdeen); Andy Webster (Heart of Midlothian) off 54'; Jackie McNamara (Celtic) (c) off 64'; Barry Nicholson (Dunfermline Athletic); Nigel Quashie (Portsmouth) off 90'; Kenny Miller (Wolverhampton Wanderers) off 71'; James McFadden (Everton); Stephen Pearson (Celtic); substitutes Steven Hammell (Motherwell) for Webster 54'; Scott Severin (Aberdeen) for McNamara 64'; Stevie Crawford (Plymouth Argyle) for Miller 71'; Richard Hughes (Portsmouth) for Quashie 90'. Sweden: Magnus Hedman (Celtic); Mikael Nilsson (Southampton); Olof Mellberg (Aston Villa) (c); Teddy Lucic (Bayer Leverkusen); Mikael Dorsin (Rosenborg); Andreas Andersson (Belenenses); Niclas Alexandersson (Gothenburg); Kim Källström (Stade Rennais); Christian Wilhelmsson (Anderlecht); Marcus Allback (Hansa Rostock); Fredrik Berglund (Esbjerg); substitutes Alexander Östlund (Feyenoord), Petter Hansson (Heerenveen), Tobias Linderoth (FC Copenhagen), Sharbel Touma (Halmstads), Johan Elmander (Brøndby IF) for Nilsson, Mellberg, Lucic, Wilhelmsson and Allback (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-0817-austria-v-scotland-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-08-17",
+  "effective": "2005-08-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-0817-austria-v-scotland-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20050817.html"
+  ],
+  "notes": "R-259: Friendly, 2005-08-17, Arnold Schwarzenegger Stadium, Graz, attendance 13,800, referee Selcuk Dereli (Turkey): Austria 2-2 Scotland (half-time 2-0, Scotland's score first as printed). Scorers: Kenny Miller 3' and Garry O'Connor 39' (Scotland); Andreas Ibertsberger 83' and Joachim Standfest 87' (Austria). Scotland (manager Walter Smith): Craig Gordon (Heart of Midlothian) off 46'; Stephen Caldwell (Sunderland); Steven Pressley (Heart of Midlothian) off 46'; Andy Webster (Heart of Midlothian); Jackie McNamara (Wolverhampton Wanderers); Brian O'Neil (Preston North End) off 46'; Christian Dailly (West Ham United) (c); Nigel Quashie (Portsmouth) off 73'; Graham Alexander (Preston North End); Kenny Miller (Wolverhampton Wanderers) off 46'; Garry O'Connor (Hibernian); substitutes Rab Douglas (Leicester City) for Gordon 46'; Russell Anderson (Aberdeen) for Pressley 46'; Scott Severin (Aberdeen) for O'Neil 46'; Richard Hughes (Portsmouth) for Quashie 73'; Derek Riordan (Hibernian) for Miller 46'. Austria: Helge Payer (Rapid Wien); Ronald Gërçaliu (Red Bull Salzburg); Ernst Dospel (Austria Wien); Emanuel Pogatetz (Middlesbrough); Anton Ehmann (Grazer AK); Rene Aufhauser (Red Bull Salzburg); Markus Schopp (Red Bull Salzburg); Dietmar Kuhbauer (SV Mattersburg); Christian Mayrleb (Red Bull Salzburg); Andreas Ivanschitz (Red Bull Salzburg); Ivica Vastic (Linzer ASK) (c); substitutes Andreas Schranz (Grazer AK), Joachim Standfest (Grazer AK), Andreas Ibertsberger (SC Freiburg), Jurgen Saumel (Sturm Graz), Sanel Kuljic (SV Ried), Muhammet Akagunduz (Rapid Wien) for Payer, Dospel, Schopp, Kuhbauer, Mayrleb and Vastic (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2005-1112-scotland-v-united-states-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2005-11-12",
+  "effective": "2005-11-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2005-1112-scotland-v-united-states-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20051112.html"
+  ],
+  "notes": "R-259: Friendly, 2005-11-12, Hampden Park, Glasgow, attendance 26,708, referee Alberto Undiano Mallenco (Spain): Scotland 1-1 United States (half-time 1-1, Scotland's score first as printed). Scorers: Josh Wolff pen. 8' (United States); Andy Webster 36' (Scotland). Scotland (manager Walter Smith): Craig Gordon (Heart of Midlothian); Graham Alexander (Preston North End); David Weir (Everton) off 46'; Steven Pressley (Heart of Midlothian) off 46'; Andy Webster (Heart of Midlothian); Christian Dailly (West Ham United) (c marker); Darren Fletcher (Manchester United); Paul Hartley (Heart of Midlothian); Nigel Quashie (Portsmouth) off 73'; Garry O'Connor (Hibernian) off 73'; Neil McCann (Southampton) off 62'; substitutes Gary Caldwell (Hibernian) for Weir 46'; Stephen Caldwell (Sunderland) for Pressley 46'; Scott Brown (Hibernian) for Quashie 73'; Shaun Maloney (Celtic) for O'Connor 73'; James McFadden (Everton) for McCann 62'. United States: Kasey Keller (Borussia Mönchengladbach) (c); Jonathan Spector (Manchester United); Gregg Berhalter (Energie Cottbus); Carlos Bocanegra (Fulham); Steven Cherundolo (Hannover 96); DaMarcus Beasley (PSV Eindhoven); Brian Carroll (DC United); Eddie Gaven (Columbus Crew); Kerry Zavagnin (Kansas City Wizards); Brian Ching (San Jose Earthquakes); Josh Wolff (Kansas City Wizards); substitutes Jimmy Conrad (Kansas City Wizards) for Bocanegra, Heath Pearce (FC Nordsjaelland) for Beasley, Santino Quaranta (DC United) for Gaven, Ben Olsen (DC United) for Zavagnin, Chris Rolfe (Chicago Fire) for Wolff (no times printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2006-0301-scotland-v-switzerland-friendly",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-03-01",
+  "effective": "2006-03-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "switzerland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-0301-scotland-v-switzerland-friendly",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20060301.html"
+  ],
+  "notes": "R-259: Friendly, 2006-03-01, Hampden Park, Glasgow, attendance 20,952, referee Bruno Coue (France): Scotland 1-3 Switzerland (half-time 0-2, Scotland's score first as printed). Scorers: Kenny Miller 54' (Scotland); Tranquillo Barnetta 21', Daniel Gygax 41', Ricardo Cabanas 69' (Switzerland). Scotland (manager Walter Smith): Craig Gordon (Heart of Midlothian) off 46'; Christian Dailly (West Ham United); David Weir (Everton) off 46'; Andy Webster (Heart of Midlothian); Graham Alexander (Preston North End); Darren Fletcher (Manchester United); Barry Ferguson (Rangers) (c) off 46'; Gary Caldwell (Hibernian); Nigel Quashie (Portsmouth); Kenny Miller (Wolverhampton Wanderers); James McFadden (Everton); substitutes Neil Alexander (Cardiff City) for Gordon 46'; Stephen Caldwell (Sunderland) for Weir 46'; Gary Teale (Wigan Athletic) for Ferguson 46'. Switzerland (manager not printed): Pascal Zuberbühler (FC Basel); Philipp Degen (Borussia Dortmund); Philippe Senderos (Arsenal); Stéphane Grichting (Auxerre); Valon Behrami (Lazio); Johann Vogel (AC Milan) (c); Tranquillo Barnetta (Bayer Leverkusen); Ricardo Cabanas (1. FC Köln); Raphael Wicky (Hamburg); Daniel Gygax (Lille Métropole); Marco Streller (1. FC Köln); substitutes Fabio Coltorti (Grasshopper Zürich), Boris Smiljanic (FC Basel), Johan Djourou (Arsenal), Blerim Dzemaili (FC Zürich), Johan Vonlanthen (NAC Breda), Mauro Lustrinelli (Sparta Prague) listed against Zuberbühler, Senderos, Behrami, Barnetta, Wicky and Gygax (no minutes printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2006-0511-scotland-v-bulgaria-kirin-cup",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-05-11",
+  "effective": "2006-05-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "bulgaria",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-0511-scotland-v-bulgaria-kirin-cup",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20060511.html"
+  ],
+  "notes": "R-259: Kirin Cup 2006, 2006-05-11, Kobe Wing Stadium, Kobe, attendance 5,780, referee Toru Kamikawa (Japan): Scotland 5-1 Bulgaria (half-time 2-1, Scotland's score first as printed). Scorers: Kris Boyd 12' and 42', James McFadden 69', Chris Burke 78' and 89' (Scotland); Yordan Todorov 25' (Bulgaria). Scotland (manager Walter Smith): Neil Alexander (Cardiff City); Graeme Murty (Reading) off 83'; Russell Anderson (Aberdeen); David Weir (Everton) (c); Gary Caldwell (Hibernian); Gary Naysmith (Everton); Darren Fletcher (Manchester United); Scott Severin (Aberdeen) off 70'; Lee McCulloch (Wigan Athletic) off 78'; Gary Teale (Wigan Athletic) off 75'; Kris Boyd (Rangers) off 52'; substitutes David McNamee (Livingston) for Murty 83'; Gavin Rae (Rangers) for Severin 70'; Ian Murray (Rangers) for McCulloch 78'; Chris Burke (Rangers) for Teale 75'; James McFadden (Everton) for Boyd 52'. Bulgaria: Stoyan Kolev (Lokomotiv Plovdiv); Rosen Kirilov (Litex Lovech); Elin Topuzakov (Levski Sofia); Asen Karaslavov (Slavia 1913 Sofia); Lúcio Wagner (Levski Sofia); Yordan Todorov (CSKA Sofia); Dimitar Telkiyski (Levski Sofia); Stanislav Angelov (Levski Sofia); Martin Petrov (Atletico Madrid) (c); Svetoslav Todorov (Portsmouth); Valeri Domovchiyski (Levski Sofia); substitutes Nikolay Mihaylov (Levski Sofia), Hristo Yanev (CSKA Sofia), Tsvetan Genkov (Lokomotiv Sofia), Georgi Iliev (CSKA Sofia) with no minutes or pairings printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-2006-0513-japan-v-scotland-kirin-cup",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2006-05-13",
+  "effective": "2006-05-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2006-0513-japan-v-scotland-kirin-cup",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/20060513.html"
+  ],
+  "notes": "R-259: Kirin Cup 2006, 2006-05-13, Saitama Stadium 2002, attendance 58,648, referee Eduardo Iturralde Gonzalez (Spain): Japan 0-0 Scotland (half-time 0-0). Scotland (manager Walter Smith): Neil Alexander (Cardiff City); Graeme Murty (Reading) off 79'; Russell Anderson (Aberdeen); David Weir (Everton) (c); Gary Caldwell (Hibernian); Gary Naysmith (Everton) off 46'; Darren Fletcher (Manchester United); Scott Severin (Aberdeen) off 46'; Lee McCulloch (Wigan Athletic) off 69'; Gary Teale (Wigan Athletic) off 49'; James McFadden (Everton) off 59'; substitutes David McNamee (Livingston) for Murty 79'; Ian Murray (Rangers) for Naysmith 46'; Gavin Rae (Rangers) for Severin 46'; Lee Miller (Dundee United) for McCulloch 69'; Chris Burke (Rangers) for Teale 49'; Kris Boyd (Rangers) for McFadden 59'. Japan (manager not printed): Yoshikatsu Kawaguchi (Jubilo Iwata); Akira Kaji (Gamba Osaka); Yuji Nakazawa (Yokohama Marinos); Tsuneyasu Miyamoto (Red Bull Salzburg) (c); Alex Santos (Red Bull Salzburg); Takashi Fukunishi (Jubilo Iwata); Mitsuo Ogasawara (FC Messina); Shinji Ono (Urawa Red Diamonds); Yasuhito Endo (Gamba Osaka); Tatsuhiko Kubo (Yokohama Marinos); Keiji Tamada (Nagoya Grampus); substitutes Keisuke Tsuboi (Urawa Red Diamonds) for Nakazawa, Hisato Sato (Sanfrecce Hiroshima) for Endo, Seiichiro Maki (JEF United) for Kubo (no times printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ }
+]
