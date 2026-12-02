@@ -199,6 +199,7 @@ public class SquadScreenTable extends VisTable{
                 if (own) {
                     Preseason.teamSheetOpened(game.getSession().getGame()); // RET-02a: the August item is done
                 }
+                teamSheetEditor.setMenuManager(game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager());
                 teamSheetEditor.show(displayedClub, own ? TeamSheets.standing(displayedClub) : TeamSheets.peek(displayedClub), own, null);
             }
             contentCell.setActor(teamSheetScrollPane);

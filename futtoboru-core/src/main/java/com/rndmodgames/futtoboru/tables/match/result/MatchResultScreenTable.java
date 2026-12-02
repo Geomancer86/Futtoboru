@@ -926,7 +926,11 @@ public class MatchResultScreenTable extends VisTable {
         }
         String name = MatchEvents.surname(game.getSession().getGame(), match,
                 MatchEvent.ref(home ? 0 : 1, slot));
-        VisLabel label = new VisLabel(name != null ? name : "?");
+        // QOL-PLAYERLINK: his name opens his detail page
+        VisLabel label = com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(
+                game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager(),
+                MatchEvents.player(game.getSession().getGame(), match, MatchEvent.ref(home ? 0 : 1, slot)),
+                name != null ? name : "?");
         if (ratings.isMotm(home, slot)) {
             label.setColor(UiTheme.color("state.winner"));
         }
