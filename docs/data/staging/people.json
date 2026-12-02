@@ -235373,11 +235373,13 @@
     "firstName": "Fernando",
     "lastName": "Gomes",
     "born": "1956-11-22",
-    "country": "spain",
+    "country": "portugal",
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q361418",
-      "https://en.wikipedia.org/wiki/1982_Copa_del_Rey_final"
+      "https://en.wikipedia.org/wiki/1982_Copa_del_Rey_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup"
     ],
     "notes": "R-207: birth 1956-11-22 from Wikidata Q361418 (exact English label, footballer, club list holds Sporting de Gijón which the page places him at). Country is the nation of his club (nationality not read). Seen at: Sporting Gijón 1981-82."
   },
@@ -242773,11 +242775,13 @@
     "id": "hernan-herrera-1865",
     "firstName": "Hernán",
     "lastName": "Herrera",
-    "born": "1865",
+    "born": "1957-10-28",
     "country": "colombia",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1985_Copa_Libertadores_Finals"
+      "https://en.wikipedia.org/wiki/1985_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals"
     ],
     "notes": "R-213: placeholder birth 1865 (Burnley precedent): no usable Wikidata match for the exact name with the club the match page places him at. Country = the club's country (nationality not read on the pages). Name as printed on the match pages. Printed in: Copa Libertadores 1985 final, second leg; Copa Libertadores 1985 final play-off."
   },
@@ -245710,11 +245714,13 @@
     "id": "antonio-andre-1865",
     "firstName": "António",
     "lastName": "André",
-    "born": "1865",
+    "born": "1957-12-24",
     "country": "portugal",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_Group_F"
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_Group_F",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup"
     ],
     "notes": "R-215: named in the Portugal XI or substitutes of the 1986 FIFA World Cup Group F matches (see the staged events press-1986-0603-world-cup-portugal-v-england, press-1986-0607-world-cup-poland-v-portugal and press-1986-0611-world-cup-portugal-v-morocco). The Portugal squad table of the squads page was cut off in the fetch, so no birth was read: 1865 placeholder (Burnley precedent)."
   },
@@ -245782,11 +245788,13 @@
     "id": "augusto-inacio-1865",
     "firstName": "Augusto",
     "lastName": "Inácio",
-    "born": "1865",
+    "born": "1955-02-01",
     "country": "portugal",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_Group_F"
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_Group_F",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup"
     ],
     "notes": "R-215: named in the Portugal XI or substitutes of the 1986 FIFA World Cup Group F matches (see the staged events press-1986-0603-world-cup-portugal-v-england, press-1986-0607-world-cup-poland-v-portugal and press-1986-0611-world-cup-portugal-v-morocco). The Portugal squad table of the squads page was cut off in the fetch, so no birth was read: 1865 placeholder (Burnley precedent)."
   },
@@ -249977,9 +249985,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q1337178",
-      "https://en.wikipedia.org/wiki/1990_Scottish_Cup_final"
+      "https://en.wikipedia.org/wiki/1990_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-217: birth 1963-11-05 from Wikidata Q1337178 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1990 Scottish Cup final. PM (R-219 flag): Dutch international (Netherlands at the 1990 World Cup); country was staged as scotland from his Aberdeen club — corrected."
+    "notes": "R-217: birth 1963-11-05 from Wikidata Q1337178 (exact English label, footballer, a club of the page in his Wikidata club list: Aberdeen F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Aberdeen 1990 Scottish Cup final. PM (R-219 flag): Dutch international (Netherlands at the 1990 World Cup); country was staged as scotland from his Aberdeen club — corrected. R-218: birth 1963-11-05 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds PSV Eindhoven, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "dave-beaumont-1963",
@@ -251512,9 +251522,10 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q2393047",
       "https://en.wikipedia.org/wiki/1988_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1963-08-16 from Wikidata Q2393047 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1963-08-16 from Wikidata Q2393047 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1963-08-16 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds PSV Eindhoven, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "adrian-negrau-1968",
@@ -251541,9 +251552,10 @@
       "https://www.wikidata.org/wiki/Q458474",
       "https://en.wikipedia.org/wiki/1990_European_Cup_final",
       "https://en.wikipedia.org/wiki/1989_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1963 from Wikidata Q458474 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at) (Wikidata gives 1 January: year only). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1963 from Wikidata Q458474 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at) (Wikidata gives 1 January: year only). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1963-01-01 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "aldair-1965",
@@ -251570,9 +251582,11 @@
       "https://www.wikidata.org/wiki/Q213828",
       "https://en.wikipedia.org/wiki/1990_European_Cup_final",
       "https://en.wikipedia.org/wiki/1989_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1966-04-24 from Wikidata Q213828 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1966-04-24 from Wikidata Q213828 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1966-04-24 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional; press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "alexander-kutschera-1968",
@@ -251611,9 +251625,10 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q1975623",
       "https://en.wikipedia.org/wiki/1990_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1960-01-18 from Wikidata Q1975623 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1960-01-18 from Wikidata Q1975623 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1960-01-18 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "angelo-colombo-1961",
@@ -251697,9 +251712,10 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q549270",
       "https://en.wikipedia.org/wiki/1988_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1962-12-08 from Wikidata Q549270 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1962-12-08 from Wikidata Q549270 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1962-12-08 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds PSV Eindhoven, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "carlos-mozer-1960",
@@ -251891,9 +251907,10 @@
       "https://www.wikidata.org/wiki/Q923781",
       "https://en.wikipedia.org/wiki/1990_European_Cup_final",
       "https://en.wikipedia.org/wiki/1989_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1963-05-19 from Wikidata Q923781 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1963-05-19 from Wikidata Q923781 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1963-05-19 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "frank-rijkaard-1962",
@@ -251906,9 +251923,11 @@
       "https://www.wikidata.org/wiki/Q169098",
       "https://en.wikipedia.org/wiki/1990_European_Cup_final",
       "https://en.wikipedia.org/wiki/1989_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1962-09-30 from Wikidata Q169098 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1962-09-30 from Wikidata Q169098 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1962-09-30 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional; press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "gerald-vanenburg-1964",
@@ -251920,9 +251939,10 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q448291",
       "https://en.wikipedia.org/wiki/1988_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1964-03-05 from Wikidata Q448291 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1964-03-05 from Wikidata Q448291 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1964-03-05 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds PSV Eindhoven, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "gheorghe-hagi-1965",
@@ -251976,9 +251996,10 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q319257",
       "https://en.wikipedia.org/wiki/1988_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1956-10-04 from Wikidata Q319257 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1956-10-04 from Wikidata Q319257 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1956-10-04 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds PSV Eindhoven, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "hansi-flick-1965",
@@ -252059,9 +252080,10 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q446107",
       "https://en.wikipedia.org/wiki/1988_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1963-08-17 from Wikidata Q446107 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1963-08-17 from Wikidata Q446107 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1963-08-17 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds PSV Eindhoven, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "jonas-thern-1967",
@@ -252142,9 +252164,10 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q439332",
       "https://en.wikipedia.org/wiki/1990_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1969-01-07 from Wikidata Q439332 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1969-01-07 from Wikidata Q439332 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1969-01-07 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "marco-van-basten-1964",
@@ -252157,9 +252180,11 @@
       "https://www.wikidata.org/wiki/Q483629",
       "https://en.wikipedia.org/wiki/1990_European_Cup_final",
       "https://en.wikipedia.org/wiki/1989_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1964-10-31 from Wikidata Q483629 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1964-10-31 from Wikidata Q483629 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1964-10-31 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional; press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "mats-magnusson-1963",
@@ -252187,9 +252212,11 @@
       "https://www.wikidata.org/wiki/Q312999",
       "https://en.wikipedia.org/wiki/1990_European_Cup_final",
       "https://en.wikipedia.org/wiki/1989_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1960-01-19 from Wikidata Q312999 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1960-01-19 from Wikidata Q312999 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1960-01-19 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional; press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "michael-rummenigge-1964",
@@ -252230,9 +252257,11 @@
       "https://www.wikidata.org/wiki/Q483027",
       "https://en.wikipedia.org/wiki/1990_European_Cup_final",
       "https://en.wikipedia.org/wiki/1989_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1968-06-26 from Wikidata Q483027 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1968-06-26 from Wikidata Q483027 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1968-06-26 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional; press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "patrick-lodewijks-1967",
@@ -252299,9 +252328,10 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q7272038",
       "https://en.wikipedia.org/wiki/1987_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1959-08-23 from Wikidata Q7272038 (exact English label, footballer, the club list holds FC Porto, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1959-08-23 from Wikidata Q7272038 (exact English label, footballer, the club list holds FC Porto, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1959-08-23 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds FC Porto, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19871213-intercontinental-cup-1987-porto-v-penarol. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "raimond-aumann-1963",
@@ -252341,9 +252371,11 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q294718",
       "https://en.wikipedia.org/wiki/1989_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1963-09-09 from Wikidata Q294718 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1963-09-09 from Wikidata Q294718 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1963-09-09 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional; press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "roberto-mussi-1963",
@@ -252369,9 +252401,10 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q192635",
       "https://en.wikipedia.org/wiki/1988_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1963-03-21 from Wikidata Q192635 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1963-03-21 from Wikidata Q192635 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1963-03-21 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds PSV Eindhoven, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "rui-aguas-1960",
@@ -252398,9 +252431,10 @@
       "https://www.wikidata.org/wiki/Q173972",
       "https://en.wikipedia.org/wiki/1990_European_Cup_final",
       "https://en.wikipedia.org/wiki/1989_European_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup"
     ],
-    "notes": "R-219: birth 1962-09-01 from Wikidata Q173972 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-219: birth 1962-09-01 from Wikidata Q173972 (exact English label, footballer, the club list holds AC Milan, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1962-09-01 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   },
   {
     "id": "samuel-sport-lisboa-e-benfica-1865",
@@ -252549,8 +252583,1354 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q350625",
       "https://en.wikipedia.org/wiki/1988_European_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup"
+    ],
+    "notes": "R-219: birth 1962-11-12 from Wikidata Q350625 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page. R-218: birth 1962-11-12 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds PSV Eindhoven, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "adolfo-jara-1965",
+    "firstName": "Adolfo",
+    "lastName": "Jara",
+    "born": "1965-12-29",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals",
       "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-219: birth 1962-11-12 from Wikidata Q350625 (exact English label, footballer, the club list holds PSV Eindhoven, the club the match page places him at). Country = his nationality where the club list holds a national team, otherwise the club's country (nationality not read on the pages). Name as printed on the match page."
+    "notes": "R-218: birth 1965-12-29 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Olimpia, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia; press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "adriano-samaniego-1963",
+    "firstName": "Adriano",
+    "lastName": "Samaniego",
+    "born": "1963-09-08",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1963-09-08 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Olimpia, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia; press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "albeiro-usuriaga-1966",
+    "firstName": "Albeiro",
+    "lastName": "Usuriaga",
+    "born": "1966-06-12",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1966-06-12 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Atlético Nacional, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia; press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "alexis-garcia-1960",
+    "firstName": "Alexis",
+    "lastName": "García",
+    "born": "1960-07-21",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1960-07-21 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Atlético Nacional, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia; press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "alfonso-dominguez-1965",
+    "firstName": "Alfonso",
+    "lastName": "Domínguez",
+    "born": "1965-09-24",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1965-09-24 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Atlético Peñarol, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali; press-19871213-intercontinental-cup-1987-porto-v-penarol. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "alvaro-aponte-1965",
+    "firstName": "Álvaro",
+    "lastName": "Aponte",
+    "born": "1965-12-17",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1965-12-17 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds América de Cali, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "andres-escobar-1967",
+    "firstName": "Andrés",
+    "lastName": "Escobar",
+    "born": "1967-03-13",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1967-03-13 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Atlético Nacional, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia; press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "angelo-carbone-1968",
+    "firstName": "Angelo",
+    "lastName": "Carbone",
+    "born": "1968-03-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1968-03-23 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "carlos-hans-1865",
+    "firstName": "Carlos",
+    "lastName": "Hans",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc (Barcelona S.C.). No usable Wikidata birth (no row for the exact English label whose club list holds Barcelona S.C., or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "carlos-luis-morales-1965",
+    "firstName": "Carlos Luis",
+    "lastName": "Morales",
+    "born": "1965-06-12",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1965-06-12 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Barcelona S.C., the club the match page places him at). Printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "carlos-munoz-1964",
+    "firstName": "Carlos",
+    "lastName": "Muñoz",
+    "born": "1964-11-13",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1964-11-13 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Barcelona S.C., the club the match page places him at). Printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "carlos-soca-1969",
+    "firstName": "Carlos",
+    "lastName": "Soca",
+    "born": "1969-01-24",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1969-01-24 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Nacional de Football, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "cristobal-cubilla-1865",
+    "firstName": "Cristóbal",
+    "lastName": "Cubilla",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901209-intercontinental-cup-1990-milan-v-olimpia (Club Olimpia). No usable Wikidata birth (no row for the exact English label whose club list holds Club Olimpia, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "daniel-revelez-1865",
+    "firstName": "Daniel",
+    "lastName": "Revélez",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys; press-19881211-intercontinental-cup-1988-psv-v-nacional (Club Nacional de Football). No usable Wikidata birth (no row for the exact English label whose club list holds Club Nacional de Football, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "daniel-vidal-1865",
+    "firstName": "Daniel",
+    "lastName": "Vidal",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali; press-19871213-intercontinental-cup-1987-porto-v-penarol (Club Atlético Peñarol). No usable Wikidata birth (no row for the exact English label whose club list holds Club Atlético Peñarol, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "dario-franco-1969",
+    "firstName": "Darío",
+    "lastName": "Franco",
+    "born": "1969-01-17",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1969-01-17 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Newell's Old Boys, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "david-bravo-1865",
+    "firstName": "David",
+    "lastName": "Bravo",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia (Barcelona S.C.). No usable Wikidata birth (no row for the exact English label whose club list holds Barcelona S.C., or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "diego-aguirre-1965",
+    "firstName": "Diego",
+    "lastName": "Aguirre",
+    "born": "1965-09-13",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1965-09-13 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Atlético Peñarol, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali; press-19871213-intercontinental-cup-1987-porto-v-penarol. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "diego-fuser-1968",
+    "firstName": "Diego",
+    "lastName": "Fuser",
+    "born": "1968-11-11",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1968-11-11 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "eduardo-da-silva-1865",
+    "firstName": "Eduardo",
+    "lastName": "da Silva",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali; press-19871213-intercontinental-cup-1987-porto-v-penarol (Club Atlético Peñarol). No usable Wikidata birth (no row for the exact English label whose club list holds Club Atlético Peñarol, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "eduardo-pereira-1954",
+    "firstName": "Eduardo",
+    "lastName": "Pereira",
+    "born": "1954-03-21",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1954-03-21 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Atlético Peñarol, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali; press-19871213-intercontinental-cup-1987-porto-v-penarol. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "felipe-perez-1865",
+    "firstName": "Felipe",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia (Atlético Nacional). No usable Wikidata birth (no row for the exact English label whose club list holds Atlético Nacional, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "fermin-balbuena-1962",
+    "firstName": "Fermín",
+    "lastName": "Balbuena",
+    "born": "1962-07-07",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1962-07-07 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Olimpia, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia; press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia; press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "fidel-mino-1957",
+    "firstName": "Fidel",
+    "lastName": "Miño",
+    "born": "1957-04-24",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1957-04-24 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Olimpia, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "freddy-bravo-1865",
+    "firstName": "Freddy",
+    "lastName": "Bravo",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia (Barcelona S.C.). No usable Wikidata birth (no row for the exact English label whose club list holds Barcelona S.C., or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "gabriel-batistuta-1969",
+    "firstName": "Gabriel",
+    "lastName": "Batistuta",
+    "born": "1969-02-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1969-02-01 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Newell's Old Boys, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "gabriel-gomez-1865",
+    "firstName": "Gabriel",
+    "lastName": "Gómez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional (Atlético Nacional). No usable Wikidata birth (no row for the exact English label whose club list holds Atlético Nacional, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "gabriel-gonzalez-1961",
+    "firstName": "Gabriel",
+    "lastName": "González",
+    "born": "1961-03-18",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1961-03-18 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Olimpia, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia; press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "geovanis-cassiani-1865",
+    "firstName": "Geovanis",
+    "lastName": "Cassiani",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional (Atlético Nacional). No usable Wikidata birth (no row for the exact English label whose club list holds Atlético Nacional, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "geraldao-1865",
+    "firstName": "",
+    "lastName": "Geraldão",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19871213-intercontinental-cup-1987-porto-v-penarol (FC Porto). No usable Wikidata birth (no row for the exact English label whose club list holds FC Porto, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "gerardo-martino-1962",
+    "firstName": "Gerardo",
+    "lastName": "Martino",
+    "born": "1962-11-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1962-11-20 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Newell's Old Boys, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "gianluca-gaudenzi-1965",
+    "firstName": "Gianluca",
+    "lastName": "Gaudenzi",
+    "born": "1965-12-28",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1965-12-28 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "gildardo-gomez-1963",
+    "firstName": "Gildardo",
+    "lastName": "Gómez",
+    "born": "1963-10-13",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1963-10-13 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Atlético Nacional, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "giovanni-stroppa-1968",
+    "firstName": "Giovanni",
+    "lastName": "Stroppa",
+    "born": "1968-01-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1968-01-24 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds AC Milan, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "gustavo-benitez-1953",
+    "firstName": "Gustavo",
+    "lastName": "Benítez",
+    "born": "1953-02-05",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1953-02-05 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Olimpia, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "gustavo-matosas-1967",
+    "firstName": "Gustavo",
+    "lastName": "Matosas",
+    "born": "1967-05-25",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1967-05-25 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Atlético Peñarol, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871213-intercontinental-cup-1987-porto-v-penarol. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "gustavo-neffa-1971",
+    "firstName": "Gustavo",
+    "lastName": "Neffa",
+    "born": "1971-11-03",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1971-11-03 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Olimpia, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "gustavo-restrepo-1865",
+    "firstName": "Gustavo",
+    "lastName": "Restrepo",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional (Atlético Nacional). No usable Wikidata birth (no row for the exact English label whose club list holds Atlético Nacional, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "hector-moran-1962",
+    "firstName": "Héctor",
+    "lastName": "Morán",
+    "born": "1962-02-13",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1962-02-13 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Nacional de Football, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys; press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "herib-chamas-1969",
+    "firstName": "Herib",
+    "lastName": "Chamas",
+    "born": "1969-08-02",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1969-08-02 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Olimpia, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia; press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "jaime-arango-1962",
+    "firstName": "Jaime",
+    "lastName": "Arango",
+    "born": "1962-01-14",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1962-01-14 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Atlético Nacional, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia; press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "jairo-ampudia-1865",
+    "firstName": "Jairo",
+    "lastName": "Ampudia",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali (América de Cali). No usable Wikidata birth (no row for the exact English label whose club list holds América de Cali, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "jhonny-proano-1865",
+    "firstName": "Jhonny",
+    "lastName": "Proaño",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia (Barcelona S.C.). No usable Wikidata birth (no row for the exact English label whose club list holds Barcelona S.C., or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "jimmy-izquierdo-1962",
+    "firstName": "Jimmy",
+    "lastName": "Izquierdo",
+    "born": "1962-05-28",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1962-05-28 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Barcelona S.C., the club the match page places him at). Printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "jimmy-jimenez-1865",
+    "firstName": "Jimmy A.",
+    "lastName": "Jiménez",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc (Barcelona S.C.). No usable Wikidata birth (no row for the exact English label whose club list holds Barcelona S.C., or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "john-jairo-carmona-1865",
+    "firstName": "John Jairo",
+    "lastName": "Carmona",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia (Atlético Nacional). No usable Wikidata birth (no row for the exact English label whose club list holds Atlético Nacional, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "john-jairo-trellez-1968",
+    "firstName": "John Jairo",
+    "lastName": "Tréllez",
+    "born": "1968-04-29",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1968-04-29 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Atlético Nacional, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia; press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "jorge-cabrera-1865",
+    "firstName": "Jorge",
+    "lastName": "Cabrera",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali; press-19871213-intercontinental-cup-1987-porto-v-penarol (Club Atlético Peñarol). No usable Wikidata birth (no row for the exact English label whose club list holds Club Atlético Peñarol, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "jorge-cardaccio-1865",
+    "firstName": "Jorge",
+    "lastName": "Cardaccio",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys; press-19881211-intercontinental-cup-1988-psv-v-nacional (Club Nacional de Football). No usable Wikidata birth (no row for the exact English label whose club list holds Club Nacional de Football, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "jorge-gabrich-1963",
+    "firstName": "Jorge",
+    "lastName": "Gabrich",
+    "born": "1963-10-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1963-10-14 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Newell's Old Boys, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "jorge-goncalvez-1967",
+    "firstName": "Jorge",
+    "lastName": "Gonçálvez",
+    "born": "1967-03-02",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1967-03-02 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Atlético Peñarol, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali; press-19871213-intercontinental-cup-1987-porto-v-penarol. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "jorge-pautasso-1865",
+    "firstName": "Jorge",
+    "lastName": "Pautasso",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys (Newell's Old Boys). No usable Wikidata birth (no row for the exact English label whose club list holds Newell's Old Boys, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "jorge-sere-1961",
+    "firstName": "Jorge",
+    "lastName": "Seré",
+    "born": "1961-07-09",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1961-07-09 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Nacional de Football, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys; press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "jorge-theiler-1964",
+    "firstName": "Jorge",
+    "lastName": "Theiler",
+    "born": "1964-05-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1964-05-12 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Newell's Old Boys, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "jorge-villar-1967",
+    "firstName": "Jorge",
+    "lastName": "Villar",
+    "born": "1967-05-07",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1967-05-07 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Atlético Peñarol, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "jose-daniel-carreno-1865",
+    "firstName": "José Daniel",
+    "lastName": "Carreño",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys; press-19881211-intercontinental-cup-1988-psv-v-nacional (Club Nacional de Football). No usable Wikidata birth (no row for the exact English label whose club list holds Club Nacional de Football, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "jose-herrera-1865",
+    "firstName": "José",
+    "lastName": "Herrera",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali; press-19871213-intercontinental-cup-1987-porto-v-penarol (Club Atlético Peñarol). No usable Wikidata birth (no row for the exact English label whose club list holds Club Atlético Peñarol, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "jose-perdomo-1965",
+    "firstName": "José",
+    "lastName": "Perdomo",
+    "born": "1965-01-05",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1965-01-05 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Atlético Peñarol, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali; press-19871213-intercontinental-cup-1987-porto-v-penarol. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "jose-pintos-1865",
+    "firstName": "José",
+    "lastName": "Pintos",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys; press-19881211-intercontinental-cup-1988-psv-v-nacional (Club Nacional de Football). No usable Wikidata birth (no row for the exact English label whose club list holds Club Nacional de Football, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "jose-ricardo-perez-1865",
+    "firstName": "José Ricardo",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional (Atlético Nacional). No usable Wikidata birth (no row for the exact English label whose club list holds Atlético Nacional, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "juan-carlos-de-lima-1962",
+    "firstName": "Juan Carlos",
+    "lastName": "de Lima",
+    "born": "1962-05-02",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1962-05-02 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Nacional de Football, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys; press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "juan-jose-rossi-1963",
+    "firstName": "Juan José",
+    "lastName": "Rossi",
+    "born": "1963-01-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1963-01-01 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Newell's Old Boys, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "juan-manuel-llop-1963",
+    "firstName": "Juan Manuel",
+    "lastName": "Llop",
+    "born": "1963-06-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1963-06-01 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Newell's Old Boys, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "juan-z-ramirez-1865",
+    "firstName": "Juan Z.",
+    "lastName": "Ramírez",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia (Club Olimpia). No usable Wikidata birth (no row for the exact English label whose club list holds Club Olimpia, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "julio-c-guzman-1865",
+    "firstName": "Julio C.",
+    "lastName": "Guzmán",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia (Barcelona S.C.). No usable Wikidata birth (no row for the exact English label whose club list holds Barcelona S.C., or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "juul-ellerman-1965",
+    "firstName": "Juul",
+    "lastName": "Ellerman",
+    "born": "1965-10-07",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1965-10-07 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds PSV Eindhoven, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "leon-villa-1960",
+    "firstName": "León",
+    "lastName": "Villa",
+    "born": "1960-01-12",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1960-01-12 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Atlético Nacional, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "leonel-alvarez-1965",
+    "firstName": "Leonel",
+    "lastName": "Álvarez",
+    "born": "1965-07-29",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1965-07-29 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Atlético Nacional, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia; press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "luis-acosta-1865",
+    "firstName": "Luis A.",
+    "lastName": "Acosta",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia (Barcelona S.C.). No usable Wikidata birth (no row for the exact English label whose club list holds Barcelona S.C., or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "luis-f-herrera-1865",
+    "firstName": "Luis F.",
+    "lastName": "Herrera",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional (Atlético Nacional). No usable Wikidata birth (no row for the exact English label whose club list holds Atlético Nacional, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "luis-fajardo-1865",
+    "firstName": "Luis",
+    "lastName": "Fajardo",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia (Atlético Nacional). No usable Wikidata birth (no row for the exact English label whose club list holds Atlético Nacional, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "luis-monzon-1865",
+    "firstName": "Luis",
+    "lastName": "Monzón",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia; press-19901209-intercontinental-cup-1990-milan-v-olimpia (Club Olimpia). No usable Wikidata birth (no row for the exact English label whose club list holds Club Olimpia, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "luis-perea-1865",
+    "firstName": "Luis",
+    "lastName": "Perea",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia (Atlético Nacional). No usable Wikidata birth (no row for the exact English label whose club list holds Atlético Nacional, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "manuel-uquillas-1865",
+    "firstName": "Manuel",
+    "lastName": "Uquillas",
+    "born": "1865",
+    "country": "ecuador",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia (Barcelona S.C.). No usable Wikidata birth (no row for the exact English label whose club list holds Barcelona S.C., or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "marcelo-rotti-1963",
+    "firstName": "Marcelo",
+    "lastName": "Rotti",
+    "born": "1963-06-12",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1963-06-12 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Atlético Peñarol, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali; press-19871213-intercontinental-cup-1987-porto-v-penarol. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "mario-ramirez-1865",
+    "firstName": "Mario",
+    "lastName": "Ramírez",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia; press-19901209-intercontinental-cup-1990-milan-v-olimpia (Club Olimpia). No usable Wikidata birth (no row for the exact English label whose club list holds Club Olimpia, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "miguel-fullana-1865",
+    "firstName": "Miguel",
+    "lastName": "Fullana",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional (Newell's Old Boys). No usable Wikidata birth (no row for the exact English label whose club list holds Newell's Old Boys, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "niver-arboleda-1967",
+    "firstName": "Níver",
+    "lastName": "Arboleda",
+    "born": "1967-12-08",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1967-12-08 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Atlético Nacional, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia; press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "norberto-scoponi-1961",
+    "firstName": "Norberto",
+    "lastName": "Scoponi",
+    "born": "1961-01-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1961-01-13 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Newell's Old Boys, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "obdulio-trasante-1960",
+    "firstName": "Obdulio",
+    "lastName": "Trasante",
+    "born": "1960-04-20",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1960-04-20 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Atlético Peñarol, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali; press-19871213-intercontinental-cup-1987-porto-v-penarol. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "orlando-maturana-1865",
+    "firstName": "Orlando",
+    "lastName": "Maturana",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol (América de Cali). No usable Wikidata birth (no row for the exact English label whose club list holds América de Cali, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "rafael-bobadilla-1963",
+    "firstName": "Rafael",
+    "lastName": "Bobadilla",
+    "born": "1963-10-24",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1963-10-24 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Olimpia, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "raul-amarilla-1960",
+    "firstName": "Raúl",
+    "lastName": "Amarilla",
+    "born": "1960-07-19",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1960-07-19 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Olimpia, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia; press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia; press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "remigio-fernandez-1865",
+    "firstName": "Remigio",
+    "lastName": "Fernández",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia; press-19901209-intercontinental-cup-1990-milan-v-olimpia (Club Olimpia). No usable Wikidata birth (no row for the exact English label whose club list holds Club Olimpia, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "rene-higuita-1966",
+    "firstName": "René",
+    "lastName": "Higuita",
+    "born": "1966-08-27",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1966-08-27 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Atlético Nacional, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia; press-19891217-intercontinental-cup-1989-milan-v-atletico-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "ricardo-viera-1865",
+    "firstName": "Ricardo",
+    "lastName": "Viera",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali; press-19871213-intercontinental-cup-1987-porto-v-penarol (Club Atlético Peñarol). No usable Wikidata birth (no row for the exact English label whose club list holds Club Atlético Peñarol, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "roberto-krausemann-1865",
+    "firstName": "Roberto",
+    "lastName": "Krausemann",
+    "born": "1865",
+    "country": "paraguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia (Club Olimpia). No usable Wikidata birth (no row for the exact English label whose club list holds Club Olimpia, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "roberto-sensini-1966",
+    "firstName": "Roberto",
+    "lastName": "Sensini",
+    "born": "1966-10-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1966-10-12 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Newell's Old Boys, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "romario-1966",
+    "firstName": "",
+    "lastName": "Romário",
+    "born": "1966-01-29",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1966-01-29 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds PSV Eindhoven, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "rui-barros-1965",
+    "firstName": "Rui",
+    "lastName": "Barros",
+    "born": "1965-11-24",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1965-11-24 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds FC Porto, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19871213-intercontinental-cup-1987-porto-v-penarol. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "santiago-ostolaza-1962",
+    "firstName": "Santiago",
+    "lastName": "Ostolaza",
+    "born": "1962-07-10",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1962-07-10 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Nacional de Football, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys; press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "silvio-suarez-1969",
+    "firstName": "Silvio",
+    "lastName": "Suárez",
+    "born": "1969-01-05",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1969-01-05 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Olimpia, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia; press-19901209-intercontinental-cup-1990-milan-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "stan-valckx-1963",
+    "firstName": "Stan",
+    "lastName": "Valckx",
+    "born": "1963-10-20",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1963-10-20 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds PSV Eindhoven, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "tony-gomez-1966",
+    "firstName": "Tony",
+    "lastName": "Gómez",
+    "born": "1966-09-23",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1966-09-23 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Nacional de Football, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "victor-espinosa-1865",
+    "firstName": "Víctor",
+    "lastName": "Espinosa",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1987_Copa_Libertadores"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19871021-copa-libertadores-1987-final-first-leg-america-de-cali-v-penarol; press-19871028-copa-libertadores-1987-final-second-leg-penarol-v-america-de-cali; press-19871031-copa-libertadores-1987-final-play-off-penarol-v-america-de-cali (América de Cali). No usable Wikidata birth (no row for the exact English label whose club list holds América de Cali, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "victor-ramos-1865",
+    "firstName": "Víctor",
+    "lastName": "Ramos",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-218: printed in the XI or substitutes of the staged events press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys (Newell's Old Boys). No usable Wikidata birth (no row for the exact English label whose club list holds Newell's Old Boys, or the label is not unique), so birth year unknown: 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "vidal-sanabria-1966",
+    "firstName": "Vidal",
+    "lastName": "Sanabria",
+    "born": "1966-04-11",
+    "country": "paraguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1989_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1966-04-11 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Olimpia, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19890524-copa-libertadores-1989-final-first-leg-olimpia-v-atletico-nacional; press-19890531-copa-libertadores-1989-final-second-leg-atletico-nacional-v-olimpia; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "william-castro-1962",
+    "firstName": "William",
+    "lastName": "Castro",
+    "born": "1962-05-22",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1962-05-22 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Nacional de Football, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys; press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "wilson-macias-1965",
+    "firstName": "Wilson",
+    "lastName": "Macías",
+    "born": "1965-09-30",
+    "country": "ecuador",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1965-09-30 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Barcelona S.C., the club the match page places him at). Printed in the XI or substitutes of the staged events press-19901003-copa-libertadores-1990-final-first-leg-olimpia-v-barcelona-sc; press-19901010-copa-libertadores-1990-final-second-leg-barcelona-sc-v-olimpia. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
+  },
+  {
+    "id": "yubert-lemos-1962",
+    "firstName": "Yubert",
+    "lastName": "Lemos",
+    "born": "1962-06-12",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1988_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1988_Copa_Libertadores_Finals",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-218: birth 1962-06-12 from Wikidata (query.wikidata.org, exact English label, footballer, club list holds Club Nacional de Football, the club the match page places him at). Printed in the XI or substitutes of the staged events press-19881019-copa-libertadores-1988-final-first-leg-newells-old-boys-v-nacional; press-19881026-copa-libertadores-1988-final-second-leg-nacional-v-newells-old-boys; press-19881211-intercontinental-cup-1988-psv-v-nacional. Country = the club's country unless the club list names a national team (nationality not read on the pages)."
   }
 ]

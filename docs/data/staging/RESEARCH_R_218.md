@@ -33,3 +33,42 @@ Group-match dates and venues of the Libertadores 1987-90 (only group 4 of 1989 h
 1. Libertadores 1987-90 group-match dates and scorers from es pages; grounds and the unstaged group clubs with en + es (+ pt) histories.
 2. Copa América 1987 and 1989 line-ups (RSSSF or es pages), the Peru/Paraguay/Bolivia 1987-90 tables, Brasileiro 1988-90 phase tables.
 3. Europe 1987-90 (R-214 follow-up: European Cup finals 1987-90 Porto, PSV, Milan x2 with XIs, the clubs behind the Intercontinental Cups).
+
+## Fold (R-218, 2026-12-02)
+- `incoming/R-218/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 1 differing, 0 squads unioned
+- `era/events.json`: 102 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 100 new, 0 identical, 20 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1987/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1988/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1989/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1990/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 2 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 2 new, 0 identical, 1 differing, 0 squads unioned
+- `text/pt/history.json`: 1 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `sport-club-do-recife` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `adick-koot-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alberico-evani-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alessandro-costacurta-1966` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `andrea-pazzagli-1960` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `berry-van-aerle-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `filippo-galli-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frank-rijkaard-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gerald-vanenburg-1964` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hans-gillhaus-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hans-van-breukelen-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jan-heintze-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `marco-simone-1969` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `marco-van-basten-1964` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mauro-tassotti-1960` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `paolo-maldini-1968` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `quim-1959` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roberto-donadoni-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ronald-koeman-1963` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ruud-gullit-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wim-kieft-1962` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `sport-club-do-recife` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `sport-club-do-recife` differs (the longer text kept, sources unioned)
+  - text/pt/history.json: club `sport-club-do-recife` differs (the longer text kept, sources unioned)

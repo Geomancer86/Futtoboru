@@ -7393,6 +7393,20 @@
       "sources": [
         "https://en.wikipedia.org/wiki/FC_Steaua_Bucure%C8%99ti"
       ]
+    },
+    "progreso-montevideo": {
+      "hook": "Club montevideano, campeón uruguayo en 1989.",
+      "history": [
+        "Progreso, de Montevideo, ganó su primer campeonato uruguayo en 1989, con cinco puntos de ventaja sobre Nacional y Peñarol en un torneo de 12 partidos, y accedió a la Copa Libertadores de 1990 por la liguilla pre-Libertadores.",
+        "En la Copa Libertadores quedó en el grupo 5 en 1987, donde fue tercero, y ganó su grupo en 1990 tras vencer 4-0 a Defensor Sporting en el desempate, antes de caer en la segunda fase ante Barcelona de Ecuador."
+      ]
+    },
+    "clube-atletico-bragantino": {
+      "hook": "Club de Bragança Paulista, campeón paulista en 1990.",
+      "history": [
+        "El Bragantino ganó el Campeonato Paulista de 1990, su primer título, tras empatar 1-1 dos veces con el Novorizontino en la final y quedarse con la copa por mejor campaña.",
+        "Ese mismo año terminó sexto en la primera fase del Campeonato Brasileño."
+      ]
     }
   },
   "person": {

@@ -591,6 +591,13 @@
         "https://en.wikipedia.org/wiki/1971_Campeonato_Brasileiro_S%C3%A9rie_A",
         "https://es.wikipedia.org/wiki/Copa_Libertadores_1972"
       ]
+    },
+    "clube-atletico-bragantino": {
+      "hook": "Clube de Bragança Paulista, campeão paulista em 1990.",
+      "history": [
+        "O Bragantino venceu o Campeonato Paulista de 1990, seu primeiro título, empatando em 1 a 1 duas vezes com o Novorizontino na final e ficando com a taça pela melhor campanha.",
+        "No mesmo ano terminou em sexto lugar na primeira fase do Campeonato Brasileiro."
+      ]
     }
   },
   "person": {
