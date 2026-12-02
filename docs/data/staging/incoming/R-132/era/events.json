@@ -670,5 +670,421 @@
    "https://www.austriasoccer.at/data/spiele/1937/19371024tschoste1.htm"
   ],
   "notes": "R-132 (austriasoccer.at match page): Austria international, Prague, Spartaplatz Letna, 1937-10-24: Czechoslovakia 2-1 Austria (half-time 0-1). Scorers (minute as printed): Neumer (AUT) 18'; Riha (TCH) 75'; Kloz (TCH) 76'. Attendance 35000; referee Pal von Hertzka (Hungary). Austria XI (goalkeeper first, line order): Peter Platzer (Admira Wien); Karl Szestak (Austria Wien); Willibald Schmaus (Vienna); Franz Vavra (Wiener Sportclub); Leopold Hofmann (Vienna); Walter Nausch (Austria Wien); Karl Zischek (Wacker Wien); Josef Stroh (Austria Wien); Richard Fischer (Vienna); Camillo Jerusalem (Austria Wien); Leopold Neumer (Austria Wien). Czechoslovakia XI: Vechet; Stastny; Daucik; Kostalek; Boucek; Kolsky; Riha; Kloz; Sobotka; Kopecky; Rulc. Coach / selector: Heinrich Retschury; Czechoslovakia Josef Tesar. Substitutions and remarks: none."
+ },
+ {
+  "id": "press-1938-0328-austrian-fa-dissolved",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1938-03-12",
+  "effective": "1938-03-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1938-0328-austrian-fa-dissolved",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://de.wikipedia.org/wiki/%C3%96sterreichischer_Fu%C3%9Fball-Bund",
+   "https://de.wikipedia.org/wiki/Gauliga_Ostmark",
+   "https://www.austriasoccer.at/data/lsp/l1930_37.html"
+  ],
+  "notes": "R-132 (neutral line): After the Anschluss of Austria to the German Reich on 12 March 1938 the president of the Austrian Football Association (OeFB), Richard Eberstaller, dissolved the association; it ceased to exist de facto on 28 March 1938 and de jure on 7 June 1938, when it left FIFA (de.wikipedia, Oesterreichischer Fussball-Bund). Professional football was suspended for the time being. The Austrian club championship was folded into the German system: the Gauliga Ostmark covered the annexed areas of eastern Austria from 1938 until 1945, its first season was 1938-39 and its first champion was Admira Wien (de.wikipedia, Gauliga Ostmark); Tyrolean clubs kept their own Tiroler Liga and Vorarlberg a separate local league. The last Austria national-team match listed by austriasoccer.at is Czechoslovakia 2-1 Austria on 24 October 1937 (the page lists nothing later). The 1937-38 Nationalliga champion was Rapid Wien."
+ },
+ {
+  "id": "press-1910-hungary-cup-final-mtk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-01-01",
+  "effective": "1910-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-hungary-cup-final-mtk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1910: MTK beat BTC, 1-1, replay 3-1. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1911-hungary-cup-final-mtk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-01-01",
+  "effective": "1911-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-hungary-cup-final-mtk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1911: MTK beat MAC, 1-0. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1912-hungary-cup-final-mtk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-01-01",
+  "effective": "1912-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-hungary-cup-final-mtk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1912: MTK beat FTC, score not listed. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1913-hungary-cup-final-ftc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-01-01",
+  "effective": "1913-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-hungary-cup-final-ftc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1913: FTC beat BAK, 2-1. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1914-hungary-cup-final-mtk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-01-01",
+  "effective": "1914-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-hungary-cup-final-mtk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1914: MTK beat MAC, 4-0. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1922-hungary-cup-final-ferencvaros",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1922-01-01",
+  "effective": "1922-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1922-hungary-cup-final-ferencvaros",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1922: Ferencvaros beat Ujpest, 2-2 (as printed). The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1923-hungary-cup-final-mtk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1923-01-01",
+  "effective": "1923-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1923-hungary-cup-final-mtk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1923: MTK beat Ujpest, 4-1. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1925-hungary-cup-final-mtk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1925-01-01",
+  "effective": "1925-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1925-hungary-cup-final-mtk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1925: MTK beat Ujpest, 4-0. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1926-hungary-cup-final-kispesti-ac",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1926-01-01",
+  "effective": "1926-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1926-hungary-cup-final-kispesti-ac",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1926: Kispesti AC beat BEAC, 1-1, replay 3-2. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1927-hungary-cup-final-ferencvaros",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1927-01-01",
+  "effective": "1927-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-hungary-cup-final-ferencvaros",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1927: Ferencvaros beat Ujpest, 3-0. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1928-hungary-cup-final-ferencvaros",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1928-01-01",
+  "effective": "1928-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1928-hungary-cup-final-ferencvaros",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1928: Ferencvaros beat Miskolci Attila, 5-1. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1930-hungary-cup-final-bocskai-fc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1930-01-01",
+  "effective": "1930-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1930-hungary-cup-final-bocskai-fc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1930: Bocskai FC beat Szegedi Bastya, 5-1. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1931-hungary-cup-final-iii-keruleti-tve",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1931-01-01",
+  "effective": "1931-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1931-hungary-cup-final-iii-keruleti-tve",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1931: III. Keruleti TVE beat Ferencvaros, 4-1. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1932-hungary-cup-final-hungaria-mtk",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1932-01-01",
+  "effective": "1932-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1932-hungary-cup-final-hungaria-mtk",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1932: Hungaria (MTK) beat Ferencvaros, 1-1, replay 4-3. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1933-hungary-cup-final-ferencvaros",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1933-01-01",
+  "effective": "1933-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1933-hungary-cup-final-ferencvaros",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1933: Ferencvaros beat Ujpest, 11-1. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1934-hungary-cup-final-soroksar",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1934-01-01",
+  "effective": "1934-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1934-hungary-cup-final-soroksar",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1934: Soroksar beat BSZKRT SC, 2-2, then 1-1 and 2-0 (the table layout is unclear). The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
+ },
+ {
+  "id": "press-1935-hungary-cup-final-ferencvaros",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1935-01-01",
+  "effective": "1935-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1935-hungary-cup-final-ferencvaros",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://hu.wikipedia.org/wiki/Magyar_Kupa"
+  ],
+  "notes": "R-132 (hu.wikipedia Magyar labdarugokupa, list of finals): Hungarian Cup (Magyar Kupa) final 1935: Ferencvaros beat Hungaria (MTK), 2-1. The table gives no day, venue or line-ups; the date is a year placeholder. The page lists no finals for 1915-21, 1924, 1929 or after 1935."
  }
 ]
