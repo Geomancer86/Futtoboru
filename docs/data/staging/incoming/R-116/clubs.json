@@ -1,0 +1,25 @@
+[
+  {
+    "id": "thames-afc",
+    "name": "Thames",
+    "fullName": "Thames Association Football Club",
+    "founded": 1928,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thames_A.F.C."
+    ],
+    "notes": "R-116: formed in 1928 (registered as Custom House Athletic, renamed before its first match); Southern League Eastern Division 1928-30; elected to the Third Division South in 1930 (replacing Merthyr Town); West Ham Stadium, Custom House. Bottom in 1931-32 (23 points); the directors did not seek re-election and the club folded in 1932. Not the Thames Ironworks that became West Ham United."
+  },
+  {
+    "id": "mansfield-town",
+    "name": "Mansfield Town",
+    "founded": 1897,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
+    ],
+    "notes": "R-116: formed in 1897 as Mansfield Wesleyans (named for the Wesleyan church); Field Mill since 1919; elected to the Third Division South in 1931, 20th in 1931-32 and moved to the Third Division North. Nickname the Stags."
+  }
+]

@@ -1,0 +1,277 @@
+[
+  {
+    "kind": "person",
+    "id": "len-davies-1899",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6521737"
+    ],
+    "notes": "R-116: Wikidata country for sport: Wales (born Cardiff); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "jack-lewis-1902",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10495488"
+    ],
+    "notes": "R-116: Wikidata country for sport: Wales (born Newport); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "charlie-jones-1899",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2900084"
+    ],
+    "notes": "R-116: Wikidata country for sport: Wales (born Merthyr Tydfil); Cardiff and Arsenal wing half; staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "herbie-evans-1894",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5736088"
+    ],
+    "notes": "R-116: Wikidata country for sport: Wales (born Llandaff); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "willie-davies-1900",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8021458"
+    ],
+    "notes": "R-116: Wikidata country for sport: Wales (born Troed-y-rhiw); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "dan-lewis-1902",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q351615"
+    ],
+    "notes": "R-116: Wikidata country for sport: Wales (born Glamorgan); Arsenal goalkeeper of 1927; staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "ernie-curtis-1907",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5394444"
+    ],
+    "notes": "R-116: Wikidata country for sport: Wales (born Cardiff); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "fred-warren-1907",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5496506"
+    ],
+    "notes": "R-116: Wikidata country for sport: Wales (born Cardiff); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "walter-robbins-1910",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7965980"
+    ],
+    "notes": "R-116: Wikidata country for sport: Wales (born Cardiff); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "frank-matson-1905",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5488213"
+    ],
+    "notes": "R-116: born in Cardiff per Wikidata (no country for sport listed); defaulted to England before; staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "percy-richards-1906",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60686093"
+    ],
+    "notes": "R-116: born in Merthyr Tydfil per Wikidata (no country listed); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "jerry-murphy-1907",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60686009"
+    ],
+    "notes": "R-116: born in Dowlais per Wikidata (no country listed); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "fred-castle-1902",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60791067"
+    ],
+    "notes": "R-116: born in Penygraig per Wikidata (no country listed); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "tom-sayles-1892",
+    "field": "country",
+    "old": "england",
+    "new": "wales",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23020139"
+    ],
+    "notes": "R-116: Wikidata gives only \"Wales\" as his birthplace (no town); no country for sport listed; staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "tom-farquharson-1899",
+    "field": "country",
+    "old": "england",
+    "new": "ireland",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7815752"
+    ],
+    "notes": "R-116: Wikidata citizenship: Ireland, born Dublin; the Cardiff goalkeeper of the 1927 Cup win; staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "bert-smith-1890",
+    "field": "country",
+    "old": "england",
+    "new": "ireland",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4895309"
+    ],
+    "notes": "R-116: Wikidata citizenship: Ireland, born Donegal; staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "tom-watson-1902",
+    "field": "country",
+    "old": "england",
+    "new": "ireland",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1322367"
+    ],
+    "notes": "R-116: Wikidata citizenship: Ireland, born Belfast; staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "andy-kennedy-1897",
+    "field": "country",
+    "old": "england",
+    "new": "ireland",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4760889"
+    ],
+    "notes": "R-116: born in Belfast per Wikidata (no country for sport listed); Arsenal 1927 full-back; staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "sam-irving-1893",
+    "field": "country",
+    "old": "england",
+    "new": "ireland",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7407682"
+    ],
+    "notes": "R-116: born in Belfast per Wikidata (no country for sport listed); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "tom-sloan-1900",
+    "field": "country",
+    "old": "england",
+    "new": "ireland",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7817610"
+    ],
+    "notes": "R-116: born in Portadown per Wikidata (no country for sport listed); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-blair-1888",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10431030"
+    ],
+    "notes": "R-116: Wikidata country for sport: Scotland (born Glenboig); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "george-mclachlan-1902",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3101754"
+    ],
+    "notes": "R-116: born in Glasgow per Wikidata (no country for sport listed); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-munro-1905",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60686003"
+    ],
+    "notes": "R-116: born in Glasgow per Wikidata (no country listed); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "tom-pirie-1896",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q27661929"
+    ],
+    "notes": "R-116: born in the Gorbals, Glasgow per Wikidata (no country listed); staged as england by default (R-111)."
+  },
+  {
+    "kind": "person",
+    "id": "billy-blyth-1895",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2899668"
+    ],
+    "notes": "R-116: born in Dalkeith per Wikidata (no country for sport listed); Arsenal 1927 inside forward; staged as england by default (R-111)."
+  }
+]
