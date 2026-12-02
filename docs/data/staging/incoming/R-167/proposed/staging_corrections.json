@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "person",
+  "id": "harry-gregg-1932",
+  "field": "born",
+  "old": "1932",
+  "new": "1932-10-27",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads"
+  ],
+  "notes": "R-167: birth from the 1958 World Cup squads page (en.wikipedia)."
+ },
+ {
+  "kind": "event",
+  "id": "press-1956-1205-england-v-denmark",
+  "field": "notes",
+  "new": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 5-2 Denmark, 1956-12-05, Molineux, Wolverhampton, attendance 54,083 (half-time 2-1). 1958 World Cup qualifying. Scorers: England: Tommy Taylor 18', 20', 48'; Duncan Edwards 56', 77'. Denmark: Bech Nielsen 28', 52'. Referee: Guigue (France). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Ted Ditchburn (Tottenham Hotspur); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Jimmy Dickinson (Portsmouth); Stanley Matthews (Blackpool); John Brooks (Tottenham Hotspur); Tommy Taylor (Manchester United); Duncan Edwards (Manchester United); Tom Finney (Preston North End). | R-167 (1958 World Cup qualifying, de.wikipedia and en.wikipedia qualification pages): England 5-2 Denmark was a Group 1 qualifier (half-time 2-1 per de.wikipedia), played at Wolverhampton; England won the group with 7 points (Ireland 5, Denmark 0) and qualified for the 1958 finals.",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1958/Qualifikation"
+  ]
+ },
+ {
+  "kind": "event",
+  "id": "press-1957-0508-england-v-ireland",
+  "field": "notes",
+  "new": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): England 5-1 Ireland, 1957-05-08, Wembley Stadium, London, attendance 52,000 (half-time 4-0). 1958 World Cup qualifying. Scorers: England: Tommy Taylor 10', 19', 40'; John Atyeo 38', 90'. Ireland: Curtis 56'. Referee: Phillips (Scotland). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Alan Hodgkinson (Sheffield United); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Stanley Matthews (Blackpool); John Atyeo (Bristol City); Tommy Taylor (Manchester United); Johnny Haynes (Fulham); Tom Finney (Preston North End). | R-167 (1958 World Cup qualifying, de.wikipedia and en.wikipedia qualification pages): Group 1 qualifier; de.wikipedia half-time 4-0, Wembley (London).",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1958/Qualifikation"
+  ]
+ },
+ {
+  "kind": "event",
+  "id": "press-1957-0515-denmark-v-england",
+  "field": "notes",
+  "new": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Denmark 1-4 England, 1957-05-15, Copenhagen, attendance 35,000 (half-time 1-1). 1958 World Cup qualifying. Scorers: Denmark: J. Jensen 27'. England: Johnny Haynes 28'; Tommy Taylor 71', 86'; John Atyeo 75'. Referee: Dusch (West Germany). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Alan Hodgkinson (Sheffield United); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Stanley Matthews (Blackpool); John Atyeo (Bristol City); Tommy Taylor (Manchester United); Johnny Haynes (Fulham); Tom Finney (Preston North End). | R-167 (1958 World Cup qualifying, de.wikipedia and en.wikipedia qualification pages): Group 1 qualifier; de.wikipedia half-time 1-1, Copenhagen.",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1958/Qualifikation"
+  ]
+ },
+ {
+  "kind": "event",
+  "id": "press-1957-0519-ireland-v-england",
+  "field": "notes",
+  "new": "R-162: OFFICIAL England international (RSSSF: England international results 1950s): Ireland 1-1 England, 1957-05-19, Dublin, attendance 36,000 (half-time 1-0). 1958 World Cup qualifying. Scorers: Ireland: Ringstead 3'. England: John Atyeo 90'. Referee: Phillips (Scotland). England XI (as RSSSF prints it as read, GK, backs, half-backs, forwards, with the club at the match; (c) = captain; printed names that differ from the staged man: Ted Hopkinson = Eddie Hopkinson, Ronald Baynham = Ron Baynham, Geoffrey Bradford = Geoff Bradford, John Brooks = Johnny Brooks, Thomas Thompson = Tommy Thompson, Derek Clapton = Danny Clapton): Alan Hodgkinson (Sheffield United); Jeff Hall (Birmingham City); Roger Byrne (Manchester United); Ronnie Clayton (Blackburn Rovers); Billy Wright (Wolverhampton Wanderers) (c); Duncan Edwards (Manchester United); Tom Finney (Preston North End); John Atyeo (Bristol City); Tommy Taylor (Manchester United); Johnny Haynes (Fulham); David Pegg (Manchester United). | R-167 (1958 World Cup qualifying, de.wikipedia and en.wikipedia qualification pages): Group 1 qualifier; de.wikipedia half-time 1-0 to Ireland, Dublin; the 1-1 draw clinched England's place.",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Fußball-Weltmeisterschaft_1958/Qualifikation"
+  ]
+ }
+]
