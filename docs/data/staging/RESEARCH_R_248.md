@@ -30,3 +30,13 @@
 1. Scottish, Welsh and Irish clubs in Europe 1998-2002 beyond Rangers and Celtic (UEFA Cup, Intertoto, Cup Winners' Cup 1999), read from the season pages.
 2. Wales/Northern Ireland/Republic of Ireland XIs 1998-2002 from a national-team archive page that prints them, and the missing NI 1996-99 results.
 3. Scottish clubs' squads 1998-2002 from club-season pages (Rangers, Celtic, Hearts, Hibs, Aberdeen).
+
+## Fold (R-248, 2026-12-02)
+- `incoming/R-248/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 119 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 77 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1998-99/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1999-2000/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2000-01/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2001-02/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

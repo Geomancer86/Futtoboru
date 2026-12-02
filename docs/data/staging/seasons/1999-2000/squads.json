@@ -148,5 +148,47 @@
     ],
     "ground": "old-trafford",
     "notes": "R-242: the XI, substitutes used and named unused substitutes of the final(s) of 1999-2000 as printed on https://en.wikipedia.org/wiki/1999_UEFA_Super_Cup, https://en.wikipedia.org/wiki/1999_Intercontinental_Cup. Players listed once even if in several finals."
+  },
+  {
+    "club": "aberdeen",
+    "players": [
+      "jim-leighton-1958",
+      "derek-whyte-1968",
+      "thomas-solberg-1970",
+      "russell-anderson-1978",
+      "jamie-mcallister-1978",
+      "paul-bernard-1972",
+      "andy-dow-1865",
+      "david-rowson-1976",
+      "cato-guntveit-1975",
+      "eoin-jess-1970",
+      "arild-stavrum-1972",
+      "rachid-belabed-1980",
+      "robbie-winters-1974",
+      "hicham-zerouali-1977"
+    ],
+    "ground": "pittodrie",
+    "notes": "R-248: the 1999-2000 Scottish Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/2000_Scottish_Cup_final."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "stefan-klos-1865",
+      "claudio-reyna-1973",
+      "craig-moore-1975",
+      "tony-vidmar-1970",
+      "arthur-numan-1969",
+      "andrei-kanchelskis-1969",
+      "barry-ferguson-1978",
+      "giovanni-van-bronckhorst-1975",
+      "jorg-albertz-1971",
+      "rod-wallace-1969",
+      "billy-dodds-1969",
+      "sergio-porrini-1865",
+      "tugay-kerimoglu-1970",
+      "neil-mccann-1974"
+    ],
+    "ground": "ibrox-park-1899",
+    "notes": "R-248: the 1999-2000 Scottish Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/2000_Scottish_Cup_final."
   }
 ]

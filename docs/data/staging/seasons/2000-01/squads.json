@@ -151,5 +151,51 @@
       "fatih-akyel-1977"
     ],
     "notes": "R-244: the XI and used substitutes of the final(s) staged for this season (see the events); only men a page places in the match."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "rab-douglas-1972",
+      "johan-mjallby-1971",
+      "ramon-vega-1971",
+      "joos-valgaeren-1976",
+      "didier-agathe-1975",
+      "neil-lennon-1971",
+      "paul-lambert-1969",
+      "lubomir-moravcik-1965",
+      "alan-thompson-1973",
+      "henrik-larsson-1971",
+      "chris-sutton-1973",
+      "jonathan-gould-1968",
+      "alan-stubbs-1971",
+      "jackie-mcnamara-1973",
+      "tom-boyd-1965",
+      "tommy-johnson-1971"
+    ],
+    "ground": "celtic-park-1892",
+    "notes": "R-248: the 2000-01 Scottish Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/2001_Scottish_Cup_final."
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "nick-colgan-1973",
+      "gary-smith-1971",
+      "franck-sauzee-1965",
+      "paul-fenwick-1969",
+      "ulrik-laursen-1976",
+      "john-o-neil-1971",
+      "mathias-jack-1969",
+      "grant-brebner-1977",
+      "ian-murray-1981",
+      "marc-libbra-1972",
+      "mixu-paatelainen-1967",
+      "ian-westwater-1963",
+      "frederic-arpinon-1969",
+      "stuart-lovell-1972",
+      "david-zitelli-1968",
+      "dirk-lehmann-1971"
+    ],
+    "ground": "easter-road",
+    "notes": "R-248: the 2000-01 Scottish Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/2001_Scottish_Cup_final."
   }
 ]
