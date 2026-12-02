@@ -449,3 +449,4 @@
 - 2026-12-02 · RED · `MatchEngineCalibrationContractTest.ecsAdapterLandsInsideTheBands` (slow): ECS draws 21.2% vs 17±4 (N=132, ecs-0.14) → added to E-19d's recalibration (D31). CLAIM · ws/MATCH-03.
 - 2026-12-02 · MERGE · R-127 @ 72cdc9da, folded (29 corrections) · Austria XIs confirmed, Austria 1914-30, Hungary squads, Mitropa rounds; 1930 Mitropa final re-dated; validate 0 errors. CLAIM R-130 1938 World Cup. Queued R-132.
 - 2026-12-02 · MERGE · R-129 @ d8ecd5da, folded · South America 1936-40; validate 0 errors. CLAIM R-133 Spain 1929-40.
+- 2026-12-02 · MERGE · R-131 @ de5f3a9d, folded (84 corrections) · Wales 1921-39; validate 0 errors. CLAIM R-134 England 1939-46.

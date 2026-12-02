@@ -33,3 +33,18 @@
 1. Wikidata births for the Wales placeholders above by a name + birthplace SPARQL (the Welsh Soccer Archive player pages may print birth dates; check its terms), and the Wales XIs of 1946-1950 matches.
 2. Swansea Town, Newport County, Wrexham and Merthyr Town squads from club history pages or newspaper archives (check Welsh Newspapers Online terms), and the 1931-32, 1934-35, 1935-36 Cardiff squads.
 3. Opposing XIs for the 1921-39 Wales matches (londonhearts.com for Scotland, englandstats and RSSSF for England, nifootball for Ireland) and the Scotland/England/Ireland caps they carry.
+
+## Fold (R-131, 2026-12-02)
+- `incoming/R-131/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 38 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 165 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 84 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1921-22/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1922-23/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925-26/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1932-33/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1933-34/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1936-37/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1937-38/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1938-39/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
