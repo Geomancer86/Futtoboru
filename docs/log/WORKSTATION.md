@@ -316,3 +316,4 @@
 - 2026-12-01 · MERGE · R-74 @ 44f5d59d, folded with staging.py · season 1900-01; validate 0 errors. CLAIM R-76 Southern League 1901-10. Queued R-80 grounds 1895-1914.
 - 2026-12-01 · MERGE · R-71 @ 8f66ee37, folded (539 corrections, 15 merges) · English births; validate 0 errors. CLAIM R-77 Scotland 1900-14. Queued R-81.
 - 2026-12-01 · MERGE · R-75 @ 42b94295, folded (dedupe repoint fixed 2 refs to a merged id) · seasons 1901-03; validate 0 errors. CLAIM R-78 Spain 1889-1914. Queued R-82.
+- 2026-12-01 · MERGE · R-76 @ a78058aa, folded · Southern League 1901-10; validate 0 errors. CLAIM R-79 Home Championship 1906-14.

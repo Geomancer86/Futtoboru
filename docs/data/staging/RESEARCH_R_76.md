@@ -54,3 +54,14 @@ Div One: 1 Brighton & Hove Albion 23-13-6 69-28 59; 2 Swindon 54; 3 QPR 51; 4 No
 1. Southern League 1910-1920 (Division One/Two titles, Millwall, Southampton Cup runs, Football League Third Division formed 1920 from the Southern League).
 2. 1901 census for the staged Southern League towns (Vision of Britain, R-06 method), plus Wellingborough, Kettering, Swindon populations.
 3. Southern League squads (Tottenham, Southampton, Fulham, Northampton) from club history sites and Wikipedia season pages.
+
+## Fold (R-76, 2026-12-01)
+- `incoming/R-76/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 27 new, 0 identical, 1 differing, 0 squads unioned
+- `era/events.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `burton-united` differs from the top-level record (top-level kept, sources/notes merged)
