@@ -294,3 +294,5 @@
 - 2026-12-01 · NOTE · for BOOK3PRO · R-58 research: core era/baseline.json has `rules.directFreeKicks=false` at 1888, but the 1896 IFAB law banning goals scored direct from a free kick implies they counted before 1896 (sources in docs/data/staging/RESEARCH_R_58.md). Engine is frozen this season; please judge for the January rules work.
 - 2026-12-01 · MERGE · R-57 @ becccc44, folded (8 corrections) · Brazil 1907-14; validate_staging 0 errors. CLAIM R-61 Home Championship 1893-1900. Queued R-62..R-64.
 - 2026-12-01 · MERGE · R-60 @ 67c7caee, folded · season 1895-96; validate_staging 0 errors. CLAIM R-62 `ws/R-R-62` season 1896-97.
+- 2026-12-01 · NOTE · sitting 1 (producer, build 4fdd58f6): stopped at 3 UI bugs before testing further: PT1-01 date of birth is free text (wants select boxes, locale order), PT1-02 New Career horizontal scrollbar with Argentina/Córdoba (Your career panel off screen), PT1-03 main game screen maximized overflows (unplayable). Log: no exceptions.
+- 2026-12-01 · CLAIM · \`ws/PT1-newcareer\` (PT1-01, PT1-02) and \`ws/PT1-03-maximize\` (Opus), D31 before feature work.
