@@ -2051,5 +2051,559 @@
       "https://en.wikipedia.org/wiki/1980_Norwegian_First_Division"
     ],
     "notes": "R-210 (en.wikipedia): Norwegian First Division 1980 (calendar year). Champions Start (level on 29 with Bryne); Molde, Skeid and Bodo/Glimt relegated; top scorer Arne Dokken, 14 goals; ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 Start 13-3-6 52-26 29; 2 Bryne 12-5-5 44-22 29; 3 Lillestrøm 10-7-5 36-25 27; 4 Viking 10-5-7 34-27 25; 5 Rosenborg 9-5-8 42-36 23; 6 Moss 8-7-7 33-27 23; 7 Fredrikstad 9-5-8 35-39 23; 8 Vålerengen 6-8-8 26-26 20; 9 Lyn 8-3-11 26-43 19; 10 Molde 6-6-10 30-39 18; 11 Skeid 4-8-10 21-39 16; 12 Bodø/Glimt 5-2-15 13-43 12. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-0630-ekstraklasa-1980-81-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-06-30",
+    "effective": "1981-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0630-ekstraklasa-1980-81-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_Ekstraklasa"
+    ],
+    "notes": "R-210 (en.wikipedia): Polish Ekstraklasa 1980-81. Champions Widzew Lodz (1st title); Zawisza Bydgoszcz and Odra Opole relegated; top scorer Krzysztof Adamczyk, 18 goals. Final table (pos club W-D-L GF-GA points): 1 Widzew Łódź 14-11-5 39-25 39; 2 Wisła Kraków 15-7-8 51-30 37; 3 Szombierki Bytom 15-6-9 51-33 36; 4 Śląsk Wrocław 13-10-7 32-28 36; 5 Legia Warsaw 12-12-6 48-29 36; 6 Bałtyk Gdynia 14-8-8 30-27 36; 7 Ruch Chorzów 11-8-11 36-39 30; 8 Lech Poznań 11-7-12 28-29 29; 9 Stal Mielec 12-4-14 41-44 28; 10 Motor Lublin 10-8-12 36-45 28; 11 Arka Gdynia 9-10-11 40-42 28; 12 Górnik Zabrze 9-9-12 20-27 27; 13 ŁKS Łódź 8-9-13 24-38 25; 14 Zagłębie Sosnowiec 7-10-13 22-27 24; 15 Zawisza Bydgoszcz 9-5-16 25-43 23; 16 Odra Opole 6-6-18 26-43 18. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-0630-nemzeti-bajnoksag-i-1980-81-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-06-30",
+    "effective": "1981-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0630-nemzeti-bajnoksag-i-1980-81-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-210 (en.wikipedia): Hungarian Nemzeti Bajnoksag I 1980-81. Champions Ferencvaros; Kaposvar, MTK-VM and Dunaujvarosi Kohasz relegated; top scorer Tibor Nyilasi (Ferencvaros), 30 goals. Final table (pos club W-D-L GF-GA points): 1 Ferencváros 21-9-4 75-33 51; 2 Tatabányai Bányász 19-10-5 50-25 48; 3 Vasas 18-10-6 68-38 46; 4 Videoton 19-6-9 60-38 44; 5 Budapest Honvéd 15-12-7 56-36 42; 6 Debreceni MVSC 14-10-10 37-29 38; 7 Nyíregyházi VSSC 11-16-7 30-25 38; 8 Újpesti Dózsa 10-16-8 53-49 36; 9 Békéscsaba 13-10-11 51-48 36; 10 Pécs 9-13-12 43-43 31; 11 Rába ETO Győr 9-13-12 43-43 31; 12 Csepel 6-15-13 34-38 27; 13 Zalaegerszeg 10-7-17 52-70 27; 14 Volán 8-11-15 39-57 27; 15 Diósgyőr 5-15-14 28-50 25; 16 Kaposvár 6-12-16 34-67 24; 17 MTK-VM 4-14-16 34-60 22; 18 Dunaújvárosi Kohász 4-11-19 34-72 19. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-0630-czechoslovak-first-league-1980-81-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-06-30",
+    "effective": "1981-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0630-czechoslovak-first-league-1980-81-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_Czechoslovak_First_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Czechoslovak First League 1980-81. Champions Banik Ostrava; Spartak Hradec Kralove and ZTS Kosice relegated; top scorer Marian Masny, 16 goals. Final table (pos club W-D-L GF-GA points): 1 Baník Ostrava 18-4-8 44-19 40; 2 Dukla Prague 16-6-8 51-30 38; 3 Bohemians Prague 16-4-10 54-30 36; 4 Sparta Prague 15-6-9 40-26 36; 5 Lokomotíva Košice 11-10-9 43-34 32; 6 RH Cheb 12-8-10 41-36 32; 7 Slavia Prague 13-6-11 40-48 32; 8 Tatran Prešov 12-5-13 47-44 29; 9 Slovan Bratislava 12-5-13 40-38 29; 10 Spartak Trnava 13-3-14 36-43 29; 11 Inter Bratislava 12-5-13 34-52 29; 12 Zbrojovka Brno 10-8-12 42-45 28; 13 Plastika Nitra 11-4-15 31-49 26; 14 Dukla Banská Bystrica 10-5-15 31-43 25; 15 Spartak Hradec Králové 10-5-15 31-43 25; 16 Košice 5-4-21 29-54 14. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-0630-yugoslav-first-league-1980-81-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-06-30",
+    "effective": "1981-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0630-yugoslav-first-league-1980-81-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_Yugoslav_First_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Yugoslav First League 1980-81. Champions Red Star Belgrade; Borac Banja Luka and Napredak Krusevac relegated; top scorer Milan Radovic, 26 goals. Final table (pos club W-D-L GF-GA points): 1 Red Star Belgrade 15-14-5 62-31 44; 2 Hajduk Split 16-10-8 57-36 42; 3 Radnički Niš 13-15-6 39-28 41; 4 Sloboda Tuzla 14-8-12 46-51 36; 5 Dinamo Zagreb 12-11-11 44-38 35; 6 Budućnost 11-12-11 38-34 34; 7 Rijeka 12-10-12 50-47 34; 8 Partizan 9-16-9 43-41 34; 9 Velež 13-8-13 44-47 34; 10 Vojvodina 13-8-13 37-40 34; 11 Vardar 11-11-12 41-48 33; 12 Olimpija 8-16-10 29-33 32; 13 Sarajevo 12-8-14 47-53 32; 14 Željezničar 11-10-13 42-51 32; 15 OFK Belgrade 8-14-12 34-39 30; 16 NK Zagreb 11-8-15 43-55 30; 17 Borac Banja Luka 10-9-15 35-44 29; 18 Napredak Kruševac 9-8-17 45-60 26. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-0630-romanian-divizia-a-1980-81-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-06-30",
+    "effective": "1981-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0630-romanian-divizia-a-1980-81-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_Divizia_A"
+    ],
+    "notes": "R-210 (en.wikipedia): Romanian Divizia A 1980-81. Champions Universitatea Craiova; Politehnica Iasi, FC Baia Mare and FCM Galati relegated; top scorer Marin Radu (Arges Pitesti), 28 goals. Final table (pos club W-D-L GF-GA points): 1 Universitatea Craiova 21-4-9 72-33 46; 2 Dinamo București 18-7-9 57-34 43; 3 Argeș Pitești 19-4-11 63-39 42; 4 Steaua București 15-8-11 50-45 38; 5 Sportul Studenţesc București 17-2-15 54-35 36; 6 Corvinul Hunedoara 16-3-15 72-48 35; 7 Olt Scornicești 14-7-13 44-49 35; 8 FCM Brașov 14-6-14 35-41 34; 9 Chimia Râmnicu Vâlcea 15-4-15 51-60 34; 10 Jiul Petroșani 14-5-15 44-41 33; 11 SC Bacău 14-5-15 46-51 33; 12 Politehnica Timișoara 13-7-14 33-46 33; 13 ASA Târgu Mureș 14-4-16 50-56 32; 14 Universitatea Cluj 14-4-16 47-57 32; 15 Progresul București 13-6-15 39-50 32; 16 Politehnica Iași 12-6-16 44-53 30; 17 FC Baia Mare 10-6-18 37-62 26; 18 FCM Galați 7-4-23 34-72 18. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-0630-bulgarian-a-group-1980-81-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-06-30",
+    "effective": "1981-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0630-bulgarian-a-group-1980-81-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_A_Group"
+    ],
+    "notes": "R-210 (en.wikipedia): Bulgarian A Group 1980-81. Champions CSKA Sofia (21st title); Minyor Pernik and Pirin Blagoevgrad relegated; top scorer Georgi Slavkov, 31 goals. Final table (pos club W-D-L GF-GA points): 1 CSKA Sofia 14-12-4 70-32 40; 2 Levski Sofia 13-10-7 44-25 36; 3 Trakia Plovdiv 15-5-10 64-40 35; 4 Akademik Sofia 13-8-9 42-40 34; 5 Spartak Pleven 12-7-11 38-41 31; 6 Cherno More Varna 8-13-9 36-37 29; 7 Slavia Sofia 10-9-11 35-44 29; 8 Marek Dupnitsa 12-4-14 39-40 28; 9 Lokomotiv Sofia 8-12-10 34-35 28; 10 Beroe Stara Zagora 11-6-13 45-49 28; 11 Chernomorets Burgas 9-10-11 42-49 28; 12 Botev Vratsa 8-11-11 32-37 27; 13 Belasitsa Petrich 11-5-14 38-47 27; 14 Sliven 11-5-14 33-43 27; 15 Minyor Pernik 12-3-15 32-51 27; 16 Pirin Blagoevgrad 6-14-10 33-47 26. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-0630-ddr-oberliga-1980-81-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-06-30",
+    "effective": "1981-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0630-ddr-oberliga-1980-81-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_DDR-Oberliga"
+    ],
+    "notes": "R-210 (en.wikipedia): DDR-Oberliga 1980-81 (BFC Dynamo's third title). Champions Berliner FC Dynamo; Stahl Riesa and Chemie Bohlen relegated; top scorer Joachim Streich (1. FC Magdeburg), 20 goals. Final table (pos club W-D-L GF-GA points): 1 Berliner FC Dynamo 17-5-4 74-31 39; 2 FC Carl Zeiss Jena 16-4-6 57-29 36; 3 1. FC Magdeburg 15-4-7 58-35 34; 4 SG Dynamo Dresden 16-2-8 49-37 34; 5 FC Vorwärts Frankfurt 13-5-8 58-40 31; 6 1. FC Lokomotive Leipzig 12-4-10 46-35 28; 7 FC Rot-Weiss Erfurt 10-7-9 37-49 27; 8 Hallescher FC Chemie 11-3-12 41-41 25; 9 FC Karl-Marx-Stadt 6-9-11 37-54 21; 10 F.C. Hansa Rostock 6-8-12 35-47 20; 11 BSG Sachsenring Zwickau 7-4-15 32-51 18; 12 BSG Wismut Aue 7-4-15 34-60 18; 13 BSG Stahl Riesa 6-5-15 38-64 17; 14 BSG Chemie Böhlen 5-6-15 25-48 16. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-0630-greek-alpha-ethniki-1980-81-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-06-30",
+    "effective": "1981-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0630-greek-alpha-ethniki-1980-81-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_Alpha_Ethniki"
+    ],
+    "notes": "R-210 (en.wikipedia): Greek Alpha Ethniki 1980-81. Champions Olympiacos; Panachaiki and Atromitos relegated; top scorer Dinos Kouis (Aris), 21 goals; Olympiacos, as Greek Cup winners, qualified for the European Cup, so the losing cup finalist PAOK took the Cup Winners' Cup place. Final table (pos club W-D-L GF-GA points): 1 Olympiacos 20-9-5 47-18 49; 2 AEK Athens 17-10-7 63-42 44; 3 Aris 16-11-7 57-33 43; 4 PAOK 15-12-7 52-31 42; 5 Panathinaikos 13-13-8 44-21 39; 6 AEL 14-9-11 42-40 37; 7 Ethnikos Piraeus 11-12-11 45-32 34; 8 Panserraikos 10-14-10 42-41 34; 9 Doxa Drama 10-13-11 38-42 33; 10 OFI 11-10-13 33-37 32; 11 PAS Giannina 11-9-14 43-47 31; 12 Apollon Athens 12-7-15 31-47 31; 13 Panionios 9-12-13 45-49 30; 14 Kastoria 12-6-16 43-56 30; 15 Kavala 10-9-15 28-47 29; 16 Korinthos 9-9-16 27-42 27; 17 Panachaiki 9-8-17 21-36 26; 18 Atromitos 4-13-17 19-59 21. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-0630-austrian-bundesliga-1980-81-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-06-30",
+    "effective": "1981-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0630-austrian-bundesliga-1980-81-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-210 (en.wikipedia): Austrian Bundesliga 1980-81. Champions FK Austria Wien; relegations and top scorer not stated on the page read; Admira/Wacker v Austria Wien (first half) was a match awarded 3-0. Final table (pos club W-D-L GF-GA points): 1 FK Austria Wien 20-6-10 77-46 46; 2 SK Sturm Graz 17-11-8 58-39 45; 3 SK Rapid Wien 18-7-11 69-43 43; 4 FC Admira/Wacker 17-8-11 56-52 42; 5 Grazer AK 13-12-11 52-49 38; 6 VÖEST Linz 12-12-12 44-40 36; 7 Linzer ASK 11-12-13 42-51 34; 8 Wiener Sportclub 12-8-16 46-49 32; 9 SV Austria Salzburg 10-3-23 40-61 23; 10 SC Eisenstadt 6-9-21 25-59 21. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; defects kept as printed: goals for 509 v against 489. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-0630-swiss-nationalliga-a-1980-81-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-06-30",
+    "effective": "1981-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-0630-swiss-nationalliga-a-1980-81-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1980%E2%80%9381_Nationalliga_A"
+    ],
+    "notes": "R-210 (en.wikipedia): Swiss Nationalliga A 1980-81 (a plain double round-robin of 26 rounds). Champions Zurich; Chenois relegated; top scorer Peter Risi (Luzern), 18 goals; no separate championship or relegation round this season. Final table (pos club W-D-L GF-GA points): 1 Zürich 18-4-4 57-28 40; 2 Grasshopper Club 11-12-3 45-24 34; 3 Xamax 14-6-6 44-25 34; 4 Young Boys 11-11-4 46-33 33; 5 Lausanne-Sport 12-6-8 40-29 30; 6 Basel 9-10-7 48-44 28; 7 Servette 8-10-8 38-36 26; 8 Sion 8-8-10 35-42 24; 9 Luzern 6-10-10 39-46 22; 10 St. Gallen 7-8-11 35-42 22; 11 Nordstern Basel 6-7-13 28-37 19; 12 Bellinzona 7-5-14 25-46 19; 13 Chiasso 5-8-13 28-46 18; 14 Chênois 3-9-14 23-53 15. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-1231-soviet-top-league-1981-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-12-31",
+    "effective": "1981-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-1231-soviet-top-league-1981-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981_Soviet_Top_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Soviet Top League 1981 (calendar year). Champions Dynamo Kyiv; SKA Rostov-on-Don and Tavria Simferopol relegated; top scorer Ramaz Shengelia (Dinamo Tbilisi), 23 goals; points deducted for exceeding the draw limit of 10 (as printed): Torpedo Moscow 4, Dinamo Minsk 3, Neftchi Baku 2, Kairat Alma-Ata 2; Pakhtakor Tashkent avoided relegation under the three-year guarantee after the 1979 air crash. Final table (pos club W-D-L GF-GA points): 1 Dynamo Kyiv 22-9-3 58-26 53; 2 Spartak Moscow 19-8-7 70-40 46; 3 Dinamo Tbilisi 16-10-8 62-35 42; 4 Dynamo Moscow 15-10-9 41-29 40; 5 Torpedo Moscow 14-14-6 41-29 38; 6 CSKA Moscow 14-9-11 39-33 37; 7 Shakhtar Donetsk 12-10-12 51-39 34; 8 Dnipro Dnipropetrovsk 12-8-14 42-53 32; 9 Dinamo Minsk 11-13-10 44-39 32; 10 Neftchi Baku 11-12-11 34-49 32; 11 Chornomorets Odesa 11-9-14 36-44 31; 12 Kairat Alma-Ata 10-12-12 42-46 30; 13 Kuban Krasnodar 11-7-16 42-54 29; 14 Ararat Yerevan 10-9-15 44-50 29; 15 Zenit Leningrad 9-10-15 33-43 28; 16 SKA Rostov-on-Don 8-10-16 39-58 26; 17 Tavria Simferopol 8-7-19 27-54 23; 18 Pakhtakor Tashkent 7-5-22 34-58 19. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-1231-allsvenskan-1981-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-12-31",
+    "effective": "1981-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-1231-allsvenskan-1981-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981_Allsvenskan"
+    ],
+    "notes": "R-210 (en.wikipedia): Allsvenskan 1981 (calendar year, regular league table). Regular league leaders and champions per the page Osters IF; IFK Sundsvall and Djurgardens IF relegated; relegation play-offs: Elfsborg beat Hacken 2-1 on aggregate, Kalmar FF beat IFK Eskilstuna 4-2 on aggregate; top scorer Torbjorn Nilsson (IFK Goteborg), 20 goals; IFK Goteborg qualified for the Cup Winners' Cup as Svenska Cupen winners. Final table (pos club W-D-L GF-GA points): 1 Östers IF 19-2-5 57-20 40; 2 IFK Göteborg 15-6-5 60-24 36; 3 IFK Norrköping 12-8-6 40-30 32; 4 IK Brage 11-8-7 34-27 30; 5 Malmö FF 11-5-10 48-44 27; 6 Örgryte IS 12-3-11 45-49 27; 7 Hammarby IF 9-7-10 48-46 25; 8 AIK 8-8-10 35-34 24; 9 Halmstads BK 11-2-13 35-44 24; 10 Åtvidabergs FF 8-6-12 28-35 22; 11 IF Elfsborg 7-8-11 27-38 22; 12 Kalmar FF 9-3-14 28-38 21; 13 IFK Sundsvall 6-6-14 24-58 18; 14 Djurgårdens IF 6-4-16 25-47 16. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-1231-danish-1st-division-1981-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-12-31",
+    "effective": "1981-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-1231-danish-1st-division-1981-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981_Danish_1st_Division"
+    ],
+    "notes": "R-210 (en.wikipedia): Danish 1st Division 1981 (calendar year). Champions Hvidovre IF; Kastrup BK, Herfolge BK and Viborg FF relegated; top scorer Allan Hansen (Odense BK), 28 goals; the standings are tagged citation needed. Final table (pos club W-D-L GF-GA points): 1 Hvidovre IF 15-10-5 42-25 40; 2 Lyngby BK 16-7-7 54-34 39; 3 Næstved IF 13-12-5 51-36 38; 4 Aarhus GF 14-10-6 47-33 38; 5 Esbjerg fB 13-10-7 46-38 36; 6 Odense BK 13-8-9 53-40 34; 7 KB 13-6-11 62-58 32; 8 B 1901 13-6-11 51-50 32; 9 Vejle BK 7-15-8 51-48 29; 10 Køge BK 9-11-10 38-45 29; 11 B 93 9-10-11 39-48 28; 12 Ikast FS 10-6-14 46-49 26; 13 B 1903 5-13-12 28-39 23; 14 Kastrup BK 6-11-13 30-42 23; 15 Herfølge BK 6-6-18 33-57 18; 16 Viborg FF 5-5-20 33-62 15. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1981-1231-norwegian-first-division-1981-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1981-12-31",
+    "effective": "1981-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1981-1231-norwegian-first-division-1981-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981_Norwegian_First_Division"
+    ],
+    "notes": "R-210 (en.wikipedia): Norwegian First Division 1981 (calendar year). Champions Valerenga; Brann, Haugar and Lyn relegated; top scorer Pal Jacobsen, 16 goals; ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 Vålerengen 9-11-2 44-27 29; 2 Viking 11-6-5 32-30 28; 3 Rosenborg 9-8-5 35-24 26; 4 Fredrikstad 9-7-6 45-26 25; 5 Moss 8-8-6 27-27 24; 6 Hamarkameratene 8-6-8 25-21 22; 7 Lillestrøm 6-10-6 26-25 22; 8 Start 8-5-9 36-38 21; 9 Bryne 6-9-7 29-34 21; 10 Brann 5-7-10 26-40 17; 11 Haugar 2-12-8 20-38 16; 12 Lyn 4-5-13 22-37 13. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1982-0630-ekstraklasa-1981-82-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-06-30",
+    "effective": "1982-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-0630-ekstraklasa-1981-82-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981%E2%80%9382_Ekstraklasa"
+    ],
+    "notes": "R-210 (en.wikipedia): Polish Ekstraklasa 1981-82. Champions Widzew Lodz (2nd title; level on 39 with Slask Wroclaw); Arka Gdynia and Motor Lublin relegated; top scorer Grzegorz Kapica (Szombierki Bytom), 15 goals. Final table (pos club W-D-L GF-GA points): 1 Widzew Łódź 14-11-5 45-31 39; 2 Śląsk Wrocław 16-7-7 40-22 39; 3 Stal Mielec 11-13-6 33-26 35; 4 Legia Warsaw 11-13-6 39-29 35; 5 Górnik Zabrze 13-7-10 35-27 33; 6 Pogoń Szczecin 13-7-10 44-43 33; 7 Gwardia Warsaw 12-8-10 36-34 32; 8 Wisła Kraków 9-11-10 41-32 29; 9 Zagłębie Sosnowiec 8-13-9 24-30 29; 10 Szombierki Bytom 10-8-12 38-30 28; 11 Lech Poznań 11-6-13 25-25 28; 12 ŁKS Łódź 12-4-14 30-39 28; 13 Bałtyk Gdynia 9-8-13 24-36 26; 14 Ruch Chorzów 9-7-14 29-35 25; 15 Arka Gdynia 7-8-15 16-37 22; 16 Motor Lublin 6-7-17 34-57 19. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1982-0630-nemzeti-bajnoksag-i-1981-82-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-06-30",
+    "effective": "1982-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-0630-nemzeti-bajnoksag-i-1981-82-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981%E2%80%9382_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-210 (en.wikipedia): Hungarian Nemzeti Bajnoksag I 1981-82. Champions Raba ETO Gyor; Volan, SZEOL and Ozdi Kohasz relegated; top scorer Peter Hannich (Raba ETO), 22 goals. Final table (pos club W-D-L GF-GA points): 1 Rába ETO Győr 21-7-6 102-50 49; 2 Ferencváros 20-4-10 76-46 44; 3 Tatabányai Bányász 15-13-6 58-43 43; 4 Videoton 18-5-11 49-44 41; 5 Újpesti Dózsa 14-12-8 49-37 40; 6 Budapest Honvéd 15-9-10 54-40 39; 7 Csepel 11-14-9 37-34 36; 8 Pécs 15-5-14 51-45 35; 9 Haladás 13-9-12 46-42 35; 10 Békéscsaba 11-13-10 44-44 35; 11 Debreceni MVSC 13-8-13 46-55 34; 12 Vasas 12-8-14 57-54 32; 13 Zalaegerszeg 9-14-11 33-47 32; 14 Diósgyőr 9-11-14 48-62 29; 15 Nyíregyházi VSSC 8-12-14 35-51 28; 16 Volán 5-11-18 43-61 21; 17 SZEOL 8-4-22 35-74 20; 18 Ózdi Kohász 7-5-22 41-75 19. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1982-0630-czechoslovak-first-league-1981-82-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-06-30",
+    "effective": "1982-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-0630-czechoslovak-first-league-1981-82-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981%E2%80%9382_Czechoslovak_First_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Czechoslovak First League 1981-82. Champions Dukla Prague; ZTS Petrzalka and Dukla Banska Bystrica relegated; top scorers Peter Herda and Ladislav Vizek, 15 goals each. Final table (pos club W-D-L GF-GA points): 1 Dukla Prague 18-6-6 54-20 42; 2 Baník Ostrava 15-8-7 53-24 38; 3 Bohemians Prague 15-8-7 41-22 38; 4 Plastika Nitra 14-8-8 35-26 36; 5 Lokomotíva Košice 12-8-10 36-34 32; 6 Sparta Prague 11-9-10 40-35 31; 7 Slavia Prague 10-10-10 44-41 30; 8 Inter Bratislava 11-8-11 29-29 30; 9 Vítkovice 11-8-11 33-41 30; 10 Slovan Bratislava 11-7-12 42-47 29; 11 Zbrojovka Brno 11-6-13 32-38 28; 12 Tatran Prešov 10-8-12 28-40 28; 13 RH Cheb 8-9-13 36-45 25; 14 Spartak Trnava 10-4-16 31-41 24; 15 Petržalka 8-6-16 26-43 22; 16 Dukla Banská Bystrica 5-7-18 29-63 17. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1982-0630-yugoslav-first-league-1981-82-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-06-30",
+    "effective": "1982-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-0630-yugoslav-first-league-1981-82-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981%E2%80%9382_Yugoslav_First_League"
+    ],
+    "notes": "R-210 (en.wikipedia): Yugoslav First League 1981-82. Champions Dinamo Zagreb; Teteks and NK Zagreb relegated; top scorer Snjesko Cerin, 19 goals; Hajduk Split v Velez was awarded 0-3 to Velez. Final table (pos club W-D-L GF-GA points): 1 Dinamo Zagreb 20-9-5 67-32 49; 2 Red Star Belgrade 17-10-7 68-40 44; 3 Hajduk Split 17-10-7 53-31 44; 4 Sarajevo 16-7-11 57-54 39; 5 Željezničar 16-6-12 52-37 38; 6 Partizan 14-9-11 40-31 37; 7 Velež 13-10-11 49-40 36; 8 Budućnost 13-8-13 47-44 34; 9 Olimpija 9-15-10 39-38 33; 10 Vojvodina 12-8-14 48-48 32; 11 Radnički Niš 12-8-14 37-44 32; 12 Rijeka 11-10-13 39-54 32; 13 Sloboda Tuzla 9-13-12 36-44 31; 14 Vardar 12-6-16 43-51 30; 15 OFK Belgrade 9-12-13 33-41 30; 16 Osijek 9-11-14 36-37 29; 17 Teteks 8-7-19 31-68 23; 18 NK Zagreb 7-5-22 27-68 19. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1982-0630-romanian-divizia-a-1981-82-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-06-30",
+    "effective": "1982-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-0630-romanian-divizia-a-1981-82-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981%E2%80%9382_Divizia_A"
+    ],
+    "notes": "R-210 (en.wikipedia): Romanian Divizia A 1981-82. Champions Dinamo Bucuresti; Universitatea Cluj, UTA Arad and Progresul Bucuresti relegated; top scorer Anghel Iordanescu (Steaua Bucuresti), 20 goals; ranking rules: points, goal difference, goals scored. Final table (pos club W-D-L GF-GA points): 1 Dinamo București 20-7-7 62-31 47; 2 Universitatea Craiova 20-5-9 67-28 45; 3 Corvinul Hunedoara 15-9-10 64-42 39; 4 Olt Scornicești 17-5-12 48-41 39; 5 Sportul Studenţesc București 12-14-8 36-36 38; 6 Steaua București 14-9-11 41-33 37; 7 SC Bacău 11-11-12 40-47 33; 8 Chimia Râmnicu Vâlcea 12-9-13 37-48 33; 9 CS Târgoviște 12-9-13 30-43 33; 10 Argeș Pitești 11-10-13 36-34 32; 11 Politehnica Timișoara 12-8-14 40-41 32; 12 Jiul Petroșani 11-10-13 40-43 32; 13 FCM Brașov 13-6-15 31-40 32; 14 FC Constanța 10-11-13 38-46 31; 15 ASA Târgu Mureș 13-4-17 45-47 30; 16 Universitatea Cluj 11-8-15 34-49 30; 17 UTA Arad 10-9-15 33-40 29; 18 Progresul București 7-6-21 29-62 20. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1982-0630-bulgarian-a-group-1981-82-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-06-30",
+    "effective": "1982-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-0630-bulgarian-a-group-1981-82-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981%E2%80%9382_A_Group"
+    ],
+    "notes": "R-210 (en.wikipedia): Bulgarian A Group 1981-82. Champions CSKA Sofia (22nd title); Beroe Stara Zagora and Akademik Sofia relegated; top scorer Mihail Valchev (Levski Sofia), 24 goals. Final table (pos club W-D-L GF-GA points): 1 CSKA Sofia 22-3-5 73-27 47; 2 Levski Sofia 20-6-4 71-32 46; 3 Slavia Sofia 15-5-10 35-33 35; 4 Cherno More Varna 14-5-11 41-37 33; 5 Lokomotiv Sofia 13-6-11 41-37 32; 6 Chernomorets Burgas 14-4-12 48-44 32; 7 Trakia Plovdiv 13-4-13 46-42 30; 8 Haskovo 12-6-12 34-37 30; 9 Spartak Pleven 13-3-14 40-40 29; 10 Etar Veliko Tarnovo 9-10-11 46-48 28; 11 Sliven 10-7-13 38-40 27; 12 Belasitsa Petrich 11-5-14 32-43 27; 13 Marek Dupnitsa 9-8-13 23-40 26; 14 Botev Vratsa 7-8-15 23-41 22; 15 Beroe Stara Zagora 7-5-18 33-51 19; 16 Akademik Sofia 6-5-19 23-55 17. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1982-0630-ddr-oberliga-1981-82-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-06-30",
+    "effective": "1982-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-0630-ddr-oberliga-1981-82-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981%E2%80%9382_DDR-Oberliga"
+    ],
+    "notes": "R-210 (en.wikipedia): DDR-Oberliga 1981-82 (BFC Dynamo's fourth title). Champions Berliner FC Dynamo; Energie Cottbus and Chemie Buna Schkopau relegated; top scorer Rudiger Schnuphase, 19 goals. Final table (pos club W-D-L GF-GA points): 1 Berliner FC Dynamo 18-5-3 74-27 41; 2 SG Dynamo Dresden 15-4-7 50-24 34; 3 1. FC Lokomotive Leipzig 13-7-6 53-29 33; 4 FC Vorwärts Frankfurt 14-5-7 56-39 33; 5 FC Carl Zeiss Jena 14-4-8 49-27 32; 6 1. FC Magdeburg 13-6-7 49-42 32; 7 FC Rot-Weiss Erfurt 10-8-8 55-44 28; 8 F.C. Hansa Rostock 9-7-10 37-40 25; 9 FC Karl-Marx-Stadt 9-6-11 50-38 24; 10 BSG Wismut Aue 8-7-11 33-48 23; 11 Hallescher FC Chemie 8-7-11 28-46 23; 12 BSG Sachsenring Zwickau 4-6-16 24-57 14; 13 BSG Energie Cottbus 3-5-18 21-62 11; 14 BSG Chemie Buna Schkopau 3-5-18 21-77 11. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1982-0630-greek-alpha-ethniki-1981-82-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-06-30",
+    "effective": "1982-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-0630-greek-alpha-ethniki-1981-82-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981%E2%80%9382_Alpha_Ethniki"
+    ],
+    "notes": "R-210 (en.wikipedia): Greek Alpha Ethniki 1981-82. Champions Olympiacos, level on 50 points with Panathinaikos; the championship play-off (Olympiacos 2-1 Panathinaikos) decided the title; Kavala and Korinthos relegated; top scorer Grigoris Charalampidis (Panathinaikos), 21 goals. Final table (pos club W-D-L GF-GA points): 1 Olympiacos 18-14-2 46-21 50; 2 Panathinaikos 19-12-3 58-28 50; 3 PAOK 18-10-6 55-22 46; 4 AEK Athens 17-11-6 54-36 45; 5 Aris 15-11-8 56-30 41; 6 Iraklis 15-10-9 52-38 40; 7 Panionios 14-8-12 39-31 36; 8 Kastoria 13-8-13 38-43 34; 9 OFI 11-11-12 38-36 33; 10 AEL 12-7-15 40-38 31; 11 Doxa Drama 10-11-13 38-46 31; 12 Rodos 11-9-14 37-46 31; 13 Ethnikos Piraeus 10-10-14 30-38 30; 14 PAS Giannina 9-10-15 32-48 28; 15 Apollon Athens 9-9-16 27-42 27; 16 Panserraikos 8-9-17 26-45 25; 17 Kavala 5-8-21 19-58 18; 18 Korinthos 6-4-24 24-63 16. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1982-0630-austrian-bundesliga-1981-82-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-06-30",
+    "effective": "1982-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-0630-austrian-bundesliga-1981-82-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981%E2%80%9382_Austrian_Football_Bundesliga"
+    ],
+    "notes": "R-210 (en.wikipedia): Austrian Bundesliga 1981-82. Champions Rapid Wien; relegations and top scorer not stated on the page read; the page cites rsssf.com. Final table (pos club W-D-L GF-GA points): 1 SK Rapid Wien 18-11-7 69-43 47; 2 FK Austria Wien 18-8-10 54-32 44; 3 Grazer AK 16-6-14 40-47 38; 4 FC Admira/Wacker 14-8-14 52-59 36; 5 FC Wacker Innsbruck 14-7-15 60-52 35; 6 SK Sturm Graz 14-5-17 53-62 33; 7 Wiener Sportclub 12-9-15 49-61 33; 8 VÖEST Linz 12-8-16 38-41 32; 9 SV Austria Salzburg 11-9-16 48-55 31; 10 Linzer ASK 12-7-17 36-47 31. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+  },
+  {
+    "id": "press-1982-0630-swiss-nationalliga-a-1981-82-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1982-06-30",
+    "effective": "1982-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1982-0630-swiss-nationalliga-a-1981-82-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1981%E2%80%9382_Nationalliga_A"
+    ],
+    "notes": "R-210 (en.wikipedia): Swiss Nationalliga A 1981-82 (16 clubs, 30 rounds, no championship or relegation round). Champions Grasshopper Club (18th title); Nordstern Basel and Chiasso relegated; top scorer Claudio Sulser (Grasshopper Club), 22 goals (the infobox says 23); Winterthur and Wettingen promoted from the Nationalliga B. Final table (pos club W-D-L GF-GA points): 1 Grasshopper Club 21-7-2 72-24 49; 2 Servette 20-6-4 76-32 46; 3 Zürich 18-10-2 62-25 46; 4 Xamax 18-9-3 67-30 45; 5 Young Boys 15-9-6 52-40 39; 6 Sion 12-7-11 51-46 31; 7 Aarau 10-8-12 51-55 28; 8 Basel 11-6-13 47-51 28; 9 Luzern 10-7-13 54-59 27; 10 St. Gallen 10-5-15 40-45 25; 11 Vevey-Sports 6-11-13 44-57 23; 12 Bellinzona 7-7-16 34-66 21; 13 Lausanne-Sport 6-8-16 39-52 20; 14 Bulle 5-9-16 29-58 19; 15 Nordstern Basel 6-5-19 29-69 17; 16 Chiasso 4-8-18 25-63 16. Table checked in code: W+D+L = games, 2W+D = points, points in order, wins = losses, goals for = goals against; no defects. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
   }
 ]
