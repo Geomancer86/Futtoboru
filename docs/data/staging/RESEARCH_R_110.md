@@ -35,3 +35,14 @@ Opposing XIs 1919-21; Welsh Cup final days, scorers, XIs; squads of Wrexham, Swa
 1. Opposing XIs and caps for the 1919-21 Wales matches (englandstats mids for England; londonhearts.com Scotland game pages 19200226, 19210212; nifootball.blogspot for Ireland), plus Home Championship 1921-22 to 1924-25 for Wales.
 2. Newport County, Swansea Town, Merthyr Town and Wrexham players from club histories (Swansea Town "Swans" history, Wrexham AFC history) and Welsh Newspapers Online (check its terms first) for 1912-21.
 3. Placeholder births for the Welsh 1900-14 capped men staged by R-79 and R-85 (Wikidata pass by name + club).
+
+## Fold (R-110, 2026-12-02)
+- `incoming/R-110/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 28 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 46 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1914-15/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919-20/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1920-21/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
