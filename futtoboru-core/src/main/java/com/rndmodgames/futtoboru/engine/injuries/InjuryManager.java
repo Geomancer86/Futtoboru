@@ -119,7 +119,8 @@ public final class InjuryManager {
             }
             for (Player p : club.getPlayers()) {
                 PlayerInjury injury = p != null ? p.getInjury() : null;
-                if (injury == null || !Availability.isAvailable(p, today)) {
+                if (injury == null || injury.getUntil() != null && injury.getUntil().toLocalDate().isAfter(today.toLocalDate())) {
+                    // the injury alone decides (a man gone home or left out by the club still heals)
                     continue;
                 }
                 p.setInjury(null);

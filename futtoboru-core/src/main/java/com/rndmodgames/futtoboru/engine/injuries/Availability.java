@@ -26,7 +26,9 @@ public final class Availability {
         /** R-07: signed, his registration not yet approved */
         UNREGISTERED("availability_unregistered"),
         /** DIS-01: left out by the club (a discipline case) */
-        SUSPENDED("availability_suspended");
+        SUSPENDED("availability_suspended"),
+        /** MOR-02: gone home, unhappy */
+        AWAY("availability_away");
 
         private final String labelKey;
 
@@ -93,6 +95,10 @@ public final class Availability {
                 || !date.toLocalDate().isAfter(player.getSuspendedUntil().toLocalDate()))) {
             return new Status(Reason.SUSPENDED, null, 1);
         }
+        if (player != null && player.getAwayUntil() != null && (date == null
+                || !date.toLocalDate().isAfter(player.getAwayUntil().toLocalDate()))) {
+            return new Status(Reason.AWAY, null, 1);
+        }
         if (injury == null || injury.getUntil() == null || date == null) {
             return AVAILABLE;
         }
@@ -112,7 +118,7 @@ public final class Availability {
      */
     public static boolean isAvailable(Player player) {
         return player != null && player.getInjury() == null && player.getRegistrationDue() == null
-                && player.getSuspendedUntil() == null;
+                && player.getSuspendedUntil() == null && player.getAwayUntil() == null;
     }
 
     /** @return the club's men available on that day, in squad order */

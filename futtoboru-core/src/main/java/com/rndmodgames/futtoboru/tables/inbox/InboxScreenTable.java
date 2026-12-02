@@ -642,6 +642,12 @@ public class InboxScreenTable extends VisTable {
         if (discipline != null) {
             messageDetailTable.add(discipline).left().pad(UiTheme.space("xs")).row();
         }
+        // MOR-02: an unhappy man's request (Release him / Better terms / Promise a place / List him / Refuse)
+        VisTable unrest = com.rndmodgames.futtoboru.tables.morale.UnrestLetterActions.of(currentGame, message,
+                ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
+        if (unrest != null) {
+            messageDetailTable.add(unrest).left().pad(UiTheme.space("xs")).row();
+        }
         // RE-01: the canvass before the re-election vote
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(message.getMessageType())) {
             VisTable canvass = CanvassActions.of(currentGame, () -> displayMessageDetail(message));

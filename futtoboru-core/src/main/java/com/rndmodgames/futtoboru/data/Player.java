@@ -145,6 +145,28 @@ public class Player implements Serializable {
         this.suspendedUntil = suspendedUntil;
     }
 
+    /** MOR-02: the day his spirits first fell under the low line, still under it; null when not low. Optional in saves. */
+    private java.time.LocalDateTime lowSince;
+
+    /** MOR-02: he has gone home and cannot play until the end of this day. Optional in saves. */
+    private java.time.LocalDateTime awayUntil;
+
+    public java.time.LocalDateTime getLowSince() {
+        return lowSince;
+    }
+
+    public void setLowSince(java.time.LocalDateTime lowSince) {
+        this.lowSince = lowSince;
+    }
+
+    public java.time.LocalDateTime getAwayUntil() {
+        return awayUntil;
+    }
+
+    public void setAwayUntil(java.time.LocalDateTime awayUntil) {
+        this.awayUntil = awayUntil;
+    }
+
     /** MOR-04: when the secretary last had a word with him (one a week); null when never. Optional in saves. */
     private java.time.LocalDateTime lastWordOn;
 

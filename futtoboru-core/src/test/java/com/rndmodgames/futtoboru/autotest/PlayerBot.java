@@ -309,6 +309,9 @@ public final class PlayerBot {
             } else if (type.equals(com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.MSG_CASE)) {
                 decide("discipline");
                 answerDiscipline(g, m); // DIS-01: accept, fine or leave out, by the AI secretaries' own function
+            } else if (type.equals(com.rndmodgames.futtoboru.engine.morale.UnrestRequests.MSG_REQUEST)) {
+                decide("unrest");
+                answerUnrest(g, m); // MOR-02: release, terms, a place, listed or refused, by the AI secretaries' function
             } else if (type.equals(FriendlyArranger.MESSAGE_INVITATION) && m.getActionData() instanceof Number) {
                 answerFixtureOffer(((Number) m.getActionData()).longValue()); // FC-01a: Accept / Decline
             } else if (type.startsWith("RECRUIT_")) {
@@ -319,6 +322,15 @@ public final class PlayerBot {
             if (loop.size() == eventsBefore) {
                 info("letter"); // asks for nothing
             }
+        }
+    }
+
+    /** MOR-02: the letter's five buttons; the bot answers as {@code UnrestRequests.settle} does for the AI clubs. */
+    void answerUnrest(SaveGame g, Message m) {
+        var r = com.rndmodgames.futtoboru.engine.morale.UnrestRequests.ofLetter(g, m);
+        if (r != null && r.isOpen()) {
+            com.rndmodgames.futtoboru.engine.morale.UnrestRequests.settle(g, r, dice("unrest"), g.getGameDate(),
+                    engine().getMessageManager());
         }
     }
 
