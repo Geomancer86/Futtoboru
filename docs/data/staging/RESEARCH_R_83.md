@@ -35,3 +35,47 @@ RSSSF `https://rsssf.org/tabless/scotqualcuphist.html` (winner, score, runner-up
 1. The remaining ~440 londonhearts match pages 1904-05 to 1913-14 (repeat fixtures, cup ties, friendlies, the Hearts reserve "B" matches), same method.
 2. Births for the ~780 placeholder opponents via the Wikipedia player categories of Rangers, Celtic, Queen's Park, Kilmarnock, Clyde, Dundee, Falkirk, Aberdeen, Partick Thistle, Morton, Motherwell, Raith, St Mirren, Hibernian, Airdrieonians, St Bernard's.
 3. A probable-dedupe pass over the ~510 same-name pairs across clubs (`staging.py dedupe --probable` after review), and RSSSF's Division Two pages as a truly independent table check.
+
+## Fold (R-83, 2026-12-02)
+- `incoming/R-83/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 848 new, 0 identical, 27 differing, 0 squads unioned
+- `proposed/dedupe.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1904-05/squads.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1905-06/squads.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1906-07/squads.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1907-08/squads.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1908-09/squads.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1909-10/squads.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910-11/squads.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1911-12/squads.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1912-13/squads.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1913-14/squads.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `alexander-craig-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-hogg-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `david-mclean-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dick-wombwell-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-law-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-livingstone-1865-3` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-robertson-1865-2` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-sinclair-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-anderson-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `herbert-craik-1865-2` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hugh-morgan-1865-3` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-peddie-1865-2` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-buchan-1865-2` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-hamilton-1865-4` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-main-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-reid-1865-4` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-wilson-1865-3` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-browning-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-dick-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-fraser-1865-4` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joseph-dodds-1865-2` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `josiah-gray-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `thomas-mcdermott-1865-3` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-key-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-mccartney-1865-2` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-reid-1865-3` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `willie-wilson-1865` differs from the top-level record (top-level kept, sources/notes merged)

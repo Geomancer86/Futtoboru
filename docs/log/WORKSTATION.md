@@ -334,3 +334,4 @@
 - 2026-12-02 · MERGE · MD-02-viewer1 @ f9915fc1 · watch screen: `ui/Scoreboard` strip over the pitch (kit chips, score, half/minute), feed Key/Extended/Full switch (GameOptions `game.feed_level`), stats panel any time (S, pauses). Viewer only, no result change. Bundle conflict with BOOK3PRO's develop resolved by union; guards green.
 - 2026-12-02 · CLAIM · ws/RET-02b, ws/MD-02b.
 - 2026-12-02 · MERGE · R-84 @ 39bb0f24, folded (20 corrections) · Spain 2; validate 0 errors. CLAIM R-86 seasons 1905-07. Queued R-87.
+- 2026-12-02 · MERGE · R-85 @ ebb7efa5 (identity fixes, 30 merges, 58 births) and R-83 @ 715baa28 (Hearts 1904-14 sampled, Qualifying Cup), folded; staging.py dedupe now follows merge chains (+test, 133 data tests); validate 0 errors. CLAIM R-87 Spain 3, R-88 Hearts rest. Queued R-89.
