@@ -7894,5 +7894,150 @@
     ],
     "notes": "PM (R-253 flag): same man, birth 1973-02-26; mojibake id variants.",
     "applied": true
+  },
+  {
+    "keep": "iarley-boca-juniors-1865",
+    "drop": "iarley-internacional-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: Iarley played for Boca Juniors (2003-04 finals) and Internacional (2006 Club World Cup); Wikidata lists both clubs for the one man born 1974-03-29; staged as two placeholders only because the id carries the club name.",
+    "applied": true
+  },
+  {
+    "keep": "andrea-pirlo-1979",
+    "drop": "andrea-pirlo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1979-05-19 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "andriy-shevchenko-1976",
+    "drop": "andriy-shevchenko-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1976-09-29 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "kakha-kaladze-1978",
+    "drop": "kakha-kaladze-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1978-02-27 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "massimo-ambrosini-1977",
+    "drop": "massimo-ambrosini-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1977-05-29 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "giourkas-seitaridis-1981",
+    "drop": "giourkas-seitaridis-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1981-06-04 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "pepe-reina-1982",
+    "drop": "pepe-reina-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1982-08-31 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "xabi-alonso-1981",
+    "drop": "xabi-alonso-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1981-11-25 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "harry-kewell-1978",
+    "drop": "harry-kewell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1978-09-22 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "peter-crouch-1981",
+    "drop": "peter-crouch-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1981-01-30 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "victor-valdes-1982",
+    "drop": "victor-valdes-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1982-01-14 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "andres-iniesta-1984",
+    "drop": "andres-iniesta-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1984-05-11 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ludovic-giuly-1976",
+    "drop": "ludovic-giuly-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1976-07-10 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]

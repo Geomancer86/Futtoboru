@@ -10258,5 +10258,16 @@
     ],
     "notes": "R-252: capacity 6,932 as printed; opening not stated; coordinates not read.",
     "capacity": 6932
+  },
+  {
+    "id": "estadio-cicero-pompeu-de-toledo",
+    "name": "Estádio Cícero Pompeu de Toledo (Morumbi)",
+    "description": "Ground of São Paulo FC, known as Morumbi (naming-rights name MorumBIS), capacity 66,795 as printed.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/S%C3%A3o_Paulo_Futebol_Clube"
+    ],
+    "notes": "R-255: partly inaugurated 2 October 1960 and fully inaugurated 25 January 1970 per the pt club page; coordinates not read.",
+    "capacity": 66795,
+    "opened": 1960
   }
 ]

@@ -289915,9 +289915,10 @@
       "https://en.wikipedia.org/wiki/2003_UEFA_Super_Cup",
       "https://query.wikidata.org/",
       "https://en.wikipedia.org/wiki/Andrea_Pirlo",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup"
     ],
-    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: ac-milan); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2002-03 UEFA Champions League final: Juventus 0-0 Milan after extra time (silver goal), Milan won 3-2 on penalties.; 2003 UEFA Super Cup: Milan 1-0 Porto.. R-253: birth 1979-05-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l."
+    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: ac-milan); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2002-03 UEFA Champions League final: Juventus 0-0 Milan after extra time (silver goal), Milan won 3-2 on penalties.; 2003 UEFA Super Cup: Milan 1-0 Porto.. R-253: birth 1979-05-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l. Merged duplicate andrea-pirlo-1865. R-255: in the XI or bench printed for intercontinental-cup-2003-milan-v-boca-juniors (2003-12-14) (Milan). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "andres-palop-1973",
@@ -289947,9 +289948,10 @@
       "https://en.wikipedia.org/wiki/2003_UEFA_Super_Cup",
       "https://query.wikidata.org/",
       "https://en.wikipedia.org/wiki/Andriy_Shevchenko",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup"
     ],
-    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: ac-milan); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2002-03 UEFA Champions League final: Juventus 0-0 Milan after extra time (silver goal), Milan won 3-2 on penalties.; 2003 UEFA Super Cup: Milan 1-0 Porto.. R-253: birth 1976-09-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l."
+    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: ac-milan); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2002-03 UEFA Champions League final: Juventus 0-0 Milan after extra time (silver goal), Milan won 3-2 on penalties.; 2003 UEFA Super Cup: Milan 1-0 Porto.. R-253: birth 1976-09-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l. Merged duplicate andriy-shevchenko-1865. R-255: in the XI or bench printed for intercontinental-cup-2003-milan-v-boca-juniors (2003-12-14) (Milan). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "angelos-basinas-1865",
@@ -290409,9 +290411,12 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2004_UEFA_Super_Cup",
       "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Giourkas_Seitaridis"
     ],
-    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the national side he played for in the final. Named in: 2004 UEFA Super Cup: Porto 1-2 Valencia.; UEFA Euro 2004 final: Portugal 0-1 Greece.."
+    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: futebol-clube-do-porto); no Wikipedia article read. Country = the national side he played for in the final. Named in: 2004 UEFA Super Cup: Porto 1-2 Valencia.; UEFA Euro 2004 final: Portugal 0-1 Greece.. Merged duplicate giourkas-seitaridis-1865. R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "hassan-el-fakiri-1977",
@@ -290620,9 +290625,10 @@
       "https://en.wikipedia.org/wiki/2003_UEFA_Champions_League_final",
       "https://query.wikidata.org/",
       "https://en.wikipedia.org/wiki/Kakha_Kaladze",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup"
     ],
-    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: ac-milan); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2002-03 UEFA Champions League final: Juventus 0-0 Milan after extra time (silver goal), Milan won 3-2 on penalties.. R-253: birth 1978-02-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l."
+    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: ac-milan); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2002-03 UEFA Champions League final: Juventus 0-0 Milan after extra time (silver goal), Milan won 3-2 on penalties.. R-253: birth 1978-02-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l. Merged duplicate kakha-kaladze-1865. R-255: in the XI or bench printed for intercontinental-cup-2003-milan-v-boca-juniors (2003-12-14) (Milan). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "kostas-katsouranis-1865",
@@ -290686,9 +290692,11 @@
       "https://en.wikipedia.org/wiki/2004_UEFA_Champions_League_final",
       "https://query.wikidata.org/",
       "https://en.wikipedia.org/wiki/Ludovic_Giuly",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
     ],
-    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: as-monaco-fc); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003-04 UEFA Champions League final: Monaco 0-3 Porto.. R-253: birth 1976-07-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: as-monaco-fc); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2003-04 UEFA Champions League final: Monaco 0-3 Porto.. R-253: birth 1976-07-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo. Merged duplicate ludovic-giuly-1865. R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "maniche-1977",
@@ -290781,9 +290789,12 @@
     "sources": [
       "https://en.wikipedia.org/wiki/2003_UEFA_Champions_League_final",
       "https://en.wikipedia.org/wiki/2003_UEFA_Super_Cup",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Massimo_Ambrosini"
     ],
-    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: ac-milan); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2002-03 UEFA Champions League final: Juventus 0-0 Milan after extra time (silver goal), Milan won 3-2 on penalties.; 2003 UEFA Super Cup: Milan 1-0 Porto.."
+    "notes": "R-254: Wikidata birth date (SPARQL, exact English label, footballer, with a club of his club list that the match page places him at: ac-milan); no Wikipedia article read. Country = the nation of his club (nationality not read). Named in: 2002-03 UEFA Champions League final: Juventus 0-0 Milan after extra time (silver goal), Milan won 3-2 on penalties.; 2003 UEFA Super Cup: Milan 1-0 Porto.. Merged duplicate massimo-ambrosini-1865. R-255: in the XI or bench printed for intercontinental-cup-2003-milan-v-boca-juniors (2003-12-14) (Milan). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "mathieu-flamini-1984",
@@ -291495,9 +291506,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Andrés_Iniesta",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final",
+      "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
     ],
-    "notes": "R-253: birth 1984-05-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+    "notes": "R-253: birth 1984-05-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo. Merged duplicate andres-iniesta-1865. R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "andy-marshall-1975",
@@ -292077,9 +292091,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Harry_Kewell",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
     ],
-    "notes": "R-253: birth 1978-09-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che; 2004-05 2005-0525-champions-league-final-milan-l; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+    "notes": "R-253: birth 1978-09-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che; 2004-05 2005-0525-champions-league-final-milan-l; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha. Merged duplicate harry-kewell-1865. R-255: in the XI or bench printed for fifa-club-world-championship-2005-final-sao-paulo-v-liverpool (2005-12-18) (Liverpool). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "henrik-pedersen-1975",
@@ -292930,9 +292946,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Pepe_Reina",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
     ],
-    "notes": "R-253: birth 1982-08-31 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+    "notes": "R-253: birth 1982-08-31 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha. Merged duplicate pepe-reina-1865. R-255: in the XI or bench printed for fifa-club-world-championship-2005-final-sao-paulo-v-liverpool (2005-12-18) (Liverpool). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "peter-crouch-1981",
@@ -292943,9 +292961,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Peter_Crouch",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
     ],
-    "notes": "R-253: birth 1981-01-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha; England 2005-05-31; England 2005-11-12; England 2006-03-01."
+    "notes": "R-253: birth 1981-01-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha; England 2005-05-31; England 2005-11-12; England 2006-03-01. Merged duplicate peter-crouch-1865. R-255: in the XI or bench printed for fifa-club-world-championship-2005-final-sao-paulo-v-liverpool (2005-12-18) (Liverpool). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "peter-sweeney-1984",
@@ -293279,9 +293299,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Víctor_Valdés",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final",
+      "https://en.wikipedia.org/wiki/V%C3%ADctor_Vald%C3%A9s"
     ],
-    "notes": "R-253: birth 1982-01-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+    "notes": "R-253: birth 1982-01-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo. Merged duplicate victor-valdes-1865. R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "vikash-dhorasoo-1973",
@@ -293331,9 +293354,11 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Xabi_Alonso",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
     ],
-    "notes": "R-253: birth 1981-11-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l; 2005-06 2005-0826-uefa-super-cup-liverpool-cska-; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+    "notes": "R-253: birth 1981-11-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l; 2005-06 2005-0826-uefa-super-cup-liverpool-cska-; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha. Merged duplicate xabi-alonso-1865. R-255: in the XI or bench printed for fifa-club-world-championship-2005-final-sao-paulo-v-liverpool (2005-12-18) (Liverpool). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
     "id": "yakubu-1982",
@@ -293373,5 +293398,2092 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-253: birth 1980-05-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: England 2005-05-28; England 2005-05-31."
+  },
+  {
+    "id": "diego-cagna-1865",
+    "firstName": "Diego",
+    "lastName": "Cagna",
+    "born": "1970-04-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Diego_Cagna"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Boca Juniors) and 4 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "raul-cascini-1865",
+    "firstName": "Raúl",
+    "lastName": "Cascini",
+    "born": "1971-04-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ra%C3%BAl_Cascini"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Boca Juniors) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "carlos-tevez-1865",
+    "firstName": "Carlos",
+    "lastName": "Tevez",
+    "born": "1984-02-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Carlos_Tevez"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Boca Juniors) and 3 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "willy-caballero-1865",
+    "firstName": "Willy",
+    "lastName": "Caballero",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Boca Juniors) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "pablo-jerez-1865",
+    "firstName": "Pablo",
+    "lastName": "Jerez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Boca Juniors) and 3 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "raul-estevez-1865",
+    "firstName": "Raúl",
+    "lastName": "Estévez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Boca Juniors) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "franco-cangele-1865",
+    "firstName": "Franco",
+    "lastName": "Cángele",
+    "born": "1984-07-16",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Franco_C%C3%A1ngele"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Boca Juniors) and 3 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "miguel-caneo-1865",
+    "firstName": "Miguel",
+    "lastName": "Caneo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Boca Juniors) and 3 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "fabio-costa-1865",
+    "firstName": "Fábio",
+    "lastName": "Costa",
+    "born": "1977-11-27",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/F%C3%A1bio_Costa"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "reginaldo-araujo-1865",
+    "firstName": "Reginaldo",
+    "lastName": "Araújo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "alex-santos-1865",
+    "firstName": "",
+    "lastName": "Alex",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "pereira-santos-1865",
+    "firstName": "",
+    "lastName": "Pereira",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "leo-santos-1865",
+    "firstName": "",
+    "lastName": "Léo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "paulo-almeida-1865",
+    "firstName": "Paulo",
+    "lastName": "Almeida",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "renato-santos-1865",
+    "firstName": "",
+    "lastName": "Renato",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "fabiano-santos-1865",
+    "firstName": "",
+    "lastName": "Fabiano",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "diego-santos-1865",
+    "firstName": "",
+    "lastName": "Diego",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ricardo-oliveira-1865",
+    "firstName": "Ricardo",
+    "lastName": "Oliveira",
+    "born": "1980-05-06",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ricardo_Oliveira"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "robinho-santos-1865",
+    "firstName": "",
+    "lastName": "Robinho",
+    "born": "1984-01-25",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Robinho"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "julio-sergio-1865",
+    "firstName": "Júlio",
+    "lastName": "Sérgio",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "alexandre-santos-1865",
+    "firstName": "",
+    "lastName": "Alexandre",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "wellington-santos-1865",
+    "firstName": "",
+    "lastName": "Wellington",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "william-santos-1865",
+    "firstName": "",
+    "lastName": "William",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "nene-santos-1865",
+    "firstName": "",
+    "lastName": "Nenê",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-first-leg-boca-juniors-v-santos (2003-06-25) (Santos) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "douglas-santos-1865",
+    "firstName": "",
+    "lastName": "Douglas",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2003"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2003-final-second-leg-santos-v-boca-juniors (2003-07-02) (Santos). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "pablo-alvarez-1865",
+    "firstName": "Pablo",
+    "lastName": "Álvarez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Boca Juniors) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "pablo-ledesma-1865",
+    "firstName": "Pablo",
+    "lastName": "Ledesma",
+    "born": "1984-02-04",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Pablo_Ledesma"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Boca Juniors) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "iarley-boca-juniors-1865",
+    "firstName": "",
+    "lastName": "Iarley",
+    "born": "1974-03-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Iarley",
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Boca Juniors) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club). Merged duplicate iarley-internacional-1865. R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "wilfredo-caballero-1865",
+    "firstName": "Wilfredo",
+    "lastName": "Caballero",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Boca Juniors) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "diego-crosa-1865",
+    "firstName": "Diego",
+    "lastName": "Crosa",
+    "born": "1976-04-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Diego_Crosa"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Boca Juniors) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "neri-cardozo-1865",
+    "firstName": "Neri",
+    "lastName": "Cardozo",
+    "born": "1986-08-08",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Neri_Cardozo"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "juan-carlos-henao-1865",
+    "firstName": "Juan Carlos",
+    "lastName": "Henao",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "miguel-rojas-1865",
+    "firstName": "Miguel",
+    "lastName": "Rojas",
+    "born": "1977-03-05",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Miguel_Rojas_(footballer)"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "samuel-vanegas-1865",
+    "firstName": "Samuel",
+    "lastName": "Vanegas",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "edgar-catano-1865",
+    "firstName": "Édgar",
+    "lastName": "Cataño",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "john-garcia-1865",
+    "firstName": "John",
+    "lastName": "García",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jhon-viafara-1865",
+    "firstName": "Jhon",
+    "lastName": "Viáfara",
+    "born": "1978-10-27",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jhon_Vi%C3%A1fara"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ruben-velasquez-1865",
+    "firstName": "Rubén",
+    "lastName": "Velásquez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "diego-arango-1865",
+    "firstName": "Diego",
+    "lastName": "Arango",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "elkin-soto-1865",
+    "firstName": "Elkin",
+    "lastName": "Soto",
+    "born": "1980-08-04",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Elkin_Soto"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "arnulfo-valentierra-1865",
+    "firstName": "Arnulfo",
+    "lastName": "Valentierra",
+    "born": "1974-08-16",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Arnulfo_Valentierra"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jorge-agudelo-1865",
+    "firstName": "Jorge",
+    "lastName": "Agudelo",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "juan-carlos-gonzalez-once-caldas-1865",
+    "firstName": "Juan Carlos",
+    "lastName": "González",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jefrey-diaz-1865",
+    "firstName": "Jefrey",
+    "lastName": "Díaz",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jonathan-fabbro-1865",
+    "firstName": "Jonathan",
+    "lastName": "Fabbro",
+    "born": "1982-01-16",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jonathan_Fabbro"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "herly-alcazar-1865",
+    "firstName": "Herly",
+    "lastName": "Alcázar",
+    "born": "1976-10-30",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Herly_Alc%C3%A1zar"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "raul-marin-1865",
+    "firstName": "Raúl",
+    "lastName": "Marín",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "javier-araujo-1865",
+    "firstName": "Javier",
+    "lastName": "Araujo",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "wilmer-ortegon-1865",
+    "firstName": "Wilmer",
+    "lastName": "Ortegón",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-first-leg-boca-juniors-v-once-caldas (2004-06-23) (Once Caldas) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "dayro-moreno-1865",
+    "firstName": "Dayro",
+    "lastName": "Moreno",
+    "born": "1985-09-16",
+    "country": "colombia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Dayro_Moreno"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-second-leg-once-caldas-v-boca-juniors (2004-07-01) (Once Caldas) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "fabian-vargas-1865",
+    "firstName": "Fabián",
+    "lastName": "Vargas",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-second-leg-once-caldas-v-boca-juniors (2004-07-01) (Boca Juniors) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "alfredo-cascini-1865",
+    "firstName": "Alfredo",
+    "lastName": "Cascini",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2004"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2004-final-second-leg-once-caldas-v-boca-juniors (2004-07-01) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "diego-athletico-paranaense-1865",
+    "firstName": "",
+    "lastName": "Diego",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jancarlos-athletico-paranaense-1865",
+    "firstName": "",
+    "lastName": "Jancarlos",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "danilo-athletico-paranaense-1865",
+    "firstName": "",
+    "lastName": "Danilo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "durval-athletico-paranaense-1865",
+    "firstName": "",
+    "lastName": "Durval",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "marcao-athletico-paranaense-1865",
+    "firstName": "",
+    "lastName": "Marcão",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "cocito-athletico-paranaense-1865",
+    "firstName": "",
+    "lastName": "Cocito",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "alan-bahia-1865",
+    "firstName": "Alan",
+    "lastName": "Bahia",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "fernandinho-athletico-paranaense-1865",
+    "firstName": "",
+    "lastName": "Fernandinho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "fabricio-athletico-paranaense-1865",
+    "firstName": "",
+    "lastName": "Fabrício",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "lima-athletico-paranaense-1865",
+    "firstName": "",
+    "lastName": "Lima",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "aloisio-athletico-paranaense-1865",
+    "firstName": "",
+    "lastName": "Aloísio",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "tiago-cardoso-1865",
+    "firstName": "Tiago",
+    "lastName": "Cardoso",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "rodrigo-almeida-1865",
+    "firstName": "Rodrigo",
+    "lastName": "Almeida",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "tiago-vieira-1865",
+    "firstName": "Tiago",
+    "lastName": "Vieira",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "andre-rocha-1865",
+    "firstName": "André",
+    "lastName": "Rocha",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "cleo-athletico-paranaense-1865",
+    "firstName": "",
+    "lastName": "Cléo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "evandro-athletico-paranaense-1865",
+    "firstName": "",
+    "lastName": "Evandro",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ticao-athletico-paranaense-1865",
+    "firstName": "",
+    "lastName": "Ticão",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (Athletico Paranaense) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "cicinho-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Cicinho",
+    "born": "1980-06-24",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Cicinho"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "fabao-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Fabão",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 4 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "diego-lugano-1865",
+    "firstName": "Diego",
+    "lastName": "Lugano",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 4 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "alex-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Alex",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "junior-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Júnior",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 4 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "mineiro-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Mineiro",
+    "born": "1975-08-02",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mineiro_(footballer,_born_1975)"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 4 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "josue-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Josué",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 3 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "danilo-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Danilo",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 4 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "luizao-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Luizão",
+    "born": "1975-11-14",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luiz%C3%A3o_(footballer,_born_1975)"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "amoroso-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Amoroso",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "roger-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Roger",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "edcarlos-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Edcarlos",
+    "born": "1985-05-10",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Edcarlos"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 4 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "fabio-santos-1865",
+    "firstName": "Fábio",
+    "lastName": "Santos",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ale-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Alê",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "renan-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Renan",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "souza-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Souza",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 3 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "diego-tardelli-1865",
+    "firstName": "Diego",
+    "lastName": "Tardelli",
+    "born": "1985-05-10",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Diego_Tardelli"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-first-leg-atletico-paranaense-v-sao-paulo (2005-07-06) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "marco-antonio-sao-paulo-1865",
+    "firstName": "Marco",
+    "lastName": "Antônio",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2005"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2005-final-second-leg-sao-paulo-v-atletico-paranaense (2005-07-14) (São Paulo). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "leandro-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Leandro",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "bosco-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Bosco",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "aloisio-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Aloísio",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (São Paulo) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ilsinho-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Ilsinho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "alex-silva-1865",
+    "firstName": "Alex",
+    "lastName": "Silva",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "thiago-ribeiro-1865",
+    "firstName": "Thiago",
+    "lastName": "Ribeiro",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "richarlyson-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Richarlyson",
+    "born": "1982-12-27",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Richarlyson"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "lenilson-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Lenílson",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (São Paulo) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "clemer-internacional-1865",
+    "firstName": "",
+    "lastName": "Clemer",
+    "born": "1968-10-20",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Clemer"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "fabinho-internacional-1865",
+    "firstName": "",
+    "lastName": "Fabinho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "bolivar-internacional-1865",
+    "firstName": "",
+    "lastName": "Bolívar",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "fabiano-eller-1865",
+    "firstName": "Fabiano",
+    "lastName": "Eller",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "edinho-internacional-1865",
+    "firstName": "",
+    "lastName": "Edinho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ceara-internacional-1865",
+    "firstName": "",
+    "lastName": "Ceará",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "tinga-internacional-1865",
+    "firstName": "",
+    "lastName": "Tinga",
+    "born": "1978-01-13",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Tinga_(footballer,_born_1978)"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jorge-wagner-1865",
+    "firstName": "Jorge",
+    "lastName": "Wagner",
+    "born": "1978-11-17",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jorge_Wagner"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "alex-internacional-1865",
+    "firstName": "",
+    "lastName": "Alex",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "rafael-sobis-1865",
+    "firstName": "Rafael",
+    "lastName": "Sóbis",
+    "born": "1985-06-17",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Rafael_S%C3%B3bis"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "fernandao-internacional-1865",
+    "firstName": "",
+    "lastName": "Fernandão",
+    "born": "1978-03-18",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fernand%C3%A3o_(footballer,_born_1978)"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "marcelo-boeck-1865",
+    "firstName": "Marcelo",
+    "lastName": "Boeck",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "perdigao-internacional-1865",
+    "firstName": "",
+    "lastName": "Perdigão",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "indio-internacional-1865",
+    "firstName": "",
+    "lastName": "Índio",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 2 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "michel-internacional-1865",
+    "firstName": "",
+    "lastName": "Michel",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "wason-renteria-1865",
+    "firstName": "Wason",
+    "lastName": "Rentería",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "wellington-monteiro-1865",
+    "firstName": "Wellington",
+    "lastName": "Monteiro",
+    "born": "1978-09-07",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Wellington_Monteiro"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-first-leg-sao-paulo-v-internacional (2006-08-09) (Internacional) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "renan-internacional-1865",
+    "firstName": "",
+    "lastName": "Renan",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-second-leg-internacional-v-sao-paulo (2006-08-16) (Internacional). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "edigle-internacional-1865",
+    "firstName": "",
+    "lastName": "Ediglê",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-second-leg-internacional-v-sao-paulo (2006-08-16) (Internacional). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "adriano-gabiru-1865",
+    "firstName": "Adriano",
+    "lastName": "Gabiru",
+    "born": "1977-08-11",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Adriano_Gabiru"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-second-leg-internacional-v-sao-paulo (2006-08-16) (Internacional) and 1 other staged line-up(s). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "alex-dias-1865",
+    "firstName": "Alex",
+    "lastName": "Dias",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-second-leg-internacional-v-sao-paulo (2006-08-16) (São Paulo). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ramalho-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Ramalho",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2006"
+    ],
+    "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-second-leg-internacional-v-sao-paulo (2006-08-16) (São Paulo). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "dida-milan-1865",
+    "firstName": "",
+    "lastName": "Dida",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2003-milan-v-boca-juniors (2003-12-14) (Milan). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "cafu-milan-1865",
+    "firstName": "",
+    "lastName": "Cafu",
+    "born": "1970-06-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Cafu"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2003-milan-v-boca-juniors (2003-12-14) (Milan). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "kaka-milan-1865",
+    "firstName": "",
+    "lastName": "Kaká",
+    "born": "1982-04-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Kak%C3%A1"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2003-milan-v-boca-juniors (2003-12-14) (Milan). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "serginho-milan-1865",
+    "firstName": "",
+    "lastName": "Serginho",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2003-milan-v-boca-juniors (2003-12-14) (Milan). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "matias-donnet-1865",
+    "firstName": "Matías",
+    "lastName": "Donnet",
+    "born": "1980-04-18",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mat%C3%ADas_Donnet"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2003-milan-v-boca-juniors (2003-12-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "roberto-colautti-1865",
+    "firstName": "Roberto",
+    "lastName": "Colautti",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2003-milan-v-boca-juniors (2003-12-14) (Boca Juniors). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "pedro-emanuel-1865",
+    "firstName": "Pedro",
+    "lastName": "Emanuel",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "costinha-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Costinha",
+    "born": "1974-12-01",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Costinha"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ricardo-costa-1865",
+    "firstName": "Ricardo",
+    "lastName": "Costa",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "maniche-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Maniche",
+    "born": "1977-11-11",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Maniche"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "derlei-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Derlei",
+    "born": "1975-07-14",
+    "country": "portugal",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Derlei"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "diego-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Diego",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "luis-fabiano-1865",
+    "firstName": "Luís",
+    "lastName": "Fabiano",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "nuno-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Nuno",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "pepe-fc-porto-1865",
+    "firstName": "",
+    "lastName": "Pepe",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jose-bosingwa-1865",
+    "firstName": "José",
+    "lastName": "Bosingwa",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "cesar-peixoto-1865",
+    "firstName": "César",
+    "lastName": "Peixoto",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ricardo-quaresma-1865",
+    "firstName": "Ricardo",
+    "lastName": "Quaresma",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "helder-postiga-1865",
+    "firstName": "Hélder",
+    "lastName": "Postiga",
+    "born": "1865",
+    "country": "portugal",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (FC Porto). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ruben-velazquez-1865",
+    "firstName": "Rubén",
+    "lastName": "Velázquez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (Once Caldas). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "roller-cambindo-1865",
+    "firstName": "Roller",
+    "lastName": "Cambindo",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (Once Caldas). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "edwin-garcia-1865",
+    "firstName": "Edwin",
+    "lastName": "García",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (Once Caldas). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "antonio-de-nigris-1865",
+    "firstName": "Antonio de",
+    "lastName": "Nigris",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (Once Caldas). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "leopoldo-jimenez-1865",
+    "firstName": "Leopoldo",
+    "lastName": "Jiménez",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (Once Caldas). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "jeffrey-diaz-1865",
+    "firstName": "Jeffrey",
+    "lastName": "Díaz",
+    "born": "1865",
+    "country": "colombia",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_Intercontinental_Cup"
+    ],
+    "notes": "R-255: in the XI or bench printed for intercontinental-cup-2004-porto-v-once-caldas (2004-12-12) (Once Caldas). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "grafite-sao-paulo-1865",
+    "firstName": "",
+    "lastName": "Grafite",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-championship-2005-final-sao-paulo-v-liverpool (2005-12-18) (São Paulo). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "stephen-warnock-1865",
+    "firstName": "Stephen",
+    "lastName": "Warnock",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-championship-2005-final-sao-paulo-v-liverpool (2005-12-18) (Liverpool). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "mohamed-sissoko-1865",
+    "firstName": "Mohamed",
+    "lastName": "Sissoko",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-championship-2005-final-sao-paulo-v-liverpool (2005-12-18) (Liverpool). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "luis-garcia-liverpool-1865",
+    "firstName": "Luis",
+    "lastName": "García",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-championship-2005-final-sao-paulo-v-liverpool (2005-12-18) (Liverpool). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "florent-sinama-pongolle-1865",
+    "firstName": "Florent",
+    "lastName": "Sinama Pongolle",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship",
+      "https://en.wikipedia.org/wiki/2005_FIFA_Club_World_Championship_final"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-championship-2005-final-sao-paulo-v-liverpool (2005-12-18) (Liverpool). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "alexandre-pato-1865",
+    "firstName": "Alexandre",
+    "lastName": "Pato",
+    "born": "1989-09-02",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Alexandre_Pato"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (Internacional). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "luiz-adriano-1865",
+    "firstName": "Luiz",
+    "lastName": "Adriano",
+    "born": "1987-04-12",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luiz_Adriano"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (Internacional). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "thiago-motta-1865",
+    "firstName": "Thiago",
+    "lastName": "Motta",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "deco-fc-barcelona-1865",
+    "firstName": "",
+    "lastName": "Deco",
+    "born": "1977-08-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Deco"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "ronaldinho-fc-barcelona-1865",
+    "firstName": "",
+    "lastName": "Ronaldinho",
+    "born": "1980-03-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ronaldinho"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "eiur-gujohnsen-1865",
+    "firstName": "Eiður",
+    "lastName": "Guðjohnsen",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "xavi-fc-barcelona-1865",
+    "firstName": "",
+    "lastName": "Xavi",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
+  },
+  {
+    "id": "santiago-ezquerro-1865",
+    "firstName": "Santiago",
+    "lastName": "Ezquerro",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-255: in the XI or bench printed for fifa-club-world-cup-2006-final-internacional-v-barcelona (2006-12-17) (FC Barcelona). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   }
 ]
