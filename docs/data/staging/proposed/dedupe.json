@@ -757,5 +757,200 @@
       "https://londonhearts.com/scores/games/190004251.html"
     ],
     "notes": "R-66: no page found; Alexander R Hood (Hearts, Nov 1900) and Alex Robertson Hood (St Bernard's 1899-1902) share the name and the Edinburgh clubs."
+  },
+  {
+    "keep": "tommy-clare-1865-2",
+    "drop": "tommy-clare-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Clare"
+    ],
+    "notes": "R-71: Stoke, Manchester City 1897, Port Vale 1898.",
+    "applied": true
+  },
+  {
+    "keep": "dick-ray-1865",
+    "drop": "dick-ray-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Ray"
+    ],
+    "notes": "R-71: Port Vale 1894, Manchester City 1896-1900.",
+    "applied": true
+  },
+  {
+    "keep": "alec-wallace-1865",
+    "drop": "alec-wallace-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Wallace"
+    ],
+    "notes": "R-71: Ardwick and Small Heath.",
+    "applied": true
+  },
+  {
+    "keep": "albert-boardman-1865",
+    "drop": "albert-boardman-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Boardman"
+    ],
+    "notes": "R-71: page shows Stoke only; Port Vale 1894-95 and Stoke 1895-96 staged."
+  },
+  {
+    "keep": "lucien-boullemier-1865-2",
+    "drop": "lucien-boullemier-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucien_Boullemier"
+    ],
+    "notes": "R-71: Stoke and Burslem Port Vale.",
+    "applied": true
+  },
+  {
+    "keep": "billy-eardley-1865",
+    "drop": "billy-eardley-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Eardley"
+    ],
+    "notes": "R-71: Burslem Port Vale and Stoke.",
+    "applied": true
+  },
+  {
+    "keep": "billy-heames-1865",
+    "drop": "billy-heames-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Heames"
+    ],
+    "notes": "R-71: Burslem Port Vale and Stoke.",
+    "applied": true
+  },
+  {
+    "keep": "g-s-eccles-1865",
+    "drop": "george-eccles-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Samuel_Eccles"
+    ],
+    "notes": "R-71: same Port Vale half-back in 1893-94 and 1894-95 under initials."
+  },
+  {
+    "keep": "george-eccles-1865",
+    "drop": "g-eccles-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Samuel_Eccles"
+    ],
+    "notes": "R-71: same Port Vale half-back in 1894-95 and 1895-96 under initials."
+  },
+  {
+    "keep": "ted-mcdonald-1865",
+    "drop": "ted-mcdonald-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_McDonald_(footballer)"
+    ],
+    "notes": "R-71: Stoke, Burslem Port Vale, Notts County.",
+    "applied": true
+  },
+  {
+    "keep": "alex-raisbeck-1865",
+    "drop": "alex-raisbeck-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Raisbeck"
+    ],
+    "notes": "R-71: Hibernian, Stoke 1897-98, Liverpool 1898-1909.",
+    "applied": true
+  },
+  {
+    "keep": "thomas-robertson-1865-2",
+    "drop": "tom-robertson-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Robertson_(footballer,_born_1877)"
+    ],
+    "notes": "R-71: Stoke, Liverpool, Southampton.",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-stevenson-1865",
+    "drop": "jimmy-stevenson-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Stevenson"
+    ],
+    "notes": "R-71: Derby County, Newcastle United, Grimsby.",
+    "applied": true
+  },
+  {
+    "keep": "abe-hartley-1865",
+    "drop": "abe-hartley-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abe_Hartley"
+    ],
+    "notes": "R-71: Everton and Liverpool.",
+    "applied": true
+  },
+  {
+    "keep": "jack-cox-1865",
+    "drop": "jack-cox-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Cox_(footballer)"
+    ],
+    "notes": "R-71: Liverpool and Blackpool.",
+    "applied": true
+  },
+  {
+    "keep": "sam-donnelly-1865",
+    "drop": "sam-donnelly-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Donnelly"
+    ],
+    "notes": "R-71: Notts County and Blackpool.",
+    "applied": true
+  },
+  {
+    "keep": "dan-bruce-1865",
+    "drop": "daniel-bruce-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Bruce_(footballer,_born_1868)"
+    ],
+    "notes": "R-71: Notts County and Small Heath.",
+    "applied": true
+  },
+  {
+    "keep": "bob-birket-1865",
+    "drop": "bob-birkett-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Birket"
+    ],
+    "notes": "R-71: Blackpool 1896-1906 under two spellings.",
+    "applied": true
+  },
+  {
+    "keep": "billie-gillespie-1865",
+    "drop": "billy-gillespie-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billie_Gillespie"
+    ],
+    "notes": "R-71: one Manchester City Gillespie in 1896-98; spelling differs."
+  },
+  {
+    "keep": "jimmy-stott-1865",
+    "drop": "james-stott-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Stott"
+    ],
+    "notes": "R-71: Wikipedia lists Jimmy Stott in both the Liverpool and Newcastle categories."
   }
 ]
