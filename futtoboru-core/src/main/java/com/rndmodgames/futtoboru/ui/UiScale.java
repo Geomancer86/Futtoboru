@@ -17,6 +17,10 @@ import com.kotcrab.vis.ui.widget.VisScrollPane;
  * {@link #AUTO} (the default) follows the monitor's OS content scale rounded to 1 or 2 (Windows 200% gives 2x), else
  * 2x when the window still leaves {@value #MIN_LOGICAL_WIDTH}x{@value #MIN_LOGICAL_HEIGHT} logical pixels.
  *
+ * <p>PT1-03: whatever the setting (Auto or a fixed 2x), the scale in use never leaves fewer than the 1280x720 design
+ * pixels the screens are laid out for: a maximized 2560x1377 window (2560x1440 monitor, taskbar) or a 1280x720 window
+ * on a 200% monitor gets 1x, else the game screen ran past the bottom and right edges.
+ *
  * <p>Every screen builds its stage with {@code new Stage(UiScale.newViewport())} and calls
  * {@link #updateStageViewport(Stage, int, int)} from {@code resize}. Content that may not fit at 2x goes in
  * {@link #addOverflowScroll(Stage, Actor)} (or one of the overflow scroll panes) instead of {@code setFillParent}.
@@ -34,9 +38,9 @@ public final class UiScale {
     public static final int MIN_HEIGHT = 720;
     public static final String DEFAULT_RESOLUTION = MIN_WIDTH + "x" + MIN_HEIGHT;
 
-    /** Auto picks 2x on a 100% monitor only when this logical window remains (half of 1920x1080) */
-    public static final int MIN_LOGICAL_WIDTH = 960;
-    public static final int MIN_LOGICAL_HEIGHT = 540;
+    /** PT1-03: a scale is used only when the window keeps this logical size (the 1280x720 design size, D18) */
+    public static final int MIN_LOGICAL_WIDTH = MIN_WIDTH;
+    public static final int MIN_LOGICAL_HEIGHT = MIN_HEIGHT;
 
     /** the saved setting: {@link #AUTO} or one of {@link #PRESET_SCALES} */
     private static float setting = AUTO;
@@ -77,12 +81,31 @@ public final class UiScale {
         systemScale = scale > 0f && !Float.isNaN(scale) ? scale : 1f;
     }
 
-    /** the scale in use now: the fixed step, or what Auto picks for this monitor and window */
+    /**
+     * the scale in use now: the fixed step, or what Auto picks for this monitor and window; never more than the
+     * window can hold at {@value #MIN_LOGICAL_WIDTH}x{@value #MIN_LOGICAL_HEIGHT} logical pixels (PT1-03)
+     */
     public static float currentScale() {
         if (!isAuto(setting)) {
-            return setting;
+            if (Gdx.graphics == null) {
+                return setting;
+            }
+            return fitToWindow(setting, Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
         }
         return currentAutoScale();
+    }
+
+    /**
+     * PT1-03: {@code scale}, lowered to the largest integer step that still leaves the window
+     * {@value #MIN_LOGICAL_WIDTH}x{@value #MIN_LOGICAL_HEIGHT} logical pixels (never below 1x); unchanged without a
+     * window size (0 when minimized).
+     */
+    public static float fitToWindow(float scale, int width, int height) {
+        if (width <= 0 || height <= 0) {
+            return scale;
+        }
+        float fitting = Math.max(1f, Math.min(width / MIN_LOGICAL_WIDTH, height / MIN_LOGICAL_HEIGHT));
+        return Math.min(scale, fitting);
     }
 
     /** what Auto picks for this monitor and window right now (1 without a window, e.g. headless tests) */
@@ -95,9 +118,9 @@ public final class UiScale {
     }
 
     /**
-     * Auto: the monitor's OS scale rounded to 1 or 2 (a 2880x1800 laptop at Windows 200% gives 2x whatever the
-     * window); on a 100% monitor 2x when the window keeps {@value #MIN_LOGICAL_WIDTH}x{@value #MIN_LOGICAL_HEIGHT}
-     * logical pixels at 2x, else 1x.
+     * Auto: the monitor's OS scale rounded to 1 or 2 (a 2880x1800 laptop at Windows 200% gives 2x); on a 100% monitor
+     * 2x when the window is large. Either way 2x only when the window keeps {@value #MIN_LOGICAL_WIDTH}x
+     * {@value #MIN_LOGICAL_HEIGHT} logical pixels at 2x, else 1x (PT1-03: {@link #fitToWindow}).
      *
      * @param systemScale     the monitor's OS content scale (1 = 100%)
      * @param backBufferScale back-buffer pixels per window unit: 2 on macOS Retina, where the OS already scales the
@@ -108,7 +131,7 @@ public final class UiScale {
     public static float autoScale(float systemScale, float backBufferScale, int width, int height) {
         float notYetApplied = systemScale / Math.max(1f, backBufferScale);
         if (Math.round(notYetApplied) >= 2) {
-            return 2f;
+            return fitToWindow(2f, width, height);
         }
         return width / 2 >= MIN_LOGICAL_WIDTH && height / 2 >= MIN_LOGICAL_HEIGHT ? 2f : 1f;
     }

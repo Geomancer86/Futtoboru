@@ -50,32 +50,48 @@ class UiScaleTest {
 
     @Test
     void autoFollowsHiDpiMonitorRoundedToOneOrTwo() {
-        // a 2880x1800 laptop at Windows 200%: 2x whatever the window
-        assertEquals(2f, UiScale.autoScale(2f, 1f, 1280, 720), 0f);
+        // a 2880x1800 laptop at Windows 200%: 2x when the window holds 1280x720 logical pixels at 2x
         assertEquals(2f, UiScale.autoScale(2f, 1f, 2880, 1800), 0f);
+        assertEquals(2f, UiScale.autoScale(2f, 1f, 2880, 1659), 0f);
         // 150% and 175% round to 2, 125% to 1 (then the window decides)
-        assertEquals(2f, UiScale.autoScale(1.5f, 1f, 1280, 720), 0f);
-        assertEquals(2f, UiScale.autoScale(1.75f, 1f, 1280, 720), 0f);
+        assertEquals(2f, UiScale.autoScale(1.5f, 1f, 2560, 1440), 0f);
+        assertEquals(2f, UiScale.autoScale(1.75f, 1f, 2560, 1440), 0f);
         assertEquals(1f, UiScale.autoScale(1.25f, 1f, 1280, 720), 0f);
-        // never above 2x: the atlas only has crisp integer steps and 1280x720 must stay usable
+        // never above 2x: the atlas only has crisp integer steps
         assertEquals(2f, UiScale.autoScale(4f, 1f, 3840, 2160), 0f);
     }
 
     @Test
-    void autoOnNormalMonitorKeeps960x540Logical() {
-        assertEquals(2f, UiScale.autoScale(1f, 1f, 1920, 1080), 0f);
+    void autoNeverLeavesLessThan1280x720Logical() {
+        // PT1-03: a 1280x720 window on a 200% monitor stays 1x (2x left 640x360 and the game screen ran off it)
+        assertEquals(1f, UiScale.autoScale(2f, 1f, 1280, 720), 0f);
+        assertEquals(1f, UiScale.autoScale(1.5f, 1f, 1280, 720), 0f);
+        // PT1-03: the producer's maximize, 2560x1440 monitor minus taskbar and title: 2x left 1280x688
+        assertEquals(1f, UiScale.autoScale(1f, 1f, 2560, 1377), 0f);
+        assertEquals(1f, UiScale.autoScale(2f, 1f, 2560, 1377), 0f);
+        assertEquals(1f, UiScale.autoScale(1f, 1f, 1920, 1080), 0f);
         assertEquals(2f, UiScale.autoScale(1f, 1f, 2560, 1440), 0f);
         assertEquals(1f, UiScale.autoScale(1f, 1f, 1280, 720), 0f);
-        assertEquals(1f, UiScale.autoScale(1f, 1f, 1280, 1024), 0f);
-        assertEquals(1f, UiScale.autoScale(1f, 1f, 1919, 1080), 0f);
-        assertEquals(1f, UiScale.autoScale(1f, 1f, 1920, 1079), 0f);
+        assertEquals(1f, UiScale.autoScale(1f, 1f, 2559, 1440), 0f);
+        assertEquals(1f, UiScale.autoScale(1f, 1f, 2560, 1439), 0f);
+    }
+
+    @Test
+    void aFixedScaleIsCappedToTheWindow() {
+        assertEquals(1f, UiScale.fitToWindow(2f, 1280, 720), 0f);
+        assertEquals(1f, UiScale.fitToWindow(2f, 2560, 1377), 0f);
+        assertEquals(2f, UiScale.fitToWindow(2f, 2560, 1440), 0f);
+        assertEquals(1f, UiScale.fitToWindow(1f, 2560, 1440), 0f);
+        // minimized (0x0): no change, the next resize decides
+        assertEquals(2f, UiScale.fitToWindow(2f, 0, 0), 0f);
     }
 
     @Test
     void autoDoesNotApplyARetinaScaleTwice() {
         // macOS Retina: the OS already draws the window at 2x (back buffer twice the window), content scale 2
         assertEquals(1f, UiScale.autoScale(2f, 2f, 1280, 720), 0f);
-        assertEquals(2f, UiScale.autoScale(2f, 2f, 1920, 1080), 0f);
+        assertEquals(1f, UiScale.autoScale(2f, 2f, 1920, 1080), 0f);
+        assertEquals(2f, UiScale.autoScale(2f, 2f, 2560, 1440), 0f);
     }
 
     @Test

@@ -324,9 +324,14 @@ public class MainGameMenuTable extends VisTable {
                 .size(size).padRight(UiTheme.space("sm"));
         VisTable names = new VisTable();
         names.defaults().left();
-        names.add(new Label(title, skin.headingTextStyle)).row();
+        // PT1-03: a long club name ends in "..." before the top bar runs past the window at 1280x720
+        Label titleLabel = new Label(title, skin.headingTextStyle);
+        titleLabel.setEllipsis(true);
+        names.add(titleLabel).minWidth(UiTheme.size("col.long")).row();
         if (club != null && owner != null) {
-            names.add(new Label(owner, skin.smallDimStyle)).row();
+            Label ownerLabel = new Label(owner, skin.smallDimStyle);
+            ownerLabel.setEllipsis(true);
+            names.add(ownerLabel).minWidth(UiTheme.size("col.short")).row();
         }
         identity.add(names).left();
     }
@@ -343,10 +348,15 @@ public class MainGameMenuTable extends VisTable {
         if (facts.getChildren().size == 0) {
             facts.defaults().right();
             fixtureLabel.setEllipsis(true);
+            balanceLabel.setEllipsis(true);
             fixtureLabel.setAlignment(com.badlogic.gdx.utils.Align.right);
             balanceLabel.setAlignment(com.badlogic.gdx.utils.Align.right);
-            facts.add(balanceLabel).right().width(UiTheme.size("col.club")).row();
-            facts.add(fixtureLabel).right().width(UiTheme.size("col.club")); // long names end in "..." (1280x720)
+            // PT1-03: full width when the window has room, narrower (long names end in "...") before the top bar
+            // runs past the window at 1280x720
+            float wide = UiTheme.size("col.club");
+            float narrow = UiTheme.size("col.long");
+            facts.add(balanceLabel).right().prefWidth(wide).minWidth(narrow).row();
+            facts.add(fixtureLabel).right().prefWidth(wide).minWidth(narrow);
         }
         facts.setVisible(club != null);
         if (club == null) {
