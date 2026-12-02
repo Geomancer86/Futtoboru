@@ -1,0 +1,56 @@
+[
+  {
+    "club": "newton-heath",
+    "players": [
+      "david-gaskell-1940",
+      "tony-dunne-1941",
+      "noel-cantwell-1932",
+      "paddy-crerand-1939",
+      "bill-foulkes-1932",
+      "maurice-setters-1936",
+      "johnny-giles-1940",
+      "albert-quixall-1933",
+      "david-herd-1934",
+      "denis-law-1940",
+      "bobby-charlton-1937"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-175: the XI of the 1963 FA Cup final only (Manchester United, the staged club newton-heath; Matt Busby; Noel Cantwell captain). Winners 3-1 v Leicester City. Headings correct on the page; event fa-1963-cup-final-manchester-united-leicester-city."
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "gordon-banks-1937",
+      "john-sjoberg-1941",
+      "richie-norman-1935",
+      "frank-mclintock-1939",
+      "ian-king-1937",
+      "colin-appleton-1936",
+      "howard-riley-1938",
+      "graham-cross-1943",
+      "ken-keyworth-1934",
+      "dave-gibson-1938",
+      "mike-stringfellow-1943"
+    ],
+    "ground": "filbert-street",
+    "notes": "R-175: the XI of the 1963 FA Cup final only (Leicester City, the staged club leicester-fosse; Matt Gillies; Colin Appleton captain). Beaten finalists 1-3. Event fa-1963-cup-final-manchester-united-leicester-city."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "bill-brown-1931",
+      "peter-baker-1931",
+      "maurice-norman-1934",
+      "ron-henry-1934",
+      "danny-blanchflower-1926",
+      "tony-marchi-1933",
+      "john-white-1937",
+      "cliff-jones-1935",
+      "jimmy-greaves-1940",
+      "bobby-smith-1933",
+      "terry-dyson-1934"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-175: the XI of the 1963 Cup Winners' Cup final only (Bill Nicholson; Danny Blanchflower captain). Winners 5-1 v Atletico Madrid, Rotterdam, 15 May 1963. The page prints this XI without a heading (the Atletico XI sits under the Tottenham heading); event press-1963-0515-cup-winners-cup-final-tottenham-hotspur-atletico-madrid."
+  }
+]

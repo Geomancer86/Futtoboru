@@ -1,0 +1,38 @@
+[
+  {
+    "club": "everton",
+    "players": [
+      "gordon-west-1943",
+      "tommy-wright-1944",
+      "ray-wilson-1934",
+      "jim-gabriel-1865",
+      "brian-labone-1940",
+      "brian-harris-1935",
+      "alex-scott-1936",
+      "mike-trebilcock-1944",
+      "alex-young-1937",
+      "colin-harvey-1944",
+      "derek-temple-1938"
+    ],
+    "ground": "goodison-park",
+    "notes": "R-175: the XI of the 1966 FA Cup final only (Harry Catterick; Brian Labone captain). Winners 3-2 v Sheffield Wednesday. The page prints this XI under the heading Sheffield Wednesday; assigned by scorers and managers; event fa-1966-cup-final-everton-sheffield-wednesday."
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "ron-springett-1935",
+      "wilf-smith-1946",
+      "don-megson-1936",
+      "peter-eustace-1944",
+      "sam-ellis-1946",
+      "gerry-young-1936",
+      "graham-pugh-1948",
+      "john-fantham-1939",
+      "jim-mccalliog-1946",
+      "david-ford-1945",
+      "john-quinn-1938"
+    ],
+    "ground": "owlerton-hillsborough",
+    "notes": "R-175: the XI of the 1966 FA Cup final only (Alan Brown; Don Megson captain). Beaten finalists 2-3. The page prints this XI without a heading; event fa-1966-cup-final-everton-sheffield-wednesday."
+  }
+]

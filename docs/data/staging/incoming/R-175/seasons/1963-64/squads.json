@@ -1,0 +1,38 @@
+[
+  {
+    "club": "west-ham-united",
+    "players": [
+      "jim-standen-1935",
+      "john-bond-1932",
+      "jack-burkett-1942",
+      "eddie-bovington-1941",
+      "ken-brown-1934",
+      "bobby-moore-1941",
+      "peter-brabrook-1937",
+      "ronnie-boyce-1943",
+      "johnny-byrne-1939",
+      "geoff-hurst-1941",
+      "john-sissons-1945"
+    ],
+    "ground": "boleyn-ground-upton-park",
+    "notes": "R-175: the XI of the 1964 FA Cup final only (Ron Greenwood; Bobby Moore captain). Winners 3-2 v Preston North End. The page prints this XI without a heading; event fa-1964-cup-final-west-ham-united-preston-north-end."
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "alan-kelly-1936",
+      "george-ross-1943",
+      "jim-smith-1937",
+      "nobby-lawton-1940",
+      "tony-singleton-1936",
+      "howard-kendall-1946",
+      "dave-wilson-1942",
+      "alec-ashworth-1939",
+      "alex-dawson-1940",
+      "alan-spavin-1942",
+      "doug-holden-1930"
+    ],
+    "ground": "deepdale",
+    "notes": "R-175: the XI of the 1964 FA Cup final only (Jimmy Milne; Nobby Lawton captain). Beaten finalists 2-3. The page prints this XI under the heading West Ham United; assigned by scorers and managers; event fa-1964-cup-final-west-ham-united-preston-north-end."
+  }
+]

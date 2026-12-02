@@ -1,0 +1,73 @@
+[
+  {
+    "club": "liverpool",
+    "players": [
+      "tommy-lawrence-1940",
+      "chris-lawler-1943",
+      "tommy-smith-1945",
+      "ron-yeats-1937",
+      "gerry-byrne-1938",
+      "ian-callaghan-1942",
+      "geoff-strong-1937",
+      "willie-stevenson-1939",
+      "peter-thompson-1942",
+      "roger-hunt-1938",
+      "ian-st-john-1938"
+    ],
+    "ground": "anfield",
+    "notes": "R-175: the XI of the 1965 FA Cup final only (Bill Shankly; Ron Yeats captain). Winners 2-1 a.e.t. v Leeds United. The page prints this XI without a heading; event fa-1965-cup-final-liverpool-leeds-united."
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "gary-sprake-1945",
+      "paul-reaney-1944",
+      "jack-charlton-1935",
+      "norman-hunter-1943",
+      "willie-bell-1937",
+      "johnny-giles-1940",
+      "billy-bremner-1942",
+      "bobby-collins-1931",
+      "albert-johanneson-1940",
+      "jim-storrie-1940",
+      "alan-peacock-1937"
+    ],
+    "ground": "elland-road",
+    "notes": "R-175: the XI of the 1965 FA Cup final only (Don Revie; Bobby Collins captain). Beaten finalists 1-2 a.e.t. The page prints this XI under the heading Liverpool; assigned by scorers and managers; event fa-1965-cup-final-liverpool-leeds-united."
+  },
+  {
+    "club": "west-ham-united",
+    "players": [
+      "jim-standen-1935",
+      "joe-kirkup-1939",
+      "jack-burkett-1942",
+      "martin-peters-1943",
+      "ken-brown-1934",
+      "bobby-moore-1941",
+      "alan-sealey-1942",
+      "ronnie-boyce-1943",
+      "geoff-hurst-1941",
+      "brian-dear-1943",
+      "john-sissons-1945"
+    ],
+    "ground": "boleyn-ground-upton-park",
+    "notes": "R-175: the XI of the 1965 Cup Winners' Cup final only (Ron Greenwood; Bobby Moore captain). Winners 2-0 v 1860 Munich, Wembley, 19 May 1965. The page prints this XI without a heading; event press-1965-0519-cup-winners-cup-final-west-ham-united-1860-munich."
+  },
+  {
+    "club": "tsv-1860-muenchen",
+    "players": [
+      "petar-radenkovic-1934",
+      "manfred-wagner-1938",
+      "hans-reich-1942",
+      "wilfried-kohlars-1939",
+      "stevan-bena-1935",
+      "otto-luttrop-1939",
+      "alfred-heiss-1940",
+      "hans-kuppers-1938",
+      "rudolf-brunnenmeier-1941",
+      "peter-grosser-1938",
+      "hans-rebele-1943"
+    ],
+    "notes": "R-175: the XI of the 1965 Cup Winners' Cup final only (Max Merkel; Rudolf Brunnenmeier captain). Beaten finalists 0-2 at Wembley. The page prints this XI under the heading West Ham United; assigned by the player names; event press-1965-0519-cup-winners-cup-final-west-ham-united-1860-munich."
+  }
+]
