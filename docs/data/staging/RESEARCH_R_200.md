@@ -31,3 +31,10 @@ All 19 tables: W+D+L = games, 2W+D = points, wins = losses, points descending. T
 1. Scotland squads 1974-78 (Celtic, Rangers, Hibernian, Aberdeen, Dundee United, Hearts) from club-history pages; Wales and Northern Ireland match XIs from a source that prints them.
 2. Second-leg dates and venues of the 1974-78 European ties from UEFA/RSSSF pages; Scotland's 1978 World Cup squad and qualifiers (the later lane).
 3. Welsh League and Irish League/Cup rounds before the finals; Cardiff and Wrexham league seasons.
+
+## Fold (R-200, 2026-12-02)
+- `incoming/R-200/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 166 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 89 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `nick-deacy-1953` differs from the top-level record (top-level kept, sources/notes merged)

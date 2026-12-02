@@ -523,3 +523,4 @@
 - 2026-12-02 · MERGE · R-197 @ e6752ee9 (partial), folded · continental gaps 1970-74; validate 0 errors. CLAIM R-201 continental Europe 1974-78.
 - 2026-12-02 · MERGE · R-199 @ 4e5800ac (partial), folded; Oscar Más duplicate merged · South America 1975-78; validate 0 errors. CLAIM R-202 1978 World Cup.
 - 2026-12-02 · MERGE · R-201 @ 6c674fcb, folded; Hoeneß and Zoff duplicates merged · continental Europe 1974-78; validate 0 errors. CLAIM R-203 rest of the world 1974-78.
+- 2026-12-02 · MERGE · R-200 @ 09408b44, folded · Scotland/Wales/Ireland 1974-78; duplicate scan: 16 same-surname same-birthdate groups left (10 judged different men by R-187); validate 0 errors. CLAIM R-204 England 1978-82.
