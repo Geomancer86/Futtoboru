@@ -1,0 +1,86 @@
+[
+  {
+    "club": "liverpool",
+    "players": [
+      "david-james-1970",
+      "john-scales-1966",
+      "mark-wright-1963",
+      "phil-babb-1970",
+      "jason-mcateer-1971",
+      "rob-jones-1971",
+      "jamie-redknapp-1973",
+      "john-barnes-1963",
+      "steve-mcmanaman-1972",
+      "robbie-fowler-1975",
+      "stan-collymore-1971",
+      "michael-thomas-1967",
+      "ian-rush-1961",
+      "tony-warner-1974"
+    ],
+    "ground": "anfield",
+    "notes": "R-231: the 1995-96 FA Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1996_FA_Cup_final."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "peter-schmeichel-1963",
+      "denis-irwin-1965",
+      "gary-pallister-1965",
+      "david-may-1970",
+      "phil-neville-1977",
+      "david-beckham-1975",
+      "roy-keane-1971",
+      "nicky-butt-1975",
+      "ryan-giggs-1973",
+      "eric-cantona-1966",
+      "andy-cole-1971",
+      "paul-scholes-1974",
+      "gary-neville-1975",
+      "lee-sharpe-1971"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-231: the 1995-96 FA Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1996_FA_Cup_final."
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "mark-bosnich-1972",
+      "gary-charles-1970",
+      "alan-wright-1971",
+      "gareth-southgate-1970",
+      "paul-mcgrath-1959",
+      "ugo-ehiogu-1972",
+      "ian-taylor-1968",
+      "mark-draper-1970",
+      "savo-milosevic-1973",
+      "dwight-yorke-1971",
+      "andy-townsend-1963",
+      "michael-oakes-1973",
+      "steve-staunton-1969",
+      "tommy-johnson-1971"
+    ],
+    "ground": "villa-park",
+    "notes": "R-231: the 1995-96 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1996_Football_League_Cup_final."
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "john-lukic-1960",
+      "gary-kelly-1974",
+      "lucas-radebe-1969",
+      "carlton-palmer-1965",
+      "john-pemberton-1964",
+      "david-wetherall-1971",
+      "andy-gray-1964",
+      "mark-ford-1975",
+      "tony-yeboah-1966",
+      "gary-mcallister-1964",
+      "gary-speed-1969",
+      "brian-deane-1968",
+      "tomas-brolin-1969",
+      "nigel-worthington-1961"
+    ],
+    "ground": "elland-road",
+    "notes": "R-231: the 1995-96 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1996_Football_League_Cup_final."
+  }
+]

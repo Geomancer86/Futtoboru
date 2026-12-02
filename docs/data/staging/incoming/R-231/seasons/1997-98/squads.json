@@ -1,0 +1,96 @@
+[
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "david-seaman-1963",
+      "lee-dixon-1964",
+      "martin-keown-1966",
+      "tony-adams-1966",
+      "nigel-winterburn-1963",
+      "ray-parlour-1973",
+      "patrick-vieira-1976",
+      "emmanuel-petit-1970",
+      "marc-overmars-1973",
+      "nicolas-anelka-1979",
+      "christopher-wreh-1975",
+      "david-platt-1966",
+      "alex-manninger-1865",
+      "steve-bould-1962",
+      "gilles-grimandi-1970",
+      "ian-wright-1963"
+    ],
+    "ground": "highbury",
+    "notes": "R-231: the 1997-98 FA Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1998_FA_Cup_final."
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "shay-given-1976",
+      "alessandro-pistone-1975",
+      "nikos-dabizas-1973",
+      "steve-howey-1971",
+      "stuart-pearce-1962",
+      "warren-barton-1969",
+      "rob-lee-1966",
+      "david-batty-1968",
+      "gary-speed-1969",
+      "temuri-ketsbaia-1865",
+      "alan-shearer-1970",
+      "andreas-andersson-1974",
+      "steve-watson-1974",
+      "john-barnes-1963",
+      "shaka-hislop-1969",
+      "philippe-albert-1967"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-231: the 1997-98 FA Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1998_FA_Cup_final."
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "ed-de-goey-1966",
+      "dan-petrescu-steaua-bucuresti-1865",
+      "frank-leboeuf-1968",
+      "michael-duberry-1975",
+      "frank-sinclair-1971",
+      "graeme-le-saux-1968",
+      "roberto-di-matteo-1970",
+      "dennis-wise-1966",
+      "eddie-newton-1971",
+      "gianfranco-zola-1966",
+      "mark-hughes-1963",
+      "steve-clarke-1963",
+      "tore-andre-flo-1973",
+      "kevin-hitchcock-1962",
+      "danny-granville-1975",
+      "gus-poyet-1967",
+      "gianluca-vialli-1964",
+      "andy-myers-1973",
+      "laurent-charvet-1973",
+      "jody-morris-1978"
+    ],
+    "ground": "stamford-bridge",
+    "notes": "R-231: the 1997-98 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1998_Football_League_Cup_final. the 1997-98 Cup Winners' Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1998_UEFA_Cup_Winners%27_Cup_final."
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "mark-schwarzer-1972",
+      "gianluca-festa-1969",
+      "steve-vickers-1967",
+      "nigel-pearson-1963",
+      "vladimir-kinder-1969",
+      "paul-merson-1968",
+      "robbie-mustoe-1968",
+      "neil-maddison-1969",
+      "andy-townsend-1963",
+      "hamilton-ricard-1865",
+      "marco-branca-1965",
+      "paul-gascoigne-1967",
+      "mikkel-beck-1973",
+      "curtis-fleming-1968"
+    ],
+    "ground": "riverside-stadium",
+    "notes": "R-231: the 1997-98 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1998_Football_League_Cup_final."
+  }
+]

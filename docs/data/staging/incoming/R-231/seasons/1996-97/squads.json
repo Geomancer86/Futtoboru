@@ -1,0 +1,68 @@
+[
+  {
+    "club": "chelsea",
+    "players": [
+      "frode-grodas-1964",
+      "steve-clarke-1963",
+      "frank-leboeuf-1968",
+      "frank-sinclair-1971",
+      "dan-petrescu-steaua-bucuresti-1865",
+      "scott-minto-1971",
+      "dennis-wise-1966",
+      "roberto-di-matteo-1970",
+      "eddie-newton-1971",
+      "mark-hughes-1963",
+      "gianfranco-zola-1966",
+      "gianluca-vialli-1964",
+      "kevin-hitchcock-1962",
+      "andy-myers-1973"
+    ],
+    "ground": "stamford-bridge",
+    "notes": "R-231: the 1996-97 FA Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1997_FA_Cup_final."
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "ben-roberts-1975",
+      "gianluca-festa-1969",
+      "nigel-pearson-1963",
+      "curtis-fleming-1968",
+      "clayton-blackmore-1964",
+      "emerson-1865",
+      "robbie-mustoe-1968",
+      "phil-stamp-1975",
+      "craig-hignett-1970",
+      "fabrizio-ravanelli-1968",
+      "juninho-paulista-1973",
+      "mikkel-beck-1973",
+      "steve-vickers-1967",
+      "vladimir-kinder-1969",
+      "mark-schwarzer-1972",
+      "neil-cox-1971",
+      "alan-moore-1974"
+    ],
+    "ground": "riverside-stadium",
+    "notes": "R-231: the 1996-97 FA Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1997_FA_Cup_final. the 1996-97 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1997_Football_League_Cup_final."
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "kasey-keller-1969",
+      "simon-grayson-1969",
+      "mike-whitlow-1968",
+      "steve-walsh-1964",
+      "pontus-kamark-1969",
+      "spencer-prior-1971",
+      "muzzy-izzet-1974",
+      "neil-lennon-1971",
+      "garry-parker-1965",
+      "steve-claridge-1966",
+      "emile-heskey-1978",
+      "mark-robins-1969",
+      "scott-taylor-1970",
+      "kevin-poole-1963"
+    ],
+    "ground": "filbert-street",
+    "notes": "R-231: the 1996-97 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1997_Football_League_Cup_final."
+  }
+]
