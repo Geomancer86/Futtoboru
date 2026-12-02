@@ -92,6 +92,20 @@ class ScreensReadOnlyTests extends BaseTest {
         assertEquals(before, GameFingerprint.of(game).toString());
     }
 
+    /** UI-REG: the Registrations and approaches screen reads its four blocks and stores nothing. */
+    @Test
+    void registrationsScreen() {
+        application.setSeed(1888L);
+        SaveGame game = NewGameFixture.newGame(application);
+        Club club = game.getCurrentClub();
+        String before = GameFingerprint.of(game).toString();
+        for (var section : com.rndmodgames.futtoboru.tables.recruitment.RegistrationsData.Section.values()) {
+            com.rndmodgames.futtoboru.tables.recruitment.RegistrationsData.rows(game, club, section,
+                    game.getGameDate());
+        }
+        assertEquals(before, GameFingerprint.of(game).toString());
+    }
+
     /** AGM-01b: the annual meeting screen reads its page (and the committee's view of next season) and stores nothing. */
     @Test
     void annualMeetingPage() {

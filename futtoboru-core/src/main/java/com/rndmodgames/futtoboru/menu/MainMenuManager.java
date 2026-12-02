@@ -124,6 +124,10 @@ public class MainMenuManager {
     private com.rndmodgames.futtoboru.tables.recruitment.CandidatesScreenTable candidatesScreenTable = null;
     // R-05 shortlist
     private com.rndmodgames.futtoboru.tables.recruitment.ShortlistScreenTable shortlistScreenTable = null;
+    // UI-REG registrations and approaches
+    private com.rndmodgames.futtoboru.tables.recruitment.RegistrationsScreenTable registrationsScreenTable = null;
+    /** screen numbers already reported as having no screen (logged once each) */
+    private final java.util.Set<GameScreenId> unsetScreensLogged = new java.util.HashSet<>();
 
     // Selected club for detail view and job application
     private Club selectedClubForDetail = null;
@@ -224,6 +228,8 @@ public class MainMenuManager {
         candidatesScreenTable = new com.rndmodgames.futtoboru.tables.recruitment.CandidatesScreenTable(game);
         shortlistScreenTable = new com.rndmodgames.futtoboru.tables.recruitment.ShortlistScreenTable(game);
         shortlistScreenTable.setMenuManager(this);
+        registrationsScreenTable = new com.rndmodgames.futtoboru.tables.recruitment.RegistrationsScreenTable(game);
+        registrationsScreenTable.setMenuManager(this);
 
         // Set menu manager references
         clubBrowserScreenTable.setMenuManager(this);
@@ -699,6 +705,17 @@ public class MainMenuManager {
             parentTable.add(shortlistScreenTable).grow();
             break;
 
+        case REGISTRATIONS:
+            // UI-REG: read-only list of registrations, approaches, offers and watch trips
+            if (currentClub == null) {
+                redirectTo(GameScreenId.HOME);
+                return;
+            }
+            registrationsScreenTable.setCurrentClub(currentClub);
+            registrationsScreenTable.updateDynamicComponents();
+            parentTable.add(registrationsScreenTable).grow();
+            break;
+
         case SCHEDULE:
 
             /**
@@ -984,7 +1001,14 @@ public class MainMenuManager {
         
         //
         default:
-            Log.info(Log.UI_MENU, "SCREEN NOT SET UP");
+            // an id no screen answers to (LEAGUE, WORLD, NONE, an old save's number): Home, never a blank centre panel
+            if (unsetScreensLogged.add(screen)) {
+                Log.info(Log.UI_MENU, "SCREEN NOT SET UP: " + screen + ", showing Home");
+            }
+            if (screen != GameScreenId.HOME) {
+                redirectTo(GameScreenId.HOME);
+                return;
+            }
             break;
         }
         
@@ -1086,6 +1110,10 @@ public class MainMenuManager {
 
         case SHORTLIST:
             shortlistScreenTable.updateDynamicComponents();
+            break;
+
+        case REGISTRATIONS:
+            registrationsScreenTable.updateDynamicComponents();
             break;
         
         case AUTHORITY:
