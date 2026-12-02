@@ -163,6 +163,38 @@ public final class CrowdSystem extends EntitySystem implements SimSystem {
         return c == null ? 0 : c.encroach[i];
     }
 
+    /**
+     * MD-02g: the mood of the home side's people (-1 angry .. 1 cheering), for the feed's words: the sections where
+     * most stand for the home side, each by its density and how home it is. 0 with no crowd. Reads only, allocates
+     * nothing.
+     */
+    public double homeMood() {
+        CrowdComponent c = crowd();
+        if (c == null) {
+            return 0;
+        }
+        double sum = 0;
+        double norm = 0;
+        for (int i = 0; i < c.count; i++) {
+            double w = c.density[i] * (2 * c.homeShare[i] - 1);
+            if (w > 0) {
+                sum += w * c.mood[i];
+                norm += w;
+            }
+        }
+        return norm > 0 ? sum / norm : 0;
+    }
+
+    /** MD-02g: the highest encroachment of any section (0..1), 0 with no crowd. Reads only. */
+    public double maxEncroachment() {
+        CrowdComponent c = crowd();
+        double max = 0;
+        for (int i = 0; c != null && i < c.count; i++) {
+            max = Math.max(max, c.encroach[i]);
+        }
+        return max;
+    }
+
     public int sections() {
         CrowdComponent c = crowd();
         return c == null ? 0 : c.count;

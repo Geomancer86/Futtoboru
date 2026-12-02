@@ -24,6 +24,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
 import com.rndmodgames.futtoboru.engine.report.MatchEvents;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
+import com.rndmodgames.futtoboru.engine.report.MatchVoices;
 import com.rndmodgames.futtoboru.engine.simulation.MatchFixture;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.match.ecs.CrowdSystem;
@@ -151,7 +152,22 @@ public final class MatchWatchView {
     private final Scoreboard scoreboard;
     private boolean halfTimeShown;
     private boolean fullTimeShown;
-    private final java.util.ArrayDeque<MatchEvent> printed = new java.util.ArrayDeque<>();
+    /** what the strip holds, newest first: the reporter's events and (MD-02g) the captain's, trainer's, crowd's lines */
+    private final java.util.ArrayDeque<Printed> printed = new java.util.ArrayDeque<>();
+    /** MD-02g: the captain, the trainer and the crowd on the shown events */
+    private final LiveVoices voices;
+    /** MD-02g: the world's crowd, read (never written) for its mood; null without one */
+    private final CrowdSystem crowd;
+    /** MD-02g: orders of the match already passed to the captain */
+    private int commandsRead;
+
+    /** MD-02g: one entry of the strip: a reporter's event, or a voice's line. */
+    record Printed(MatchEvent event, LiveVoices.Line voice) {
+    }
+
+    /** MD-02g: one row of the strip as drawn: minute, the voice's label key (null: the reporter), words, ink, heavy type. */
+    record TickerRow(String minute, String labelKey, String text, String colour, boolean strong) {
+    }
 
     /** The last ~20 s up to a goal, copied from the viewer's ring when the replay starts (E-21j). */
     private final ReplayBuffer clip = new ReplayBuffer(ReplayBuffer.DEFAULT_TICKS);
@@ -199,6 +215,11 @@ public final class MatchWatchView {
         this.playback = new ClipPlayback(text.level(), live.events().tickHz());
         this.feed = ClipPlayback.of(live);
         this.preferences = game.preferences;
+        Club mine = managerSide == Team.HOME ? homeClub : awayClub;
+        this.voices = new LiveVoices(fixture.matchKey(), managerSide,
+                MatchVoices.captainOf(match, mine, managerSide == Team.HOME), homeClub.getName(), surnameOf,
+                live.events()::minuteOf, LanguageModLoader::getValue);
+        this.crowd = live.world().engine().getSystem(CrowdSystem.class);
 
         // the viewer: the engine's own world, the engine's own tick
         PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
@@ -335,6 +356,15 @@ public final class MatchWatchView {
             heldHome = live.homeGoals();
             heldAway = live.awayGoals();
             live.tick();
+            sampleCrowd();
+        }
+    }
+
+    /** MD-02g: once a match second, the crowd's mood as the world has it, for the voices (read only). */
+    private void sampleCrowd() {
+        long t = live.world().tickCount();
+        if (crowd != null && t % live.events().tickHz() == 0) {
+            voices.crowd(t, crowd.homeMood(), crowd.maxEncroachment());
         }
     }
 
@@ -958,6 +988,7 @@ public final class MatchWatchView {
             long start = System.nanoTime();
             while (!live.finished() && (System.nanoTime() - start) / 1e9 < SKIP_BUDGET_SECONDS) {
                 live.tick();
+                sampleCrowd();
             }
             if (live.finished()) {
                 skipping = false;
@@ -1063,6 +1094,8 @@ public final class MatchWatchView {
         long shown = shownTickLimit();
         for (; eventsRead < log.size() && log.tick(eventsRead) + 1 <= shown; eventsRead++) {
             MatchEvent e = log.get(eventsRead);
+            feedOrders(e.tick());
+            added = print(voices.upTo(e.tick())) || added;
             if (frame.moment().onEvent(e, frame.viewSeconds(), frame.shake())) {
                 String who = e.ownGoal() ? null : surnameOf.apply(e.actor());
                 bannerSub.setText(who == null ? e.minute() + "'" : who + "  " + e.minute() + "'");
@@ -1078,10 +1111,12 @@ public final class MatchWatchView {
                 autoReplayTick = e.tick() + 2L * 30;
             }
             if (text.speaks(e)) { // kept at every level; rebuildLines prints those of the chosen one
-                printed.addFirst(e);
+                printed.addFirst(new Printed(e, null));
                 added = added || text.shows(e);
             }
+            added = print(voices.event(e)) || added; // MD-02g: the captain and the trainer, after the event
         }
+        added = print(voices.upTo(Math.min(shown, live.world().tickCount()))) || added; // MD-02g: the crowd
         while (printed.size() > MAX_LINES) {
             printed.removeLast();
         }
@@ -1099,6 +1134,69 @@ public final class MatchWatchView {
             fullTimeShown = true;
             showStats(StatsMode.FULL_TIME);
         }
+    }
+
+    /** MD-02g: puts the voices' lines in the strip; true when one shows at the chosen level. */
+    private boolean print(java.util.List<LiveVoices.Line> said) {
+        boolean shows = false;
+        for (LiveVoices.Line l : said) {
+            printed.addFirst(new Printed(null, l));
+            shows = shows || showsVoice(text.level(), l);
+        }
+        return shows;
+    }
+
+    /** MD-02g: passes the secretary's orders given up to {@code tick} to the captain (he speaks at the next dead ball). */
+    private void feedOrders(long tick) {
+        java.util.List<MatchCommand> given = live.commands();
+        for (; commandsRead < given.size() && given.get(commandsRead).tick() <= tick; commandsRead++) {
+            MatchCommand c = given.get(commandsRead);
+            if (c.side() == managerSide && c.kind() != MatchCommand.Kind.TALK) {
+                voices.order(c.tick(), orderLabel(c.kind(), c.arg()));
+            }
+        }
+    }
+
+    /** MD-02g: the words of an order as its button reads, null when it has none. */
+    static String orderLabel(MatchCommand.Kind kind, int arg) {
+        switch (kind) {
+            case SHAPE:
+                return arg >= 0 && arg < Shape.values().length ? Shape.values()[arg].label() : null;
+            case STYLE:
+                return arg == TeamStyle.DRIBBLING.ordinal() ? LanguageModLoader.getValue("watch_style_dribbling")
+                        : arg == TeamStyle.COMBINATION.ordinal() ? LanguageModLoader.getValue("watch_style_combination")
+                                : null;
+            case INSTRUCTION:
+                return arg == TeamInstruction.PRESS.ordinal() ? LanguageModLoader.getValue("watch_order_press")
+                        : arg == TeamInstruction.KEEP_TIGHT.ordinal() ? LanguageModLoader.getValue("watch_order_tight")
+                                : arg == TeamInstruction.WINGS.ordinal() ? LanguageModLoader.getValue("watch_order_wings")
+                                        : null;
+            default:
+                return null;
+        }
+    }
+
+    /** MD-02g: a voice's line shows at the feed level when its own level does (key: goals and whistles; extended: all). */
+    static boolean showsVoice(MatchEventLevel filter, LiveVoices.Line line) {
+        return line != null && (filter == null ? MatchTickerText.DEFAULT_LEVEL : filter).shows(line.level());
+    }
+
+    /** MD-02g: the rows of the strip at the feed level, newest first, as {@link #rebuildLines} draws them. */
+    static java.util.List<TickerRow> rows(Iterable<Printed> printed, MatchTickerText text) {
+        java.util.List<TickerRow> out = new java.util.ArrayList<>();
+        for (Printed p : printed) {
+            if (p.voice() != null) {
+                if (showsVoice(text.level(), p.voice())) {
+                    out.add(new TickerRow(p.voice().minute() + "'", p.voice().voice().labelKey, p.voice().text(),
+                            "ticker.ink", false));
+                }
+            } else if (text.shows(p.event())) {
+                MatchEvent e = p.event();
+                out.add(new TickerRow(e.minute() + "'", null, text.line(e),
+                        e.type() == MatchEventType.GOAL ? "ticker.goal" : "ticker.ink", MatchTickerText.emphasised(e)));
+            }
+        }
+        return out;
     }
 
     // ---- F-12: stats at half-time and full time; MD-02e: at any moment ----------------------------------------------
@@ -1304,22 +1402,28 @@ public final class MatchWatchView {
     private void rebuildLines() {
         lines.clearChildren();
         float lineW = UiTheme.size("ticker.line.w");
-        for (MatchEvent e : printed) {
-            if (!text.shows(e)) {
-                continue;
-            }
-            boolean strong = MatchTickerText.emphasised(e);
-            VisLabel minute = new VisLabel(e.minute() + "'");
+        float wordsW = lineW - UiTheme.size("col.short") * 0.8f;
+        for (TickerRow row : rows(printed, text)) {
+            VisLabel minute = new VisLabel(row.minute());
             minute.setColor(UiTheme.color("ticker.ink.soft"));
-            VisLabel words = new VisLabel(text.line(e));
+            VisLabel words = new VisLabel(row.text());
             words.setWrap(true);
-            words.setColor(UiTheme.color(e.type() == MatchEventType.GOAL ? "ticker.goal" : "ticker.ink"));
-            if (strong) {
+            words.setColor(UiTheme.color(row.colour()));
+            if (row.strong()) {
                 words.setFontScale(UiTheme.fontScale("subheading.minor"));
             }
             lines.add(minute).top().left().width(UiTheme.size("col.short") * 0.8f);
-            lines.add(words).width(lineW - UiTheme.size("col.short") * 0.8f).left().padBottom(UiTheme.space("xs"))
-                    .row();
+            if (row.labelKey() == null) {
+                lines.add(words).width(wordsW).left().padBottom(UiTheme.space("xs")).row();
+                continue;
+            }
+            // MD-02g: a voice's line carries its small label (captain, trainer, crowd) above the words
+            VisTable said = new VisTable();
+            VisLabel voice = new VisLabel(LanguageModLoader.getValue(row.labelKey()));
+            voice.setColor(UiTheme.color("ticker.ink.soft"));
+            said.add(voice).left().row();
+            said.add(words).width(wordsW).left();
+            lines.add(said).width(wordsW).left().padBottom(UiTheme.space("xs")).row();
         }
         scroll.setScrollPercentY(0f);
     }
