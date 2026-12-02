@@ -6436,5 +6436,15 @@
     ],
     "notes": "R-190: both records are Joseph Harry Hampton (Aston Villa, b. 21 Apr 1885, 4 England caps); -2 carries the same birth and the England caps, -1865 the Villa squads. The Irish man is the new harry-hampton-1888.",
     "applied": true
+  },
+  {
+    "keep": "pietro-anastasi-1948",
+    "drop": "pietro-anastasi-italy-euro-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pietro_Anastasi"
+    ],
+    "notes": "PM (R-194 flag): Pietro Anastasi, Juventus and Italy forward, born 7 Apr 1948; the Euro placeholder is the same man.",
+    "applied": true
   }
 ]

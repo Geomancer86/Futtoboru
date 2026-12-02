@@ -40,3 +40,48 @@ Every tie and final with an English, Scottish, Welsh or Irish club (Arsenal, Cel
 1. Cup Winners' Cup 1970-71 to 1973-74 and UEFA Cup 1971-72 to 1973-74 non-British ties round by round; Austrian, Swiss, Greek, Turkish, Romanian, Bulgarian, East German, Soviet and Nordic league tables 1970-74.
 2. National cup finals with XIs (Copa 1971-74 men with Wikidata births, KNVB, DFB-Pokal from German Wikipedia) and Taca de Portugal / Belgian Cup finals.
 3. Full club-season squads for Ajax 1971-73, Bayern 1973-74, Gladbach 1970-71, Juventus 1972-73 from season pages (squad tables place men at a club, so Wikidata births apply).
+
+## Fold (R-194, 2026-12-02)
+- `incoming/R-194/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 1 differing, 0 squads unioned
+- `era/events.json`: 166 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 73 new, 0 identical, 32 differing, 0 squads unioned
+- `seasons/1970-71/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1971-72/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1972-73/squads.json`: 1 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1973-74/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `panathinaikos` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `heinz-stuy-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `johan-neeskens-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gerrie-muhren-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `horst-blankenburg-1947` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arie-haan-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `takis-ikonomopoulos-1943` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `kostas-eleftherakis-1950` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `aristidis-kamaras-1939` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `totis-filakouris-1947` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `antonis-antoniadis-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mimis-domazos-1942` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ruud-krol-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `johnny-rep-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arnold-muhren-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gianpietro-marchetti-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `francesco-morini-1944` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `silvio-longobucco-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `franco-causio-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fabio-capello-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `pietro-anastasi-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roberto-bettega-1950` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `antonello-cuccureddu-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jose-luis-capon-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ramon-heredia-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jose-eulogio-garate-1944` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `javier-irureta-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ignacio-salcedo-1947` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `heraldo-bezerra-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `domingo-benegas-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `herbert-wimmer-1944` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gunter-netzer-1944` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jupp-heynckes-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1972-73/squads.json: `ajax-amsterdam` differs from the top-level record (top-level kept, sources/notes merged)

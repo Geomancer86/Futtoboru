@@ -12616,9 +12616,10 @@
     "country": "greece",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/Panathinaikos_F.C."
+      "https://en.wikipedia.org/wiki/Panathinaikos_F.C.",
+      "https://en.wikipedia.org/wiki/1971_European_Cup_final"
     ],
-    "notes": "R-193: founded 3 February 1908 in Athens as Podosferikos Omilos Athinon by the 17-year-old athlete Giorgos Kalafatis, who broke away from Panellinios Gymnastikos Syllogos when it discontinued its football team; his brother Alexandros was the first elected president. After a board dispute in 1910 Kalafatis and most players left to form a new club; the club became Panellinios Podosferikos Omilos and on 15 March 1924 Panathinaikos Athlitikos Omilos. Ground of Leoforos Alexandras granted by the Municipality of Athens in 1922. Colours white and red in 1908, green and white from 1910, trifolium emblem from 1918. Greek championships to 1974: 1930, 1949, 1952-53, 1959-60, 1961, 1962, 1964, 1965, 1969, 1970, 1972; Greek Cup 1940, 1967, 1969. Lost the 1970-71 European Cup final 0-2 to Ajax at Wembley (page gives no date) with Ferenc Puskas as coach; played the 1971 Intercontinental Cup against Nacional in place of Ajax. The Karaiskakis Stadium is not mentioned on the club page; the Intercontinental Cup page names it for the first leg."
+    "notes": "R-193: founded 3 February 1908 in Athens as Podosferikos Omilos Athinon by the 17-year-old athlete Giorgos Kalafatis, who broke away from Panellinios Gymnastikos Syllogos when it discontinued its football team; his brother Alexandros was the first elected president. After a board dispute in 1910 Kalafatis and most players left to form a new club; the club became Panellinios Podosferikos Omilos and on 15 March 1924 Panathinaikos Athlitikos Omilos. Ground of Leoforos Alexandras granted by the Municipality of Athens in 1922. Colours white and red in 1908, green and white from 1910, trifolium emblem from 1918. Greek championships to 1974: 1930, 1949, 1952-53, 1959-60, 1961, 1962, 1964, 1965, 1969, 1970, 1972; Greek Cup 1940, 1967, 1969. Lost the 1970-71 European Cup final 0-2 to Ajax at Wembley (page gives no date) with Ferenc Puskas as coach; played the 1971 Intercontinental Cup against Nacional in place of Ajax. The Karaiskakis Stadium is not mentioned on the club page; the Intercontinental Cup page names it for the first leg. R-194: Greek club, runners-up of the 1970-71 European Cup (Ajax 2-0 at Wembley, 2 June 1971; manager Ferenc Puskas). Founding date not on the pages read."
   },
   {
     "id": "atletico-mineiro",
@@ -12655,5 +12656,17 @@
       "https://es.wikipedia.org/wiki/Club_Deportivo_Oriente_Petrolero"
     ],
     "notes": "R-193: founded 5 November 1955 in Santa Cruz de la Sierra by workers of Yacimientos Petroliferos Fiscales Bolivianos (YPFB); first president Elmer Saucedo. Colours green and white (the first shirt was yellow for two years until the Asociacion Crucena de Futbol required the change because it resembled Brazil's kit). Nicknames Albiverde, Refinero, Verdolaga, Oriente de mil batallas. Stadium Ramon Tahuichi Aguilera (renamed in 1980 for Ramon Aguilera Costas), capacity 38,700 (infobox) or 38,500 (text), opened 25 May 1940 (infobox) or 1941 (text). Bolivian champion 1971 (the decisive match 30 January 1972: 3-0 over Municipal La Paz); Copa Libertadores debut 1972 (5-0 over Chaco Petrolero on 27 February 1972, out in the group stage); the page does not mention the 1973 Copa Libertadores, whose own page lists the club in first-round group 1."
+  },
+  {
+    "id": "magdeburg",
+    "name": "Magdeburg",
+    "fullName": "1. FC Magdeburg",
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_European_Cup_Winners%27_Cup_final",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-194: East German club (staged under germany: the pack has no East Germany record), winners of the 1973-74 Cup Winners' Cup (2-0 v Milan, Rotterdam, 8 May 1974; manager Heinz Krugel). Founding date not on the pages read."
   }
 ]
