@@ -186,6 +186,16 @@ public class MainGameScreen implements Screen {
                 Gdx.app.postRunnable(menuManager::refreshInboxBadge);
                 return false;
             }
+
+            /** PT1-07: the mouse's back button is Back on every in-game screen (as Esc), never under a dialog */
+            @Override
+            public boolean touchDown(int screenX, int screenY, int pointer, int button) {
+                if (watch == null && com.rndmodgames.futtoboru.menu.BackInput.mouseGoesBack(button, isDialogOpen())) {
+                    menuManager.goBack();
+                    return true;
+                }
+                return false;
+            }
         });
 
         // UI Stage Adapter
