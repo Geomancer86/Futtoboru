@@ -230,6 +230,8 @@ public class MatchSimulator {
         // G-01: the team sheets at kick-off, frozen on the match
         TeamSheet homeSheet = TeamSheets.kickOff(match, homeClub, true, currentGame, root);
         TeamSheet awaySheet = TeamSheets.kickOff(match, awayClub, false, currentGame, root);
+        // MD-01d: each AI secretary says his word to the men (no draws; it moves spirits on Monday, never the score)
+        com.rndmodgames.futtoboru.engine.morale.DressingRoomWord.atKickOff(match, homeClub, awayClub, currentGame);
 
         // G-02 (D19-3): men hurt during the match, on their own stream (the other draws stay the same); the engine
         // weighs them (the instant result: a passenger is worth less from his minute on, a man carried off nothing)

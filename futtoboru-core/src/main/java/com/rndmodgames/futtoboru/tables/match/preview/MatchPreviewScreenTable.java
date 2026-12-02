@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
+import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
@@ -110,6 +111,9 @@ public class MatchPreviewScreenTable extends VisTable {
     
     /** BUG-03: the next build shows this match (null: the club's next playable match). */
     public void setSelectedMatch(Match match) {
+        if (match != selectedMatch) {
+            wordOpen = false;
+        }
         this.selectedMatch = match;
     }
 
@@ -293,12 +297,77 @@ public class MatchPreviewScreenTable extends VisTable {
             Player p = TeamSheets.squadById(mine).get(sheet.getCaptainId());
             captain = p != null ? name(p) : null;
         }
+        String word = DressingRoomWord.wordOf(match, mine);
         VisTable strip = new VisTable(true);
-        for (MatchHub.StepView view : MatchHub.steps(check, night, captain)) {
+        for (MatchHub.StepView view : MatchHub.steps(check, night, captain, word)) {
             strip.add(stepCard(view)).top().width(UiTheme.size("preview.hub.step")).pad(UiTheme.space("xs"));
         }
         this.row();
         this.add(strip).center().padTop(UiTheme.space("xs"));
+        if (wordOpen) {
+            this.row();
+            this.add(wordCard(match, mine, word)).center().padTop(UiTheme.space("xs"));
+        }
+    }
+
+    /** Name of the word card, and prefix of its choice buttons' names (the kind follows), for the flow test. */
+    public static final String WORD_CARD_NAME = "hub-word-card";
+    public static final String WORD_CHOICE_NAME = "hub-word-";
+
+    /** MD-01d: whether the word card is open under the strip. */
+    private boolean wordOpen;
+
+    /**
+     * MD-01d (MATCH_DAY 1.5): the four words, each with what it does in a line, the honest line (spirits only, not
+     * the play) and how the men took the last word. A press chooses it for this match and closes the card.
+     */
+    private VisTable wordCard(Match match, Club mine, String chosen) {
+        VisTable card = new VisTable();
+        card.setName(WORD_CARD_NAME);
+        card.setBackground(CompetitionUi.card());
+        card.pad(UiTheme.space("sm"));
+        VisLabel title = new VisLabel(LanguageModLoader.getValue("word_card_title"));
+        title.setColor(UiTheme.color("text.heading"));
+        card.add(title).colspan(2).left().row();
+        VisLabel honest = new VisLabel(LanguageModLoader.getValue("word_card_honest"));
+        honest.setColor(UiTheme.color("state.warning"));
+        card.add(honest).colspan(2).left().row();
+        card.add(CompetitionUi.dim(LanguageModLoader.getValue("word_card_monday"))).colspan(2).left()
+                .padBottom(UiTheme.space("xs")).row();
+        DressingRoomWord.Taken last = DressingRoomWord.lastTaken(mine);
+        if (last != null && last.kind() != null) {
+            card.add(new VisLabel(LanguageModLoader.format("word_last",
+                    LanguageModLoader.getValue(DressingRoomWord.nameKey(last.kind())),
+                    LanguageModLoader.getValue(last.tookKey())))).colspan(2).left().padBottom(UiTheme.space("xs"))
+                    .row();
+        }
+        for (String kind : DressingRoomWord.KINDS) {
+            String label = LanguageModLoader.getValue(DressingRoomWord.nameKey(kind));
+            if (kind.equals(chosen)) {
+                label += " " + LanguageModLoader.getValue("word_chosen");
+            }
+            VisTextButton b = new VisTextButton(label);
+            b.setName(WORD_CHOICE_NAME + kind);
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    Log.info(Log.UI_MENU, "MatchPreview", "Word to the men: " + kind);
+                    if (DressingRoomWord.choose(match, mine, kind)) {
+                        wordOpen = false;
+                        updateDynamicComponents();
+                    }
+                }
+            });
+            card.add(b).left().growX().padRight(UiTheme.space("sm")).padTop(UiTheme.space("xs"));
+            String effect = LanguageModLoader.getValue(DressingRoomWord.effectKey(kind));
+            if (DressingRoomWord.repeatsIfSaid(mine, kind) > 0) {
+                effect += " " + LanguageModLoader.getValue("word_effect_stale");
+            }
+            VisLabel line = new VisLabel(effect);
+            line.setWrap(true);
+            card.add(line).left().width(UiTheme.size("text.wrap.narrow")).padTop(UiTheme.space("xs")).row();
+        }
+        return card;
     }
 
     private VisTable stepCard(MatchHub.StepView view) {
@@ -341,6 +410,10 @@ public class MatchPreviewScreenTable extends VisTable {
         MainMenuManager menu = game.getGameEngine() != null ? game.getGameEngine().getMainMenuManager() : null;
         if (menu != null && step == MatchHub.Step.TEAM_SHEET) {
             menu.openTeamSheet();
+        } else if (step == MatchHub.Step.WORD_TO_MEN) {
+            // MD-01d: opens in place, under the strip (a second press closes it)
+            wordOpen = !wordOpen;
+            updateDynamicComponents();
         }
     }
 

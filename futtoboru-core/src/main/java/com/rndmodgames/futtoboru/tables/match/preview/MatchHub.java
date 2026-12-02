@@ -2,8 +2,10 @@ package com.rndmodgames.futtoboru.tables.match.preview;
 
 import java.util.List;
 
+import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * MD-01a (PT1-07): the match preview as the day's hub. Four steps, each with its state in a word and one line: the
@@ -21,7 +23,7 @@ public final class MatchHub {
         OTHER_SIDE("hub_step_other_side", "hub_coming_other_side"),
         TEAM_SHEET("hub_step_team_sheet", null),
         CAPTAIN_ORDERS("hub_step_orders", "hub_coming_orders"),
-        WORD_TO_MEN("hub_step_word", "hub_coming_word");
+        WORD_TO_MEN("hub_step_word", null);
 
         private final String titleKey;
         private final String comingKey;
@@ -35,7 +37,7 @@ public final class MatchHub {
             return titleKey;
         }
 
-        /** @return true while this step's card is not built (MD-01b, MD-01c, MD-01d) */
+        /** @return true while this step's card is not built (MD-01b, MD-01c) */
         public boolean coming() {
             return comingKey != null;
         }
@@ -81,10 +83,21 @@ public final class MatchHub {
      * @param check           the player's sheet checked against his squad ({@link TeamSheets#check}); null: no sheet
      * @param committeeChange true when the committee will change a place at kick-off (D36-8b)
      * @param captainName     the captain's name, or null
+     * @param word            the word to the men chosen for this match ({@code DressingRoomWord} kind), or null
      */
-    public static List<StepView> steps(TeamSheets.Check check, boolean committeeChange, String captainName) {
+    public static List<StepView> steps(TeamSheets.Check check, boolean committeeChange, String captainName,
+            String word) {
         return List.of(coming(Step.OTHER_SIDE), teamSheet(check, committeeChange, captainName),
-                coming(Step.CAPTAIN_ORDERS), coming(Step.WORD_TO_MEN));
+                coming(Step.CAPTAIN_ORDERS), word(word));
+    }
+
+    /** MD-01d, step 4: "Nothing said yet." until a word is chosen, then done with the word named. */
+    public static StepView word(String kind) {
+        if (!DressingRoomWord.isKind(kind)) {
+            return new StepView(Step.WORD_TO_MEN, State.TO_DO, "hub_word_none", List.of());
+        }
+        return new StepView(Step.WORD_TO_MEN, State.DONE, "hub_word_said",
+                List.of(LanguageModLoader.getValue(DressingRoomWord.nameKey(kind))));
     }
 
     private static StepView coming(Step step) {

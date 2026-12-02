@@ -29,19 +29,31 @@ class MatchHubTests {
     }
 
     @Test
-    void fourStepsInOrderAndOnlyTheTeamSheetOpensForNow() {
-        List<StepView> steps = MatchHub.steps(full(), false, "Ross");
+    void fourStepsInOrderAndTheTeamSheetAndTheWordOpen() {
+        List<StepView> steps = MatchHub.steps(full(), false, "Ross", null);
         assertEquals(List.of(Step.OTHER_SIDE, Step.TEAM_SHEET, Step.CAPTAIN_ORDERS, Step.WORD_TO_MEN),
                 steps.stream().map(StepView::step).toList());
         for (StepView v : steps) {
-            if (v.step() == Step.TEAM_SHEET) {
+            if (v.step() == Step.TEAM_SHEET || v.step() == Step.WORD_TO_MEN) {
                 assertTrue(v.opens());
                 continue;
             }
-            assertEquals(State.COMING, v.state(), v.step() + " is still coming (MD-01b/c/d)");
+            assertEquals(State.COMING, v.state(), v.step() + " is still coming (MD-01b/c)");
             assertFalse(v.opens(), "a coming step never opens: disabled with a tooltip");
             assertTrue(v.lineKey().startsWith("hub_coming_"), v.lineKey());
         }
+    }
+
+    @Test
+    void theWordIsToDoUntilChosenThenDoneWithItsName() {
+        StepView none = MatchHub.word(null);
+        assertEquals(State.TO_DO, none.state());
+        assertEquals("hub_word_none", none.lineKey());
+        StepView said = MatchHub.word(com.rndmodgames.futtoboru.engine.morale.DressingRoomWord.STEADY);
+        assertEquals(State.DONE, said.state());
+        assertEquals("hub_word_said", said.lineKey());
+        assertEquals(List.of("Steady them"), said.args());
+        assertEquals(State.TO_DO, MatchHub.word("shout").state(), "an unknown word is no word");
     }
 
     @Test

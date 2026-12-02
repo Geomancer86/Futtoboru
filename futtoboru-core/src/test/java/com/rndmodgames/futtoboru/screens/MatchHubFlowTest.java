@@ -30,11 +30,13 @@ import com.badlogic.gdx.scenes.scene2d.ui.Button;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent;
 import com.badlogic.gdx.utils.GdxNativesLoader;
 import com.kotcrab.vis.ui.VisUI;
+import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.NewGameFixture;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
@@ -50,7 +52,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * MD-01a (D46): the match hub on the real game screen, headless, on the v0.6.1 save moved to the morning of Preston's
  * next match. The preview shows the four steps; the team sheet opens from step 2 with a "Back to the match" bar,
  * which returns to the hub, any number of times; Back (the mouse's Back button) does the same; the steps still coming
- * are disabled with a tooltip and open nothing; with nothing touched, Play match is one press away.
+ * are disabled with a tooltip and open nothing; with nothing touched, Play match is one press away. MD-01d: step 4
+ * opens the word card in place, and a word chosen there marks the step done.
  */
 @Tag("slow")
 class MatchHubFlowTest {
@@ -127,6 +130,7 @@ class MatchHubFlowTest {
         Match match = nextMatch(game.getCurrentClub());
         assertNotNull(match, "Preston have a match to come");
         game.setGameDate(match.getMatchDateTime().toLocalDate().atTime(8, 0)); // match day: the preview can play
+        application.getSession().navigation().reset();
 
         MainGameScreen screen = new MainGameScreen(application);
         try {
@@ -182,6 +186,96 @@ class MatchHubFlowTest {
         } finally {
             screen.dispose();
         }
+    }
+
+    /**
+     * MD-01d: step 4 opens the word card in place with the four words, each with its line, and the honest line; a
+     * press chooses the word for this match, closes the card and marks the step done with the word named.
+     */
+    @Test
+    void aWordToTheMen() {
+        Club preston = game.getCurrentClub();
+        Match match = nextMatch(preston);
+        assertNotNull(match, "Preston have a match to come");
+        game.setGameDate(match.getMatchDateTime().toLocalDate().atTime(8, 0));
+        application.getSession().navigation().reset();
+        MainGameScreen screen = new MainGameScreen(application);
+        try {
+            screen.resize(1280, 720);
+            frame(screen);
+            MainMenuManager menu = screen.menuManager;
+            menu.openMenuEntry(GameScreenId.HOME);
+            menu.showMatchPreview(match);
+            frame(screen);
+            assertNull(DressingRoomWord.wordOf(match, preston));
+            assertNotNull(labelWithText(screen.stage().getRoot(), LanguageModLoader.getValue("hub_word_none")),
+                    "nothing said yet");
+            assertNull(screen.stage().getRoot().findActor(MatchPreviewScreenTable.WORD_CARD_NAME));
+
+            Button step = stepButton(screen, MatchHub.Step.WORD_TO_MEN);
+            assertFalse(step.isDisabled(), "step 4 is live");
+            press(step);
+            frame(screen);
+            assertEquals(GameScreenId.MATCH_PREVIEW, current(), "opens in place");
+            assertNotNull(screen.stage().getRoot().findActor(MatchPreviewScreenTable.WORD_CARD_NAME), "the card");
+            assertNotNull(labelWithText(screen.stage().getRoot(), LanguageModLoader.getValue("word_card_honest")),
+                    "the honest line: spirits, not the play");
+            for (String kind : DressingRoomWord.KINDS) {
+                assertNotNull(screen.stage().getRoot().findActor(MatchPreviewScreenTable.WORD_CHOICE_NAME + kind),
+                        kind);
+                assertNotNull(labelStartingWith(screen.stage().getRoot(),
+                        LanguageModLoader.getValue(DressingRoomWord.effectKey(kind))), kind + " says what it does");
+            }
+
+            press(screen.stage().getRoot().findActor(MatchPreviewScreenTable.WORD_CHOICE_NAME
+                    + DressingRoomWord.STEADY));
+            frame(screen);
+            assertEquals(DressingRoomWord.STEADY, DressingRoomWord.wordOf(match, preston), "kept on the match");
+            assertNull(screen.stage().getRoot().findActor(MatchPreviewScreenTable.WORD_CARD_NAME), "card closed");
+            assertNotNull(labelWithText(screen.stage().getRoot(), LanguageModLoader.getValue("hub_state_done")),
+                    "step 4 done");
+            assertNotNull(labelWithText(screen.stage().getRoot(), LanguageModLoader.format("hub_word_said",
+                    LanguageModLoader.getValue("word_name_steady"))), "the word named on the hub");
+            assertNotNull(buttonWithText(screen.stage().getRoot(), LanguageModLoader.getValue("preview_play_match")),
+                    "Play match still one press away");
+
+            // opened again: the chosen word is marked, and another can be chosen
+            press(stepButton(screen, MatchHub.Step.WORD_TO_MEN));
+            frame(screen);
+            VisTextButton steady = screen.stage().getRoot().findActor(MatchPreviewScreenTable.WORD_CHOICE_NAME
+                    + DressingRoomWord.STEADY);
+            assertTrue(steady.getText().toString().endsWith(LanguageModLoader.getValue("word_chosen")));
+            press(screen.stage().getRoot().findActor(MatchPreviewScreenTable.WORD_CHOICE_NAME
+                    + DressingRoomWord.NOTHING));
+            frame(screen);
+            assertEquals(DressingRoomWord.NOTHING, DressingRoomWord.wordOf(match, preston));
+        } finally {
+            match.setHomeWord(null);
+            match.setAwayWord(null);
+            screen.dispose();
+        }
+    }
+
+    private static Actor labelWithText(Group root, String text) {
+        List<Actor> all = new ArrayList<>();
+        collect(root, all);
+        for (Actor a : all) {
+            if (a instanceof VisLabel && a.isVisible() && text.equals(((VisLabel) a).getText().toString())) {
+                return a;
+            }
+        }
+        return null;
+    }
+
+    private static Actor labelStartingWith(Group root, String text) {
+        List<Actor> all = new ArrayList<>();
+        collect(root, all);
+        for (Actor a : all) {
+            if (a instanceof VisLabel && a.isVisible() && ((VisLabel) a).getText().toString().startsWith(text)) {
+                return a;
+            }
+        }
+        return null;
     }
 
     private static void assertHub(MainGameScreen screen, String when) {
