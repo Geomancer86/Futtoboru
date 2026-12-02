@@ -67634,7 +67634,7 @@
     "id": "andy-cunningham-1865",
     "firstName": "Andy",
     "lastName": "Cunningham",
-    "born": "1891-01-31",
+    "born": "1890-01-30",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
@@ -67642,7 +67642,8 @@
       "https://www.londonhearts.com/scores/games/191109161.html",
       "https://www.londonhearts.com/scores/games/191210261.html",
       "https://www.londonhearts.com/scores/games/191312131.html",
-      "https://en.wikipedia.org/wiki/Andy_Cunningham_(footballer)"
+      "https://en.wikipedia.org/wiki/Andy_Cunningham_(footballer)",
+      "https://www.wikidata.org/wiki/Q4760570"
     ],
     "notes": "R-83: named in a printed line-up of londonhearts.com match pages (kilmarnock; 1910-11, 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth. R-88: Birth 1891-01-31 per https://en.wikipedia.org/wiki/Andy_Cunningham_(footballer) (page names Kilmarnock, Rangers, Newcastle United)."
   },
@@ -100220,12 +100221,13 @@
     "firstName": "Jimmy",
     "lastName": "Nelson",
     "born": "1901-01-07",
-    "country": "england",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season",
       "https://en.wikipedia.org/wiki/1925_FA_Cup_final",
-      "https://www.wikidata.org/wiki/Q6140321"
+      "https://www.wikidata.org/wiki/Q6140321",
+      "https://en.wikipedia.org/wiki/Wembley_Wizards"
     ],
     "notes": "R-106: birth 1901-01-07 from Wikidata (https://www.wikidata.org/wiki/Q6140321, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1925_FA_Cup_final. Nationality defaults to England unless a page prints one."
   },
@@ -110277,5 +110279,1036 @@
       "https://en.wikipedia.org/wiki/John_Langenus"
     ],
     "notes": "R-112: Joannes Julianus 'John' Langenus, born Antwerp 9 Dec 1891, died Antwerp 1 Oct 1952; referee. Refereed the 1928 Olympic first-round Netherlands-Uruguay and the bronze-medal match, and the 1930 World Cup final (Uruguay 4-2 Argentina, 30 Jul 1930) plus the Argentina-United States semi-final; also the 1934 and 1938 World Cups. Birth from his en.wikipedia article; Wikidata label lookup by name found nothing."
+  },
+  {
+    "id": "jock-bradford-1865",
+    "firstName": "Jock",
+    "lastName": "Bradford",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1926_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "andrew-findlay-1865",
+    "firstName": "Andrew",
+    "lastName": "Findlay",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1926_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "willie-newbiggin-1865",
+    "firstName": "Willie",
+    "lastName": "Newbiggin",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1926_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "tom-morrison-1904",
+    "firstName": "Tom",
+    "lastName": "Morrison",
+    "born": "1904-01-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q7816949"
+    ],
+    "notes": "R-114: birth 1904-01-21 from Wikidata (https://www.wikidata.org/wiki/Q7816949, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1926_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "willie-summers-1893",
+    "firstName": "Willie",
+    "lastName": "Summers",
+    "born": "1893-07-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q16071098"
+    ],
+    "notes": "R-114: birth 1893-07-14 from Wikidata (https://www.wikidata.org/wiki/Q16071098, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1926_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "william-mcdonald-1865-4",
+    "firstName": "William",
+    "lastName": "McDonald",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1926_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "mattha-morgan-1865",
+    "firstName": "Mattha",
+    "lastName": "Morgan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1926_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "allan-gebbie-1865",
+    "firstName": "Allan",
+    "lastName": "Gebbie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1926_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "david-mccrae-1900",
+    "firstName": "David",
+    "lastName": "McCrae",
+    "born": "1900-02-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q3018396"
+    ],
+    "notes": "R-114: birth 1900-02-23 from Wikidata (https://www.wikidata.org/wiki/Q3018396, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1926_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "jimmy-howieson-1900",
+    "firstName": "Jimmy",
+    "lastName": "Howieson",
+    "born": "1900-06-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q10550249"
+    ],
+    "notes": "R-114: birth 1900-06-07 from Wikidata (https://www.wikidata.org/wiki/Q10550249, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1926_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "jamie-thomson-1865",
+    "firstName": "Jamie",
+    "lastName": "Thomson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1926_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "peter-shevlin-1902",
+    "firstName": "Peter",
+    "lastName": "Shevlin",
+    "born": "1902",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q7176905"
+    ],
+    "notes": "R-114: birth 1902 from Wikidata (https://www.wikidata.org/wiki/Q7176905, exact name + club in his club list) (Wikidata gives 1 January: the year only really); named in https://en.wikipedia.org/wiki/1926_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "hugh-hilley-1899",
+    "firstName": "Hugh",
+    "lastName": "Hilley",
+    "born": "1899-03-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q43084020"
+    ],
+    "notes": "R-114: birth 1899-03-19 from Wikidata (https://www.wikidata.org/wiki/Q43084020, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1926_Scottish_Cup_final, https://en.wikipedia.org/wiki/1927_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "peter-wilson-1905",
+    "firstName": "Peter",
+    "lastName": "Wilson",
+    "born": "1905-11-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q3900959"
+    ],
+    "notes": "R-114: birth 1905-11-25 from Wikidata (https://www.wikidata.org/wiki/Q3900959, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1926_Scottish_Cup_final, https://en.wikipedia.org/wiki/1927_Scottish_Cup_final, https://en.wikipedia.org/wiki/1928_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "jimmy-mcstay-1893",
+    "firstName": "Jimmy",
+    "lastName": "McStay",
+    "born": "1893-09-12",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q2947562"
+    ],
+    "notes": "R-114: birth 1893-09-12 from Wikidata (https://www.wikidata.org/wiki/Q2947562, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1926_Scottish_Cup_final, https://en.wikipedia.org/wiki/1927_Scottish_Cup_final, https://en.wikipedia.org/wiki/1928_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "john-mcfarlane-1899",
+    "firstName": "John",
+    "lastName": "McFarlane",
+    "born": "1899-11-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q85771642"
+    ],
+    "notes": "R-114: birth 1899-11-24 from Wikidata (https://www.wikidata.org/wiki/Q85771642, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1926_Scottish_Cup_final, https://en.wikipedia.org/wiki/1927_Scottish_Cup_final, https://en.wikipedia.org/wiki/1928_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "paddy-connolly-1901",
+    "firstName": "Paddy",
+    "lastName": "Connolly",
+    "born": "1901-04-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q96398577"
+    ],
+    "notes": "R-114: birth 1901-04-14 from Wikidata (https://www.wikidata.org/wiki/Q96398577, label 'Patrick Connolly', exact name + club in his club list); named in https://en.wikipedia.org/wiki/1926_Scottish_Cup_final, https://en.wikipedia.org/wiki/1927_Scottish_Cup_final, https://en.wikipedia.org/wiki/1928_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "alec-thomson-1901",
+    "firstName": "Alec",
+    "lastName": "Thomson",
+    "born": "1901",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q16937432"
+    ],
+    "notes": "R-114: birth 1901 from Wikidata (https://www.wikidata.org/wiki/Q16937432, exact name + club in his club list) (Wikidata gives 1 January: the year only really); named in https://en.wikipedia.org/wiki/1926_Scottish_Cup_final, https://en.wikipedia.org/wiki/1927_Scottish_Cup_final, https://en.wikipedia.org/wiki/1928_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "jimmy-mcgrory-1904",
+    "firstName": "Jimmy",
+    "lastName": "McGrory",
+    "born": "1904-04-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q925499"
+    ],
+    "notes": "R-114: birth 1904-04-26 from Wikidata (https://www.wikidata.org/wiki/Q925499, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1926_Scottish_Cup_final, https://en.wikipedia.org/wiki/1928_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "tommy-mcinally-1899",
+    "firstName": "Tommy",
+    "lastName": "McInally",
+    "born": "1899-12-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q7819683"
+    ],
+    "notes": "R-114: birth 1899-12-18 from Wikidata (https://www.wikidata.org/wiki/Q7819683, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1926_Scottish_Cup_final, https://en.wikipedia.org/wiki/1927_Scottish_Cup_final, https://en.wikipedia.org/wiki/1928_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "willie-leitch-1865",
+    "firstName": "Willie",
+    "lastName": "Leitch",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1926_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "john-thomson-1909",
+    "firstName": "John",
+    "lastName": "Thomson",
+    "born": "1909-01-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q932330"
+    ],
+    "notes": "R-114: birth 1909-01-28 from Wikidata (https://www.wikidata.org/wiki/Q932330, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1927_Scottish_Cup_final, https://en.wikipedia.org/wiki/1928_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "john-mcmenemy-1908",
+    "firstName": "John",
+    "lastName": "McMenemy",
+    "born": "1908-02-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q16997491"
+    ],
+    "notes": "R-114: birth 1908-02-09 from Wikidata (https://www.wikidata.org/wiki/Q16997491, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1927_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "adam-mclean-1899",
+    "firstName": "Adam",
+    "lastName": "McLean",
+    "born": "1899-04-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q4679471"
+    ],
+    "notes": "R-114: birth 1899-04-27 from Wikidata (https://www.wikidata.org/wiki/Q4679471, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1927_Scottish_Cup_final, https://en.wikipedia.org/wiki/1928_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "stewart-robertson-1865",
+    "firstName": "Stewart",
+    "lastName": "Robertson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1927_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "william-gillespie-1865",
+    "firstName": "William",
+    "lastName": "Gillespie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1927_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "james-hope-1865-2",
+    "firstName": "James",
+    "lastName": "Hope",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1927_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "jimmy-brown-1865",
+    "firstName": "Jimmy",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1927_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "bobby-russell-1865",
+    "firstName": "Bobby",
+    "lastName": "Russell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1927_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "phil-weir-1865",
+    "firstName": "Phil",
+    "lastName": "Weir",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1927_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "george-paterson-1900",
+    "firstName": "George",
+    "lastName": "Paterson",
+    "born": "1900",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q5543231"
+    ],
+    "notes": "R-114: birth 1900 from Wikidata (https://www.wikidata.org/wiki/Q5543231, exact name + club in his club list) (Wikidata gives 1 January: the year only really); named in https://en.wikipedia.org/wiki/1927_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "jock-wood-1865",
+    "firstName": "Jock",
+    "lastName": "Wood",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1927_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "peter-barrett-1865",
+    "firstName": "Peter",
+    "lastName": "Barrett",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1927_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "dave-edgar-1865",
+    "firstName": "Dave",
+    "lastName": "Edgar",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1927_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "john-donoghue-1903",
+    "firstName": "John",
+    "lastName": "Donoghue",
+    "born": "1903",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6229760"
+    ],
+    "notes": "R-114: birth 1903 from Wikidata (https://www.wikidata.org/wiki/Q6229760, exact name + club in his club list) (Wikidata gives 1 January: the year only really); named in https://en.wikipedia.org/wiki/1928_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "tom-hamilton-1906",
+    "firstName": "Tom",
+    "lastName": "Hamilton",
+    "born": "1906",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q7790372"
+    ],
+    "notes": "R-114: birth 1906 from Wikidata (https://www.wikidata.org/wiki/Q7790372, label 'Thomas Hamilton', exact name + club in his club list) (Wikidata gives 1 January: the year only really); named in https://en.wikipedia.org/wiki/1928_Scottish_Cup_final, https://en.wikipedia.org/wiki/1929_Scottish_Cup_final, https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "dougie-gray-1905",
+    "firstName": "Dougie",
+    "lastName": "Gray",
+    "born": "1905-04-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q5301126"
+    ],
+    "notes": "R-114: birth 1905-04-04 from Wikidata (https://www.wikidata.org/wiki/Q5301126, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1928_Scottish_Cup_final, https://en.wikipedia.org/wiki/1929_Scottish_Cup_final, https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "bob-hamilton-1907",
+    "firstName": "Bob",
+    "lastName": "Hamilton",
+    "born": "1907",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q7345204"
+    ],
+    "notes": "R-114: birth 1907 from Wikidata (https://www.wikidata.org/wiki/Q7345204, label 'Robert Hamilton', exact name + club in his club list) (Wikidata gives 1 January: the year only really); named in https://en.wikipedia.org/wiki/1928_Scottish_Cup_final, https://en.wikipedia.org/wiki/1929_Scottish_Cup_final, https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "jock-buchanan-1899",
+    "firstName": "Jock",
+    "lastName": "Buchanan",
+    "born": "1899-03-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q10415831"
+    ],
+    "notes": "R-114: birth 1899-03-15 from Wikidata (https://www.wikidata.org/wiki/Q10415831, label 'John Buchanan', exact name + club in his club list); named in https://en.wikipedia.org/wiki/1928_Scottish_Cup_final, https://en.wikipedia.org/wiki/1929_Scottish_Cup_final, https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "davie-meiklejohn-1900",
+    "firstName": "Davie",
+    "lastName": "Meiklejohn",
+    "born": "1900-12-12",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q5237486"
+    ],
+    "notes": "R-114: birth 1900-12-12 from Wikidata (https://www.wikidata.org/wiki/Q5237486, label 'David Meiklejohn', exact name + club in his club list); named in https://en.wikipedia.org/wiki/1928_Scottish_Cup_final, https://en.wikipedia.org/wiki/1929_Scottish_Cup_final, https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "tully-craig-1895",
+    "firstName": "Tully",
+    "lastName": "Craig",
+    "born": "1895-07-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q16002969"
+    ],
+    "notes": "R-114: birth 1895-07-18 from Wikidata (https://www.wikidata.org/wiki/Q16002969, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1928_Scottish_Cup_final, https://en.wikipedia.org/wiki/1929_Scottish_Cup_final, https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "sandy-archibald-1897",
+    "firstName": "Sandy",
+    "lastName": "Archibald",
+    "born": "1897-09-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q3948331"
+    ],
+    "notes": "R-114: birth 1897-09-06 from Wikidata (https://www.wikidata.org/wiki/Q3948331, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1928_Scottish_Cup_final, https://en.wikipedia.org/wiki/1929_Scottish_Cup_final, https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "jimmy-fleming-1901",
+    "firstName": "Jimmy",
+    "lastName": "Fleming",
+    "born": "1901-12-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6200107"
+    ],
+    "notes": "R-114: birth 1901-12-05 from Wikidata (https://www.wikidata.org/wiki/Q6200107, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1928_Scottish_Cup_final, https://en.wikipedia.org/wiki/1929_Scottish_Cup_final, https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "bob-mcphail-1905",
+    "firstName": "Bob",
+    "lastName": "McPhail",
+    "born": "1905-10-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q3641318"
+    ],
+    "notes": "R-114: birth 1905-10-25 from Wikidata (https://www.wikidata.org/wiki/Q3641318, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1928_Scottish_Cup_final, https://en.wikipedia.org/wiki/1929_Scottish_Cup_final, https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "alan-morton-1893",
+    "firstName": "Alan",
+    "lastName": "Morton",
+    "born": "1893-04-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/Wembley_Wizards",
+      "https://www.wikidata.org/wiki/Q3607764"
+    ],
+    "notes": "R-114: birth 1893-04-24 from Wikidata (https://www.wikidata.org/wiki/Q3607764, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1928_Scottish_Cup_final, https://en.wikipedia.org/wiki/1929_Scottish_Cup_final, https://en.wikipedia.org/wiki/1930_Scottish_Cup_final, https://en.wikipedia.org/wiki/Wembley_Wizards. Nationality: printed on the Wembley Wizards page."
+  },
+  {
+    "id": "sam-clemie-1865",
+    "firstName": "Sam",
+    "lastName": "Clemie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1929_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "tom-robertson-1865-5",
+    "firstName": "Tom",
+    "lastName": "Robertson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1929_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "joe-nibloe-1903",
+    "firstName": "Joe",
+    "lastName": "Nibloe",
+    "born": "1903-11-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6211544"
+    ],
+    "notes": "R-114: birth 1903-11-23 from Wikidata (https://www.wikidata.org/wiki/Q6211544, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1929_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "hugh-morton-1902",
+    "firstName": "Hugh",
+    "lastName": "Morton",
+    "born": "1902-11-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q16937415"
+    ],
+    "notes": "R-114: birth 1902-11-25 from Wikidata (https://www.wikidata.org/wiki/Q16937415, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1929_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "hugh-mclaren-1865",
+    "firstName": "Hugh",
+    "lastName": "McLaren",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1929_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "jock-mcewan-1865",
+    "firstName": "Jock",
+    "lastName": "McEwan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1929_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "willie-connell-1865",
+    "firstName": "Willie",
+    "lastName": "Connell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1929_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "mattha-smith-1865",
+    "firstName": "Mattha",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1929_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "peerie-cunningham-1865",
+    "firstName": "Peerie",
+    "lastName": "Cunningham",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1929_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "jimmy-williamson-1865",
+    "firstName": "Jimmy",
+    "lastName": "Williamson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1929_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "jock-aitken-1897",
+    "firstName": "Jock",
+    "lastName": "Aitken",
+    "born": "1897-09-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q175030"
+    ],
+    "notes": "R-114: birth 1897-09-17 from Wikidata (https://www.wikidata.org/wiki/Q175030, label 'John Aitken', exact name + club in his club list); named in https://en.wikipedia.org/wiki/1929_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "tommy-muirhead-1897",
+    "firstName": "Tommy",
+    "lastName": "Muirhead",
+    "born": "1897-01-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q7819723"
+    ],
+    "notes": "R-114: birth 1897-01-24 from Wikidata (https://www.wikidata.org/wiki/Q7819723, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1929_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "james-marshall-1908",
+    "firstName": "James",
+    "lastName": "Marshall",
+    "born": "1908-01-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6138949"
+    ],
+    "notes": "R-114: birth 1908-01-03 from Wikidata (https://www.wikidata.org/wiki/Q6138949, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "willie-nicholson-1865",
+    "firstName": "Willie",
+    "lastName": "Nicholson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1930_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "whitey-mcdonald-1902",
+    "firstName": "Whitey",
+    "lastName": "McDonald",
+    "born": "1902-08-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q7996409"
+    ],
+    "notes": "R-114: birth 1902-08-11 from Wikidata (https://www.wikidata.org/wiki/Q7996409, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "john-jackson-1906",
+    "firstName": "John",
+    "lastName": "Jackson",
+    "born": "1906-11-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6241362"
+    ],
+    "notes": "R-114: birth 1906-11-29 from Wikidata (https://www.wikidata.org/wiki/Q6241362, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "stewart-calderwood-1865",
+    "firstName": "Stewart",
+    "lastName": "Calderwood",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1930_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "jimmy-rae-1907",
+    "firstName": "Jimmy",
+    "lastName": "Rae",
+    "born": "1907-11-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6201102"
+    ],
+    "notes": "R-114: birth 1907-11-22 from Wikidata (https://www.wikidata.org/wiki/Q6201102, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "alec-elliott-1865",
+    "firstName": "Alec",
+    "lastName": "Elliott",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1930_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "alex-lambie-1865",
+    "firstName": "Alex",
+    "lastName": "Lambie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1930_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "eddie-mcleod-1865",
+    "firstName": "Eddie",
+    "lastName": "McLeod",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1930_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "davie-ness-1865",
+    "firstName": "Davie",
+    "lastName": "Ness",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1930_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "bobby-grove-1865",
+    "firstName": "Bobby",
+    "lastName": "Grove",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1930_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "george-boardman-1865",
+    "firstName": "George",
+    "lastName": "Boardman",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final"
+    ],
+    "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1930_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
+  },
+  {
+    "id": "johnny-ballantyne-1899",
+    "firstName": "Johnny",
+    "lastName": "Ballantyne",
+    "born": "1899-10-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6266285"
+    ],
+    "notes": "R-114: birth 1899-10-27 from Wikidata (https://www.wikidata.org/wiki/Q6266285, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "john-torbet-1903",
+    "firstName": "John",
+    "lastName": "Torbet",
+    "born": "1903-09-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6261031"
+    ],
+    "notes": "R-114: birth 1903-09-25 from Wikidata (https://www.wikidata.org/wiki/Q6261031, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
+  },
+  {
+    "id": "jack-harkness-1907",
+    "firstName": "Jack",
+    "lastName": "Harkness",
+    "born": "1907-09-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Wizards",
+      "https://www.wikidata.org/wiki/Q6112940"
+    ],
+    "notes": "R-114: birth 1907-09-27 from Wikidata (https://www.wikidata.org/wiki/Q6112940, exact name + club in his club list); named in https://en.wikipedia.org/wiki/Wembley_Wizards. Nationality: printed on the Wembley Wizards page."
+  },
+  {
+    "id": "tommy-law-1908",
+    "firstName": "Tommy",
+    "lastName": "Law",
+    "born": "1908-04-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Wizards",
+      "https://www.wikidata.org/wiki/Q7819613"
+    ],
+    "notes": "R-114: birth 1908-04-01 from Wikidata (https://www.wikidata.org/wiki/Q7819613, exact name + club in his club list); named in https://en.wikipedia.org/wiki/Wembley_Wizards. Nationality: printed on the Wembley Wizards page."
+  },
+  {
+    "id": "jimmy-gibson-1901",
+    "firstName": "Jimmy",
+    "lastName": "Gibson",
+    "born": "1901-06-12",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Wizards",
+      "https://www.wikidata.org/wiki/Q3808422"
+    ],
+    "notes": "R-114: birth 1901-06-12 from Wikidata (https://www.wikidata.org/wiki/Q3808422, exact name + club in his club list); named in https://en.wikipedia.org/wiki/Wembley_Wizards. Nationality: printed on the Wembley Wizards page."
+  },
+  {
+    "id": "tom-bradshaw-1904",
+    "firstName": "Tom",
+    "lastName": "Bradshaw",
+    "born": "1904-02-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Wizards",
+      "https://www.wikidata.org/wiki/Q3530662"
+    ],
+    "notes": "R-114: birth 1904-02-07 from Wikidata (https://www.wikidata.org/wiki/Q3530662, exact name + club in his club list); named in https://en.wikipedia.org/wiki/Wembley_Wizards. Nationality: printed on the Wembley Wizards page."
+  },
+  {
+    "id": "jimmy-dunn-1900",
+    "firstName": "Jimmy",
+    "lastName": "Dunn",
+    "born": "1900-11-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Wizards",
+      "https://www.wikidata.org/wiki/Q1680310"
+    ],
+    "notes": "R-114: birth 1900-11-25 from Wikidata (https://www.wikidata.org/wiki/Q1680310, label 'James Dunn', exact name + club in his club list); named in https://en.wikipedia.org/wiki/Wembley_Wizards. Nationality: printed on the Wembley Wizards page."
+  },
+  {
+    "id": "alex-james-1901",
+    "firstName": "Alex",
+    "lastName": "James",
+    "born": "1901-09-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Wizards",
+      "https://www.wikidata.org/wiki/Q2304069"
+    ],
+    "notes": "R-114: birth 1901-09-14 from Wikidata (https://www.wikidata.org/wiki/Q2304069, exact name + club in his club list); named in https://en.wikipedia.org/wiki/Wembley_Wizards. Nationality: printed on the Wembley Wizards page."
+  },
+  {
+    "id": "willis-edwards-1903",
+    "firstName": "Willis",
+    "lastName": "Edwards",
+    "born": "1903-04-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Wizards",
+      "https://www.wikidata.org/wiki/Q362448"
+    ],
+    "notes": "R-114: birth 1903-04-28 from Wikidata (https://www.wikidata.org/wiki/Q362448, exact name + club in his club list); named in https://en.wikipedia.org/wiki/Wembley_Wizards. England by the England XI list."
+  },
+  {
+    "id": "joe-bradford-1901",
+    "firstName": "Joe",
+    "lastName": "Bradford",
+    "born": "1901-01-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Wizards",
+      "https://www.wikidata.org/wiki/Q366565"
+    ],
+    "notes": "R-114: birth 1901-01-22 from Wikidata (https://www.wikidata.org/wiki/Q366565, exact name + club in his club list); named in https://en.wikipedia.org/wiki/Wembley_Wizards. England by the England XI list."
   }
 ]

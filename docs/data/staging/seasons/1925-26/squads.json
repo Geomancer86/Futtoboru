@@ -101,5 +101,39 @@
       "erich-gulle-1902"
     ],
     "notes": "R-109: XI of the 1926 final (1926-06-13; the English Wikipedia season page https://en.wikipedia.org/wiki/1926_German_football_championship). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "st-mirren",
+    "players": [
+      "allan-gebbie-1865",
+      "andrew-findlay-1865",
+      "david-mccrae-1900",
+      "jamie-thomson-1865",
+      "jimmy-howieson-1900",
+      "jock-bradford-1865",
+      "mattha-morgan-1865",
+      "tom-morrison-1904",
+      "william-mcdonald-1865-4",
+      "willie-newbiggin-1865",
+      "willie-summers-1893"
+    ],
+    "notes": "R-114: the XI only (not a full squad) of the 1926 Scottish Cup final win over Celtic. Source: https://en.wikipedia.org/wiki/1926_Scottish_Cup_final"
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "alec-thomson-1901",
+      "hugh-hilley-1899",
+      "jimmy-mcgrory-1904",
+      "jimmy-mcstay-1893",
+      "john-mcfarlane-1899",
+      "paddy-connolly-1901",
+      "peter-shevlin-1902",
+      "peter-wilson-1905",
+      "tommy-mcinally-1899",
+      "william-mcstay-1865",
+      "willie-leitch-1865"
+    ],
+    "notes": "R-114: the XI only (not a full squad) of the 1926 Scottish Cup final. Source: https://en.wikipedia.org/wiki/1926_Scottish_Cup_final"
   }
 ]

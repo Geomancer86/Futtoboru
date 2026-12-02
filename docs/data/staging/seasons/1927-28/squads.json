@@ -78,5 +78,39 @@
     ],
     "ground": "ewood-park",
     "notes": "R-111: the XI of the 21 April 1928 FA Cup final only (not a squad list); captain Harry Healless; manager Bob Crompton; won 3-1. Headings swapped on the page, assigned by the scorers Roscamp and McLean. Source: https://en.wikipedia.org/wiki/1928_FA_Cup_final"
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "alan-morton-1893",
+      "andy-cunningham-1865",
+      "bob-hamilton-1907",
+      "bob-mcphail-1905",
+      "davie-meiklejohn-1900",
+      "dougie-gray-1905",
+      "jimmy-fleming-1901",
+      "jock-buchanan-1899",
+      "sandy-archibald-1897",
+      "tom-hamilton-1906",
+      "tully-craig-1895"
+    ],
+    "notes": "R-114: the XI only (not a full squad) of the 1928 Scottish Cup final win over Celtic; manager Bill Struth per the season page, which names no squad. Source: https://en.wikipedia.org/wiki/1928_Scottish_Cup_final"
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "adam-mclean-1899",
+      "alec-thomson-1901",
+      "jimmy-mcgrory-1904",
+      "jimmy-mcstay-1893",
+      "john-donoghue-1903",
+      "john-mcfarlane-1899",
+      "john-thomson-1909",
+      "paddy-connolly-1901",
+      "peter-wilson-1905",
+      "tommy-mcinally-1899",
+      "william-mcstay-1865"
+    ],
+    "notes": "R-114: the XI only (not a full squad) of the 1928 Scottish Cup final; manager Willie Maley per the season page, which names no squad. Source: https://en.wikipedia.org/wiki/1928_Scottish_Cup_final"
   }
 ]

@@ -69925,5 +69925,29 @@
       "https://www.wikidata.org/wiki/Q463743"
     ],
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "andy-cunningham-1865",
+    "field": "born",
+    "old": "1891-01-31",
+    "new": "1890-01-30",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4760570"
+    ],
+    "notes": "R-114 Wikidata Q4760570 (Andy Cunningham, Rangers and Kilmarnock): born 1890-01-30; the staged record (R-88) gives 1891-01-31. Same man (Kilmarnock 1910-15, Rangers to 1927); one of the two dates is off by a year, so left unapplied for review.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-nelson-1901",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Wizards"
+    ],
+    "notes": "R-114: the Wembley Wizards page lists Jimmy Nelson (Cardiff City) in Scotland's XI of 31 March 1928; staged as england by default.",
+    "applied": true
   }
 ]

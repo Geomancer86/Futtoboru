@@ -31,3 +31,15 @@
 2. Scottish club squads 1925-30: Rangers, Celtic, Motherwell, Airdrie, Hearts from club history pages other than Wikipedia, and the people missing a birth (33 placeholders listed in people.json notes).
 3. Scottish Cup finals 1931-35 (Celtic 1931 replay, Rangers 1932, 1934, 1935) and League 1930-35 tables.
 
+## Fold (R-114, 2026-12-02)
+- `incoming/R-114/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 31 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 79 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925-26/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1926-27/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927-28/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1928-29/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1929-30/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

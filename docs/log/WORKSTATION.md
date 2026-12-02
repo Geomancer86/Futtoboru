@@ -418,3 +418,4 @@
 - 2026-12-02 · INFRA · Jenkins: DarkBlade develop #846 holds all 4 built-in executors; 43 queued. PM stopped 22 redundant Futtoboru builds (merged lane branches in "Futtoboru Branches" + DEV #207/#208, superseded by #209). Note: "Futtoboru Branches" builds every pushed lane branch; lanes don't need it (CLAUDE.md tests rule).
 - 2026-12-02 · CLAIM · ws/STARS-01 (D46).
 - 2026-12-02 · MERGE · R-112 @ 729a80f5, folded (2 merges) · 1928 Olympics + 1930 World Cup; schema proposal 8 (historical countries: Yugoslavia staged as serbia); validate 0 errors. CLAIM R-115 Germany 1926-33.
+- 2026-12-02 · MERGE · R-114 @ fef3ced3, folded · Scotland 1925-30 + Wembley Wizards; validate 0 errors. CLAIM R-116 England 1929-32. Queued R-117.
