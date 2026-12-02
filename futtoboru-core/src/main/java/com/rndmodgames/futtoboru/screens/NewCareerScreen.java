@@ -39,6 +39,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SavedManager;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SeasonOption;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
 import com.rndmodgames.futtoboru.system.newgame.NewManagerForm;
+import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
@@ -480,7 +481,20 @@ public class NewCareerScreen implements Screen {
             card.add(words).growX().left();
             grid.addActor(card);
         }
-        content.add(grid).growX().left();
+        content.add(grid).growX().left().row();
+        // CRAM-INFLATION: money and inflation, a world option fixed at New Game
+        content.add(caption("inflation")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
+        String[] modes = new String[Inflation.MODES.length];
+        for (int i = 0; i < modes.length; i++) {
+            modes[i] = text(Inflation.labelKey(Inflation.MODES[i]));
+        }
+        content.add(skin.segmented(modes, java.util.Arrays.asList(Inflation.MODES).indexOf(Inflation.selectedId()), i -> {
+            Inflation.select(Inflation.MODES[i]);
+            refresh();
+        })).left().row();
+        Label inflationHint = new Label(text("inflation_hint"), skin.smallDimStyle);
+        inflationHint.setWrap(true);
+        shareWidth(content.add(inflationHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
     }
 
     private void toggleCountry(Country country) {
@@ -698,7 +712,11 @@ public class NewCareerScreen implements Screen {
         summaryRow("newcareer_sum_clubs", choices.countries().isEmpty() ? null
                 : LanguageModLoader.format("newcareer_clubs_players", builder.clubCount(choices.countries()),
                         builder.estimatePlayers(choices.countries())));
-        // TODO(post-1.0): badge divergence, economy and institution backing here (WorldOptions)
+        if (Inflation.nonDefault(Inflation.selectedId())) {
+            summaryRow("inflation", text(Inflation.labelKey(Inflation.selectedId())));
+            summary.add(new Label(text("newcareer_sum_badge_inflation"), skin.smallAccentStyle)).colspan(2).left().row();
+        }
+        // TODO(post-1.0): badge divergence and institution backing here (WorldOptions)
         if (WorldOptions.nonDefaultEngine(MatchEngines.selectedId())) {
             summaryRow("newcareer_sum_engine", text("match_engine_new"));
             summary.add(new Label(text("newcareer_sum_badge_engine"), skin.smallAccentStyle)).colspan(2).left().row();
