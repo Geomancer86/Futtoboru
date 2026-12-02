@@ -459,3 +459,4 @@
 - 2026-12-02 · MERGE · R-132 @ 68658289 (partial), folded (28 corrections) · Austria 1931-38 + champions' squads + Magyar Kupa; validate 0 errors. CLAIM R-137 Hungary 2.
 - 2026-12-02 · MERGE · TEST-02 @ d2771bd2 · `DeskFlowsTest` (slow, ~24 s, 1280x720, v0.6.1 save): match day (hub 4 steps, standing order, Minute by minute, interval panel with hurt man + word, result half-time line / whistle block / ≥22 star ratings / no bare dash, save-load keeps all), April retained list to the close-season letter with "Not retained elsewhere", letter filing survives save-load, list sort/filter survive navigation. No Log.error, no overflow. No bug found. Clean merge.
 - 2026-12-02 · MERGE · R-135 @ 555fe9f0, folded · South America 1941-45; 11 probable dedupes left for review; validate 0 errors. CLAIM R-138 South America 1946-50.
+- 2026-12-02 · MERGE · R-136 @ 6aba8c89, folded · England 1946-50; validate 0 errors. CLAIM R-139 Scotland/Wales/Ireland 1939-50.

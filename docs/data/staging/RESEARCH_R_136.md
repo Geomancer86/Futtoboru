@@ -34,3 +34,15 @@ All 16 tables (22 rows, W+D+L = 42 for every row, 2W+D = points, goals for = goa
 1. England 1950-51 to 1953-54: Tottenham 1951, Manchester United 1952, Arsenal 1953, Wolves 1954, FA Cup finals 1951-54 with XIs, England v Hungary (Wembley 1953, Budapest 1954), the Home Championship XIs.
 2. Scotland and Wales 1946-50: the Scottish League (Rangers, Hibernian), Scottish Cup finals, official Scotland/Wales XIs (RSSSF).
 3. The 1950 World Cup finals and the England squad (Brazil), the Maracana crowd, the US match.
+
+## Fold (R-136, 2026-12-02)
+- `incoming/R-136/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 53 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 75 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1946-47/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1947-48/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1948-49/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1949-50/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
