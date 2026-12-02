@@ -50,19 +50,25 @@ final class UiFonts implements Disposable {
 
     UiFonts(ShellTheme theme, int scale) {
         BitmapFont skinFont = VisUI.getSkin().getFont("default-font");
-        body = font(theme.bodyFont, theme.bodySize, scale, skinFont);
-        small = font(theme.bodyFont, theme.smallSize, scale, skinFont);
-        heading = font(theme.headingFont, theme.headingSize, scale, skinFont);
-        title = font(theme.headingFont, theme.titleSize, scale, skinFont);
-        display = font(theme.headingFont, theme.displaySize, scale, skinFont);
+        // CRAM-ACC: the text size choice scales every size (the classic theme keeps the skin's own font)
+        float k = AccessOptions.textFactor();
+        body = font(theme.bodyFont, sized(theme.bodySize, k), scale, skinFont);
+        small = font(theme.bodyFont, sized(theme.smallSize, k), scale, skinFont);
+        heading = font(theme.headingFont, sized(theme.headingSize, k), scale, skinFont);
+        title = font(theme.headingFont, sized(theme.titleSize, k), scale, skinFont);
+        display = font(theme.headingFont, sized(theme.displaySize, k), scale, skinFont);
 
         int[] game = gameSizes(theme);
-        gameBody = font(theme.bodyFont, game[0], scale, skinFont);
-        gameSmall = font(theme.bodyFont, game[1], scale, skinFont);
-        gameLead = font(theme.bodyFont, game[2], scale, skinFont);
-        gameHeading = font(theme.headingFont, game[3], scale, skinFont);
-        gameTitle = font(theme.headingFont, game[4], scale, skinFont);
-        gameDisplay = font(theme.headingFont, game[5], scale, skinFont);
+        gameBody = font(theme.bodyFont, sized(game[0], k), scale, skinFont);
+        gameSmall = font(theme.bodyFont, sized(game[1], k), scale, skinFont);
+        gameLead = font(theme.bodyFont, sized(game[2], k), scale, skinFont);
+        gameHeading = font(theme.headingFont, sized(game[3], k), scale, skinFont);
+        gameTitle = font(theme.headingFont, sized(game[4], k), scale, skinFont);
+        gameDisplay = font(theme.headingFont, sized(game[5], k), scale, skinFont);
+    }
+
+    static int sized(int size, float factor) {
+        return Math.max(6, Math.round(size * factor));
     }
 
     /**

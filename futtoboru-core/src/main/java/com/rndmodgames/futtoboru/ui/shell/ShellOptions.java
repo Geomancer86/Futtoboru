@@ -45,11 +45,15 @@ public final class ShellOptions {
         }
         themeId = normalize(preferences.getUiTheme());
         reducedMotion = preferences.getReducedMotion();
+        AccessOptions.setTextSize(preferences.getTextSize());
+        AccessOptions.setHighContrast(preferences.getHighContrast());
+        AccessOptions.setColourBlindSafe(preferences.getColourBlindSafe());
     }
 
     /** tests */
     public static void reset() {
         themeId = ShellTheme.DEFAULT_ID;
         reducedMotion = false;
+        AccessOptions.reset();
     }
 }

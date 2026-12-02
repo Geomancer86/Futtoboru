@@ -9,6 +9,7 @@ import com.rndmodgames.darkblade.screens.tables.SoundSettingsTable;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.ui.UiScale;
+import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
 import com.rndmodgames.futtoboru.ui.shell.ShellOptions;
 import com.rndmodgames.futtoboru.ui.shell.ShellTheme;
 
@@ -49,6 +50,9 @@ public class PreferencesManager {
 	public static final String UI_THEME_PREF = "ui.theme";
 	/** U-20a: "enabled" turns the screen fade and the pops off */
 	public static final String UI_REDUCE_MOTION_PREF = "ui.reduce_motion";
+	public static final String UI_TEXT_SIZE_PREF = "ui.text_size";
+	public static final String UI_HIGH_CONTRAST_PREF = "ui.high_contrast";
+	public static final String UI_COLOUR_BLIND_PREF = "ui.colour_blind_safe";
 
 	/** U-13: "instant" (Classic, default) or "ecs" (New, beta) */
 	public static final String SETTINGS_MATCH_ENGINE_PREF = "settings.match_engine";
@@ -274,6 +278,43 @@ public class PreferencesManager {
 	public void updateMatchSetting(String id, String value) {
 
 		updateUserPreference(com.rndmodgames.futtoboru.ui.gfx.MatchGraphics.prefKey(id), value);
+	}
+
+	/** CRAM-ACC: the text size id (small, normal, large); normal by default */
+	public String getTextSize() {
+
+		return AccessOptions.normalize(prefs.getString(UI_TEXT_SIZE_PREF, null));
+	}
+
+	public void updateTextSize(String id) {
+
+		String size = AccessOptions.normalize(id);
+		AccessOptions.setTextSize(size);
+		updateUserPreference(UI_TEXT_SIZE_PREF, size);
+	}
+
+	/** CRAM-ACC: high contrast; off by default */
+	public boolean getHighContrast() {
+
+		return ENABLED.equals(prefs.getString(UI_HIGH_CONTRAST_PREF, null));
+	}
+
+	public void updateHighContrast(boolean on) {
+
+		AccessOptions.setHighContrast(on);
+		updateUserPreference(UI_HIGH_CONTRAST_PREF, on ? ENABLED : DISABLED);
+	}
+
+	/** CRAM-ACC: colour-blind-safe ratings (blue to orange); off by default */
+	public boolean getColourBlindSafe() {
+
+		return ENABLED.equals(prefs.getString(UI_COLOUR_BLIND_PREF, null));
+	}
+
+	public void updateColourBlindSafe(boolean on) {
+
+		AccessOptions.setColourBlindSafe(on);
+		updateUserPreference(UI_COLOUR_BLIND_PREF, on ? ENABLED : DISABLED);
 	}
 
 	/** DESK-01d: the "Show figures" setting; off by default */
