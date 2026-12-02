@@ -1,0 +1,1352 @@
+[
+  {
+    "kind": "person",
+    "id": "diego-cagna-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1970-04-19",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Diego_Cagna"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Diego Cagna', human, enwiki sitelink https://en.wikipedia.org/wiki/Diego_Cagna) with the club 'Boca Juniors' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "diego-cagna-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "raul-cascini-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1971-04-07",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ra%C3%BAl_Cascini"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Raúl Cascini', human, enwiki sitelink https://en.wikipedia.org/wiki/Ra%C3%BAl_Cascini) with the club 'Boca Juniors' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "raul-cascini-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "carlos-tevez-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1984-02-05",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Carlos_Tevez"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Carlos Tevez', human, enwiki sitelink https://en.wikipedia.org/wiki/Carlos_Tevez) with the club 'Boca Juniors' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "carlos-tevez-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "franco-cangele-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1984-07-16",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Franco_C%C3%A1ngele"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Franco Cángele', human, enwiki sitelink https://en.wikipedia.org/wiki/Franco_C%C3%A1ngele) with the club 'Boca Juniors' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "franco-cangele-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "fabio-costa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1977-11-27",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/F%C3%A1bio_Costa"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Fábio Costa', human, enwiki sitelink https://en.wikipedia.org/wiki/F%C3%A1bio_Costa) with the club 'Santos F.C.' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "fabio-costa-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-oliveira-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1980-05-06",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ricardo_Oliveira"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Ricardo Oliveira', human, enwiki sitelink https://en.wikipedia.org/wiki/Ricardo_Oliveira) with the club 'Santos F.C.' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "ricardo-oliveira-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "robinho-santos-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1984-01-25",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Robinho"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Robinho', human, enwiki sitelink https://en.wikipedia.org/wiki/Robinho) with the club 'Santos F.C.' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "robinho-santos-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "pablo-ledesma-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1984-02-04",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Pablo_Ledesma"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Pablo Ledesma', human, enwiki sitelink https://en.wikipedia.org/wiki/Pablo_Ledesma) with the club 'Boca Juniors' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "pablo-ledesma-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "iarley-boca-juniors-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1974-03-29",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Iarley"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Iarley', human, enwiki sitelink https://en.wikipedia.org/wiki/Iarley) with the club 'Boca Juniors / S.C. Internacional' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "iarley-boca-juniors-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "diego-crosa-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1976-04-18",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Diego_Crosa"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Diego Crosa', human, enwiki sitelink https://en.wikipedia.org/wiki/Diego_Crosa) with the club 'Boca Juniors' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "diego-crosa-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "neri-cardozo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1986-08-08",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Neri_Cardozo"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Neri Cardozo', human, enwiki sitelink https://en.wikipedia.org/wiki/Neri_Cardozo) with the club 'Boca Juniors' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "neri-cardozo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "miguel-rojas-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1977-03-05",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Miguel_Rojas_(footballer)"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Miguel Rojas', human, enwiki sitelink https://en.wikipedia.org/wiki/Miguel_Rojas_(footballer)) with the club 'Once Caldas' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "miguel-rojas-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jhon-viafara-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1978-10-27",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jhon_Vi%C3%A1fara"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Jhon Viáfara', human, enwiki sitelink https://en.wikipedia.org/wiki/Jhon_Vi%C3%A1fara) with the club 'Once Caldas' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jhon-viafara-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "elkin-soto-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1980-08-04",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Elkin_Soto"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Elkin Soto', human, enwiki sitelink https://en.wikipedia.org/wiki/Elkin_Soto) with the club 'Once Caldas' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "elkin-soto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "arnulfo-valentierra-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1974-08-16",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Arnulfo_Valentierra"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Arnulfo Valentierra', human, enwiki sitelink https://en.wikipedia.org/wiki/Arnulfo_Valentierra) with the club 'Once Caldas' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "arnulfo-valentierra-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jonathan-fabbro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1982-01-16",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jonathan_Fabbro"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Jonathan Fabbro', human, enwiki sitelink https://en.wikipedia.org/wiki/Jonathan_Fabbro) with the club 'Once Caldas' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jonathan-fabbro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "herly-alcazar-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1976-10-30",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Herly_Alc%C3%A1zar"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Herly Alcázar', human, enwiki sitelink https://en.wikipedia.org/wiki/Herly_Alc%C3%A1zar) with the club 'Once Caldas' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "herly-alcazar-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "dayro-moreno-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1985-09-16",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Dayro_Moreno"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Dayro Moreno', human, enwiki sitelink https://en.wikipedia.org/wiki/Dayro_Moreno) with the club 'Once Caldas' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "dayro-moreno-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "cicinho-sao-paulo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1980-06-24",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Cicinho"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Cicinho', human, enwiki sitelink https://en.wikipedia.org/wiki/Cicinho) with the club 'São Paulo FC' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "cicinho-sao-paulo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "mineiro-sao-paulo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1975-08-02",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mineiro_(footballer,_born_1975)"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Mineiro', human, enwiki sitelink https://en.wikipedia.org/wiki/Mineiro_(footballer,_born_1975)) with the club 'São Paulo FC' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "mineiro-sao-paulo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "luizao-sao-paulo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1975-11-14",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luiz%C3%A3o_(footballer,_born_1975)"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Luizão', human, enwiki sitelink https://en.wikipedia.org/wiki/Luiz%C3%A3o_(footballer,_born_1975)) with the club 'São Paulo FC' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "luizao-sao-paulo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "edcarlos-sao-paulo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1985-05-10",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Edcarlos"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Edcarlos', human, enwiki sitelink https://en.wikipedia.org/wiki/Edcarlos) with the club 'São Paulo FC' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "edcarlos-sao-paulo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "diego-tardelli-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1985-05-10",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Diego_Tardelli"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Diego Tardelli', human, enwiki sitelink https://en.wikipedia.org/wiki/Diego_Tardelli) with the club 'São Paulo FC' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "diego-tardelli-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "richarlyson-sao-paulo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1982-12-27",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Richarlyson"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Richarlyson', human, enwiki sitelink https://en.wikipedia.org/wiki/Richarlyson) with the club 'São Paulo FC' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "richarlyson-sao-paulo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "clemer-internacional-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1968-10-20",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Clemer"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Clemer', human, enwiki sitelink https://en.wikipedia.org/wiki/Clemer) with the club 'S.C. Internacional' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "clemer-internacional-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "tinga-internacional-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1978-01-13",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Tinga_(footballer,_born_1978)"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Tinga', human, enwiki sitelink https://en.wikipedia.org/wiki/Tinga_(footballer,_born_1978)) with the club 'S.C. Internacional' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "tinga-internacional-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jorge-wagner-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1978-11-17",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Jorge_Wagner"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Jorge Wagner', human, enwiki sitelink https://en.wikipedia.org/wiki/Jorge_Wagner) with the club 'S.C. Internacional' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "jorge-wagner-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "rafael-sobis-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1985-06-17",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Rafael_S%C3%B3bis"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Rafael Sóbis', human, enwiki sitelink https://en.wikipedia.org/wiki/Rafael_S%C3%B3bis) with the club 'S.C. Internacional' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "rafael-sobis-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "fernandao-internacional-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1978-03-18",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fernand%C3%A3o_(footballer,_born_1978)"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Fernandão', human, enwiki sitelink https://en.wikipedia.org/wiki/Fernand%C3%A3o_(footballer,_born_1978)) with the club 'S.C. Internacional' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "fernandao-internacional-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "iarley-internacional-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1974-03-29",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Iarley"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Iarley', human, enwiki sitelink https://en.wikipedia.org/wiki/Iarley) with the club 'Boca Juniors / S.C. Internacional' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "iarley-internacional-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "wellington-monteiro-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1978-09-07",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Wellington_Monteiro"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Wellington Monteiro', human, enwiki sitelink https://en.wikipedia.org/wiki/Wellington_Monteiro) with the club 'S.C. Internacional' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "wellington-monteiro-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "adriano-gabiru-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1977-08-11",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Adriano_Gabiru"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Adriano Gabiru', human, enwiki sitelink https://en.wikipedia.org/wiki/Adriano_Gabiru) with the club 'S.C. Internacional' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "adriano-gabiru-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "cafu-milan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1970-06-07",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Cafu"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Cafu', human, enwiki sitelink https://en.wikipedia.org/wiki/Cafu) with the club 'AC Milan' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "cafu-milan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "andrea-pirlo-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1979-05-19",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Andrea_Pirlo"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Andrea Pirlo', human, enwiki sitelink https://en.wikipedia.org/wiki/Andrea_Pirlo) with the club 'AC Milan' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "andrea-pirlo-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "kaka-milan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1982-04-22",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Kak%C3%A1"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Kaká', human, enwiki sitelink https://en.wikipedia.org/wiki/Kak%C3%A1) with the club 'AC Milan' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "kaka-milan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "andriy-shevchenko-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1976-09-29",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Andriy_Shevchenko"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Andriy Shevchenko', human, enwiki sitelink https://en.wikipedia.org/wiki/Andriy_Shevchenko) with the club 'AC Milan' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "andriy-shevchenko-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "kakha-kaladze-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1978-02-27",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Kakha_Kaladze"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Kakha Kaladze', human, enwiki sitelink https://en.wikipedia.org/wiki/Kakha_Kaladze) with the club 'AC Milan' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "kakha-kaladze-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "massimo-ambrosini-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1977-05-29",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Massimo_Ambrosini"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Massimo Ambrosini', human, enwiki sitelink https://en.wikipedia.org/wiki/Massimo_Ambrosini) with the club 'AC Milan' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "massimo-ambrosini-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "matias-donnet-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1980-04-18",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mat%C3%ADas_Donnet"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Matías Donnet', human, enwiki sitelink https://en.wikipedia.org/wiki/Mat%C3%ADas_Donnet) with the club 'Boca Juniors' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "matias-donnet-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "costinha-fc-porto-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1974-12-01",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Costinha"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Costinha', human, enwiki sitelink https://en.wikipedia.org/wiki/Costinha) with the club 'FC Porto' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "costinha-fc-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "giourkas-seitaridis-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1981-06-04",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Giourkas_Seitaridis"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Giourkas Seitaridis', human, enwiki sitelink https://en.wikipedia.org/wiki/Giourkas_Seitaridis) with the club 'FC Porto' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "giourkas-seitaridis-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "maniche-fc-porto-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1977-11-11",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Maniche"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Maniche', human, enwiki sitelink https://en.wikipedia.org/wiki/Maniche) with the club 'FC Porto' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "maniche-fc-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "derlei-fc-porto-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1975-07-14",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Derlei"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Derlei', human, enwiki sitelink https://en.wikipedia.org/wiki/Derlei) with the club 'FC Porto' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "derlei-fc-porto-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "pepe-reina-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1982-08-31",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Pepe_Reina"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Pepe Reina', human, enwiki sitelink https://en.wikipedia.org/wiki/Pepe_Reina) with the club 'Liverpool F.C.' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "pepe-reina-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "xabi-alonso-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1981-11-25",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Xabi_Alonso"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Xabi Alonso', human, enwiki sitelink https://en.wikipedia.org/wiki/Xabi_Alonso) with the club 'Liverpool F.C.' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "xabi-alonso-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "harry-kewell-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1978-09-22",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Harry_Kewell"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Harry Kewell', human, enwiki sitelink https://en.wikipedia.org/wiki/Harry_Kewell) with the club 'Liverpool F.C.' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "harry-kewell-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "peter-crouch-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1981-01-30",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Peter_Crouch"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Peter Crouch', human, enwiki sitelink https://en.wikipedia.org/wiki/Peter_Crouch) with the club 'Liverpool F.C.' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "peter-crouch-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "alexandre-pato-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1989-09-02",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Alexandre_Pato"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Alexandre Pato', human, enwiki sitelink https://en.wikipedia.org/wiki/Alexandre_Pato) with the club 'S.C. Internacional' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "alexandre-pato-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "luiz-adriano-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1987-04-12",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luiz_Adriano"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Luiz Adriano', human, enwiki sitelink https://en.wikipedia.org/wiki/Luiz_Adriano) with the club 'S.C. Internacional' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "luiz-adriano-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "victor-valdes-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1982-01-14",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/V%C3%ADctor_Vald%C3%A9s"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Víctor Valdés', human, enwiki sitelink https://en.wikipedia.org/wiki/V%C3%ADctor_Vald%C3%A9s) with the club 'FC Barcelona' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "victor-valdes-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "andres-iniesta-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1984-05-11",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Andrés Iniesta', human, enwiki sitelink https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta) with the club 'FC Barcelona' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "andres-iniesta-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "ludovic-giuly-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1976-07-10",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ludovic_Giuly"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Ludovic Giuly', human, enwiki sitelink https://en.wikipedia.org/wiki/Ludovic_Giuly) with the club 'FC Barcelona' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "ludovic-giuly-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "deco-fc-barcelona-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1977-08-27",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Deco"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Deco', human, enwiki sitelink https://en.wikipedia.org/wiki/Deco) with the club 'FC Barcelona' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "deco-fc-barcelona-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "ronaldinho-fc-barcelona-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1980-03-21",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ronaldinho"
+    ],
+    "notes": "R-255: Wikidata (query.wikidata.org, exact en label 'Ronaldinho', human, enwiki sitelink https://en.wikipedia.org/wiki/Ronaldinho) with the club 'FC Barcelona' in his club list; the man is staged at that club in a final / Intercontinental / Club World Cup line-up of 2003-06. Replaces the placeholder; nationality still the club's country.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "ronaldinho-fc-barcelona-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-255: birth now from Wikidata.",
+    "applied": false
+  }
+]
