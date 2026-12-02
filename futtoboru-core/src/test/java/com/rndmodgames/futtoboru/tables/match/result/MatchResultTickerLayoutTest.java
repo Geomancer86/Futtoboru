@@ -12,6 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -42,6 +43,10 @@ import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.engine.report.MatchWhy;
 import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 import com.rndmodgames.futtoboru.engine.report.MatchVoices;
+import com.rndmodgames.futtoboru.engine.report.MatchStats;
+import com.rndmodgames.futtoboru.match.watch.MatchStatsTable;
+import com.rndmodgames.futtoboru.system.GameOptions;
+import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -110,6 +115,9 @@ class MatchResultTickerLayoutTest extends BaseTest {
 
     @BeforeEach
     void world() {
+        machinePreferences = application.preferences;
+        application.preferences = null;
+        GameOptions.reset(); // create() loaded the machine's options: the defaults here
         application.setSeed(1888L);
         world = new EngineTestWorld(application, 2);
         world.game.setSeed(1888L);
@@ -133,6 +141,15 @@ class MatchResultTickerLayoutTest extends BaseTest {
         away.getScheduledMatches().remove(match);
         home.getPlayedMatches().add(match);
         away.getPlayedMatches().add(match);
+    }
+
+    /** MD-01i: the machine's saved preferences, kept out of the test (a press of a toggle would save to them) */
+    private com.rndmodgames.PreferencesManager machinePreferences;
+
+    @AfterEach
+    void options() {
+        GameOptions.reset();
+        application.preferences = machinePreferences;
     }
 
     private static void name(Club club, String... surnames) {
@@ -375,6 +392,183 @@ class MatchResultTickerLayoutTest extends BaseTest {
         assertEquals(LanguageModLoader.getValue("ticker_half_time"), MatchResultScreenTable.clockLine(45, 90));
         assertEquals(Scoreboard.clockText(63, true, false), MatchResultScreenTable.clockLine(63, 90));
         assertEquals(LanguageModLoader.getValue("scoreboard_full_time"), MatchResultScreenTable.clockLine(90, 90));
+    }
+
+    /** MD-01i: a press of a toggle on the ticker (its listener runs as on a click) */
+    private static void press(MatchResultScreenTable screen, String name) {
+        VisTextButton b = screen.findActor(name);
+        assertNotNull(b, name);
+        b.setProgrammaticChangeEvents(true);
+        b.setChecked(true);
+        b.setProgrammaticChangeEvents(false);
+    }
+
+    /**
+     * MD-01i: the secretary's match told in "All voices", switched in play to "Key events" (goals, the man carried
+     * off, the change of ends, half time) and back; the switch and the speed sit inside the ticker card at every size.
+     */
+    @Test
+    void theTwoModesSwitchInPlayAndFit() {
+        secretarysMatch();
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                String where = (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                MatchResultScreenTable screen = screen(stage, size, true);
+                assertNotNull(screen.findActor("ticker-controls"), where);
+                assertTrue(((VisTextButton) screen.findActor("ticker-mode-ALL")).isChecked(), where + ": the default");
+                assertTrue(((VisTextButton) screen.findActor("ticker-speed-NORMAL")).isChecked(), where);
+                screen.advanceTicker(MinuteTicker.SECONDS / 2 + 0.05f);
+                settle(stage);
+                String all = text(screen);
+                assertTrue(all.contains(LanguageModLoader.getValue("voices_label_crowd")), where);
+                assertTrue(all.contains(LanguageModLoader.getValue("voices_label_captain")), where);
+                int allRows = named(screen, "voice-line").size() + named(screen, "ticker-ends").size();
+                assertFits(stage, screen, where + " all voices");
+
+                press(screen, "ticker-mode-KEY");
+                settle(stage);
+                assertEquals(GameOptions.TickerMode.KEY, GameOptions.tickerMode(), where + ": remembered");
+                assertTrue(screen.tickerRunning(), where + ": the switch does not stop the match");
+                List<String> kinds = new ArrayList<>();
+                for (MatchVoices.Line l : screen.tickerLinesNow()) {
+                    assertTrue(l.key(), where + ": not a key event " + l);
+                    kinds.add(l.minute() + " " + l.voice());
+                }
+                assertEquals(List.of("12 REPORTER", "30 REPORTER", "40 REPORTER", "45 INTERVAL", "45 REPORTER"), kinds,
+                        where + ": goal, the man carried off, goal, the change of ends, half time");
+                String key = text(screen);
+                assertFalse(key.contains(LanguageModLoader.getValue("voices_label_crowd")), where);
+                assertFalse(key.contains(LanguageModLoader.getValue("voices_label_captain")), where);
+                assertTrue(key.contains("Drummond"), where + ": the reporter tells the man hurt");
+                assertTrue(key.contains("Goodall"), where);
+                int keyRows = named(screen, "voice-line").size() + named(screen, "ticker-ends").size();
+                assertEquals(5, keyRows, where);
+                assertTrue(keyRows < allRows, where);
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where + " key events");
+
+                press(screen, "ticker-mode-ALL");
+                settle(stage);
+                assertTrue(text(screen).contains(LanguageModLoader.getValue("voices_label_crowd")), where + ": back");
+                assertEquals(GameOptions.TickerMode.ALL, GameOptions.tickerMode(), where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    /** MD-01i: the remembered mode is the one the next match starts in; Fast ends the match in half the time. */
+    @Test
+    void theRememberedModeAndSpeedCarryToTheNextMatch() {
+        GameOptions.setTickerMode(GameOptions.TickerMode.KEY);
+        Stage stage = stage();
+        try {
+            MatchResultScreenTable screen = screen(stage, SIZES[0], true);
+            assertTrue(((VisTextButton) screen.findActor("ticker-mode-KEY")).isChecked());
+            press(screen, "ticker-speed-FAST");
+            assertEquals(GameOptions.TickerSpeed.FAST, GameOptions.tickerSpeed());
+            screen.advanceTicker(MinuteTicker.SECONDS / 4 + 0.05f);
+            settle(stage);
+            assertTrue(screen.tickerRunning());
+            assertTrue(screen.tickerLinesNow().stream().allMatch(MatchVoices.Line::key));
+            assertTrue(screen.tickerLinesNow().stream().anyMatch(l -> l.minute() == MinuteTicker.HALF),
+                    "a quarter of the normal time at Fast is half time");
+            screen.advanceTicker(MinuteTicker.SECONDS / 4 + 0.05f);
+            settle(stage);
+            assertFalse(screen.tickerRunning(), "full time at Fast in half the normal time");
+            assertNotNull(screen.findActor("result-scoreboard"));
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    /**
+     * MD-01i: an instant match's full-time panel: the goals and the men hurt counted, every other row named once with
+     * "the reporter kept no count", never a dash; the weather and the gate among the facts.
+     */
+    @Test
+    void theFullTimePanelOfAnInstantMatchIsHonest() {
+        match.getAwayInjuries().add(new MatchInjury(away.getPlayers().get(2).getPerson().getId(), InjuryKind.KNOCK,
+                70, null, 0));
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                String where = (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                MatchResultScreenTable screen = screen(stage, size, false);
+                Group panel = screen.findActor("result-full-time");
+                assertNotNull(panel, where);
+                String t = text(panel);
+                assertTrue(t.contains(LanguageModLoader.getValue("stats_goals")), where);
+                assertTrue(t.contains(LanguageModLoader.getValue("stats_injuries")), where + ": the men hurt are known");
+                Label note = screen.findActor(MatchStatsTable.NO_COUNT);
+                assertNotNull(note, where + ": the rows with no count are named");
+                String n = note.getText().toString();
+                assertTrue(n.contains(LanguageModLoader.getValue("stats_shots")), where + ": " + n);
+                assertTrue(n.contains(LanguageModLoader.getValue("stats_possession")), where + ": " + n);
+                assertFalse(n.contains(LanguageModLoader.getValue("stats_goals") + ","), where + ": goals are counted");
+                assertTrue(n.endsWith(LanguageModLoader.format("stats_no_count", "")
+                        .substring(LanguageModLoader.format("stats_no_count", "").indexOf(':'))), where + ": " + n);
+                assertNoBareDash(screen, where);
+                String all = text(screen);
+                assertTrue(all.contains(LanguageModLoader.getValue("match_weather")), where + ": the weather");
+                assertTrue(all.contains(LanguageModLoader.getValue("match_attendance")), where + ": the gate");
+                assertTrue(all.contains("7,000") || all.contains("7.000") || all.contains("7000"), where);
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    /** MD-01i: an ECS match fills the panel from its stored stats ({@code T2:}): every row counted, no note. */
+    @Test
+    void theFullTimePanelOfAnEcsMatchIsFilledFromItsStats() {
+        match.setStats("T2:55,2,9,5,4,3,2,1,2,3,0,120,80,67,6,4,45,1,6,3,2,2,3,2,1,3,1,100,60,60,5,3");
+        assertFalse(MatchStats.of(match).goalsOnly());
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                String where = (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                MatchResultScreenTable screen = screen(stage, size, false);
+                Group panel = screen.findActor("result-full-time");
+                assertNotNull(panel, where);
+                assertNull(screen.findActor(MatchStatsTable.NO_COUNT), where + ": every row has its count");
+                String t = text(panel);
+                for (MatchStats.Row row : MatchStats.rows(1888)) {
+                    assertTrue(t.contains(LanguageModLoader.getValue(row.labelKey())), where + ": " + row);
+                }
+                assertTrue(t.contains("55%") && t.contains("45%"), where + ": possession " + t);
+                assertTrue(t.contains("120") && t.contains("67%"), where + ": passes " + t);
+                assertNoBareDash(screen, where);
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+        // an older ECS save (T1:) lacks the pass rows: those are named, never dashed
+        match.setStats("T1:55,2,9,5,4,3,2,1,2,3,0,45,1,6,3,2,2,3,2,1,3,1");
+        Stage stage = stage();
+        try {
+            MatchResultScreenTable screen = screen(stage, SIZES[0], false);
+            Label note = screen.findActor(MatchStatsTable.NO_COUNT);
+            assertNotNull(note);
+            assertTrue(note.getText().toString().contains(LanguageModLoader.getValue("stats_passes")));
+            assertFalse(note.getText().toString().contains(LanguageModLoader.getValue("stats_shots")));
+            assertNoBareDash(screen, "T1");
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    /** MD-01i: no label on the screen is a bare dash */
+    private static void assertNoBareDash(Group root, String where) {
+        for (Label l : collect(root, Label.class)) {
+            String t = l.getText().toString().trim();
+            assertFalse(t.equals("\u2014") || t.equals("-") || t.equals("\u2013"), where + ": a bare dash");
+        }
     }
 
     // --------------------------------------------------------------------------------------------- checks

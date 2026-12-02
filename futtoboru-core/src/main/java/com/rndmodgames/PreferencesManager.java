@@ -48,6 +48,9 @@ public class PreferencesManager {
 	public static final String GAME_FEED_LEVEL_PREF = "game.feed_level";
 	public static final String GAME_LABEL_MODE_PREF = "game.label_mode";
 	public static final String GAME_FOLLOW_MODE_PREF = "game.follow_mode";
+	/** MD-01i: the minute ticker's mode (key events / all voices) and speed */
+	public static final String GAME_TICKER_MODE_PREF = "game.ticker_mode";
+	public static final String GAME_TICKER_SPEED_PREF = "game.ticker_speed";
 
 	// SOUND SETTINGS
 	public static final String SETTINGS_MASTER_SOUND_LEVEL_PREF = "settings.master_sound_level";
@@ -266,6 +269,32 @@ public class PreferencesManager {
 
 		com.rndmodgames.futtoboru.system.GameOptions.setFollowMode(mode);
 		updateUserPreference(GAME_FOLLOW_MODE_PREF, com.rndmodgames.futtoboru.system.GameOptions.followMode().name());
+	}
+
+	/** MD-01i: the saved minute-ticker mode; all voices when none or unknown */
+	public com.rndmodgames.futtoboru.system.GameOptions.TickerMode getTickerMode() {
+
+		return com.rndmodgames.futtoboru.system.GameOptions.TickerMode.parse(prefs.getString(GAME_TICKER_MODE_PREF, null));
+	}
+
+	/** MD-01i: saves the minute-ticker mode and applies it at once */
+	public void updateTickerMode(com.rndmodgames.futtoboru.system.GameOptions.TickerMode mode) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setTickerMode(mode);
+		updateUserPreference(GAME_TICKER_MODE_PREF, com.rndmodgames.futtoboru.system.GameOptions.tickerMode().name());
+	}
+
+	/** MD-01i: the saved minute-ticker speed; normal when none or unknown */
+	public com.rndmodgames.futtoboru.system.GameOptions.TickerSpeed getTickerSpeed() {
+
+		return com.rndmodgames.futtoboru.system.GameOptions.TickerSpeed.parse(prefs.getString(GAME_TICKER_SPEED_PREF, null));
+	}
+
+	/** MD-01i: saves the minute-ticker speed and applies it at once */
+	public void updateTickerSpeed(com.rndmodgames.futtoboru.system.GameOptions.TickerSpeed speed) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setTickerSpeed(speed);
+		updateUserPreference(GAME_TICKER_SPEED_PREF, com.rndmodgames.futtoboru.system.GameOptions.tickerSpeed().name());
 	}
 
 	/** MD-02b: the saved name-label mode of the watched match; BALL when none or unknown */

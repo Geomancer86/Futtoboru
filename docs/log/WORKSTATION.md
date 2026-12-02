@@ -392,3 +392,5 @@
 - 2026-12-02 · CLAIM · ws/MD-02g, ws/MD-02h.
 - 2026-12-02 · MERGE · R-101 @ 791cc92e, folded · Austria/Hungary/Bohemia 1894-1914; validate 0 errors. CLAIM R-105 Scotland 1920-25 + Wales 1892-1920.
 - 2026-12-02 · MERGE · R-103 @ 529a3bb0 (South America 1921-25) and R-104 @ ca8d73b9 (England 1920-23), folded; validate 0 errors. CLAIM R-106 England 1923-26, R-107 Italy 1914-26.
+- 2026-12-02 · MERGE · MD-01i @ 95b0fef8 · ticker modes Key events / All voices + Slow/Normal/Fast (`TickerFeed`, `game.ticker_mode/speed`, placeholders); reporter now tells each injury at its minute; `MatchStatsTable` never a bare dash ("the reporter kept no count"), instant match counts goals/injuries, ECS rows from `T2:`, weather listed. Guards + sweep + voices green on the merge.
+- 2026-12-02 · BUG · tests write the machine's real preferences (`BaseTest` loads `.prefs/Futtuboru Preferences`; MD-01e tests left `game.follow_mode=TICKER`, a plain run rewrites the file). PM removed the stray entry (producer settings kept). CLAIM · ws/FIX-PREFS.

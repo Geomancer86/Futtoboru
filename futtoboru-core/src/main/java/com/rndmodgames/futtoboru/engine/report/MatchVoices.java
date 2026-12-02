@@ -65,8 +65,22 @@ public final class MatchVoices {
         NONE, HOME, AWAY
     }
 
-    /** One line of the feed, shown when the ticker reaches its minute. */
-    public record Line(int minute, Voice voice, Side side, String text) {
+    /**
+     * One line of the feed, shown when the ticker reaches its minute.
+     *
+     * @param key MD-01i: a key event (a goal, a man hurt, the change of ends, half time, full time): the lines the
+     *            ticker's "Key events" mode keeps
+     */
+    public record Line(int minute, Voice voice, Side side, String text, boolean key) {
+
+        /** a line that is not a key event */
+        public Line(int minute, Voice voice, Side side, String text) {
+            this(minute, voice, side, text, false);
+        }
+    }
+
+    /** MD-01i: a man hurt in the match, either side, as the reporter tells it. */
+    public record Injury(boolean home, Hurt hurt) {
     }
 
     /** A goal as the voices know it: minute, side, scorer's surname (null: own goal or unrecorded), fan tier (-1). */
@@ -116,9 +130,16 @@ public final class MatchVoices {
      * @param attendance 0 when unknown (no gate line)
      * @param capacity   the ground's capacity, 0 when unknown
      * @param bench      MD-01h: the secretary's side's captain and trainer, null for none (no such lines)
+     * @param injuries   MD-01i: the men hurt on both sides (the reporter tells each at its minute), null for none
      */
     public record Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
-            double wetness, int attendance, int capacity, boolean derby, Bench bench) {
+            double wetness, int attendance, int capacity, boolean derby, Bench bench, List<Injury> injuries) {
+
+        /** the reporter, the crowd and the bench, no injury lines */
+        public Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
+                double wetness, int attendance, int capacity, boolean derby, Bench bench) {
+            this(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench, null);
+        }
 
         /** the reporter and the crowd only */
         public Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
@@ -128,7 +149,14 @@ public final class MatchVoices {
 
         /** the same match with this bench */
         public Input withBench(Bench b) {
-            return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, b);
+            return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, b,
+                    injuries);
+        }
+
+        /** MD-01i: the same match with these injuries */
+        public Input withInjuries(List<Injury> list) {
+            return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
+                    list);
         }
     }
 
@@ -198,6 +226,10 @@ public final class MatchVoices {
         for (String t : new String[] { DressingRoomWord.STEADY, DressingRoomWord.MORE, DressingRoomWord.TOWN }) {
             VARIANTS.put("cap_word_" + t, 2);
         }
+        // MD-01i: the reporter tells a man hurt at its minute
+        VARIANTS.put("injury_off", 3);
+        VARIANTS.put("injury_passenger", 2);
+        VARIANTS.put("injury_knock", 2);
         for (String t : new String[] { "off", "back", "passenger", "knock", "half_tired", "half_fit", "full_long",
                 "full_short", "full_knocks", "full_tired", "full_fit" }) {
             VARIANTS.put("trainer_" + t, 2);
@@ -205,9 +237,9 @@ public final class MatchVoices {
     }
 
     /** order of the lines inside one minute */
-    private static final int O_WEATHER = 0, O_GATE = 1, O_DERBY = 2, O_GOAL = 3, O_CHEER = 4, O_SPELL = 5,
-            O_ENDS = 6, O_HALF = 7, O_CAPTAIN = 8, O_TRAINER = 9, O_FULL = 10, O_CAPTAIN_FULL = 11,
-            O_TRAINER_FULL = 12;
+    private static final int O_WEATHER = 0, O_GATE = 1, O_DERBY = 2, O_GOAL = 3, O_CHEER = 4, O_INJURY = 5,
+            O_SPELL = 6, O_ENDS = 7, O_HALF = 8, O_CAPTAIN = 9, O_TRAINER = 10, O_FULL = 11, O_CAPTAIN_FULL = 12,
+            O_TRAINER_FULL = 13;
 
     private MatchVoices() {
     }
@@ -277,8 +309,15 @@ public final class MatchVoices {
         Club mine = game.getCurrentClub();
         Bench bench = mine != null && mine == homeClub ? benchOf(match, homeClub, true)
                 : mine != null && mine == awayClub ? benchOf(match, awayClub, false) : null;
+        List<Injury> injuries = new ArrayList<>();
+        for (Hurt h : homeClub != null ? hurtOf(match, homeClub, true) : List.<Hurt>of()) {
+            injuries.add(new Injury(true, h));
+        }
+        for (Hurt h : awayClub != null ? hurtOf(match, awayClub, false) : List.<Hurt>of()) {
+            injuries.add(new Injury(false, h));
+        }
         return new Input(facts.matchKey(), facts.home(), facts.away(), goals, Math.max(90, last), surface, wetness,
-                facts.attendance(), capacity, FanMeter.isRival(homeClub, awayClub), bench);
+                facts.attendance(), capacity, FanMeter.isRival(homeClub, awayClub), bench, injuries);
     }
 
     /**
@@ -314,6 +353,11 @@ public final class MatchVoices {
                 }
             }
         }
+        return new Bench(home, captain, why, orders, DressingRoomWord.wordOf(match, club), hurtOf(match, club, home));
+    }
+
+    /** MD-01h / MD-01i: the men of one side hurt in a played match, in minute order (what the result recorded) */
+    static List<Hurt> hurtOf(Match match, Club club, boolean home) {
         Map<Long, String> byPerson = new HashMap<>();
         if (club.getPlayers() != null) {
             for (Player p : club.getPlayers()) {
@@ -323,7 +367,8 @@ public final class MatchVoices {
             }
         }
         List<Hurt> hurt = new ArrayList<>();
-        for (MatchInjury i : home ? match.getHomeInjuries() : match.getAwayInjuries()) {
+        List<MatchInjury> recorded = home ? match.getHomeInjuries() : match.getAwayInjuries();
+        for (MatchInjury i : recorded != null ? recorded : List.<MatchInjury>of()) {
             if (i == null || i.getKindEnum() == null || i.getMinute() == null) {
                 continue;
             }
@@ -331,7 +376,7 @@ public final class MatchVoices {
                     i.getKindEnum(), i.getReturnedMinute(), i.getDaysOut() != null ? i.getDaysOut() : 0));
         }
         hurt.sort(Comparator.comparingInt(Hurt::minute));
-        return new Bench(home, captain, why, orders, DressingRoomWord.wordOf(match, club), hurt);
+        return hurt;
     }
 
     /** a man's surname, his name when he has none, null without a person */
@@ -458,8 +503,14 @@ public final class MatchVoices {
                 goal(g, home, away);
             }
             quietSpells(goals);
-            add(HALF, O_ENDS, Voice.INTERVAL, Side.NONE, pick("ends", HALF, in.home(), in.away(), halfHome, halfAway));
-            add(HALF, O_HALF, Voice.REPORTER, Side.NONE, half(halfHome, halfAway));
+            if (in.injuries() != null) {
+                for (Injury i : in.injuries()) {
+                    injury(i);
+                }
+            }
+            addKey(HALF, O_ENDS, Voice.INTERVAL, Side.NONE,
+                    pick("ends", HALF, in.home(), in.away(), halfHome, halfAway));
+            addKey(HALF, O_HALF, Voice.REPORTER, Side.NONE, half(halfHome, halfAway));
             full(home, away);
             if (in.bench() != null) {
                 bench(in.bench(), halfHome, halfAway, home, away);
@@ -483,7 +534,7 @@ public final class MatchVoices {
             String line = g.scorer() != null
                     ? pick("goal", g.minute(), g.scorer(), club, home, away)
                     : pick("goal_unknown", g.minute(), text.apply("voices_unknown_scorer"), club, home, away);
-            add(g.minute(), O_GOAL, Voice.REPORTER, side, line);
+            addKey(g.minute(), O_GOAL, Voice.REPORTER, side, line);
             String cheer;
             if (!g.home()) {
                 cheer = pick("crowd_away_goal", g.minute(), club);
@@ -495,6 +546,22 @@ public final class MatchVoices {
                 cheer = pick("crowd_home_goal", g.minute(), club);
             }
             add(g.minute(), O_CHEER, Voice.CROWD, side, cheer);
+        }
+
+        /** MD-01i: the reporter tells a man hurt at its minute (carried off, a passenger, a knock) */
+        private void injury(Injury i) {
+            Hurt h = i.hurt();
+            if (h == null || h.kind() == null) {
+                return;
+            }
+            String token = switch (h.kind()) {
+                case CARRIED_OFF -> "injury_off";
+                case PASSENGER -> "injury_passenger";
+                default -> "injury_knock";
+            };
+            int minute = Math.max(1, Math.min(in.length(), h.minute()));
+            addKey(minute, O_INJURY, Voice.REPORTER, i.home() ? Side.HOME : Side.AWAY,
+                    pick(token, minute, man(h), i.home() ? in.home() : in.away()));
         }
 
         /** a crowd line after {@link #QUIET_SPELL} minutes without a goal, once per spell, inside its half */
@@ -557,7 +624,7 @@ public final class MatchVoices {
                 reporter = pick("full_win", end, winner, loser, Math.max(home, away), Math.min(home, away));
                 crowd = pick(home > away ? "crowd_full_home" : "crowd_full_away", end, in.home());
             }
-            add(end, O_FULL, Voice.REPORTER, Side.NONE, reporter);
+            addKey(end, O_FULL, Voice.REPORTER, Side.NONE, reporter);
             add(end, O_FULL, Voice.CROWD, Side.NONE, crowd);
         }
 
@@ -674,6 +741,12 @@ public final class MatchVoices {
 
         private void add(int minute, int o, Voice voice, Side side, String line) {
             lines.add(new Line(minute, voice, side, line));
+            order.add(o);
+        }
+
+        /** MD-01i: a key event's line (kept by the ticker's "Key events" mode) */
+        private void addKey(int minute, int o, Voice voice, Side side, String line) {
+            lines.add(new Line(minute, voice, side, line, true));
             order.add(o);
         }
 
