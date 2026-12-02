@@ -36,6 +36,7 @@ import com.rndmodgames.futtoboru.tables.settings.DebugLoggingSettingsTable;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.futtoboru.ui.shell.Motion;
 import com.rndmodgames.futtoboru.ui.shell.PendingSettings;
 import com.rndmodgames.futtoboru.ui.shell.ShellChoice;
@@ -84,6 +85,8 @@ public class SettingsScreen implements Screen {
     static final String SHOW_FIGURES = "show_figures";
     static final String STOP_PREFIX = "stop_";
     private static final String SETTINGS_KEY_PREFIX = "settings_";
+    /** PT1-06: the hover text of a stop rule ({@code settings_stop_fixtures_tip}) */
+    static final String TIP_SUFFIX = "_tip";
     static final String LANGUAGE = "language";
     static final String TABLE_OUTLINES = "table_outlines";
 
@@ -375,7 +378,9 @@ public class SettingsScreen implements Screen {
         for (int i = 0; i < rules.length; i++) {
             String key = STOP_PREFIX + rules[i].id();
             String labelKey = SETTINGS_KEY_PREFIX + key; // settings_stop_fixtures ... settings_stop_injuries
-            row(pane, key, i == 0 ? text("settings_stop_title") : "", toggleLabelled(key, text(labelKey)),
+            // PT1-06: each kind names its letters on hover (settings_stop_fixtures_tip ...)
+            VisCheckBox box = UiTooltips.tip(toggleLabelled(key, text(labelKey)), labelKey + TIP_SUFFIX);
+            row(pane, key, i == 0 ? text("settings_stop_title") : "", box,
                     i == rules.length - 1 ? text("settings_stop_help") : null);
         }
     }
@@ -407,13 +412,18 @@ public class SettingsScreen implements Screen {
         if (returnScreen == Futtoboru.MENU_SCREEN) {
             VisTextButton open = new VisTextButton(text("settings_open"));
             open.addListener(changed(() -> leaveTo(Futtoboru.MATCH_ENGINE_DEBUG_SCREEN)));
-            row(pane, null, text("menu_match_engine_debug"), open, null);
+            row(pane, null, text("menu_match_engine_debug"), open, text("settings_match_engine_debug_help"));
         }
 
         // debug logging: each switch is in use at once (a developer tool, not part of Apply)
         debugLoggingSettings = new DebugLoggingSettingsTable(game);
         pane.add();
         pane.add(debugLoggingSettings).colspan(2).left().padTop(UiTheme.space("md"));
+        pane.row();
+        Label loggingHelp = new Label(text("settings_debug_logging_help"), skin.smallDimStyle);
+        loggingHelp.setWrap(true);
+        pane.add();
+        pane.add(loggingHelp).colspan(2).left().width(UiTheme.size("settings.help.w"));
         pane.row();
     }
 
