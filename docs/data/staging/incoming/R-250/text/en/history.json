@@ -129,6 +129,136 @@
    "sources": [
     "https://en.wikipedia.org/wiki/FC_Rotor_Volgograd"
    ]
+  },
+  "fc-utrecht": {
+   "hook": "The 1970 merger club of Utrecht, KNVB Cup winners in 1985 and, after a lost final in 2002, in 2003 and 2004.",
+   "history": [
+    "FC Utrecht was founded on 1 July 1970 by the merger of VV DOS, Velox and USV Elinkwijk and plays at the Stadion Galgenwaard, which holds 23,750. VV DOS, one of the parents, had been Dutch champion in 1957-58.",
+    "The club won the KNVB Cup in 1984-85, lost the 2002 final 3-2 to Ajax after extra time and won the cup again in 2002-03 and 2003-04."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Utrecht"
+   ]
+  },
+  "nec-nijmegen": {
+   "hook": "The red-green-black club of Nijmegen, four times a cup finalist before 2002 and never a winner.",
+   "history": [
+    "NEC began as Eendracht, founded on 15 November 1900 by August Lodenstijn, Antoon Kuypers and Wouter de Lent, and became Nijmegen Eendracht Combinatie after the April 1910 merger with NVV. It has played at the Goffertstadion since 1939.",
+    "The club has never won the KNVB Cup: it lost the finals of 1973, 1983, 1994 and 2000, the last two against Feyenoord and Roda JC."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/NEC_Nijmegen"
+   ]
+  },
+  "fortuna-sittard": {
+   "hook": "The Limburg club of Sittard, runner-up in the 1999 KNVB Cup final.",
+   "history": [
+    "Fortuna Sittard was formed on 1 July 1968 as Fortuna Sittardia Combinatie, joining Fortuna '54 of Geleen and Sittardia, and took its present name in 1979. It played at Stadion De Baandert until a new stadium opened in November 1999.",
+    "The club won the Eerste Divisie in 1995 and reached the KNVB Cup final in 1984 and 1999, losing 2-0 to Ajax in the 1999 final."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fortuna_Sittard"
+   ]
+  },
+  "sc-campomaiorense": {
+   "hook": "The small Alentejo club of Campo Maior that reached the 1999 Taca de Portugal final.",
+   "history": [
+    "Sporting Clube Campomaiorense was founded on 1 July 1926 in Campo Maior and plays at the Estadio Capitao Cesar Correia, which holds 7,500. It won the second tier in 1996-97.",
+    "In 1998-99 it reached the Taca de Portugal final and lost 1-0 to Beira-Mar at the Estadio Nacional."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/S.C._Campomaiorense"
+   ]
+  },
+  "sc-braga": {
+   "hook": "The red-and-white club of Braga, founded in 1921 and Taca de Portugal winner in 1998.",
+   "history": [
+    "Sporting Clube de Braga was founded on 19 January 1921. It moved to red and white in the mid-1940s, taking Arsenal's kit as its model, and has played at the Estadio Municipal de Braga, which holds 30,286, since 2003.",
+    "The club beat Porto in the 1998 Taca de Portugal final at the Estadio Nacional, a cup it also won in 1966 and in 2016 and 2021."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/S.C._Braga"
+   ]
+  },
+  "kvc-westerlo": {
+   "hook": "The yellow-and-blue club of a village in Antwerp province, Belgian Cup winners in 2001.",
+   "history": [
+    "KVC Westerlo is infobox-dated to 5 September 1933, though its history section traces a predecessor to 1917. It plays at Het Kuipje, which holds 8,035, and has carried the Koninklijke title since 1996.",
+    "It won the second-division final round in 1997 and won the Belgian Cup in 2000-01, beating Lommel 1-0 in the final at the King Baudouin Stadium."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/K.V.C._Westerlo"
+   ]
+  },
+  "panionios-gss": {
+   "hook": "The club of the Smyrna Greeks, Greek Cup winners in 1979 and 1998.",
+   "history": [
+    "Panionios was founded on 14 September 1890 in Smyrna as the Orpheus music and sports club and took its present name after merging with Gymnasion in 1898. It plays at the Nea Smyrni Stadium, which holds 11,700.",
+    "The club won the Greek Cup in 1979 and again in 1998, beating Panathinaikos 1-0 in the final on 29 April 1998; it was league runner-up in 1950-51 and 1970-71."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Panionios_F.C."
+   ]
+  },
+  "ionikos-nikaia": {
+   "hook": "The blue-and-white club of Nikaia, beaten finalist in the 2000 Greek Cup.",
+   "history": [
+    "Ionikos was founded on 29 June 1965 in Nikaia, in the Athens area, by a merger of Nikaia Sports Union and Aris Piraeus. It plays in blue and white at the Neapolis stadium, redeveloped in 2000 and holding 5,500.",
+    "It won the second tier in 1993-94 and reached the Greek Cup final in 1999-2000, where AEK Athens beat it 3-0."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ionikos_F.C."
+   ]
+  },
+  "genclerbirligi-sk": {
+   "hook": "Ankara's red-and-black club, founded by schoolboys in 1923 and Turkish Cup winners in 2001.",
+   "history": [
+    "Genclerbirligi was founded on 14 March 1923 by pupils of an Ankara high school, and wears red and black. It won the Turkish championship in 1941 and 1946 and the Ankara league ten times.",
+    "In 2001 it won the Turkish Cup, drawing 2-2 with Fenerbahce in the final at Kayseri and winning 4-1 on penalties."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gen%C3%A7lerbirli%C4%9Fi_S.K."
+   ]
+  },
+  "yverdon-sport-fc": {
+   "hook": "The club of Yverdon-les-Bains that reached the 2001 Swiss Cup final.",
+   "history": [
+    "Yverdon-Sport dates from FC Yverdon of 1897 and took its present form in 1948 through a merger with FC Concordia and White Star. It plays at the Stade Municipal, which holds 6,600.",
+    "It won the second tier in 1994-95 among several titles and reached the 2000-01 Swiss Cup final, losing 3-0 to Servette in Basel."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yverdon-Sport_FC"
+   ]
+  },
+  "grazer-ak": {
+   "hook": "The Graz club that won two Austrian Cups in three years before the 2004 championship.",
+   "history": [
+    "Grazer AK was founded on 18 August 1902 in Graz and plays at the Merkur-Arena, which holds 16,364. It won the Austrian second tier in 1992-93 and 1994-95.",
+    "It won the Austrian Cup in 1999-2000, on penalties against Austria Salzburg, and again in 2001-02, beating Sturm Graz 3-2 in the final at its own stadium, and took the league title in 2003-04."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grazer_AK"
+   ]
+  },
+  "linzer-ask": {
+   "hook": "The black-and-white club of Linz, Austrian champions in 1965 and a beaten cup finalist in 1999.",
+   "history": [
+    "LASK was founded on 7 August 1899 as Athletiksportklub Siegfried and has carried its Linzer Athletik Sport-Klub name since 14 September 1919. From May 1997 it was LASK Linz, after the merger with FC Linz. Its colours are black and white.",
+    "The club won the Austrian league and cup in 1964-65. In 1999 it drew 1-1 with Sturm Graz in the cup final and lost 4-2 on penalties."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/LASK"
+   ]
+  },
+  "sv-ried": {
+   "hook": "The Upper Austrian club that won the Austrian Cup in 1998.",
+   "history": [
+    "SV Ried was founded on 5 May 1912. It plays at the Josko Arena, which holds 7,680.",
+    "In 1998 the club won its first Austrian Cup, beating Sturm Graz 3-1 in the final at the Ernst-Happel-Stadion, and won it again in 2010-11."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SV_Ried"
+   ]
   }
  },
  "person": {}

@@ -129,6 +129,136 @@
    "sources": [
     "https://en.wikipedia.org/wiki/FC_Rotor_Volgograd"
    ]
+  },
+  "fc-utrecht": {
+   "hook": "El club nacido en 1970 de la fusión de tres equipos de Utrecht, ganador de la Copa KNVB en 1985 y, tras perder la final de 2002, en 2003 y 2004.",
+   "history": [
+    "El FC Utrecht se fundó el 1 de julio de 1970 por la fusión del VV DOS, el Velox y el USV Elinkwijk y juega en el Stadion Galgenwaard, con capacidad para 23.750 espectadores. El VV DOS, uno de los equipos de origen, había sido campeón de los Países Bajos en 1957-58.",
+    "El club ganó la Copa KNVB en 1984-85, perdió la final de 2002 por 3-2 ante el Ajax tras la prórroga y volvió a ganar la copa en 2002-03 y 2003-04."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Utrecht"
+   ]
+  },
+  "nec-nijmegen": {
+   "hook": "El club rojo, verde y negro de Nimega, finalista de copa varias veces y nunca ganador.",
+   "history": [
+    "El NEC nació como Eendracht, fundado el 15 de noviembre de 1900 por August Lodenstijn, Antoon Kuypers y Wouter de Lent, y pasó a ser Nijmegen Eendracht Combinatie tras la fusión de abril de 1910 con el NVV. Juega en el Goffertstadion desde 1939.",
+    "El club nunca ha ganado la Copa KNVB: perdió las finales de 1973, 1983, 1994 y 2000, las dos últimas ante el Feyenoord y el Roda JC."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/NEC_Nijmegen"
+   ]
+  },
+  "fortuna-sittard": {
+   "hook": "El club de Sittard, en Limburgo, finalista de la Copa KNVB de 1999.",
+   "history": [
+    "El Fortuna Sittard se formó el 1 de julio de 1968 como Fortuna Sittardia Combinatie, uniendo al Fortuna '54 de Geleen y al Sittardia, y adoptó su nombre actual en 1979. Jugó en el Stadion De Baandert hasta que se inauguró un estadio nuevo en noviembre de 1999.",
+    "El club ganó la Eerste Divisie en 1995 y llegó a la final de la Copa KNVB en 1984 y 1999; perdió la de 1999 por 2-0 ante el Ajax."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fortuna_Sittard"
+   ]
+  },
+  "sc-campomaiorense": {
+   "hook": "El pequeño club alentejano de Campo Maior que llegó a la final de la Taça de Portugal de 1999.",
+   "history": [
+    "El Sporting Clube Campomaiorense se fundó el 1 de julio de 1926 en Campo Maior y juega en el Estádio Capitão César Correia, con capacidad para 7.500 espectadores. Ganó la segunda categoría en 1996-97.",
+    "En 1998-99 llegó a la final de la Taça de Portugal y perdió 1-0 ante el Beira-Mar en el Estádio Nacional."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/S.C._Campomaiorense"
+   ]
+  },
+  "sc-braga": {
+   "hook": "El club rojiblanco de Braga, fundado en 1921 y ganador de la Taça de Portugal de 1998.",
+   "history": [
+    "El Sporting Clube de Braga se fundó el 19 de enero de 1921. A mediados de los años cuarenta adoptó el rojo y blanco tomando como modelo la camiseta del Arsenal, y juega desde 2003 en el Estádio Municipal de Braga, con capacidad para 30.286 espectadores.",
+    "El club venció al Oporto en la final de la Taça de Portugal de 1998 en el Estádio Nacional, un trofeo que también ganó en 1966 y en 2016 y 2021."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/S.C._Braga"
+   ]
+  },
+  "kvc-westerlo": {
+   "hook": "El club amarillo y azul de una localidad de la provincia de Amberes, ganador de la Copa de Bélgica en 2001.",
+   "history": [
+    "El KVC Westerlo tiene como fecha de fundación en su ficha el 5 de septiembre de 1933, aunque la historia del club se remonta a un predecesor de 1917. Juega en Het Kuipje, con capacidad para 8.035 espectadores, y lleva el título de Koninklijke desde 1996.",
+    "Ascendió de la segunda división tras 1996-97 y ganó la Copa de Bélgica en 2000-01, al vencer 1-0 al Lommel en la final del estadio Rey Balduino."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/K.V.C._Westerlo"
+   ]
+  },
+  "panionios-gss": {
+   "hook": "El club de los griegos de Esmirna, ganador de la Copa de Grecia en 1979 y 1998.",
+   "history": [
+    "El Panionios se fundó el 14 de septiembre de 1890 en Esmirna como club de música y deporte Orfeo y adoptó su nombre actual al fusionarse con el Gymnasion en 1898. Juega en el Estadio de Nea Smyrni, con capacidad para 11.700 espectadores.",
+    "El club ganó la Copa de Grecia en 1979 y de nuevo en 1998, con un 1-0 al Panathinaikos en la final del 29 de abril de 1998; fue subcampeón de liga en 1950-51 y 1970-71."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Panionios_F.C."
+   ]
+  },
+  "ionikos-nikaia": {
+   "hook": "El club azul y blanco de Nikea, finalista de la Copa de Grecia de 2000.",
+   "history": [
+    "El Ionikos se fundó el 29 de junio de 1965 en Nikea, en el área de Atenas, por la fusión de la Unión Deportiva de Nikea y el Aris del Pireo. Juega de azul y blanco en el estadio Neapolis, reformado en 2000 y con capacidad para 5.500 espectadores.",
+    "Ganó la segunda categoría en 1993-94 y llegó a la final de la Copa de Grecia de 1999-2000, en la que el AEK de Atenas lo derrotó por 3-0."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ionikos_F.C."
+   ]
+  },
+  "genclerbirligi-sk": {
+   "hook": "El club rojinegro de Ankara, fundado por colegiales en 1923 y ganador de la Copa de Turquía en 2001.",
+   "history": [
+    "El Gençlerbirliği se fundó el 14 de marzo de 1923 por alumnos de un instituto de Ankara y viste de rojo y negro. Ganó el campeonato turco en 1941 y 1946 y la liga de Ankara diez veces.",
+    "En 2001 ganó la Copa de Turquía: empató 2-2 con el Fenerbahçe en la final de Kayseri y se impuso por 4-1 en los penaltis."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gen%C3%A7lerbirli%C4%9Fi_S.K."
+   ]
+  },
+  "yverdon-sport-fc": {
+   "hook": "El club de Yverdon-les-Bains que llegó a la final de la Copa Suiza de 2001.",
+   "history": [
+    "El Yverdon-Sport procede del FC Yverdon de 1897 y adoptó su forma actual en 1948 al fusionarse con el FC Concordia y el White Star. Juega en el Stade Municipal, con capacidad para 6.600 espectadores.",
+    "Ganó la segunda categoría en 1994-95, entre otros títulos, y llegó a la final de la Copa Suiza de 2000-01, que perdió por 3-0 ante el Servette en Basilea."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yverdon-Sport_FC"
+   ]
+  },
+  "grazer-ak": {
+   "hook": "El club de Graz que ganó dos copas austriacas en tres años antes de la liga de 2004.",
+   "history": [
+    "El Grazer AK se fundó el 18 de agosto de 1902 en Graz y juega en el Merkur-Arena, con capacidad para 16.364 espectadores. Ganó la segunda categoría austriaca en 1992-93 y 1994-95.",
+    "Ganó la Copa de Austria en 1999-2000, en los penaltis ante el Austria Salzburgo, y de nuevo en 2001-02, al vencer 3-2 al Sturm Graz en la final, y se llevó la liga en 2003-04."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Grazer_AK"
+   ]
+  },
+  "linzer-ask": {
+   "hook": "El club blanquinegro de Linz, campeón de Austria en 1965 y finalista de copa derrotado en 1999.",
+   "history": [
+    "El LASK se fundó el 7 de agosto de 1899 como Athletiksportklub Siegfried y lleva el nombre de Linzer Athletik Sport-Klub desde el 14 de septiembre de 1919. Desde mayo de 1997 fue LASK Linz, tras la fusión con el FC Linz. Sus colores son el blanco y el negro.",
+    "El club ganó la liga y la copa austriacas en 1964-65. En 1999 empató 1-1 con el Sturm Graz en la final de copa y perdió 4-2 en los penaltis."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/LASK"
+   ]
+  },
+  "sv-ried": {
+   "hook": "El club de la Alta Austria que ganó la Copa de Austria en 1998.",
+   "history": [
+    "El SV Ried se fundó el 5 de mayo de 1912. Juega en el Josko Arena, con capacidad para 7.680 espectadores.",
+    "En 1998 ganó su primera Copa de Austria al vencer 3-1 al Sturm Graz en la final del Ernst-Happel-Stadion, y volvió a ganarla en 2010-11."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/SV_Ried"
+   ]
   }
  },
  "person": {}

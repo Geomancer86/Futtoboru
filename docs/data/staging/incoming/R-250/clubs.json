@@ -379,5 +379,220 @@
     ]
    }
   ]
+ },
+ {
+  "id": "fc-utrecht",
+  "name": "Utrecht",
+  "fullName": "Football Club Utrecht",
+  "country": "netherlands",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Utrecht"
+  ],
+  "notes": "R-250: page prints founded 1 July 1970 by the merger of VV DOS, Velox and USV Elinkwijk; founding place and former names not printed. Ground Stadion Galgenwaard, capacity 23,750, opening not printed. National champions 1957-58 are listed under VV DOS; KNVB Cup winners 1984-85, 2002-03, 2003-04 (lost the 2001-02 final 2-3 to Ajax after extra time). Colours not printed. First 100,000 of 234,534 characters read.",
+  "founded": 1970
+ },
+ {
+  "id": "nec-nijmegen",
+  "name": "NEC",
+  "fullName": "Nijmegen Eendracht Combinatie",
+  "country": "netherlands",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/NEC_Nijmegen"
+  ],
+  "notes": "R-250: page prints founded 15 November 1900 as Eendracht by August Lodenstijn, Antoon Kuypers and Wouter de Lent; merged in April 1910 with NVV Nijmegen into Nijmegen Eendracht Combinatie. Ground Goffertstadion, capacity 12,650 (infobox), opened 1939, rebuilt in the late 1990s to about 12,500. Red shirt with a green chestband and black trim. Second-tier titles 1928, 1929, 1931, 1934; Eerste Divisie 2015; never won the KNVB Cup: lost finals in 1973, 1983, 1994 (to Feyenoord), 2000 (0-2 to Roda JC), 2024 and 2026. First 100,000 of 226,727 characters read.",
+  "founded": 1900
+ },
+ {
+  "id": "fortuna-sittard",
+  "name": "Fortuna Sittard",
+  "fullName": "Fortuna Sittard",
+  "country": "netherlands",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fortuna_Sittard"
+  ],
+  "notes": "R-250: page prints founded 1 July 1968 as Fortuna Sittardia Combinatie (FSC), the merger of Fortuna '54 (founded 1 June 1954 in Geleen) and Sittardia; the name was changed to Fortuna Sittard in 1979. Ground Fortuna Sittard Stadion, capacity 12,500, new stadium opened November 1999; earlier Stadion De Baandert. KNVB Cup winners 1957 and 1964 (as printed, before the 1968 merger), runners-up 1984 and 1999; Eerste Divisie 1995. Colours not printed. First 100,000 of 153,963 characters read.",
+  "founded": 1968,
+  "nameHistory": [
+   {
+    "name": "Fortuna Sittardia Combinatie",
+    "from": 1968,
+    "to": 1979,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Fortuna_Sittard"
+    ]
+   },
+   {
+    "name": "Fortuna Sittard",
+    "from": 1979,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Fortuna_Sittard"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sc-campomaiorense",
+  "name": "Campomaiorense",
+  "fullName": "Sporting Clube Campomaiorense",
+  "country": "portugal",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/S.C._Campomaiorense"
+  ],
+  "notes": "R-250: page prints founded 1 July 1926, place and former names not printed. Ground Estadio Capitao Cesar Correia, Campo Maior, capacity 7,500, opening not printed. Segunda Liga winners 1996-97; Taca de Portugal runners-up 1998-99 (0-1 to Beira-Mar at the Estadio Nacional); colours changed from green to bordeaux in a marketing campaign (year not printed).",
+  "founded": 1926
+ },
+ {
+  "id": "sc-braga",
+  "name": "Braga",
+  "fullName": "Sporting Clube de Braga",
+  "country": "portugal",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/S.C._Braga"
+  ],
+  "notes": "R-250: page prints founded 19 January 1921; place and former names not printed. Ground Estadio Municipal de Braga, capacity 30,286, in use since 2003. Red and white (kit changed to red and white in 1945-46 and 1946-47, modelled on Arsenal). Taca de Portugal 1965-66, 2015-16, 2020-21; Taca da Liga 2012-13, 2019-20, 2023-24; Intertoto 2008. The honours list read does not mention the 1998 Taca final, which the cup event pages show Braga winning against Porto. First 100,000 of 151,414 characters read.",
+  "founded": 1921
+ },
+ {
+  "id": "kvc-westerlo",
+  "name": "Westerlo",
+  "fullName": "Koninklijke Voetbal Club Westerlo",
+  "country": "belgium",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K.V.C._Westerlo"
+  ],
+  "notes": "R-250: infobox founding 5 September 1933; the history section says a predecessor Sportkring De Bist Westerlo was founded in 1917 (the page contradicts itself); names as printed: Bist Sport (1931), Sportkring Westerlo, Westerlo Sport, V.C. Westerlo; Koninklijke prefix added 1996. Ground Het Kuipje, capacity 8,035, opening not printed. Yellow and blue. Belgian Cup winners 2000-01 (1-0 over Lommel), runners-up 2010-11; Supercup runners-up 2001; Second Division runners-up 1996-97.",
+  "founded": 1933
+ },
+ {
+  "id": "panionios-gss",
+  "name": "Panionios",
+  "fullName": "Panionios Gymnastikos Syllogos Smyrnis",
+  "country": "greece",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Panionios_F.C."
+  ],
+  "notes": "R-250: infobox founding 14 September 1890 as Orpheus Smyrni (music and sports club) in Smyrna; Orpheus and Gymnasion merged in 1898 into Panionios GSS; renamed Neos Panionios FC in December 2001 and Panionios GSS FC again in 2006. Ground Nea Smyrni Stadium, capacity 11,700, built from 1938, first football matches summer 1940. Greek championship runners-up 1950-51 and 1970-71; Greek Cup winners 1979 and 1997-98 (1-0 over Panathinaikos on 29 April 1998); Balkans Cup 1971. Blue, red and white. First 100,000 of 203,793 characters read.",
+  "founded": 1890,
+  "nameHistory": [
+   {
+    "name": "Orpheus Smyrni",
+    "from": 1890,
+    "to": 1898,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Panionios_F.C."
+    ]
+   },
+   {
+    "name": "Neos Panionios",
+    "from": 2001,
+    "to": 2006,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Panionios_F.C."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ionikos-nikaia",
+  "name": "Ionikos",
+  "fullName": "Ionikos Nikaias",
+  "country": "greece",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ionikos_F.C."
+  ],
+  "notes": "R-250: page prints founded 29 June 1965 in Nikaia, Attica, from the merger of Nikaia Sports Union and Aris Piraeus. Ground Neapolis Public Stadium, Nikaia, completed 1965, redeveloped 2000, capacity 5,500. Blue and white. Super League 2 (second tier) winners 1993-94 and 2020-21; Greek Cup runners-up 1999-2000 (0-3 to AEK Athens). First 100,000 of 139,571 characters read.",
+  "founded": 1965
+ },
+ {
+  "id": "genclerbirligi-sk",
+  "name": "Genclerbirligi",
+  "fullName": "Genclerbirligi Spor Kulubu",
+  "country": "turkey",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gen%C3%A7lerbirli%C4%9Fi_S.K."
+  ],
+  "notes": "R-250: infobox founding 14 March 1923; the text says founded by pupils of Ankara Sultanisi / Ankara Erkek Lisesi (high school students; the page calls the school side Ankara Sultanisi in the 1922-23 Ankara league). Present ground Eryaman Stadium, capacity 20,560, shared since January 2019 (the 1994-2002 ground is not printed). Red and black. Turkish Football Championship 1941 and 1946; Turkish Cup winners 1986-87 and 2000-01 (2-2 with Fenerbahce, 4-1 on penalties), runners-up 2002-03, 2003-04, 2007-08; 1. Lig 1982-83 and 1988-89. First 100,000 of 217,445 characters read.",
+  "founded": 1923
+ },
+ {
+  "id": "yverdon-sport-fc",
+  "name": "Yverdon-Sport",
+  "fullName": "Yverdon-Sport Football Club",
+  "country": "switzerland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yverdon-Sport_FC"
+  ],
+  "notes": "R-250: infobox founding 1897 (FC Yverdon); the history section says the club came about in 1948 through a merger of FC Yverdon, FC Concordia and White Star; place not printed. Ground Stade Municipal, capacity 6,600 (1,000 seated), opening not printed. Challenge League winners 1988-89, 1990-91, 1992-93, 1994-95, 2004-05, 2022-23, runners-up 1998-99; Swiss Cup runners-up 2000-01 (0-3 to Servette). Colours not printed.",
+  "founded": 1897
+ },
+ {
+  "id": "grazer-ak",
+  "name": "GAK",
+  "fullName": "Grazer Athletiksport Klub",
+  "country": "austria",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grazer_AK"
+  ],
+  "notes": "R-250: infobox founding 18 August 1902; the history section says it was set up eight years after an 1894 match, on Emperor Franz Joseph's 72nd birthday; original name Grazer Athletik-Sport-Club (year not printed). Ground Merkur-Arena (Liebenauer Stadium), capacity 16,364, opening not printed; the 1994-2002 ground is not printed. Austrian Bundesliga winners 2003-04 (runners-up 2002-03, 2004-05); Austrian Cup winners 1980-81, 1999-2000 (on penalties 4-3 over Austria Salzburg), 2001-02 (3-2 over Sturm Graz), 2003-04; First League winners 1974-75, 1992-93, 1994-95. A fan-founded Grazer AC from 2013-14 was declared a continuation on 14 March 2014. Colours not printed. First 100,000 of 115,679 characters read.",
+  "founded": 1902
+ },
+ {
+  "id": "linzer-ask",
+  "name": "LASK",
+  "fullName": "Linzer Athletik-Sport-Klub",
+  "country": "austria",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/LASK"
+  ],
+  "notes": "R-250: infobox founding 7 August 1899 as Athletiksportklub Siegfried; names as printed: Linzer Sportclub (first football name, year not printed), Linzer Athletik Sport-Klub (14 September 1919), LASK Linz (May 1997 after the merger with FC Linz), LASK (2017). Present ground Raiffeisen Arena, capacity 19,080, opened 24 February 2023; the 1994-2002 ground is not printed. Black and white. Austrian League 1964-65 and 2025-26; Austrian Cup 1964-65; Cup runners-up 1962-63, 1966-67, 1969-70, 1998-99 (1-1, lost 2-4 on penalties to Sturm Graz) and 2020-21. First 100,000 of 141,921 characters read.",
+  "founded": 1899,
+  "nameHistory": [
+   {
+    "name": "Athletiksportklub Siegfried",
+    "from": 1899,
+    "sources": [
+     "https://en.wikipedia.org/wiki/LASK"
+    ]
+   },
+   {
+    "name": "LASK Linz",
+    "from": 1997,
+    "to": 2017,
+    "sources": [
+     "https://en.wikipedia.org/wiki/LASK"
+    ]
+   },
+   {
+    "name": "LASK",
+    "from": 2017,
+    "sources": [
+     "https://en.wikipedia.org/wiki/LASK"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sv-ried",
+  "name": "Ried",
+  "fullName": "Sportvereinigung Ried von 1912",
+  "country": "austria",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SV_Ried"
+  ],
+  "notes": "R-250: page prints founded 5 May 1912; place and former names not printed. Present ground BWT X Upper Austrian Arena (named Josko Arena in the text), capacity 7,680, opening not printed; the 1994-2002 ground is not printed. Austrian Cup winners 1997-98 (3-1 over Sturm Graz) and 2010-11; 2. Liga champions 2004-05, 2019-20, 2024-25. Colours not printed.",
+  "founded": 1912
  }
 ]
