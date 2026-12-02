@@ -30,3 +30,14 @@ Colombia 1997 Uni√≥n Magdalena (11-7-15 = 33 matches against 32), Reclasificaci√
 1. Chile 1997 and Colombia 1996 from another page title or the en pages; Libertadores qualifiers' play-off legs.
 2. Wikidata births for the staged placeholders that R-235 left (Danrlei, Roger, Goiano...) now that the Brazilian clubs exist (club check by pt label).
 3. League tables 1999 for the same ten leagues.
+
+## Fold (R-238, 2026-12-02)
+- `incoming/R-238/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 27 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 9 new, 0 identical, 1 differing, 0 squads unioned
+- `text/en/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - grounds.json: `estadio-independencia-belo-horizonte` differs from the top-level record (top-level kept, sources/notes merged)
