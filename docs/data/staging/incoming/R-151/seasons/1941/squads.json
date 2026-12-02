@@ -1,0 +1,38 @@
+[
+  {
+    "club": "clube-de-futebol-os-belenenses",
+    "players": [
+      "salvador-jorge-belenenses-1865",
+      "oscar-tellechea-1913",
+      "antonio-feliciano-1922",
+      "jose-simoes-1913",
+      "francisco-gomes-belenenses-1865",
+      "mariano-amaro-1915",
+      "gilberto-belenenses-1865",
+      "horacio-tellechea-belenenses-1865",
+      "varela-marques-belenenses-1865",
+      "bernardo-soares-belenenses-1865",
+      "rafael-correia-1915"
+    ],
+    "ground": "campo-das-saleisas",
+    "notes": "R-151: XI of the 1941 Taça de Portugal final (22 June 1941, Campo das Salésias, lost 1-4 to Sporting; Gilberto 53'): the first list on the page, Mariano Amaro captain, manager Artur José Pereira. Calendar-year season 1941. The XI of the final only, not the whole squad. Source: https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final"
+  },
+  {
+    "club": "sporting-clube-de-portugal",
+    "players": [
+      "joao-azevedo-1915",
+      "octavio-barrosa-1920",
+      "alvaro-cardoso-1914",
+      "manuel-marques-sporting-1865",
+      "anibal-paciencia-1915",
+      "gregorio-dos-santos-sporting-1865",
+      "fernando-peyroteo-1918",
+      "armando-ferreira-1919",
+      "joao-cruz-1915",
+      "adolfo-mourao-1912",
+      "manuel-soeiro-1909"
+    ],
+    "ground": "estadio-do-lumiar",
+    "notes": "R-151: XI of the 1941 Taça de Portugal final (Sporting 4-1 Belenenses; Cruz 36', 48', 52', Peyroteo 79'): the second list on the page (Manuel Marques captain, manager József Szabó), which holds both scorers; the page puts the first list under the Sporting heading. Calendar-year season 1941. The XI of the final only, not the whole squad. Source: https://en.wikipedia.org/wiki/1941_Ta%C3%A7a_de_Portugal_final"
+  }
+]
