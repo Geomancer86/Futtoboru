@@ -24,3 +24,10 @@ Sources (English Wikipedia only, normal fetch, no bot checks): FIFA, History of 
 1. SFA/FAW/IFA officers from Welsh Football Data Archive / Scottish sporting history pages.
 2. FIFA Congresses 1905-1914 (Berne 1906, Vienna 1907, London 1908, Budapest 1909, Brussels 1910, Dublin 1911, Stockholm 1912, Copenhagen 1913, Oslo 1914) and the Olympic football tournaments 1908/1912.
 3. Football League management committee 1892-1914 from club/board histories; Frederick Wall, Charnley.
+
+## Fold (R-72, 2026-12-01)
+- `incoming/R-72/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 26 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 52 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/officials.json`: 65 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

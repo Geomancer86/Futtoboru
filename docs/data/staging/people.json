@@ -50504,5 +50504,630 @@
       "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
     ],
     "notes": "R-69: the Sheffield United XI of the 1899 FA Cup final (15 April 1899; captain Ernest Needham, secretary John Nicholson); not a full squad; no nationality on the page. No nationality on the page; club country used. Same name staged elsewhere (not merged, other club): fred-priest-1875."
+  },
+  {
+    "id": "robert-guerin-1876",
+    "firstName": "Robert",
+    "lastName": "Guerin",
+    "born": "1876-04-28",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Gu%C3%A9rin"
+    ],
+    "notes": "Clement Auguste Maurice Robert Guerin, born Reims, died 19 Mar 1952 Paris. Journalist; first FIFA president from the Paris founding (21 May 1904) to 4 Jun 1906."
+  },
+  {
+    "id": "daniel-burley-woolfall-1852",
+    "firstName": "Daniel Burley",
+    "lastName": "Woolfall",
+    "born": "1852-06-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Burley_Woolfall"
+    ],
+    "notes": "Born 15 Jun 1852, Blackburn administrator; FIFA president 4 Jun 1906 until his death 24 Oct 1918 (died in office). Listed among the FA's treasurers (dates not given)."
+  },
+  {
+    "id": "louis-muhlinghaus-1870",
+    "firstName": "Louis",
+    "lastName": "Muhlinghaus",
+    "born": "1870",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Muhlinghaus"
+    ],
+    "notes": "Born Brussels 1870 (year only), died 1915 according to some sources. First FIFA secretary and treasurer 1904-06; helped found the UBSSA 1895."
+  },
+  {
+    "id": "cornelis-hirschman-1877",
+    "firstName": "Cornelis August Wilhelm",
+    "lastName": "Hirschman",
+    "born": "1877-02-16",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cornelis_August_Wilhelm_Hirschman",
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ],
+    "notes": "Born Medan 16 Feb 1877, died Amsterdam 26 Jun 1951. FIFA secretary general 1906-1931 and acting president 1918-20 (History of FIFA page spells him Hirschmann and names him FIFA vice-president in 1904)."
+  },
+  {
+    "id": "victor-schneider-1865",
+    "firstName": "Victor E.",
+    "lastName": "Schneider",
+    "born": "1865",
+    "country": "switzerland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). FIFA vice-president elected 23 May 1904 (Switzerland)."
+  },
+  {
+    "id": "ludvig-sylow-1865",
+    "firstName": "Ludvig",
+    "lastName": "Sylow",
+    "born": "1865",
+    "country": "denmark",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Danish helper of the first FIFA secretary 1904."
+  },
+  {
+    "id": "edouard-de-laveleye-1865",
+    "firstName": "Edouard",
+    "lastName": "de Laveleye",
+    "born": "1865",
+    "country": "belgium",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Baron; FIFA's first honorary member, credited with the FA's entry in 1905."
+  },
+  {
+    "id": "john-mckenna-1855",
+    "firstName": "John",
+    "lastName": "McKenna",
+    "born": "1855-01-03",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McKenna"
+    ],
+    "notes": "Born Glaslough, Co. Monaghan, died 22 Mar 1936 Walton, Liverpool. Liverpool's second manager 1895-96, later chairman (1906-15 text, 1909-14 and 1917-19 per chairmen list); Football League president for nearly twenty years until his death, elected 1917 per the Wikipedia page (other accounts give 1910; unconfirmed)."
+  },
+  {
+    "id": "heinrich-strehblow-1865",
+    "firstName": "Heinrich",
+    "lastName": "Strehblow",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austrian_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). First president of the Austrian FA 1904-06."
+  },
+  {
+    "id": "ignaz-abeles-1865",
+    "firstName": "Ignaz",
+    "lastName": "Abeles",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austrian_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). President of the Austrian FA 1906-07 and again from 1914."
+  },
+  {
+    "id": "adolf-wallner-1865",
+    "firstName": "Adolf",
+    "lastName": "Wallner",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austrian_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). President of the Austrian FA 1907-14."
+  },
+  {
+    "id": "mario-vicary-1865",
+    "firstName": "Mario",
+    "lastName": "Vicary",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). First president of the FIF 1898-1905 (spelled Vicarj in the presidents table)."
+  },
+  {
+    "id": "giovanni-silvestri-1865",
+    "firstName": "Giovanni",
+    "lastName": "Silvestri",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Italian FA president 1905-07."
+  },
+  {
+    "id": "emilio-balbiano-di-belgioioso-1865",
+    "firstName": "Emilio",
+    "lastName": "Balbiano di Belgioioso",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Italian FA president 1907-09."
+  },
+  {
+    "id": "luigi-bosisio-1865",
+    "firstName": "Luigi",
+    "lastName": "Bosisio",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Italian FA president 1909-10."
+  },
+  {
+    "id": "felice-radice-1865",
+    "firstName": "Felice",
+    "lastName": "Radice",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Italian FA president 1910-11."
+  },
+  {
+    "id": "emilio-valvassori-1865",
+    "firstName": "Emilio",
+    "lastName": "Valvassori",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Italian FA president 1911."
+  },
+  {
+    "id": "alfonso-ferrero-de-gubernatis-ventimiglia-1865",
+    "firstName": "Alfonso",
+    "lastName": "Ferrero de Gubernatis Ventimiglia",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Italian FA president 1911-12."
+  },
+  {
+    "id": "vittorio-rignon-1865",
+    "firstName": "Vittorio",
+    "lastName": "Rignon",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Italian FA president 1912-13."
+  },
+  {
+    "id": "luigi-de-rossi-1865",
+    "firstName": "Luigi",
+    "lastName": "De Rossi",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Italian FA president 1913-14."
+  },
+  {
+    "id": "carlo-montu-1865",
+    "firstName": "Carlo",
+    "lastName": "Montu",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Italian FA president 1914-15."
+  },
+  {
+    "id": "geza-jasz-1865",
+    "firstName": "Geza",
+    "lastName": "Jasz",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). First Hungarian FA president 1901-02."
+  },
+  {
+    "id": "viktor-rakosi-1865",
+    "firstName": "Viktor",
+    "lastName": "Rakosi",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Hungarian FA president 1902."
+  },
+  {
+    "id": "kajetan-banovits-1865",
+    "firstName": "Kajetan",
+    "lastName": "Banovits",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Hungarian FA president 1903-06."
+  },
+  {
+    "id": "bela-karpati-1865",
+    "firstName": "Bela",
+    "lastName": "Karpati",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Hungarian FA president 1907-09."
+  },
+  {
+    "id": "gyorgy-szacellary-1865",
+    "firstName": "Gyorgy",
+    "lastName": "Szacellary",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Hungarian FA president 1909-16."
+  },
+  {
+    "id": "friedrich-wilhelm-nohe-1865",
+    "firstName": "Friedrich Wilhelm",
+    "lastName": "Nohe",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/German_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). DFB president 1904-05."
+  },
+  {
+    "id": "gottfried-hinze-1865",
+    "firstName": "Gottfried",
+    "lastName": "Hinze",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/German_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). DFB president 1905-1925."
+  },
+  {
+    "id": "walter-flander-1865",
+    "firstName": "Walter",
+    "lastName": "Flander",
+    "born": "1865",
+    "country": "finland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finnish_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). First president of the Finnish FA 1907-08."
+  },
+  {
+    "id": "john-catani-1865",
+    "firstName": "John",
+    "lastName": "Catani",
+    "born": "1865",
+    "country": "finland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finnish_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Finnish FA president 1909."
+  },
+  {
+    "id": "uno-westerholm-1865",
+    "firstName": "Uno",
+    "lastName": "Westerholm",
+    "born": "1865",
+    "country": "finland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finnish_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Finnish FA president 1910-11."
+  },
+  {
+    "id": "carolus-lindberg-1865",
+    "firstName": "Carolus",
+    "lastName": "Lindberg",
+    "born": "1865",
+    "country": "finland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finnish_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Finnish FA president 1912."
+  },
+  {
+    "id": "walter-qvist-1865",
+    "firstName": "Walter",
+    "lastName": "Qvist",
+    "born": "1865",
+    "country": "finland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finnish_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Finnish FA president 1913-17."
+  },
+  {
+    "id": "isak-benjaminsen-1865",
+    "firstName": "Isak",
+    "lastName": "Benjaminsen",
+    "born": "1865",
+    "country": "norway",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). First Norwegian FA president 1902-03 (Grane)."
+  },
+  {
+    "id": "emil-wettergreen-1865",
+    "firstName": "Emil",
+    "lastName": "Wettergreen",
+    "born": "1865",
+    "country": "norway",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Norwegian FA president 1903-04 (Grane)."
+  },
+  {
+    "id": "arthur-nordlie-1865",
+    "firstName": "Arthur",
+    "lastName": "Nordlie",
+    "born": "1865",
+    "country": "norway",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Norwegian FA president 1904-05 and 1909-10 (Lyn)."
+  },
+  {
+    "id": "sverre-strand-1865",
+    "firstName": "Sverre",
+    "lastName": "Strand",
+    "born": "1865",
+    "country": "norway",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Norwegian FA president 1905-06 (Grane)."
+  },
+  {
+    "id": "hw-benneche-1865",
+    "firstName": "H. W.",
+    "lastName": "Benneche",
+    "born": "1865",
+    "country": "norway",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Norwegian FA president 1906-07 (Sarpsborg)."
+  },
+  {
+    "id": "carl-frolich-hanssen-1865",
+    "firstName": "Carl Frolich",
+    "lastName": "Hanssen",
+    "born": "1865",
+    "country": "norway",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Norwegian FA president 1908-09 and 1914-15 (Mercantile)."
+  },
+  {
+    "id": "cfb-schoyen-1865",
+    "firstName": "C. F. B.",
+    "lastName": "Schoyen",
+    "born": "1865",
+    "country": "norway",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Norwegian FA president 1910-13 (Hamar IL)."
+  },
+  {
+    "id": "johannes-jordell-1865",
+    "firstName": "Johannes",
+    "lastName": "Jordell",
+    "born": "1865",
+    "country": "norway",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Norwegian FA president 1913-14 (Kristiania IF)."
+  },
+  {
+    "id": "alexander-h-thompson-1865",
+    "firstName": "Alexander H.",
+    "lastName": "Thompson",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). IFA president 1909-12."
+  },
+  {
+    "id": "hugh-hegan-1865",
+    "firstName": "Hugh",
+    "lastName": "Hegan",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). IFA president 1912-14."
+  },
+  {
+    "id": "ted-robbins-1865",
+    "firstName": "Ted",
+    "lastName": "Robbins",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). Secretary of the FA of Wales 1909 until his death in 1946."
+  },
+  {
+    "id": "florencio-martinez-de-hoz-1865",
+    "firstName": "Florencio",
+    "lastName": "Martinez de Hoz",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). AFA president 1906."
+  },
+  {
+    "id": "emilio-hansen-1865",
+    "firstName": "Emilio",
+    "lastName": "Hansen",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). AFA president 1907-08."
+  },
+  {
+    "id": "hugo-wilson-1865",
+    "firstName": "Hugo",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). AFA president 1909-14."
+  },
+  {
+    "id": "jorge-clulow-1865",
+    "firstName": "Jorge",
+    "lastName": "Clulow",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). President of the Uruguayan league 1903-04 and 1906."
+  },
+  {
+    "id": "felix-ortiz-de-taranco-1865",
+    "firstName": "Felix",
+    "lastName": "Ortiz de Taranco",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). President of the Uruguayan league 1905."
+  },
+  {
+    "id": "hector-rivadavia-gomez-1865",
+    "firstName": "Hector",
+    "lastName": "Rivadavia Gomez",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). President of the Uruguayan league 1907-12."
+  },
+  {
+    "id": "abelardo-vescovi-1865",
+    "firstName": "Abelardo",
+    "lastName": "Vescovi",
+    "born": "1865",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Football_Association"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). President (Dr) of the Uruguayan league 1913-14."
+  },
+  {
+    "id": "alvaro-zamith-1865",
+    "firstName": "Alvaro",
+    "lastName": "Zamith",
+    "born": "1865",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazilian_Football_Confederation"
+    ],
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). First president of the Federacao Brasileira de Sports 1915-16 (founded 8 Jun 1914)."
   }
 ]

@@ -13512,5 +13512,638 @@
       "https://en.wikipedia.org/wiki/Saltergate"
     ],
     "notes": "Annual meeting of 1899 (no day, venue or vote count on any page read; 1 June is a placeholder, certainty year). Blackpool (16th, 20 points) and Darwen (18th, 9 points) failed re-election to the Second Division and left the League (Darwen's last League season); Loughborough (17th, 18 points) were re-elected, and went under after 1899-1900. Chesterfield Town (Midland League, third in 1898-99; the Chesterfield page says the third place led to a successful application) and Middlesbrough (professional permanently in 1899 after reverting to amateur status in 1892) were elected, keeping the division at eighteen with Bolton and The Wednesday coming down and Manchester City and Glossop going up. Verified against: the 1899-1900 League page infobox lists Chesterfield Town and Middlesbrough as the new clubs; the 1898-99 page marks Blackpool and Darwen as failing re-election and Loughborough as re-elected. Chesterfield's ground was Saltergate (club tenant since 1871)."
+  },
+  {
+    "id": "press-1904-fifa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-05-21",
+    "effective": "1904-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium",
+        "denmark",
+        "netherlands",
+        "spain",
+        "sweden",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-fifa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FIFA",
+      "https://en.wikipedia.org/wiki/History_of_FIFA",
+      "https://en.wikipedia.org/wiki/Robert_Gu%C3%A9rin"
+    ],
+    "notes": "FIFA founded on 21 May 1904 in Paris, at the rear of the USFSA headquarters, by the football bodies of France, Belgium, Denmark, the Netherlands, Spain (represented by Real Madrid CF; the Spanish federation dated only from 1913), Sweden and Switzerland. Germany's association telegrammed the same day its wish to join but is not counted a founder. Robert Guerin brought the delegates together."
+  },
+  {
+    "id": "press-1904-fifa-first-congress-guerin-president",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-05-23",
+    "effective": "1904-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium",
+        "netherlands",
+        "switzerland",
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-fifa-first-congress-guerin-president",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_FIFA",
+      "https://en.wikipedia.org/wiki/Robert_Gu%C3%A9rin",
+      "https://en.wikipedia.org/wiki/List_of_presidents_of_FIFA",
+      "https://en.wikipedia.org/wiki/Louis_Muhlinghaus"
+    ],
+    "notes": "First FIFA Congress, 23 May 1904 (History of FIFA page; the Guerin page's text says 24 May and the president list gives 22 May as his start): Maurice Robert Guerin (France) president, Victor E. Schneider (Switzerland) and C. A. W. Hirschmann (Netherlands) vice-presidents, Louis Muhlinghaus (Belgium) secretary and treasurer, helped by Ludvig Sylow (Denmark)."
+  },
+  {
+    "id": "press-1905-fa-joins-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-04-14",
+    "effective": "1905-04-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-fa-joins-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ],
+    "notes": "The English Football Association joined FIFA on 14 April 1905 (History of FIFA page), largely through Baron Edouard de Laveleye, who became FIFA's first honorary member. Sources read do not say whether the date is the application or the admission."
+  },
+  {
+    "id": "press-1905-fifa-statutes-in-force",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-09-01",
+    "effective": "1905-09-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "belgium",
+        "denmark",
+        "netherlands",
+        "spain",
+        "sweden",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-fifa-statutes-in-force",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ],
+    "notes": "FIFA's founding statutes took effect on 1 September 1905, with an annual fee of 50 French francs per national association (History of FIFA page)."
+  },
+  {
+    "id": "press-1906-woolfall-fifa-president",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-06-04",
+    "effective": "1906-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-woolfall-fifa-president",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_presidents_of_FIFA",
+      "https://en.wikipedia.org/wiki/Daniel_Burley_Woolfall",
+      "https://en.wikipedia.org/wiki/Louis_Muhlinghaus",
+      "https://en.wikipedia.org/wiki/Cornelis_August_Wilhelm_Hirschman"
+    ],
+    "notes": "Daniel Burley Woolfall (England) succeeded Robert Guerin as FIFA president on 4 June 1906 and held the office until his death on 24 Oct 1918. Cornelis August Wilhelm Hirschman became secretary general (1906-1931) in place of Louis Muhlinghaus (1904-1906, who resigned after his 1905 world-tournament plan failed). Congress place not found in the sources read."
+  },
+  {
+    "id": "press-1904-german-fa-joins-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-05-21",
+    "effective": "1904-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-german-fa-joins-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/German_Football_Association",
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ],
+    "notes": "The German Football Association (DFB, founded 28 Jan 1900 in Leipzig) telegrammed its intention to join FIFA on 21 May 1904; the DFB page gives that as its FIFA date. Not counted among the seven founders. Presidents: Ferdinand Hueppe 1900-04, Friedrich Wilhelm Nohe 1904-05, Gottfried Hinze 1905-25."
+  },
+  {
+    "id": "press-1904-austrian-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-03-18",
+    "effective": "1904-03-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-austrian-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austrian_Football_Association"
+    ],
+    "notes": "The Austrian Football Association (OeFB) was founded on 18 March 1904 (infobox) and has been a FIFA member since 1905."
+  },
+  {
+    "id": "press-1905-austria-joins-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-austria-joins-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austrian_Football_Association"
+    ],
+    "notes": "Austria joined FIFA in 1905 (OeFB page: 'Since 1905'); day not given. Presidents: Heinrich Strehblow 1904-06, Ignaz Abeles 1906-07, Adolf Wallner 1907-14, Abeles again from 1914."
+  },
+  {
+    "id": "press-1905-italy-joins-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-italy-joins-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ],
+    "notes": "The Italian federation (Federazione Italiana del Football, founded 26 March 1898 in Turin; FIGC) joined FIFA in 1905; day not given. Presidents to 1914 in the officials file (Vicary/Vicarj to Montu)."
+  },
+  {
+    "id": "press-1907-hungary-joins-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-01-01",
+    "effective": "1907-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-hungary-joins-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ],
+    "notes": "The Hungarian Football Federation (founded 19 Jan 1901) joined FIFA in 1907; day not given."
+  },
+  {
+    "id": "press-1908-finland-joins-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-01-01",
+    "effective": "1908-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-finland-joins-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finnish_Football_Association"
+    ],
+    "notes": "The Football Association of Finland (founded 19 May 1907 in Helsinki) joined FIFA in 1908; day not given."
+  },
+  {
+    "id": "press-1908-norway-joins-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-01-01",
+    "effective": "1908-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-norway-joins-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ],
+    "notes": "The Football Association of Norway (founded 30 Apr 1902) joined FIFA in 1908; day not given."
+  },
+  {
+    "id": "press-1909-south-africa-joins-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-01-01",
+    "effective": "1909-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "south-africa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-south-africa-joins-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_FIFA",
+      "https://en.wikipedia.org/wiki/FIFA",
+      "https://en.wikipedia.org/wiki/South_African_Football_Association"
+    ],
+    "notes": "South Africa became FIFA's first non-European member: 1909 on the FIFA and History of FIFA pages (as an application year), 1910 on the South African Football Association page (the association dated from 1892; withdrew 1924). Sources conflict; 1909 used."
+  },
+  {
+    "id": "press-1910-scotland-wales-join-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-01-01",
+    "effective": "1910-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-scotland-wales-join-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_Association",
+      "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+    ],
+    "notes": "The Scottish FA (founded 13 Mar 1873) and the Football Association of Wales (founded 2 Feb 1876, Wynnstay Arms, Wrexham) first joined FIFA in 1910 (infobox periods 1910-1920, then 1924-28 and from 1946); day not given. Both left in 1920."
+  },
+  {
+    "id": "press-1911-ireland-joins-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-01-01",
+    "effective": "1911-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-ireland-joins-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Football_Association"
+    ],
+    "notes": "The Irish Football Association first joined FIFA in 1911 (infobox 1911-1920, again 1924-28 and from 1946); day not given. IFA presidents: Lord Spencer Chichester 1880-89, the Marquess of Londonderry 1889-1909, Alexander H. Thompson 1909-12, Hugh Hegan 1912-14."
+  },
+  {
+    "id": "press-1912-argentina-joins-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-07-01",
+    "effective": "1912-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-argentina-joins-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+      "https://en.wikipedia.org/wiki/FIFA"
+    ],
+    "notes": "The Argentine Football Association (founded 21 Feb 1893 as the Association Football League) joined FIFA on 1 July 1912 (AFA page; the FIFA page says 1912 as an application year). The AFA was then split with the dissident FAF."
+  },
+  {
+    "id": "press-1913-chile-joins-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-01-01",
+    "effective": "1913-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-chile-joins-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FIFA",
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ],
+    "notes": "Chile joined FIFA in 1913 (FIFA page and member list) or 1912 (History of FIFA page): sources conflict, 1913 used; day not given. The Chilean body was founded in 1895 (already staged)."
+  },
+  {
+    "id": "press-1913-usfa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-04-05",
+    "effective": "1913-04-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-usfa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/U.S._Soccer_Federation"
+    ],
+    "notes": "The United States Football Association (now U.S. Soccer) was founded on 5 April 1913 at the Astor House Hotel, Lower Manhattan, New York City."
+  },
+  {
+    "id": "press-1913-usfa-fifa-provisional-membership",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-08-02",
+    "effective": "1913-08-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-usfa-fifa-provisional-membership",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/U.S._Soccer_Federation",
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ],
+    "notes": "The USFA was granted provisional FIFA membership in August 1913 (infobox 2 Aug; article text 15 Aug); full membership at the FIFA Congress in Oslo in June 1914."
+  },
+  {
+    "id": "press-1914-usfa-fifa-full-membership-oslo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-06-24",
+    "effective": "1914-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-usfa-fifa-full-membership-oslo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/U.S._Soccer_Federation"
+    ],
+    "notes": "Full FIFA membership for the USFA at the Oslo Congress, 24 June 1914 (text of the U.S. Soccer page; the infobox says 27 June)."
+  },
+  {
+    "id": "press-1913-canada-joins-fifa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-01-01",
+    "effective": "1913-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "canada"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-canada-joins-fifa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FIFA",
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ],
+    "notes": "The Canadian association (now Canadian Soccer Association) joined FIFA in 1913 per the FIFA and History of FIFA pages; day not found."
+  },
+  {
+    "id": "press-1913-spanish-federation-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-01-01",
+    "effective": "1913-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-spanish-federation-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FIFA"
+    ],
+    "notes": "The Royal Spanish Football Federation was created in 1913; until then Madrid FC (Real Madrid) stood for Spain in FIFA."
+  },
+  {
+    "id": "press-1902-norwegian-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-04-30",
+    "effective": "1902-04-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-norwegian-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Norway"
+    ],
+    "notes": "The Football Association of Norway was founded on 30 April 1902; first president Isak Benjaminsen (Grane)."
+  },
+  {
+    "id": "press-1907-finnish-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-05-19",
+    "effective": "1907-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-finnish-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finnish_Football_Association"
+    ],
+    "notes": "The Football Association of Finland was founded on 19 May 1907 in Helsinki; first president Walter Flander."
+  },
+  {
+    "id": "press-1898-italian-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-03-26",
+    "effective": "1898-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-italian-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ],
+    "notes": "The Federazione Italiana del Football (FIF, today FIGC) was founded on 26 March 1898 in Turin; first president Mario Vicary/Vicarj."
+  },
+  {
+    "id": "press-1909-faw-secretary-robbins",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-01-01",
+    "effective": "1909-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-faw-secretary-robbins",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+    ],
+    "notes": "Ted Robbins became secretary of the Football Association of Wales in 1909 and held the post until his death in 1946."
   }
 ]
