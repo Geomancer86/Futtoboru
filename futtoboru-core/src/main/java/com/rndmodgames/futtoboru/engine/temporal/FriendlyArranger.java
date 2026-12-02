@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.FixtureOffer;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
@@ -210,14 +211,23 @@ public class FriendlyArranger {
                 match = m;
             }
         }
+        return settle(game(), proposer, manager, match, accept);
+    }
+
+    /**
+     * FC-01a: the one answer to an offer, for the manager (from the inbox) and for an AI club alike (D31): the match
+     * leaves the proposer's list; accepted it goes to both scheduled lists unless a match or the day got in the way.
+     */
+    static Reason settle(SaveGame g, Club proposer, Club manager, Match match, boolean accept) {
         proposer.getProposedMatches().remove(match);
         match.setIsProposed(false);
         if (!accept) {
             Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", manager.getName() + " decline the invitation of "
                     + proposer.getName() + " for " + match.getMatchDateTime());
+            FixtureOffers.close(g, match.getId(), FixtureOffer.DECLINED);
             return Reason.NONE;
         }
-        LocalDate today = game().getGameDate().toLocalDate();
+        LocalDate today = g.getGameDate().toLocalDate();
         LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
         Reason reason = Reason.NONE;
         if (day == null || !day.isAfter(today)) {
@@ -228,11 +238,13 @@ public class FriendlyArranger {
             reason = Reason.ENGAGED;
         }
         if (reason != Reason.NONE) {
+            FixtureOffers.close(g, match.getId(), FixtureOffer.LAPSED);
             return reason;
         }
         match.setIsAccepted(true);
         proposer.getScheduledMatches().add(match);
         manager.getScheduledMatches().add(match);
+        FixtureOffers.close(g, match.getId(), FixtureOffer.ACCEPTED);
         Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", manager.getName() + " accept the invitation of "
                 + proposer.getName() + " for " + day);
         return Reason.NONE;
@@ -252,9 +264,12 @@ public class FriendlyArranger {
         message.setMessageType(MESSAGE_INVITATION);
         message.setPriority(MessagePriority.NORMAL);
         message.setActionData(match.getId());
-        message.setTitle(fill(LanguageModLoader.getValue("friendly_invitation_title"), from.getName(), date));
-        message.setPlainTextMessage(fill(LanguageModLoader.getValue("friendly_invitation_body"), from.getName(), date,
-                ground));
+        message.setTitle(fill(LanguageModLoader.getValue("fixture_offer_title"), from.getName(), date));
+        LocalDate answerBy = com.rndmodgames.futtoboru.engine.messages.ReplyMarks
+                .invitationReplyBy(match.getMatchDateTime());
+        message.setPlainTextMessage(fill(LanguageModLoader.getValue("fixture_offer_body"), from.getName(), date,
+                ground, FixtureOffers.describe(match.getFriendlyTerms()),
+                answerBy != null ? formatDate(answerBy.atStartOfDay()) : ""));
         message.setIsRead(false);
         message.setIsDeleted(false);
         com.rndmodgames.futtoboru.engine.messages.ReplyMarks.mark(message,
@@ -290,6 +305,7 @@ public class FriendlyArranger {
                 }
                 club.getProposedMatches().remove(match);
                 match.setIsProposed(false);
+                FixtureOffers.close(game(), match.getId(), FixtureOffer.LAPSED);
                 answers.put(match.getId(), Reason.TOO_LATE);
                 letter(opponent, MESSAGE_LAPSED, "friendly_lapsed_title", "friendly_lapsed_body", match, club, null);
                 continue;
@@ -377,18 +393,12 @@ public class FriendlyArranger {
             }
             Club opponent = seekers.remove(pick);
             boolean atHome = random.nextBoolean();
-            Match match = new Match();
-            match.setId(g.getIdAllocator().nextId());
-            match.setMatchType(Match.FRIENDLY_MATCH);
-            match.setHomeClubId(atHome ? own.getId() : opponent.getId());
-            match.setAwayClubId(atHome ? opponent.getId() : own.getId());
-            match.setProposeDateTime(g.getGameDate());
-            match.setMatchDateTime(day.atTime(KICK_OFF_HOUR, 0));
-            match.setIsProposed(false);
-            match.setIsAccepted(true);
-            own.getScheduledMatches().add(match);
-            opponent.getScheduledMatches().add(match);
-            fixed.add(match);
+            // FC-01a (D31): AI clubs write and answer through the same offer functions as the manager's club
+            Match match = FixtureOffers.send(g, Futtoboru.randomOf(app), own, opponent, day, atHome);
+            settle(g, own, opponent, match, FixtureOffers.aiAccepts(opponent, match));
+            if (Boolean.TRUE.equals(match.getIsAccepted())) {
+                fixed.add(match);
+            }
         }
         if (!fixed.isEmpty()) {
             Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", fixed.size() + " AI friendlies fixed for " + day);
@@ -516,16 +526,7 @@ public class FriendlyArranger {
         }
         Club from = seekers.remove(0);
         boolean atHome = random.nextBoolean();
-        Match match = new Match();
-        match.setId(game().getIdAllocator().nextId());
-        match.setMatchType(Match.FRIENDLY_MATCH);
-        match.setHomeClubId(atHome ? from.getId() : player.getId());
-        match.setAwayClubId(atHome ? player.getId() : from.getId());
-        match.setProposeDateTime(game().getGameDate());
-        match.setMatchDateTime(day.atTime(KICK_OFF_HOUR, 0));
-        match.setIsProposed(true);
-        match.setIsAccepted(false);
-        from.getProposedMatches().add(match);
+        Match match = FixtureOffers.send(game(), Futtoboru.randomOf(app), from, player, day, atHome);
         Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", from.getName() + " invite " + player.getName()
                 + " to a friendly on " + day);
         invitationLetter(match, from, player);
