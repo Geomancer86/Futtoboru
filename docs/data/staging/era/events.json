@@ -103866,5 +103866,3227 @@
       "https://en.wikipedia.org/wiki/Soviet_Cup"
     ],
     "notes": "R-153: Soviet Cup winners 1937-1950 (final venue Central Dynamo Stadium, Moscow, throughout; the page gives season spans, not match dates, and leaves some cells empty): 1937 Dynamo Moscow 5-2 (runner-up not shown); 1938 Spartak Moscow 3-2 Elektrik Leningrad; 1939 winner not shown in the season table (3-1 over Stalinets Leningrad; the club table credits Spartak Moscow); 1940 cancelled after the qualification stage; 1941-43 none; 1944 Zenit Leningrad 2-1 CDKA Moscow; 1945 CDKA Moscow 2-1 Dynamo Moscow; 1946 Spartak Moscow 3-2 after extra time over Dinamo Tbilisi; 1947 2-0 over Torpedo Moscow (winner not shown, Spartak by the club table); 1948 CDKA Moscow 3-0 Spartak Moscow; 1949 Torpedo Moscow 2-1 Dynamo Moscow; 1950 Spartak Moscow 3-0 (runner-up not shown). Dates are season placeholders."
+  },
+  {
+    "id": "press-1913-0405-usfa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-04-05",
+    "effective": "1913-04-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0405-usfa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_Soccer_Federation",
+      "https://en.wikipedia.org/wiki/American_Football_Association_(1884%E2%80%931924)"
+    ],
+    "notes": "R-152: The United States Football Association (USFA, now U.S. Soccer) was founded on 5 April 1913 at a meeting at the Astor House Hotel, lower Manhattan, New York City. It grew out of the American Amateur Football Association, formed in 1911 by members frustrated with the older American Football Association (AFA, founded 1884 at the Clark Thread Company, East Newark, New Jersey; first president James Grant, Hal Holden president after the 1906 reorganisation) for its southern-New-England focus, its tie to the English FA (the AFA became a member of the FA on 22 February 1909) and its lack of an American president. Several AFA member bodies defected to the AAFA in 1912, which then reorganised as the USFA; the AFA had argued it should be the body FIFA recognised. The USFA's name gained 'Soccer' in 1945 (United States Soccer Football Association). The USSF page prints no name for the early officers and says nothing about the American Football Association; the AFA facts are from its own page."
+  },
+  {
+    "id": "press-1913-0815-usfa-fifa-provisional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-08-15",
+    "effective": "1913-08-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0815-usfa-fifa-provisional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_Soccer_Federation"
+    ],
+    "notes": "R-152: The USFA was provisionally accepted into FIFA on 15 August 1913 (the infobox says 2 August), the first federation of the North and Central American region to join; at the FIFA Congress in Oslo on 24 June 1914 (infobox 27 June) the status became full membership. The page is inconsistent on the date and says one section that the National Challenge Cup was open to all teams and another that it was open to all U.S. Soccer affiliated clubs from 1914."
+  },
+  {
+    "id": "press-1924-afa-american-cup-ends",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-10-01",
+    "effective": "1924-10-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-afa-american-cup-ends",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Football_Association_(1884%E2%80%931924)"
+    ],
+    "notes": "R-152: The American Cup of the American Football Association faded as the USFA's National Challenge Cup (from 1913-14) took over: a USFA ruling allowed only state cups alongside the National Challenge Cup, teams outside New Jersey withdrew, the cup was revived in 1923 and lasted only through 1924; the AFA itself ran until 1924 (infobox: folded 1925). The page also says the American Cup was suspended 1899-1906 for New England's economic troubles and player issues, and reborn in 1906."
+  },
+  {
+    "id": "press-1950-us-national-challenge-cup-finals-1914-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-10-01",
+    "effective": "1950-10-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-us-national-challenge-cup-finals-1914-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals",
+      "https://en.wikipedia.org/wiki/U.S._Open_Cup"
+    ],
+    "notes": "R-152: National Challenge Cup (now the U.S. Open Cup; first season 1913-14) finals 1914-15 to 1949-50 as printed on the en list, season, winner, score(s) (multi-match finals give each match in the order printed; the page states no aggregates), runner-up, venue(s). Final dates are not printed, so the event sits at the season. 1914-15 Bethlehem Steel 3-1 Brooklyn Celtic (Taylor Field, Bethlehem PA); 1915-16 Bethlehem Steel 1-0 Fall River Rovers (Coats Field, Pawtucket RI); 1916-17 Fall River Rovers 1-0 Bethlehem Steel (Coats Field, Pawtucket RI); 1917-18 Bethlehem Steel 2-2, 3-0 (replay) Fall River Rovers (Heritage Park, Fall River MA; Federal League Park, Harrison NJ); 1918-19 Bethlehem Steel 2-0 Paterson F.C. (Athletic Field, Fall River MA); 1919-20 Ben Millers 2-1 Fore River (Handlan's Park, St. Louis); 1920-21 Robins Dry Dock 4-2 Scullin Steel (Athletic Field, Fall River MA); 1921-22 Scullin Steel 3-2 Todd Shipyards (High School Field, St. Louis); 1922-23 Paterson F.C. 2-2, 3-0 (replay) Scullin Steel (Federal League Park, Harrison NJ; High School Field, St. Louis); 1923-24 Fall River F.C. 4-2 Vesper Buick (High School Field, St. Louis); 1924-25 Shawsheen Indians 3-0 Chicago Canadian Club (Mark's Stadium, North Tiverton RI); 1925-26 Bethlehem Steel 7-2 Ben Millers (Ebbets Field, Brooklyn); 1927 Fall River F.C. 7-0 Holley Carburetor (University of Detroit Stadium); 1928 New York Nationals 1-1, 3-0 Chicago Bricklayers (Polo Grounds, Manhattan; Soldier Field, Chicago); 1928-29 New York Hakoah 2-0, 3-0 St. Louis Madison Kennel (Sportsman's Park, St. Louis; Dexter Park, Queens); 1929-30 Fall River F.C. 7-2, 2-1 Cleveland Bruell (Polo Grounds, Manhattan; Luna Park, Cleveland); 1931 Fall River F.C. 6-2, 1-1, 2-0 Chicago Bricklayers (Polo Grounds; Mills Stadium and Sparta Field, Chicago); 1932 New Bedford Whalers 3-3, 2-1 Stix, Baer and Fuller (Sportsman's Park, St. Louis); 1933 Stix, Baer and Fuller 1-0, 2-1 New York Americans (Sportsman's Park, St. Louis; Starlight Park, Bronx); 1934 Stix, Baer and Fuller 4-2, 2-3, 5-0 Pawtucket Rangers (Walsh Stadium, St. Louis; Coats Field, Pawtucket); 1935 St. Louis Central Breweries 5-2, 1-1, 1-3 Pawtucket Rangers (Walsh Stadium, St. Louis; Coats Field, Pawtucket); 1936 Uhrik Truckers 2-2, 3-0 St. Louis Shamrocks (Walsh Stadium, St. Louis; Rifle Club Grounds, Philadelphia); 1937 New York Americans 0-1, 4-2 St. Louis Shamrocks (Public Schools Stadium, St. Louis; Starlight Park, Bronx); 1938 Chicago Sparta 3-0, 3-2 Brooklyn St. Mary's Celtic (Sparta Stadium, Chicago; Starlight Park, Bronx); 1939 Brooklyn St. Mary's Celtic 1-0, 4-1 Chicago Manhattan Beer (Sparta Stadium, Chicago; Starlight Park, Bronx); 1939-40 Baltimore S.C. and Sparta Fallstaff (shared) 0-0, 2-2 none (Bugle Field, Baltimore; Sparta Stadium, Chicago); 1941 Pawtucket F.C. 4-2, 4-3 (a.e.t.) Detroit Chrysler (Coats Field, Pawtucket; Chrysler Field, Detroit); 1942 Pittsburgh Gallatin 2-1, 4-2 Pawtucket F.C. (Legion Field, Donora PA; Coats Field, Pawtucket); 1943 Brooklyn Hispano 2-2, 3-2 Morgan Strasser (Starlight Park, Bronx (second-leg venue not listed)); 1944 Brooklyn Hispano 4-0 Morgan Strasser (Polo Grounds, Manhattan); 1945 Brookhattan 4-1, 2-1 Cleveland Americans (Starlight Park, Bronx; Shaw Field, Cleveland); 1946 Chicago Viking A.A. 1-1, 2-1 Ponta Delgada S.C. (Mark's Stadium, North Tiverton RI; Comiskey Park, Chicago); 1947 Ponta Delgada S.C. 6-1, 3-2 Chicago Sparta (Ponta Stadium, North Tiverton RI; Sparta Stadium, Chicago); 1948 St. Louis Simpkins-Ford 3-2 Brookhattan-Galicia (Sportsman's Park, St. Louis); 1949 Morgan Strasser 0-1, 4-2 Philadelphia Nationals (Holmes Stadium, Philadelphia; Bridgeville Park, Bridgeville PA); 1950 St. Louis Simpkins-Ford 2-0, 1-1 Ponta Delgada S.C. (Public Schools Stadium, St. Louis; Ponta Stadium, North Tiverton RI). The 1913-14 final falls before this list. Winners include Bethlehem Steel (1915, 1916, 1918, 1919, 1926), Fall River F.C. (1924, 1927, 1930, 1931) and the 1939-40 final shared by Baltimore S.C. and Sparta Fallstaff after two draws. Rows come from the fetch tool's reading of the page table (36 rows); check against the page before promotion."
+  },
+  {
+    "id": "press-1922-asl-1921-22-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-06-01",
+    "effective": "1922-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-asl-1921-22-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/191921%E2%80%9322_American_Soccer_League"
+    ],
+    "notes": "R-152: American Soccer League 1921-22: champion Philadelphia F.C., runner-up New York F.C.. Top scorer Harold Brittan (Philadelphia F.C.) 24 goals. Celtic F.C. (Jersey City) folded after five games and its results were removed; the season began in September 1921. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win): 1 Philadelphia F.C. 24-17-4-3 72:36 38; 2 New York F.C. 24-14-5-5 59:33 33; 3 Todd Shipyards F.C. 24-12-5-7 56:37 29; 4 Harrison S.C. 24-8-7-8 45:44 23; 5 J. & P. Coats F.C. 23-9-5-9 34:40 23; 6 Fall River United 24-5-1-18 28:57 11; 7 Falco F.C. 22-2-3-17 17:64 7. Checked in code; page errors left as printed: Harrison S.C.: W+D+L=23 v P=24."
+  },
+  {
+    "id": "press-1923-asl-1922-23-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-06-01",
+    "effective": "1923-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-asl-1922-23-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/191922%E2%80%9323_American_Soccer_League"
+    ],
+    "notes": "R-152: American Soccer League 1922-23: champion J & P Coats F.C. (the page links it to Pawtucket Rangers), runner-up Bethlehem Steel F.C.. Top scorer Daniel McNiven (Bethlehem Steel F.C.) 28 goals. Sam Mark took over the failing Fall River United at the end of 1921-22 and relaunched it as Fall River F.C. for this season; Philadelphia F.C. moved back to Bethlehem as Bethlehem Steel F.C. and a new Philadelphia team replaced it. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win): 1 J & P Coats F.C. 28-21-2-5 68:30 44; 2 Bethlehem Steel F.C. 28-18-6-4 59:26 42; 3 Fall River F.C. 28-15-5-8 53:36 35; 4 New York S.C. 23-10-4-9 53:42 24; 5 Paterson F.C. 20-9-4-7 38:31 22; 6 Brooklyn Wanderers F.C. 25-5-5-15 24:52 15; 7 Harrison S.C. 21-4-2-17 26:56 10; 8 Philadelphia F.C. 25-3-2-20 24:72 8. Checked in code; page errors left as printed: Harrison S.C.: W+D+L=23 v P=21."
+  },
+  {
+    "id": "press-1924-asl-1923-24-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-06-01",
+    "effective": "1924-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-asl-1923-24-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/191923%E2%80%9324_American_Soccer_League"
+    ],
+    "notes": "R-152: American Soccer League 1923-24: champion Fall River F.C., runner-up Bethlehem Steel F.C.. Top scorer Archie Stark (New York S.C.) 21 goals in 25 games. the page states no points system (the totals fit two for a win, one for a draw); its only source is a 1924 Paterson Evening News article. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win): 1 Fall River F.C. 27-19-6-2 59:19 44; 2 Bethlehem Steel F.C. 28-18-4-6 63:33 40; 3 New York S.C. 28-15-8-5 67:39 38; 4 J. & P. Coats F.C. 25-11-5-9 59:54 27; 5 Brooklyn Wanderers F.C. 27-9-5-13 47:57 23; 6 National Giants F.C. 26-6-6-14 36:64 18; 7 Philadelphia F.C. 26-5-3-18 30:64 13; 8 Newark F.C. 23-3-1-19 20:53 7. Checked in code; page errors left as printed: column sums: goals for 381 v against 383."
+  },
+  {
+    "id": "press-1925-asl-1924-25-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-06-01",
+    "effective": "1925-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-asl-1924-25-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/191924%E2%80%9325_American_Soccer_League"
+    ],
+    "notes": "R-152: American Soccer League 1924-25: champion Fall River F.C. (its 2nd title), runner-up Bethlehem Steel. Top scorer Archie Stark (Bethlehem Steel) 67 goals in 44 games, the record Bethlehem Steel's page also prints. Boston won the League Cup, beating Fall River 2-1 in the final on 29 March 1925 at Mark's Stadium, Tiverton RI (attendance 17,000). Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win): 1 Fall River F.C. 44-27-12-5 113:38 66; 2 Bethlehem Steel 44-29-5-10 127:53 63; 3 Brooklyn Wanderers 44-22-8-14 68:56 52; 4 Boston S.C. 41-22-7-12 75:53 51; 5 New Bedford Whalers 41-21-7-13 69:55 49; 6 Providence F.C. 42-18-11-13 85:59 47; 7 J & P Coats 42-19-5-18 89:76 43; 8 New York Giants 43-16-6-21 78:84 38; 9 Indiana Flooring 43-16-6-21 68:69 38; 10 Fleisher Yarn 39-11-6-22 68:114 28; 11 Newark Skeeters 39-8-3-28 39:104 19; 12 Philadelphia F.C. 42-2-6-34 27:146 8. Checked in code; page errors left as printed: Philadelphia F.C.: 2W+D=10 v Pts=8; column sums: goals for 906 v against 907."
+  },
+  {
+    "id": "press-1926-asl-1925-26-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-06-01",
+    "effective": "1926-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-asl-1925-26-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/191925%E2%80%9326_American_Soccer_League"
+    ],
+    "notes": "R-152: American Soccer League 1925-26: champion Fall River F.C. (its 3rd title; decided by percentage of points won), runner-up New Bedford Whalers. Top scorer Andy Stevens (New Bedford Whalers) 44 goals in 39 games. New Bedford Whalers won the Lewis Cup, beating New York Giants 5-4 on aggregate; Shawsheen Indians withdrew after 29 games and their 15 remaining games were forfeits; Philadelphia forfeited three games. The page's table for this season does not reconcile (5 row/column problems: Boston: W+D+L=43 v P=42; Bethlehem Steel: W+D+L=41 v P=35; J & P Coats: W+D+L=39 v P=40; Newark Skeeters: 2W+D=16 v Pts=15; column sums: goals for 982 v against 1003), so the rows are not staged."
+  },
+  {
+    "id": "press-1927-asl-1926-27-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-06-01",
+    "effective": "1927-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-asl-1926-27-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/191926%E2%80%9327_American_Soccer_League"
+    ],
+    "notes": "R-152: American Soccer League 1926-27: champion Bethlehem Steel, runner-up Boston. Top scorer Davey Brown (New York Giants) 52 goals. Boston won the Lewis Cup, beating Brooklyn Wanderers 5-0 on aggregate; Newark forfeited 3 games and Philadelphia 4, Springfield withdrew at the end of December 1926 (17 games counted as forfeits); goal judges and a penalty box were tried. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win): 1 Bethlehem Steel 44-29-8-7 114:52 66; 2 Boston 44-25-7-12 90:59 57; 3 Fall River F.C. 44-24-8-12 98:72 56; 4 New Bedford Whalers 44-24-6-14 124:72 54; 5 New York Giants 44-21-7-16 120:102 49; 6 Indiana Flooring 44-19-9-15 77:81 47; 7 Brooklyn Wanderers 44-18-6-20 83:96 42; 8 Providence 43-15-10-18 73:96 40; 9 J&P Coats 44-11-14-19 48:72 36; 10 Newark Skeeters 38-13-6-25 54:91 32; 11 Philadelphia 44-11-4-29 64:123 26; 12 Springfield Babes 27-7-7-13 44:74 21. Checked in code; page errors left as printed: Indiana Flooring: W+D+L=43 v P=44; Newark Skeeters: W+D+L=44 v P=38; column sums: wins 217 v losses 200; column sums: goals for 989 v against 990."
+  },
+  {
+    "id": "press-1928-asl-1927-28-boston",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-06-01",
+    "effective": "1928-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-asl-1927-28-boston",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_American_Soccer_League",
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1921%E2%80%931933)"
+    ],
+    "notes": "R-152: American Soccer League 1927-28, played in two halves with the top two of each half in a playoff. The infobox and the league page name Boston as champion (runner-up New Bedford Whalers) although the season text says the Whalers clinched the title in the playoff final, scoreline New Bedford 2-4 Boston: the page is inconsistent. Top scorer Andy Stevens (New Bedford Whalers) 30 goals. Bethlehem Steel won the League Cup (Lewis Cup) beating Boston 5-4 on aggregate; Philadelphia Celtic withdrew after ten games and Hartford Americans withdrew. The half-season tables on the page do not reconcile (second-half Boston is printed 19 wins, 6 losses, 7 draws in 22 games), so no rows are staged."
+  },
+  {
+    "id": "press-1929-asl-1928-29-first-half-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-asl-1928-29-first-half-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_American_Soccer_League"
+    ],
+    "notes": "R-152: American Soccer League 1928-29 first half standings (the page prints no single final table; teams began and ended halves on different dates). Rows as printed (pos team P-W-D-L GF:GA Pts, the page's column order is W L D and is converted here): 1 Fall River F.C. 31-17-9-5 64:36 43; 2 Brooklyn Wanderers 31-18-6-7 79:61 42; 3 New York Nationals 29-13-8-8 70:53 34; 4 Providence 24-13-5-11 53:44 31; 5 New Bedford Whalers 29-11-6-12 51:47 28; 6 Boston 28-8-8-12 49:60 24; 7 Philadelphia 18-3-6-9 27:40 12; 8 J&P Coats 28-4-7-17 28:69 15; 9 New York Giants 8-3-2-3 15:17 8; 10 Bethlehem Steel 6-3-0-3 12:8 6; 11 Newark Skeeters 7-0-1-6 7:30 0. Checked in code; page errors left as printed: Providence: W+D+L=29 v P=24; Newark Skeeters: 2W+D=1 v Pts=0; column sums: goals for 455 v against 465."
+  },
+  {
+    "id": "press-1929-asl-1928-29-second-half-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-03-01",
+    "effective": "1929-03-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-asl-1928-29-second-half-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_American_Soccer_League"
+    ],
+    "notes": "R-152: American Soccer League 1928-29 second half standings (the page prints no single final table; teams began and ended halves on different dates). Rows as printed (pos team P-W-D-L GF:GA Pts, the page's column order is W L D and is converted here): 1 Fall River F.C. 22-11-6-5 38:24 28; 2 Providence 22-12-3-7 46:37 27; 3 J&P Coats / Pawtucket Rangers 25-13-2-10 42:39 28; 4 New York Nationals 21-8-7-6 68:55 23; 5 Brooklyn Wanderers 20-5-6-9 42:50 18; 6 Philadelphia 18-6-3-9 36:54 15; 7 Boston 25-7-4-14 45:55 18; 8 New Bedford Whalers 14-7-1-6 37:28 15; 9 Jersey City 7-2-0-5 11:23 4. Checked in code; page errors left as printed: Brooklyn Wanderers: 2W+D=16 v Pts=18."
+  },
+  {
+    "id": "press-1929-asl-1928-29-fall-river-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-06-01",
+    "effective": "1929-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-asl-1928-29-fall-river-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_American_Soccer_League",
+      "https://en.wikipedia.org/wiki/Fall_River_Marksmen"
+    ],
+    "notes": "R-152: Fall River F.C. (Marksmen), its fourth ASL title, topped both halves of 1928-29. New York Nationals won the Lewis Cup, beating New Bedford Whalers 8-6 on aggregate (final decider at Hawthorne Field, Brooklyn). Jersey City was admitted in December 1928 and withdrew after seven second-half games; J&P Coats withdrew on 23 March 1929 and new owners renamed the club Pawtucket Rangers, taking over its record; New Bedford Whalers left after a 4-0 win over Boston on 17 March 1929 and joined the Eastern Professional Soccer League. Top scorers: the infobox gives Werner Nilsen 30 goals with János Nehadoma as co-leader, the goals table gives both 43, so the page is inconsistent."
+  },
+  {
+    "id": "press-1929-asl-fall-1929-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-11-01",
+    "effective": "1929-11-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-asl-fall-1929-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fall_1929_American_Soccer_League",
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1921%E2%80%931933)"
+    ],
+    "notes": "R-152: American Soccer League Fall 1929, cut short when the ASL and the Eastern Professional Soccer League suspended play in early November 1929 and merged into the Atlantic Coast League (standings cover less than half the planned season). Champion Fall River F.C. (its 5th title, declared by the ASL), runner-up Providence; top scorer Bill Paterson (Providence) 27 goals in 22 games; Philadelphia played its first six games as the Bridgeport Bears. Table as printed (pos team P-W-D-L GF:GA Pts; the page's column order is W L D and is converted here): 1 Fall River F.C. 22-15-3-4 65:40 33; 2 Providence 22-14-2-6 50:34 30; 3 Boston 21-12-3-6 44:22 27; 4 New York Nationals 21-10-3-8 58:53 23; 5 Pawtucket Rangers 19-8-2-9 32:41 18; 6 New Bedford Whalers 21-7-2-12 38:47 16; 7 Brooklyn Wanderers 17-5-2-10 32:47 12; 8 Brooklyn Hakoah 17-4-1-12 41:55 9; 9 Philadelphia 14-2-2-10 19:41 6. Checked in code; page errors left as printed: column sums: goals for 379 v against 380."
+  },
+  {
+    "id": "press-1930-asl-1930-fall-river-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-06-01",
+    "effective": "1930-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-asl-1930-fall-river-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_American_Soccer_League",
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1921%E2%80%931933)"
+    ],
+    "notes": "R-152: American Soccer League 1930 (first half played as the Atlantic Coast Soccer League, second half as the ASL): Fall River F.C. topped both halves and was declared champion without a playoff (its 6th title), also winning the Lewis Cup and the 1929-30 National Challenge Cup; runner-up New Bedford Whalers; top scorer Jerry Best 52 goals. Boston withdrew after four games, Bridgeport Hungaria moved to Newark and withdrew; Bethlehem Steel withdrew in the mid-season break. Fall River then merged with the New York Soccer Club as the New York Yankees for 1931. The half tables on the page do not reconcile (for example Pawtucket Rangers' second half 0-14-8 in 31 games), so no rows are staged."
+  },
+  {
+    "id": "press-1921-0507-asl-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-05-07",
+    "effective": "1921-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-0507-asl-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1921%E2%80%931933)"
+    ],
+    "notes": "R-152: The (first) American Soccer League was established on 7 May 1921 by a group of investors, by merging teams of the National Association Football League and the Southern New England Soccer League; its first secretary was Thomas Cahill. The league page lists the champions and runners-up 1921-33 (see the ASL season events) and says the ASL collapsed at the end of the spring 1933 season."
+  },
+  {
+    "id": "press-1933-asl-champions-1921-1933",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-06-01",
+    "effective": "1933-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-asl-champions-1921-1933",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1921%E2%80%931933)"
+    ],
+    "notes": "R-152: ASL champions, runners-up and top scorer by season as printed on the league page: 1921-22 Philadelphia F.C. (New York F.C.; Harold Brittan); 1922-23 J. & P. Coats (Bethlehem Steel; Daniel McNiven); 1923-24 Fall River F.C. (Bethlehem Steel; Archie Stark); 1924-25 Fall River (Bethlehem Steel; Archie Stark); 1925-26 Fall River (New Bedford Whalers; Andy Stevens); 1926-27 Bethlehem Steel (Boston S.C.; Davey Brown); 1927-28 Boston S.C. (New Bedford Whalers; Andy Stevens); 1928-29 Fall River (Brooklyn Wanderers; Werner Nilsen and János Nehadoma); Fall 1929 Fall River (Providence F.C.; Bill Paterson); 1930 Fall River (New Bedford Whalers; Jerry Best); 1931 New York Giants (New Bedford Whalers; Bob McIntyre); 1932 New Bedford Whalers (Hakoah All-Stars; Bert Patenaude); 1932-33 Fall River F.C. (Pawtucket Rangers; none listed). The Fall River club here is the Sam Mark Marksmen (6 titles) for 1923-30 and the 1932-33 Fall River club is a different club (see Fall River F.C. 1931-32 on its own page)."
+  },
+  {
+    "id": "press-1928-0924-asl-soccer-war",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-09-24",
+    "effective": "1928-09-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-0924-asl-soccer-war",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1921%E2%80%931933)",
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_American_Soccer_League",
+      "https://en.wikipedia.org/wiki/Bethlehem_Steel_F.C."
+    ],
+    "notes": "R-152: The 'soccer war' of 1928-29: the ASL boycotted the USFA's National Challenge Cup again in September 1928 (it had also done so in 1925); Bethlehem Steel, Newark Skeeters and New York Giants entered the cup anyway and on 24 September 1928 ASL president Bill Cunningham suspended the three clubs and fined each 1,000 dollars (the league page gives 27 September and its footnotes disagree on 1928 v 1929). The USFA and FIFA declared the ASL an outlaw league and the USFA helped fund the rival Eastern Professional Soccer League (the three suspended clubs, clubs of the Southern New York Soccer Association, whose leader Nat Agar then allied with the ASL, and New York Hakoah); Bethlehem Steel won the ESL title and reached the cup semi-final, having withdrawn from the ASL after six games. The competition strained both leagues' finances and in fall 1929 the ESL and ASL merged into the Atlantic Coast League, renamed the American Soccer League after the summer break. The league page argues the USFA/FIFA victory left the ASL permanently weakened."
+  },
+  {
+    "id": "press-1933-second-asl-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-10-01",
+    "effective": "1933-10-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-second-asl-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Second_American_Soccer_League",
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1933%E2%80%931983)"
+    ],
+    "notes": "R-152: The second American Soccer League was founded in 1933 after the first ASL collapsed (the page says both summer and fall of 1933), on a smaller scale with smaller budgets and mostly in the north-east. Champions by division 1933-44, Metropolitan v New England as printed: 1933-34 Irish-Americans v Fairlawn Rovers; 1934-35 Philadelphia German-American v Portuguese Sport Club; 1935-36 New York Americans (New England dormant); 1936-37 and 1937-38 Scots-Americans v Providence S.C.; 1938-39 Scots-Americans v Lusitania Recreation; 1939-40 Scots-Americans v Swedish-Americans; 1940-41 Scots-Americans v Fall River S.C.; 1941-42 Philadelphia Americans v St. Michael's (unofficial); 1942-43 Brooklyn Hispano (New England dormant); 1943-44 Philadelphia Americans."
+  },
+  {
+    "id": "press-1950-second-asl-champions-1944-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-01",
+    "effective": "1950-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-second-asl-champions-1944-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Soccer_League_(1933%E2%80%931983)"
+    ],
+    "notes": "R-152: Second ASL champions and runners-up 1944-50 as printed: 1944-45 Brookhattan (Philadelphia Americans); 1945-46 Baltimore Americans (Brooklyn Hispano); 1946-47 Philadelphia Americans (Brooklyn Wanderers); 1947-48 Philadelphia Americans (Kearny Scots); 1948-49 Philadelphia Nationals (New York Americans); 1949-50 Philadelphia Nationals (Kearny Celtic)."
+  },
+  {
+    "id": "press-1902-1019-liga-mexicana-amateur-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-10-19",
+    "effective": "1902-10-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-1019-liga-mexicana-amateur-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
+    ],
+    "notes": "R-152: The first Mexican league, the Liga Mexicana de Football Amateur Association, was inaugurated on 19 October 1902 and folded in 1922; five founding clubs (British Club, Mexico Cricket Club, Orizaba AC, Pachuca AC, Reforma AC), 20 clubs took part over the years. Champions with runners-up as printed: 1902-03 Orizaba AC (Reforma AC); 1903-04 Mexico Cricket Club (Reforma); 1904-05 Pachuca AC (British Club); 1905-06 Reforma AC (Mexico Country Club); 1906-07 Reforma (British Club); 1907-08 British Club (Mexico FC); 1908-09 Reforma (Pachuca); 1909-10 Reforma (Popo FC); 1910-11 Reforma (Pachuca); 1911-12 Reforma, won 3-0 (Pachuca); 1912-13 CF Mexico (Pachuca); 1913-14 España FC (Rovers FC); 1914-15 España (Pachuca); 1915-16 España (Pachuca); 1916-17 España (Pachuca); 1917-18 Pachuca (Deportivo Español); 1918-19 España (Club Centro Union); 1919-20 Pachuca (Germania FV); 1920-21 none, the season was annulled after the separatist Liga Nacional was created (Real Club España won that league's 1920-21 season over Club América, a separate competition)."
+  },
+  {
+    "id": "press-1920-mexico-liga-mexicana-champions-1902-1920",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-10-01",
+    "effective": "1920-10-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-mexico-liga-mexicana-champions-1902-1920",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liga_Mexicana_de_Football_Amateur_Association"
+    ],
+    "notes": "R-152: Liga Mexicana de Football Amateur Association champions 1902-03 to 1919-20 (Reforma AC six titles 1905-12 per the list: 1905-06, 1906-07, 1908-09, 1909-10, 1910-11, 1911-12; España FC 1913-17 and 1918-19; Pachuca AC 1904-05, 1917-18, 1919-20); full list in the 1902 founding event. Club América joined 1917 (as Club Centro Union) and CF Asturias played one season, 1919-20."
+  },
+  {
+    "id": "press-1922-0828-primera-fuerza-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1922-08-28",
+    "effective": "1922-08-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1922-0828-primera-fuerza-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-152: The Campeonato de Primera Fuerza was set up on 28 August 1922 by the Federación de Football Association (later the Federación Central de Fútbol); renamed Liga Mayor del Distrito Federal in 1931; organised by the Mexican Football Federation (FMF) from 1927-28. Champions (runner-up) as printed, 1922-23 to 1942-43: Asturias (Germania); 1923-24 Real España 2-1 (América); 1924-25 América (Necaxa); 1925-26 América 1-0 (Asturias); 1926-27 América (Real España); 1927-28 América (Asturias); 1928-29 Marte (Real España); 1929-30 Real España (América); 1930-31 season cancelled; 1931-32 Atlante 1-0 (Necaxa); 1932-33 Necaxa (Atlante); 1933-34 Real España 2-1 (Asturias); 1934-35 Necaxa (América); 1935-36 Real España (América); 1936-37 Necaxa (Atlante); 1937-38 Necaxa (Asturias); 1938-39 Asturias (Euzkadi); 1939-40 Real España (Necaxa); 1940-41 Atlante (Selección Jalisco); 1941-42 Real España 5-4 (Atlante); 1942-43 Marte (Atlante). The page prints a result only where noted."
+  },
+  {
+    "id": "press-1927-fmf-established",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-10-01",
+    "effective": "1927-10-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-fmf-established",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_M%C3%A9xico",
+      "https://en.wikipedia.org/wiki/Primera_Fuerza"
+    ],
+    "notes": "R-152: The Mexican Football Federation (FMF) was established in 1927 and took control of the Campeonato de Primera Fuerza (organising it from 1927-28). In 1932 it created the Copa Mexico, its first national cup."
+  },
+  {
+    "id": "press-1950-mexico-copa-mexico-finals-1933-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-10-01",
+    "effective": "1950-10-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-mexico-copa-mexico-finals-1933-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_M%C3%A9xico"
+    ],
+    "notes": "R-152: Copa Mexico finals as printed on the en page (winner score runner-up): 1932-33 Necaxa 3-1 Germania; 1933-34 Asturias 3-0 Necaxa; 1934-35 not held; 1935-36 Necaxa 2-1 a.e.t. Asturias; 1936-37 Asturias 5-3 América; 1937-38 América 3-1 Real España; 1938-39 Asturias 4-1 Real España; 1939-40 Asturias 1-0 Necaxa; 1940-41 Asturias 2-2 (won by walkover) Real España; 1941-42 Atlante 5-3 and 5-0 Necaxa; 1942-43 Moctezuma 5-3 a.e.t. Atlante; 1943-44 Real España 6-2 Atlante; 1944-45 Puebla 6-4 América; 1945-46 Atlas 5-4 a.e.t. Atlante; 1946-47 Moctezuma 4-3 Oro; 1947-48 Veracruz 3-1 Guadalajara; 1948-49 León 3-0 Atlante; 1949-50 Atlas 3-1 Veracruz. The trophy was donated by the Mexican presidency with the support of President Lázaro Cárdenas; the amateur era (Asturias five titles) ended in 1941-42 and the professional era began in 1942; second-division clubs joined from 1950. The 1950-51 season is outside this list."
+  },
+  {
+    "id": "press-1936-0301-parque-asturias-opens",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-03-01",
+    "effective": "1936-03-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0301-parque-asturias-opens",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parque_Asturias"
+    ],
+    "notes": "R-152: Parque Asturias, Mexico City, opened on 1 March 1936 with Asturias v Botafogo of Brazil; capacity 25,000; built in the Asturias neighbourhood, later the site of a supermarket between Chabacano Avenue and José Antonio Torres Street (page coordinates 19.40750 N, 99.13250 W); tenants Asturias and Atlante, also used by Necaxa and Real España. On 26 March 1939 (the History section says 29 March) fans burned the wooden stands after a disputed refereeing decision in Asturias v Necaxa and the stadium was largely destroyed; it closed in 1966."
+  },
+  {
+    "id": "press-1930-0914-parque-necaxa-opens",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-09-14",
+    "effective": "1930-09-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-0914-parque-necaxa-opens",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Necaxa"
+    ],
+    "notes": "R-152: Necaxa inaugurated Parque Necaxa on 14 September 1930, on the bank of the La Piedad river on land donated by the Fraser family; capacity about 15,000 and a clock tower carrying the club emblem. The club had been founded on 21 August 1923 by the Scottish engineer William H. Fraser; the page does not mention Parque Asturias, prints no coordinates, and says Necaxa won the amateur titles 1932-33, 1934-35, 1936-37 and 1937-38 (its 'campeonismo', term coined by Paco Martínez de la Vega)."
+  },
+  {
+    "id": "press-1943-liga-mayor-professional-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-10-01",
+    "effective": "1943-10-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-liga-mayor-professional-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943%E2%80%9344_Mexican_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-152: The 1943-44 season was the first of the Mexican professional league, the Liga Mayor, organised by the Federación Mexicana de Fútbol; the page calls it the first true national and professional league in Mexico, with 10 clubs from Mexico City, Jalisco and Veracruz: ADO and Moctezuma (Orizaba), América, Atlante, Asturias, Marte and Real España (Mexico City), Atlas and Guadalajara (Guadalajara), Veracruz. After this season Unión-León, Oro and Puebla joined. The page gives no separate founding date. Real España joined as one of the favourites (Real España page)."
+  },
+  {
+    "id": "press-1944-0416-asturias-playoff-first-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-04-16",
+    "effective": "1944-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-0416-asturias-playoff-first-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943%E2%80%9344_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/CF_Asturias"
+    ],
+    "notes": "R-152: Asturias won the first professional Liga Mayor title on 16 April 1944, beating Real España 4-1 in a play-off at Parque Asturias, Mexico City, after both finished on 27 points (referee Juan J. López; Ernesto Pauler managed Asturias). Top scorer of the season Isidro Lángara (Real España) 27 goals. Biggest home win ADO 9-2 Atlas, biggest away win ADO 2-8 Real España, highest-scoring match Real España 9-3 Veracruz; 91 matches, 454 goals."
+  },
+  {
+    "id": "press-1944-mexico-liga-mayor-1943-44-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-06-01",
+    "effective": "1944-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-mexico-liga-mayor-1943-44-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943%E2%80%9344_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/List_of_Mexican_football_champions"
+    ],
+    "notes": "R-152: Mexican Liga Mayor 1943-44: 10 clubs, 18 matches each. Champion Asturias (play-off 4-1 v Real España), runner-up Real España. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win; source RSSSF per the page): 1 RC España 18-13-1-4 70:35 27; 2 Asturias 18-12-3-3 57:32 27; 3 Moctezuma 18-9-3-6 43:34 21; 4 Atlante 18-6-6-6 28:31 18; 5 Atlas 18-7-4-7 42:50 18; 6 Guadalajara 18-8-0-10 50:51 16; 7 Veracruz 18-7-2-9 48:57 16; 8 América 18-6-1-11 42:58 13; 9 Marte 18-4-4-10 32:47 12; 10 ADO 18-5-2-11 37:54 12. Checked in code: every row W+D+L = P and 2W+D = Pts."
+  },
+  {
+    "id": "press-1945-mexico-liga-mayor-1944-45-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-06-01",
+    "effective": "1945-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-mexico-liga-mayor-1944-45-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944%E2%80%9345_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/List_of_Mexican_football_champions"
+    ],
+    "notes": "R-152: Mexican Liga Mayor 1944-45: 13 clubs, 24 matches each. Champion Real España (its first professional title), runner-up Puebla. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win; source RSSSF per the page): 1 RC España 24-18-2-4 79:41 38; 2 Puebla 24-14-2-8 53:30 30; 3 Moctezuma 24-12-4-8 55:46 28; 4 Unión-León 24-10-7-7 56:47 27; 5 Asturias 24-12-2-10 72:66 26; 6 Atlas 24-11-2-11 51:54 24; 7 Atlante 24-9-4-11 67:61 22; 8 Veracruz 24-7-8-9 48:49 22; 9 América 24-9-4-11 47:64 22; 10 Guadalajara 24-6-9-9 50:60 21; 11 Marte 24-9-3-12 51:67 21; 12 ADO 24-8-3-13 46:57 19; 13 Oro 24-4-4-16 38:71 12. Checked in code: every row W+D+L = P and 2W+D = Pts."
+  },
+  {
+    "id": "press-1946-mexico-liga-mayor-1945-46-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-06-01",
+    "effective": "1946-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-mexico-liga-mayor-1945-46-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945%E2%80%9346_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/List_of_Mexican_football_champions"
+    ],
+    "notes": "R-152: Mexican Liga Mayor 1945-46: 16 clubs, 30 matches each. Champion Veracruz (its first title), runner-up Atlante. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win; source RSSSF per the page): 1 Veracruz 30-20-5-5 105:52 45; 2 Atlante 30-20-2-8 121:80 42; 3 Puebla 30-17-4-9 85:48 38; 4 León 30-17-4-9 58:40 38; 5 Oro 30-17-4-9 83:61 38; 6 Moctezuma 30-15-3-12 85:69 33; 7 RC España 30-15-2-13 91:68 32; 8 ADO 30-14-4-12 49:52 32; 9 Atlas 30-13-5-12 71:69 31; 10 Asturias 30-12-4-14 71:74 28; 11 Guadalajara 30-11-5-14 60:64 27; 12 Marte 30-9-7-14 67:87 25; 13 Tampico 30-9-3-18 61:97 21; 14 América 30-7-5-18 71:101 19; 15 San Sebastián 30-5-5-20 46:87 15; 16 Monterrey 30-5-4-21 58:133 14. Checked in code: every row W+D+L = P and 2W+D = Pts; page errors left as printed: column sums: wins 206 v losses 208."
+  },
+  {
+    "id": "press-1947-mexico-liga-mayor-1946-47-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-06-01",
+    "effective": "1947-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-mexico-liga-mayor-1946-47-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/List_of_Mexican_football_champions"
+    ],
+    "notes": "R-152: Mexican Liga Mayor 1946-47: 15 clubs, 28 matches each. Champion Atlante (its first title; the final against León drew 48,622), runner-up León. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win; source RSSSF per the page): 1 Atlante 28-18-6-4 82:43 42; 2 León 28-18-5-5 85:42 41; 3 Veracruz 28-15-8-5 85:46 38; 4 Puebla 28-13-9-6 55:45 35; 5 Atlas 28-14-6-8 59:45 34; 6 Tampico 28-12-8-8 51:42 32; 7 Moctezuma 28-10-7-11 58:68 27; 8 Oro 28-10-6-12 51:62 26; 9 RC España 28-11-3-14 53:57 25; 10 Asturias 28-10-5-13 53:65 25; 11 Guadalajara 28-7-9-12 58:61 23; 12 ADO 28-7-5-16 51:62 19; 13 San Sebastián 28-7-5-16 55:88 19; 14 América 28-7-3-18 53:80 17; 15 Marte 28-5-7-16 56:99 17. Checked in code: every row W+D+L = P and 2W+D = Pts."
+  },
+  {
+    "id": "press-1948-mexico-liga-mayor-1947-48-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-06-01",
+    "effective": "1948-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-mexico-liga-mayor-1947-48-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/List_of_Mexican_football_champions"
+    ],
+    "notes": "R-152: Mexican Liga Mayor 1947-48: 15 clubs, 28 matches each. Champion León (its first title; play-off v Oro 0-0 and 2-0 replay at the Ciudad de los Deportes, Mexico City, after both finished on 36 points), runner-up Oro. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win; source RSSSF per the page): 1 León 28-15-6-7 87:39 36; 2 Oro 28-16-4-8 80:49 36; 3 Atlas 28-14-7-7 69:50 35; 4 Puebla 28-15-5-8 40:34 35; 5 ADO 28-13-5-10 68:66 31; 6 San Sebastián 28-12-4-12 50:76 28; 7 RC España 28-10-7-11 56:53 27; 8 Tampico 28-11-5-12 62:64 27; 9 Veracruz 28-12-3-13 62:66 27; 10 América 28-11-4-13 63:71 26; 11 Guadalajara 28-9-7-12 55:69 25; 12 Moctezuma 28-9-6-13 63:77 24; 13 Marte 28-9-5-14 66:78 23; 14 Atlante 28-8-5-15 58:66 21; 15 Asturias 28-6-7-15 41:62 19. Checked in code: every row W+D+L = P and 2W+D = Pts."
+  },
+  {
+    "id": "press-1949-mexico-liga-mayor-1948-49-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-06-01",
+    "effective": "1949-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-mexico-liga-mayor-1948-49-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/List_of_Mexican_football_champions"
+    ],
+    "notes": "R-152: Mexican Liga Mayor 1948-49: 15 clubs, 28 matches each. Champion León (its second title and the cup double; the clinching win was 3-0 v Atlante on 14 August 1949), runner-up Atlas. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win; source RSSSF per the page): 1 León 28-18-3-7 62:42 39; 2 Atlas 28-18-2-8 68:39 38; 3 Guadalajara 28-17-4-7 54:37 38; 4 Puebla 28-14-4-10 53:50 32; 5 Asturias 28-12-6-10 58:44 30; 6 ADO 28-10-8-10 56:54 28; 7 San Sebastián 28-10-8-10 47:53 28; 8 Moctezuma 28-11-4-13 58:64 26; 9 RC España 28-9-6-13 55:56 24; 10 Veracruz 28-7-10-11 51:59 24; 11 Marte 28-9-6-13 61:73 24; 12 Oro 28-8-7-13 45:58 23; 13 América 28-7-8-13 56:69 22; 14 Atlante 28-8-6-14 51:66 22; 15 Tampico 28-7-8-13 34:45 22. Checked in code: every row W+D+L = P and 2W+D = Pts. ADO is marked as folded."
+  },
+  {
+    "id": "press-1950-mexico-liga-mayor-1949-50-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-01",
+    "effective": "1950-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-mexico-liga-mayor-1949-50-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_Mexican_Primera_Divisi%C3%B3n_season",
+      "https://en.wikipedia.org/wiki/List_of_Mexican_football_champions"
+    ],
+    "notes": "R-152: Mexican Liga Mayor 1949-50: 14 clubs, 26 matches each. Champion Veracruz (its second title), runner-up Atlante. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win; source RSSSF per the page): 1 Veracruz 26-16-7-3 78:43 39; 2 Atlante 26-13-7-6 59:43 33; 3 León 26-13-5-8 54:35 31; 4 RC España 26-13-4-9 54:48 30; 5 Asturias 26-11-6-9 50:49 28; 6 Atlas 26-10-6-10 49:46 26; 7 Puebla 26-11-3-12 51:54 25; 8 América 26-9-7-10 49:54 25; 9 Marte 26-10-5-11 52:62 25; 10 Tampico 26-8-8-10 43:47 24; 11 Oro 26-8-7-11 64:72 23; 12 Guadalajara 26-7-8-11 47:57 22; 13 Moctezuma 26-5-7-14 43:65 17; 14 San Sebastián 26-5-6-15 41:59 16. Checked in code: every row W+D+L = P and 2W+D = Pts. Real España and Moctezuma are marked as retired after this season (the Asturias page says Asturias also retired over disputes with the Federation); Necaxa joined the league."
+  },
+  {
+    "id": "press-1950-0723-mexico-asturias-espana-moctezuma-retire",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-07-23",
+    "effective": "1950-07-23",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0723-mexico-asturias-espana-moctezuma-retire",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CF_Asturias",
+      "https://en.wikipedia.org/wiki/Real_Club_Espa%C3%B1a"
+    ],
+    "notes": "R-152: After 1949-50 Asturias, Real España and Moctezuma retired from the Liga Mayor over disputes with the Federación Mexicana de Fútbol; Real España's football team is listed as folding on 23 July 1950 and the Asturias page says the club was dissolved in 1950 (its introduction says 1996: the page is inconsistent)."
+  },
+  {
+    "id": "press-1950-cuba-national-champions-1912-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-10-01",
+    "effective": "1950-10-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "cuba"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-cuba-national-champions-1912-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Campeonato_Nacional_de_F%C3%BAtbol_de_Cuba"
+    ],
+    "notes": "R-152: Cuban national football champions as printed (first season 1912, no narrative history and no runners-up on the page): 1912 Rovers Athletic; 1913 SC Hatuey; 1914 Rovers Athletic; 1915 Hispano América; 1916 La Habana; 1917 and 1918 Real Iberia; 1919, 1920, 1921 Hispano América; 1922 and 1923 Real Iberia; 1924 Olimpia; 1925 Fortuna; 1926 Real Iberia; 1927 Juventud Asturiana; 1928 and 1929 Real Iberia; 1930 Deportivo Español; 1931 and 1932 Centro Gallego; 1933 Juventud Asturiana; 1934 Real Iberia; 1935 and 1936 Juventud Asturiana; 1937 to 1940 Centro Gallego; 1941 Juventud Asturiana; 1942 and 1943 Puentes Grandes; 1944 Juventud Asturiana; 1945 Centro Gallego; 1946 no tournament; 1947 Centro Gallego; 1948 Juventud Asturiana; 1949 Diablos Rojos; 1950 Hispano América."
+  },
+  {
+    "id": "press-1921-0613-costa-rica-federation-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-06-13",
+    "effective": "1921-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-0613-costa-rica-federation-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liga_FPD"
+    ],
+    "notes": "R-152: The Costa Rican Football Federation was created on 13 June 1921, linked on the page to the need for a national tournament and a national team (Costa Rica had been invited to the 1921 Juegos del Centenario in Guatemala); the first league season that year had seven teams and Herediano won it."
+  },
+  {
+    "id": "press-1950-costa-rica-champions-1921-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-10-01",
+    "effective": "1950-10-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-costa-rica-champions-1921-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liga_FPD"
+    ],
+    "notes": "R-152: Costa Rican champions (runner-up) as printed: 1921 Herediano (Gimnástica Española); 1922 Herediano (La Libertad); 1923 Cartaginés (La Libertad); 1924 Herediano (Cartaginés); 1925 La Libertad (Herediano); 1926 La Libertad (Cartaginés); 1927 Herediano (La Libertad); 1928 Alajuelense (Gimnástica Española); 1929 La Libertad (Alajuelense); 1930 Herediano (Gimnástica Española); 1931 Herediano (Orión); 1932 Herediano (Orión); 1933 Herediano (Gimnástica Española); 1934 La Libertad (Alajuela Junior); 1935 Herediano (Alajuela Junior); 1936 Cartaginés (La Libertad); 1937 Herediano (Gimnástica Española); 1938 Orión (Gimnástica Española); 1939 Alajuelense (Herediano); 1940 Cartaginés (Orión); 1941 Alajuelense (La Libertad); 1942 La Libertad (Gimnástica Española); 1943 Universidad de Costa Rica (Alajuelense); 1944 Orión (Herediano); 1945 Alajuelense (Orión); 1946 La Libertad (Herediano); 1947 Herediano (La Libertad); 1948 Herediano (Alajuelense); 1949 Alajuelense (Orión); 1950 Alajuelense (Saprissa). Saprissa's 1935 founding is only in the page's club table; the Saprissa page gives 16 July 1935."
+  },
+  {
+    "id": "press-1941-cccf-championship-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-05-18",
+    "effective": "1941-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "el-salvador",
+        "nicaragua",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-cccf-championship-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_CCCF_Championship",
+      "https://en.wikipedia.org/wiki/CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1941, host Costa Rica, 8-18 May 1941, all 10 matches at Estadio Nacional, San José, Costa Rica. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win): 1 Costa Rica 4-4-0-0 23:5 8; 2 El Salvador 4-2-1-1 15:8 5; 3 Curaçao 4-1-2-1 16:12 4; 4 Panama 4-1-1-2 11:16 3; 5 Nicaragua 4-0-0-4 5:29 0. Checked in code against the 10 match results staged one by one (every team's P, W, D, L, GF, GA, Pts equals what the matches give). Costa Rica won all four matches (champion), El Salvador second. Top scorers Fello Meza (Costa Rica) and Hans Nahar (Curaçao) with eight goals each (CCCF page). The page lists no line-ups (a separate squads article exists)."
+  },
+  {
+    "id": "press-1941-0508-cccf-curacao-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-05-08",
+    "effective": "1941-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0508-cccf-curacao-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1941 at Estadio Nacional, San José, Costa Rica: Curaçao 3-3 Panama (referee Jacobo Foinquinos). Curaçao: Nahar 15', 50' (?); Panama: Rangel 3', 43'; Neville 90' (pen.). The page lists only two Curaçao scorers for three goals. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1941-0510-cccf-nicaragua-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-05-10",
+    "effective": "1941-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0510-cccf-nicaragua-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1941 at Estadio Nacional, San José, Costa Rica: Nicaragua 2-7 Costa Rica (referee José Tapia). Nicaragua: D. Morales 38'; P. Robleto 46'; Costa Rica: Rocha 7' (o.g.); Mantainés 12' (o.g.); Araya 18', 22', 29'; Rodríguez 37'; Arnáez (minute not given). The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1941-0511-cccf-el-salvador-curacao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-05-11",
+    "effective": "1941-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0511-cccf-el-salvador-curacao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1941 at Estadio Nacional, San José, Costa Rica: El Salvador 2-2 Curaçao (referee José Tapia). El Salvador: Gutiérrez 2'; Contreras 43'; Curaçao: Nahar 70'; Panneflek 72'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1941-0511-cccf-panama-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-05-11",
+    "effective": "1941-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0511-cccf-panama-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1941 at Estadio Nacional, San José, Costa Rica: Panama 0-7 Costa Rica (referee Jacobo Foinquinos). Costa Rica: A. Varela 20'; Meza 38' (?); Rodriguez (?); Bonilla (?). Only four of the seven goals are listed. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1941-0513-cccf-costa-rica-curacao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-05-13",
+    "effective": "1941-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0513-cccf-costa-rica-curacao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1941 at Estadio Nacional, San José, Costa Rica: Costa Rica 6-2 Curaçao (referee José Tapia). Costa Rica: A. Varela 5'; Meza 30', 60' (?); Araya 64', 89'; Curaçao: Pardo 10'; Bernabela (?). The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1941-0513-cccf-nicaragua-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-05-13",
+    "effective": "1941-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0513-cccf-nicaragua-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1941 at Estadio Nacional, San José, Costa Rica: Nicaragua 0-8 El Salvador (referee Jacobo Foinquinos). El Salvador: Toledo 6', 8', 24'; Donado 15'; Rosales 43' (?); R. Méndez 53' (?). The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1941-0515-cccf-el-salvador-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-05-15",
+    "effective": "1941-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0515-cccf-el-salvador-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1941 at Estadio Nacional, San José, Costa Rica: El Salvador 4-3 Panama (referee José Tapia). El Salvador: Gutiérrez 19', 30'; Rosales 60', 85'; Panama: Anderson 10'; Rangel 40'; Castro 89'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1941-0515-cccf-curacao-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-05-15",
+    "effective": "1941-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0515-cccf-curacao-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1941 at Estadio Nacional, San José, Costa Rica: Curaçao 9-1 Nicaragua (referee Jacobo Foinquinos). Curaçao: Pardo 5', 8'; Nahar (?), 65' (?); F. Jansen (?), 88'; Nicaragua: D. Morales 18'. Only six of the nine Curaçao goals are listed. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1941-0518-cccf-panama-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-05-18",
+    "effective": "1941-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nicaragua",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0518-cccf-panama-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1941 at Estadio Nacional, San José, Costa Rica: Panama 5-2 Nicaragua (referee Jacobo Foinquinos). Panama: A. Morales (?); Rangel 35' (?); Anderson (minute not given); Nicaragua: D. Morales 7'; García (?). Only three of the five Panama goals are listed. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1941-0518-cccf-costa-rica-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-05-18",
+    "effective": "1941-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-0518-cccf-costa-rica-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1941 at Estadio Nacional, San José, Costa Rica: Costa Rica 3-1 El Salvador (referee José Tapia). Costa Rica: Araya 31', 80'; Meza 33'; El Salvador: Mendez 37'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1943-cccf-championship-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-19",
+    "effective": "1943-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "el-salvador",
+        "guatemala",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-cccf-championship-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_CCCF_Championship",
+      "https://en.wikipedia.org/wiki/CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1943, host El Salvador, 5-19 December 1943, all 12 matches at Estadio Nacional Flor Blanca, San Salvador. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win): 1 El Salvador 6-4-1-1 28:11 9; 2 Guatemala 6-4-1-1 21:11 9; 3 Costa Rica 6-3-0-3 20:15 6; 4 Nicaragua 6-0-0-6 7:39 0. Checked in code against the 12 match results staged one by one (every team's P, W, D, L, GF, GA, Pts equals what the matches give). El Salvador and Guatemala finished level on 9 points; the play-off of 21 December at the same ground was scheduled but not played, and sources disagree: Salvadoran sources say El Salvador won the title because Guatemala forfeited, Costa Rican and Guatemalan sources say the tournament was declared null and void. The page lists no line-ups."
+  },
+  {
+    "id": "press-1943-1205-cccf-el-salvador-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-05",
+    "effective": "1943-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-1205-cccf-el-salvador-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1943 at Estadio Nacional Flor Blanca, San Salvador: El Salvador 2-2 Guatemala. El Salvador: Monterrosa 39', Torres 41'; Guatemala: Toledo 31', 60'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1943-1205-cccf-costa-rica-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-05",
+    "effective": "1943-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-1205-cccf-costa-rica-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1943 at Estadio Nacional Flor Blanca, San Salvador: Costa Rica 7-0 Nicaragua. Costa Rica: Ubeita (o.g.) 27', J. Rojas 32', Zeledón 34', 62', 76', Granados 40', J. L. Rojas 86'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1943-1207-cccf-costa-rica-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-07",
+    "effective": "1943-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-1207-cccf-costa-rica-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1943 at Estadio Nacional Flor Blanca, San Salvador: Costa Rica 2-3 Guatemala. Costa Rica: Morera 43', Zeledón 55'; Guatemala: J. Mendoza 17', Toledo 45', González 70'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1943-1207-cccf-el-salvador-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-07",
+    "effective": "1943-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-1207-cccf-el-salvador-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1943 at Estadio Nacional Flor Blanca, San Salvador: El Salvador 8-1 Nicaragua. El Salvador: Aceituno 5', 62', 70'; Corado 15'; Ruano 28'; Deras 32'; Rivas 49', 65'; Nicaragua: García 80'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1943-1209-cccf-el-salvador-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-09",
+    "effective": "1943-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-1209-cccf-el-salvador-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1943 at Estadio Nacional Flor Blanca, San Salvador: El Salvador 4-2 Costa Rica. El Salvador: Monterrosa 5', Linares 60' (pen.), Torres 72', Cruz 86'; Costa Rica: Zeledón 38', 84'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1943-1209-cccf-guatemala-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-09",
+    "effective": "1943-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-1209-cccf-guatemala-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1943 at Estadio Nacional Flor Blanca, San Salvador: Guatemala 6-2 Nicaragua. Scorers not named on the page. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1943-1212-cccf-el-salvador-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-12",
+    "effective": "1943-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-1212-cccf-el-salvador-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1943 at Estadio Nacional Flor Blanca, San Salvador: El Salvador 2-1 Guatemala. El Salvador: Torres 47', Cruz 50'; Guatemala: Toledo 32'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1943-1212-cccf-costa-rica-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-12",
+    "effective": "1943-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-1212-cccf-costa-rica-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1943 at Estadio Nacional Flor Blanca, San Salvador: Costa Rica 3-2 Nicaragua. Costa Rica: Riggioni 42', Á. Rojas 51', Zeledón 55'; Nicaragua: Navarro 30', García 85'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1943-1216-cccf-el-salvador-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-16",
+    "effective": "1943-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-1216-cccf-el-salvador-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1943 at Estadio Nacional Flor Blanca, San Salvador: El Salvador 10-1 Nicaragua. El Salvador: Aceituno 4', Rivas 6', 72', 85', Cruz 12', 28', 68', 71', Regalado 40', Corado 70'; Nicaragua: García 1'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1943-1216-cccf-guatemala-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-16",
+    "effective": "1943-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-1216-cccf-guatemala-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1943 at Estadio Nacional Flor Blanca, San Salvador: Guatemala 4-2 Costa Rica. Guatemala: del Cid 48', 65'; Castro 67'; Toledo 75'; Costa Rica: Zeledón 43' (pen.), J. Rojas 88'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1943-1219-cccf-guatemala-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-19",
+    "effective": "1943-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-1219-cccf-guatemala-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1943 at Estadio Nacional Flor Blanca, San Salvador: Guatemala 5-1 Nicaragua. Guatemala: Toledo 18', 22'; Miranda 48' (o.g.); Camposeco 53'; E. Mendoza 85'; Nicaragua: Morales 65'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1943-1219-cccf-el-salvador-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-12-19",
+    "effective": "1943-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-1219-cccf-el-salvador-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1943 at Estadio Nacional Flor Blanca, San Salvador: El Salvador 2-4 Costa Rica. El Salvador: Corado 10', Cruz 53'; Costa Rica: Á. Rojas 26', Zeledón 66', Riggioni 72', Varela 84'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-cccf-championship-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-03-13",
+    "effective": "1946-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "el-salvador",
+        "guatemala",
+        "honduras",
+        "nicaragua",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-cccf-championship-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship",
+      "https://en.wikipedia.org/wiki/CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946, host Costa Rica, 23 February-13 March 1946, all 15 matches at Estadio Nacional, San José, Costa Rica. Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win): 1 Costa Rica 5-4-0-1 24:6 8; 2 Guatemala 5-3-1-1 20:10 7; 3 El Salvador 5-3-0-2 15:11 6; 4 Honduras 5-2-0-3 17:12 4; 5 Panama 5-1-1-3 5:16 3; 6 Nicaragua 5-1-0-4 5:31 2. Checked in code against the 15 match results staged one by one (every team's P, W, D, L, GF, GA, Pts equals what the matches give). Costa Rica won the title; top scorer Carlos Humberto Toledo (Guatemala) with 10 goals (the CCCF page names Jaime Meza as top scorer of 1946, so the two pages disagree). Several scorer lists are incomplete. The page lists no line-ups."
+  },
+  {
+    "id": "press-1946-0223-cccf-guatemala-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-02-23",
+    "effective": "1946-02-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0223-cccf-guatemala-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Guatemala 3-1 El Salvador. Guatemala: de León 18', 32'; Camposeco 79'; El Salvador: Gutiérrez 43'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0223-cccf-panama-honduras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-02-23",
+    "effective": "1946-02-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "honduras",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0223-cccf-panama-honduras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Panama 1-0 Honduras. Panama: Ferreira 83'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0224-cccf-costa-rica-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-02-24",
+    "effective": "1946-02-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0224-cccf-costa-rica-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Costa Rica 7-1 Nicaragua. Costa Rica: Riggioni 5', Rodríguez 25', Umaña 52', Murillo 64', 73', Zamona 65', Retana 77'; Nicaragua: Arroligo (?). The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0226-cccf-costa-rica-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-02-26",
+    "effective": "1946-02-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0226-cccf-costa-rica-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Costa Rica 7-0 Panama. Costa Rica: Rodríguez 14', Solano 23' (?), 55', 65', Zelodon 80', Rojas (?). The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0228-cccf-honduras-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-02-28",
+    "effective": "1946-02-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0228-cccf-honduras-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Honduras 5-3 Guatemala. Honduras: Sosa 32', Arzu 40', 60', 62'; Guatemala: Toledo 20', Camposeco 65', Duran 75'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0228-cccf-el-salvador-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-02-28",
+    "effective": "1946-02-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0228-cccf-el-salvador-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: El Salvador 7-2 Nicaragua. El Salvador: Cea 6', Corado 35', 50', 69', 78', Rivas 64', 82'; Nicaragua: Navarro 9', Estrada 58'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0307-cccf-costa-rica-honduras",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-03-07",
+    "effective": "1946-03-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0307-cccf-costa-rica-honduras",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Costa Rica 5-1 Honduras. Costa Rica: Zamora 10', Riggini 19', Rojas 30', 62', Rodríguez 82'; Honduras: Arzu 52'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0307-cccf-panama-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-03-07",
+    "effective": "1946-03-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0307-cccf-panama-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Panama 1-4 El Salvador. Panama: Figueroa (?); El Salvador: Gutiérrez 10', Deras 23', Ospino 25' (own goal), Torres (?). The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0307-cccf-guatemala-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-03-07",
+    "effective": "1946-03-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0307-cccf-guatemala-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Guatemala 7-0 Nicaragua. Guatemala: Toledo (?) and an unnamed scorer (?); the page names two of the seven. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0310-cccf-honduras-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-03-10",
+    "effective": "1946-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0310-cccf-honduras-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Honduras 1-3 El Salvador. Honduras: scorer unknown (?); El Salvador: Gutiérrez (?). The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0310-cccf-panama-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-03-10",
+    "effective": "1946-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "nicaragua",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0310-cccf-panama-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Panama 0-2 Nicaragua. Nicaragua: Peréz (?), Arroligo (?). The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0310-cccf-costa-rica-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-03-10",
+    "effective": "1946-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0310-cccf-costa-rica-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Costa Rica 1-4 Guatemala. Costa Rica: García 25'; Guatemala: Duran 26', 48'; Toledo 58'; Camposeco 63'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0313-cccf-panama-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-03-13",
+    "effective": "1946-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0313-cccf-panama-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Panama 3-3 Guatemala. Panama: Váldes 9', Rangel 18', 20'; Guatemala: Toledo 38', 55', 68'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0313-cccf-honduras-nicaragua",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-03-13",
+    "effective": "1946-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "honduras",
+        "nicaragua"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0313-cccf-honduras-nicaragua",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Honduras 10-0 Nicaragua. No scorers listed. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1946-0313-cccf-costa-rica-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-03-13",
+    "effective": "1946-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0313-cccf-costa-rica-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1946 at Estadio Nacional, San José, Costa Rica: Costa Rica 4-0 El Salvador. Costa Rica: Riggioni 39', Rodríguez 50', Zelodón 54', 56'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-cccf-championship-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-21",
+    "effective": "1948-03-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "el-salvador",
+        "guatemala",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-cccf-championship-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship",
+      "https://en.wikipedia.org/wiki/CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948, host Guatemala, 29 February-21 March 1948, all 20 matches at Estadio Escolar, Guatemala City (capacity 25,000). Final table as printed (pos team P-W-D-L GF:GA Pts, two points for a win): 1 Costa Rica 8-5-1-2 25:11 11; 2 Guatemala 8-3-4-1 20:16 10; 3 Panama 8-4-0-4 19:24 8; 4 Curaçao 8-2-2-4 14:16 6; 5 El Salvador 8-2-1-5 6:17 5. Checked in code against the 20 match results staged one by one (every team's P, W, D, L, GF, GA, Pts equals what the matches give). Costa Rica won its third title; Jaime Meza was top scorer with 11 goals and Manuel Cantillo best goalkeeper. Some scorer lists are incomplete. The page lists no line-ups."
+  },
+  {
+    "id": "press-1948-0229-cccf-costa-rica-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-02-29",
+    "effective": "1948-02-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0229-cccf-costa-rica-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Costa Rica 3-1 El Salvador. Costa Rica: Macho Equivel 36', Campos 65', Solano 75'; El Salvador: Torres 44'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0302-cccf-panama-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-02",
+    "effective": "1948-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0302-cccf-panama-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Panama 0-7 Costa Rica. Costa Rica: Meza 21' (?), Quedada (?), Solano 55'; the page names three of the seven (a later note credits Meza with five). The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0302-cccf-guatemala-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-02",
+    "effective": "1948-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0302-cccf-guatemala-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Guatemala 3-0 El Salvador. Galán 18', 48'; Aqueche 72'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0304-cccf-panama-curacao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-04",
+    "effective": "1948-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0304-cccf-panama-curacao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Panama 1-3 Curaçao. Panama: Tejada 47' (pen.); Curaçao: Heyliger 16', Janser 60', Coffie 71'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0304-cccf-guatemala-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-04",
+    "effective": "1948-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0304-cccf-guatemala-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Guatemala 1-1 Costa Rica. Guatemala: Aqueche 48'; Costa Rica: Macho Esquivel 65'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0305-cccf-guatemala-curacao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-05",
+    "effective": "1948-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0305-cccf-guatemala-curacao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Guatemala 2-2 Curaçao. Guatemala: Toledo 35', Aqueche 53'; Curaçao: Jasen 46', 47'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0307-cccf-el-salvador-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-07",
+    "effective": "1948-03-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0307-cccf-el-salvador-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): El Salvador 1-2 Panama. El Salvador: Corado 89'; Panama: Rangel 15', 29'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0307-cccf-costa-rica-curacao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-07",
+    "effective": "1948-03-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0307-cccf-costa-rica-curacao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Costa Rica 2-1 Curaçao. Costa Rica: Campos 53', Solano 85'; Curaçao: Jasen 48'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0309-cccf-guatemala-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-09",
+    "effective": "1948-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0309-cccf-guatemala-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Guatemala 4-3 Panama. Guatemala: Aqueche 10', 21'; Camposeco 35', 60'; Panama: Rangel 5', 56'; Morales 43'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0309-cccf-el-salvador-curacao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-09",
+    "effective": "1948-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0309-cccf-el-salvador-curacao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): El Salvador 1-0 Curaçao. Monterrosa 5'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0311-cccf-panama-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-11",
+    "effective": "1948-03-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0311-cccf-panama-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Panama 1-3 Costa Rica. Panama: Morales 54'; Costa Rica: Vargas 26', Meza 71' (pen.), Campos 89'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0311-cccf-el-salvador-curacao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-11",
+    "effective": "1948-03-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0311-cccf-el-salvador-curacao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): El Salvador 2-0 Curaçao. Palacios 20', Ruano 84'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0313-cccf-guatemala-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-13",
+    "effective": "1948-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0313-cccf-guatemala-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Guatemala 1-1 El Salvador. Guatemala: Marroquín 80'; El Salvador: Monterrosa 24'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0314-cccf-panama-curacao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-14",
+    "effective": "1948-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0314-cccf-panama-curacao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Panama 5-2 Curaçao. Panama: Rangel (?), McLeary 20', 76', Anderson (?), Morales 72'; Curaçao: Jansen 55', Coffie 85'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0316-cccf-panama-el-salvador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-16",
+    "effective": "1948-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "el-salvador",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0316-cccf-panama-el-salvador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Panama 2-0 El Salvador. Fraser 15', 83'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0316-cccf-guatemala-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-16",
+    "effective": "1948-03-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0316-cccf-guatemala-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Guatemala 3-2 Costa Rica. Guatemala: Duran 14', Camposeco 69', Aqueche 77'; Costa Rica: Campos 40', Solano 47'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0318-cccf-el-salvador-costa-rica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-18",
+    "effective": "1948-03-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0318-cccf-el-salvador-costa-rica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): El Salvador 0-6 Costa Rica. Costa Rica: Meza 4', 43', 48', 63', 81'; Negro Esquivel 18'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0318-cccf-guatemala-curacao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-18",
+    "effective": "1948-03-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0318-cccf-guatemala-curacao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Guatemala 2-2 Curaçao. Guatemala: Toledo 40', Camposeco 44'; Curaçao: C. Isebia 5', Conquent 75'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0320-cccf-costa-rica-curacao",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-20",
+    "effective": "1948-03-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0320-cccf-costa-rica-curacao",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Costa Rica 1-4 Curaçao. Costa Rica: Bossa 85'; Curaçao: Heyliger 40', Coffie 42', 80', Krips 85'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1948-0321-cccf-guatemala-panama",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-21",
+    "effective": "1948-03-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "guatemala",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0321-cccf-guatemala-panama",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
+    ],
+    "notes": "R-152: CCCF Championship 1948 at Estadio Escolar, Guatemala City (capacity 25,000): Guatemala 4-5 Panama. Guatemala: Galán 5', Toledo 44', Camposeco 48', 65'; Panama: Rangel 10', Anderson 15', Morales 30', 75', Pinnock 40'. The page prints no line-up for this match."
+  },
+  {
+    "id": "press-1916-0820-sweden-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1916-08-20",
+    "effective": "1916-08-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1916-0820-sweden-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: Sweden 2-3 United States, friendly at the Stockholms Olympiastadion, Stockholm; United States: Spalding 22', Ellis 53', Cooper 68'; Sweden: Törnqvist 7', 81'. The page lists no line-ups."
+  },
+  {
+    "id": "press-1916-0903-norway-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1916-09-03",
+    "effective": "1916-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1916-0903-norway-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: Norway 1-1 United States, friendly at Frogner stadion, Kristiania (Oslo); United States: Ellis; Norway: Engebretsen (no minutes). No line-ups."
+  },
+  {
+    "id": "press-1924-0610-poland-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1924-06-10",
+    "effective": "1924-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1924-0610-poland-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: Poland 2-3 United States, friendly at the Agrykola Stadium, Warsaw; United States: Wells 3', Straden 30', 47'; Poland: Czulak 6', Chruscinski 32'. No line-ups. (The page dates Ireland 3-1 United States on 16 June 1924 at Dalymount Park, Dublin; an earlier staged event has it on 12 June: the dates differ.)"
+  },
+  {
+    "id": "press-1925-0627-canada-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-06-27",
+    "effective": "1925-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "canada"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-0627-canada-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: Canada 1-0 United States, friendly at Alexandria Park, Montreal; Canada: McLaine. No line-ups."
+  },
+  {
+    "id": "press-1925-1108-united-states-v-canada",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1925-11-08",
+    "effective": "1925-11-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "canada"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1925-1108-united-states-v-canada",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: United States 6-1 Canada, friendly at Ebbets Field, New York; United States: Brown (1), Stark (5), no minutes; Canada: Burness. No line-ups."
+  },
+  {
+    "id": "press-1926-1106-united-states-v-canada",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-11-06",
+    "effective": "1926-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "canada"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1106-united-states-v-canada",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: United States 6-2 Canada, friendly at Ebbets Field, New York; United States: D. Brown (2), Auld (2), Florie, Marshall; Canada: Faulkner, Graham. No line-ups."
+  },
+  {
+    "id": "press-1928-0610-poland-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-06-10",
+    "effective": "1928-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-0610-poland-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: Poland 3-3 United States, friendly at the Agrykola Stadium, Warsaw; United States: Ryan 59' (pen.), Gallagher 64', Kuntner 74'; Poland: Kucher 12', 78'; Steuermann 89' (pen.). No line-ups."
+  },
+  {
+    "id": "press-1930-0817-brazil-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-08-17",
+    "effective": "1930-08-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-0817-brazil-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: Brazil 4-3 United States, friendly at the Estadio das Laranjeiras, Rio de Janeiro, on the way home from the World Cup; United States: Patenaude (2), Gonsalves (1); Brazil: Doca, Leite, Preguinho, Teóphilo (no minutes). No line-ups."
+  },
+  {
+    "id": "press-1935-0519-united-states-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-05-19",
+    "effective": "1935-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0519-united-states-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: United States 1-5 Scotland at the Polo Grounds, New York (the United States side played as Eastern USA All-Stars); United States: McEwan; Scotland: Mills, Duncan (3), Meiklejohn. No line-ups."
+  },
+  {
+    "id": "press-1935-0609-united-states-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-06-09",
+    "effective": "1935-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0609-united-states-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: United States 1-4 Scotland at Newark Schools Stadium, Newark; United States: Moorhouse; Scotland: Gallacher, Mills, Duncan, Meiklejohn. No line-ups."
+  },
+  {
+    "id": "press-1937-0912-mexico-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-09-12",
+    "effective": "1937-09-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0912-mexico-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 7-2 United States, friendly at Parque Asturias, Mexico City; United States: Rae 10', McEwan 75'; Mexico: Casarín 13', 74'; Arguelles 64', 76', 83'; Murgenson 79'; Herranz 89'. No line-ups."
+  },
+  {
+    "id": "press-1937-0919-mexico-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-09-19",
+    "effective": "1937-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0919-mexico-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 7-3 United States, friendly at Parque Necaxa, Mexico City; United States: Nemchik 60', 87', own goal by Laviada 89'; Mexico: Casarín 36', 50'; Alonso 38', 54', 66'; Cortina 63'; Arguelles 74'. No line-ups."
+  },
+  {
+    "id": "press-1937-0926-mexico-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-09-26",
+    "effective": "1937-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1937-0926-mexico-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 5-1 United States, friendly at Parque España, Mexico City (the Mexico results page dates it 25 September); United States: Rae 9'; Mexico: García 15', 35'; Ruiz 63', 65'; Arguelles 75'. The three-match series was played in September 1937. No line-ups."
+  },
+  {
+    "id": "press-1947-0713-united-states-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-07-13",
+    "effective": "1947-07-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0713-united-states-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)",
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: United States 0-5 Mexico, NAFC Championship at the Gran Stadium Cervecería Tropical, Havana; Mexico: López 3', 35', 85'; Segura 53'; Ruiz 78' (pen.). No line-ups."
+  },
+  {
+    "id": "press-1947-0717-cuba-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-07-17",
+    "effective": "1947-07-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cuba",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0717-cuba-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Cuba 1-3 Mexico, 1947 NAFC Championship, Havana (the Mexico results page lists Mexico 3-1 Cuba; scorers not listed). No line-ups."
+  },
+  {
+    "id": "press-1947-0720-cuba-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-07-20",
+    "effective": "1947-07-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cuba",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0720-cuba-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: Cuba 5-2 United States, NAFC Championship at the Gran Stadium Cervecería Tropical, Havana; United States: Souza, Valentine (no minutes); Cuba's scorers are not listed. No line-ups."
+  },
+  {
+    "id": "press-1948-0806-norway-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-08-06",
+    "effective": "1948-08-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0806-norway-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: Norway 11-0 United States, friendly at Ullevaal Stadion, Oslo; Norway: Thoresen (3), Sørensen (5), Sordahl (2), Dahlen (1), no minutes. No line-ups."
+  },
+  {
+    "id": "press-1948-0926-northern-ireland-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-09-26",
+    "effective": "1948-09-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0926-northern-ireland-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: Northern Ireland 5-0 United States, friendly at Windsor Park, Belfast; scorers not listed. No line-ups."
+  },
+  {
+    "id": "press-1949-0619-united-states-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-06-19",
+    "effective": "1949-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0619-united-states-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_States_men%27s_national_soccer_team_results_(1916%E2%80%931949)"
+    ],
+    "notes": "R-152: United States 0-4 Scotland, friendly at Triborough Stadium (Downing Stadium), New York; Scotland: Waddell (2), Steel (2), no minutes. No line-ups."
+  },
+  {
+    "id": "press-1923-1209-mexico-v-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-12-09",
+    "effective": "1923-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-1209-mexico-v-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 2-1 Guatemala, friendly in Mexico City (first of three in December 1923; scorers not listed). No line-ups."
+  },
+  {
+    "id": "press-1923-1212-mexico-v-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-12-12",
+    "effective": "1923-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-1212-mexico-v-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 2-0 Guatemala, friendly in Mexico City (scorers not listed). No line-ups."
+  },
+  {
+    "id": "press-1923-1216-mexico-v-guatemala",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-12-16",
+    "effective": "1923-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1923-1216-mexico-v-guatemala",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 3-3 Guatemala, friendly in Mexico City (scorers not listed). No line-ups."
+  },
+  {
+    "id": "press-1930-1214-mexico-v-foreign-team",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-12-14",
+    "effective": "1930-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-1214-mexico-v-foreign-team",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 1-2 an unnamed foreign team, friendly in Mexico City (the page does not name the opponent). No line-ups."
+  },
+  {
+    "id": "press-1935-0327-mexico-v-el-salvador-cac-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-03-27",
+    "effective": "1935-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0327-mexico-v-el-salvador-cac-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 8-1 El Salvador, 1935 Central American and Caribbean Games, San Salvador. No line-ups."
+  },
+  {
+    "id": "press-1935-0328-mexico-v-guatemala-cac-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-03-28",
+    "effective": "1935-03-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "guatemala"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0328-mexico-v-guatemala-cac-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 5-1 Guatemala, 1935 Central American and Caribbean Games, San Salvador. No line-ups."
+  },
+  {
+    "id": "press-1935-0330-mexico-v-cuba-cac-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-03-30",
+    "effective": "1935-03-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "cuba"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0330-mexico-v-cuba-cac-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 6-1 Cuba, 1935 Central American and Caribbean Games, San Salvador. No line-ups."
+  },
+  {
+    "id": "press-1935-0401-mexico-v-honduras-cac-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-04-01",
+    "effective": "1935-04-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "honduras"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0401-mexico-v-honduras-cac-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 8-2 Honduras, 1935 Central American and Caribbean Games, San Salvador. No line-ups."
+  },
+  {
+    "id": "press-1935-0402-mexico-v-costa-rica-cac-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-04-02",
+    "effective": "1935-04-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0402-mexico-v-costa-rica-cac-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 2-0 Costa Rica, 1935 Central American and Caribbean Games, San Salvador. No line-ups."
+  },
+  {
+    "id": "press-1938-0210-mexico-v-colombia-cac-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-02-10",
+    "effective": "1938-02-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0210-mexico-v-colombia-cac-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 3-1 Colombia, 1938 Central American and Caribbean Games, Panama City. No line-ups."
+  },
+  {
+    "id": "press-1938-0214-mexico-v-venezuela-cac-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-02-14",
+    "effective": "1938-02-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0214-mexico-v-venezuela-cac-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 1-0 Venezuela, 1938 Central American and Caribbean Games, Panama City. No line-ups."
+  },
+  {
+    "id": "press-1938-0218-mexico-v-el-salvador-cac-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-02-18",
+    "effective": "1938-02-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "el-salvador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0218-mexico-v-el-salvador-cac-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 6-0 El Salvador, 1938 Central American and Caribbean Games, Panama City. No line-ups."
+  },
+  {
+    "id": "press-1938-0220-mexico-v-panama-cac-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-02-20",
+    "effective": "1938-02-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "panama"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0220-mexico-v-panama-cac-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 2-2 Panama, 1938 Central American and Caribbean Games, Panama City. No line-ups."
+  },
+  {
+    "id": "press-1938-0222-mexico-v-costa-rica-cac-games",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-02-22",
+    "effective": "1938-02-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "costa-rica"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0222-mexico-v-costa-rica-cac-games",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
+    ],
+    "notes": "R-152: Mexico 2-1 Costa Rica, 1938 Central American and Caribbean Games, Panama City. No line-ups."
   }
 ]

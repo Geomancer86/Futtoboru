@@ -35,3 +35,13 @@ Dead (404): Soccer_War_(United_States), Real_Club_España_(Mexico), Asturias_F.C
 1. CCCF squads articles (1941, 1943, 1946, 1948), the USA's 1916-1950 line-ups (US Soccer archives or RSSSF if reachable) and the Cuba/Costa Rica/Mexico internationals of the 1920s-40s.
 2. Mexican amateur-era Primera Fuerza tables (RSSSF) and Copa México finals dates; Cuba's Real Iberia, Juventud Asturiana, Centro Gallego; Costa Rica's Herediano, Cartaginés, La Libertad (try es.wikipedia).
 3. ASL 1927-28, 1930-33 tables and the second-ASL seasons; Wikidata births for the rest of the ASL top scorers (Nilsen, Nehadoma, Best, Paterson, McIntyre).
+
+## Fold (R-152, 2026-12-02)
+- `incoming/R-152/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 135 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

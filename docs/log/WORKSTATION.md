@@ -477,3 +477,4 @@
 - 2026-12-02 · MERGE · R-150 @ 09650be9, folded · Olympics 1948 + 1952; validate 0 errors. CLAIM R-153 Eastern Europe 1914-50.
 - 2026-12-02 · MERGE · R-151 @ 3d27bbcd, folded · Portugal 1914-50; validate 0 errors. CLAIM R-154 England 1950-54.
 - 2026-12-02 · MERGE · R-153 @ d059e94d, folded · Eastern Europe 1914-50; validate 0 errors. CLAIM R-155 Africa and Asia 1900-50.
+- 2026-12-02 · MERGE · R-152 @ fd6770d4, folded · North/Central America 1900-50; validate 0 errors. CLAIM R-156 South America 1951-54.
