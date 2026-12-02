@@ -192,7 +192,8 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Walter_Gittins",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q7964965"
     ],
     "notes": "Born Aston; year only. Full-back."
   },
@@ -961,11 +962,13 @@
     "id": "john-ashworth-1865",
     "firstName": "John",
     "lastName": "Ashworth",
-    "born": "1865",
+    "born": "1870",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
+      "https://www.wikidata.org/wiki/Q6219612",
+      "https://en.wikipedia.org/wiki/John_Ashworth_(footballer)"
     ],
     "notes": "Named on the season page; no birth year found, estimated."
   },
@@ -1028,12 +1031,14 @@
     "id": "alexander-mclardie-1865",
     "firstName": "Alexander",
     "lastName": "McLardie",
-    "born": "1865",
+    "born": "1867-08-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season",
+      "https://www.wikidata.org/wiki/Q10483109",
+      "https://en.wikipedia.org/wiki/Alexander_McLardy"
     ],
     "notes": "Named on the season page; no birth year found, estimated. | Inside forward (10 goals); Burnley 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -1180,11 +1185,12 @@
     "lastName": "Locker",
     "born": "1866-02-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season",
       "https://en.wikipedia.org/wiki/William_Locker",
-      "https://en.wikipedia.org/wiki/1891_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1891_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q8014653"
     ],
     "notes": "Named on the season page; no birth year found, estimated. Born Long Eaton. Cricketer and footballer; Stoke 1889 (1 League app), Notts County, Derby County. The separate staged arthur-locker-1865 (Notts County) may be a mis-named duplicate; left unresolved. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated. Merged duplicate william-locker-1865-2. Named inside-forward of Notts County in the 1891 FA Cup final; no birth year found. Unsure pair with william-locker-1865 (Stoke 1889-90) and arthur-locker-1865 (Notts County 1889-90)."
   },
@@ -1207,10 +1213,11 @@
     "lastName": "Owen",
     "born": "1864",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season",
-      "https://en.wikipedia.org/wiki/Jimmy_Owen"
+      "https://en.wikipedia.org/wiki/Jimmy_Owen",
+      "https://www.wikidata.org/wiki/Q6201011"
     ],
     "notes": "Named on the season page; no birth year found, estimated. Born Manchester. Year only; Port Vale 1884-86, Stoke 1888-90. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated."
   },
@@ -1223,7 +1230,8 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Frederick_Heath_(footballer)",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q5497990"
     ],
     "notes": "Born Smethwick; debut 7 Sep 1889."
   },
@@ -1737,9 +1745,11 @@
     "lastName": "Bateman",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q5536789",
+      "https://en.wikipedia.org/wiki/George_Bateman"
     ],
     "notes": "Full-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -1788,10 +1798,11 @@
     "lastName": "Smith",
     "born": "1870",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season",
-      "https://en.wikipedia.org/wiki/Bobby_Smith_(footballer,_born_1870)"
+      "https://en.wikipedia.org/wiki/Bobby_Smith_(footballer,_born_1870)",
+      "https://www.wikidata.org/wiki/Q4935588"
     ],
     "notes": "Half-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Stoke-upon-Trent. Robert Smith; year only; half-back, Stoke 1891-92 (1 League app). Identity matched on club, position and season. | id year is a placeholder (id never changes). | was: Half-back; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -1841,10 +1852,11 @@
     "lastName": "Forrester",
     "born": "1869",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season",
-      "https://en.wikipedia.org/wiki/William_Forrester_(footballer,_born_1869)"
+      "https://en.wikipedia.org/wiki/William_Forrester_(footballer,_born_1869)",
+      "https://www.wikidata.org/wiki/Q4912556"
     ],
     "notes": "Forward; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Stoke-upon-Trent. William Forrester; year only; Hanley Town 1890, Stoke 1891-92 (1 League app). Identity matched on club and season. | id year is a placeholder (id never changes). | was: Forward; Stoke 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
   },
@@ -1928,7 +1940,8 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/Wilmot_Turner",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q8022842"
     ],
     "notes": "Wilmot Arthur Turner, forward, born Chester (year only); Stoke 1891-92 (31 apps, 8 goals)."
   },
@@ -1967,13 +1980,14 @@
     "id": "percy-hislop-1865",
     "firstName": "Percy",
     "lastName": "Hislop",
-    "born": "1870-09-12",
+    "born": "1870-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Aston_Villa_F.C._season",
       "https://en.wikipedia.org/wiki/Percy_Hislop",
-      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season"
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season",
+      "https://www.wikidata.org/wiki/Q7167395"
     ],
     "notes": "Named on the season page; Aston Villa 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Born Glasgow. Percy Hislop, also known as David Hislop (1870-1929); Partick Thistle, Rangers 1890-91, Aston Villa 1891-92. Same man as staged david-hislop-1865. | id year is a placeholder (id never changes). | was: Named on the season page; Aston Villa 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Merged duplicate david-hislop-1865. Forward, Rangers 1890-91 (20 apps); not the Australian skier of the same name. No birth year found, 1865 is a placeholder estimate. Born Glasgow. Same man as staged percy-hislop-1865 (Percy Hislop, also known as David Hislop); duplicate id, both kept because ids never change. | id year is a placeholder (id never changes). | was: Forward, Rangers 1890-91 (20 apps); not the Australian skier of the same name. No birth year found, 1865 is a placeholder estimate."
   },
@@ -16874,10 +16888,11 @@
     "lastName": "Ross",
     "born": "1869-11-29",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://playupliverpool.com/1892/04/23/bury-v-blackburn-rovers-2-0-lancashire-cup-final-april-23-1892",
-      "https://en.wikipedia.org/wiki/George_Ross_(footballer,_born_1869)"
+      "https://en.wikipedia.org/wiki/George_Ross_(footballer,_born_1869)",
+      "https://www.wikidata.org/wiki/Q5544056"
     ],
     "notes": "Bury, Lancashire Cup final 23 April 1892. No birth year found; 1865 placeholder."
   },
@@ -20232,11 +20247,13 @@
     "id": "bill-allan-1865",
     "firstName": "Bill",
     "lastName": "Allan",
-    "born": "1865",
+    "born": "1870-08-26",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players",
+      "https://www.wikidata.org/wiki/Q4907886",
+      "https://en.wikipedia.org/wiki/Bill_Allan"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Goalkeeper; The Wednesday 1891-97 (116 apps) per the Wikipedia players list (Bill Allan, England)."
   },
@@ -20611,10 +20628,11 @@
     "lastName": "Fletcher",
     "born": "1873-06-13",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players",
-      "https://en.wikipedia.org/wiki/Harry_Fletcher_(footballer,_born_1873)"
+      "https://en.wikipedia.org/wiki/Harry_Fletcher_(footballer,_born_1873)",
+      "https://www.wikidata.org/wiki/Q21061846"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Grimsby 1892-97, 1900-02, 1905-09 (273 apps, 92 goals in all) per the Wikipedia players list."
   },
@@ -38087,12 +38105,14 @@
     "id": "elijah-allsopp-1865",
     "firstName": "Elijah",
     "lastName": "Allsopp",
-    "born": "1865",
+    "born": "1877",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
-      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5360878",
+      "https://en.wikipedia.org/wiki/Elijah_Allsopp"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: right wing."
   },
@@ -40190,11 +40210,13 @@
     "id": "alf-schofield-1865",
     "firstName": "Alf",
     "lastName": "Schofield",
-    "born": "1865",
+    "born": "1873",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season",
+      "https://www.wikidata.org/wiki/Q975787",
+      "https://en.wikipedia.org/wiki/Alf_Schofield"
     ],
     "notes": "R-60: name as printed on the 1895-96 Everton season page; first name and birth not given there; placeholder 1865."
   },
@@ -40592,11 +40614,13 @@
     "id": "lewis-vaughan-lodge-1865",
     "firstName": "Lewis Vaughan",
     "lastName": "Lodge",
-    "born": "1865",
+    "born": "1872-12-21",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q6537136",
+      "https://en.wikipedia.org/wiki/Lewis_Vaughan_Lodge"
     ],
     "notes": "R-60: name as printed on the 1895-96 Small Heath season page; first name and birth not given there; placeholder 1865. Nationality not shown on the page; the club's country is used."
   },
@@ -40761,11 +40785,13 @@
     "id": "tommy-dunn-1865",
     "firstName": "Tommy",
     "lastName": "Dunn",
-    "born": "1865",
+    "born": "1873-06-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1896_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1896_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q2440972",
+      "https://en.wikipedia.org/wiki/Tommy_Dunn"
     ],
     "notes": "R-60: name as printed in the 1896 final line-up; no first name, birth or nationality given; no player page found (404); placeholder 1865. "
   },
@@ -40813,11 +40839,13 @@
     "id": "charlie-henderson-1865",
     "firstName": "Charlie",
     "lastName": "Henderson",
-    "born": "1865",
+    "born": "1870-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1896_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1896_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q28549747",
+      "https://en.wikipedia.org/wiki/Charlie_Henderson"
     ],
     "notes": "R-60: name as printed in the 1896 final line-up; no first name, birth or nationality given; no player page found (404); placeholder 1865. Unsure: not matched to charles-henderson-1865 (Leith Athletic, Scottish)."
   },
@@ -41372,11 +41400,13 @@
     "id": "jim-hingerty-1865",
     "firstName": "Jim",
     "lastName": "Hingerty",
-    "born": "1865",
+    "born": "1875",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q6195668",
+      "https://en.wikipedia.org/wiki/Jim_Hingerty"
     ],
     "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -41488,11 +41518,13 @@
     "id": "dennis-hodgetts-1865",
     "firstName": "Dennis",
     "lastName": "Hodgetts",
-    "born": "1865",
+    "born": "1863-11-28",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q377646",
+      "https://en.wikipedia.org/wiki/Dennis_Hodgetts"
     ],
     "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: the page shows no flag, club country used. Unsure: same name staged elsewhere, not merged (dennis-hodgetts-1863)."
   },
@@ -48641,11 +48673,13 @@
     "id": "tom-hill-1865",
     "firstName": "Tom",
     "lastName": "Hill",
-    "born": "1865",
+    "born": "1871",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q7816199",
+      "https://en.wikipedia.org/wiki/Tom_Hill_(footballer)"
     ],
     "notes": "R-65: name as printed on the 1897-98 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -50278,7 +50312,8 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1898%E2%80%9399_Small_Heath_F.C._season",
-      "https://en.wikipedia.org/wiki/George_Layton_(footballer)"
+      "https://en.wikipedia.org/wiki/George_Layton_(footballer)",
+      "https://www.wikidata.org/wiki/Q5541601"
     ],
     "notes": "R-69: 1898-99 Small Heath squad table (Second Division, 8th on 41 points; league and FA Cup apps; the page has no nationality column). No nationality on the page; club country used. Position: half back."
   },
@@ -50419,11 +50454,13 @@
     "id": "len-hales-1865",
     "firstName": "Len",
     "lastName": "Hales",
-    "born": "1865",
+    "born": "1872",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q6521802",
+      "https://en.wikipedia.org/wiki/Len_Hales"
     ],
     "notes": "R-69: 1898-99 Stoke squad table (First Division, 12th on 33 points). Nationality from the page flag. Position: forward."
   },
@@ -50444,11 +50481,13 @@
     "id": "joe-turner-1865",
     "firstName": "Joe",
     "lastName": "Turner",
-    "born": "1865",
+    "born": "1872-03-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q6212740",
+      "https://en.wikipedia.org/wiki/Joe_Turner_(footballer,_born_1872)"
     ],
     "notes": "R-69: 1898-99 Stoke squad table (First Division, 12th on 33 points). Nationality from the page flag. Position: forward."
   },
@@ -51516,11 +51555,13 @@
     "id": "john-bowman-1865-3",
     "firstName": "John",
     "lastName": "Bowman",
-    "born": "1865",
+    "born": "1879-04-23",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4817141",
+      "https://en.wikipedia.org/wiki/John_Bowman_(footballer)"
     ],
     "notes": "R-70: 1899-1900 Stoke squad table (First Division, 9th, 34 points; manager Horace Austerberry). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Unsure: same name staged elsewhere, not merged (john-bowman-1865, john-bowman-1865-2)."
   },
@@ -51541,11 +51582,13 @@
     "id": "jimmy-jones-1865",
     "firstName": "Jimmy",
     "lastName": "Jones",
-    "born": "1865",
+    "born": "1876",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q6200498",
+      "https://en.wikipedia.org/wiki/Jimmy_Jones_(footballer,_born_1876)"
     ],
     "notes": "R-70: 1899-1900 Stoke squad table (First Division, 9th, 34 points; manager Horace Austerberry). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -51553,11 +51596,13 @@
     "id": "arthur-roberts-1865",
     "firstName": "Arthur",
     "lastName": "Roberts",
-    "born": "1865",
+    "born": "1876",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4800151",
+      "https://en.wikipedia.org/wiki/Arthur_Roberts_(footballer,_born_1876)"
     ],
     "notes": "R-70: 1899-1900 Stoke squad table (First Division, 9th, 34 points; manager Horace Austerberry). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -51565,11 +51610,13 @@
     "id": "harvey-whittaker-1865",
     "firstName": "Harvey",
     "lastName": "Whittaker",
-    "born": "1865",
+    "born": "1875",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q5677684",
+      "https://en.wikipedia.org/wiki/Harvey_Whittaker"
     ],
     "notes": "R-70: 1899-1900 Stoke squad table (First Division, 9th, 34 points; manager Horace Austerberry). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -51703,11 +51750,13 @@
     "id": "jack-aston-1865",
     "firstName": "Jack",
     "lastName": "Aston",
-    "born": "1865",
+    "born": "1877-07-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q5561725",
+      "https://en.wikipedia.org/wiki/Jack_Aston"
     ],
     "notes": "R-70: 1899-1900 Small Heath squad table (Second Division, 3rd, 46 points; chairman Walter W. Hart, secretary Alf Jones; no nationality column, club country used). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -51715,11 +51764,13 @@
     "id": "sam-bayley-1865",
     "firstName": "Sam",
     "lastName": "Bayley",
-    "born": "1865",
+    "born": "1878-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q7407168",
+      "https://en.wikipedia.org/wiki/Sam_Bayley"
     ],
     "notes": "R-70: 1899-1900 Small Heath squad table (Second Division, 3rd, 46 points; chairman Walter W. Hart, secretary Alf Jones; no nationality column, club country used). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -51727,11 +51778,13 @@
     "id": "samuel-cole-1865",
     "firstName": "Samuel",
     "lastName": "Cole",
-    "born": "1865",
+    "born": "1874-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q7411138",
+      "https://en.wikipedia.org/wiki/Samuel_Cole_(footballer)"
     ],
     "notes": "R-70: 1899-1900 Small Heath squad table (Second Division, 3rd, 46 points; chairman Walter W. Hart, secretary Alf Jones; no nationality column, club country used). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -51739,11 +51792,13 @@
     "id": "jack-leonard-1865",
     "firstName": "Jack",
     "lastName": "Leonard",
-    "born": "1865",
+    "born": "1876",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q6113660",
+      "https://en.wikipedia.org/wiki/Jack_Leonard_(footballer)"
     ],
     "notes": "R-70: 1899-1900 Small Heath squad table (Second Division, 3rd, 46 points; chairman Walter W. Hart, secretary Alf Jones; no nationality column, club country used). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -51751,11 +51806,13 @@
     "id": "walter-main-1865",
     "firstName": "Walter",
     "lastName": "Main",
-    "born": "1865",
+    "born": "1875",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q7965538",
+      "https://en.wikipedia.org/wiki/Walter_Main"
     ],
     "notes": "R-70: 1899-1900 Small Heath squad table (Second Division, 3rd, 46 points; chairman Walter W. Hart, secretary Alf Jones; no nationality column, club country used). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -51763,11 +51820,13 @@
     "id": "tom-scrivens-1865",
     "firstName": "Tom",
     "lastName": "Scrivens",
-    "born": "1865",
+    "born": "1876",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q7817512",
+      "https://en.wikipedia.org/wiki/Tom_Scrivens"
     ],
     "notes": "R-70: 1899-1900 Small Heath squad table (Second Division, 3rd, 46 points; chairman Walter W. Hart, secretary Alf Jones; no nationality column, club country used). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
@@ -55174,12 +55233,14 @@
     "id": "billy-leech-1865-2",
     "firstName": "Billy",
     "lastName": "Leech",
-    "born": "1865",
+    "born": "1875-07-15",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4912890",
+      "https://en.wikipedia.org/wiki/Billy_Leech"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55187,11 +55248,13 @@
     "id": "len-benbow-1865-2",
     "firstName": "Len",
     "lastName": "Benbow",
-    "born": "1865",
+    "born": "1876-05-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q6521678",
+      "https://en.wikipedia.org/wiki/Len_Benbow"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55199,12 +55262,14 @@
     "id": "george-harris-1865",
     "firstName": "George",
     "lastName": "Harris",
-    "born": "1865",
+    "born": "1877",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q5540260",
+      "https://en.wikipedia.org/wiki/George_Harris_(footballer,_born_1877)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55212,12 +55277,14 @@
     "id": "arthur-lockett-1865",
     "firstName": "Arthur",
     "lastName": "Lockett",
-    "born": "1865",
+    "born": "1877-03-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4799549",
+      "https://en.wikipedia.org/wiki/Arthur_Lockett"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55238,12 +55305,14 @@
     "id": "frank-whitehouse-1865-2",
     "firstName": "Frank",
     "lastName": "Whitehouse",
-    "born": "1865",
+    "born": "1876-06",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Stoke_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q5490333",
+      "https://en.wikipedia.org/wiki/Frank_Whitehouse"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -55425,11 +55494,13 @@
     "id": "thomas-fletcher-1865",
     "firstName": "Thomas",
     "lastName": "Fletcher",
-    "born": "1865",
+    "born": "1878",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q7789665",
+      "https://en.wikipedia.org/wiki/Thomas_Fletcher_(footballer)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality not on the page, club country."
   },
@@ -55437,11 +55508,13 @@
     "id": "alfred-gard-1865",
     "firstName": "Alfred",
     "lastName": "Gard",
-    "born": "1865",
+    "born": "1876",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q4722704",
+      "https://en.wikipedia.org/wiki/Alfred_Gard"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality not on the page, club country."
   },
@@ -55449,11 +55522,13 @@
     "id": "jock-henderson-1865",
     "firstName": "Jock",
     "lastName": "Henderson",
-    "born": "1865",
+    "born": "1871",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q6207353",
+      "https://en.wikipedia.org/wiki/Jock_Henderson_(footballer,_born_1871)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality not on the page, club country."
   },
@@ -55461,12 +55536,14 @@
     "id": "jack-higginson-1865",
     "firstName": "Jack",
     "lastName": "Higginson",
-    "born": "1865",
+    "born": "1876",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Small_Heath_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q6113091",
+      "https://en.wikipedia.org/wiki/Jack_Higginson_(footballer)"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality not on the page, club country. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -55474,11 +55551,13 @@
     "id": "johnny-mcmillan-1865",
     "firstName": "Johnny",
     "lastName": "McMillan",
-    "born": "1865",
+    "born": "1871-02-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Small_Heath_F.C._season"
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Small_Heath_F.C._season",
+      "https://www.wikidata.org/wiki/Q6267262",
+      "https://en.wikipedia.org/wiki/Johnny_McMillan"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality not on the page, club country."
   },
@@ -55486,12 +55565,14 @@
     "id": "james-tebbs-1865",
     "firstName": "James",
     "lastName": "Tebbs",
-    "born": "1865",
+    "born": "1878-05",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Small_Heath_F.C._season",
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q10466204",
+      "https://en.wikipedia.org/wiki/James_Tebbs"
     ],
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality not on the page, club country. R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -56601,11 +56682,13 @@
     "id": "george-boote-1865",
     "firstName": "George",
     "lastName": "Boote",
-    "born": "1865",
+    "born": "1878",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q5537099",
+      "https://en.wikipedia.org/wiki/George_Boote"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56664,11 +56747,13 @@
     "id": "samuel-ashworth-1865",
     "firstName": "Samuel",
     "lastName": "Ashworth",
-    "born": "1865",
+    "born": "1877-03-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q7410796",
+      "https://en.wikipedia.org/wiki/Samuel_Ashworth"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56714,11 +56799,13 @@
     "id": "bertram-wallace-1865",
     "firstName": "Bertram",
     "lastName": "Wallace",
-    "born": "1865",
+    "born": "1880-10-23",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4895826",
+      "https://en.wikipedia.org/wiki/Bertram_Wallace"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56726,11 +56813,13 @@
     "id": "herbert-salt-1865",
     "firstName": "Herbert",
     "lastName": "Salt",
-    "born": "1865",
+    "born": "1880",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q10485849",
+      "https://en.wikipedia.org/wiki/Herbert_Salt"
     ],
     "notes": "R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56738,11 +56827,13 @@
     "id": "arthur-hartshorne-1865",
     "firstName": "Arthur",
     "lastName": "Hartshorne",
-    "born": "1865",
+    "born": "1881",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4798985",
+      "https://en.wikipedia.org/wiki/Arthur_Hartshorne"
     ],
     "notes": "R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56750,11 +56841,13 @@
     "id": "herbert-smith-1865",
     "firstName": "Herbert",
     "lastName": "Smith",
-    "born": "1865",
+    "born": "1877-11-22",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q1548616",
+      "https://en.wikipedia.org/wiki/Herbert_Smith_(footballer,_born_1877)"
     ],
     "notes": "R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56775,11 +56868,13 @@
     "id": "arthur-capes-1865-2",
     "firstName": "Arthur",
     "lastName": "Capes",
-    "born": "1865",
+    "born": "1875-02-23",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4798198",
+      "https://en.wikipedia.org/wiki/Arthur_Capes"
     ],
     "notes": "R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -56799,11 +56894,13 @@
     "id": "ben-prosser-1865",
     "firstName": "Ben",
     "lastName": "Prosser",
-    "born": "1865",
+    "born": "1878",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4886313",
+      "https://en.wikipedia.org/wiki/Ben_Prosser"
     ],
     "notes": "R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -57285,11 +57382,13 @@
     "id": "walter-bunch-1865",
     "firstName": "Walter",
     "lastName": "Bunch",
-    "born": "1865",
+    "born": "1872-08-15",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q7964418",
+      "https://en.wikipedia.org/wiki/Walter_Bunch"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -57374,11 +57473,13 @@
     "id": "jimmy-murray-1865-2",
     "firstName": "Jimmy",
     "lastName": "Murray",
-    "born": "1865",
+    "born": "1880-06-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q6200905",
+      "https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1880)"
     ],
     "notes": "R-75: name as printed on the 1901-02 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -57412,11 +57513,13 @@
     "id": "arthur-harrison-1865",
     "firstName": "Arthur",
     "lastName": "Harrison",
-    "born": "1865",
+    "born": "1878-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4798981",
+      "https://en.wikipedia.org/wiki/Arthur_Harrison_(English_footballer)"
     ],
     "notes": "R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -57437,11 +57540,13 @@
     "id": "thomas-thompson-1865",
     "firstName": "Thomas",
     "lastName": "Thompson",
-    "born": "1865",
+    "born": "1879",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q7794440",
+      "https://en.wikipedia.org/wiki/Thomas_Thompson_(footballer)"
     ],
     "notes": "R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -57581,11 +57686,13 @@
     "id": "joe-warrington-1865",
     "firstName": "Joe",
     "lastName": "Warrington",
-    "born": "1865",
+    "born": "1882",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1903_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1903_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q19518414",
+      "https://en.wikipedia.org/wiki/Joe_Warrington"
     ],
     "notes": "R-75: name as printed on the 1902-03 FA Cup final page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
@@ -61142,11 +61249,13 @@
     "id": "john-christie-1865-2",
     "firstName": "John",
     "lastName": "Christie",
-    "born": "1865",
+    "born": "1883-02-08",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6226038",
+      "https://en.wikipedia.org/wiki/John_Christie_(footballer,_born_1881)"
     ],
     "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
   },
@@ -61261,11 +61370,13 @@
     "id": "thomas-jones-1865",
     "firstName": "Thomas",
     "lastName": "Jones",
-    "born": "1865",
+    "born": "1879",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q7791375",
+      "https://en.wikipedia.org/wiki/Thomas_Jones_(footballer,_born_1879)"
     ],
     "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Birmingham_City_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
   },
@@ -62240,11 +62351,13 @@
     "id": "jimmy-millar-1865",
     "firstName": "Jimmy",
     "lastName": "Millar",
-    "born": "1865",
+    "born": "1877",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q16066898",
+      "https://en.wikipedia.org/wiki/Jimmy_Millar_(footballer,_born_1876)"
     ],
     "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Bradford_City_A.F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
   },
@@ -62549,12 +62662,14 @@
     "id": "jimmy-whitehouse-1865-2",
     "firstName": "Jimmy",
     "lastName": "Whitehouse",
-    "born": "1865",
+    "born": "1871-04-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season",
-      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+      "https://www.wikidata.org/wiki/Q6201561",
+      "https://en.wikipedia.org/wiki/Jimmy_Whitehouse_(footballer,_born_1873)"
     ],
     "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Hull_City_A.F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
   },
@@ -62803,12 +62918,14 @@
     "id": "william-brown-1865-2",
     "firstName": "William",
     "lastName": "Brown",
-    "born": "1865",
+    "born": "1876",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1904_FA_Cup_final",
-      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players",
+      "https://www.wikidata.org/wiki/Q96415074",
+      "https://en.wikipedia.org/wiki/William_Brown_(footballer,_born_1876)"
     ],
     "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1904_FA_Cup_final for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
   },
@@ -77269,11 +77386,12 @@
     "id": "barney-allen-1865",
     "firstName": "Barney",
     "lastName": "Allen",
-    "born": "1865",
+    "born": "1882",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q36338004"
     ],
     "notes": "R-86: name as printed on the 1905-06 page for this club (aston-villa); birth not given, placeholder 1865; nationality not shown on the page, defaulted to England (may be wrong)."
   },
@@ -77419,12 +77537,14 @@
     "id": "george-anderson-1865-6",
     "firstName": "George",
     "lastName": "Anderson",
-    "born": "1865",
+    "born": "1881",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1905%E2%80%9306_Birmingham_F.C._season",
-      "https://www.londonhearts.com/scores/games/190801251.html"
+      "https://www.londonhearts.com/scores/games/190801251.html",
+      "https://www.wikidata.org/wiki/Q5536247",
+      "https://en.wikipedia.org/wiki/George_Anderson_(footballer,_born_1879)"
     ],
     "notes": "R-86: name as printed on the 1905-06 page for this club (small-heath); birth not given, placeholder 1865; nationality not shown on the page, defaulted to England (may be wrong). R-88: named in a printed line-up of londonhearts.com match pages (st-johnstone; 1907-08); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
@@ -78404,11 +78524,12 @@
     "id": "john-mckenna-1865",
     "firstName": "John",
     "lastName": "McKenna",
-    "born": "1865",
+    "born": "1882",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Liverpool_F.C._season",
+      "https://www.wikidata.org/wiki/Q6247995"
     ],
     "notes": "R-86: name as printed on the 1906-07 page for this club (liverpool); birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -78482,11 +78603,13 @@
     "id": "bill-berry-1865",
     "firstName": "Bill",
     "lastName": "Berry",
-    "born": "1865",
+    "born": "1884",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Manchester_United_F.C._season"
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Manchester_United_F.C._season",
+      "https://www.wikidata.org/wiki/Q2578036",
+      "https://en.wikipedia.org/wiki/Bill_Berry_(footballer,_born_1882)"
     ],
     "notes": "R-86: name as printed on the 1906-07 page for this club (newton-heath); birth not given, placeholder 1865; nationality from the page flag."
   },
@@ -80771,11 +80894,13 @@
     "id": "edgar-bluff-1865",
     "firstName": "Edgar",
     "lastName": "Bluff",
-    "born": "1865",
+    "born": "1882-03-19",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5337134",
+      "https://en.wikipedia.org/wiki/Edgar_Bluff"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -80783,11 +80908,13 @@
     "id": "alonzo-drake-1865",
     "firstName": "Alonzo",
     "lastName": "Drake",
-    "born": "1865",
+    "born": "1884-04-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4734551",
+      "https://en.wikipedia.org/wiki/Alonzo_Drake"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -80807,11 +80934,13 @@
     "id": "ezra-holmes-1865",
     "firstName": "Ezra",
     "lastName": "Holmes",
-    "born": "1865",
+    "born": "1882",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5423363",
+      "https://en.wikipedia.org/wiki/Ezra_Holmes"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -80831,11 +80960,13 @@
     "id": "george-moore-1865",
     "firstName": "George",
     "lastName": "Moore",
-    "born": "1865",
+    "born": "1884",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5542603",
+      "https://en.wikipedia.org/wiki/George_Moore_(footballer)"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -80972,11 +81103,13 @@
     "id": "jimmy-mcdonald-1865",
     "firstName": "Jimmy",
     "lastName": "McDonald",
-    "born": "1865",
+    "born": "1882",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Bradford_City_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Bradford_City_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q6200761",
+      "https://en.wikipedia.org/wiki/Jimmy_McDonald_(footballer,_born_1883)"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (bradford-city); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -81132,11 +81265,13 @@
     "id": "walter-kimberley-1865",
     "firstName": "Walter",
     "lastName": "Kimberley",
-    "born": "1865",
+    "born": "1884-09-28",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q22087077",
+      "https://en.wikipedia.org/wiki/Walter_Kimberley"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (aston-villa); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -81144,11 +81279,13 @@
     "id": "roly-harper-1865-2",
     "firstName": "Roly",
     "lastName": "Harper",
-    "born": "1865",
+    "born": "1881-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q7361440",
+      "https://en.wikipedia.org/wiki/Roly_Harper"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (aston-villa); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -81156,11 +81293,13 @@
     "id": "peter-kyle-1865-3",
     "firstName": "Peter",
     "lastName": "Kyle",
-    "born": "1865",
+    "born": "1880-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q7175307",
+      "https://en.wikipedia.org/wiki/Peter_Kyle_(footballer)"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (aston-villa); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -81295,11 +81434,13 @@
     "id": "frank-newton-1865",
     "firstName": "Frank",
     "lastName": "Newton",
-    "born": "1865",
+    "born": "1883-10-28",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Oldham_Athletic_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Oldham_Athletic_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q10429790",
+      "https://en.wikipedia.org/wiki/Frank_Newton_(footballer,_born_1882)"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (oldham-athletic); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -81482,11 +81623,13 @@
     "id": "william-cope-1865-2",
     "firstName": "William",
     "lastName": "Cope",
-    "born": "1865",
+    "born": "1884-11-25",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q8007107",
+      "https://en.wikipedia.org/wiki/William_Cope_(footballer)"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (stoke); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -81530,11 +81673,13 @@
     "id": "walter-rogers-1865-2",
     "firstName": "Walter",
     "lastName": "Rogers",
-    "born": "1865",
+    "born": "1883",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q7965994",
+      "https://en.wikipedia.org/wiki/Walter_Rogers_(footballer)"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (stoke); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -81554,11 +81699,13 @@
     "id": "tom-coxon-1865-2",
     "firstName": "Tom",
     "lastName": "Coxon",
-    "born": "1865",
+    "born": "1883-06-10",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q10465190",
+      "https://en.wikipedia.org/wiki/Tom_Coxon"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (stoke); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -81566,11 +81713,13 @@
     "id": "william-davies-1865-2",
     "firstName": "William",
     "lastName": "Davies",
-    "born": "1865",
+    "born": "1884",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q8007640",
+      "https://en.wikipedia.org/wiki/William_Davies_(footballer,_born_1884)"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (stoke); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -81578,11 +81727,13 @@
     "id": "jimmy-gemmell-1865-2",
     "firstName": "Jimmy",
     "lastName": "Gemmell",
-    "born": "1865",
+    "born": "1880-11-17",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4135156",
+      "https://en.wikipedia.org/wiki/Jimmy_Gemmell"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (stoke); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82254,11 +82405,13 @@
     "id": "billy-harrison-1865",
     "firstName": "Billy",
     "lastName": "Harrison",
-    "born": "1865",
+    "born": "1886-12-27",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1908_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4912678",
+      "https://en.wikipedia.org/wiki/Billy_Harrison_(footballer,_born_1886)"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (wolverhampton-wanderers); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82266,11 +82419,13 @@
     "id": "jack-shelton-1865",
     "firstName": "Jack",
     "lastName": "Shelton",
-    "born": "1865",
+    "born": "1884",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1908_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6115118",
+      "https://en.wikipedia.org/wiki/Jack_Shelton_(English_footballer)"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (wolverhampton-wanderers); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82278,11 +82433,13 @@
     "id": "wally-radford-1865",
     "firstName": "Wally",
     "lastName": "Radford",
-    "born": "1865",
+    "born": "1886-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1908_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7963469",
+      "https://en.wikipedia.org/wiki/Wally_Radford"
     ],
     "notes": "R-89: name as printed on the 1907-08 page for this club (wolverhampton-wanderers); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82445,11 +82602,13 @@
     "id": "harold-halse-1865",
     "firstName": "Harold",
     "lastName": "Halse",
-    "born": "1865",
+    "born": "1886",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Manchester_United_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Manchester_United_F.C._season",
+      "https://www.wikidata.org/wiki/Q2470716",
+      "https://en.wikipedia.org/wiki/Harold_Halse"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (newton-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82647,11 +82806,13 @@
     "id": "frank-womack-1865",
     "firstName": "Frank",
     "lastName": "Womack",
-    "born": "1865",
+    "born": "1888-09-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5490452",
+      "https://en.wikipedia.org/wiki/Frank_Womack"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82659,11 +82820,13 @@
     "id": "thomas-daykin-1865",
     "firstName": "Thomas",
     "lastName": "Daykin",
-    "born": "1865",
+    "born": "1882-08",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q7788900",
+      "https://en.wikipedia.org/wiki/Tom_Daykin"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82671,11 +82834,13 @@
     "id": "albert-gardner-1865",
     "firstName": "Albert",
     "lastName": "Gardner",
-    "born": "1865",
+    "born": "1887-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4710288",
+      "https://en.wikipedia.org/wiki/Albert_Gardner"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82695,11 +82860,13 @@
     "id": "frederick-chapple-1865-2",
     "firstName": "Frederick",
     "lastName": "Chapple",
-    "born": "1865",
+    "born": "1880",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5497508",
+      "https://en.wikipedia.org/wiki/Frederick_Chapple"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82707,11 +82874,13 @@
     "id": "wilf-haines-1865",
     "firstName": "Wilf",
     "lastName": "Haines",
-    "born": "1865",
+    "born": "1882-06",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q10468999",
+      "https://en.wikipedia.org/wiki/Wilf_Haines"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82719,11 +82888,13 @@
     "id": "charles-jones-1865",
     "firstName": "Charles",
     "lastName": "Jones",
-    "born": "1865",
+    "born": "1888-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5079586",
+      "https://en.wikipedia.org/wiki/Charles_Jones_(footballer)"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82731,11 +82902,13 @@
     "id": "frederick-kerns-1865",
     "firstName": "Frederick",
     "lastName": "Kerns",
-    "born": "1865",
+    "born": "1883",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5498197",
+      "https://en.wikipedia.org/wiki/Frederick_Kerns"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82743,11 +82916,13 @@
     "id": "bernard-lowe-1865",
     "firstName": "Bernard",
     "lastName": "Lowe",
-    "born": "1865",
+    "born": "1885",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4893389",
+      "https://en.wikipedia.org/wiki/Bernard_Lowe"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82755,11 +82930,13 @@
     "id": "billy-smith-1865",
     "firstName": "Billy",
     "lastName": "Smith",
-    "born": "1865",
+    "born": "1882-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4913319",
+      "https://en.wikipedia.org/wiki/Billy_Smith_(footballer,_born_1882)"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82767,11 +82944,13 @@
     "id": "jack-wilcox-1865",
     "firstName": "Jack",
     "lastName": "Wilcox",
-    "born": "1865",
+    "born": "1886-01-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q6115789",
+      "https://en.wikipedia.org/wiki/Joseph_Wilcox"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (small-heath); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82843,11 +83022,13 @@
     "id": "george-hunter-1865-2",
     "firstName": "George",
     "lastName": "Hunter",
-    "born": "1865",
+    "born": "1886-08-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q1587744",
+      "https://en.wikipedia.org/wiki/George_Hunter_(footballer,_born_1885)"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (aston-villa); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82855,11 +83036,13 @@
     "id": "sammy-whittaker-1865",
     "firstName": "Sammy",
     "lastName": "Whittaker",
-    "born": "1865",
+    "born": "1888-08-12",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q26998264",
+      "https://en.wikipedia.org/wiki/Sammy_Whittaker"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (aston-villa); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -82915,11 +83098,13 @@
     "id": "joe-walters-1865",
     "firstName": "Joe",
     "lastName": "Walters",
-    "born": "1865",
+    "born": "1886-12-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q27831178",
+      "https://en.wikipedia.org/wiki/Joe_Walters_(English_footballer)"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (aston-villa); birth not given, placeholder 1865; nationality not checked (England by default)."
   },
@@ -86740,11 +86925,13 @@
     "id": "arthur-moss-1865",
     "firstName": "Arthur",
     "lastName": "Moss",
-    "born": "1865",
+    "born": "1887-11-14",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q4799772",
+      "https://en.wikipedia.org/wiki/Arthur_Moss_(footballer)"
     ],
     "notes": "R-92: named on 1909%E2%80%9310_Aston_Villa_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -86752,11 +86939,13 @@
     "id": "william-carrier-1865",
     "firstName": "William",
     "lastName": "Carrier",
-    "born": "1865",
+    "born": "1887",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q8006588",
+      "https://en.wikipedia.org/wiki/William_Carrier_(footballer)"
     ],
     "notes": "R-92: named on 1909%E2%80%9310_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -86764,11 +86953,13 @@
     "id": "josiah-preston-1865",
     "firstName": "Josiah",
     "lastName": "Preston",
-    "born": "1865",
+    "born": "1885",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q6290596",
+      "https://en.wikipedia.org/wiki/Josiah_Preston"
     ],
     "notes": "R-92: named on 1909%E2%80%9310_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -86776,11 +86967,13 @@
     "id": "william-mccourty-1865",
     "firstName": "William",
     "lastName": "McCourty",
-    "born": "1865",
+    "born": "1884",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q8015358",
+      "https://en.wikipedia.org/wiki/William_McCourty"
     ],
     "notes": "R-92: named on 1909%E2%80%9310_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -86788,11 +86981,13 @@
     "id": "frederick-banks-1865",
     "firstName": "Frederick",
     "lastName": "Banks",
-    "born": "1865",
+    "born": "1888-12-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5497339",
+      "https://en.wikipedia.org/wiki/Frederick_Banks"
     ],
     "notes": "R-92: named on 1909%E2%80%9310_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -86800,11 +86995,13 @@
     "id": "robert-firth-1865",
     "firstName": "Robert",
     "lastName": "Firth",
-    "born": "1865",
+    "born": "1887-02-20",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4483159",
+      "https://en.wikipedia.org/wiki/Robert_Firth_(footballer)"
     ],
     "notes": "R-92: named on 1909%E2%80%9310_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -86812,11 +87009,13 @@
     "id": "walter-freeman-1865",
     "firstName": "Walter",
     "lastName": "Freeman",
-    "born": "1865",
+    "born": "1887-06",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q7964882",
+      "https://en.wikipedia.org/wiki/Walter_Freeman_(footballer)"
     ],
     "notes": "R-92: named on 1909%E2%80%9310_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -86836,11 +87035,13 @@
     "id": "jack-needham-1865",
     "firstName": "Jack",
     "lastName": "Needham",
-    "born": "1865",
+    "born": "1887-03-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q6114290",
+      "https://en.wikipedia.org/wiki/Jack_Needham"
     ],
     "notes": "R-92: named on 1909%E2%80%9310_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -87098,12 +87299,14 @@
     "id": "horace-henshall-1865",
     "firstName": "Horace",
     "lastName": "Henshall",
-    "born": "1865",
+    "born": "1889-06-14",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1910%E2%80%9311_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q5901854",
+      "https://en.wikipedia.org/wiki/Horace_Henshall"
     ],
     "notes": "R-92: named on 1910%E2%80%9311_Aston_Villa_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -87125,11 +87328,13 @@
     "id": "brendel-anstey-1865",
     "firstName": "Brendel",
     "lastName": "Anstey",
-    "born": "1865",
+    "born": "1887-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q4961121",
+      "https://en.wikipedia.org/wiki/Brendel_Anstey"
     ],
     "notes": "R-92: named on 1910%E2%80%9311_Aston_Villa_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -87137,11 +87342,13 @@
     "id": "alf-miles-1865",
     "firstName": "Alf",
     "lastName": "Miles",
-    "born": "1865",
+    "born": "1884",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q3610921",
+      "https://en.wikipedia.org/wiki/Alf_Miles"
     ],
     "notes": "R-92: named on 1910%E2%80%9311_Aston_Villa_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -87251,11 +87458,13 @@
     "id": "crosby-henderson-1865",
     "firstName": "Crosby",
     "lastName": "Henderson",
-    "born": "1865",
+    "born": "1885-05-12",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5188036",
+      "https://en.wikipedia.org/wiki/Crosby_Henderson"
     ],
     "notes": "R-92: named on 1910%E2%80%9311_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -87263,11 +87472,13 @@
     "id": "harry-draper-1865",
     "firstName": "Harry",
     "lastName": "Draper",
-    "born": "1865",
+    "born": "1887",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5668469",
+      "https://en.wikipedia.org/wiki/Harry_Draper"
     ],
     "notes": "R-92: named on 1910%E2%80%9311_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -87275,11 +87486,13 @@
     "id": "frank-foxall-1865",
     "firstName": "Frank",
     "lastName": "Foxall",
-    "born": "1865",
+    "born": "1883-03-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q10464852",
+      "https://en.wikipedia.org/wiki/Frank_Foxall"
     ],
     "notes": "R-92: named on 1910%E2%80%9311_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -87287,12 +87500,14 @@
     "id": "thomas-greer-1865",
     "firstName": "Thomas",
     "lastName": "Greer",
-    "born": "1865",
+    "born": "1889",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q7790179",
+      "https://en.wikipedia.org/wiki/Thomas_Greer_(footballer)"
     ],
     "notes": "R-92: named on 1910%E2%80%9311_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -87300,12 +87515,14 @@
     "id": "jack-mckay-1865",
     "firstName": "Jack",
     "lastName": "McKay",
-    "born": "1865",
+    "born": "1885",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q6114010",
+      "https://en.wikipedia.org/wiki/Jack_McKay_(footballer,_born_1885)"
     ],
     "notes": "R-92: named on 1910%E2%80%9311_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed). R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -87313,11 +87530,13 @@
     "id": "bert-powell-1865",
     "firstName": "Bert",
     "lastName": "Powell",
-    "born": "1865",
+    "born": "1880",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4895269",
+      "https://en.wikipedia.org/wiki/Bert_Powell"
     ],
     "notes": "R-92: named on 1910%E2%80%9311_Birmingham_F.C._season (Wikipedia); full name as printed. 1865 placeholder birth; nationality default England (not checked unless printed)."
   },
@@ -87584,11 +87803,13 @@
     "id": "bill-hemmingfield-1865",
     "firstName": "Bill",
     "lastName": "Hemmingfield",
-    "born": "1865",
+    "born": "1875-08",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players",
+      "https://www.wikidata.org/wiki/Q4909386",
+      "https://en.wikipedia.org/wiki/Bill_Hemmingfield"
     ],
     "notes": "R-90: row of the Wikipedia 'List of ... players' page (100+ appearances) with the years that cover the staged seasons; nationality from the list flag; birth not given, placeholder 1865."
   },
@@ -87596,11 +87817,13 @@
     "id": "matt-moralee-1865",
     "firstName": "Matt",
     "lastName": "Moralee",
-    "born": "1865",
+    "born": "1878",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players",
+      "https://www.wikidata.org/wiki/Q6789088",
+      "https://en.wikipedia.org/wiki/Matt_Moralee"
     ],
     "notes": "R-90: row of the Wikipedia 'List of ... players' page (100+ appearances) with the years that cover the staged seasons; nationality from the list flag; birth not given, placeholder 1865."
   },
@@ -87608,11 +87831,13 @@
     "id": "vivian-simpson-1865",
     "firstName": "Vivian",
     "lastName": "Simpson",
-    "born": "1865",
+    "born": "1883",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players",
+      "https://www.wikidata.org/wiki/Q22097850",
+      "https://en.wikipedia.org/wiki/Vivian_Simpson_(footballer)"
     ],
     "notes": "R-90: row of the Wikipedia 'List of ... players' page (100+ appearances) with the years that cover the staged seasons; nationality from the list flag; birth not given, placeholder 1865."
   },
@@ -87620,11 +87845,13 @@
     "id": "ben-hall-1865",
     "firstName": "Ben",
     "lastName": "Hall",
-    "born": "1865",
+    "born": "1881-03-06",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players",
+      "https://www.wikidata.org/wiki/Q4885773",
+      "https://en.wikipedia.org/wiki/Ben_Hall_(footballer,_born_1879)"
     ],
     "notes": "R-90: row of the Wikipedia 'List of ... players' page (100+ appearances) with the years that cover the staged seasons; nationality from the list flag; birth not given, placeholder 1865."
   },
@@ -87803,13 +88030,15 @@
     "id": "bert-crossthwaite-1865",
     "firstName": "Bert",
     "lastName": "Crossthwaite",
-    "born": "1865",
+    "born": "1887-04-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4895023",
+      "https://en.wikipedia.org/wiki/Bert_Crossthwaite"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -87829,13 +88058,15 @@
     "id": "william-ball-1865",
     "firstName": "William",
     "lastName": "Ball",
-    "born": "1865",
+    "born": "1886-04-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q8004991",
+      "https://en.wikipedia.org/wiki/William_Ball_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -87843,11 +88074,13 @@
     "id": "arthur-green-1865",
     "firstName": "Arthur",
     "lastName": "Green",
-    "born": "1865",
+    "born": "1885",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4798882",
+      "https://en.wikipedia.org/wiki/Arthur_Green_(footballer,_born_1885)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -87855,13 +88088,15 @@
     "id": "alec-mcclure-1865",
     "firstName": "Alec",
     "lastName": "McClure",
-    "born": "1865",
+    "born": "1892-04-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4714207",
+      "https://en.wikipedia.org/wiki/Alec_McClure"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -87869,11 +88104,13 @@
     "id": "george-robertson-1865-4",
     "firstName": "George",
     "lastName": "Robertson",
-    "born": "1865",
+    "born": "1883",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5543949",
+      "https://en.wikipedia.org/wiki/George_Robertson_(footballer,_born_1883)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -87881,13 +88118,15 @@
     "id": "alf-tinkler-1865",
     "firstName": "Alf",
     "lastName": "Tinkler",
-    "born": "1865",
+    "born": "1886-08-22",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4721770",
+      "https://en.wikipedia.org/wiki/Alf_Tinkler"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -87895,11 +88134,13 @@
     "id": "harry-bates-1865",
     "firstName": "Harry",
     "lastName": "Bates",
-    "born": "1865",
+    "born": "1890-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5667172",
+      "https://en.wikipedia.org/wiki/Harry_Bates_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -87907,13 +88148,15 @@
     "id": "richard-gibson-1865",
     "firstName": "Richard",
     "lastName": "Gibson",
-    "born": "1865",
+    "born": "1889-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q7325922",
+      "https://en.wikipedia.org/wiki/Richard_Gibson_(English_footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -87921,11 +88164,13 @@
     "id": "harry-graham-1865-3",
     "firstName": "Harry",
     "lastName": "Graham",
-    "born": "1865",
+    "born": "1887-12-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5669207",
+      "https://en.wikipedia.org/wiki/Harry_Graham_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -87933,12 +88178,14 @@
     "id": "jack-hall-1865-2",
     "firstName": "Jack",
     "lastName": "Hall",
-    "born": "1865",
+    "born": "1883-07-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q10407953",
+      "https://en.wikipedia.org/wiki/Jack_Hall_(footballer,_born_1883)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1914%E2%80%9315_Manchester_City_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -87946,11 +88193,13 @@
     "id": "ian-hastie-1865",
     "firstName": "Ian",
     "lastName": "Hastie",
-    "born": "1865",
+    "born": "1887",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5981764",
+      "https://en.wikipedia.org/wiki/Ian_Hastie_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -87970,11 +88219,13 @@
     "id": "charlie-millington-1865-2",
     "firstName": "Charlie",
     "lastName": "Millington",
-    "born": "1865",
+    "born": "1884-04-25",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5085248",
+      "https://en.wikipedia.org/wiki/Charlie_Millington"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -87982,11 +88233,13 @@
     "id": "david-morris-1865",
     "firstName": "David",
     "lastName": "Morris",
-    "born": "1865",
+    "born": "1888",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5237744",
+      "https://en.wikipedia.org/wiki/David_Morris_(English_footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88008,11 +88261,13 @@
     "id": "sid-webb-1865",
     "firstName": "Sid",
     "lastName": "Webb",
-    "born": "1865",
+    "born": "1884-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q7507945",
+      "https://en.wikipedia.org/wiki/Sid_Webb"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88333,11 +88588,13 @@
     "id": "richard-herron-1865",
     "firstName": "Richard",
     "lastName": "Herron",
-    "born": "1865",
+    "born": "1890",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q7326428",
+      "https://en.wikipedia.org/wiki/Richard_Herron"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88345,11 +88602,13 @@
     "id": "james-hay-1865-2",
     "firstName": "James",
     "lastName": "Hay",
-    "born": "1865",
+    "born": "1876",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q6135748",
+      "https://en.wikipedia.org/wiki/James_Hay_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88357,11 +88616,13 @@
     "id": "george-smart-1865",
     "firstName": "George",
     "lastName": "Smart",
-    "born": "1865",
+    "born": "1890",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q5544613",
+      "https://en.wikipedia.org/wiki/George_Smart_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88369,11 +88630,13 @@
     "id": "george-turner-1865",
     "firstName": "George",
     "lastName": "Turner",
-    "born": "1865",
+    "born": "1887",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q5545368",
+      "https://en.wikipedia.org/wiki/George_Turner_(footballer,_born_1887)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88381,13 +88644,15 @@
     "id": "archie-dyke-1865",
     "firstName": "Archie",
     "lastName": "Dyke",
-    "born": "1865",
+    "born": "1886-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q4786669",
+      "https://en.wikipedia.org/wiki/Archie_Dyke"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Aston_Villa_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -88395,11 +88660,13 @@
     "id": "jock-grieve-1865",
     "firstName": "Jock",
     "lastName": "Grieve",
-    "born": "1865",
+    "born": "1887",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q6207344",
+      "https://en.wikipedia.org/wiki/Jock_Grieve"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88407,11 +88674,13 @@
     "id": "ernest-hodkin-1865",
     "firstName": "Ernest",
     "lastName": "Hodkin",
-    "born": "1865",
+    "born": "1890",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q10489130",
+      "https://en.wikipedia.org/wiki/Ernest_Hodkin"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88458,11 +88727,13 @@
     "id": "frank-jordan-1865",
     "firstName": "Frank",
     "lastName": "Jordan",
-    "born": "1865",
+    "born": "1883",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q5487588",
+      "https://en.wikipedia.org/wiki/Frank_Jordan_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88470,11 +88741,13 @@
     "id": "harry-leese-1865",
     "firstName": "Harry",
     "lastName": "Leese",
-    "born": "1865",
+    "born": "1886",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q5670537",
+      "https://en.wikipedia.org/wiki/Harry_Leese"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88482,11 +88755,13 @@
     "id": "john-lenaghan-1865",
     "firstName": "John",
     "lastName": "Lenaghan",
-    "born": "1865",
+    "born": "1888",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q6244527",
+      "https://en.wikipedia.org/wiki/John_Lenaghan"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88494,11 +88769,13 @@
     "id": "bill-nixon-1865",
     "firstName": "Bill",
     "lastName": "Nixon",
-    "born": "1865",
+    "born": "1886",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4910346",
+      "https://en.wikipedia.org/wiki/Bill_Nixon"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88506,11 +88783,13 @@
     "id": "jack-peart-1865",
     "firstName": "Jack",
     "lastName": "Peart",
-    "born": "1865",
+    "born": "1888-10-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q6114550",
+      "https://en.wikipedia.org/wiki/Jack_Peart"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88518,11 +88797,13 @@
     "id": "tom-revill-1865",
     "firstName": "Tom",
     "lastName": "Revill",
-    "born": "1865",
+    "born": "1892-05-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q7817358",
+      "https://en.wikipedia.org/wiki/Tom_Revill"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88530,11 +88811,13 @@
     "id": "william-smith-1865-10",
     "firstName": "William",
     "lastName": "Smith",
-    "born": "1865",
+    "born": "1886",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q8018554",
+      "https://en.wikipedia.org/wiki/William_Smith_(footballer,_born_1886)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88752,11 +89035,13 @@
     "id": "tom-nuttall-1865",
     "firstName": "Tom",
     "lastName": "Nuttall",
-    "born": "1865",
+    "born": "1889",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_United_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_United_F.C._season",
+      "https://www.wikidata.org/wiki/Q7817067",
+      "https://en.wikipedia.org/wiki/Tom_Nuttall"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Manchester_United_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88839,12 +89124,14 @@
     "id": "tommy-weston-1865",
     "firstName": "Tommy",
     "lastName": "Weston",
-    "born": "1865",
+    "born": "1890-08-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q7819998",
+      "https://en.wikipedia.org/wiki/Tommy_Weston"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1914%E2%80%9315_Aston_Villa_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -88852,13 +89139,15 @@
     "id": "frank-mann-1865",
     "firstName": "Frank",
     "lastName": "Mann",
-    "born": "1865",
+    "born": "1891-03-17",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Huddersfield_Town_A.F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q1587616",
+      "https://en.wikipedia.org/wiki/Frank_Mann_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -88890,11 +89179,13 @@
     "id": "walter-watson-1865",
     "firstName": "Walter",
     "lastName": "Watson",
-    "born": "1865",
+    "born": "1890-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q27662098",
+      "https://en.wikipedia.org/wiki/Walter_Watson_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -88902,12 +89193,14 @@
     "id": "bill-morris-1865",
     "firstName": "Bill",
     "lastName": "Morris",
-    "born": "1865",
+    "born": "1888-02-12",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q27828282",
+      "https://en.wikipedia.org/wiki/Bill_Morris_(footballer,_born_1888)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1911%E2%80%9312_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1914%E2%80%9315_Aston_Villa_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -88953,11 +89246,13 @@
     "id": "archie-taylor-1865",
     "firstName": "Archie",
     "lastName": "Taylor",
-    "born": "1865",
+    "born": "1882",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4786809",
+      "https://en.wikipedia.org/wiki/Archie_Taylor_(footballer,_born_1879)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89003,11 +89298,13 @@
     "id": "hubert-pearson-1865",
     "firstName": "Hubert",
     "lastName": "Pearson",
-    "born": "1865",
+    "born": "1886-05-15",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q3787387",
+      "https://en.wikipedia.org/wiki/Hubert_Pearson"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89015,11 +89312,13 @@
     "id": "arthur-cook-1865",
     "firstName": "Arthur",
     "lastName": "Cook",
-    "born": "1865",
+    "born": "1890-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4798326",
+      "https://en.wikipedia.org/wiki/Arthur_Cook_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89027,11 +89326,13 @@
     "id": "george-baddeley-1865-2",
     "firstName": "George",
     "lastName": "Baddeley",
-    "born": "1865",
+    "born": "1874-05-08",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5536594",
+      "https://en.wikipedia.org/wiki/George_Baddeley"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89039,11 +89340,13 @@
     "id": "fred-buck-1865-2",
     "firstName": "Fred",
     "lastName": "Buck",
-    "born": "1865",
+    "born": "1879-11-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5494710",
+      "https://en.wikipedia.org/wiki/Fred_Buck"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89075,11 +89378,13 @@
     "id": "bob-pailor-1865",
     "firstName": "Bob",
     "lastName": "Pailor",
-    "born": "1865",
+    "born": "1887-07-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4933580",
+      "https://en.wikipedia.org/wiki/Bob_Pailor"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89087,11 +89392,13 @@
     "id": "sid-bowser-1865",
     "firstName": "Sid",
     "lastName": "Bowser",
-    "born": "1865",
+    "born": "1891-04-06",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q3960113",
+      "https://en.wikipedia.org/wiki/Sid_Bowser"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89099,11 +89406,13 @@
     "id": "ben-shearman-1865",
     "firstName": "Ben",
     "lastName": "Shearman",
-    "born": "1865",
+    "born": "1884-12-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1912_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4886447",
+      "https://en.wikipedia.org/wiki/Ben_Shearman"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89111,13 +89420,15 @@
     "id": "joe-roulson-1865",
     "firstName": "Joe",
     "lastName": "Roulson",
-    "born": "1865",
+    "born": "1891-10-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q6212103",
+      "https://en.wikipedia.org/wiki/Joe_Roulson"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -89139,13 +89450,15 @@
     "id": "john-ballantyne-1865",
     "firstName": "John",
     "lastName": "Ballantyne",
-    "born": "1865",
+    "born": "1892-06-30",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q6220473",
+      "https://en.wikipedia.org/wiki/John_Ballantyne_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -89153,13 +89466,15 @@
     "id": "charlie-duncan-1865",
     "firstName": "Charlie",
     "lastName": "Duncan",
-    "born": "1865",
+    "born": "1889",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q10464877",
+      "https://en.wikipedia.org/wiki/Charlie_Duncan"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -89167,13 +89482,15 @@
     "id": "billy-morgan-1865",
     "firstName": "Billy",
     "lastName": "Morgan",
-    "born": "1865",
+    "born": "1891-11-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4913063",
+      "https://en.wikipedia.org/wiki/Billy_Morgan_(footballer,_born_1891)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -89181,13 +89498,15 @@
     "id": "andy-smith-1865",
     "firstName": "Andy",
     "lastName": "Smith",
-    "born": "1865",
+    "born": "1890-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4761328",
+      "https://en.wikipedia.org/wiki/Andy_Smith_(footballer,_born_1890)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -89195,11 +89514,13 @@
     "id": "arthur-smith-1865-2",
     "firstName": "Arthur",
     "lastName": "Smith",
-    "born": "1865",
+    "born": "1887",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4800314",
+      "https://en.wikipedia.org/wiki/Arthur_Smith_(footballer,_born_1887)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89207,12 +89528,14 @@
     "id": "charles-sprigg-1865",
     "firstName": "Charles",
     "lastName": "Sprigg",
-    "born": "1865",
+    "born": "1889",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5082602",
+      "https://en.wikipedia.org/wiki/Charles_Sprigg"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Birmingham_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1914%E2%80%9315_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -89387,11 +89710,13 @@
     "id": "charles-james-1865",
     "firstName": "Charles",
     "lastName": "James",
-    "born": "1865",
+    "born": "1882",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q5079421",
+      "https://en.wikipedia.org/wiki/Charles_James_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89399,11 +89724,13 @@
     "id": "alec-milne-1865",
     "firstName": "Alec",
     "lastName": "Milne",
-    "born": "1865",
+    "born": "1889-09-29",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4714215",
+      "https://en.wikipedia.org/wiki/Alec_Milne_(footballer,_born_1889)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89435,11 +89762,13 @@
     "id": "jimmy-mcvay-1865",
     "firstName": "Jimmy",
     "lastName": "McVay",
-    "born": "1865",
+    "born": "1889",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q6200830",
+      "https://en.wikipedia.org/wiki/Jimmy_McVay"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89447,11 +89776,13 @@
     "id": "albert-pitt-1865",
     "firstName": "Albert",
     "lastName": "Pitt",
-    "born": "1865",
+    "born": "1880",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4711020",
+      "https://en.wikipedia.org/wiki/Albert_Pitt_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89459,11 +89790,13 @@
     "id": "george-roche-1865",
     "firstName": "George",
     "lastName": "Roche",
-    "born": "1865",
+    "born": "1889",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q5543969",
+      "https://en.wikipedia.org/wiki/George_Roche_(English_footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89471,11 +89804,13 @@
     "id": "tom-bailey-1865",
     "firstName": "Tom",
     "lastName": "Bailey",
-    "born": "1865",
+    "born": "1888",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q7814833",
+      "https://en.wikipedia.org/wiki/Tom_Bailey_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89483,11 +89818,13 @@
     "id": "richard-coates-1865",
     "firstName": "Richard",
     "lastName": "Coates",
-    "born": "1865",
+    "born": "1889",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q7324808",
+      "https://en.wikipedia.org/wiki/Richard_Coates_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89507,11 +89844,13 @@
     "id": "archie-heggarty-1865",
     "firstName": "Archie",
     "lastName": "Heggarty",
-    "born": "1865",
+    "born": "1884",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4786702",
+      "https://en.wikipedia.org/wiki/Archie_Heggarty"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89531,11 +89870,13 @@
     "id": "william-holmes-1865",
     "firstName": "William",
     "lastName": "Holmes",
-    "born": "1865",
+    "born": "1889",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q8012447",
+      "https://en.wikipedia.org/wiki/William_Holmes_(footballer)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89543,11 +89884,13 @@
     "id": "fred-pentland-1865-2",
     "firstName": "Fred",
     "lastName": "Pentland",
-    "born": "1865",
+    "born": "1883-07-29",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q2476354",
+      "https://en.wikipedia.org/wiki/Fred_Pentland"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89555,11 +89898,13 @@
     "id": "archie-sproson-1865",
     "firstName": "Archie",
     "lastName": "Sproson",
-    "born": "1865",
+    "born": "1890",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q4786796",
+      "https://en.wikipedia.org/wiki/Archie_Sproson"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89579,11 +89924,13 @@
     "id": "enos-whittaker-1865",
     "firstName": "Enos",
     "lastName": "Whittaker",
-    "born": "1865",
+    "born": "1888",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season",
+      "https://www.wikidata.org/wiki/Q5379439",
+      "https://en.wikipedia.org/wiki/Enos_Whittaker"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89818,11 +90165,13 @@
     "id": "william-hunter-1865-3",
     "firstName": "William",
     "lastName": "Hunter",
-    "born": "1865",
+    "born": "1888",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_United_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_United_F.C._season",
+      "https://www.wikidata.org/wiki/Q8012691",
+      "https://en.wikipedia.org/wiki/William_Hunter_(footballer,_born_1887)"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Manchester_United_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89830,13 +90179,15 @@
     "id": "tommy-barber-1865",
     "firstName": "Tommy",
     "lastName": "Barber",
-    "born": "1865",
+    "born": "1888-02-20",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Aston_Villa_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q16030963",
+      "https://en.wikipedia.org/wiki/Tommy_Barber"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Aston_Villa_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -89856,11 +90207,13 @@
     "id": "andy-ducat-1865",
     "firstName": "Andy",
     "lastName": "Ducat",
-    "born": "1865",
+    "born": "1886-02-16",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q504527",
+      "https://en.wikipedia.org/wiki/Andy_Ducat"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Aston_Villa_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
@@ -89997,12 +90350,14 @@
     "id": "ted-hanney-1865",
     "firstName": "Ted",
     "lastName": "Hanney",
-    "born": "1865",
+    "born": "1889-01-19",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_City_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q347913",
+      "https://en.wikipedia.org/wiki/Ted_Hanney"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Manchester_City_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90010,12 +90365,14 @@
     "id": "jimmy-hindmarsh-1865",
     "firstName": "Jimmy",
     "lastName": "Hindmarsh",
-    "born": "1865",
+    "born": "1885",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_City_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q6200375",
+      "https://en.wikipedia.org/wiki/Jimmy_Hindmarsh"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Manchester_City_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90036,12 +90393,14 @@
     "id": "albert-fairclough-1865",
     "firstName": "Albert",
     "lastName": "Fairclough",
-    "born": "1865",
+    "born": "1891-10-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_City_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q4710182",
+      "https://en.wikipedia.org/wiki/Albert_Fairclough"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Manchester_City_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90166,11 +90525,13 @@
     "id": "ronnie-sewell-1865",
     "firstName": "Ronnie",
     "lastName": "Sewell",
-    "born": "1865",
+    "born": "1890-07-19",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1914_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7365986",
+      "https://en.wikipedia.org/wiki/Ronnie_Sewell"
     ],
     "notes": "R-94: named on 1914_FA_Cup_final (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90178,11 +90539,13 @@
     "id": "tom-bamford-1865",
     "firstName": "Tom",
     "lastName": "Bamford",
-    "born": "1865",
+    "born": "1887",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1914_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7814855",
+      "https://en.wikipedia.org/wiki/Tom_Bamford"
     ],
     "notes": "R-94: named on 1914_FA_Cup_final (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90190,11 +90553,13 @@
     "id": "billy-watson-1865",
     "firstName": "Billy",
     "lastName": "Watson",
-    "born": "1865",
+    "born": "1890-09-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1914_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4913446",
+      "https://en.wikipedia.org/wiki/Billy_Watson_(footballer,_born_1890)"
     ],
     "notes": "R-94: named on 1914_FA_Cup_final (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90202,11 +90567,13 @@
     "id": "billy-nesbitt-1865",
     "firstName": "Billy",
     "lastName": "Nesbitt",
-    "born": "1865",
+    "born": "1891-11-22",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1914_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4913094",
+      "https://en.wikipedia.org/wiki/Billy_Nesbitt"
     ],
     "notes": "R-94: named on 1914_FA_Cup_final (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90226,11 +90593,13 @@
     "id": "teddy-hodgson-1865",
     "firstName": "Teddy",
     "lastName": "Hodgson",
-    "born": "1865",
+    "born": "1885",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1914_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7694028",
+      "https://en.wikipedia.org/wiki/Teddy_Hodgson"
     ],
     "notes": "R-94: named on 1914_FA_Cup_final (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90251,12 +90620,14 @@
     "id": "james-dow-1865",
     "firstName": "James",
     "lastName": "Dow",
-    "born": "1865",
+    "born": "1889-03-27",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Huddersfield_Town_A.F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q6132794",
+      "https://en.wikipedia.org/wiki/James_Dow_(footballer)"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90264,12 +90635,14 @@
     "id": "norman-holmes-1865",
     "firstName": "Norman",
     "lastName": "Holmes",
-    "born": "1865",
+    "born": "1891",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Huddersfield_Town_A.F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q7052352",
+      "https://en.wikipedia.org/wiki/Norman_Holmes_(footballer)"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90303,12 +90676,14 @@
     "id": "larrett-roebuck-1865",
     "firstName": "Larrett",
     "lastName": "Roebuck",
-    "born": "1865",
+    "born": "1889-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Huddersfield_Town_A.F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q6489803",
+      "https://en.wikipedia.org/wiki/Larrett_Roebuck"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90342,12 +90717,14 @@
     "id": "thomas-elliott-1865",
     "firstName": "Thomas",
     "lastName": "Elliott",
-    "born": "1865",
+    "born": "1890-04-06",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Huddersfield_Town_A.F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q7789325",
+      "https://en.wikipedia.org/wiki/Thomas_Elliott_(footballer)"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90355,12 +90732,14 @@
     "id": "ernie-islip-1865",
     "firstName": "Ernie",
     "lastName": "Islip",
-    "born": "1865",
+    "born": "1892-10-10",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Huddersfield_Town_A.F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5394539",
+      "https://en.wikipedia.org/wiki/Ernie_Islip"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90421,12 +90800,14 @@
     "id": "frank-grayer-1865",
     "firstName": "Frank",
     "lastName": "Grayer",
-    "born": "1865",
+    "born": "1890-02-13",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Liverpool_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Liverpool_F.C._season",
+      "https://www.wikidata.org/wiki/Q10480856",
+      "https://en.wikipedia.org/wiki/Frank_Grayer"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Liverpool_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90460,12 +90841,14 @@
     "id": "sam-speakman-1865",
     "firstName": "Sam",
     "lastName": "Speakman",
-    "born": "1865",
+    "born": "1884-08-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Liverpool_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Liverpool_F.C._season",
+      "https://www.wikidata.org/wiki/Q7408190",
+      "https://en.wikipedia.org/wiki/Sam_Speakman"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Liverpool_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90473,13 +90856,15 @@
     "id": "wilf-woodcock-1865",
     "firstName": "Wilf",
     "lastName": "Woodcock",
-    "born": "1865",
+    "born": "1892-02-15",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_United_F.C._season",
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal"
+      "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal",
+      "https://www.wikidata.org/wiki/Q8001696",
+      "https://en.wikipedia.org/wiki/Wilf_Woodcock"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Manchester_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90487,13 +90872,15 @@
     "id": "frank-knowles-1865",
     "firstName": "Frank",
     "lastName": "Knowles",
-    "born": "1865",
+    "born": "1891-05",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_United_F.C._season",
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal"
+      "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal",
+      "https://www.wikidata.org/wiki/Q253984",
+      "https://en.wikipedia.org/wiki/Frank_Knowles"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Manchester_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90501,13 +90888,15 @@
     "id": "arthur-potts-1865",
     "firstName": "Arthur",
     "lastName": "Potts",
-    "born": "1865",
+    "born": "1888-06-26",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Manchester_United_F.C._season",
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal"
+      "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal",
+      "https://www.wikidata.org/wiki/Q4800010",
+      "https://en.wikipedia.org/wiki/Arthur_Potts_(footballer)"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Manchester_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90529,12 +90918,14 @@
     "id": "bob-evans-1865-2",
     "firstName": "Bob",
     "lastName": "Evans",
-    "born": "1865",
+    "born": "1881-08",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4932383",
+      "https://en.wikipedia.org/wiki/Bob_Evans_(footballer)"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90542,12 +90933,14 @@
     "id": "stan-hauser-1865",
     "firstName": "Stan",
     "lastName": "Hauser",
-    "born": "1865",
+    "born": "1890-07-20",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q7597680",
+      "https://en.wikipedia.org/wiki/Stan_Hauser"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90568,12 +90961,14 @@
     "id": "arthur-stanton-1865",
     "firstName": "Arthur",
     "lastName": "Stanton",
-    "born": "1865",
+    "born": "1892",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4800359",
+      "https://en.wikipedia.org/wiki/Arthur_Stanton"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90594,12 +90989,14 @@
     "id": "ernie-edwards-1865",
     "firstName": "Ernie",
     "lastName": "Edwards",
-    "born": "1865",
+    "born": "1892-02-17",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5394462",
+      "https://en.wikipedia.org/wiki/Ernie_Edwards_(footballer)"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90620,12 +91017,14 @@
     "id": "bill-hastings-1865-2",
     "firstName": "Bill",
     "lastName": "Hastings",
-    "born": "1865",
+    "born": "1888-08-22",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q4909346",
+      "https://en.wikipedia.org/wiki/Bill_Hastings_(footballer)"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90633,12 +91032,14 @@
     "id": "frank-hodges-1865",
     "firstName": "Frank",
     "lastName": "Hodges",
-    "born": "1865",
+    "born": "1891-01-20",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q5487275",
+      "https://en.wikipedia.org/wiki/Frank_Hodges_(footballer)"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90646,12 +91047,14 @@
     "id": "peter-neilson-1865",
     "firstName": "Peter",
     "lastName": "Neilson",
-    "born": "1865",
+    "born": "1890",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q7176063",
+      "https://en.wikipedia.org/wiki/Peter_Neilson_(footballer)"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90659,12 +91062,14 @@
     "id": "tom-pointon-1865",
     "firstName": "Tom",
     "lastName": "Pointon",
-    "born": "1865",
+    "born": "1890",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_Birmingham_F.C._season",
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Birmingham_F.C._season",
+      "https://www.wikidata.org/wiki/Q7817250",
+      "https://en.wikipedia.org/wiki/Tom_Pointon"
     ],
     "notes": "R-94: named on 1913%E2%80%9314_Birmingham_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90698,11 +91103,13 @@
     "id": "horace-barnes-1865",
     "firstName": "Horace",
     "lastName": "Barnes",
-    "born": "1865",
+    "born": "1891-01-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q5901509",
+      "https://en.wikipedia.org/wiki/Horace_Barnes"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Manchester_City_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90710,11 +91117,13 @@
     "id": "jack-brennan-1865",
     "firstName": "Jack",
     "lastName": "Brennan",
-    "born": "1865",
+    "born": "1892-12-13",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_City_F.C._season",
+      "https://www.wikidata.org/wiki/Q15987596",
+      "https://en.wikipedia.org/wiki/Jack_Brennan_(footballer,_born_1892)"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Manchester_City_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90770,11 +91179,13 @@
     "id": "harry-nash-1865",
     "firstName": "Harry",
     "lastName": "Nash",
-    "born": "1865",
+    "born": "1892-04-10",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q57241800",
+      "https://en.wikipedia.org/wiki/Harry_Nash"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Aston_Villa_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90807,11 +91218,13 @@
     "id": "howard-humphries-1865",
     "firstName": "Howard",
     "lastName": "Humphries",
-    "born": "1865",
+    "born": "1888-02",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Aston_Villa_F.C._season",
+      "https://www.wikidata.org/wiki/Q5919932",
+      "https://en.wikipedia.org/wiki/Howard_Humphries"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Aston_Villa_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90935,11 +91348,13 @@
     "id": "ted-davis-1865",
     "firstName": "Ted",
     "lastName": "Davis",
-    "born": "1865",
+    "born": "1892",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q7693126",
+      "https://en.wikipedia.org/wiki/Ted_Davis_(footballer)"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90947,11 +91362,13 @@
     "id": "jim-baker-1865",
     "firstName": "Jim",
     "lastName": "Baker",
-    "born": "1865",
+    "born": "1891-11-15",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5564436",
+      "https://en.wikipedia.org/wiki/Jim_Baker_(footballer)"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90959,11 +91376,13 @@
     "id": "sidney-james-1865",
     "firstName": "Sidney",
     "lastName": "James",
-    "born": "1865",
+    "born": "1891",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q7509157",
+      "https://en.wikipedia.org/wiki/Sidney_James_(footballer)"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -90983,11 +91402,13 @@
     "id": "ralph-rodgerson-1865",
     "firstName": "Ralph",
     "lastName": "Rodgerson",
-    "born": "1865",
+    "born": "1892-12-30",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q7288031",
+      "https://en.wikipedia.org/wiki/Ralph_Rodgerson"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91019,11 +91440,13 @@
     "id": "george-richardson-1865",
     "firstName": "George",
     "lastName": "Richardson",
-    "born": "1865",
+    "born": "1891-12-04",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Huddersfield_Town_A.F.C._season",
+      "https://www.wikidata.org/wiki/Q5543864",
+      "https://en.wikipedia.org/wiki/George_Richardson_(footballer,_born_1891)"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Huddersfield_Town_A.F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91104,11 +91527,13 @@
     "id": "charlie-hafekost-1865",
     "firstName": "Charlie",
     "lastName": "Hafekost",
-    "born": "1865",
+    "born": "1890-03-22",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Liverpool_F.C._season",
+      "https://www.wikidata.org/wiki/Q16005808",
+      "https://en.wikipedia.org/wiki/Charlie_Hafekost"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Liverpool_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91130,11 +91555,13 @@
     "id": "walter-wadsworth-1865",
     "firstName": "Walter",
     "lastName": "Wadsworth",
-    "born": "1865",
+    "born": "1890-10-07",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Liverpool_F.C._season",
+      "https://www.wikidata.org/wiki/Q7966368",
+      "https://en.wikipedia.org/wiki/Walter_Wadsworth"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Liverpool_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91142,12 +91569,14 @@
     "id": "joe-norton-1865",
     "firstName": "Joe",
     "lastName": "Norton",
-    "born": "1865",
+    "born": "1890",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Manchester_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal"
+      "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal",
+      "https://www.wikidata.org/wiki/Q6211573",
+      "https://en.wikipedia.org/wiki/Joe_Norton_(footballer)"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Manchester_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91168,12 +91597,14 @@
     "id": "bill-brelsford-1865",
     "firstName": "Bill",
     "lastName": "Brelsford",
-    "born": "1865",
+    "born": "1885",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q4908253",
+      "https://en.wikipedia.org/wiki/Bill_Brelsford"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91194,12 +91625,14 @@
     "id": "jack-english-1865",
     "firstName": "Jack",
     "lastName": "English",
-    "born": "1865",
+    "born": "1886-12-13",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6112355",
+      "https://en.wikipedia.org/wiki/Jack_English_(footballer,_born_1886)"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91207,12 +91640,14 @@
     "id": "robert-evans-1865",
     "firstName": "Robert",
     "lastName": "Evans",
-    "born": "1865",
+    "born": "1885-11-21",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7344132",
+      "https://en.wikipedia.org/wiki/Robert_Evans_(footballer,_born_1885)"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91220,12 +91655,14 @@
     "id": "stan-fazackerley-1865",
     "firstName": "Stan",
     "lastName": "Fazackerley",
-    "born": "1865",
+    "born": "1891-10-03",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7597627",
+      "https://en.wikipedia.org/wiki/Stan_Fazackerley"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91233,12 +91670,14 @@
     "id": "harold-gough-1865",
     "firstName": "Harold",
     "lastName": "Gough",
-    "born": "1865",
+    "born": "1890-12-31",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q5660835",
+      "https://en.wikipedia.org/wiki/Harold_Gough"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91246,12 +91685,14 @@
     "id": "fred-hawley-1865",
     "firstName": "Fred",
     "lastName": "Hawley",
-    "born": "1865",
+    "born": "1890-07-28",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q10469972",
+      "https://en.wikipedia.org/wiki/Fred_Hawley"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91272,12 +91713,14 @@
     "id": "ted-hufton-1865",
     "firstName": "Ted",
     "lastName": "Hufton",
-    "born": "1865",
+    "born": "1892-11-25",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q869764",
+      "https://en.wikipedia.org/wiki/Ted_Hufton"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91298,12 +91741,14 @@
     "id": "wally-masterman-1865",
     "firstName": "Wally",
     "lastName": "Masterman",
-    "born": "1865",
+    "born": "1888-01-29",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7963426",
+      "https://en.wikipedia.org/wiki/Wally_Masterman"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91325,12 +91770,14 @@
     "id": "tom-richardson-1865",
     "firstName": "Tom",
     "lastName": "Richardson",
-    "born": "1865",
+    "born": "1891",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q7817372",
+      "https://en.wikipedia.org/wiki/Tom_Richardson_(footballer)"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
@@ -91364,12 +91811,14 @@
     "id": "jack-thompson-1865",
     "firstName": "Jack",
     "lastName": "Thompson",
-    "born": "1865",
+    "born": "1892-07-22",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Sheffield_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1915_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1915_FA_Cup_final",
+      "https://www.wikidata.org/wiki/Q6115475",
+      "https://en.wikipedia.org/wiki/Jack_Thompson_(footballer,_born_1892)"
     ],
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },

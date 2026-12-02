@@ -17,3 +17,17 @@
 - 93 men of the latest seasons (index 924-1016 of the earliest-season order) not queried; a variant pass (Jimmy/James, Billy/William, Bert/Albert) and a pass with Wikipedia player-list pages would reach part of the 557 with no item.
 - Wikidata items for the 1880s births often have year precision only; those rows give a year.
 - 8 same-item pairs (two staged ids for one Wikidata man) are dedupe candidates; not listed here.
+
+## Fold (R-145, 2026-12-02)
+- `incoming/R-145/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 455 new, 0 identical, 9 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'william-locker-1865', 'born', '"1866-02-16"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'jimmy-owen-1865', 'born', '"1864"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'bobby-smith-1865', 'born', '"1870"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'billy-forrester-1865', 'born', '"1869"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'george-ross-1865', 'born', '"1869-11-29"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'harry-fletcher-1865', 'born', '"1873-06-13"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'george-layton-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'bob-birkett-1865', 'born', '"1874-11-17"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'bob-birkett-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
