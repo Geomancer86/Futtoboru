@@ -1,0 +1,74 @@
+[
+ {
+  "id": "robert-richey-1865",
+  "firstName": "Robert",
+  "lastName": "Richey",
+  "born": "1865",
+  "country": "ireland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
+  ],
+  "notes": "First president of the FAI, elected 2 September 1921. No birth found (1865 placeholder); his Wikipedia page 404s."
+ },
+ {
+  "id": "jack-ryder-1865",
+  "firstName": "Jack",
+  "lastName": "Ryder",
+  "born": "1865",
+  "country": "ireland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
+  ],
+  "notes": "First general secretary of the FAI 1921-35 (first full-time from 1928), died November 1935. Wikidata's Jack Ryder (b. 1889-08-08) is an Australian cricketer, not him; birth unknown (placeholder)."
+ },
+ {
+  "id": "dudley-hussey-1865",
+  "firstName": "Dudley",
+  "lastName": "Hussey",
+  "born": "1865",
+  "country": "ireland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leinster_Football_Association"
+  ],
+  "notes": "Dudley T. Hussey of Bohemians, first honorary secretary of the Leinster FA from 27 October 1892. Birth unknown (placeholder)."
+ },
+ {
+  "id": "john-lumsden-1865",
+  "firstName": "John",
+  "lastName": "Lumsden",
+  "born": "1865",
+  "country": "ireland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_James%27s_Gate_F.C."
+  ],
+  "notes": "Dr John Lumsden, Guinness brewery medical officer, prime mover of St James's Gate F.C. (1902). Wikidata Q6245525 'John Lumsden, Irish physician' b. 1869-11-14 is probably him but was not tied to a Wikipedia article here, so not used."
+ },
+ {
+  "id": "alexander-h-thompson-1865",
+  "firstName": "Alexander",
+  "lastName": "Thompson",
+  "born": "1865",
+  "country": "ireland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Irish_Football_Association"
+  ],
+  "notes": "Alexander H. Thompson, IFA president 1909-12 (from the IFA page via the staged press-1911-ireland-joins-fifa note). Birth unknown."
+ },
+ {
+  "id": "hugh-hegan-1865",
+  "firstName": "Hugh",
+  "lastName": "Hegan",
+  "born": "1865",
+  "country": "ireland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Irish_Football_Association"
+  ],
+  "notes": "Hugh Hegan, IFA president 1912-14 (IFA page via the staged press-1911-ireland-joins-fifa note). Birth unknown."
+ }
+]

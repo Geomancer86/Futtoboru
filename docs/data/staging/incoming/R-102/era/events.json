@@ -1,0 +1,1273 @@
+[
+ {
+  "id": "press-1901-irish-league-1900-01",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1901-03-16",
+  "effective": "1901-03-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1901-irish-league-1900-01",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1900-01. Distillery champions, third title: P10 W7 D2 L1, 33-10, 16 pts; Glentoran 15, Celtic 10, Cliftonville 10, Linfield 8, Derry Celtic 1. Season 1 Sep 1900 to 16 Mar 1901, six clubs; Derry Celtic elected (first Derry side since 1892-93), Royal Scots had left. Distillery beat Derry Celtic 9-0. Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1901-irish-league-1901-02",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1901-12-14",
+  "effective": "1901-12-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1901-irish-league-1901-02",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1901-02. Linfield champions, sixth title: P14 W12 L2, 38-10, 24 pts; Glentoran 21, Distillery 19, Cliftonville 16, Belfast Celtic 12, Derry Celtic 12, Ulster 7, St Columb's Court 1 (withdrew). Season 31 Aug to 14 Dec 1901, eight clubs; St Columb's Court new, Ulster back. Wikipedia lists Belfast Celtic above Derry Celtic on equal points (goal ratios 0.880 v 0.885). Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1903-irish-league-1902-03",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1903-03-21",
+  "effective": "1903-03-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1903-irish-league-1902-03",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1902-03. Distillery champions, fourth title: P14 W9 D2 L3, 34-20, 20 pts; Linfield 19, Glentoran 17, Belfast Celtic 16, Derry Celtic 12, Cliftonville 11 (2 points deducted), Bohemians 9, Ulster 6 (withdrew). Season 30 Aug 1902 to 21 Mar 1903. Bohemians, newly elected, were the first Dublin club in the league. Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1904-irish-league-1903-04",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1904-04-25",
+  "effective": "1904-04-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1904-irish-league-1903-04",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1903%E2%80%9304_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1903-04. Linfield champions, seventh title and unbeaten (P14 W12 D2, 47-9, 26 pts); Distillery 20, Glentoran 20, Belfast Celtic 12, Cliftonville 12, Bohemians 11, Derry Celtic 8, King's Own Scottish Borderers 3 (withdrew). Season 29 Aug 1903 to 25 Apr 1904. Ulster left for good; the army side KOSB took its place and played every match away (no ground). Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1905-irish-league-1904-05",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1905-04-01",
+  "effective": "1905-04-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1905-irish-league-1904-05",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1904-05. Glentoran champions, third title, after a play-off: level with Belfast Celtic on 21 points (each P14 W9 D3 L2), Glentoran won the play-off 3-1 on 1 Apr 1905 at Grosvenor Park (Kirkwood, Doherty, Leonard; Clarke for Celtic), 2,500. Then Linfield 16, Distillery 15, Cliftonville 13, Shelbourne 13, Derry Celtic 7, Bohemians 6. League 3 Sep 1904 to 1 Mar 1905. Shelbourne, second Dublin club, took KOSB's place. Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1906-irish-league-1905-06",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1906-06-01",
+  "effective": "1906-06-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1906-irish-league-1905-06",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1905-06. Cliftonville and Distillery shared the title (first title for Cliftonville, fifth for Distillery): both 19 points (Cliftonville P14 W7 D5 L2 19-8; Distillery W8 D3 L3 20-13). Play-off 26 May 1906 at Windsor Park 0-0, replay 30 May at Grosvenor Park 2-2 (Waddell, Robertson; Donnelly, McAlpine); in June 1906 the League declared them joint champions. Then Linfield 17, Belfast Celtic 15, Bohemians 12, Shelbourne 12, Derry Celtic 11, Glentoran 7. Season 2 Sep 1905 to 30 May 1906. Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1907-irish-league-1906-07",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-05-15",
+  "effective": "1907-05-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-irish-league-1906-07",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1906%E2%80%9307_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1906-07. Linfield champions, eighth title: P14 W10 D3 L1, 30-9, 23 pts; Shelbourne 19 (best Dublin finish), Distillery 16, Cliftonville 14, Bohemians 13, Belfast Celtic 11, Glentoran 9, Derry Celtic 7. Season 1 Sep 1906 to 15 May 1907. Linfield 7-0 Shelbourne was the biggest home win. Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1908-irish-league-1907-08",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-05-16",
+  "effective": "1908-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-irish-league-1907-08",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1907-08. Linfield champions, ninth title (second running): P14 W10 D2 L2, 31-15, 22 pts; Cliftonville 17, Glentoran 17, Distillery 14, Shelbourne 14, Belfast Celtic 13, Derry Celtic 9, Bohemians 6. Season 17 Sep 1907 to 16 May 1908. Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1909-irish-league-1908-09",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-05-15",
+  "effective": "1909-05-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-irish-league-1908-09",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1908%E2%80%9309_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1908-09. Linfield champions, tenth title (third running): P14 W10 D1 L3, 27-13, 21 pts; Glentoran 19, Shelbourne 14, Distillery 13, Bohemians 13 (12 played), Belfast Celtic 10 (13 played), Cliftonville 10 (13 played), Derry Celtic 8. Belfast Celtic-Bohemians and Cliftonville-Bohemians were not played. Season 15 Sep 1908 to 15 May 1909. Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1910-irish-league-1909-10",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-01-22",
+  "effective": "1910-01-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-irish-league-1909-10",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1909-10. Cliftonville champions, second title and the first outright: P14 W8 D4 L2, 25-15, 20 pts; Belfast Celtic 18, Linfield 15, Distillery 13, Derry Celtic 13, Bohemians 11, Glentoran 11, Shelbourne 11. Season 4 Sep 1909 to 22 Jan 1910. Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1911-irish-league-1910-11",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-01-23",
+  "effective": "1911-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-irish-league-1910-11",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1910-11. Linfield champions, eleventh title, after a play-off: level with Glentoran on 22 points, Linfield won the test match 3-2 on 23 Jan 1911 at Solitude before 10,000. Table: Linfield P14 W9 D4 L1 29-11; Glentoran W10 D2 L2 39-12; Belfast Celtic 15, Cliftonville 14, Derry Celtic 14, Shelbourne 10, Distillery 9, Bohemians 6 (listed as withdrew/relegated). Season 3 Sep 1910 to 23 Jan 1911. Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1911-irish-league-1911-12",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-12-23",
+  "effective": "1911-12-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-irish-league-1911-12",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1911-12. Glentoran champions, fourth title: P14 W11 D2 L1, 45-13, 24 pts; Distillery 21, Belfast Celtic 20, Linfield 16, Derry Celtic 11, Shelbourne 7, Cliftonville 7, Glenavon 6. Season 2 Sep to 23 Dec 1911. Bohemians (members since 1902) did not play; Glenavon, the Irish Junior League champions, took their place, the first Irish League club from outside a city (Wikipedia's wording). Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1912-irish-league-1912-13",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-12-26",
+  "effective": "1912-12-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-irish-league-1912-13",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1912-13. Glentoran champions, fifth title: ten clubs, P18 W12 D2 L4, 37-16, 26 pts; Distillery 24, Linfield 23, Glenavon 20, Cliftonville 19, Bohemians 18, Belfast Celtic 18, Shelbourne 18, Derry Celtic 9, Tritonville 5; Derry Celtic and Tritonville relegated. Season 7 Sep to 26 Dec 1912. Bohemians returned and Tritonville (Dublin) was elected with them. The page shows Belfast Celtic playing all 18 games: no 1912 league withdrawal is printed. Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1913-irish-league-1913-14",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-12-25",
+  "effective": "1913-12-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-irish-league-1913-14",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1913-14. Linfield champions, twelfth title: P14 W11 D2 L1, 32-13, 24 pts; Glentoran 19, Belfast Celtic 17, Distillery 16, Shelbourne 14, Glenavon 10, Bohemians 6, Cliftonville 6. Season 6 Sep to 25 Dec 1913. Derry Celtic and Tritonville did not compete: back to eight clubs. Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1914-irish-league-1914-15",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-12-12",
+  "effective": "1914-12-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-irish-league-1914-15",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1914-15. Belfast Celtic champions, second title and the last before the war: P14 W10 D3 L1, 24-7, 23 pts; Glentoran 21, Linfield 17, Distillery 15, Shelbourne 15, Glenavon 11, Cliftonville 9, Bohemians 1. Season 5 Sep to 12 Dec 1914. The league did not play again until 1919-20. Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1919-irish-league-1919-20",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1919-12-06",
+  "effective": "1919-12-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1919-irish-league-1919-20",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_League",
+   "https://en.wikipedia.org/wiki/Irish_Football_League"
+  ],
+  "notes": "Irish League 1919-20. Belfast Celtic champions, third title: P14 W10 D3 L1, 27-6, 23 pts; Distillery 20, Glentoran 19, Shelbourne 13, Linfield 12, Glenavon 10, Cliftonville 9, Bohemians 6. Season 30 Aug to 6 Dec 1919, same eight clubs as 1914-15 after the four-year suspension. Belfast Celtic, Shelbourne and Bohemians then withdrew (see the 1920 withdrawal event). Source tables: Wikipedia season page (cites rsssf.com)."
+ },
+ {
+  "id": "press-1901-irish-cup-final-1900-01",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1901-04-13",
+  "effective": "1901-04-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1901-irish-cup-final-1900-01",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1900%E2%80%9301_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1900-01. Cliftonville 1-0 Freebooters, Grosvenor Park, Belfast, 5,500. Cliftonville's fifth Cup; a Dublin club in the final. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1902-irish-cup-final-1901-02",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1902-03-15",
+  "effective": "1902-03-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1902-irish-cup-final-1901-02",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1901%E2%80%9302_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1901-02. Linfield 5-1 Distillery, Solitude, Belfast, 8,000. Linfield's seventh Cup. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1903-irish-cup-final-1902-03",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1903-03-14",
+  "effective": "1903-03-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1903-irish-cup-final-1902-03",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1902-03. Distillery 3-1 Bohemians, Dalymount Park, Dublin, 6,000. First final played in Dublin; Distillery's seventh Cup. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1904-irish-cup-final-1903-04",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1904-03-17",
+  "effective": "1904-03-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1904-irish-cup-final-1903-04",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1903%E2%80%9304_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1903-04. Linfield 5-1 Derry Celtic, Grosvenor Park, Belfast, 6,000. Linfield's eighth Cup. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1905-irish-cup-final-1904-05",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1905-03-11",
+  "effective": "1905-03-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1905-irish-cup-final-1904-05",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1904-05. Distillery 3-0 Shelbourne, Solitude, Belfast, 12,000. Distillery's eighth Cup; Shelbourne's first final. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1906-irish-cup-final-1905-06",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1906-04-28",
+  "effective": "1906-04-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1906-irish-cup-final-1905-06",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1905-06. Shelbourne 2-0 Belfast Celtic, Dalymount Park, Dublin, 8,000 (James Owens scored both, per the Shelbourne page). First Southern club to win the Cup. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1907-irish-cup-final-1906-07",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1907-04-20",
+  "effective": "1907-04-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1907-irish-cup-final-1906-07",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1906%E2%80%9307_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1906-07. Cliftonville v Shelbourne: 0-0 at Celtic Park, Belfast on 23 Mar 1907 (12,900); Cliftonville won the replay 1-0 at Dalymount Park, Dublin, on 20 Apr 1907 (10,000). Cliftonville's sixth Cup. Date given is the replay. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1908-irish-cup-final-1907-08",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1908-03-28",
+  "effective": "1908-03-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1908-irish-cup-final-1907-08",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1907%E2%80%9308_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1907-08. Bohemians v Shelbourne, both Dublin clubs: 1-1 on 21 Mar 1908 at Dalymount Park (8,000; Sloan for Bohemians, Bill Lacey for Shelbourne); Bohemians won the replay 3-1 on 28 Mar 1908 (9,000; R. Hooper and W. Hooper for Bohemians, James Owens for Shelbourne). Bohemians' first Cup, the only all-Dublin final; the Leinster FA later cited the gate money from this tie in its grievances against the IFA. The Irish Cup list leaves the venue blank; the season page says Dalymount Park. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1909-irish-cup-final-1908-09",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1909-04-10",
+  "effective": "1909-04-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1909-irish-cup-final-1908-09",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1908%E2%80%9309_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1908-09. Cliftonville v Bohemians: 0-0 at Windsor Park on 3 Apr 1909 (3,000); Cliftonville won the replay 2-1 at Dalymount Park on 10 Apr 1909 (15,000). Cliftonville's seventh Cup. Date given is the replay. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1910-irish-cup-final-1909-10",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1910-03-26",
+  "effective": "1910-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1910-irish-cup-final-1909-10",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1909-10. Distillery 1-0 Cliftonville, The Oval, Belfast, 10,000. Distillery's ninth Cup. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1911-irish-cup-final-1910-11",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-04-15",
+  "effective": "1911-04-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-irish-cup-final-1910-11",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1910-11. Shelbourne v Bohemians: 0-0 at Dalymount Park on 25 Mar 1911 (16,000, an all-Dublin final); Shelbourne won the replay 2-1 on 15 Apr 1911 (venue not listed). Shelbourne's second Cup. Date given is the replay. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1913-irish-cup-final-1912-13",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-03-29",
+  "effective": "1913-03-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-irish-cup-final-1912-13",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1912-13. Linfield 2-0 Glentoran, Celtic Park, Belfast, 20,000; goals McNeill and McEwan, referee G. H. MacKenzie (Glasgow). Linfield's tenth Cup. Path: first round Linfield 4-0 Cliftonville, quarter-final 4-0 Derry Guilds, semi-final 4-1 Tritonville; Glentoran beat Belfast Celtic 5-1 in the other semi-final. No line-ups printed. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1914-irish-cup-final-1913-14",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-03-28",
+  "effective": "1914-03-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-irish-cup-final-1913-14",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1913%E2%80%9314_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1913-14. Glentoran 3-1 Linfield, Grosvenor Park, Belfast, 20,000. Glentoran's first Cup. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1915-irish-cup-final-1914-15",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-03-27",
+  "effective": "1915-03-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-irish-cup-final-1914-15",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1914-15. Linfield 1-0 Belfast Celtic, Solitude, Belfast, 20,000. Linfield's eleventh Cup, the last final before the league was suspended. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1916-irish-cup-final-1915-16",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1916-04-01",
+  "effective": "1916-04-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1916-irish-cup-final-1915-16",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1915%E2%80%9316_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1915-16. Linfield v Glentoran: 1-1 at Celtic Park on 25 Mar 1916; Linfield won the replay 1-0 at Grosvenor Park on 1 Apr 1916. Linfield's twelfth Cup, won in wartime (the Irish Cup was played throughout the war while the league was replaced by the Belfast and District League). Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1917-irish-cup-final-1916-17",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1917-03-31",
+  "effective": "1917-03-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1917-irish-cup-final-1916-17",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1916%E2%80%9317_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1916-17. Glentoran 2-0 Belfast Celtic, Windsor Park, Belfast, 20,000. Glentoran's second Cup. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1918-irish-cup-final-1917-18",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1918-04-24",
+  "effective": "1918-04-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1918-irish-cup-final-1917-18",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1917%E2%80%9318_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1917-18. Belfast Celtic v Linfield: 0-0 at The Oval on 30 Mar 1918 (17,500), 0-0 at Solitude on 13 Apr (14,000), Belfast Celtic won the second replay 2-0 at Grosvenor Park on 24 Apr 1918 (11,000; Foye own goal and Stewart); referee William Cowan throughout. Belfast Celtic's first Cup. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1919-irish-cup-final-1918-19",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1919-04-07",
+  "effective": "1919-04-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1919-irish-cup-final-1918-19",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1918%E2%80%9319_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup final 1918-19. Linfield v Glentoran: 1-1 at Celtic Park on 29 Mar 1919 (18,000), 0-0 at Grosvenor Park on 5 Apr, Linfield won the second replay 2-1 at Solitude on 7 Apr 1919. Linfield's thirteenth Cup. Wikipedia prints no line-ups for this final."
+ },
+ {
+  "id": "press-1912-irish-cup-split-linfield-awarded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-03-01",
+  "effective": "1912-03-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-irish-cup-split-linfield-awarded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Irish_Cup"
+  ],
+  "notes": "Irish Cup 1911-12 left unfinished and Linfield declared winners (their ninth Cup). The IFA put the new Irish League Second Division ('junior') clubs in the Cup draw although they wanted the Steel & Sons Cup; they were refused and withdrew, so in the first round only St James's Gate and Dublin University did not (Irish Cup page: all other clubs withdrew). Second round: Bohemians 2-3 Linfield, Glenavon 1-2 Derry Celtic, Glentoran 3-2 Distillery, Belfast Celtic 0-1 Cliftonville, Shelbourne 1-0 St James's Gate; third round Glentoran 4-0 Derry Celtic. The semi-finals (Shelbourne v Cliftonville, Linfield v Glentoran) were never played: Cliftonville, Glentoran and Shelbourne resigned from the IFA and formed a 'New IFA'. The Cup ran 20 Jan to 2 Mar 1912; the exact date of the award is not printed (month)."
+ },
+ {
+  "id": "press-1912-new-irish-cup-belfast-celtic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-04-20",
+  "effective": "1912-04-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-new-irish-cup-belfast-celtic",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Gold_Cup_(Northern_Ireland)",
+   "https://en.wikipedia.org/wiki/Belfast_Celtic_F.C."
+  ],
+  "notes": "New Irish Cup, the breakaway cup of the 'New IFA' (rounds 23 Mar to 2 Apr 1912): final on 20 Apr 1912 at Grosvenor Park, Belfast, Belfast Celtic 2-0 Glentoran. Linfield entered as 'Belfast Blues' to avoid trouble with the IFA. The split lasted one season and all clubs returned in 1912-13; the cup became the Gold Cup (Belfast Celtic count as first winners). This is the 'Belfast Celtic 1912' story: Celtic stayed in the Irish League (they played all 14 matches in 1911-12 and all 18 in 1912-13); there was no 1912 withdrawal and no 1915 return on the pages read."
+ },
+ {
+  "id": "press-1914-gold-cup-distillery",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1914-04-01",
+  "effective": "1914-04-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1914-gold-cup-distillery",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gold_Cup_(Northern_Ireland)"
+  ],
+  "notes": "Gold Cup revived by the IFA in 1913-14: Distillery won the final on replay 3-2 against Shelbourne; Shelbourne won it in 1914-15 (1-0 v Linfield). Wartime Gold Cups were league-format: Linfield 1915-16, Glentoran 1916-17, Linfield 1917-18 and 1918-19; Distillery won 1919-20 (3-1 v Glentoran). Exact dates not printed."
+ },
+ {
+  "id": "press-1915-irish-league-suspended",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1915-01-01",
+  "effective": "1915-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1915-irish-league-suspended",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Irish_Football_League",
+   "https://en.wikipedia.org/wiki/Linfield_F.C.",
+   "https://en.wikipedia.org/wiki/Belfast_Celtic_F.C.",
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Irish_League"
+  ],
+  "notes": "The Irish League was suspended for the First World War after the 1914-15 season (Belfast Celtic champions); an unofficial Belfast and District League was played 1915-19 and the Irish Cup, County Antrim Shield and Gold Cup went on. Belfast and District League winners printed: Linfield 1915-16 and 1917-18, Belfast Celtic 1918-19 (Belfast Celtic also shared the Belfast City Cup that season); 1916-17 not found. The league resumed in 1919-20 with the same eight clubs. Day not given."
+ },
+ {
+  "id": "press-1919-irish-league-resumes",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1919-08-30",
+  "effective": "1919-08-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1919-irish-league-resumes",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_League"
+  ],
+  "notes": "The Irish League resumed with the 1919-20 season (opening date 30 Aug 1919), the same eight clubs as in 1914-15 and no new entrants, after a four-year suspension."
+ },
+ {
+  "id": "press-1902-bohemians-first-dublin-club-irish-league",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1902-01-01",
+  "effective": "1902-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1902-bohemians-first-dublin-club-irish-league",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1902%E2%80%9303_Irish_League",
+   "https://en.wikipedia.org/wiki/Bohemian_F.C."
+  ],
+  "notes": "Bohemians, newly elected, became the first Dublin club in the Irish League for 1902-03 (members 1902-11 and 1912-20); they finished 7th. Election meeting date not found (year)."
+ },
+ {
+  "id": "press-1902-st-jamess-gate-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1902-01-01",
+  "effective": "1902-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1902-st-jamess-gate-founded",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_James%27s_Gate_F.C."
+  ],
+  "notes": "St James's Gate F.C. founded in 1902 for the Guinness brewery workers at St James's Gate, Dublin; Dr John Lumsden, the brewery medical officer, was the prime mover. Early games at Bellevue Lodge by the Grand Canal near Inchicore. Day not given."
+ },
+ {
+  "id": "press-1903-kosb-join-irish-league",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1903-08-29",
+  "effective": "1903-08-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1903-kosb-join-irish-league",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1903%E2%80%9304_Irish_League"
+  ],
+  "notes": "King's Own Scottish Borderers, a British Army side with no ground, joined the Irish League in 1903-04 (first match day 29 Aug 1903 per the season page) in Ulster's place, played all 14 matches away, finished last on 3 points and were marked as withdrawn; they never returned."
+ },
+ {
+  "id": "press-1904-shelbourne-join-irish-league",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1904-09-03",
+  "effective": "1904-09-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1904-shelbourne-join-irish-league",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1904%E2%80%9305_Irish_League",
+   "https://en.wikipedia.org/wiki/Shelbourne_F.C."
+  ],
+  "notes": "Shelbourne joined the Irish League for 1904-05 (opening date 3 Sep 1904 per the season page), the second Dublin club after Bohemians, taking the place left by KOSB; sixth of eight. They reached the Irish Cup final that season (lost 0-3 to Distillery) and won the Cup in 1906."
+ },
+ {
+  "id": "press-1905-windsor-park-opens",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1905-08-29",
+  "effective": "1905-08-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1905-windsor-park-opens",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Linfield_F.C.",
+   "https://en.wikipedia.org/wiki/Windsor_Park"
+  ],
+  "notes": "Windsor Park, Linfield's new ground in south Belfast, opened with a friendly on 29 Aug 1905 (0-0 v Distillery); the first competitive match followed on 2 Sep 1905, a 1-0 win over Glentoran. The Windsor Park page says the opening match was Linfield v Glentoran (conflict; the Linfield page's wording is followed). Linfield own the land; the IFA runs the stadium."
+ },
+ {
+  "id": "press-1911-glenavon-elected-irish-league",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1911-09-02",
+  "effective": "1911-09-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1911-glenavon-elected-irish-league",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_League",
+   "https://en.wikipedia.org/wiki/Glenavon_F.C."
+  ],
+  "notes": "Glenavon of Lurgan (founded November 1889, champions of the Irish Junior League 1907-08 and 1910-11) took Bohemians' place in the Irish League for 1911-12 (season opened 2 Sep 1911), the first league club from outside Belfast and Derry, and finished last that first season. Bohemians sat out 1911-12 and returned in 1912."
+ },
+ {
+  "id": "press-1912-tritonville-elected-irish-league",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1912-09-07",
+  "effective": "1912-09-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1912-tritonville-elected-irish-league",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_League",
+   "https://en.wikipedia.org/wiki/Tritonville_F.C.",
+   "https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup"
+  ],
+  "notes": "Bohemians returned to the Irish League and Dublin side Tritonville (Sandymount; the 'Red and Blues') was elected with them for 1912-13 (opening day 7 Sep 1912): ten clubs. Tritonville finished last (P18 W2 D1 L15, 27-55, 5 pts) and was relegated with Derry Celtic; neither played in 1913-14. Tritonville also entered the 1912-13 Irish Cup (semi-final, lost 1-4 to Linfield). Its Sunday games on GAA-used grounds drew IFA criticism."
+ },
+ {
+  "id": "press-1913-derry-celtic-leave-irish-league",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-01-01",
+  "effective": "1913-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-derry-celtic-leave-irish-league",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Derry_Celtic_F.C.",
+   "https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_League"
+  ],
+  "notes": "Derry Celtic (St Columb's Hall Celtic), in the league since 1900-01, left the Irish League after 1912-13 (relegated; the lead says 'voted out', the history says it resigned, joined the GAA and never played senior football again). The club played at the Brandywell from 1900. Day not given."
+ },
+ {
+  "id": "press-1913-shelbourne-park",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1913-01-01",
+  "effective": "1913-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1913-shelbourne-park",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shelbourne_F.C."
+  ],
+  "notes": "Shelbourne moved to Shelbourne Park (Ringsend) in 1913, staying until 1949, after setting up the Shelbourne Sports Company in 1912 to build a 25,000-capacity stadium (wound up eleven years later without reaching it). Day not given."
+ },
+ {
+  "id": "press-1920-irish-cup-belfast-celtic-glentoran-expelled",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-03-01",
+  "effective": "1920-03-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-irish-cup-belfast-celtic-glentoran-expelled",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Belfast_Celtic_F.C."
+  ],
+  "notes": "1919-20 Irish Cup (28 Jan to 27 Mar 1920): Shelbourne beat Glenavon 3-0 in one semi-final; in the other Belfast Celtic drew 1-1 with Glentoran, the replay (0-0) was stopped by crowd trouble at Solitude, both clubs were expelled and Shelbourne were declared winners (third Cup). The IFA also fined and suspended Belfast Celtic, which abandoned the 1920-21 season. Exact day of the riot not printed (month)."
+ },
+ {
+  "id": "press-1920-dublin-clubs-and-belfast-celtic-leave-irish-league",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1920-01-01",
+  "effective": "1920-01-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1920-dublin-clubs-and-belfast-celtic-leave-irish-league",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1919%E2%80%9320_Irish_League",
+   "https://en.wikipedia.org/wiki/Belfast_Celtic_F.C.",
+   "https://en.wikipedia.org/wiki/Bohemian_F.C."
+  ],
+  "notes": "After the 1919-20 season Belfast Celtic, Shelbourne and Bohemians withdrew from the Irish League; Wikipedia ties it to the political upheaval of the Irish War of Independence. Belfast Celtic returned in 1924-25 (the 1915 'return' in the batch brief is not on the pages read); Shelbourne and Bohemians joined the League of Ireland in 1921. Month not printed."
+ },
+ {
+  "id": "press-1921-shelbourne-refuse-belfast-replay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-03-17",
+  "effective": "1921-03-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-shelbourne-refuse-belfast-replay",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup",
+   "https://en.wikipedia.org/wiki/Leinster_Football_Association"
+  ],
+  "notes": "1920-21 Irish Cup semi-final: Glenavon 0-0 Shelbourne at Belfast; the IFA ordered the replay for Belfast on 17 Mar 1921 and Shelbourne refused to play, so Glenavon went through. The Leinster FA backed Shelbourne. Glentoran beat Glenavon 2-0 in the final on 26 Mar 1921 at Windsor Park (Crooks, Snape; referee J. Sanderson), their third Cup."
+ },
+ {
+  "id": "press-1921-leinster-fa-leaves-ifa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-06-08",
+  "effective": "1921-06-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-leinster-fa-leaves-ifa",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leinster_Football_Association",
+   "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
+  ],
+  "notes": "The Leinster FA disaffiliated from the IFA, confirmed at a meeting on 8 June 1921, after years of disputes: gate money from Irish Cup ties (especially the 1908 Bohemians v Shelbourne final), the staging of Home Championship games, the view that the IFA favoured Belfast, and Sunday play; Feb 1921 the waving of the Irish tricolour at an Ireland-France international added strain. Its football league (the Free State League, now the League of Ireland) was formed in June 1921. The Leinster FA was founded on 27 Oct 1892 (Wicklow Hotel, Dublin) with Dublin University, Bohemians, Leinster Nomads, Montpelier and St Helen's School; first secretary Dudley T. Hussey."
+ },
+ {
+  "id": "press-1921-fai-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1921-09-02",
+  "effective": "1921-09-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1921-fai-founded",
+   "newsOnly": true
+  },
+  "confidence": "verified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
+  ],
+  "notes": "The Football Association of Ireland was founded in Dublin on 2 Sep 1921 (Leinster FA and the new League of Ireland); first president Robert Richey, first general secretary Jack Ryder (1921-35). FIFA admitted it in 1923 as the Football Association of the Irish Free State; the FAI name returned in 1936."
+ }
+]
