@@ -169,6 +169,8 @@ public final class CommitteeManager {
         }
         List<CommitteeMover> movers = new ArrayList<>();
         int delta = weeklyDelta(club, league, c, from, today, tables, movers);
+        // RET-02g: a man let go against the advice who has done well elsewhere is held against the secretary
+        delta -= com.rndmodgames.futtoboru.engine.contracts.RetainedMemory.weekly(game, club, c, today, movers);
         c.addMovers(byWeight(movers)); // WHY-01a: what moved them, kept for the Committee screen
         int mood = root.fork("committee-week:" + key(club) + ":" + today.toLocalDate()).nextInt(3) - 1;
         // a quiet week: the committee drifts back towards an even temper

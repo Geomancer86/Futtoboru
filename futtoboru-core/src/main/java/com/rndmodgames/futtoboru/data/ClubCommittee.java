@@ -19,6 +19,8 @@ public class ClubCommittee implements Serializable {
 
     /** WHY-01a: the movers kept. */
     public static final int MAX_MOVERS = 6;
+    /** RET-02g: the retained-list regrets kept. */
+    public static final int MAX_REGRETS = 3;
     /** COM-01: the motions kept in the minute book. */
     public static final int MAX_MOTIONS = 12;
 
@@ -59,6 +61,14 @@ public class ClubCommittee implements Serializable {
     private List<Long> dismissedIds = new ArrayList<>();
     /** WHY-01a: what moved the committee in its last judgements, newest first, at most {@link #MAX_MOVERS}. */
     private List<CommitteeMover> movers = new ArrayList<>();
+
+    /**
+     * RET-02g: the retained-list decisions the committee disliked, newest first, at most {@link #MAX_REGRETS} (kept
+     * apart from the weekly movers so the Committee screen can name one later; optional in saves).
+     */
+    private List<CommitteeMover> retainedRegrets = new ArrayList<>();
+    /** RET-02g: men the secretary let go against the advice, watched until the next list at their new clubs. */
+    private List<RetainedWatch> retainedWatch = new ArrayList<>();
 
     /** COM-01: the motions put to this committee, newest first (optional in saves). */
     private List<CommitteeMotion> motions = new ArrayList<>();
@@ -237,6 +247,38 @@ public class ClubCommittee implements Serializable {
         while (movers.size() > MAX_MOVERS) {
             movers.remove(movers.size() - 1);
         }
+    }
+
+    /** RET-02g: the retained-list decisions the committee disliked, newest first (never null). */
+    public List<CommitteeMover> getRetainedRegrets() {
+        if (retainedRegrets == null) {
+            retainedRegrets = new ArrayList<>();
+        }
+        return retainedRegrets;
+    }
+
+    public void setRetainedRegrets(List<CommitteeMover> retainedRegrets) {
+        this.retainedRegrets = retainedRegrets;
+    }
+
+    /** RET-02g: keeps a regret in front, dropping the oldest beyond {@link #MAX_REGRETS}. */
+    public void addRetainedRegret(CommitteeMover regret) {
+        getRetainedRegrets().add(0, regret);
+        while (retainedRegrets.size() > MAX_REGRETS) {
+            retainedRegrets.remove(retainedRegrets.size() - 1);
+        }
+    }
+
+    /** RET-02g: the men let go against the advice, still watched (never null). */
+    public List<RetainedWatch> getRetainedWatch() {
+        if (retainedWatch == null) {
+            retainedWatch = new ArrayList<>();
+        }
+        return retainedWatch;
+    }
+
+    public void setRetainedWatch(List<RetainedWatch> retainedWatch) {
+        this.retainedWatch = retainedWatch;
     }
 
     /** @return the member with that role (the first), or null */
