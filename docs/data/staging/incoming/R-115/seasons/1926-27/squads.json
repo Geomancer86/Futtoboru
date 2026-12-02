@@ -1,0 +1,37 @@
+[
+  {
+    "club": "1-fc-nuernberg",
+    "players": [
+      "heinrich-stuhlfauth-1896",
+      "luitpold-popp-1893",
+      "georg-winter-1895",
+      "emil-kopplinger-1897",
+      "hans-kalb-1899",
+      "hans-schmidt-1893",
+      "baptist-reinmann-1903",
+      "georg-hochgesang-1897",
+      "josef-schmitt-1908",
+      "ludwig-wieder-1900",
+      "heinrich-trag-1893"
+    ],
+    "notes": "R-115: XI of the 1927 final (1927-06-12; https://en.wikipedia.org/wiki/1927_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1926/27). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "hertha-bsc",
+    "players": [
+      "alfred-gotze-1900",
+      "emil-domscheidt-1899",
+      "max-fischer-1889",
+      "otto-leuschner-1901",
+      "karl-tewes-1886",
+      "ernst-muller-1901",
+      "hans-ruch-1898",
+      "johannes-sobek-1900",
+      "hans-grenzel-1903",
+      "willi-kirsei-1902",
+      "erich-gulle-1902"
+    ],
+    "notes": "R-115: XI of the 1927 final (1927-06-12; https://en.wikipedia.org/wiki/1927_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1926/27). Eleven men of the final only, not a full season squad.",
+    "ground": "stadion-am-gesundbrunnen-berlin"
+  }
+]

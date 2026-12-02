@@ -1,0 +1,38 @@
+[
+  {
+    "club": "fortuna-duesseldorf",
+    "players": [
+      "willi-pesch-1907",
+      "kurt-trautwein-1906",
+      "paul-bornefeld-1865",
+      "paul-janes-1912",
+      "jakob-bender-1910",
+      "theo-breuer-1909",
+      "paul-mehl-1912",
+      "willi-wigold-1909",
+      "georg-hochgesang-1897",
+      "felix-zwolanowski-1912",
+      "stanislaus-kobierski-1910"
+    ],
+    "notes": "R-115: XI of the 1933 final (1933-06-11; https://en.wikipedia.org/wiki/1933_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1932/33). Eleven men of the final only, not a full season squad.",
+    "ground": "flinger-broich-duesseldorf"
+  },
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "hermann-mellage-1906",
+      "fritz-wohlgemuth-1913",
+      "ferdinand-zajons-1906",
+      "otto-tibulski-1912",
+      "hans-bornemann-1913",
+      "valentin-przybylski-1906",
+      "hans-rosen-1913",
+      "fritz-szepan-1907",
+      "hermann-nattkamper-1911",
+      "ernst-kuzorra-1905",
+      "emil-rothardt-1905"
+    ],
+    "notes": "R-115: XI of the 1933 final (1933-06-11; https://en.wikipedia.org/wiki/1933_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1932/33). Eleven men of the final only, not a full season squad.",
+    "ground": "glueckauf-kampfbahn-gelsenkirchen"
+  }
+]

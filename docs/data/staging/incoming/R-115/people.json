@@ -1,0 +1,1496 @@
+[
+  {
+    "id": "alfred-huber-1910",
+    "firstName": "Alfred",
+    "lastName": "Huber",
+    "born": "1910-01-29",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q777563"
+    ],
+    "notes": "Born 1910-01-29 in Istanbul per Wikidata (Q777563), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "alfred-kramer-1904",
+    "firstName": "Alfred",
+    "lastName": "Kramer",
+    "born": "1904-10-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q15791777"
+    ],
+    "notes": "Born 1904-10-21 per Wikidata (Q15791777), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "alfred-riemke-1865",
+    "firstName": "Alfred",
+    "lastName": "Riemke",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). TSV 1860 München goalkeeper, 1931 final; no Wikidata match returned."
+  },
+  {
+    "id": "alfred-stahr-1911",
+    "firstName": "Alfred",
+    "lastName": "Stahr",
+    "born": "1911-11-30",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1671059"
+    ],
+    "notes": "Born 1911-11-30 in Ostpreußen per Wikidata (Q1671059), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata also lists 1911-03-30."
+  },
+  {
+    "id": "alois-pledl-1903",
+    "firstName": "Alois",
+    "lastName": "Pledl",
+    "born": "1903-08-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2650386"
+    ],
+    "notes": "Born 1903-08-08 in München per Wikidata (Q2650386), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "anton-huber-1865",
+    "firstName": "Anton",
+    "lastName": "Huber",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). TSV 1860 München forward, 1931 final; Wikidata not matched (several footballers of the name), no birth year."
+  },
+  {
+    "id": "august-mobs-1908",
+    "firstName": "August",
+    "lastName": "Möbs",
+    "born": "1908-08-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q763117"
+    ],
+    "notes": "Born 1908-08-08 in Friedberg per Wikidata (Q763117), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "august-sackenheim-1905",
+    "firstName": "August",
+    "lastName": "Sackenheim",
+    "born": "1905-08-05",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q763695"
+    ],
+    "notes": "Born 1905-08-05 in Duisburg per Wikidata (Q763695), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "baptist-reinmann-1903",
+    "firstName": "Baptist",
+    "lastName": "Reinmann",
+    "born": "1903-10-31",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q807104"
+    ],
+    "notes": "Born 1903-10-31 in Herzogenaurach per Wikidata (Q807104), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "bernhard-leis-1906",
+    "firstName": "Bernhard",
+    "lastName": "Leis",
+    "born": "1906-09-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q66741773"
+    ],
+    "notes": "Born 1906-09-08 per Wikidata (Q66741773), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "bruno-lehmann-1896",
+    "firstName": "Bruno",
+    "lastName": "Lehmann",
+    "born": "1896-02-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q993465"
+    ],
+    "notes": "Born 1896-02-08 in Forst (Lausitz) per Wikidata (Q993465), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "carl-heinz-mahlmann-1907",
+    "firstName": "Carl-Heinz",
+    "lastName": "Mahlmann",
+    "born": "1907-09-17",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q778399"
+    ],
+    "notes": "Born 1907-09-17 in Braunschweig per Wikidata (Q778399), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "christian-baasch-1865",
+    "firstName": "Christian",
+    "lastName": "Baasch",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Holstein Kiel half-back, 1930 final; no Wikidata match returned."
+  },
+  {
+    "id": "emil-rothardt-1905",
+    "firstName": "Emil",
+    "lastName": "Rothardt",
+    "born": "1905-03-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1336763"
+    ],
+    "notes": "Born 1905-03-08 in Gelsenkirchen per Wikidata (Q1336763), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "erich-fischer-1909",
+    "firstName": "Erich",
+    "lastName": "Fischer",
+    "born": "1909-12-31",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q338412"
+    ],
+    "notes": "Born 1909-12-31 in Pforzheim per Wikidata (Q338412), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "erich-kauer-1908",
+    "firstName": "Erich",
+    "lastName": "Kauer",
+    "born": "1908-01-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1156040"
+    ],
+    "notes": "Born 1908-01-08 per Wikidata (Q1156040), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "erich-schroder-1898",
+    "firstName": "Erich",
+    "lastName": "Schröder",
+    "born": "1898-11-20",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1353217"
+    ],
+    "notes": "Born 1898-11-20 in Dresden per Wikidata (Q1353217), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "ernst-albrecht-1907",
+    "firstName": "Ernst",
+    "lastName": "Albrecht",
+    "born": "1907-11-12",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q641199"
+    ],
+    "notes": "Born 1907-11-12 in Düsseldorf per Wikidata (Q641199), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "ernst-blum-1904",
+    "firstName": "Ernst",
+    "lastName": "Blum",
+    "born": "1904-01-25",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q875903"
+    ],
+    "notes": "Born 1904-01-25 in Vaihingen per Wikidata (Q875903), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "ernst-kuzorra-1905",
+    "firstName": "Ernst",
+    "lastName": "Kuzorra",
+    "born": "1905-10-16",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q489759"
+    ],
+    "notes": "Born 1905-10-16 in Gelsenkirchen per Wikidata (Q489759), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "ernst-muller-1901",
+    "firstName": "Ernst",
+    "lastName": "Müller",
+    "born": "1901-07-13",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q724925"
+    ],
+    "notes": "Born 1901-07-13 in Berlin per Wikidata (Q724925), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "eugen-kling-1899",
+    "firstName": "Eugen",
+    "lastName": "Kling",
+    "born": "1899-02-14",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1156478"
+    ],
+    "notes": "Born 1899-02-14 in München per Wikidata (Q1156478), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "felix-zwolanowski-1912",
+    "firstName": "Felix",
+    "lastName": "Zwolanowski",
+    "born": "1912-07-12",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1156275"
+    ],
+    "notes": "Born 1912-07-12 in Düsseldorf per Wikidata (Q1156275), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "ferdinand-zajons-1906",
+    "firstName": "Ferdinand",
+    "lastName": "Zajons",
+    "born": "1906-03-14",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1405917"
+    ],
+    "notes": "Born 1906-03-14 in Gelsenkirchen per Wikidata (Q1405917), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "franz-horn-1904",
+    "firstName": "Franz",
+    "lastName": "Horn",
+    "born": "1904-08-26",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q869992"
+    ],
+    "notes": "Born 1904-08-26 in Essen per Wikidata (Q869992), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "franz-krumm-1909",
+    "firstName": "Franz",
+    "lastName": "Krumm",
+    "born": "1909-10-16",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q673435"
+    ],
+    "notes": "Born 1909-10-16 per Wikidata (Q673435), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata gives the birthplace only as Deutschland."
+  },
+  {
+    "id": "franz-schutz-1900",
+    "firstName": "Franz",
+    "lastName": "Schütz",
+    "born": "1900-12-06",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q877049"
+    ],
+    "notes": "Born 1900-12-06 in Offenbach am Main per Wikidata (Q877049), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "friedrich-muller-1907",
+    "firstName": "Friedrich",
+    "lastName": "Müller",
+    "born": "1907-12-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q725106"
+    ],
+    "notes": "Born 1907-12-07 in München per Wikidata (Q725106), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata also lists 1907-02-07; a second footballer of the name (Q26492887, born 1909-07-07) exists and was not matched to Germany's 1931 forward."
+  },
+  {
+    "id": "fritz-buchloh-1909",
+    "firstName": "Fritz",
+    "lastName": "Buchloh",
+    "born": "1909-11-26",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q677534"
+    ],
+    "notes": "Born 1909-11-26 in Mülheim an der Ruhr per Wikidata (Q677534), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "fritz-eiberle-1904",
+    "firstName": "Fritz",
+    "lastName": "Eiberle",
+    "born": "1904-09-17",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q169467"
+    ],
+    "notes": "Born 1904-09-17 in Würzburg per Wikidata (Q169467), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "fritz-schaller-1902",
+    "firstName": "Fritz",
+    "lastName": "Schaller",
+    "born": "1902-01-18",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q65045503"
+    ],
+    "notes": "Born 1902-01-18 in Oberstedten per Wikidata (Q65045503), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "fritz-szepan-1907",
+    "firstName": "Fritz",
+    "lastName": "Szepan",
+    "born": "1907-09-02",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q673877"
+    ],
+    "notes": "Born 1907-09-02 in Gelsenkirchen per Wikidata (Q673877), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "fritz-wohlgemuth-1913",
+    "firstName": "Fritz",
+    "lastName": "Wohlgemuth",
+    "born": "1913-02-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1468957"
+    ],
+    "notes": "Born 1913-02-07 per Wikidata (Q1468957), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "georg-frank-1907",
+    "firstName": "Georg",
+    "lastName": "Frank",
+    "born": "1907-12-14",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1504242"
+    ],
+    "notes": "Born 1907-12-14 in Fürth per Wikidata (Q1504242), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "georg-knopfle-1904",
+    "firstName": "Georg",
+    "lastName": "Knöpfle",
+    "born": "1904-05-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q96709"
+    ],
+    "notes": "Born 1904-05-15 in Schramberg per Wikidata (Q96709), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "georg-winter-1895",
+    "firstName": "Georg",
+    "lastName": "Winter",
+    "born": "1895-05-17",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18335029"
+    ],
+    "notes": "Born 1895-05-17 per Wikidata (Q18335029), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "gustav-thalmeier-1865",
+    "firstName": "Gustav",
+    "lastName": "Thalmeier",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). TSV 1860 München forward, 1931 final; no Wikidata match returned."
+  },
+  {
+    "id": "hans-appel-1911",
+    "firstName": "Hans",
+    "lastName": "Appel",
+    "born": "1911-06-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q877970"
+    ],
+    "notes": "Born 1911-06-08 in Berlin per Wikidata (Q877970), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "hans-bornemann-1913",
+    "firstName": "Hans",
+    "lastName": "Bornemann",
+    "born": "1913-06-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1578794"
+    ],
+    "notes": "Born 1913-06-21 in Wattenscheid per Wikidata (Q1578794), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "hans-brunke-1904",
+    "firstName": "Hans",
+    "lastName": "Brunke",
+    "born": "1904-10-01",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q154739"
+    ],
+    "notes": "Born 1904-10-01 in Berlin per Wikidata (Q154739), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "hans-gruber-1905",
+    "firstName": "Hans",
+    "lastName": "Gruber",
+    "born": "1905-06-04",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q872380"
+    ],
+    "notes": "Born 1905-06-04 in Mülheim an der Ruhr per Wikidata (Q872380), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "hans-neger-1902",
+    "firstName": "Hans",
+    "lastName": "Neger",
+    "born": "1902-10-01",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1432583"
+    ],
+    "notes": "Born 1902-10-01 per Wikidata (Q1432583), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "hans-rosen-1913",
+    "firstName": "Hans",
+    "lastName": "Rosen",
+    "born": "1913-01-12",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q59111051"
+    ],
+    "notes": "Born 1913-01-12 per Wikidata (Q59111051), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "hans-schmid-1865",
+    "firstName": "Hans",
+    "lastName": "Schmid",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Bayern München forward, 1932 final; not looked up on Wikidata (the name is common), so no birth year."
+  },
+  {
+    "id": "hans-stubb-1906",
+    "firstName": "Hans",
+    "lastName": "Stubb",
+    "born": "1906-10-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q877961"
+    ],
+    "notes": "Born 1906-10-08 in Rüdesheim am Rhein per Wikidata (Q877961), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "hans-tibulski-1909",
+    "firstName": "Hans",
+    "lastName": "Tibulski",
+    "born": "1909-02-22",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q877678"
+    ],
+    "notes": "Born 1909-02-22 per Wikidata (Q877678), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata gives the birthplace only as Deutschland; a different man from Otto Tibulski (otto-tibulski-1912)."
+  },
+  {
+    "id": "hans-welker-1907",
+    "firstName": "Hans",
+    "lastName": "Welker",
+    "born": "1907-08-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q895793"
+    ],
+    "notes": "Born 1907-08-21 in München per Wikidata (Q895793), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "hans-wentorf-1899",
+    "firstName": "Hans",
+    "lastName": "Wentorf",
+    "born": "1899-04-06",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q878701"
+    ],
+    "notes": "Born 1899-04-06 in Hamburg per Wikidata (Q878701), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "heinrich-auer-1909",
+    "firstName": "Heinrich",
+    "lastName": "Auer",
+    "born": "1909-06-20",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60337543"
+    ],
+    "notes": "Born 1909-06-20 in Fürth per Wikidata (Q60337543), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. A different man from Karl Auer (karl-auer-1898), Fürth winger of the 1926 final."
+  },
+  {
+    "id": "heinrich-hergert-1904",
+    "firstName": "Heinrich",
+    "lastName": "Hergert",
+    "born": "1904-02-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1597583"
+    ],
+    "notes": "Born 1904-02-21 in Pirmasens per Wikidata (Q1597583), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "heinrich-weber-1900",
+    "firstName": "Heinrich",
+    "lastName": "Weber",
+    "born": "1900-07-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q877375"
+    ],
+    "notes": "Born 1900-07-21 in Altena per Wikidata (Q877375), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata also lists 1900-06-21."
+  },
+  {
+    "id": "heinrich-ziegenspeck-1897",
+    "firstName": "Heinrich",
+    "lastName": "Ziegenspeck",
+    "born": "1897-02-16",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60322572"
+    ],
+    "notes": "Born 1897-02-16 per Wikidata (Q60322572), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "heinz-emmerich-1908",
+    "firstName": "Heinz",
+    "lastName": "Emmerich",
+    "born": "1908-02-25",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q323147"
+    ],
+    "notes": "Born 1908-02-25 in Berlin per Wikidata (Q323147), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "herbert-radecke-1865",
+    "firstName": "Herbert",
+    "lastName": "Radecke",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Hertha BSC half-back, 1930 final; Wikidata item Q1237935 has only 1900-01-01 (a stub date, not used)."
+  },
+  {
+    "id": "hermann-flick-1905",
+    "firstName": "Hermann",
+    "lastName": "Flick",
+    "born": "1905-11-22",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q339400"
+    ],
+    "notes": "Born 1905-11-22 in Kehl per Wikidata (Q339400), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "hermann-hahn-1865",
+    "firstName": "Hermann",
+    "lastName": "Hahn",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Hertha BSC outside left, 1930 and 1931 finals; Wikidata has two footballers of the name (Q1316484 born 1908-10-03, Q1611362 born 1907-08-05) and none was matched to Hertha."
+  },
+  {
+    "id": "hermann-mellage-1906",
+    "firstName": "Hermann",
+    "lastName": "Mellage",
+    "born": "1906-12-10",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1612096"
+    ],
+    "notes": "Born 1906-12-10 in Münster per Wikidata (Q1612096), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "hermann-nattkamper-1911",
+    "firstName": "Hermann",
+    "lastName": "Nattkämper",
+    "born": "1911-10-04",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1612240"
+    ],
+    "notes": "Born 1911-10-04 in Gladbeck per Wikidata (Q1612240), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "hermann-schulz-1896",
+    "firstName": "Hermann",
+    "lastName": "Schulz",
+    "born": "1896-06-04",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1612682"
+    ],
+    "notes": "Born 1896-06-04 in Stölln per Wikidata (Q1612682), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "hugo-mantel-1907",
+    "firstName": "Hugo",
+    "lastName": "Mantel",
+    "born": "1907-05-14",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q265622"
+    ],
+    "notes": "Born 1907-05-14 in Bövinghausen per Wikidata (Q265622), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "jakob-bender-1910",
+    "firstName": "Jakob",
+    "lastName": "Bender",
+    "born": "1910-03-23",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q568333"
+    ],
+    "notes": "Born 1910-03-23 in Düsseldorf per Wikidata (Q568333), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "johannes-ludwig-1903",
+    "firstName": "Johannes",
+    "lastName": "Ludwig",
+    "born": "1903-06-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q658579"
+    ],
+    "notes": "Born 1903-06-08 in Kiel per Wikidata (Q658579), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Holstein Kiel forward; Germany caps 1930-31 are printed \"Johann Ludwig\" on fussballdaten.de and taken to be the same man (not cross-checked)."
+  },
+  {
+    "id": "josef-bergmaier-1909",
+    "firstName": "Josef",
+    "lastName": "Bergmaier",
+    "born": "1909-03-05",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q88542"
+    ],
+    "notes": "Born 1909-03-05 in München per Wikidata (Q88542), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "josef-hornauer-1908",
+    "firstName": "Josef",
+    "lastName": "Hornauer",
+    "born": "1908-01-14",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q739014"
+    ],
+    "notes": "Born 1908-01-14 in München per Wikidata (Q739014), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "josef-lechler-1865",
+    "firstName": "Josef",
+    "lastName": "Lechler",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Bayern München goalkeeper, 1932 final; Wikidata item Q15821717 has only 1900-01-01 (a stub date, not used)."
+  },
+  {
+    "id": "josef-schmitt-1908",
+    "firstName": "Josef",
+    "lastName": "Schmitt",
+    "born": "1908-03-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1335312"
+    ],
+    "notes": "Born 1908-03-21 in Nürnberg per Wikidata (Q1335312), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "josef-weber-1898",
+    "firstName": "Josef",
+    "lastName": "Weber",
+    "born": "1898-04-18",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1284996"
+    ],
+    "notes": "Born 1898-04-18 in Landau an der Isar per Wikidata (Q1284996), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "josef-wendl-1906",
+    "firstName": "Josef",
+    "lastName": "Wendl",
+    "born": "1906-12-17",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1284892"
+    ],
+    "notes": "Born 1906-12-17 in München per Wikidata (Q1284892), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "josef-zimmermann-1865",
+    "firstName": "Josef",
+    "lastName": "Zimmermann",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Holstein Kiel defender, 1930 final; no Wikidata match returned."
+  },
+  {
+    "id": "karl-ehmer-1906",
+    "firstName": "Karl",
+    "lastName": "Ehmer",
+    "born": "1906-11-25",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1730832"
+    ],
+    "notes": "Born 1906-11-25 per Wikidata (Q1730832), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "karl-hohmann-1908",
+    "firstName": "Karl",
+    "lastName": "Hohmann",
+    "born": "1908-06-18",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q674977"
+    ],
+    "notes": "Born 1908-06-18 in Benrath per Wikidata (Q674977), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "karl-rupprecht-1907",
+    "firstName": "Karl",
+    "lastName": "Rupprecht",
+    "born": "1907-01-02",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q59111034"
+    ],
+    "notes": "Born 1907-01-02 in Fürth per Wikidata (Q59111034), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "karl-schlosser-1912",
+    "firstName": "Karl",
+    "lastName": "Schlösser",
+    "born": "1912-01-29",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q213289"
+    ],
+    "notes": "Born 1912-01-29 per Wikidata (Q213289), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "konrad-heidkamp-1905",
+    "firstName": "Konrad",
+    "lastName": "Heidkamp",
+    "born": "1905-09-27",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Conny_Heidkamp"
+    ],
+    "notes": "Born 1905-09-27 in Düsseldorf per the English Wikipedia article \"Conny Heidkamp\" (full name Conrad \"Conny\" Heidkamp; Düsseldorfer SC 99 1925-28, Bayern München 1928-36).",
+    "knownAs": "Conny"
+  },
+  {
+    "id": "konrad-krauss-1904",
+    "firstName": "Konrad",
+    "lastName": "Krauß",
+    "born": "1904-10-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q60240855"
+    ],
+    "notes": "Born 1904-10-07 in Fürth per Wikidata (Q60240855), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. The 1929 final lists two Fürth men named Krauß (Hans and Konrad); the pages do not say which scored or played where."
+  },
+  {
+    "id": "kurt-langenbein-1910",
+    "firstName": "Kurt",
+    "lastName": "Langenbein",
+    "born": "1910-11-04",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q657097"
+    ],
+    "notes": "Born 1910-11-04 in Mannheim per Wikidata (Q657097), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "kurt-stossel-1907",
+    "firstName": "Kurt",
+    "lastName": "Stössel",
+    "born": "1907-12-26",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1418096"
+    ],
+    "notes": "Born 1907-12-26 in Hamburg per Wikidata (Q1418096), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "kurt-trautwein-1906",
+    "firstName": "Kurt",
+    "lastName": "Trautwein",
+    "born": "1906-04-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q59137445"
+    ],
+    "notes": "Born 1906-04-21 in Düsseldorf per Wikidata (Q59137445), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "leonhard-weiss-1907",
+    "firstName": "Leonhard",
+    "lastName": "Weiß",
+    "born": "1907-07-26",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q203270"
+    ],
+    "notes": "Born 1907-07-26 in Fürth per Wikidata (Q203270), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "lorenz-huber-1906",
+    "firstName": "Lorenz",
+    "lastName": "Huber",
+    "born": "1906-02-24",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q778385"
+    ],
+    "notes": "Born 1906-02-24 in Offenburg per Wikidata (Q778385), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "ludwig-goldbrunner-1908",
+    "firstName": "Ludwig",
+    "lastName": "Goldbrunner",
+    "born": "1908-03-05",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q635025"
+    ],
+    "notes": "Born 1908-03-05 in München per Wikidata (Q635025), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "ludwig-lachner-1910",
+    "firstName": "Ludwig",
+    "lastName": "Lachner",
+    "born": "1910-07-27",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q869973"
+    ],
+    "notes": "Born 1910-07-27 in München per Wikidata (Q869973), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "ludwig-schmitt-1910",
+    "firstName": "Ludwig",
+    "lastName": "Schmitt",
+    "born": "1910-10-28",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q66832036"
+    ],
+    "notes": "Born 1910-10-28 in Frankfurt am Main per Wikidata (Q66832036), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "ludwig-stiglbauer-1905",
+    "firstName": "Ludwig",
+    "lastName": "Stiglbauer",
+    "born": "1905-01-27",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1875070"
+    ],
+    "notes": "Born 1905-01-27 in Brandis per Wikidata (Q1875070), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "ludwig-stock-1865",
+    "firstName": "Ludwig",
+    "lastName": "Stock",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). TSV 1860 München half-back, 1931 final; no Wikidata match returned."
+  },
+  {
+    "id": "ludwig-wenz-1906",
+    "firstName": "Ludwig",
+    "lastName": "Wenz",
+    "born": "1906-08-27",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1283993"
+    ],
+    "notes": "Born 1906-08-27 in Nürnberg per Wikidata (Q1283993), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata also lists 1906-08-24."
+  },
+  {
+    "id": "martin-haftmann-1899",
+    "firstName": "Martin",
+    "lastName": "Haftmann",
+    "born": "1899-07-16",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q406419"
+    ],
+    "notes": "Born 1899-07-16 in Dresden per Wikidata (Q406419), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "max-schafer-1907",
+    "firstName": "Max",
+    "lastName": "Schäfer",
+    "born": "1907-01-17",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q685794"
+    ],
+    "notes": "Born 1907-01-17 in Landshut per Wikidata (Q685794), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "oskar-ohm-1865",
+    "firstName": "Oskar",
+    "lastName": "Ohm",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Holstein Kiel half-back, 1930 final; no Wikidata match returned."
+  },
+  {
+    "id": "oskar-rohr-1912",
+    "firstName": "Oskar",
+    "lastName": "Rohr",
+    "born": "1912-04-24",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q317560"
+    ],
+    "notes": "Born 1912-04-24 in Mannheim per Wikidata (Q317560), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata also lists 1912-03-27 and 1912-03-24."
+  },
+  {
+    "id": "otto-fritze-1865",
+    "firstName": "Otto",
+    "lastName": "Fritze",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Hertha BSC centre forward, 1929 final; Wikidata item Q59099732 has only 1900-01-01 (a stub date, not used)."
+  },
+  {
+    "id": "otto-nerz-1892",
+    "firstName": "Otto",
+    "lastName": "Nerz",
+    "born": "1892-10-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Otto_Nerz"
+    ],
+    "notes": "Born 1892-10-21 in Hechingen, died 19 April 1949 (the text says on or around 18 April) in NKVD special camp No. 7 Sachsenhausen, per the English Wikipedia article. Germany coach from 1926 (the lead says 1923; the page contradicts itself) to 1936; coach of Tennis Borussia Berlin 1924-26."
+  },
+  {
+    "id": "otto-oeldenberger-1865",
+    "firstName": "Otto",
+    "lastName": "Oeldenberger",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). TSV 1860 München forward, scored in the 1931 final; Wikidata item Q65720096 has only 1911-01-01 (a stub date, not used)."
+  },
+  {
+    "id": "otto-tibulski-1912",
+    "firstName": "Otto",
+    "lastName": "Tibulski",
+    "born": "1912-12-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q318193"
+    ],
+    "notes": "Born 1912-12-15 in Gelsenkirchen per Wikidata (Q318193), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Schalke half of the 1933 final; a different man from Hans Tibulski (hans-tibulski-1909), capped in 1931."
+  },
+  {
+    "id": "paul-bornefeld-1865",
+    "firstName": "Paul",
+    "lastName": "Bornefeld",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Fortuna Düsseldorf left back, 1933 final; no Wikidata match looked up (timed out) and no Wikipedia page found (404)."
+  },
+  {
+    "id": "paul-gehlhaar-1905",
+    "firstName": "Paul",
+    "lastName": "Gehlhaar",
+    "born": "1905-08-27",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q876351"
+    ],
+    "notes": "Born 1905-08-27 in Königsberg per Wikidata (Q876351), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "paul-janes-1912",
+    "firstName": "Paul",
+    "lastName": "Janes",
+    "born": "1912-03-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q493096"
+    ],
+    "notes": "Born 1912-03-11 in Küppersteg per Wikidata (Q493096), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "paul-mehl-1912",
+    "firstName": "Paul",
+    "lastName": "Mehl",
+    "born": "1912-05-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q169496"
+    ],
+    "notes": "Born 1912-05-21 in Stuhr per Wikidata (Q169496), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata also lists 1912-04-21 and 1912-04-16."
+  },
+  {
+    "id": "paul-roschke-1908",
+    "firstName": "Paul",
+    "lastName": "Röschke",
+    "born": "1908-08-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q59925946"
+    ],
+    "notes": "Born 1908-08-15 in Fürth per Wikidata (Q59925946), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "reinhold-munzenberg-1909",
+    "firstName": "Reinhold",
+    "lastName": "Münzenberg",
+    "born": "1909-01-25",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q66311"
+    ],
+    "notes": "Born 1909-01-25 in Walheim per Wikidata (Q66311), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "richard-hanke-1910",
+    "firstName": "Richard",
+    "lastName": "Hanke",
+    "born": "1910-03-18",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_Hanke"
+    ],
+    "notes": "Born 1910-03-18 in Breslau per the English Wikipedia article, which gives his real name as Walter and says he was mistakenly called Richard in later years (Breslau 06 to 1931, then Wiener AC, DSV Saaz, Prostějov, Metz, Rennes).",
+    "knownAs": "Walter Hanke"
+  },
+  {
+    "id": "richard-hofmann-1906",
+    "firstName": "Richard",
+    "lastName": "Hofmann",
+    "born": "1906-02-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q314825"
+    ],
+    "notes": "Born 1906-02-08 in Meerane per Wikidata (Q314825), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "richard-malik-1909",
+    "firstName": "Richard",
+    "lastName": "Malik",
+    "born": "1909-12-19",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q776724"
+    ],
+    "notes": "Born 1909-12-19 in Bytom per Wikidata (Q776724), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata also lists 1909-12-10."
+  },
+  {
+    "id": "richard-oehm-1909",
+    "firstName": "Richard",
+    "lastName": "Oehm",
+    "born": "1909-07-22",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1034101"
+    ],
+    "notes": "Born 1909-07-22 in Nürnberg per Wikidata (Q1034101), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata also lists 1909-06-22."
+  },
+  {
+    "id": "robert-breindl-1909",
+    "firstName": "Robert",
+    "lastName": "Breindl",
+    "born": "1909-10-24",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q15842654"
+    ],
+    "notes": "Born 1909-10-24 per Wikidata (Q15842654), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "rudolf-berthold-1903",
+    "firstName": "Rudolf",
+    "lastName": "Berthold",
+    "born": "1903-04-01",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q873058"
+    ],
+    "notes": "Born 1903-04-01 in Oschatz per Wikidata (Q873058), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "rudolf-gramlich-1908",
+    "firstName": "Rudolf",
+    "lastName": "Gramlich",
+    "born": "1908-06-06",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q477960"
+    ],
+    "notes": "Born 1908-06-06 in Offenbach-Bürgel per Wikidata (Q477960), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "rudolf-wilhelm-1905",
+    "firstName": "Rudolf",
+    "lastName": "Wilhelm",
+    "born": "1905-10-31",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2174113"
+    ],
+    "notes": "Born 1905-10-31 in Berlin per Wikidata (Q2174113), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "sigmund-haringer-1908",
+    "firstName": "Sigmund",
+    "lastName": "Haringer",
+    "born": "1908-12-09",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q657124"
+    ],
+    "notes": "Born 1908-12-09 in München per Wikidata (Q657124), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata also gives Aldersbach as a birthplace."
+  },
+  {
+    "id": "stanislaus-kobierski-1910",
+    "firstName": "Stanislaus",
+    "lastName": "Kobierski",
+    "born": "1910-11-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q677171"
+    ],
+    "notes": "Born 1910-11-15 in Düsseldorf per Wikidata (Q677171), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata also lists 1910-11-10."
+  },
+  {
+    "id": "theo-breuer-1909",
+    "firstName": "Theo",
+    "lastName": "Breuer",
+    "born": "1909-03-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q139383"
+    ],
+    "notes": "Born 1909-03-15 in Düsseldorf per Wikidata (Q139383), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "theodor-burkhardt-1905",
+    "firstName": "Theodor",
+    "lastName": "Burkhardt",
+    "born": "1905-01-31",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q322679"
+    ],
+    "notes": "Born 1905-01-31 in Pforzheim per Wikidata (Q322679), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "theodor-lagerquist-1865",
+    "firstName": "Theodor",
+    "lastName": "Lagerquist",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Holstein Kiel defender, 1930 final; no Wikidata match returned (the lookup timed out)."
+  },
+  {
+    "id": "theodor-trumpler-1907",
+    "firstName": "Theodor",
+    "lastName": "Trumpler",
+    "born": "1907-04-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2418396"
+    ],
+    "notes": "Born 1907-04-07 per Wikidata (Q2418396), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "valentin-przybylski-1906",
+    "firstName": "Valentin",
+    "lastName": "Przybylski",
+    "born": "1906-10-16",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2508429"
+    ],
+    "notes": "Born 1906-10-16 in Dortmund per Wikidata (Q2508429), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "waldemar-lubke-1865",
+    "firstName": "Waldemar",
+    "lastName": "Lübke",
+    "born": "1865",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Holstein Kiel half-back, 1930 final; no Wikidata match returned."
+  },
+  {
+    "id": "walter-dietrich-1902",
+    "firstName": "Walter",
+    "lastName": "Dietrich",
+    "born": "1902-12-24",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3434021"
+    ],
+    "notes": "Born 1902-12-24 per Wikidata (Q3434021), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata gives the birthplace only as Schweiz."
+  },
+  {
+    "id": "werner-widmayer-1909",
+    "firstName": "Werner",
+    "lastName": "Widmayer",
+    "born": "1909-05-17",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1201244"
+    ],
+    "notes": "Born 1909-05-17 in Kiel per Wikidata (Q1201244), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "wilhelm-blunk-1902",
+    "firstName": "Wilhelm",
+    "lastName": "Blunk",
+    "born": "1902-12-12",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q874484"
+    ],
+    "notes": "Born 1902-12-12 per Wikidata (Q874484), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "wilhelm-falk-1898",
+    "firstName": "Wilhelm",
+    "lastName": "Falk",
+    "born": "1898-07-03",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q339454"
+    ],
+    "notes": "Born 1898-07-03 in München per Wikidata (Q339454), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "wilhelm-strassburger-1907",
+    "firstName": "Wilhelm",
+    "lastName": "Straßburger",
+    "born": "1907-07-12",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1674239"
+    ],
+    "notes": "Born 1907-07-12 in Duisburg per Wikidata (Q1674239), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked. Wikidata also lists 1907-06-12."
+  },
+  {
+    "id": "willi-kund-1908",
+    "firstName": "Willi",
+    "lastName": "Kund",
+    "born": "1908-03-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1156485"
+    ],
+    "notes": "Born 1908-03-11 per Wikidata (Q1156485), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "willi-pesch-1907",
+    "firstName": "Willi",
+    "lastName": "Pesch",
+    "born": "1907-07-14",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2577396"
+    ],
+    "notes": "Born 1907-07-14 in Düsseldorf per Wikidata (Q2577396), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "willi-rutz-1907",
+    "firstName": "Willi",
+    "lastName": "Rutz",
+    "born": "1907-01-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q98591"
+    ],
+    "notes": "Born 1907-01-07 in Bad Cannstatt per Wikidata (Q98591), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "willi-wigold-1909",
+    "firstName": "Willi",
+    "lastName": "Wigold",
+    "born": "1909-12-10",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1283733"
+    ],
+    "notes": "Born 1909-12-10 in Düsseldorf per Wikidata (Q1283733), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "willi-winkler-1903",
+    "firstName": "Willi",
+    "lastName": "Winkler",
+    "born": "1903-08-24",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1156489"
+    ],
+    "notes": "Born 1903-08-24 in Worms per Wikidata (Q1156489), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  },
+  {
+    "id": "willibald-kress-1906",
+    "firstName": "Willibald",
+    "lastName": "Kreß",
+    "born": "1906-11-13",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q673943"
+    ],
+    "notes": "Born 1906-11-13 in Frankfurt am Main per Wikidata (Q673943), matched by exact German label and the footballer occupation, birth year 1871-1915; his club was not cross-checked."
+  }
+]
