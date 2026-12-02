@@ -268,9 +268,9 @@ public final class GameOptions {
         return figuresMode == FiguresMode.FIGURES;
     }
 
-    /** true unless the words-only mode: the 1-5 stars show beside the word */
+    /** true only in words-and-stars: words-only and figures (word + number) show no stars */
     public static boolean showStars() {
-        return figuresMode != FiguresMode.WORDS;
+        return figuresMode == FiguresMode.WORDS_STARS;
     }
 
     /** the old on/off: on is the figures mode, off the default (words and stars) */
