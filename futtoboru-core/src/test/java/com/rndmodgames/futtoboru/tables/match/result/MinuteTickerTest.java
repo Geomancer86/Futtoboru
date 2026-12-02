@@ -33,6 +33,19 @@ class MinuteTickerTest {
         assertFalse(t.finished());
     }
 
+    /** MATCH-01: at the change of ends the ticker holds the first half's score; the second half's goals wait. */
+    @Test
+    void theHalfTimeScoreShowsBeforeTheSecondHalf() {
+        MinuteTicker t = ticker();
+        t.advance(MinuteTicker.SECONDS * MinuteTicker.HALF / MinuteTicker.MINUTES);
+        assertEquals(MinuteTicker.HALF, t.minute());
+        assertEquals(2, t.homeScore(), "Goodall 12, Dewhurst 44");
+        assertEquals(0, t.awayScore(), "Ross's 70th-minute goal is not shown yet");
+        assertEquals(2, t.shown().size());
+        t.advance(MinuteTicker.SECONDS * 30 / 90f); // minute 75
+        assertEquals(1, t.awayScore());
+    }
+
     @Test
     void skipGivesTheFinalScore() {
         MinuteTicker t = ticker();

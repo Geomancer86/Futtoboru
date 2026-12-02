@@ -33,6 +33,23 @@ public final class GoalMinutes {
         }
     }
 
+    /**
+     * MATCH-01: the share of a match's goals that falls in the first half by these weights (about 0.46), so a result
+     * played in two halves keeps the goals' spread over the 90 minutes.
+     */
+    public static final double FIRST_HALF_SHARE;
+    static {
+        double first = 0;
+        double all = 0;
+        for (int m = 1; m <= FULL_TIME; m++) {
+            all += WEIGHTS[m];
+            if (m <= HALF) {
+                first += WEIGHTS[m];
+            }
+        }
+        FIRST_HALF_SHARE = first / all;
+    }
+
     private GoalMinutes() {
     }
 
@@ -49,6 +66,33 @@ public final class GoalMinutes {
         match.setAwayGoalMinutes(draw(away, random, taken));
     }
 
+    /**
+     * MATCH-01: gives every goal of a match played in two halves its minute: the first-half goals ({@code halfTime})
+     * fall in minutes 1 to 45, the rest in 46 to 90, by the same weights. A null {@code halfTime} is {@link #assign}.
+     *
+     * @param random the match's own minutes stream
+     */
+    public static void assign(Match match, MatchOutcome.HalfScore halfTime, RandomSource random) {
+        if (halfTime == null) {
+            assign(match, random);
+            return;
+        }
+        int home = goals(match.getHomeGoals());
+        int away = goals(match.getAwayGoals());
+        // a half has 45 minutes for both sides' goals; clamp so the draw always ends
+        int homeFirst = Math.min(home, Math.min(halfTime.homeGoals(), HALF / 2));
+        int awayFirst = Math.min(away, Math.min(halfTime.awayGoals(), HALF / 2));
+        int homeSecond = Math.min(home - homeFirst, HALF / 2);
+        int awaySecond = Math.min(away - awayFirst, HALF / 2);
+        boolean[] taken = new boolean[FULL_TIME + 1];
+        List<Integer> homeMinutes = draw(homeFirst, random, taken, 1, HALF);
+        List<Integer> awayMinutes = draw(awayFirst, random, taken, 1, HALF);
+        homeMinutes.addAll(draw(homeSecond, random, taken, HALF + 1, FULL_TIME));
+        awayMinutes.addAll(draw(awaySecond, random, taken, HALF + 1, FULL_TIME));
+        match.setHomeGoalMinutes(homeMinutes);
+        match.setAwayGoalMinutes(awayMinutes);
+    }
+
     private static int goals(Integer goals) {
         // more goals than minutes can't happen in a real result; clamp so the draw always ends
         return goals == null ? 0 : Math.max(0, Math.min(goals, FULL_TIME / 2));
@@ -56,17 +100,22 @@ public final class GoalMinutes {
 
     /** {@code count} distinct minutes not yet taken, by weight, ascending. */
     private static List<Integer> draw(int count, RandomSource random, boolean[] taken) {
+        return draw(count, random, taken, 1, FULL_TIME);
+    }
+
+    /** {@code count} distinct minutes from {@code first} to {@code last} not yet taken, by weight, ascending. */
+    private static List<Integer> draw(int count, RandomSource random, boolean[] taken, int first, int last) {
         List<Integer> minutes = new ArrayList<>(count);
         for (int i = 0; i < count; i++) {
             double total = 0;
-            for (int m = 1; m <= FULL_TIME; m++) {
+            for (int m = first; m <= last; m++) {
                 if (!taken[m]) {
                     total += WEIGHTS[m];
                 }
             }
             double pick = random.nextDouble() * total;
             int chosen = -1;
-            for (int m = 1; m <= FULL_TIME; m++) {
+            for (int m = first; m <= last; m++) {
                 if (taken[m]) {
                     continue;
                 }
