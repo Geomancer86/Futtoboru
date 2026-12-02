@@ -165,3 +165,20 @@ A man in two clubs is counted at each; Hearts rows (the first batch) carry no Wi
 ## Next
 - R-98: the same pass for the placeholders of 1865-born men at Football League clubs not in this list (Spain/Latin America excluded) through Wikipedia "List of ... players" tables.
 - Resolve the date-conflict and title-year list above by reading the article infobox for each man (about 60 articles).
+
+## Fold (R-97, 2026-12-02)
+- `incoming/R-97/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 105 new, 0 identical, 3 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1069 new, 0 identical, 8 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/dedupe.json: `('dedupe', 'james-blessington-1865', 'james-blessington-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'alex-raisbeck-1865', 'alex-raisbeck-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'finlay-speedie-1865', 'finlay-speedie-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'harry-marshall-1865-2', 'born', '"1872-11-24"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'harry-marshall-1865-2', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'james-blessington-1865-2', 'born', '"1874-02-28"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'james-blessington-1865-2', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'bob-birkett-1865', 'born', '"1874-11-17"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'bob-birkett-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'alex-raisbeck-1865-2', 'born', '"1878-12-26"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'alex-raisbeck-1865-2', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)

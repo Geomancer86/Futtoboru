@@ -379,3 +379,4 @@
 - 2026-12-02 · MERGE · MD-01d @ eb485263 · hub step 4 a word to the men (`DressingRoomWord`: four choices, Monday spirits by result for the eleven, repeat lift divided, placeholders; AI clubs choose in `MatchSimulator.prepare` from state; `Match.homeWord/awayWord`; trainer's note names it). Hub now four live steps (PT1-07 pre-match). Seeded + morale + discipline tests green, no re-pins. Clean merge.
 - 2026-12-02 · CLAIM · ws/RET-02e, ws/MD-01e, ws/MD-01h.
 - 2026-12-02 · MERGE · FIX-RED3 @ 4cb7f03a · load path refills missing or empty committees (same seed, warning logged); `LoadedCommitteeTests`. SeededGameTests + committee + bot-signing tests green on the merge.
+- 2026-12-02 · MERGE · R-97 @ df276445, folded (1069 corrections, 105 merges) · Wikidata births sweep; ~2,600 placeholders left need print sources; validate 0 errors. CLAIM R-101 Austria/Hungary/Bohemia.

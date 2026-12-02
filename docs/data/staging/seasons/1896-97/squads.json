@@ -41,7 +41,7 @@
   {
     "club": "dundee",
     "players": [
-      "john-hillman-1865-2",
+      "jack-hillman-1871",
       "robert-robinson-kelso-1865",
       "edward-hamilton-1865",
       "robert-stormont-1865",
@@ -126,12 +126,12 @@
     "club": "celtic",
     "players": [
       "daniel-mcarthur-1865",
-      "peter-meehan-1865-3",
+      "peter-meehan-1865",
       "dan-doyle-1864",
       "harry-mcilvenny-1865",
       "davie-russell-1865-3",
       "bernard-battles-1865",
-      "thomas-morrison-1865",
+      "tommy-morrison-1865",
       "thomas-hutchinson-1865",
       "alexander-king-1865",
       "alexander-mcmahon-1865-2",
@@ -172,8 +172,8 @@
       "jimmy-millar-1871",
       "alex-miller-1865-2",
       "david-crawford-1865",
-      "jimmy-jackson-1865",
-      "robert-glen-1865-2"
+      "jimmy-jackson-1865-2",
+      "robert-glen-1865"
     ],
     "notes": "R-45: the men named (full names only; surname-only, initial-only and nickname-only entries skipped) in the line-ups of the London Hearts match pages for Hearts matches in which this club was the opponent in 1896-97; not a full squad. Sources: https://londonhearts.com/scores/games/189609121.html, https://londonhearts.com/scores/games/189609211.html, https://londonhearts.com/scores/games/189701011.html R-50: the men named in the Rangers XI of the 1897 Scottish Cup final (Wikipedia) (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://en.wikipedia.org/wiki/1897_Scottish_Cup_final R-61: men capped in the 1896-97 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1896%E2%80%9397_Rangers_F.C._season, https://en.wikipedia.org/wiki/1897_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   },
@@ -474,7 +474,7 @@
       "william-douglas-1865-2",
       "bob-birket-1865",
       "harry-parr-1865",
-      "tommy-bowman-1865",
+      "tommy-bowman-1865-2",
       "george-colville-1865-2",
       "bob-norris-1865",
       "john-scarr-1865",
