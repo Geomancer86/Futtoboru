@@ -30,3 +30,19 @@
 1. Squads for the gap clubs from the second halves of the list pages and cup-final pages (Derby, Bradford City, Leeds City, Barnsley, Glossop, Gainsborough, Chesterfield, Stockport) and births via Wikipedia categories for the 240 new men.
 2. Seasons 1907-08 and 1908-09 structure (Manchester United champions 1908, Fulham and Oldham first season, Stoke resigned 1908, FA Cup 1908 Wolves 3-1 Newcastle, 1909 Manchester United 1-0 Bristol City; Bradford City champions of Second Division 1908).
 3. Southern League 1905-07 member squads/grounds not staged.
+
+## Fold (R-86, 2026-12-02)
+- `incoming/R-86/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 235 new, 0 identical, 5 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1905-06/squads.json`: 30 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1906-07/squads.json`: 29 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `james-young-1865-4` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `david-wilson-1865-5` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hugh-bolton-1865-2` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-yates-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-stewart-1865-2` differs from the top-level record (top-level kept, sources/notes merged)

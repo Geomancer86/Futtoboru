@@ -383,5 +383,592 @@
       "john-mcdonald-1865-3"
     ],
     "notes": "R-83: men printed in the Raith Rovers line-up on https://www.londonhearts.com/scores/games/190703091.html (one sampled match; not a full-season squad)."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "bob-blanthorne-1865",
+      "jimmy-bradley-1865",
+      "john-carlin-1865",
+      "tom-chorlton-1865",
+      "jack-cox-1865",
+      "ned-doig-1866",
+      "billy-dunlop-1865-2",
+      "arthur-goddard-1865",
+      "jimmy-gorman-1865",
+      "harry-griffiths-1865",
+      "sam-hardy-1865",
+      "joe-hewitt-1865",
+      "jimmy-hughes-1865",
+      "george-latham-1881",
+      "jack-lipsham-1865",
+      "john-mckenna-1865",
+      "billy-mcpherson-1865",
+      "jack-parkinson-1865-2",
+      "maurice-parry-1865",
+      "alex-raisbeck-1865",
+      "sam-raybould-1865",
+      "robbie-robinson-1865",
+      "tom-rogers-1865",
+      "percy-saul-1865",
+      "alf-west-1865"
+    ],
+    "notes": "R-86: Wikipedia season page squad table (league apps); manager Tom Watson. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Liverpool_F.C._season. No entry copied from another season.",
+    "ground": "anfield"
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "harry-moger-1865-2",
+      "tommy-blackstock-1865",
+      "bob-bonthron-1865",
+      "herbert-burgess-1883",
+      "dick-holden-1865",
+      "alex-bell-1865",
+      "frank-buckley-1865",
+      "alex-downie-1865",
+      "dick-duckworth-1865",
+      "charlie-roberts-1865",
+      "arthur-young-1865",
+      "jack-allan-1865",
+      "jimmy-bannister-1865-2",
+      "clem-beddow-1865",
+      "bill-berry-1865",
+      "alex-menzies-1865-2",
+      "billy-meredith-1874",
+      "jack-peddie-1865-2",
+      "jack-picken-1865",
+      "charlie-sagar-1865-2",
+      "alf-schofield-1865-2",
+      "sandy-turnbull-1865-2",
+      "george-wall-1865",
+      "joe-williams-1865",
+      "dick-wombwell-1865",
+      "william-yates-1865"
+    ],
+    "notes": "R-86: Wikipedia season page squad table (Manchester United, staged as newton-heath as in R-82); manager Ernest Mangnall, captain Charlie Roberts. The page flags Dick Wombwell's figures as inconsistent. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Manchester_United_F.C._season. No entry copied from another season.",
+    "ground": "bank-street-clayton"
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "chris-buckley-1865",
+      "bobby-evans-1865",
+      "frederick-chapple-1865",
+      "alec-logan-1865",
+      "george-tranter-1865",
+      "joe-bache-1880",
+      "harry-hampton-1865",
+      "joey-walters-1865",
+      "jimmy-cantrell-1865",
+      "albert-hall-1865",
+      "billy-garraty-1865",
+      "charlie-millington-1865",
+      "billy-matthews-1865",
+      "samuel-greenhalgh-1865"
+    ],
+    "notes": "R-86: Partial: the Wikipedia season page has no squad table; only the men named in its text and match results (five debutants and others), no appearance counts. Manager George Ramsay. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Aston_Villa_F.C._season. No entry copied from another season.",
+    "ground": "villa-park"
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "frank-davies-1865",
+      "william-hall-1865-2",
+      "walter-smith-1865",
+      "horace-blew-1878",
+      "james-buchan-1865-2",
+      "george-dorsett-1865",
+      "lot-jones-1865",
+      "davie-ross-1865-2",
+      "george-stewart-1865-2",
+      "albert-fisher-1865-2",
+      "irvine-thornley-1865",
+      "william-baldwin-1865",
+      "willie-banks-1865",
+      "jimmy-blair-1865",
+      "john-christie-1865-2",
+      "james-conlin-1881",
+      "bill-eadie-1865",
+      "s-eyres-1865",
+      "tommy-farrell-1865",
+      "bob-grieve-1865",
+      "george-hamblett-1865",
+      "percy-hill-1865",
+      "thomas-kelso-1882",
+      "willie-mcoustra-1865",
+      "frank-norgrove-1865",
+      "bruce-rankin-1865",
+      "alex-steele-1865",
+      "jimmy-wilkinson-1865"
+    ],
+    "notes": "R-86: Wikipedia season page squad table (Manchester City, staged as ardwick as in R-82); manager Harry Newbould. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Manchester_City_F.C._season. No entry copied from another season.",
+    "ground": "hyde-road"
+  },
+  {
+    "club": "small-heath",
+    "players": [
+      "jack-dorrington-1865",
+      "nat-robinson-1865",
+      "john-glover-1865-2",
+      "john-kearns-1865",
+      "frank-stokes-1865-2",
+      "billy-beer-1865",
+      "frank-cornan-1865",
+      "jim-dougherty-1865",
+      "arthur-hallworth-1865",
+      "ambrose-hartwell-1865",
+      "charles-harvey-1865",
+      "walter-wigmore-1865-2",
+      "george-anderson-1865-6",
+      "edmund-eyre-1865",
+      "percy-gooch-1865",
+      "benny-green-1865",
+      "roly-harper-1865",
+      "aaron-jones-1865",
+      "billy-jones-1865",
+      "conyers-kirby-1865",
+      "bill-mccafferty-1865",
+      "arthur-morris-1865",
+      "arthur-mounteney-1865",
+      "jack-smith-1865-3",
+      "george-southall-1865",
+      "charlie-tickle-1865"
+    ],
+    "notes": "R-86: Wikipedia season page (Birmingham, staged as small-heath); no countries shown; played at Coventry Road (Muntz Street) until 22 December 1906, then St Andrew's from 26 December (ground set to the first); secretary-manager Alf Jones. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Birmingham_F.C._season. No entry copied from another season.",
+    "ground": "muntz-street"
+  },
+  {
+    "club": "stoke",
+    "players": [
+      "fred-rathbone-1865",
+      "leigh-richmond-roose-1865",
+      "isaiah-turner-1865",
+      "harry-benson-1865",
+      "charlie-burgess-1865",
+      "albert-cook-1865-2",
+      "lloyd-davies-1877",
+      "ernest-mullineux-1865-2",
+      "george-baddeley-1865",
+      "harry-croxton-1865-2",
+      "tom-holford-1865",
+      "albert-sturgess-1865",
+      "john-whitehouse-1865",
+      "arthur-arrowsmith-1865",
+      "charlie-axcell-1865",
+      "amos-baddeley-1865",
+      "freddie-brown-1865",
+      "adrian-capes-1865-3",
+      "jackie-chalmers-1865",
+      "billy-davies-1865-2",
+      "ross-fielding-1865",
+      "george-gallimore-1865",
+      "arthur-griffiths-1865",
+      "john-love-jones-1865",
+      "jack-miller-1865-2",
+      "ernie-millward-1865",
+      "syd-owen-1865",
+      "fred-rouse-1865",
+      "bill-williamson-1865"
+    ],
+    "notes": "R-86: Wikipedia season page squad table; relegated; manager Horace Austerberry. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Stoke_F.C._season. No entry copied from another season.",
+    "ground": "victoria-ground"
+  },
+  {
+    "club": "hull-city",
+    "players": [
+      "george-cook-1865-2",
+      "ed-roughley-1865",
+      "martin-spendiff-1865-2",
+      "george-brooks-1865",
+      "george-browell-1865",
+      "harry-davies-1865-2",
+      "davy-gordon-1865",
+      "ellis-hall-1865",
+      "george-hedley-1865-2",
+      "frank-martin-1865",
+      "jack-mcquillan-1865",
+      "andrew-raisbeck-1865-2",
+      "william-robinson-1865-2",
+      "henry-west-1865",
+      "walter-dagnall-1865",
+      "ted-dixon-1865",
+      "harry-hall-1865",
+      "peter-howe-1865",
+      "jack-manning-1865",
+      "ned-neve-1865",
+      "frank-pearson-1865-3",
+      "george-rushton-1865-2",
+      "harry-simmon-1865",
+      "jacky-smith-1865",
+      "joe-smith-1889",
+      "gordon-wright-1884"
+    ],
+    "notes": "R-86: Wikipedia season page squad list (no appearances); manager Ambrose Langley, captain Gordon Wright. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Hull_City_A.F.C._season. No entry copied from another season.",
+    "ground": "anlaby-road-hull"
+  },
+  {
+    "club": "burslem-port-vale",
+    "players": [
+      "arthur-box-1865",
+      "howard-matthews-1865",
+      "philip-sampher-1865",
+      "ernest-chappell-1865",
+      "william-cope-1865",
+      "hughie-dunn-1865",
+      "james-hamilton-1865-4",
+      "sam-baddeley-1865",
+      "william-bradbury-1865",
+      "joseph-holyhead-1865",
+      "vic-horrocks-1865",
+      "walter-rogers-1865",
+      "billy-beats-1865",
+      "joe-brough-1865",
+      "robert-carter-1865",
+      "tom-coxon-1865",
+      "william-dodds-1865",
+      "bert-eardley-1865",
+      "andy-mcguigan-1865-2",
+      "harry-mountford-1865",
+      "john-paddock-1865",
+      "george-price-1865",
+      "hugh-walley-1865"
+    ],
+    "notes": "R-86: Wikipedia season page appearance table (first 100,000 characters read); manager Sam Bennion, captain Billy Beats; the club resigned from the League at the end of the season. Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Port_Vale_F.C._season. No entry copied from another season.",
+    "ground": "athletic-ground-cobridge"
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "tom-wilcox-1865",
+      "edward-threlfall-1865",
+      "jack-scott-1865",
+      "john-clarke-1865",
+      "jack-parkinson-1865",
+      "bob-crewdson-1865",
+      "j-gow-1865",
+      "e-francis-1865",
+      "andrew-swan-1865",
+      "william-anderton-1865",
+      "jack-morris-1865",
+      "levi-copestake-1865",
+      "william-grundy-1865",
+      "j-lavery-1865",
+      "albert-dunkley-1865",
+      "jimmy-connor-1865",
+      "sam-johnson-1865",
+      "hugh-rimmer-1865",
+      "bob-birkett-1865",
+      "t-bate-1865",
+      "alf-pearson-1865",
+      "bert-wake-1865",
+      "j-collier-1865",
+      "w-lowe-1865",
+      "herbert-crossthwaite-1865"
+    ],
+    "notes": "R-86: Wikipedia season page league appearance list (no countries, positions or manager). Sources: https://en.wikipedia.org/wiki/1906%E2%80%9307_Blackpool_F.C._season. No entry copied from another season.",
+    "ground": "bloomfield-road"
+  },
+  {
+    "club": "everton",
+    "players": [
+      "billy-scott-1865",
+      "walter-balmer-1865",
+      "bob-balmer-1865",
+      "harry-makepeace-1865",
+      "jack-taylor-1865",
+      "walter-abbott-1865-2",
+      "jack-sharp-1865",
+      "hugh-bolton-1865-2",
+      "sandy-young-1865",
+      "jimmy-settle-1875",
+      "harold-hardman-1882",
+      "tom-booth-1874",
+      "joe-donnachie-1882",
+      "jack-crelley-1865"
+    ],
+    "notes": "R-86: The 1907 FA Cup final XI (20 April 1907) plus list-page men whose span covers 1906-07 (first year <= 1906, last >= 1907): Booth (1900-07), Donnachie (1906-08), Crelley (1898-1907). Not a full squad. Sources: https://en.wikipedia.org/wiki/1907_FA_Cup_final, https://en.wikipedia.org/wiki/List_of_Everton_F.C._players. No entry copied from another season.",
+    "ground": "goodison-park"
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "jack-lyall-1865",
+      "willie-layton-1865",
+      "harry-burton-1865",
+      "tom-brittleton-1882",
+      "tommy-crawshaw-1865",
+      "bill-bartlett-1865",
+      "harry-chapman-1865",
+      "frank-bradshaw-1865",
+      "andrew-wilson-1865-3",
+      "tadger-stewart-1865",
+      "george-simpson-1865",
+      "harry-davis-1873"
+    ],
+    "notes": "R-86: The 1907 FA Cup final XI (20 April 1907, winners) plus list-page man Harry Davis (1900-07). Not a full squad. Sources: https://en.wikipedia.org/wiki/1907_FA_Cup_final, https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players. No entry copied from another season.",
+    "ground": "owlerton-hillsborough"
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "jack-carr-1865",
+      "alex-gardner-1865",
+      "colin-veitch-1865",
+      "ronald-orr-1865-2",
+      "peter-mcwilliam-1865",
+      "jock-rutherford-1884",
+      "bill-appleyard-1865",
+      "james-howie-1865-2",
+      "bert-gosnell-1880",
+      "jimmy-lawrence-1865",
+      "andrew-mccombie-1876",
+      "william-mccracken-1883",
+      "tony-whitson-1865"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Newcastle United players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Newcastle_United_F.C._players. No entry copied from another season.",
+    "ground": "st-james-park-newcastle"
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "james-farquhar-1865",
+      "billy-hogg-1865",
+      "jimmy-watson-1865",
+      "jimmy-gemmell-1865",
+      "dusty-rhodes-1865",
+      "arthur-bridgett-1865-2",
+      "george-holley-1865",
+      "tommy-tait-1865"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Sunderland A.F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players. No entry copied from another season.",
+    "ground": "roker-park"
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "bob-benson-1865",
+      "arthur-brown-1865",
+      "raby-howell-1865",
+      "harry-johnson-1876",
+      "john-lang-1865",
+      "joe-lievesley-1865",
+      "bert-lipsham-1865",
+      "ernest-needham-1873"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Sheffield United F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players. No entry copied from another season.",
+    "ground": "bramall-lane"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "john-dick-1865",
+      "archie-cross-1865",
+      "jimmy-ashcroft-1865",
+      "tim-coleman-1865",
+      "roddy-mceachrane-1865",
+      "percy-sands-1865",
+      "archie-gray-1865",
+      "david-neave-1865",
+      "charlie-satterthwaite-1865-2",
+      "andy-ducat-1886",
+      "jimmy-sharp-1865",
+      "hugh-mcdonald-1865-2"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Arsenal F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players. No entry copied from another season.",
+    "ground": "manor-ground-plumstead"
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "bob-crompton-1865",
+      "arnie-whittaker-1865",
+      "willie-mciver-1865",
+      "adam-bowman-1865",
+      "billy-bradshaw-1865",
+      "bob-evans-1865",
+      "sam-wolstenholme-1865",
+      "arthur-cowell-1886",
+      "bill-davies-1865",
+      "kelly-houlker-1865",
+      "walter-aitkenhead-1887",
+      "eddie-latheron-1887"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Blackburn Rovers F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players. No entry copied from another season.",
+    "ground": "ewood-park"
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "walter-white-1865",
+      "sam-marsh-1865",
+      "bert-baverstock-1865",
+      "marshall-mcewan-1865-2"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Bolton Wanderers F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players. No entry copied from another season.",
+    "ground": "burnden-park"
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "peter-mcbride-1877",
+      "dicky-bond-1865",
+      "herbie-danson-1865",
+      "percy-smith-1865",
+      "james-wilson-1865-3",
+      "joe-mccall-1886"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Preston North End F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players. No entry copied from another season.",
+    "ground": "deepdale"
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "fred-barron-1865",
+      "arthur-bell-1865",
+      "jonathan-cretney-1865",
+      "arthur-dixon-1865",
+      "billy-green-1865",
+      "doug-macfarlane-1865",
+      "hugh-moffat-1865",
+      "albert-smith-1865",
+      "dick-smith-1865-2",
+      "tommy-morrison-1865-2"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Burnley F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players. No entry copied from another season.",
+    "ground": "turf-moor"
+  },
+  {
+    "club": "bury",
+    "players": [
+      "jack-plant-1871",
+      "joe-leeming-1865",
+      "billy-richards-1865",
+      "john-johnston-1865",
+      "jimmy-lindsay-1865-2",
+      "jack-dewhurst-1865",
+      "tom-kay-1865",
+      "billy-humphreys-1865",
+      "jimmy-raeside-1865",
+      "billy-hibbert-1884"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Bury F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players. No entry copied from another season.",
+    "ground": "gigg-lane"
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "alf-spouncer-1865",
+      "grenville-morris-1877",
+      "harry-linacre-1865",
+      "billy-shearman-1865",
+      "enoch-west-1865",
+      "jack-armstrong-1865",
+      "bill-hooper-1865"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Nottingham Forest F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players. No entry copied from another season.",
+    "ground": "city-ground-nottingham"
+  },
+  {
+    "club": "notts-county",
+    "players": [
+      "percy-humphreys-1880",
+      "albert-iremonger-1865",
+      "teddy-emberton-1865",
+      "arthur-clamp-1865"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Notts County F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players. No entry copied from another season.",
+    "ground": "trent-bridge"
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "tim-williamson-1884",
+      "sam-aitken-1865",
+      "alf-common-1865-2",
+      "steve-bloomer-1874",
+      "billy-barker-1865",
+      "sammy-cail-1865"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Middlesbrough F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._players. No entry copied from another season.",
+    "ground": "ayresome-park"
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "jesse-pennington-1865",
+      "sammy-timmins-1865-2"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of West Bromwich Albion F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players. No entry copied from another season.",
+    "ground": "the-hawthorns"
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "tom-baddeley-1865-2",
+      "jackery-jones-1865",
+      "tommy-lunn-1865",
+      "billy-wooldridge-1865",
+      "alf-bishop-1865",
+      "george-hedley-1865-3"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Wolverhampton Wanderers F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Wolverhampton_Wanderers_F.C._players. No entry copied from another season.",
+    "ground": "molineux"
+  },
+  {
+    "club": "bristol-city",
+    "players": [
+      "billy-wedlock-1880",
+      "harry-clay-1865",
+      "sam-gilligan-1865",
+      "arthur-spear-1865",
+      "archie-annan-1865-2",
+      "andy-burton-1865",
+      "joe-cottle-1886",
+      "pat-hanlin-1865",
+      "frank-hilton-1865",
+      "billy-maxwell-1865",
+      "reuben-marr-1865",
+      "fred-staniforth-1865"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Bristol City F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players. No entry copied from another season.",
+    "ground": "ashton-gate"
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "harry-fletcher-1865",
+      "fred-bisby-1865"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Grimsby Town F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players. No entry copied from another season.",
+    "ground": "blundell-park"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "george-fraser-1865",
+      "tommy-wield-1865",
+      "richard-hood-1865",
+      "freddy-simpson-1865",
+      "william-watson-1865-2",
+      "billy-simpson-1865",
+      "bertie-foster-1865",
+      "george-nisbet-1865",
+      "james-saunders-1865"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Lincoln City F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players. No entry copied from another season.",
+    "ground": "sincil-bank"
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "bob-pollock-1865",
+      "james-blessington-1865-2",
+      "billy-bannister-1865",
+      "jimmy-durrant-1865",
+      "teddy-king-1865"
+    ],
+    "notes": "R-86: men from the Wikipedia \"List of Leicester City F.C. players\" page (100+ appearances) whose span covers the season (first year <= season start, last year >= season end); the list is alphabetical and only its first 100,000 characters were read, so it is incomplete; a span is not an appearance record. Sources: https://en.wikipedia.org/wiki/List_of_Leicester_City_F.C._players. No entry copied from another season.",
+    "ground": "filbert-street"
   }
 ]
