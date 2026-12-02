@@ -1,0 +1,1381 @@
+[
+ {
+  "id": "adolfo-celli-1897",
+  "firstName": "Adolfo",
+  "lastName": "Celli",
+  "born": "1897",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3605427",
+   "https://albicelestes.com/1921/argentina-brazil",
+   "https://albicelestes.com/1921/argentina-paraguay",
+   "https://albicelestes.com/1921/argentina-uruguay",
+   "https://albicelestes.com/1922/argentina-chile",
+   "https://albicelestes.com/1922/argentina-paraguay",
+   "https://albicelestes.com/1922/brazil-argentina",
+   "https://albicelestes.com/1922/uruguay-argentina"
+  ],
+  "notes": "Newell's Old Boys; founder family of Colón (Ernesto and Adolfo Celli per the Colón page). Wikidata lists two births, 31 Dec 1896 and 1 Jan 1897: year 1897 used."
+ },
+ {
+  "id": "ernesto-celli-1895",
+  "firstName": "Ernesto",
+  "lastName": "Celli",
+  "born": "1895",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3732205",
+   "https://albicelestes.com/1922/argentina-chile",
+   "https://albicelestes.com/1922/uruguay-argentina"
+  ],
+  "notes": "Newell's Old Boys. Wikidata 1 Jan 1895 (stored as year)."
+ },
+ {
+  "id": "jaime-chavin-1899",
+  "firstName": "Jaime",
+  "lastName": "Chavin",
+  "born": "1899-07-25",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3806167",
+   "https://albicelestes.com/1921/argentina-brazil"
+  ],
+  "notes": "Huracán."
+ },
+ {
+  "id": "emilio-solari-1900",
+  "firstName": "Emilio",
+  "lastName": "Solari",
+  "born": "1900-01-04",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3724532",
+   "https://albicelestes.com/1921/argentina-brazil",
+   "https://albicelestes.com/1921/argentina-paraguay",
+   "https://albicelestes.com/1921/argentina-uruguay",
+   "https://albicelestes.com/1922/argentina-chile",
+   "https://albicelestes.com/1922/argentina-paraguay",
+   "https://albicelestes.com/1922/brazil-argentina",
+   "https://albicelestes.com/1922/uruguay-argentina",
+   "https://albicelestes.com/1923/argentina-brazil",
+   "https://albicelestes.com/1923/argentina-paraguay-3",
+   "https://albicelestes.com/1923/uruguay-argentina-3",
+   "https://albicelestes.com/1924/argentina-chile",
+   "https://albicelestes.com/1924/paraguay-argentina-3",
+   "https://albicelestes.com/1924/uruguay-argentina-4"
+  ],
+  "notes": "Nueva Chicago, Sportivo Barracas in the 1924 XIs."
+ },
+ {
+  "id": "gabino-sosa-1899",
+  "firstName": "Gabino",
+  "lastName": "Sosa",
+  "born": "1899-10-04",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2657264",
+   "https://albicelestes.com/1921/argentina-brazil",
+   "https://albicelestes.com/1924/argentina-chile",
+   "https://albicelestes.com/1924/paraguay-argentina-3",
+   "https://albicelestes.com/1924/uruguay-argentina-4"
+  ],
+  "notes": "Central Córdoba (Rosario); the club's stadium is named after him since 1969 (es Wikipedia)."
+ },
+ {
+  "id": "vicente-gonzalez-1904",
+  "firstName": "Vicente",
+  "lastName": "Gonzalez",
+  "born": "1904",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4011126",
+   "https://albicelestes.com/1921/argentina-paraguay",
+   "https://albicelestes.com/1921/argentina-uruguay"
+  ],
+  "notes": "Gimnasia y Esgrima de Mendoza. Wikidata 1 Jan 1904 (stored as year)."
+ },
+ {
+  "id": "blas-saruppo-1895",
+  "firstName": "Blas",
+  "lastName": "Saruppo",
+  "born": "1895-07-25",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q582681",
+   "https://albicelestes.com/1921/argentina-paraguay",
+   "https://albicelestes.com/1921/argentina-uruguay",
+   "https://albicelestes.com/1923/argentina-brazil",
+   "https://albicelestes.com/1923/argentina-paraguay-3",
+   "https://albicelestes.com/1923/uruguay-argentina-3"
+  ],
+  "notes": "Sportivo Barracas."
+ },
+ {
+  "id": "pedro-castoldi-1900",
+  "firstName": "Pedro",
+  "lastName": "Castoldi",
+  "born": "1900",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3898639",
+   "https://albicelestes.com/1922/argentina-chile",
+   "https://albicelestes.com/1922/argentina-paraguay",
+   "https://albicelestes.com/1922/uruguay-argentina"
+  ],
+  "notes": "Sportivo Barracas. Wikidata 1 Jan 1900 (year)."
+ },
+ {
+  "id": "alfredo-luis-chabrolin-1900",
+  "firstName": "Alfredo Luis",
+  "lastName": "Chabrolin",
+  "born": "1900",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3611370",
+   "https://albicelestes.com/1922/argentina-chile",
+   "https://albicelestes.com/1922/argentina-paraguay",
+   "https://albicelestes.com/1922/brazil-argentina",
+   "https://albicelestes.com/1922/uruguay-argentina"
+  ],
+  "notes": "Newell's Old Boys. Wikidata 1 Jan 1900 (year)."
+ },
+ {
+  "id": "angel-chiesa-1900",
+  "firstName": "Angel",
+  "lastName": "Chiesa",
+  "born": "1900",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4025177",
+   "https://albicelestes.com/1922/argentina-chile",
+   "https://albicelestes.com/1922/argentina-paraguay",
+   "https://albicelestes.com/1922/brazil-argentina"
+  ],
+  "notes": "Huracán. Wikidata 1 Jan 1900 (year)."
+ },
+ {
+  "id": "juan-francia-1897",
+  "firstName": "Juan",
+  "lastName": "Francia",
+  "born": "1897-03-20",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3810834",
+   "https://albicelestes.com/1922/argentina-chile",
+   "https://albicelestes.com/1922/argentina-paraguay",
+   "https://albicelestes.com/1922/brazil-argentina",
+   "https://albicelestes.com/1922/uruguay-argentina"
+  ],
+  "notes": "Rosario Central; top scorer of the 1922 Copa América (4)."
+ },
+ {
+  "id": "jose-bruno-gaslini-1865",
+  "firstName": "Jose Bruno",
+  "lastName": "Gaslini",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1922/argentina-chile",
+   "https://albicelestes.com/1922/argentina-paraguay",
+   "https://albicelestes.com/1922/brazil-argentina",
+   "https://albicelestes.com/1922/uruguay-argentina"
+  ],
+  "notes": "Alvear. Not found on Wikidata by exact es label: placeholder year."
+ },
+ {
+  "id": "nicolas-rofrano-1900",
+  "firstName": "Nicolas",
+  "lastName": "Rofrano",
+  "born": "1900",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3876524",
+   "https://albicelestes.com/1922/uruguay-argentina"
+  ],
+  "notes": "Alvear. Wikidata 1 Jan 1900 (year)."
+ },
+ {
+  "id": "angel-medici-1897",
+  "firstName": "Angel",
+  "lastName": "Medici",
+  "born": "1897-12-20",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1032102",
+   "https://albicelestes.com/1922/argentina-paraguay",
+   "https://albicelestes.com/1922/brazil-argentina",
+   "https://albicelestes.com/1923/argentina-brazil",
+   "https://albicelestes.com/1923/argentina-paraguay-3",
+   "https://albicelestes.com/1923/uruguay-argentina-3",
+   "https://albicelestes.com/1924/argentina-chile",
+   "https://albicelestes.com/1924/paraguay-argentina-3",
+   "https://albicelestes.com/1924/uruguay-argentina-4",
+   "https://albicelestes.com/1925/argentina-brazil",
+   "https://albicelestes.com/1925/argentina-brazil-2",
+   "https://albicelestes.com/1925/argentina-paraguay-3",
+   "https://albicelestes.com/1925/argentina-paraguay-4"
+  ],
+  "notes": "Boca Juniors."
+ },
+ {
+  "id": "julio-rivet-1900",
+  "firstName": "Julio",
+  "lastName": "Rivet",
+  "born": "1900",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3811180",
+   "https://albicelestes.com/1922/argentina-paraguay",
+   "https://albicelestes.com/1922/brazil-argentina"
+  ],
+  "notes": "Del Plata. Wikidata 1 Jan 1900 (year)."
+ },
+ {
+  "id": "florencio-sarasibar-1896",
+  "firstName": "Florencio",
+  "lastName": "Sarasibar",
+  "born": "1896",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3746698",
+   "https://albicelestes.com/1922/brazil-argentina"
+  ],
+  "notes": "Rosario Central. Wikidata 1 Jan 1896 (year)."
+ },
+ {
+  "id": "marcelo-de-cesari-1900",
+  "firstName": "Marcelo",
+  "lastName": "De Cesari",
+  "born": "1900",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q384697",
+   "https://albicelestes.com/1922/argentina-paraguay"
+  ],
+  "notes": "Boca Juniors. Wikidata 1 Jan 1900 (year)."
+ },
+ {
+  "id": "vicente-aguirre-1901",
+  "firstName": "Vicente",
+  "lastName": "Aguirre",
+  "born": "1901-01-22",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4011117",
+   "https://albicelestes.com/1923/argentina-brazil",
+   "https://albicelestes.com/1923/argentina-paraguay-3",
+   "https://albicelestes.com/1923/uruguay-argentina-3"
+  ],
+  "notes": "Central Córdoba (Rosario); three goals v Paraguay on 28 Oct 1923."
+ },
+ {
+  "id": "ludovico-bidoglio-1900",
+  "firstName": "Ludovico",
+  "lastName": "Bidoglio",
+  "born": "1900-02-05",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1930477",
+   "https://albicelestes.com/1923/argentina-brazil",
+   "https://albicelestes.com/1923/argentina-paraguay-3",
+   "https://albicelestes.com/1923/uruguay-argentina-3",
+   "https://albicelestes.com/1924/argentina-chile",
+   "https://albicelestes.com/1924/paraguay-argentina-3",
+   "https://albicelestes.com/1924/uruguay-argentina-4",
+   "https://albicelestes.com/1925/argentina-brazil",
+   "https://albicelestes.com/1925/argentina-brazil-2",
+   "https://albicelestes.com/1925/argentina-paraguay-3",
+   "https://albicelestes.com/1925/argentina-paraguay-4"
+  ],
+  "notes": "Boca Juniors."
+ },
+ {
+  "id": "juan-carlos-iribarren-1901",
+  "firstName": "Juan Carlos",
+  "lastName": "Iribarren",
+  "born": "1901-05-27",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3810797",
+   "https://albicelestes.com/1923/argentina-brazil",
+   "https://albicelestes.com/1923/argentina-paraguay-3",
+   "https://albicelestes.com/1923/uruguay-argentina-3"
+  ],
+  "notes": "Argentinos Juniors."
+ },
+ {
+  "id": "adan-loizo-1900",
+  "firstName": "Adan",
+  "lastName": "Loizo",
+  "born": "1900",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3605915",
+   "https://albicelestes.com/1923/argentina-brazil",
+   "https://albicelestes.com/1923/argentina-paraguay-3",
+   "https://albicelestes.com/1923/uruguay-argentina-3"
+  ],
+  "notes": "Huracán. Wikidata 1 Jan 1900 (year)."
+ },
+ {
+  "id": "cesareo-onzari-1903",
+  "firstName": "Cesareo",
+  "lastName": "Onzari",
+  "born": "1903-02-22",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2062246",
+   "https://albicelestes.com/1923/argentina-brazil",
+   "https://albicelestes.com/1923/argentina-paraguay-3",
+   "https://albicelestes.com/1923/uruguay-argentina-3",
+   "https://albicelestes.com/1924/argentina-chile",
+   "https://albicelestes.com/1924/paraguay-argentina-3",
+   "https://albicelestes.com/1924/uruguay-argentina-4"
+  ],
+  "notes": "Huracán; scored the first goal direct from a corner kick ('gol olimpico') v Uruguay at Sportivo Barracas in 1924 (es Wikipedia, Sportivo Barracas page)."
+ },
+ {
+  "id": "luis-vaccaro-1898",
+  "firstName": "Luis",
+  "lastName": "Vaccaro",
+  "born": "1898-11-06",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3840418",
+   "https://albicelestes.com/1923/argentina-brazil",
+   "https://albicelestes.com/1923/argentina-paraguay-3",
+   "https://albicelestes.com/1923/uruguay-argentina-3",
+   "https://albicelestes.com/1924/paraguay-argentina-3",
+   "https://albicelestes.com/1925/argentina-brazil",
+   "https://albicelestes.com/1925/argentina-brazil-2",
+   "https://albicelestes.com/1925/argentina-paraguay-3",
+   "https://albicelestes.com/1925/argentina-paraguay-4"
+  ],
+  "notes": "Argentinos Juniors."
+ },
+ {
+  "id": "federico-cancino-1900",
+  "firstName": "Federico",
+  "lastName": "Cancino",
+  "born": "1900",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3741655",
+   "https://albicelestes.com/1923/argentina-brazil"
+  ],
+  "notes": "Alvear. Wikidata 1 Jan 1900 (year)."
+ },
+ {
+  "id": "tomas-loyarte-1865",
+  "firstName": "Tomas",
+  "lastName": "Loyarte",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1924/argentina-chile",
+   "https://albicelestes.com/1924/paraguay-argentina-3",
+   "https://albicelestes.com/1924/uruguay-argentina-4"
+  ],
+  "notes": "Colón (Santa Fe). albicelestes prints 'Juan Loyarte'; es Wikipedia (1924) and Wikidata Q3992964 name him Tomás Loyarte (Wikidata birth: unknown value). Placeholder year."
+ },
+ {
+  "id": "manuel-seoane-1902",
+  "firstName": "Manuel",
+  "lastName": "Seoane",
+  "born": "1902-03-19",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2708651",
+   "https://albicelestes.com/1924/argentina-chile",
+   "https://albicelestes.com/1924/paraguay-argentina-3",
+   "https://albicelestes.com/1924/uruguay-argentina-4",
+   "https://albicelestes.com/1925/argentina-brazil",
+   "https://albicelestes.com/1925/argentina-brazil-2",
+   "https://albicelestes.com/1925/argentina-paraguay-3",
+   "https://albicelestes.com/1925/argentina-paraguay-4"
+  ],
+  "notes": "El Porvenir; top scorer of the 1925 Copa América (6) and best player; AAmF top scorer 1922 (55)."
+ },
+ {
+  "id": "domingo-tarasconi-1903",
+  "firstName": "Domingo",
+  "lastName": "Tarasconi",
+  "born": "1903-12-20",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q966255",
+   "https://albicelestes.com/1924/paraguay-argentina-3",
+   "https://albicelestes.com/1924/uruguay-argentina-4",
+   "https://albicelestes.com/1925/argentina-brazil",
+   "https://albicelestes.com/1925/argentina-brazil-2",
+   "https://albicelestes.com/1925/argentina-paraguay-3",
+   "https://albicelestes.com/1925/argentina-paraguay-4"
+  ],
+  "notes": "Boca Juniors; AFA top scorer 1923 (40)."
+ },
+ {
+  "id": "mario-fortunato-1904",
+  "firstName": "Mario",
+  "lastName": "Fortunato",
+  "born": "1904",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3131337",
+   "https://albicelestes.com/1924/argentina-chile",
+   "https://albicelestes.com/1925/argentina-brazil",
+   "https://albicelestes.com/1925/argentina-brazil-2",
+   "https://albicelestes.com/1925/argentina-paraguay-3",
+   "https://albicelestes.com/1925/argentina-paraguay-4"
+  ],
+  "notes": "Huracán (1924), Boca Juniors (1925). Wikidata lists 19 Mar 1904 and 19 Mar 1905: year 1904 used."
+ },
+ {
+  "id": "alfredo-garasini-1897",
+  "firstName": "Alfredo",
+  "lastName": "Garasini",
+  "born": "1897-06-01",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q613018",
+   "https://albicelestes.com/1924/argentina-chile",
+   "https://albicelestes.com/1925/argentina-brazil"
+  ],
+  "notes": "Boca Juniors; es Wikipedia spells Garassini/Garasini."
+ },
+ {
+  "id": "roberto-cochrane-1865",
+  "firstName": "Roberto",
+  "lastName": "Cochrane",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1924/uruguay-argentina-4"
+  ],
+  "notes": "Tiro Federal. Not found on Wikidata by exact es label: placeholder year."
+ },
+ {
+  "id": "ramon-mutis-1899",
+  "firstName": "Ramon",
+  "lastName": "Mutis",
+  "born": "1899",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q536236",
+   "https://albicelestes.com/1925/argentina-brazil",
+   "https://albicelestes.com/1925/argentina-brazil-2",
+   "https://albicelestes.com/1925/argentina-paraguay-3",
+   "https://albicelestes.com/1925/argentina-paraguay-4"
+  ],
+  "notes": "Boca Juniors goalkeeper. Wikidata lists 12 Mar 1899 and 31 Aug 1899: year 1899 used."
+ },
+ {
+  "id": "juan-bianchi-1865",
+  "firstName": "Juan",
+  "lastName": "Bianchi",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1925/argentina-brazil",
+   "https://albicelestes.com/1925/argentina-brazil-2",
+   "https://albicelestes.com/1925/argentina-paraguay-3",
+   "https://albicelestes.com/1925/argentina-paraguay-4"
+  ],
+  "notes": "Progresista. Not found on Wikidata by exact es label: placeholder year."
+ },
+ {
+  "id": "juan-carlos-irurieta-1865",
+  "firstName": "Juan Carlos",
+  "lastName": "Irurieta",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1925/argentina-paraguay-3",
+   "https://albicelestes.com/1925/argentina-paraguay-4"
+  ],
+  "notes": "Argentino de Quilmes. Not found on Wikidata by exact es label: placeholder year."
+ },
+ {
+  "id": "martin-sanchez-1865",
+  "firstName": "Martin",
+  "lastName": "Sanchez",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1925/argentina-brazil",
+   "https://albicelestes.com/1925/argentina-paraguay-3",
+   "https://albicelestes.com/1925/argentina-paraguay-4"
+  ],
+  "notes": "Colón (Santa Fe). The Wikidata item named Martín Sánchez found (b. 1984) is a different man: placeholder year."
+ },
+ {
+  "id": "antonio-cerrotti-1901",
+  "firstName": "Antonio",
+  "lastName": "Cerrotti",
+  "born": "1901-07-14",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4452422",
+   "https://albicelestes.com/1925/argentina-brazil-2"
+  ],
+  "notes": "Boca Juniors; albicelestes prints Cerroti, es Wikipedia Cerrotti."
+ },
+ {
+  "id": "alejandro-de-los-santos-1902",
+  "firstName": "Alejandro",
+  "lastName": "De los Santos",
+  "born": "1902-05-17",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3609451",
+   "https://albicelestes.com/1925/argentina-brazil-2"
+  ],
+  "notes": "El Porvenir."
+ },
+ {
+  "id": "jose-alfredo-lopez-1897",
+  "firstName": "Jose Alfredo",
+  "lastName": "Lopez",
+  "born": "1897-01-24",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3810387",
+   "https://albicelestes.com/1921/argentina-brazil",
+   "https://albicelestes.com/1921/argentina-uruguay"
+  ],
+  "notes": "Boca Juniors."
+ },
+ {
+  "id": "manuel-beloutas-1900",
+  "firstName": "Manuel",
+  "lastName": "Beloutas",
+  "born": "1900",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3209622",
+   "https://albicelestes.com/1921/argentina-uruguay"
+  ],
+  "notes": "Wikidata 1 Jan 1900 (year)."
+ },
+ {
+  "id": "norberto-casanello-1900",
+  "firstName": "Norberto",
+  "lastName": "Casanello",
+  "born": "1900",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q11792850",
+   "https://albicelestes.com/1921/argentina-uruguay",
+   "https://albicelestes.com/1922/uruguay-argentina"
+  ],
+  "notes": "Wikidata 1 Jan 1900 (year)."
+ },
+ {
+  "id": "juan-molinari-1900",
+  "firstName": "Juan",
+  "lastName": "Molinari",
+  "born": "1900",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3663183",
+   "https://albicelestes.com/1921/argentina-uruguay"
+  ],
+  "notes": "Wikidata 1 Jan 1900 (year)."
+ },
+ {
+  "id": "fausto-broncini-1900",
+  "firstName": "Fausto",
+  "lastName": "Broncini",
+  "born": "1900",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q9258191",
+   "https://albicelestes.com/1921/argentina-uruguay"
+  ],
+  "notes": "Wikidata 1 Jan 1900 (year)."
+ },
+ {
+  "id": "domingo-tejera-1899",
+  "firstName": "Domingo",
+  "lastName": "Tejera",
+  "born": "1899",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q463743",
+   "https://albicelestes.com/1922/uruguay-argentina"
+  ],
+  "notes": "Wikidata lists 27 Sep 1899 and 22 Jul 1899: year 1899 used."
+ },
+ {
+  "id": "fausto-batignani-1903",
+  "firstName": "Fausto",
+  "lastName": "Batignani",
+  "born": "1903-07-02",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2020029",
+   "https://albicelestes.com/1922/uruguay-argentina"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "felipe-buffoni-1897",
+  "firstName": "Felipe",
+  "lastName": "Buffoni",
+  "born": "1897-04-08",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q9258826",
+   "https://albicelestes.com/1922/uruguay-argentina"
+  ],
+  "notes": "Scored the winner v Argentina on 8 Oct 1922."
+ },
+ {
+  "id": "juan-otero-1900",
+  "firstName": "Juan",
+  "lastName": "Otero",
+  "born": "1900",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q11728807",
+   "https://albicelestes.com/1922/uruguay-argentina"
+  ],
+  "notes": "Wikidata 1 Jan 1900 (year)."
+ },
+ {
+  "id": "antonio-aguirre-1865",
+  "firstName": "Antonio",
+  "lastName": "Aguirre",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1922/uruguay-argentina"
+  ],
+  "notes": "Not found on Wikidata by exact es label: placeholder year."
+ },
+ {
+  "id": "pedro-cea-1900",
+  "firstName": "Pedro",
+  "lastName": "Cea",
+  "born": "1900-09-01",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://albicelestes.com/1923/uruguay-argentina-3",
+   "https://albicelestes.com/1924/uruguay-argentina-4",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Birth from the en Wikipedia 1924 squads page (Wikidata query for the label returned nothing in this run). Lito in the 1924 Olympic squad."
+ },
+ {
+  "id": "pedro-casella-1898",
+  "firstName": "Pedro",
+  "lastName": "Casella",
+  "born": "1898-10-31",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://albicelestes.com/1923/uruguay-argentina-3",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Birth from the en Wikipedia 1924 squads page. Goalkeeper, Belgrano."
+ },
+ {
+  "id": "juan-carlos-alzugaray-1865",
+  "firstName": "Juan Carlos",
+  "lastName": "Alzugaray",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3182091",
+   "https://albicelestes.com/1924/uruguay-argentina-4"
+  ],
+  "notes": "Wikidata item has an unknown-value birth: placeholder year."
+ },
+ {
+  "id": "angel-barlocco-1865",
+  "firstName": "Angel",
+  "lastName": "Barlocco",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3182079",
+   "https://albicelestes.com/1924/uruguay-argentina-4"
+  ],
+  "notes": "Wikidata item has an unknown-value birth: placeholder year."
+ },
+ {
+  "id": "ladislao-perez-1865",
+  "firstName": "Ladislao",
+  "lastName": "Perez",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3388763",
+   "https://albicelestes.com/1923/uruguay-argentina-3"
+  ],
+  "notes": "Wikidata item has an unknown-value birth: placeholder year."
+ },
+ {
+  "id": "andres-mazali-1902",
+  "firstName": "Andres",
+  "lastName": "Mazali",
+  "born": "1902-07-22",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q176479",
+   "https://albicelestes.com/1924/uruguay-argentina-4",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Goalkeeper, Nacional; the gold-medal XI of 1924."
+ },
+ {
+  "id": "pedro-arispe-1900",
+  "firstName": "Pedro",
+  "lastName": "Arispe",
+  "born": "1900-09-30",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q972706",
+   "https://albicelestes.com/1924/uruguay-argentina-4",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Rampla Juniors; the club's stadium bears his name (es Wikipedia)."
+ },
+ {
+  "id": "alfredo-ghierra-1891",
+  "firstName": "Alfredo",
+  "lastName": "Ghierra",
+  "born": "1891-08-31",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2570167",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Universal."
+ },
+ {
+  "id": "santos-urdinaran-1900",
+  "firstName": "Santos",
+  "lastName": "Urdinaran",
+  "born": "1900-03-30",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q438478",
+   "https://albicelestes.com/1924/uruguay-argentina-4",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Nacional."
+ },
+ {
+  "id": "fermin-uriarte-1902",
+  "firstName": "Fermin",
+  "lastName": "Uriarte",
+  "born": "1902",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3090675",
+   "https://albicelestes.com/1923/uruguay-argentina-3",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Lito. Wikidata 1 Jan 1902 (year)."
+ },
+ {
+  "id": "jose-vidal-1896",
+  "firstName": "Jose",
+  "lastName": "Vidal",
+  "born": "1896-12-15",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2601004",
+   "https://albicelestes.com/1923/uruguay-argentina-3",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Belgrano; scored the first goal of the 1924 Olympic tournament for Uruguay (20 min v Yugoslavia)."
+ },
+ {
+  "id": "humberto-tomasina-1898",
+  "firstName": "Humberto",
+  "lastName": "Tomasina",
+  "born": "1898-09-12",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2603296",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Liverpool."
+ },
+ {
+  "id": "jose-naya-1896",
+  "firstName": "Jose",
+  "lastName": "Naya",
+  "born": "1896-07-25",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2603273",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Liverpool."
+ },
+ {
+  "id": "pedro-etchegoyen-1865",
+  "firstName": "Pedro",
+  "lastName": "Etchegoyen",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Liverpool (1924 Olympic squad). No birth in the en squads page; placeholder year."
+ },
+ {
+  "id": "leonidas-chiappara-1865",
+  "firstName": "Leonidas",
+  "lastName": "Chiappara",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "River Plate F.C. (1924 Olympic squad; the en Olympic roster prints Luis Chiappara, the squads page Leonidas). No birth printed: placeholder year."
+ },
+ {
+  "id": "zoilo-saldombide-1905",
+  "firstName": "Zoilo",
+  "lastName": "Saldombide",
+  "born": "1905-03-18",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q218437",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Montevideo Wanderers. Wikidata lists 18 Mar, 15 Mar and 26 Oct 1905/1903; the en squads page prints 18 Mar 1905."
+ },
+ {
+  "id": "pedro-zingone-1899",
+  "firstName": "Pedro",
+  "lastName": "Zingone",
+  "born": "1899",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2947261",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Lito; scored v Chile on 19 Oct 1924 (es Wikipedia Zingone, Olympic medal list Zingone/Zignone). Wikidata 1 Jan 1899 (year)."
+ },
+ {
+  "id": "pablo-terevinto-1899",
+  "firstName": "Pablo",
+  "lastName": "Terevinto",
+  "born": "1899",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6056493"
+  ],
+  "notes": "Peñarol; top scorer of the 1921 Uruguayan Primera (17). Wikidata 1 Jan 1899 (year)."
+ },
+ {
+  "id": "jose-nasazzi-1901",
+  "firstName": "Jose",
+  "lastName": "Nasazzi",
+  "born": "1901-05-24",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q312164",
+   "https://albicelestes.com/1923/uruguay-argentina-3",
+   "https://albicelestes.com/1924/uruguay-argentina-4",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Captain; Bella Vista 1922-25, Nacional from 1925 (es Wikipedia). Wikidata and the en squads page say 24 May 1901; the es article says 24 March 1901. Best player of the 1923 Copa América."
+ },
+ {
+  "id": "jose-leandro-andrade-1901",
+  "firstName": "Jose Leandro",
+  "lastName": "Andrade",
+  "born": "1901-11-22",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q315814",
+   "https://albicelestes.com/1923/uruguay-argentina-3",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Bella Vista. Wikidata lists 1 Oct 1901 and 22 Nov 1901; the en squads page prints 22 Nov 1901."
+ },
+ {
+  "id": "pedro-petrone-1905",
+  "firstName": "Pedro",
+  "lastName": "Petrone",
+  "born": "1905-05-11",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q362838",
+   "https://albicelestes.com/1923/uruguay-argentina-3",
+   "https://albicelestes.com/1924/uruguay-argentina-4",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+   "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "Charley (Olympic squad May 1924), Nacional (es Wikipedia: 1924 league top scorer, 1925 tour). Top scorer of the 1923 and 1924 Copa Américas (3, 4) and of the 1924 Olympics."
+ },
+ {
+  "id": "hector-castro-1865",
+  "firstName": "Hector",
+  "lastName": "Castro",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Nacional_de_Football"
+  ],
+  "notes": "Nacional; named in the 1925 Europe tour (es Wikipedia Nacional page). Birth not read: placeholder year."
+ },
+ {
+  "id": "amilcar-barbuy-1893",
+  "firstName": "Amilcar",
+  "lastName": "Barbuy",
+  "born": "1893",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q482310",
+   "https://albicelestes.com/1922/brazil-argentina"
+  ],
+  "notes": "Wikidata lists 29 Mar and 29 Apr 1893: year 1893 used. Scored v Paraguay (1922) and v Argentina (1922, penalty)."
+ },
+ {
+  "id": "agostinho-fortes-filho-1901",
+  "firstName": "Agostinho",
+  "lastName": "Fortes Filho",
+  "born": "1901-09-09",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q585725",
+   "https://albicelestes.com/1922/brazil-argentina",
+   "https://albicelestes.com/1925/argentina-brazil"
+  ],
+  "notes": "Goalkeeper known as Fortes/Agostinho Fortes; best player of the 1922 tournament."
+ },
+ {
+  "id": "severino-franco-da-silva-1898",
+  "firstName": "Severino",
+  "lastName": "Franco da Silva",
+  "born": "1898-06-17",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10370816",
+   "https://albicelestes.com/1925/argentina-brazil",
+   "https://albicelestes.com/1925/argentina-brazil-2"
+  ],
+  "notes": "Known as Lagarto; 4 goals at the 1925 Copa América."
+ },
+ {
+  "id": "nilo-murtinho-braga-1903",
+  "firstName": "Nilo",
+  "lastName": "Murtinho Braga",
+  "born": "1903-04-03",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2538934",
+   "https://albicelestes.com/1923/argentina-brazil",
+   "https://albicelestes.com/1925/argentina-brazil",
+   "https://albicelestes.com/1925/argentina-brazil-2"
+  ],
+  "notes": "Known as Nilo; scored in 1923 and 1925 Copa América matches."
+ },
+ {
+  "id": "altino-marcondes-1898",
+  "firstName": "Altino",
+  "lastName": "Marcondes",
+  "born": "1898-07-16",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q9355880",
+   "https://albicelestes.com/1922/brazil-argentina"
+  ],
+  "notes": "Known as Tatú; scored v Chile on 17 Sep 1922."
+ },
+ {
+  "id": "heitor-domingues-1865",
+  "firstName": "Heitor",
+  "lastName": "Domingues",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1922/brazil-argentina"
+  ],
+  "notes": "1922 XI v Argentina; no birth found: placeholder year."
+ },
+ {
+  "id": "ernesto-duarte-machado-1865",
+  "firstName": "Ernesto Duarte",
+  "lastName": "Machado",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1921/argentina-brazil"
+  ],
+  "notes": "1921 XI v Argentina (printed Ernesto Duarte Machado; Machado scored twice v Paraguay on 12 Oct 1921). No birth found: placeholder year."
+ },
+ {
+  "id": "anfilogino-marques-1865",
+  "firstName": "Anfilogino",
+  "lastName": "Marques",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1925/argentina-brazil",
+   "https://albicelestes.com/1925/argentina-brazil-2"
+  ],
+  "notes": "Known as Filo (es Wikipedia: Anfilogino Marques); 1925 Copa América. No birth found: placeholder year."
+ },
+ {
+  "id": "ulises-poirier-1897",
+  "firstName": "Ulises",
+  "lastName": "Poirier",
+  "born": "1897-02-02",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q766284",
+   "https://albicelestes.com/1922/argentina-chile"
+  ],
+  "notes": "Goalkeeper; Chile XI 28 Sep 1922."
+ },
+ {
+  "id": "humberto-elgueta-1904",
+  "firstName": "Humberto",
+  "lastName": "Elgueta",
+  "born": "1904-09-10",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1367669",
+   "https://albicelestes.com/1922/argentina-chile"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "enrique-abello-1892",
+  "firstName": "Enrique",
+  "lastName": "Abello",
+  "born": "1892-10-27",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q116275872",
+   "https://albicelestes.com/1922/argentina-chile"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "rene-balbontin-1865",
+  "firstName": "Rene",
+  "lastName": "Balbontin",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1922/argentina-chile"
+  ],
+  "notes": "No birth found: placeholder year."
+ },
+ {
+  "id": "manuel-bravo-paredes-1897",
+  "firstName": "Manuel",
+  "lastName": "Bravo Paredes",
+  "born": "1897-02-17",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6752460",
+   "https://albicelestes.com/1922/argentina-chile"
+  ],
+  "notes": "Scored v Brazil on 17 Sep 1922 (es Wikipedia: Manuel Bravo Paredes)."
+ },
+ {
+  "id": "alberto-catalan-1865",
+  "firstName": "Alberto",
+  "lastName": "Catalan",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1922/argentina-chile"
+  ],
+  "notes": "No birth found: placeholder year."
+ },
+ {
+  "id": "aurelio-dominguez-1896",
+  "firstName": "Aurelio",
+  "lastName": "Dominguez",
+  "born": "1896-05-31",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5711968",
+   "https://albicelestes.com/1922/argentina-chile",
+   "https://albicelestes.com/1924/argentina-chile"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "oscar-gonzalez-1894",
+  "firstName": "Oscar",
+  "lastName": "Gonzalez",
+  "born": "1894-08-24",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q19830011",
+   "https://albicelestes.com/1922/argentina-chile"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "manuel-ramirez-1865",
+  "firstName": "Manuel",
+  "lastName": "Ramirez",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1922/argentina-chile"
+  ],
+  "notes": "No birth found: placeholder year."
+ },
+ {
+  "id": "victor-varas-1865",
+  "firstName": "Victor",
+  "lastName": "Varas",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1922/argentina-chile"
+  ],
+  "notes": "No birth found: placeholder year."
+ },
+ {
+  "id": "pedro-vergara-1865",
+  "firstName": "Pedro",
+  "lastName": "Vergara",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1922/argentina-chile"
+  ],
+  "notes": "No birth found: placeholder year."
+ },
+ {
+  "id": "victor-morales-1865",
+  "firstName": "Victor",
+  "lastName": "Morales",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1924/argentina-chile"
+  ],
+  "notes": "No birth found: placeholder year."
+ },
+ {
+  "id": "heriberto-abarzua-1865",
+  "firstName": "Heriberto",
+  "lastName": "Abarzua",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1924/argentina-chile"
+  ],
+  "notes": "No birth found: placeholder year."
+ },
+ {
+  "id": "david-arellano-1902",
+  "firstName": "David",
+  "lastName": "Arellano",
+  "born": "1902",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1173586",
+   "https://albicelestes.com/1924/argentina-chile"
+  ],
+  "notes": "Scored v Paraguay on 1 Nov 1924. Wikidata lists 29 Jul 1901 and 29 Jul 1902: year 1902 used."
+ },
+ {
+  "id": "francisco-arellano-1896",
+  "firstName": "Francisco",
+  "lastName": "Arellano",
+  "born": "1896-12-06",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5865130",
+   "https://albicelestes.com/1924/argentina-chile"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "otto-ernst-1865",
+  "firstName": "Otto",
+  "lastName": "Ernst",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1924/argentina-chile"
+  ],
+  "notes": "No birth found: placeholder year."
+ },
+ {
+  "id": "antenor-arancibia-1865",
+  "firstName": "Antenor",
+  "lastName": "Arancibia",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1924/argentina-chile"
+  ],
+  "notes": "No birth found: placeholder year."
+ },
+ {
+  "id": "jose-m-olguin-1865",
+  "firstName": "Jose M",
+  "lastName": "Olguin",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1924/argentina-chile"
+  ],
+  "notes": "No birth found: placeholder year (not matched to the Wikidata labels tried)."
+ },
+ {
+  "id": "german-reyes-1902",
+  "firstName": "German",
+  "lastName": "Reyes",
+  "born": "1902-11-20",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q96625139",
+   "https://albicelestes.com/1924/argentina-chile"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "alberto-robles-1865",
+  "firstName": "Alberto",
+  "lastName": "Robles",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1924/argentina-chile"
+  ],
+  "notes": "No birth found: placeholder year."
+ },
+ {
+  "id": "victor-toro-1865",
+  "firstName": "Victor",
+  "lastName": "Toro",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://albicelestes.com/1924/argentina-chile"
+  ],
+  "notes": "No birth found: placeholder year."
+ }
+]
