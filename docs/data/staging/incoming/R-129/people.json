@@ -1,0 +1,1930 @@
+[
+ {
+  "id": "juan-estrada-1912",
+  "firstName": "Juan",
+  "lastName": "Estrada",
+  "born": "1912-10-28",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q6298783"
+  ],
+  "notes": "R-129: Argentina squad at the 1937 South American Championship (club printed 'Huracán'). Birth date from Wikidata Q6298783 (exact name, country argentina)."
+ },
+ {
+  "id": "bartolome-colombo-1916",
+  "firstName": "Bartolomé",
+  "lastName": "Colombo",
+  "born": "1916-08-24",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q4228315"
+  ],
+  "notes": "R-129: Argentina squad at the 1937 South American Championship (club printed 'Argentinos Juniors'). Birth date from Wikidata Q4228315 (exact name, country argentina)."
+ },
+ {
+  "id": "alberto-cuello-1865",
+  "firstName": "Alberto",
+  "lastName": "Cuello",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Argentina squad at the 1937 South American Championship (club printed 'River Plate'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent). Wikidata Q3608255 gives 1909-09-23 and 1908-09-23: not trusted."
+ },
+ {
+  "id": "luis-fazio-1911",
+  "firstName": "Luis",
+  "lastName": "Fazio",
+  "born": "1911-04-23",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q11764140"
+  ],
+  "notes": "R-129: Argentina squad at the 1937 South American Championship (club printed 'Independiente'). Birth date from Wikidata Q11764140 (exact name, country argentina)."
+ },
+ {
+  "id": "celestino-martinez-1914",
+  "firstName": "Celestino",
+  "lastName": "Martínez",
+  "born": "1914-05-07",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q11689525"
+  ],
+  "notes": "R-129: Argentina squad at the 1937 South American Championship (club printed 'Independiente'). Birth date from Wikidata Q11689525 (exact name, country argentina)."
+ },
+ {
+  "id": "ernesto-lazzatti-1915",
+  "firstName": "Ernesto",
+  "lastName": "Lazzatti",
+  "born": "1915",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q2778201"
+  ],
+  "notes": "R-129: Argentina squad at the 1937 South American Championship (club printed 'Boca Juniors'). Birth year only (Wikidata gives 1915-01-01, probably year precision) from Wikidata Q2778201 (exact name, country argentina). Wikidata gives 1915-09-25 and 1915-09-05: year kept only."
+ },
+ {
+  "id": "vicente-de-la-mata-1918",
+  "firstName": "Vicente",
+  "lastName": "de la Mata",
+  "born": "1918-01-15",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q2706722"
+  ],
+  "notes": "R-129: Argentina squad at the 1937 South American Championship (club printed 'Central Córdoba (R)'). Birth date from Wikidata Q2706722 (exact name, country argentina)."
+ },
+ {
+  "id": "enrique-garcia-1912",
+  "firstName": "Enrique",
+  "lastName": "García",
+  "born": "1912-11-20",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q3726144"
+  ],
+  "notes": "R-129: Argentina squad at the 1937 South American Championship (club printed 'Racing Club'). Birth date from Wikidata Q3726144 (exact name, country argentina)."
+ },
+ {
+  "id": "raul-emeal-1916",
+  "firstName": "Raúl",
+  "lastName": "Emeal",
+  "born": "1916-01-16",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q6101168"
+  ],
+  "notes": "R-129: Argentina squad at the 1937 South American Championship (club printed 'Ferro Carril Oeste'). Birth date from Wikidata Q6101168 (exact name, country argentina)."
+ },
+ {
+  "id": "afonsinho-1914",
+  "firstName": "",
+  "lastName": "Afonsinho",
+  "born": "1914-03-08",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q383383"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'São Cristóvão'). Birth date from Wikidata Q383383 (exact name, country brazil).",
+  "knownAs": "Afonsinho"
+ },
+ {
+  "id": "bahia-1865",
+  "firstName": "",
+  "lastName": "Bahia",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Madureira'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent).",
+  "knownAs": "Bahia"
+ },
+ {
+  "id": "brandao-1865",
+  "firstName": "",
+  "lastName": "Brandão",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Corinthians'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent).",
+  "knownAs": "Brandão"
+ },
+ {
+  "id": "britto-1865",
+  "firstName": "",
+  "lastName": "Britto",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Corinthians'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent).",
+  "knownAs": "Britto"
+ },
+ {
+  "id": "cardeal-1865",
+  "firstName": "",
+  "lastName": "Cardeal",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent).",
+  "knownAs": "Cardeal"
+ },
+ {
+  "id": "carreiro-1865",
+  "firstName": "",
+  "lastName": "Carreiro",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'São Cristóvão'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent).",
+  "knownAs": "Carreiro"
+ },
+ {
+  "id": "carnera-1865",
+  "firstName": "",
+  "lastName": "Carnera",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Palestra Itália'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent).",
+  "knownAs": "Carnera"
+ },
+ {
+  "id": "jau-1865",
+  "firstName": "",
+  "lastName": "Jaú",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Corinthians'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent).",
+  "knownAs": "Jaú"
+ },
+ {
+  "id": "jurandir-1865",
+  "firstName": "",
+  "lastName": "Jurandir",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Palestra Itália'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent).",
+  "knownAs": "Jurandir"
+ },
+ {
+  "id": "nariz-1865",
+  "firstName": "",
+  "lastName": "Nariz",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Botafogo'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent).",
+  "knownAs": "Nariz"
+ },
+ {
+  "id": "niginho-1912",
+  "firstName": "",
+  "lastName": "Niginho",
+  "born": "1912-02-12",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q1365945"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Palestra Itália'). Birth date from Wikidata Q1365945 (exact name, country brazil).",
+  "knownAs": "Niginho"
+ },
+ {
+  "id": "rey-1865",
+  "firstName": "",
+  "lastName": "Rey",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Vasco da Gama'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent).",
+  "knownAs": "Rey"
+ },
+ {
+  "id": "roberto-1865",
+  "firstName": "",
+  "lastName": "Roberto",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'São Cristóvão'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent).",
+  "knownAs": "Roberto"
+ },
+ {
+  "id": "tim-1915",
+  "firstName": "",
+  "lastName": "Tim",
+  "born": "1915-02-20",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q2475786"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Fluminense'). Birth date from Wikidata Q2475786 (exact name, country brazil).",
+  "knownAs": "Tim"
+ },
+ {
+  "id": "alberto-zarzur-1912",
+  "firstName": "Alberto",
+  "lastName": "Zarzur",
+  "born": "1912-12-22",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q284341"
+  ],
+  "notes": "R-129: Brazil squad at the 1937 South American Championship (club printed 'Vasco da Gama'). Birth date from Wikidata Q284341 (exact name, country brazil)."
+ },
+ {
+  "id": "manuel-arancibia-1865",
+  "firstName": "Manuel",
+  "lastName": "Arancibia",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "jose-avendano-1865",
+  "firstName": "José",
+  "lastName": "Avendaño",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (club printed 'Magallanes'); Chile squad at the 1939 South American Championship (club printed 'Magallanes'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "moises-aviles-1865",
+  "firstName": "Moisés",
+  "lastName": "Avilés",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (club printed 'Audax Italiano'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "mario-baeza-1916",
+  "firstName": "Mario",
+  "lastName": "Baeza",
+  "born": "1916-04-28",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q113154924"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (club printed 'Magallanes'). Birth date from Wikidata Q113154924 (exact name, country chile); the item lists no club, so the match rests on name and country alone."
+ },
+ {
+  "id": "luis-cabrera-1865",
+  "firstName": "Luis",
+  "lastName": "Cabrera",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (club printed 'Audax Italiano'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "jorge-cordova-1865",
+  "firstName": "Jorge",
+  "lastName": "Córdova",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (club printed 'Magallanes'); Chile squad at the 1939 South American Championship (club printed 'Magallanes'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "ascanio-cortes-1914",
+  "firstName": "Ascanio",
+  "lastName": "Cortés",
+  "born": "1914-07-05",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q5707907"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (club printed 'Audax Italiano'); Chile squad at the 1939 South American Championship (club printed 'Audax Italiano'). Birth date from Wikidata Q5707907 (exact name, country chile)."
+ },
+ {
+  "id": "guillermo-gornall-1865",
+  "firstName": "Guillermo",
+  "lastName": "Gornall",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (club printed 'Audax Italiano'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "juan-montero-1865",
+  "firstName": "Juan",
+  "lastName": "Montero",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (club printed 'Colo-Colo'); Chile squad at the 1939 South American Championship (club printed 'Colo-Colo'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "luis-ponce-1910",
+  "firstName": "Luis",
+  "lastName": "Ponce",
+  "born": "1910-06-06",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q107462551"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (club printed 'Magallanes'); Chile squad at the 1939 South American Championship (club printed 'Magallanes'). Birth date from Wikidata Q107462551 (exact name, country chile); the item lists no club, so the match rests on name and country alone."
+ },
+ {
+  "id": "eduardo-schneeberger-1911",
+  "firstName": "Eduardo",
+  "lastName": "Schneeberger",
+  "born": "1911-01-27",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q20011318"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (club printed 'Colo-Colo'). Birth date from Wikidata Q20011318 (exact name, country chile); the item lists no club, so the match rests on name and country alone."
+ },
+ {
+  "id": "eugenio-soto-1865",
+  "firstName": "Eugenio",
+  "lastName": "Soto",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (club printed 'Magallanes'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "raul-toro-1911",
+  "firstName": "Raúl",
+  "lastName": "Toro",
+  "born": "1911-02-21",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q2004348"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (club printed 'Santiago Wanderers'); Chile squad at the 1939 South American Championship (club printed 'Santiago Wanderers'). Birth date from Wikidata Q2004348 (exact name, country chile)."
+ },
+ {
+  "id": "guillermo-torres-1909",
+  "firstName": "Guillermo",
+  "lastName": "Torres",
+  "born": "1909-09-21",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q107462557"
+  ],
+  "notes": "R-129: Chile squad at the 1937 South American Championship (club printed 'Santiago Wanderers'). Birth date from Wikidata Q107462557 (exact name, country chile); the item lists no club, so the match rests on name and country alone."
+ },
+ {
+  "id": "juan-simon-amarilla-1865",
+  "firstName": "Juan Simón",
+  "lastName": "Amarilla",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "diego-ayala-1865",
+  "firstName": "Diego",
+  "lastName": "Ayala",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (club printed 'Libertad'); Paraguay squad at the 1939 South American Championship (club printed 'Libertad'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "marcial-barrios-1865",
+  "firstName": "Marcial",
+  "lastName": "Barrios",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (club printed 'Olimpia'); Paraguay squad at the 1939 South American Championship (club printed 'Olimpia'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "adolfo-erico-1865",
+  "firstName": "Adolfo",
+  "lastName": "Erico",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "eligio-esquivel-1865",
+  "firstName": "Eligio",
+  "lastName": "Esquivel",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "rogelio-etcheverry-1865",
+  "firstName": "Rogelio",
+  "lastName": "Etcheverry",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "martin-flor-1865",
+  "firstName": "Martín",
+  "lastName": "Flor",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "manuel-gonzalez-1865",
+  "firstName": "Manuel",
+  "lastName": "González",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (no club printed); Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "antonio-invernizzi-1865",
+  "firstName": "Antonio",
+  "lastName": "Invernizzi",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (club printed 'Libertad'); Paraguay squad at the 1939 South American Championship (club printed 'Libertad'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "juan-felix-lezcano-1865",
+  "firstName": "Juan Félix",
+  "lastName": "Lezcano",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (no club printed); Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "raul-nunez-velloso-1865",
+  "firstName": "Raúl",
+  "lastName": "Núñez Velloso",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (no club printed); Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "miguel-ortega-1917",
+  "firstName": "Miguel",
+  "lastName": "Ortega",
+  "born": "1917-07-05",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q3857279"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (club printed 'Gimnasia y Esgrima (LP)'); Paraguay squad at the 1939 South American Championship (club printed 'Gimnasia y Esgrima (LP)'). Birth date from Wikidata Q3857279 (exact name, country paraguay)."
+ },
+ {
+  "id": "lorenzo-romero-1865",
+  "firstName": "Lorenzo",
+  "lastName": "Romero",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "flaminio-silva-1865",
+  "firstName": "Flaminio",
+  "lastName": "Silva",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (club printed 'Olimpia'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "alberto-vera-1865",
+  "firstName": "Alberto",
+  "lastName": "Vera",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1937 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "andres-alvarez-1916",
+  "firstName": "Andrés",
+  "lastName": "Álvarez",
+  "born": "1916-09-10",
+  "country": "peru",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q105272369"
+  ],
+  "notes": "R-129: Peru squad at the 1937 South American Championship (club printed 'Sport Boys'). Birth date from Wikidata Q105272369 (exact name, country peru)."
+ },
+ {
+  "id": "vicente-arce-1910",
+  "firstName": "Vicente",
+  "lastName": "Arce",
+  "born": "1910-01-22",
+  "country": "peru",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q120693703"
+  ],
+  "notes": "R-129: Peru squad at the 1937 South American Championship (club printed 'Universitario de Deportes'). Birth date from Wikidata Q120693703 (exact name, country peru)."
+ },
+ {
+  "id": "ricardo-del-rio-1865",
+  "firstName": "Ricardo",
+  "lastName": "del Río",
+  "born": "1865",
+  "country": "peru",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Peru squad at the 1937 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "juan-honores-1915",
+  "firstName": "Juan",
+  "lastName": "Honores",
+  "born": "1915-03-04",
+  "country": "peru",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q4334979"
+  ],
+  "notes": "R-129: Peru squad at the 1937 South American Championship (club printed 'Universitario de Deportes'); Peru squad at the 1939 South American Championship (club printed 'Universitario de Deportes'). Birth date from Wikidata Q4334979 (exact name, country peru)."
+ },
+ {
+  "id": "marcos-huby-1910",
+  "firstName": "Marcos",
+  "lastName": "Huby",
+  "born": "1910",
+  "country": "peru",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q96694941"
+  ],
+  "notes": "R-129: Peru squad at the 1937 South American Championship (club printed 'Atlético Chalaco'). Birth year only (Wikidata gives 1910-01-01, probably year precision) from Wikidata Q96694941 (exact name, country peru)."
+ },
+ {
+  "id": "pedro-ibanez-1865",
+  "firstName": "Pedro",
+  "lastName": "Ibáñez",
+  "born": "1865",
+  "country": "peru",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Peru squad at the 1937 South American Championship (club printed 'Sport Boys'); Peru squad at the 1939 South American Championship (club printed 'Sport Boys'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "arturo-paredes-1913",
+  "firstName": "Arturo",
+  "lastName": "Paredes",
+  "born": "1913-10-06",
+  "country": "peru",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q9160841"
+  ],
+  "notes": "R-129: Peru squad at the 1937 South American Championship (club printed 'Sport Boys'); Peru squad at the 1939 South American Championship (club printed 'Sport Boys'). Birth date from Wikidata Q9160841 (exact name, country peru)."
+ },
+ {
+  "id": "carlos-portal-1913",
+  "firstName": "Carlos",
+  "lastName": "Portal",
+  "born": "1913-04-15",
+  "country": "peru",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q21854844"
+  ],
+  "notes": "R-129: Peru squad at the 1937 South American Championship (club printed 'Sport Boys'). Birth date from Wikidata Q21854844 (exact name, country peru)."
+ },
+ {
+  "id": "juan-humberto-valdivieso-1865",
+  "firstName": "Juan Humberto",
+  "lastName": "Valdivieso",
+  "born": "1865",
+  "country": "peru",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Peru squad at the 1937 South American Championship (club printed 'Alianza Lima'); Peru squad at the 1939 South American Championship (club printed 'Alianza Lima'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "raymundo-andriolo-1900",
+  "firstName": "Raymundo",
+  "lastName": "Andriolo",
+  "born": "1900",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q9304772"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Nacional'). Birth year only (Wikidata gives 1900-01-01, probably year precision) from Wikidata Q9304772 (exact name, country uruguay)."
+ },
+ {
+  "id": "juan-bautista-besuzzo-1865",
+  "firstName": "Juan Bautista",
+  "lastName": "Besuzzo",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Montevideo Wanderers'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "ulises-borges-1900",
+  "firstName": "Ulises",
+  "lastName": "Borges",
+  "born": "1900",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q9366438"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Rampla Juniors'). Birth year only (Wikidata gives 1900-01-01, probably year precision) from Wikidata Q9366438 (exact name, country uruguay)."
+ },
+ {
+  "id": "avelino-cadilla-1918",
+  "firstName": "Avelino",
+  "lastName": "Cadilla",
+  "born": "1918",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q3631007"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'River Plate'). Birth year only (Wikidata gives 1918-01-01, probably year precision) from Wikidata Q3631007 (exact name, country uruguay)."
+ },
+ {
+  "id": "adelaido-camaiti-1920",
+  "firstName": "Adelaido",
+  "lastName": "Camaití",
+  "born": "1920",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q9140785"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Peñarol'); Uruguay squad at the 1939 South American Championship (club printed 'Peñarol'). Birth year only (Wikidata gives 1920-01-01, probably year precision) from Wikidata Q9140785 (exact name, country uruguay)."
+ },
+ {
+  "id": "rodolfo-carreras-1865",
+  "firstName": "Rodolfo",
+  "lastName": "Carreras",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "galileo-chanes-1919",
+  "firstName": "Galileo",
+  "lastName": "Chanes",
+  "born": "1919-03-28",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q9265695"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Peñarol'). Birth date from Wikidata Q9265695 (exact name, country uruguay)."
+ },
+ {
+  "id": "oscar-chirimini-1917",
+  "firstName": "Oscar",
+  "lastName": "Chirimini",
+  "born": "1917-03-28",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q11799512"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'River Plate'); Uruguay squad at the 1939 South American Championship (club printed 'River Plate'). Birth date from Wikidata Q11799512 (exact name, country uruguay)."
+ },
+ {
+  "id": "eugenio-galvalisi-1915",
+  "firstName": "Eugenio",
+  "lastName": "Galvalisi",
+  "born": "1915-11-15",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q1373311"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Rampla Juniors'); Uruguay squad at the 1939 South American Championship (club printed 'Nacional'). Birth date from Wikidata Q1373311 (exact name, country uruguay)."
+ },
+ {
+  "id": "eduardo-ithurbide-1908",
+  "firstName": "Eduardo",
+  "lastName": "Ithurbide",
+  "born": "1908-03-10",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q9250661"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Nacional'). Birth date from Wikidata Q9250661 (exact name, country uruguay)."
+ },
+ {
+  "id": "carlos-martinez-1865",
+  "firstName": "Carlos",
+  "lastName": "Martínez",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Rampla Juniors'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "agenor-muniz-1910",
+  "firstName": "Agenor",
+  "lastName": "Muñiz",
+  "born": "1910-02-02",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q392640"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Montevideo Wanderers'). Birth date from Wikidata Q392640 (exact name, country uruguay)."
+ },
+ {
+  "id": "miguel-juan-olivera-1865",
+  "firstName": "Miguel Juan",
+  "lastName": "Olivera",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'River Plate'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "juan-piriz-1902",
+  "firstName": "Juan",
+  "lastName": "Píriz",
+  "born": "1902-05-17",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q926469"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Defensor'). Birth date from Wikidata Q926469 (exact name, country uruguay)."
+ },
+ {
+  "id": "agustin-prado-1865",
+  "firstName": "Agustín",
+  "lastName": "Prado",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Bella Vista'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "jose-rosselli-1865",
+  "firstName": "José",
+  "lastName": "Rosselli",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "arturo-seoane-1913",
+  "firstName": "Arturo",
+  "lastName": "Seoane",
+  "born": "1913-05-24",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q9160845"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Montevideo Wanderers'). Birth date from Wikidata Q9160845 (exact name, country uruguay)."
+ },
+ {
+  "id": "severino-varela-1913",
+  "firstName": "Severino",
+  "lastName": "Varela",
+  "born": "1913-09-14",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q928447"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Peñarol'); Uruguay squad at the 1939 South American Championship (club printed 'Peñarol'). Birth date from Wikidata Q928447 (exact name, country uruguay)."
+ },
+ {
+  "id": "segundo-villadoniga-1915",
+  "firstName": "Segundo",
+  "lastName": "Villadóniga",
+  "born": "1915-11-06",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q5394298"
+  ],
+  "notes": "R-129: Uruguay squad at the 1937 South American Championship (club printed 'Peñarol'). Birth date from Wikidata Q5394298 (exact name, country uruguay)."
+ },
+ {
+  "id": "voltaire-carvajal-1917",
+  "firstName": "Voltaire",
+  "lastName": "Carvajal",
+  "born": "1917-02-11",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q118252735"
+  ],
+  "notes": "R-129: Chile squad at the 1939 South American Championship (club printed 'Unión Española'). Birth date from Wikidata Q118252735 (exact name, country chile); the item lists no club, so the match rests on name and country alone."
+ },
+ {
+  "id": "julio-cordova-1911",
+  "firstName": "Julio",
+  "lastName": "Córdova",
+  "born": "1911-02-07",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q107343110"
+  ],
+  "notes": "R-129: Chile squad at the 1939 South American Championship (club printed 'Magallanes'). Birth date from Wikidata Q107343110 (exact name, country chile); the item lists no club, so the match rests on name and country alone."
+ },
+ {
+  "id": "alfonso-dominguez-1916",
+  "firstName": "Alfonso",
+  "lastName": "Domínguez",
+  "born": "1916-12-18",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q2834856"
+  ],
+  "notes": "R-129: Chile squad at the 1939 South American Championship (club printed 'Unión Española'). Birth date from Wikidata Q2834856 (exact name, country chile)."
+ },
+ {
+  "id": "augusto-lobos-1912",
+  "firstName": "Augusto",
+  "lastName": "Lobos",
+  "born": "1912-07-10",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q107343114"
+  ],
+  "notes": "R-129: Chile squad at the 1939 South American Championship (club printed 'Santiago Morning'). Birth date from Wikidata Q107343114 (exact name, country chile); the item lists no club, so the match rests on name and country alone."
+ },
+ {
+  "id": "roberto-luco-1865",
+  "firstName": "Roberto",
+  "lastName": "Luco",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Chile squad at the 1939 South American Championship (club printed 'Colo-Colo'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "felipe-mediavilla-1865",
+  "firstName": "Felipe",
+  "lastName": "Mediavilla",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Chile squad at the 1939 South American Championship (club printed 'Unión Española'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "raul-munoz-1865",
+  "firstName": "Raúl",
+  "lastName": "Muñoz",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Chile squad at the 1939 South American Championship (club printed 'Magallanes'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "gustavo-pizarro-1865",
+  "firstName": "Gustavo",
+  "lastName": "Pizarro",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Chile squad at the 1939 South American Championship (club printed 'Badminton'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "humberto-roa-1912",
+  "firstName": "Humberto",
+  "lastName": "Roa",
+  "born": "1912-02-21",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q107343117"
+  ],
+  "notes": "R-129: Chile squad at the 1939 South American Championship (club printed 'Audax Italiano'). Birth date from Wikidata Q107343117 (exact name, country chile); the item lists no club, so the match rests on name and country alone."
+ },
+ {
+  "id": "eduardo-simian-1865",
+  "firstName": "Eduardo",
+  "lastName": "Simián",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Chile squad at the 1939 South American Championship (club printed 'Universidad de Chile'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "enrique-sorrel-1912",
+  "firstName": "Enrique",
+  "lastName": "Sorrel",
+  "born": "1912-02-03",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q5833838"
+  ],
+  "notes": "R-129: Chile squad at the 1939 South American Championship (club printed 'Colo-Colo'). Birth date from Wikidata Q5833838 (exact name, country chile)."
+ },
+ {
+  "id": "marino-alcivar-1865",
+  "firstName": "Marino",
+  "lastName": "Alcívar",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "manuel-arenas-1865",
+  "firstName": "Manuel",
+  "lastName": "Arenas",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "luis-arias-1865",
+  "firstName": "Luis",
+  "lastName": "Arias",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "fonfredes-bohorquez-1865",
+  "firstName": "Fonfredes",
+  "lastName": "Bohórquez",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "ernesto-cevallos-1865",
+  "firstName": "Ernesto",
+  "lastName": "Cevallos",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "leonidas-elizalde-1865",
+  "firstName": "Leónidas",
+  "lastName": "Elizalde",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "cesar-augusto-freire-1865",
+  "firstName": "César Augusto",
+  "lastName": "Freire",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "enrique-herrera-1865",
+  "firstName": "Enrique",
+  "lastName": "Herrera",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "luis-hungria-1865",
+  "firstName": "Luis",
+  "lastName": "Hungría",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "jorge-laurido-1865",
+  "firstName": "Jorge",
+  "lastName": "Laurido",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "aurelio-lavayen-1865",
+  "firstName": "Aurelio",
+  "lastName": "Lavayen",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "francisco-martinez-1865",
+  "firstName": "Francisco",
+  "lastName": "Martínez",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "jose-merino-1865",
+  "firstName": "José",
+  "lastName": "Merino",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "jorge-naranjo-1865",
+  "firstName": "Jorge",
+  "lastName": "Naranjo",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "jose-peralta-1865",
+  "firstName": "José",
+  "lastName": "Peralta",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "eloy-ronquillo-1865",
+  "firstName": "Eloy",
+  "lastName": "Ronquillo",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "augusto-solis-1865",
+  "firstName": "Augusto",
+  "lastName": "Solís",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "alfonso-suarez-rizzo-1865",
+  "firstName": "Alfonso",
+  "lastName": "Suárez Rizzo",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "ramon-unamuno-1865",
+  "firstName": "Ramón",
+  "lastName": "Unamuno",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "jose-vasconez-1865",
+  "firstName": "José",
+  "lastName": "Vasconez",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "humberto-vasquez-1865",
+  "firstName": "Humberto",
+  "lastName": "Vásquez",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "arturo-zambrano-1865",
+  "firstName": "Arturo",
+  "lastName": "Zambrano",
+  "born": "1865",
+  "country": "ecuador",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Ecuador squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "ricardo-aquino-1865",
+  "firstName": "Ricardo",
+  "lastName": "Aquino",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "eustaquio-bareiro-1865",
+  "firstName": "Eustaquio",
+  "lastName": "Bareiro",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "victor-encina-1865",
+  "firstName": "Víctor",
+  "lastName": "Encina",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "fidelino-etcheverry-1865",
+  "firstName": "Fidelino",
+  "lastName": "Etcheverry",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "esteban-ferreira-1865",
+  "firstName": "Esteban",
+  "lastName": "Ferreira",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "tiberio-godoy-1865",
+  "firstName": "Tiberio",
+  "lastName": "Godoy",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1939 South American Championship (club printed 'Olimpia'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "milciades-gomez-benitez-1865",
+  "firstName": "Milciades",
+  "lastName": "Gómez Benítez",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "jose-ibanez-1865",
+  "firstName": "José",
+  "lastName": "Ibáñez",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "eduardo-mingo-1865",
+  "firstName": "Eduardo",
+  "lastName": "Mingo",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "gabino-morin-1865",
+  "firstName": "Gabino",
+  "lastName": "Morin",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "eduardo-romero-1865",
+  "firstName": "Eduardo",
+  "lastName": "Romero",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "lorenzo-velloso-1865",
+  "firstName": "Lorenzo",
+  "lastName": "Velloso",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Paraguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "alberto-baldovino-1918",
+  "firstName": "Alberto",
+  "lastName": "Baldovino",
+  "born": "1918",
+  "country": "peru",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q5662784"
+  ],
+  "notes": "R-129: Peru squad at the 1939 South American Championship (club printed 'Universitario de Deportes'). Birth year only (Wikidata gives 1918-01-01, probably year precision) from Wikidata Q5662784 (exact name, country peru)."
+ },
+ {
+  "id": "victor-bielich-1916",
+  "firstName": "Víctor",
+  "lastName": "Bielich",
+  "born": "1916-08-07",
+  "country": "peru",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q9095258"
+  ],
+  "notes": "R-129: Peru squad at the 1939 South American Championship (club printed 'Deportivo Municipal'). Birth date from Wikidata Q9095258 (exact name, country peru)."
+ },
+ {
+  "id": "raul-chappell-1911",
+  "firstName": "Raúl",
+  "lastName": "Chappell",
+  "born": "1911-07-23",
+  "country": "peru",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q7299751"
+  ],
+  "notes": "R-129: Peru squad at the 1939 South American Championship (club printed 'Sport Boys'). Birth date from Wikidata Q7299751 (exact name, country peru)."
+ },
+ {
+  "id": "rafael-leon-1865",
+  "firstName": "Rafael",
+  "lastName": "León",
+  "born": "1865",
+  "country": "peru",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Peru squad at the 1939 South American Championship (club printed 'Atlético Chalaco'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "feder-larios-1865",
+  "firstName": "Feder",
+  "lastName": "Larios",
+  "born": "1865",
+  "country": "peru",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Peru squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "jorge-parro-1865",
+  "firstName": "Jorge",
+  "lastName": "Parró",
+  "born": "1865",
+  "country": "peru",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Peru squad at the 1939 South American Championship (club printed 'Deportivo Municipal'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "pablo-pasache-1915",
+  "firstName": "Pablo",
+  "lastName": "Pasache",
+  "born": "1915-02-01",
+  "country": "peru",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q11802070"
+  ],
+  "notes": "R-129: Peru squad at the 1939 South American Championship (club printed 'Deportivo Municipal'). Birth date from Wikidata Q11802070 (exact name, country peru)."
+ },
+ {
+  "id": "enrique-perales-1914",
+  "firstName": "Enrique",
+  "lastName": "Perales",
+  "born": "1914-01-18",
+  "country": "peru",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q9254100"
+  ],
+  "notes": "R-129: Peru squad at the 1939 South American Championship (club printed 'Universitario de Deportes'). Birth date from Wikidata Q9254100 (exact name, country peru)."
+ },
+ {
+  "id": "juan-quispe-1914",
+  "firstName": "Juan",
+  "lastName": "Quispe",
+  "born": "1914-10-03",
+  "country": "peru",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q11728810"
+  ],
+  "notes": "R-129: Peru squad at the 1939 South American Championship (club printed 'Alianza Lima'). Birth date from Wikidata Q11728810 (exact name, country peru)."
+ },
+ {
+  "id": "pedro-reyes-1865",
+  "firstName": "Pedro",
+  "lastName": "Reyes",
+  "born": "1865",
+  "country": "peru",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Peru squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "cesar-socarraz-1910",
+  "firstName": "César",
+  "lastName": "Socarraz",
+  "born": "1910-06-05",
+  "country": "peru",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q5202636"
+  ],
+  "notes": "R-129: Peru squad at the 1939 South American Championship (club printed 'Universitario de Deportes'). Birth date from Wikidata Q5202636 (exact name, country peru)."
+ },
+ {
+  "id": "roberto-fager-1865",
+  "firstName": "Roberto",
+  "lastName": "Fager",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Uruguay squad at the 1939 South American Championship (club printed 'Montevideo Wanderers'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "horacio-granero-1865",
+  "firstName": "Horacio",
+  "lastName": "Granero",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Uruguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "pedro-lago-1911",
+  "firstName": "Pedro",
+  "lastName": "Lago",
+  "born": "1911",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q3898668"
+  ],
+  "notes": "R-129: Uruguay squad at the 1939 South American Championship (club printed 'Peñarol'). Birth year only (Wikidata gives 1911-01-01, probably year precision) from Wikidata Q3898668 (exact name, country uruguay)."
+ },
+ {
+  "id": "anibal-luis-paz-1865",
+  "firstName": "Aníbal Luis",
+  "lastName": "Paz",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Uruguay squad at the 1939 South American Championship (club printed 'Bella Vista'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "roberto-porta-1913",
+  "firstName": "Roberto",
+  "lastName": "Porta",
+  "born": "1913-06-07",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q1362122"
+  ],
+  "notes": "R-129: Uruguay squad at the 1939 South American Championship (club printed 'Nacional'). Birth date from Wikidata Q1362122 (exact name, country uruguay)."
+ },
+ {
+  "id": "abdon-reyes-1900",
+  "firstName": "Abdón",
+  "lastName": "Reyes",
+  "born": "1900",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q9138144"
+  ],
+  "notes": "R-129: Uruguay squad at the 1939 South American Championship (no club printed). Birth year only (Wikidata gives 1900-01-01, probably year precision) from Wikidata Q9138144 (exact name, country uruguay)."
+ },
+ {
+  "id": "placido-rodriguez-1865",
+  "firstName": "Plácido",
+  "lastName": "Rodríguez",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Uruguay squad at the 1939 South American Championship (club printed 'Rampla Juniors'). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "manuel-sanguinetti-1912",
+  "firstName": "Manuel",
+  "lastName": "Sanguinetti",
+  "born": "1912-05-25",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q11767193"
+  ],
+  "notes": "R-129: Uruguay squad at the 1939 South American Championship (club printed 'River Plate'). Birth date from Wikidata Q11767193 (exact name, country uruguay)."
+ },
+ {
+  "id": "obdulio-varela-1917",
+  "firstName": "Obdulio",
+  "lastName": "Varela",
+  "born": "1917-09-20",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q471743"
+  ],
+  "notes": "R-129: Uruguay squad at the 1939 South American Championship (club printed 'Montevideo Wanderers'). Birth date from Wikidata Q471743 (exact name, country uruguay)."
+ },
+ {
+  "id": "general-viana-1865",
+  "firstName": "General",
+  "lastName": "Viana",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads"
+  ],
+  "notes": "R-129: Uruguay squad at the 1939 South American Championship (no club printed). No Wikidata item matched the exact name and country in this lane (or the item had conflicting dates): 1865 placeholder (Burnley precedent)."
+ },
+ {
+  "id": "felix-zaccour-1906",
+  "firstName": "Félix",
+  "lastName": "Zaccour",
+  "born": "1906-11-08",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1939_South_American_Championship_squads",
+   "https://www.wikidata.org/wiki/Q9264792"
+  ],
+  "notes": "R-129: Uruguay squad at the 1939 South American Championship (no club printed). Birth date from Wikidata Q9264792 (exact name, country uruguay)."
+ },
+ {
+  "id": "jose-manuel-moreno-1916",
+  "firstName": "José Manuel",
+  "lastName": "Moreno",
+  "born": "1916-08-03",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q543951"
+  ],
+  "notes": "R-129: Forward of River Plate (Wikidata clubs also: Boca Juniors, Universidad Católica, Ferro Carril Oeste, Defensor Sporting, Independiente Medellín, Real España, Necaxa); 13 goals in the 1936 Copa de Honor (es Wikipedia 1936 page). Birth date from Wikidata Q543951 (exact name, country argentina)."
+ },
+ {
+  "id": "adolfo-pedernera-1918",
+  "firstName": "Adolfo",
+  "lastName": "Pedernera",
+  "born": "1918-11-15",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q365127"
+  ],
+  "notes": "R-129: Forward of River Plate (Wikidata clubs also: Atlanta, Huracán, Millonarios; Argentina national team). Birth date from Wikidata Q365127 (exact name, country argentina)."
+ },
+ {
+  "id": "angel-labruna-1918",
+  "firstName": "Ángel",
+  "lastName": "Labruna",
+  "born": "1918-09-28",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q251721"
+  ],
+  "notes": "R-129: River Plate forward (Wikidata clubs: Platense, Rampla Juniors, Rangers de Talca, River Plate; Argentina national team). Born 28 Sep 1918; no 1936-40 match record read in this lane. Birth date from Wikidata Q251721 (exact name, country argentina)."
+ },
+ {
+  "id": "arsenio-erico-1915",
+  "firstName": "Arsenio",
+  "lastName": "Erico",
+  "born": "1915-03-30",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q470395"
+  ],
+  "notes": "R-129: Paraguayan forward of Independiente (Wikidata clubs: Nacional, Huracán, Independiente); top scorer of the Argentine Primera División 1937 (48/47), 1938 (43) and 1939 (40/41), scored for Paraguay (penalty) against Uruguay on 2 Jan 1937 and was in the 1937 Copa América squad lists. Birth date from Wikidata Q470395 (exact name, country paraguay)."
+ },
+ {
+  "id": "atilio-garcia-1914",
+  "firstName": "Atilio",
+  "lastName": "García",
+  "born": "1914-08-26",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2722348"
+  ],
+  "notes": "R-129: Uruguay international of Nacional (Wikidata clubs: Platense, Boca Juniors, Nacional); top scorer of the Uruguayan Primera División 1938 (20), 1939 (22) and 1940 (19). Birth date from Wikidata Q2722348 (exact name, country uruguay)."
+ }
+]

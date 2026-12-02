@@ -1,0 +1,25 @@
+[
+ {
+  "kind": "person",
+  "id": "jose-maria-minella-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1909-08-06",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1709463",
+   "https://es.wikipedia.org/wiki/José_María_Minella"
+  ],
+  "notes": "R-129: Wikidata Q1709463 exact label 'José María Minella', Argentina, clubs include River Plate, Gimnasia y Esgrima La Plata (R-118 had no hit); born 1909-08-06."
+ },
+ {
+  "kind": "person",
+  "id": "jose-maria-minella-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1709463"
+  ],
+  "notes": "R-129: birth now sourced; the id keeps the 1865 suffix (ids never change)."
+ }
+]
