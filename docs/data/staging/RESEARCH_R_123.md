@@ -33,3 +33,16 @@ Dead (404): fr Palmares de la Coupe de France, fr Excelsior Athletic Club de Rou
 1. Belgian and Dutch national team results 1914-35 (nl/fr Wikipedia year pages) and Swiss internationals with scorers.
 2. Coupe de France line-ups via fr Wikipedia per-season pages ("Coupe de France de football 1933-1934" etc.) and Division 1 seasons' squads (Sochaux, Sete, Marseille).
 3. Belgian Cup/Swiss grounds (Hardturm, Pontaise, Stade Pershing) and the Swiss Nationalliga 1931 reform.
+
+## Fold (R-123, 2026-12-02)
+- `incoming/R-123/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 139 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 13 new, 0 identical, 3 differing, 0 squads unioned
+- `text/en/history.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `jean-de-bie-1892` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fernand-nisot-1895` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joseph-musch-1893` differs from the top-level record (top-level kept, sources/notes merged)

@@ -8989,5 +8989,220 @@
       "https://en.wikipedia.org/wiki/1934_Mitropa_Cup"
     ],
     "notes": "R-122: a Debrecen club (Nemzeti Sport reported the founding on 1 August 1926; first written Bocskay FC, Bocskai LSz in the 1926-27 table, Bocskai from the mid-1930s); the new Nagyerdo ground was ready by summer 1934; dissolved 31 July 1940. Mitropa Cup quarter-finalist in 1931 (lost 0-3 and 0-4 to First Vienna) and a first-round side in 1934 (lost 3-2 on aggregate to Bologna)."
+  },
+  {
+    "id": "sochaux",
+    "name": "Sochaux",
+    "fullName": "Football Club Sochaux-Montbeliard",
+    "founded": 1928,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Sochaux-Montb%C3%A9liard"
+    ],
+    "notes": "R-123: Founded 14 June 1928 by Jean-Pierre Peugeot, a Peugeot director, as Football Club Sochaux for the workers' leisure; first match 2 Sept 1928 v the reserves of AS Montbeliard; merged with Montbeliard in June 1930; professional from 1930; Division 1 champions 1934-35 under the Uruguayan manager Conrad Ross. Home ground Stade Auguste-Bonal (opened 11 Nov 1931).",
+    "country": "france"
+  },
+  {
+    "id": "fc-sete",
+    "name": "Sete",
+    "fullName": "Football Club de Sete",
+    "founded": 1914,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_S%C3%A8te"
+    ],
+    "notes": "R-123: Founded 1914 as FC de Cette (en Wikipedia; the staged Olympique de Cette of 1900 is a separate record, the relation is not stated on the page). Renamed FC Sete in 1928; Coupe de France winners 1930 and 1934, finalists 1923, 1924, 1929; Division 1 champions 1933-34 and 1938-39; ground Stade Louis-Michel (capacity 8,500 today).",
+    "country": "france"
+  },
+  {
+    "id": "as-cannes",
+    "name": "AS Cannes",
+    "fullName": "Association Sportive de Cannes",
+    "founded": 1902,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AS_Cannes"
+    ],
+    "notes": "R-123: Founded 4 August 1902 per the history section (the page's notable-players section gives 1909 for the start of football: conflict). Coupe de France winners 1932 (1-0 v RC Roubaix); beaten finalists of the first Division 1 final, 14 May 1933 (3-4 v Olympique Lillois). Ground Stade Pierre-de-Coubertin (capacity 9,819 today).",
+    "country": "france"
+  },
+  {
+    "id": "montpellier-hsc",
+    "name": "Montpellier",
+    "fullName": "Montpellier Herault Sport Club",
+    "founded": 1919,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montpellier_HSC"
+    ],
+    "notes": "R-123: Founded 1919 as Stade Olympique Montpellierain (en Wikipedia). Coupe de France winners 1929 (2-0 v Sete), finalists 1931; an original club of the professional Division 1 in 1932-33. Ground in the period not stated.",
+    "country": "france"
+  },
+  {
+    "id": "excelsior-ac-roubaix",
+    "name": "Excelsior Roubaix",
+    "fullName": "Excelsior Athletic Club de Roubaix",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coupe_de_France",
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_French_Division_1"
+    ],
+    "notes": "R-123: Coupe de France winners 1933 (3-1 v RC Roubaix, Colombes, 7 May 1933) and a Group A club of the first Division 1 (sixth, 18 points). Founding year and ground not found (fr Wikipedia page 404; the en page for the club name did not exist).",
+    "country": "france"
+  },
+  {
+    "id": "casg-paris",
+    "name": "CASG Paris",
+    "fullName": "Club athletique des Sports generaux Paris",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Coupe_de_France_finals"
+    ],
+    "notes": "R-123: Coupe de France winners 1919 (3-2 after extra time v Olympique de Pantin, Parc des Princes) and 1925 (1-1, replay 3-2 v FC Rouen, Colombes). Founding year and ground not found; no page for the club was read.",
+    "country": "france"
+  },
+  {
+    "id": "rc-strasbourg",
+    "name": "Strasbourg",
+    "fullName": "Racing Club de Strasbourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_French_Division_1",
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_French_Division_1"
+    ],
+    "notes": "R-123: Refused to join the professional league in 1932; promoted for 1934-35 and runners-up that season with 47 points, one behind Sochaux. Founding year not read.",
+    "country": "france"
+  },
+  {
+    "id": "sc-fives",
+    "name": "Fives",
+    "fullName": "Sporting Club Fivois",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_French_Division_1",
+      "https://en.wikipedia.org/wiki/Olympique_Lillois"
+    ],
+    "notes": "R-123: A Lille-area club of Group B in the first Division 1 (seventh, 17 points) and runners-up on 33 points in 1933-34 (one behind Sete); merged with Olympique Lillois in 1944 to form Lille OSC. Founding year not read.",
+    "country": "france"
+  },
+  {
+    "id": "servette-fc",
+    "name": "Servette",
+    "fullName": "Servette Football Club",
+    "founded": 1890,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Servette_FC"
+    ],
+    "notes": "R-123: Founded March 1890 as a rugby club named for a Geneva quarter, Football Club de la Servette (the infobox gives 17 January 1900 for the football section; the club joined the Swiss association in 1900). Swiss champions 1917-18, 1921-22, 1924-25, 1925-26, 1929-30, 1932-33, 1933-34; Swiss Cup 1927-28. Stade des Charmilles inaugurated 28 June 1930 (14,000 on the first day of the Coupe des Nations).",
+    "country": "switzerland"
+  },
+  {
+    "id": "young-boys-bern",
+    "name": "Young Boys",
+    "fullName": "Berner Sport Club Young Boys",
+    "founded": 1898,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BSC_Young_Boys"
+    ],
+    "notes": "R-123: Founded 14 March 1898. Swiss champions 1919-20 and 1928-29; Swiss Cup 1929-30 (1-0 v FC Aarau before 30,000). The Wankdorf opened in October 1925 with a tournament (architects Scherler and Berger, 22,000 at opening).",
+    "country": "switzerland"
+  },
+  {
+    "id": "fc-lugano",
+    "name": "Lugano",
+    "fullName": "Football Club Lugano",
+    "founded": 1908,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Lugano"
+    ],
+    "notes": "R-123: Formed 28 July 1908 under president Ernesto Corsini; played at the Campo Marzio (opened 13 Sept 1908) for fifty years; promoted to the top flight in 1922; first Swiss Cup in 1930-31 (2-1 after extra time v Grasshoppers).",
+    "country": "switzerland"
+  },
+  {
+    "id": "fc-basel",
+    "name": "Basel",
+    "fullName": "Fussball Club Basel 1893",
+    "founded": 1893,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Basel"
+    ],
+    "notes": "R-123: Founded 15 November 1893 after eleven men answered a newspaper advertisement; red and blue from the start. Won the Swiss Cup 1932-33 (4-3 v Grasshoppers at the Hardturm), its first national title; coaches Gyula Kertesz 1928-30 and Karl Kurz from 1932-33. Played at the Landhof (ground of the period not named on the page).",
+    "country": "switzerland"
+  },
+  {
+    "id": "lierse-sk",
+    "name": "Lierse",
+    "fullName": "Lierse Sportkring",
+    "founded": 1906,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/K._Lierse_S.K."
+    ],
+    "notes": "R-123: Founded 6 March 1906 at a pub meeting as Liersche Sportkring. Second-tier champions 1927 (first promotion to the top flight); Belgian champions 1931-32; runners-up 1934-35. At the Herman Vanderpoortenstadion (Het Lisp) since 1925.",
+    "country": "belgium"
+  },
+  {
+    "id": "psv-eindhoven",
+    "name": "PSV",
+    "fullName": "Philips Sport Vereniging",
+    "founded": 1913,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PSV_Eindhoven"
+    ],
+    "notes": "R-123: Philips formed a works team in 1910; Philips Sport Vereniging was founded 31 August 1913 and the football section took the PSV name in 1916. Dutch champions 1928-29 and 1934-35. Played at the Philips Sportpark in Strijp (a wooden stand for 550 from 1916, a second for 900 in the 1930s).",
+    "country": "netherlands"
+  },
+  {
+    "id": "be-quick-1887",
+    "name": "Be Quick 1887",
+    "fullName": "Be Quick 1887",
+    "founded": 1887,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Be_Quick_1887"
+    ],
+    "notes": "R-123: Groningen club founded in 1887 (infobox 10 April, history text 4 October 1887, by gymnasium students: conflict). In the Eerste Klasse from 1916; Dutch champions 1919-20, the only northern club ever to win the title (4-0 v VOC on 6 June 1920). Stadion Esserberg (designed by its player Evert van Linge, built for 18,000) was bought after the successes of 1915-26.",
+    "country": "netherlands"
+  },
+  {
+    "id": "nac-breda",
+    "name": "NAC",
+    "fullName": "Nooit Aflatend Combineren",
+    "founded": 1912,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NAC_Breda"
+    ],
+    "notes": "R-123: Formed 19 September 1912 by the merger of ADVENDO and NOAD; the NVB first refused to let it play and admitted it to the 2nd Southern Division on 28 October 1912. Southern champions 1919; Dutch champions 1920-21. Played at 't Ploegske 1916-31, then a new 5,500 ground in Princenhage; in 1935 the first Dutch club to fly to an away match (v GVAV).",
+    "country": "netherlands"
+  },
+  {
+    "id": "heracles-almelo",
+    "name": "Heracles",
+    "fullName": "Heracles Almelo",
+    "founded": 1903,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heracles_Almelo"
+    ],
+    "notes": "R-123: Founded 3 May 1903, named after the demigod; Dutch champions 1926-27 (and 1940-41); coaches Ted Magner 1921-23, Horace Colclough 1923-32 and Robert Roxburgh 1932-35. Ground of the period not stated.",
+    "country": "netherlands"
+  },
+  {
+    "id": "rch-heemstede",
+    "name": "RCH",
+    "fullName": "Racing Club Heemstede",
+    "founded": 1911,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/RCH_(football_club)"
+    ],
+    "notes": "R-123: Founded 25 February 1911 (called Racing Club Haarlem until 1965); played in Haarlem until 1932; Dutch champions 1922-23; KNVB Cup winners 1917-18 and 1927-28. Gemeentelijk Sportpark Heemstede.",
+    "country": "netherlands"
   }
 ]

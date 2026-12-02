@@ -93135,9 +93135,11 @@
     "country": "belgium",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Fernand_Nisot"
+      "https://en.wikipedia.org/wiki/Fernand_Nisot",
+      "https://www.wikidata.org/entity/Q608316",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
     ],
-    "notes": "R-96: Scored v Netherlands 1912, 1913, 1914 and v France 1913. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+    "notes": "R-96: Scored v Netherlands 1912, 1913, 1914 and v France 1913. Birth from Wikidata via the Wikipedia article (SPARQL, exact name). R-123: Born in the Brussels area (Wikidata); 1920 Olympic gold medal squad."
   },
   {
     "id": "sylvain-brebart-1886",
@@ -93183,9 +93185,11 @@
     "country": "belgium",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Joseph_Musch"
+      "https://en.wikipedia.org/wiki/Joseph_Musch",
+      "https://www.wikidata.org/entity/Q3092356",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
     ],
-    "notes": "R-96: Scored v Netherlands 1912 and 1913. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+    "notes": "R-96: Scored v Netherlands 1912 and 1913. Birth from Wikidata via the Wikipedia article (SPARQL, exact name). R-123: Born Uccle; 1920 Olympic gold medal squad."
   },
   {
     "id": "jan-van-cant-1891",
@@ -109995,9 +109999,12 @@
     "country": "belgium",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/entity/Q940190",
+      "https://en.wikipedia.org/wiki/Jean_De_Bie",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
     ],
-    "notes": "R-112: 1930 World Cup squad of Belgium (GK, club printed 'Racing Bruxelles'). Birth from the en.wikipedia squads page."
+    "notes": "R-112: 1930 World Cup squad of Belgium (GK, club printed 'Racing Bruxelles'). Birth from the en.wikipedia squads page. R-123: Born Uccle; 1920 Olympic gold medal squad."
   },
   {
     "id": "jean-de-clercq-1905",
@@ -122925,5 +122932,184 @@
       "https://query.wikidata.org/"
     ],
     "notes": "R-122: Scottish manager of Sparta Prague in the 1927 and 1930 Mitropa Cup finals; the Wikipedia article title says born 1876, Wikidata 1877-01-29 (Wikidata date used). Not proven to be the staged placeholder john-dick-1865. Birth from Wikidata (query.wikidata.org, exact en label) and the cited article. Born in Eaglesham (Wikidata)."
+  },
+  {
+    "id": "robert-coppee-1895",
+    "firstName": "Robert",
+    "lastName": "Coppee",
+    "born": "1895-04-22",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/entity/Q1806393",
+      "https://en.wikipedia.org/wiki/Robert_Copp%C3%A9e",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-123: Born La Louviere; scored both Belgian goals in the 1920 Olympic final v Czechoslovakia (a penalty at 6' and Larnoe's at 30', per the Olympic page: Coppee penalty)."
+  },
+  {
+    "id": "henri-larnoe-1897",
+    "firstName": "Henri",
+    "lastName": "Larnoe",
+    "born": "1897-05-18",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/entity/Q2464348",
+      "https://en.wikipedia.org/wiki/Henri_Larnoe",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-123: Born Antwerp; Belgium's second goal (30') in the 1920 Olympic final."
+  },
+  {
+    "id": "armand-swartenbroeks-1892",
+    "firstName": "Armand",
+    "lastName": "Swartenbroeks",
+    "born": "1892-06-30",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/entity/Q2119579",
+      "https://en.wikipedia.org/wiki/Armand_Swartenbroeks",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-123: Born Laeken; 1920 Olympic gold medal squad."
+  },
+  {
+    "id": "felix-balyu-1891",
+    "firstName": "Felix",
+    "lastName": "Balyu",
+    "born": "1891-08-05",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/entity/Q3092373",
+      "https://en.wikipedia.org/wiki/F%C3%A9lix_Balyu",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-123: Born Heist-aan-Zee; 1920 Olympic gold medal squad."
+  },
+  {
+    "id": "mathieu-bragard-1895",
+    "firstName": "Mathieu",
+    "lastName": "Bragard",
+    "born": "1895-03-10",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/entity/Q2170145",
+      "https://en.wikipedia.org/wiki/Mathieu_Bragard",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-123: Born Verviers; 1920 Olympic gold medal squad."
+  },
+  {
+    "id": "oscar-verbeeck-1891",
+    "firstName": "Oscar",
+    "lastName": "Verbeeck",
+    "born": "1891-06-06",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/entity/Q2381960",
+      "https://en.wikipedia.org/wiki/Oscar_Verbeeck",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-123: Born Saint-Josse-ten-Noode; 1920 Olympic gold medal squad."
+  },
+  {
+    "id": "andre-fierens-1898",
+    "firstName": "Andre",
+    "lastName": "Fierens",
+    "born": "1898-02-08",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/entity/Q2615441",
+      "https://en.wikipedia.org/wiki/Andr%C3%A9_Fierens",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-123: Born Antwerp; 1920 Olympic gold medal squad."
+  },
+  {
+    "id": "desire-bastin-1900",
+    "firstName": "Desire",
+    "lastName": "Bastin",
+    "born": "1900-03-04",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/entity/Q2012942",
+      "https://en.wikipedia.org/wiki/D%C3%A9sir%C3%A9_Bastin",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-123: Born Antwerp; 1920 Olympic gold medal squad."
+  },
+  {
+    "id": "raoul-daufresne-de-la-chevalerie-1881",
+    "firstName": "Raoul",
+    "lastName": "Daufresne de la Chevalerie",
+    "born": "1881-03-17",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/entity/Q2069404",
+      "https://en.wikipedia.org/wiki/Raoul_Daufresne_de_la_Chevalerie",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-123: Born Bruges; coach of the 1920 Olympic gold medal side."
+  },
+  {
+    "id": "mario-zatelli-1912",
+    "firstName": "Mario",
+    "lastName": "Zatelli",
+    "born": "1912-12-21",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/entity/Q914476",
+      "https://en.wikipedia.org/wiki/Mario_Zatelli"
+    ],
+    "notes": "R-123: Born Setif, Algeria; Marseille forward, level on 28 goals with Istvan Lukacs of Sete in 1933-34 on the season page."
+  },
+  {
+    "id": "robert-mercier-1909",
+    "firstName": "Robert",
+    "lastName": "Mercier",
+    "born": "1909-10-14",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/entity/Q2119811",
+      "https://en.wikipedia.org/wiki/Robert_Mercier_(footballer)"
+    ],
+    "notes": "R-123: Born Paris (10th arrondissement); Club Francais forward, top scorer of the first Division 1 season, 1932-33 (15 goals)."
+  },
+  {
+    "id": "laurent-di-lorto-1909",
+    "firstName": "Laurent",
+    "lastName": "Di Lorto",
+    "born": "1909-01-01",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/entity/Q1382483",
+      "https://en.wikipedia.org/wiki/Laurent_Di_Lorto"
+    ],
+    "notes": "R-123: Born Martigues; Sochaux goalkeeper of the 1930s (added before the 1937 cup win). Wikidata prints 1 January: probably year-only precision."
+  },
+  {
+    "id": "georges-hebdin-1865",
+    "firstName": "Georges",
+    "lastName": "Hebdin",
+    "born": "1865-01-01",
+    "country": "belgium",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.wikidata.org/entity/Q373761",
+      "https://en.wikipedia.org/wiki/Georges_Hebdin",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-123: Born Bruges; 1920 Olympic gold medal squad. Wikidata item Q373761 holds two birth dates (1889-04-19 and 1895-04-19) so none is used: 1865 placeholder."
   }
 ]

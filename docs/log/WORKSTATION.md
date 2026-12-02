@@ -437,3 +437,4 @@
 - 2026-12-02 · CLAIM · ws/MATCH-01 (D47).
 - 2026-12-02 · MERGE · R-121 @ 2a8ff415, folded · England 1935-38 + Battle of Highbury; validate 0 errors. CLAIM R-125 Ireland + Scotland 1935-40. Queued R-126.
 - 2026-12-02 · MERGE · R-122 @ c47fd32f, folded · Central Europe + Mitropa; 2 Austria XIs from search summaries marked unverified (recheck R-127, brief rule added); duplicate England-Austria 1932 event merged; validate 0 errors. CLAIM R-126 England 1938-40.
+- 2026-12-02 · MERGE · R-123 @ b79aed72 (partial), folded · Western Europe 1914-35; validate 0 errors. CLAIM R-124 missing 1934/36 clubs + Serie A 1929-35.

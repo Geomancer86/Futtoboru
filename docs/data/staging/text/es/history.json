@@ -4035,6 +4035,147 @@
         "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I",
         "https://en.wikipedia.org/wiki/1927_Mitropa_Cup"
       ]
+    },
+    "sochaux": {
+      "hook": "El club de la fábrica Peugeot que ganó el segundo título de la liga profesional.",
+      "history": [
+        "El Sochaux nació el 14 de junio de 1928 como club de ocio de los obreros de Peugeot, por deseo del director Jean-Pierre Peugeot, y jugó su primer partido el 2 de septiembre de 1928 contra el filial del AS Montbéliard. El Montbéliard se fusionó con él en 1930, el año en que se hizo profesional, después de que la Federación votara a favor del profesionalismo.",
+        "El equipo fue tercero de su grupo en la primera temporada profesional, 1932-33, y ganó la liga en 1934-35 a las órdenes del técnico uruguayo Conrad Ross, un punto por delante del Estrasburgo. Étienne Mattler, el capitán, y los delanteros suizos André Abegglen y Maxime Lehmann eran sus figuras; Abegglen fue máximo goleador con 30 tantos. Jugaba en el Stade Auguste-Bonal, inaugurado en noviembre de 1931."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Sochaux-Montb%C3%A9liard",
+        "https://en.wikipedia.org/wiki/1934%E2%80%9335_French_Division_1"
+      ]
+    },
+    "fc-sete": {
+      "hook": "El club mediterráneo que logró el primer doblete de liga y copa en Francia.",
+      "history": [
+        "El FC Sète desciende del FC de Cette, fundado en 1914, y adoptó su nombre actual en 1928. Dominó la liga del sureste de 1920 a 1926, perdió las finales de la Copa de Francia de 1923, 1924 y 1929, y ganó la copa en 1930, por 3-1 en la prórroga contra el Racing Club de France.",
+        "Miembro fundador de la Division 1 profesional en 1932, el Sète ganó la liga de 1933-34 con 34 puntos, con el húngaro Istvan Lukacs marcando 28 goles, y venció al Marsella por 2-1 en la final de copa: el primer doblete de liga y copa de Francia. Juega en el Stade Louis-Michel."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_S%C3%A8te",
+        "https://en.wikipedia.org/wiki/1933%E2%80%9334_French_Division_1"
+      ]
+    },
+    "as-cannes": {
+      "hook": "Campeón de la copa de 1932 y finalista derrotado del primer título de liga.",
+      "history": [
+        "El AS Cannes cuenta su historia desde el 4 de agosto de 1902 y juega en el Stade Pierre-de-Coubertin. Ganó la Copa de Francia en 1932 al vencer 1-0 al RC Roubaix en Colombes ante 36.143 espectadores.",
+        "Miembro fundador de la Division 1 profesional de 1932-33, el Cannes fue segundo del Grupo B por detrás del descalificado Antibes y llegó así a la primera final por el título, el 14 de mayo de 1933, donde el Olympique Lillois lo derrotó por 4-3."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AS_Cannes",
+        "https://en.wikipedia.org/wiki/1932%E2%80%9333_French_Division_1"
+      ]
+    },
+    "montpellier-hsc": {
+      "hook": "El club olímpico que ganó la copa en 1929.",
+      "history": [
+        "El Montpellier se fundó en 1919 como Stade Olympique Montpelliérain. En 1929 ganó la Copa de Francia al vencer 2-0 al Sète en Colombes ante 25.000 espectadores, y en 1931 perdió la final ante el Club Français por 0-3.",
+        "Fue uno de los veinte clubes de la primera Division 1 profesional, en 1932-33, donde acabó cuarto del Grupo B con 21 puntos, y descendió en 1934-35 con 17 puntos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Montpellier_HSC",
+        "https://en.wikipedia.org/wiki/1932%E2%80%9333_French_Division_1"
+      ]
+    },
+    "servette-fc": {
+      "hook": "Un club ginebrino de rugby que fue el más laureado de Suiza en los años veinte.",
+      "history": [
+        "El Servette nació en marzo de 1890 como club de rugby, con el nombre de un barrio de Ginebra, y añadió el fútbol, ingresando en la federación suiza en 1900. Ganó el campeonato suizo en 1917-18, 1921-22, 1924-25, 1925-26, 1929-30, 1932-33 y 1933-34, y la Copa de Suiza en 1927-28, por 5-1 al Grasshopper.",
+        "El Stade des Charmilles se inauguró el 28 de junio de 1930 ante 14.000 espectadores, el primer día de la Coupe des Nations."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Servette_FC"
+      ]
+    },
+    "young-boys-bern": {
+      "hook": "El club bernés del Wankdorf, campeón en 1920 y 1929.",
+      "history": [
+        "El Young Boys se fundó el 14 de marzo de 1898. Ganó el campeonato suizo en 1919-20 y 1928-29 y la Copa de Suiza en 1929-30, por 1-0 al FC Aarau ante 30.000 espectadores.",
+        "Su estadio Wankdorf se abrió en octubre de 1925 con un torneo; los arquitectos fueron Scherler y Berger y tenía capacidad para 22.000 espectadores en la inauguración."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/BSC_Young_Boys"
+      ]
+    },
+    "fc-lugano": {
+      "hook": "El club del Tesino que ganó la Copa de Suiza de 1931.",
+      "history": [
+        "El FC Lugano se formó el 28 de julio de 1908 bajo la presidencia de Ernesto Corsini y jugó cincuenta años en el Campo Marzio, inaugurado el 13 de septiembre de 1908. Subió por primera vez a la máxima categoría en 1922 y, tras varios ascensos y descensos, ganó su primera Copa de Suiza en 1931, por 2-1 en la prórroga contra el Grasshopper."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Lugano"
+      ]
+    },
+    "fc-basel": {
+      "hook": "El club nacido de un anuncio de periódico que ganó la copa de 1933.",
+      "history": [
+        "El FC Basilea se fundó el 15 de noviembre de 1893 después de que once hombres respondieran a un anuncio de periódico, con los colores rojo y azul desde el principio. En 1932-33 ganó la Copa de Suiza al vencer 4-3 al Grasshopper, el campeón vigente, en la final del Hardturm de Zúrich: su primer título nacional.",
+        "El húngaro Gyula Kertész dirigió al equipo en 1928-30 y Karl Kurz desde 1932-33."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Basel"
+      ]
+    },
+    "lierse-sk": {
+      "hook": "El club fundado en una taberna que ganó el título belga de 1932.",
+      "history": [
+        "El Lierse se fundó el 6 de marzo de 1906 en una reunión celebrada en una taberna, con el nombre de Liersche Sportkring. Ganó la segunda categoría en 1927 y alcanzó así por primera vez la máxima división, y en 1931-32 se proclamó campeón de Bélgica. Juega en el Herman Vanderpoortenstadion, conocido como Het Lisp, desde 1925, y fue subcampeón en 1934-35."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/K._Lierse_S.K."
+      ]
+    },
+    "psv-eindhoven": {
+      "hook": "El equipo de la fábrica Philips que fue campeón de Holanda en 1929.",
+      "history": [
+        "Philips formó su primer equipo de fútbol en 1910 y fundó el Philips Sport Vereniging el 31 de agosto de 1913, día de las celebraciones del centenario de la derrota francesa en las guerras napoleónicas; la sección de fútbol adoptó el nombre PSV en 1916. El Philips Sportpark, en el barrio de Strijp, dentro de la colonia Philipsdorp que Anton Philips creó en 1910, tuvo una tribuna de madera para 550 personas desde 1916 y una segunda para 900 en los años treinta.",
+        "El PSV ganó la división sur y la liguilla por el título para lograr su primer campeonato nacional en 1928-29 (12 puntos, por delante del Go Ahead) y el segundo en 1934-35, con un punto de ventaja sobre el Go Ahead, con 13."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSV_Eindhoven",
+        "https://en.wikipedia.org/wiki/1934%E2%80%9335_Netherlands_Football_League_Championship"
+      ]
+    },
+    "be-quick-1887": {
+      "hook": "El único club del norte que ha ganado el título holandés.",
+      "history": [
+        "El Be Quick se fundó en Groninga en 1887 por estudiantes de un gimnasio local y entró en la Eerste Klasse en 1916. En 1919-20 ganó la división norte y el título, al vencer por 4-0 al VOC de Róterdam en la final nacional del 6 de junio de 1920: el primero y único club del norte de Holanda en ganar el campeonato.",
+        "El club compró terrenos tras sus éxitos de 1915-26 para el Stadion Esserberg, diseñado por Evert van Linge, miembro del equipo campeón de 1920, y construido para 18.000 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Be_Quick_1887"
+      ]
+    },
+    "nac-breda": {
+      "hook": "Campeón de 1921 y primer club holandés que viajó en avión a un partido.",
+      "history": [
+        "El NAC se formó el 19 de septiembre de 1912 con la fusión de ADVENDO y NOAD; la NVB se negó al principio a dejarlo jugar y lo admitió en la 2.ª división del Sur el 28 de octubre de 1912. Ganó la división Sur en 1919 y el título nacional en 1921, al vencer al Ajax, al Be Quick 1887 y al Go Ahead en la liguilla final, en su campo, el 't Ploegske.",
+        "En 1931 el terreno fue declarado zona residencial y el NAC se mudó a un nuevo estadio de 5.500 plazas en Princenhage; en 1935 fue el primer club holandés que viajó en avión a un partido fuera de casa, contra el GVAV."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NAC_Breda"
+      ]
+    },
+    "heracles-almelo": {
+      "hook": "El club de Almelo que ganó el campeonato de 1927.",
+      "history": [
+        "El Heracles se fundó el 3 de mayo de 1903 y tomó el nombre del semidiós hijo de Zeus. Ganó el campeonato de Holanda en 1926-27, en los años en que lo entrenaba Horace Colclough (1923-32); Ted Magner lo había dirigido en 1921-23 y Robert Roxburgh le siguió en 1932-35."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Heracles_Almelo"
+      ]
+    },
+    "rch-heemstede": {
+      "hook": "El club de Haarlem que ganó la liga de 1923 y dos copas.",
+      "history": [
+        "El RCH se fundó el 25 de febrero de 1911 como Racing Club Haarlem, nombre que conservó hasta 1965, y jugó en Haarlem hasta 1932 antes de instalarse en Heemstede. Ganó la copa de la KNVB en 1917-18 y 1927-28 y el campeonato nacional en 1922-23."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/RCH_(football_club)"
+      ]
     }
   },
   "person": {
