@@ -1,0 +1,120 @@
+package com.rndmodgames.futtoboru.data;
+
+import java.io.Serializable;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * COM-01: one motion a secretary put to his committee (the minute book of {@link ClubCommittee#getMotions()}): what
+ * he asked, the day, how each man voted by name, and whether it was carried. Saved with the committee (optional).
+ */
+public class CommitteeMotion implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    /** A wider wage band. */
+    public static final String WAGE_BAND = "wage_band";
+    /** Money for an advert in the papers. */
+    public static final String ADVERT = "advert";
+    /** Money for a week away before a cup tie. */
+    public static final String WEEK_AWAY = "week_away";
+
+    private String kind;
+    private LocalDateTime putOn;
+    private Integer seasonYear;
+    private Boolean passed;
+    private Integer costPence;
+    private List<MemberVote> votes = new ArrayList<>();
+
+    public CommitteeMotion() {
+    }
+
+    public String getKind() {
+        return kind;
+    }
+
+    public void setKind(String kind) {
+        this.kind = kind;
+    }
+
+    public LocalDateTime getPutOn() {
+        return putOn;
+    }
+
+    public void setPutOn(LocalDateTime putOn) {
+        this.putOn = putOn;
+    }
+
+    public Integer getSeasonYear() {
+        return seasonYear;
+    }
+
+    public void setSeasonYear(Integer seasonYear) {
+        this.seasonYear = seasonYear;
+    }
+
+    public boolean isPassed() {
+        return Boolean.TRUE.equals(passed);
+    }
+
+    public void setPassed(Boolean passed) {
+        this.passed = passed;
+    }
+
+    public int getCostPence() {
+        return costPence != null ? costPence : 0;
+    }
+
+    public void setCostPence(Integer costPence) {
+        this.costPence = costPence;
+    }
+
+    public List<MemberVote> getVotes() {
+        if (votes == null) {
+            votes = new ArrayList<>();
+        }
+        return votes;
+    }
+
+    public void setVotes(List<MemberVote> votes) {
+        this.votes = votes;
+    }
+
+    /** One member's vote, by name, with the reason he gave (a bundle key). */
+    public static class MemberVote implements Serializable {
+
+        private static final long serialVersionUID = 1L;
+
+        private String name;
+        private String role;
+        private Boolean yes;
+        private String reason;
+
+        public MemberVote() {
+        }
+
+        public MemberVote(String name, String role, boolean yes, String reason) {
+            this.name = name;
+            this.role = role;
+            this.yes = yes;
+            this.reason = reason;
+        }
+
+        public String getName() {
+            return name;
+        }
+
+        public String getRole() {
+            return role;
+        }
+
+        public boolean isYes() {
+            return Boolean.TRUE.equals(yes);
+        }
+
+        public String getReason() {
+            return reason;
+        }
+    }
+}

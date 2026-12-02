@@ -4,22 +4,30 @@ import java.util.ArrayList;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
+import com.rndmodgames.futtoboru.data.CommitteeMotion;
 import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
+import com.rndmodgames.futtoboru.engine.committee.Motions;
+import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 import com.rndmodgames.futtoboru.tables.jobs.StatusChip;
+import com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -103,6 +111,9 @@ public class CommitteeScreenTable extends VisTable {
                 3), "text.primary")).left().width(UiTheme.size("text.wrap")).row();
         add(supporters).colspan(2).top().left().growX().pad(gap).row();
 
+        // COM-01: a motion to the committee, one a month; the minute book keeps each vote by name
+        add(motionsCard(currentGame, club, c)).colspan(2).top().left().growX().pad(gap).row();
+
         // members: a table of their own (header, bands)
         add(Cards.heading(LanguageModLoader.getValue("committee_members"), "subheading")).colspan(2).left()
                 .padLeft(gap).padTop(gap).row();
@@ -120,6 +131,66 @@ public class CommitteeScreenTable extends VisTable {
             members.row();
         }
         add(members).colspan(2).top().left().growX().pad(gap);
+    }
+
+    /** COM-01: the three motions the secretary may put (how the committee leans, or why not), then the minute book. */
+    private VisTable motionsCard(SaveGame currentGame, Club club, ClubCommittee c) {
+        VisTable card = Cards.card();
+        Cards.section(card, LanguageModLoader.getValue("motion_heading"), 2);
+        java.time.LocalDateTime now = currentGame.getGameDate();
+        for (String kind : Motions.KINDS) {
+            String why = Motions.whyNot(currentGame, club, kind, now);
+            int pence = Motions.costOf(currentGame, club, kind, now);
+            String what = LanguageModLoader.getValue(Motions.kindKey(kind));
+            if (pence > 0) {
+                what = what + " (" + Money.format(Shortlists.pounds(pence)) + ")";
+            }
+            card.add(Cards.prose(what, "text.primary")).left().width(UiTheme.size("text.wrap.narrow"));
+            String leaning = why != null ? LanguageModLoader.getValue(why)
+                    : LanguageModLoader.getValue(Motions.forecast(currentGame, club, kind, now));
+            card.add(Cards.prose(leaning, why != null ? "text.secondary" : "text.primary")).left()
+                    .width(UiTheme.size("text.wrap.narrow"));
+            VisTextButton put = new VisTextButton(LanguageModLoader.getValue("motion_put"));
+            put.setDisabled(why != null);
+            put.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (put.isDisabled()) {
+                        return;
+                    }
+                    SpendConfirm.motion(put.getStage(), kind, pence, () -> {
+                        Motions.put(currentGame, club, kind, currentGame.getGameDate(), game.random());
+                        updateDynamicComponents();
+                    });
+                }
+            });
+            card.add(put).left();
+            card.row();
+        }
+        int shown = 0;
+        for (CommitteeMotion m : c.getMotions()) {
+            if (shown++ == 0) {
+                Cards.section(card, LanguageModLoader.getValue("motion_minutes"), 3);
+            }
+            if (shown > 3) {
+                break;
+            }
+            int yes = 0;
+            for (CommitteeMotion.MemberVote v : m.getVotes()) {
+                yes += v.isYes() ? 1 : 0;
+            }
+            card.add(Cards.prose(LanguageModLoader.format(m.isPassed() ? "motion_minute_carried" : "motion_minute_lost",
+                    GameFormat.mediumDate(m.getPutOn().toLocalDate()),
+                    LanguageModLoader.getValue(Motions.kindKey(m.getKind())), GameFormat.integer(yes),
+                    GameFormat.integer(m.getVotes().size() - yes)), "text.primary")).colspan(3).left().row();
+            for (CommitteeMotion.MemberVote v : m.getVotes()) {
+                card.add(Cards.prose(LanguageModLoader.format(v.isYes() ? "motion_vote_yes" : "motion_vote_no",
+                        v.getName(), LanguageModLoader.getValue(Committee.roleKey(v.getRole())),
+                        LanguageModLoader.getValue(v.getReason())), "text.secondary")).colspan(3).left()
+                        .padLeft(UiTheme.space("lg")).row();
+            }
+        }
+        return card;
     }
 
     /** WHY-01b: the mood and its last causes, the place against the target, how far the next warning is. */

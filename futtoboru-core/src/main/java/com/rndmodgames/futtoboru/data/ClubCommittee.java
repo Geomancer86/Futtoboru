@@ -19,6 +19,8 @@ public class ClubCommittee implements Serializable {
 
     /** WHY-01a: the movers kept. */
     public static final int MAX_MOVERS = 6;
+    /** COM-01: the motions kept in the minute book. */
+    public static final int MAX_MOTIONS = 12;
 
     private List<CommitteeMember> members = new ArrayList<>();
 
@@ -57,6 +59,9 @@ public class ClubCommittee implements Serializable {
     private List<Long> dismissedIds = new ArrayList<>();
     /** WHY-01a: what moved the committee in its last judgements, newest first, at most {@link #MAX_MOVERS}. */
     private List<CommitteeMover> movers = new ArrayList<>();
+
+    /** COM-01: the motions put to this committee, newest first (optional in saves). */
+    private List<CommitteeMotion> motions = new ArrayList<>();
 
     public ClubCommittee() {
     }
@@ -242,5 +247,24 @@ public class ClubCommittee implements Serializable {
             }
         }
         return null;
+    }
+
+    /** COM-01: the minute book of motions, newest first (never null). */
+    public List<CommitteeMotion> getMotions() {
+        if (motions == null) {
+            motions = new ArrayList<>();
+        }
+        return motions;
+    }
+
+    /** COM-01: puts a motion at the head of the minute book, dropping the oldest. */
+    public void addMotion(CommitteeMotion motion) {
+        if (motion == null) {
+            return;
+        }
+        getMotions().add(0, motion);
+        while (motions.size() > MAX_MOTIONS) {
+            motions.remove(motions.size() - 1);
+        }
     }
 }
