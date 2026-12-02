@@ -38,3 +38,10 @@ Sources not used: national-football-teams.com, eu-football.info, englishfootball
 1. Remaining 31 births: Welsh Newspapers Online, Irish newspaper archives (not tried), the NI blog player pages by exact URL (search by name finds them only for some).
 2. The R-85 warnings above (McInnes, Reynolds, Groves, McKeown, McGhee, Woodward, Blair squad contradictions): a squad-fix lane using `remove-squad-entries-only` rows.
 3. Cliftonville squads 1896-1904 from Irish Cup finals and the Ireland line-ups (needs Irish XIs, see R-79 gaps).
+
+## Fold (R-85, 2026-12-02)
+- `incoming/R-85/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 43 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 175 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

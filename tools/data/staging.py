@@ -360,17 +360,26 @@ def apply_dedupe(staging: Path, probable: bool = False, dry_run: bool = False) -
     redirect = {e["drop"]: e["keep"] for e in entries
                 if e.get("applied") and e.get("mode") != "remove-squad-entries-only" and e.get("drop")
                 and e.get("keep") and e["drop"] not in by_id}
+
+    def resolve(pid: str) -> str:
+        """Follow merge chains (a -> b -> c) to the surviving id; stops on a cycle."""
+        seen = set()
+        while pid in redirect and pid not in seen:
+            seen.add(pid)
+            pid = redirect[pid]
+        return pid
+
     repointed = 0
     for data in squads.values():
         for sq in data:
             pl = sq.get("players", [])
             if any(x in redirect for x in pl):
-                sq["players"] = list(dict.fromkeys(redirect.get(x, x) for x in pl))
+                sq["players"] = list(dict.fromkeys(resolve(x) for x in pl))
                 repointed += 1
     if isinstance(officials, list):
         for row in officials:
             if row.get("person") in redirect:
-                row["person"] = redirect[row["person"]]
+                row["person"] = resolve(row["person"])
                 repointed += 1
     if repointed:
         notes.append(f"re-pointed {repointed} squad/official references to merged ids")
@@ -400,6 +409,10 @@ def apply_dedupe(staging: Path, probable: bool = False, dry_run: bool = False) -
         if drop not in by_id:
             notes.append(f"proposal only (drop is not staged): {drop} -> {keep}")
             continue
+        keep = resolve(keep)  # the keep id may itself have been merged earlier (chain)
+        if keep == drop:
+            notes.append(f"skipped (cycle): {drop}")
+            continue
         for data in squads.values():
             for sq in data:
                 pl = sq.get("players", [])
@@ -417,6 +430,7 @@ def apply_dedupe(staging: Path, probable: bool = False, dry_run: bool = False) -
                     k["sources"].append(s)
             extra = f"Merged duplicate {drop}." + (f" {d['notes']}" if d.get("notes") else "")
             k["notes"] = (k.get("notes", "") + " " + extra).strip()
+        redirect[drop] = keep
         e["applied"] = True
         applied += 1
     if not dry_run and (applied or repointed):

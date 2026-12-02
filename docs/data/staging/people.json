@@ -1505,9 +1505,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season",
-      "https://en.wikipedia.org/wiki/Will_Gibson"
+      "https://en.wikipedia.org/wiki/Will_Gibson",
+      "https://londonhearts.com/scores/games/189410201.html",
+      "https://londonhearts.com/scores/games/189411241.html",
+      "https://londonhearts.com/scores/games/189501191.html"
     ],
-    "notes": "Half-back; Sunderland 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder)."
+    "notes": "Half-back; Sunderland 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). Merged duplicate william-gibson-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "john-scott-1865",
@@ -1968,9 +1971,11 @@
       "https://www.londonhearts.com/scotland/games/18890309.html",
       "https://www.londonhearts.com/scotland/games/18900405.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://londonhearts.com/scores/games/189004121.html",
+      "https://en.wikipedia.org/wiki/Willie_Groves"
     ],
-    "notes": "Forward named on the season page; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | SQUADS-02: born 1868-08-20 per https://www.national-football-teams.com/club/699/1890/West_Bromwich_Albion.html (id year 1865 is a placeholder). | R-11: Scotland caps in the 1888-92 Home Championship (2): 9 Mar 1889 v Ireland (7-0, Glasgow); 5 Apr 1890 v England (1-1, Glasgow). Cap 2 for Scotland by 9 Mar 1889 (first cap before the 1888-92 window)."
+    "notes": "Forward named on the season page; West Bromwich Albion 1891-92. Name from the 1891-92 season page; no birth year found, so 1865 is an estimate (placeholder). | SQUADS-02: born 1868-08-20 per https://www.national-football-teams.com/club/699/1890/West_Bromwich_Albion.html (id year 1865 is a placeholder). | R-11: Scotland caps in the 1888-92 Home Championship (2): 9 Mar 1889 v Ireland (7-0, Glasgow); 5 Apr 1890 v England (1-1, Glasgow). Cap 2 for Scotland by 9 Mar 1889 (first cap before the 1888-92 window). Merged duplicate willie-groves-1865-2. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "roddy-mcleod-1865",
@@ -2202,9 +2207,13 @@
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/18890309.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://londonhearts.com/scores/games/189309021.html",
+      "https://londonhearts.com/scores/games/189309231.html",
+      "https://londonhearts.com/scores/games/189409171.html",
+      "https://londonhearts.com/scores/games/189411101.html"
     ],
-    "notes": "national-football-teams.com club-season page (birth date, land of origin). | R-11: Scotland caps in the 1888-92 Home Championship (1): 9 Mar 1889 v Ireland (7-0, Glasgow). Debut for Scotland on 9 Mar 1889."
+    "notes": "national-football-teams.com club-season page (birth date, land of origin). | R-11: Scotland caps in the 1888-92 Home Championship (1): 9 Mar 1889 v Ireland (7-0, Glasgow). Debut for Scotland on 9 Mar 1889. Merged duplicate thomas-mcinnes-1865-2. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Merged duplicate thomas-mcinness-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
   {
     "id": "andrew-whitelaw-1865",
@@ -3053,9 +3062,10 @@
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season",
+      "https://londonhearts.com/scores/games/189210081.html"
     ],
-    "notes": "Defender, Dumbarton 1891-92 (10 apps). No birth year found, 1865 is a placeholder estimate."
+    "notes": "Defender, Dumbarton 1891-92 (10 apps). No birth year found, 1865 is a placeholder estimate. Merged duplicate alfred-smith-1865. R-26: named in a Hearts match page line-up (dumbarton, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
   {
     "id": "john-barr-1865",
@@ -7924,20 +7934,6 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: renton 1891-92."
   },
   {
-    "id": "daniel-john-ferguson-paton-1865",
-    "firstName": "Daniel John Ferguson",
-    "lastName": "Paton",
-    "born": "1871-12-03",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189110311.html",
-      "https://londonhearts.com/scores/games/189203191.html",
-      "https://en.wikipedia.org/wiki/Daniel_Paton"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1891-92."
-  },
-  {
     "id": "david-cuthbertson-1865",
     "firstName": "David",
     "lastName": "Cuthbertson",
@@ -9061,22 +9057,6 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: renton 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (1): 5 Apr 1890 v England (1-1, Glasgow). Cap 5 for Scotland by 5 Apr 1890 (first cap before the 1888-92 window)."
   },
   {
-    "id": "james-mcghee-1865",
-    "firstName": "James",
-    "lastName": "McGhee",
-    "born": "1862-04-02",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189108151.html",
-      "https://londonhearts.com/scores/games/189110171.html",
-      "https://en.wikipedia.org/wiki/1892_Scottish_Cup_final",
-      "https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players",
-      "https://en.wikipedia.org/wiki/James_McGhee"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: celtic 1891-92."
-  },
-  {
     "id": "james-mclaren-1865",
     "firstName": "James",
     "lastName": "McLaren",
@@ -9192,9 +9172,12 @@
       "https://londonhearts.com/scores/games/189110171.html",
       "https://en.wikipedia.org/wiki/1892_Scottish_Cup_final",
       "https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players",
-      "https://en.wikipedia.org/wiki/Jerry_Reynolds_(footballer)"
+      "https://en.wikipedia.org/wiki/Jerry_Reynolds_(footballer)",
+      "https://londonhearts.com/scores/games/189309091.html",
+      "https://londonhearts.com/scores/games/189403101.html",
+      "https://londonhearts.com/scores/games/189502161.html"
     ],
-    "notes": "Born Maryhill; birth date from his own Wikipedia page. Seen in: celtic 1890-91, celtic 1891-92."
+    "notes": "Born Maryhill; birth date from his own Wikipedia page. Seen in: celtic 1890-91, celtic 1891-92. Merged duplicate jeremiah-reynolds-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "jimmy-adams-1864",
@@ -9466,9 +9449,12 @@
     "sources": [
       "https://londonhearts.com/scores/games/189010251.html",
       "https://londonhearts.com/scores/games/189105091.html",
-      "https://en.wikipedia.org/wiki/Johnny_Darroch"
+      "https://en.wikipedia.org/wiki/Johnny_Darroch",
+      "https://londonhearts.com/scores/games/189409221.html",
+      "https://londonhearts.com/scores/games/189412221.html",
+      "https://londonhearts.com/scores/games/189503301.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1890-91. Merged duplicate john-darroch-1865-2. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "john-douglas-1865",
@@ -10021,9 +10007,10 @@
       "https://www.londonhearts.com/scotland/games/18900405.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://en.wikipedia.org/wiki/Thomas_McKeown_(footballer)"
+      "https://en.wikipedia.org/wiki/Thomas_McKeown_(footballer)",
+      "https://londonhearts.com/scores/games/189008061.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: celtic 1890-91. | R-11: Scotland caps in the 1888-92 Home Championship (2): 9 Mar 1889 v Ireland (7-0, Glasgow); 5 Apr 1890 v England (1-1, Glasgow). Debut for Scotland on 9 Mar 1889."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: celtic 1890-91. | R-11: Scotland caps in the 1888-92 Home Championship (2): 9 Mar 1889 v Ireland (7-0, Glasgow); 5 Apr 1890 v England (1-1, Glasgow). Debut for Scotland on 9 Mar 1889. Merged duplicate mick-mckeown-1865-2. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "neil-mcinnes-1865",
@@ -10477,9 +10464,18 @@
       "https://londonhearts.com/scores/games/189201301.html",
       "https://londonhearts.com/scores/games/189202061.html",
       "https://londonhearts.com/scores/games/189204091.html",
-      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)",
+      "https://londonhearts.com/scores/games/189608151.html",
+      "https://londonhearts.com/scores/games/189609191.html",
+      "https://londonhearts.com/scores/games/189702271.html",
+      "https://londonhearts.com/scores/games/189704031.html",
+      "https://londonhearts.com/scores/games/189710161.html",
+      "https://londonhearts.com/scores/games/189710301.html",
+      "https://londonhearts.com/scores/games/189802051.html",
+      "https://londonhearts.com/scores/games/189804271.html",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: renton 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: renton 1891-92. Merged duplicate robert-robinson-kelso-1865-2. R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: bob-kelso-1863, robert-robinson-kelso-1865. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 26 Mar 1898 v Ireland (Solitude) for Dundee."
   },
   {
     "id": "robert-scott-1865",
@@ -10549,9 +10545,10 @@
       "https://londonhearts.com/scores/games/189109051.html",
       "https://londonhearts.com/scores/games/189112261.html",
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Liverpool_F.C._season",
-      "https://en.wikipedia.org/wiki/Sydney_Ross_(footballer)"
+      "https://en.wikipedia.org/wiki/Sydney_Ross_(footballer)",
+      "https://londonhearts.com/scores/games/189408181.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91, cambuslang 1891-92."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: cambuslang 1890-91, cambuslang 1891-92. Merged duplicate sydney-henderson-ross-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "thomas-busby-1865",
@@ -10754,9 +10751,10 @@
       "https://londonhearts.com/scores/games/189205071.html",
       "https://en.wikipedia.org/wiki/List_of_Third_Lanark_A.C._players",
       "https://en.wikipedia.org/wiki/William_Blair_(Scottish_footballer)",
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+      "https://londonhearts.com/scores/games/190010271.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1891-92. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 21 Mar 1896 v Wales (Carolina Port) for Third Lanark."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: third-lanark 1891-92. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 21 Mar 1896 v Wales (Carolina Port) for Third Lanark. Merged duplicate william-blair-1865-2. R-50: named in the printed line-up of the London Hearts match page(s) cited (greenock-morton, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: william-blair-1865."
   },
   {
     "id": "william-bowie-1865",
@@ -13314,9 +13312,10 @@
       "https://www.londonhearts.com/scotland/games/18910321.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
+      "https://londonhearts.com/scores/games/189012201.html"
     ],
-    "notes": "Full name as sourced: Archibald Ritchie. Clubs named in the cap sources: East Stirlingshire. Scotland caps in the 1888-92 Home Championship (1): 21 Mar 1891 v Wales (4-3, Wrexham). Debut for Scotland on 21 Mar 1891. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error)."
+    "notes": "Full name as sourced: Archibald Ritchie. Clubs named in the cap sources: East Stirlingshire. Scotland caps in the 1888-92 Home Championship (1): 21 Mar 1891 v Wales (4-3, Wrexham). Debut for Scotland on 21 Mar 1891. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). Merged duplicate archibald-ritchie-1865-2. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "arthur-dunn-1860-2",
@@ -13579,7 +13578,7 @@
       "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship",
       "https://en.wikipedia.org/wiki/James_Campbell_(footballer,_born_1869)"
     ],
-    "notes": "Full name as sourced: James Paterson Campbell. Clubs named in the cap sources: Kilmarnock. Scotland caps in the 1888-92 Home Championship (2): 28 Mar 1891 v Ireland (2-1, Glasgow); 26 Mar 1892 v Wales (6-1, Edinburgh). Debut for Scotland on 28 Mar 1891. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (8): 20 Feb 1897 v England (Trent Bridge); 27 Mar 1897 v Scotland (Ibrox Park) for Cliftonville; 19 Feb 1898 v Wales (The Oval (Council Field)) for Cliftonville; 5 Mar 1898 v England (Solitude); 26 Mar 1898 v Scotland (Solitude) for Cliftonville; 18 Feb 1899 v England (Roker Park); 3 Mar 1900 v Scotland (Solitude) for Cliftonville; 17 Mar 1900 v England (Lansdowne Road). | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (4): 23 Feb 1901 v Scotland (Celtic Park, Glasgow) for Cliftonville; 1 Mar 1902 v Scotland (Grosvenor Park, Belfast) for Cliftonville; 14 Feb 1903 v England (Molineux, Wolverhampton); 26 Mar 1904 v Scotland (Dalymount Park, Dublin) for Cliftonville. | R-79: this record conflates two men. James Paterson Campbell, Kilmarnock, born 29 Mar 1869 (Wikipedia), has only the two Scotland caps of 1891-92. The 12 Ireland caps (1897-1904, Cliftonville) listed by R-61 and R-67 are those of a different James Campbell of Cliftonville, birth unknown; proposed split in RESEARCH_R_79.md."
+    "notes": "Full name as sourced: James Paterson Campbell. Clubs named in the cap sources: Kilmarnock. Scotland caps in the 1888-92 Home Championship (2): 28 Mar 1891 v Ireland (2-1, Glasgow); 26 Mar 1892 v Wales (6-1, Edinburgh). Debut for Scotland on 28 Mar 1891. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). | R-85: only the Kilmarnock man (James Paterson Campbell, born 29 Mar 1869, Wikipedia; 2 Scotland caps 1891-92). The 12 Ireland caps that R-61, R-67 and R-79 put here belong to James Caughley Campbell of Cliftonville, `james-campbell-1875`."
   },
   {
     "id": "james-christian-1865",
@@ -17311,9 +17310,13 @@
     "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/188811241.html",
-      "https://en.wikipedia.org/wiki/James_McGhee"
+      "https://en.wikipedia.org/wiki/James_McGhee",
+      "https://londonhearts.com/scores/games/189108151.html",
+      "https://londonhearts.com/scores/games/189110171.html",
+      "https://en.wikipedia.org/wiki/1892_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Celtic_F.C._players"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1888-89); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (hibernian, 1888-89); full name as printed, no birth source found (1865 placeholder). Merged duplicate james-mcghee-1865. No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: celtic 1891-92."
   },
   {
     "id": "george-smith-1865-2",
@@ -18090,9 +18093,12 @@
     "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189209171.html",
-      "https://en.wikipedia.org/wiki/Thomas_Cleghorn"
+      "https://en.wikipedia.org/wiki/Thomas_Cleghorn",
+      "https://londonhearts.com/scores/games/189703061.html",
+      "https://londonhearts.com/scores/games/189704241.html",
+      "https://londonhearts.com/scores/games/189801031.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1892-93); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1892-93); full name as printed, no birth source found (1865 placeholder). Merged duplicate thomas-cleghorn-1865-2. R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: thomas-cleghorn-1865. Country is the club's (not sourced; many of these men were Scots)."
   },
   {
     "id": "james-j-murray-1865",
@@ -18207,18 +18213,6 @@
     "sources": [
       "https://londonhearts.com/scores/games/189210081.html",
       "https://en.wikipedia.org/wiki/Thomas_McMillan_(footballer)"
-    ],
-    "notes": "R-26: named in a Hearts match page line-up (dumbarton, 1892-93); full name as printed, no birth source found (1865 placeholder)."
-  },
-  {
-    "id": "alfred-smith-1865",
-    "firstName": "Alfred",
-    "lastName": "Smith",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189210081.html"
     ],
     "notes": "R-26: named in a Hearts match page line-up (dumbarton, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -18790,9 +18784,11 @@
     "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189304151.html",
-      "https://en.wikipedia.org/wiki/John_Russell_(footballer,_born_1872)"
+      "https://en.wikipedia.org/wiki/John_Russell_(footballer,_born_1872)",
+      "https://londonhearts.com/scores/games/189508171.html",
+      "https://londonhearts.com/scores/games/189510261.html"
     ],
-    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1892-93); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-26: named in a Hearts match page line-up (leith-athletic, 1892-93); full name as printed, no birth source found (1865 placeholder). Merged duplicate john-russell-1865-3. R-40: named in the printed line-up of a London Hearts match page (st-mirren, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
   {
     "id": "david-tullis-1865",
@@ -19889,9 +19885,11 @@
     "sources": [
       "https://leicestershirefootballarchive.com/wp-content/uploads/2024/09/1892-93-Midland-League.pdf",
       "https://en.wikipedia.org/wiki/Harry_Thickett",
-      "https://en.wikipedia.org/wiki/Harry_Thickitt"
+      "https://en.wikipedia.org/wiki/Harry_Thickitt",
+      "https://londonhearts.com/scores/games/189804181.html",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
     ],
-    "notes": "Rotherham Town full-back in the Championship Match 2 Apr 1893; the source gives no more (a Harry Thickett also played for Sheffield United: same man not checked). No birth year in the source; 1865 placeholder."
+    "notes": "Rotherham Town full-back in the Championship Match 2 Apr 1893; the source gives no more (a Harry Thickett also played for Sheffield United: same man not checked). No birth year in the source; 1865 placeholder. Merged duplicate harry-thickitt-1865. R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Country is the club's (not sourced; many of these men were Scots). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (2): 20 Mar 1899 v Wales (Ashton Gate) for Sheffield United; 8 Apr 1899 v Scotland (Villa Park) for Sheffield United."
   },
   {
     "id": "percy-watson-1865",
@@ -20253,19 +20251,6 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Wednesday 1892-93 (37 apps) per the Wikipedia players list (England)."
   },
   {
-    "id": "jack-darroch-1865",
-    "firstName": "Jack",
-    "lastName": "Darroch",
-    "born": "1871-01-28",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players",
-      "https://en.wikipedia.org/wiki/Johnny_Darroch"
-    ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Wednesday 1892-93 (18 apps) per the Wikipedia players list (Scotland). Staged `john-darroch-1865` (Vale of Leven 1890-91) may be the same man: not merged."
-  },
-  {
     "id": "harry-davis-1873",
     "firstName": "Harry",
     "lastName": "Davis",
@@ -20428,9 +20413,13 @@
     "sources": [
       "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/cassidy_joseph.html",
       "https://www.mufcinfo.com/manupag/season/1892-1893",
-      "https://en.wikipedia.org/wiki/Joe_Cassidy_(footballer,_born_1872)"
+      "https://en.wikipedia.org/wiki/Joe_Cassidy_(footballer,_born_1872)",
+      "https://londonhearts.com/scores/games/189309091.html",
+      "https://londonhearts.com/scores/games/189403101.html",
+      "https://londonhearts.com/scores/games/189411031.html",
+      "https://londonhearts.com/scores/games/189502161.html"
     ],
-    "notes": "Joe Cassidy, forward, born Dalziel; joined March 1893 from Blyth, to Celtic May 1893, back March 1895, sold to Manchester City March 1900 (mufcinfo)."
+    "notes": "Joe Cassidy, forward, born Dalziel; joined March 1893 from Blyth, to Celtic May 1893, back March 1895, sold to Manchester City March 1900 (mufcinfo). Merged duplicate joseph-cassidy-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "james-hendry-1865",
@@ -21366,19 +21355,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
-    "id": "willie-groves-1865-2",
-    "firstName": "Willie",
-    "lastName": "Groves",
-    "born": "1868-08-20",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189004121.html",
-      "https://en.wikipedia.org/wiki/Willie_Groves"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
     "id": "john-mcinroy-1865",
     "firstName": "John",
     "lastName": "McInroy",
@@ -21449,19 +21425,6 @@
     "sources": [
       "https://londonhearts.com/scores/games/189003221.html",
       "https://londonhearts.com/scores/games/189101101.html"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
-    "id": "mick-mckeown-1865-2",
-    "firstName": "Mick",
-    "lastName": "McKeown",
-    "born": "1869-01-24",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189008061.html",
-      "https://en.wikipedia.org/wiki/Thomas_McKeown_(footballer)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -21644,18 +21607,6 @@
       "https://en.wikipedia.org/wiki/1904%E2%80%9305_British_Home_Championship"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (4): 19 Feb 1898 v Wales (The Oval (Council Field)) for Distillery; 5 Mar 1898 v England (Solitude); 26 Mar 1898 v Scotland (Solitude) for Lisburn Distillery; 18 Feb 1899 v England (Roker Park). | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (5): 22 Feb 1902 v Wales (Cardiff Arms Park, Cardiff) for Linfield; 22 Mar 1902 v England (Balmoral Showgrounds, Belfast); 21 Mar 1903 v Scotland (Celtic Park, Glasgow) for Lisburn Distillery; 12 Mar 1904 v England (Solitude, Belfast); 18 Mar 1905 v Scotland (Celtic Park, Glasgow) for Lisburn Distillery."
-  },
-  {
-    "id": "archibald-ritchie-1865-2",
-    "firstName": "Archibald",
-    "lastName": "Ritchie",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189012201.html"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "andrew-inch-1865",
@@ -22257,9 +22208,11 @@
       "https://londonhearts.com/scores/games/189311181.html",
       "https://londonhearts.com/scores/games/189311251.html",
       "https://londonhearts.com/scores/games/189402031.html",
-      "https://en.wikipedia.org/wiki/John_Fyfe_(footballer)"
+      "https://en.wikipedia.org/wiki/John_Fyfe_(footballer)",
+      "https://londonhearts.com/scores/games/189408181.html",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Merged duplicate john-herbert-fyfe-1865-2. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 23 Mar 1895 v Wales (Racecourse Ground) for Third Lanark."
   },
   {
     "id": "david-bell-1865",
@@ -22326,19 +22279,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
-    "id": "thomas-mcinnes-1865-2",
-    "firstName": "Thomas",
-    "lastName": "McInnes",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189309021.html",
-      "https://londonhearts.com/scores/games/189309231.html"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
     "id": "hugh-henderson-1865",
     "firstName": "Hugh",
     "lastName": "Henderson",
@@ -22361,36 +22301,6 @@
     "sources": [
       "https://londonhearts.com/scores/games/189309231.html",
       "https://londonhearts.com/scores/games/189408181.html"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
-    "id": "jeremiah-reynolds-1865",
-    "firstName": "Jeremiah",
-    "lastName": "Reynolds",
-    "born": "1867-04-15",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189309091.html",
-      "https://londonhearts.com/scores/games/189403101.html",
-      "https://londonhearts.com/scores/games/189502161.html",
-      "https://en.wikipedia.org/wiki/Jerry_Reynolds_(footballer)"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
-    "id": "joseph-cassidy-1865",
-    "firstName": "Joseph",
-    "lastName": "Cassidy",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189309091.html",
-      "https://londonhearts.com/scores/games/189403101.html",
-      "https://londonhearts.com/scores/games/189411031.html",
-      "https://londonhearts.com/scores/games/189502161.html"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -23057,22 +22967,11 @@
       "https://londonhearts.com/scores/games/189408111.html",
       "https://londonhearts.com/scores/games/189503091.html",
       "https://en.wikipedia.org/wiki/Daniel_Paton",
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+      "https://londonhearts.com/scores/games/189110311.html",
+      "https://londonhearts.com/scores/games/189203191.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 21 Mar 1896 v Wales (Carolina Port) for St Bernard's."
-  },
-  {
-    "id": "sydney-henderson-ross-1865",
-    "firstName": "Sydney Henderson",
-    "lastName": "Ross",
-    "born": "1869-06-08",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189408181.html",
-      "https://en.wikipedia.org/wiki/Sydney_Ross_(footballer)"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 21 Mar 1896 v Wales (Carolina Port) for St Bernard's. Merged duplicate daniel-john-ferguson-paton-1865. No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: vale-of-leven 1891-92."
   },
   {
     "id": "alfred-smith-1865-2",
@@ -23111,19 +23010,6 @@
       "https://londonhearts.com/scores/games/189408181.html"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
-    "id": "john-herbert-fyfe-1865-2",
-    "firstName": "John Herbert",
-    "lastName": "Fyfe",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189408181.html",
-      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 23 Mar 1895 v Wales (Racecourse Ground) for Third Lanark."
   },
   {
     "id": "robert-n-brown-1865",
@@ -23435,19 +23321,6 @@
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
   },
   {
-    "id": "thomas-mcinness-1865",
-    "firstName": "Thomas",
-    "lastName": "McInness",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189409171.html",
-      "https://londonhearts.com/scores/games/189411101.html"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
-  },
-  {
     "id": "john-bell-1865-4",
     "firstName": "John",
     "lastName": "Bell",
@@ -23472,21 +23345,6 @@
       "https://en.wikipedia.org/wiki/James_Adams_(footballer,_born_1864)"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Country is the club's country, not sourced (the man may be a Scot)."
-  },
-  {
-    "id": "john-darroch-1865-2",
-    "firstName": "John",
-    "lastName": "Darroch",
-    "born": "1871-01-28",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189409221.html",
-      "https://londonhearts.com/scores/games/189412221.html",
-      "https://londonhearts.com/scores/games/189503301.html",
-      "https://en.wikipedia.org/wiki/Johnny_Darroch"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
   {
     "id": "william-fleming-1865",
@@ -23626,20 +23484,6 @@
       "https://londonhearts.com/scores/games/189410201.html",
       "https://londonhearts.com/scores/games/189501191.html",
       "https://en.wikipedia.org/wiki/Archie_Montgomery"
-    ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
-    "id": "william-gibson-1865",
-    "firstName": "William",
-    "lastName": "Gibson",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189410201.html",
-      "https://londonhearts.com/scores/games/189411241.html",
-      "https://londonhearts.com/scores/games/189501191.html"
     ],
     "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
   },
@@ -24285,9 +24129,10 @@
     "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/189503091.html",
-      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
+      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)",
+      "https://londonhearts.com/scores/games/189608221.html"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Merged duplicate james-cleland-1865-3. R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: james-cleland-1865, james-cleland-1865-2."
   },
   {
     "id": "robert-middleton-1865",
@@ -25465,20 +25310,6 @@
     "notes": "R-40: named in the printed line-up of a London Hearts match page (st-mirren, 1895-96); full name as printed, no birth source found (1865 placeholder)."
   },
   {
-    "id": "john-russell-1865-3",
-    "firstName": "John",
-    "lastName": "Russell",
-    "born": "1872-12-29",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189508171.html",
-      "https://londonhearts.com/scores/games/189510261.html",
-      "https://en.wikipedia.org/wiki/John_Russell_(footballer,_born_1872)"
-    ],
-    "notes": "R-40: named in the printed line-up of a London Hearts match page (st-mirren, 1895-96); full name as printed, no birth source found (1865 placeholder)."
-  },
-  {
     "id": "george-farquhar-hurry-1865",
     "firstName": "George Farquhar",
     "lastName": "Hurry",
@@ -25501,9 +25332,10 @@
     "sources": [
       "https://londonhearts.com/scores/games/189508241.html",
       "https://londonhearts.com/scores/games/189510051.html",
-      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
+      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)",
+      "https://londonhearts.com/scores/games/189801031.html"
     ],
-    "notes": "R-40: named in the printed line-up of a London Hearts match page (clyde, 1895-96); full name as printed, no birth source found (1865 placeholder)."
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (clyde, 1895-96); full name as printed, no birth source found (1865 placeholder). Merged duplicate william-donnelly-1865-3. R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: william-donnelly-1865, william-donnelly-1865-2. Country is the club's (not sourced; many of these men were Scots)."
   },
   {
     "id": "jonathan-white-1865-2",
@@ -28172,27 +28004,6 @@
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: john-hillman-1865."
   },
   {
-    "id": "robert-robinson-kelso-1865-2",
-    "firstName": "Robert Robinson",
-    "lastName": "Kelso",
-    "born": "1865-10-02",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189608151.html",
-      "https://londonhearts.com/scores/games/189609191.html",
-      "https://londonhearts.com/scores/games/189702271.html",
-      "https://londonhearts.com/scores/games/189704031.html",
-      "https://londonhearts.com/scores/games/189710161.html",
-      "https://londonhearts.com/scores/games/189710301.html",
-      "https://londonhearts.com/scores/games/189802051.html",
-      "https://londonhearts.com/scores/games/189804271.html",
-      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)",
-      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
-    ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: bob-kelso-1863, robert-robinson-kelso-1865. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 26 Mar 1898 v Ireland (Solitude) for Dundee."
-  },
-  {
     "id": "edward-hamilton-1865",
     "firstName": "Edward",
     "lastName": "Hamilton",
@@ -28505,19 +28316,6 @@
       "https://londonhearts.com/scores/games/189608221.html"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
-  },
-  {
-    "id": "james-cleland-1865-3",
-    "firstName": "James",
-    "lastName": "Cleland",
-    "born": "1869-10-07",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189608221.html",
-      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
-    ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: james-cleland-1865, james-cleland-1865-2."
   },
   {
     "id": "william-findlay-1865",
@@ -29650,21 +29448,6 @@
       "https://en.wikipedia.org/wiki/Bobby_Neill_(footballer)"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). Birth from his Wikipedia page (Robert Scott Gibson Neill, born Calton, Glasgow; Liverpool 1896-97 (page title Bobby Neill)); identification by club and years, not by name alone. Country is the club's (not sourced; many of these men were Scots)."
-  },
-  {
-    "id": "thomas-cleghorn-1865-2",
-    "firstName": "Thomas",
-    "lastName": "Cleghorn",
-    "born": "1870-02-13",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189703061.html",
-      "https://londonhearts.com/scores/games/189704241.html",
-      "https://londonhearts.com/scores/games/189801031.html",
-      "https://en.wikipedia.org/wiki/Thomas_Cleghorn"
-    ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: thomas-cleghorn-1865. Country is the club's (not sourced; many of these men were Scots)."
   },
   {
     "id": "andrew-mccowie-1865",
@@ -30979,19 +30762,6 @@
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
   {
-    "id": "william-donnelly-1865-3",
-    "firstName": "William",
-    "lastName": "Donnelly",
-    "born": "1872",
-    "country": "ireland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189801031.html",
-      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
-    ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: william-donnelly-1865, william-donnelly-1865-2. Country is the club's (not sourced; many of these men were Scots)."
-  },
-  {
     "id": "tom-wilkie-1865-2",
     "firstName": "Tom",
     "lastName": "Wilkie",
@@ -31538,32 +31308,6 @@
       "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
     ],
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 19 Mar 1898 v Wales (Fir Park) for Kilmarnock."
-  },
-  {
-    "id": "harry-thickitt-1865",
-    "firstName": "Harry",
-    "lastName": "Thickitt",
-    "born": "1872",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189804181.html",
-      "https://en.wikipedia.org/wiki/Harry_Thickitt",
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
-    ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Country is the club's (not sourced; many of these men were Scots). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (2): 20 Mar 1899 v Wales (Ashton Gate) for Sheffield United; 8 Apr 1899 v Scotland (Villa Park) for Sheffield United."
-  },
-  {
-    "id": "william-johnson-1865",
-    "firstName": "William",
-    "lastName": "Johnson",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189804181.html"
-    ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Country is the club's (not sourced; many of these men were Scots)."
   },
   {
     "id": "tommy-morren-1865",
@@ -33533,19 +33277,6 @@
       "https://www.englandstats.com/matches.php?mid=91"
     ],
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (newcastle-united, 1898-99, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). Birth from his Wikipedia page (1881-05-22); identification by club and years, not by name alone. | R-67: England caps in the Home Championship 1900-01 to 1905-06 (3): 17 Feb 1906 v Ireland (Solitude, Belfast) for Newcastle United; 19 Mar 1906 v Wales (Cardiff Arms Park, Cardiff) for Newcastle United; 7 Apr 1906 v Scotland (Hampden Park, Glasgow) for Newcastle United. | R-79: England caps in the Home Championship 1906-07 to 1913-14 (3): 18 Mar 1907 v Wales (Craven Cottage, London) for Newcastle United; 6 Apr 1907 v Scotland (St James' Park, Newcastle) for Newcastle United; 15 Mar 1909 v Wales (City Ground, Nottingham) for Newcastle United."
-  },
-  {
-    "id": "james-stott-1865",
-    "firstName": "James",
-    "lastName": "Stott",
-    "born": "1870-11-06",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189901031.html",
-      "https://en.wikipedia.org/wiki/Jimmy_Stott"
-    ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (newcastle-united, 1898-99); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Country is the club's (not sourced; many of these men were Scots)."
   },
   {
     "id": "joe-rogers-1865",
@@ -36516,19 +36247,6 @@
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (heart-of-midlothian, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
   },
   {
-    "id": "william-blair-1865-2",
-    "firstName": "William",
-    "lastName": "Blair",
-    "born": "1872-03-11",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/190010271.html",
-      "https://en.wikipedia.org/wiki/William_Blair_(Scottish_footballer)"
-    ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (greenock-morton, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: william-blair-1865."
-  },
-  {
     "id": "william-flanagan-1865",
     "firstName": "William",
     "lastName": "Flanagan",
@@ -37830,9 +37548,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season",
-      "https://en.wikipedia.org/wiki/Jimmy_Stott"
+      "https://en.wikipedia.org/wiki/Jimmy_Stott",
+      "https://londonhearts.com/scores/games/189901031.html"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Midfielder (top scorer, 14 league goals); Liverpool 1893-94 (17 apps, 14 goals)."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Midfielder (top scorer, 14 league goals); Liverpool 1893-94 (17 apps, 14 goals). Merged duplicate james-stott-1865. R-50: named in the printed line-up of the London Hearts match page(s) cited (newcastle-united, 1898-99); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Country is the club's (not sourced; many of these men were Scots)."
   },
   {
     "id": "albert-worgan-1865",
@@ -38635,9 +38354,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season",
-      "https://en.wikipedia.org/wiki/George_Samuel_Eccles"
+      "https://en.wikipedia.org/wiki/George_Samuel_Eccles",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
     ],
-    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (9 apps, 0 goals). Nationality as on the page."
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (9 apps, 0 goals). Nationality as on the page. Merged duplicate george-eccles-1865. R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). George Samuel Eccles, full back (not the Stoke man jack-eccles-1865)."
   },
   {
     "id": "bob-ramsay-1865",
@@ -39277,22 +38997,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season",
-      "https://en.wikipedia.org/wiki/Albert_Boardman"
+      "https://en.wikipedia.org/wiki/Albert_Boardman",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season"
     ],
-    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent)."
-  },
-  {
-    "id": "george-eccles-1865",
-    "firstName": "George",
-    "lastName": "Eccles",
-    "born": "1874",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season",
-      "https://en.wikipedia.org/wiki/George_Samuel_Eccles"
-    ],
-    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). George Samuel Eccles, full back (not the Stoke man jack-eccles-1865)."
+    "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Merged duplicate albert-boardman-1865-2. R-60: name as printed on the 1895-96 Stoke season page; first name and birth not given there; placeholder 1865."
   },
   {
     "id": "teddy-morse-1865",
@@ -40321,19 +40029,6 @@
     "notes": "R-60: name as printed on the 1895-96 Newcastle United season page; first name and birth not given there; placeholder 1865."
   },
   {
-    "id": "g-eccles-1865",
-    "firstName": "G",
-    "lastName": "Eccles",
-    "born": "1874",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Port_Vale_F.C._season",
-      "https://en.wikipedia.org/wiki/George_Samuel_Eccles"
-    ],
-    "notes": "R-60: name as printed on the 1895-96 Port Vale season page; first name and birth not given there; placeholder 1865."
-  },
-  {
     "id": "john-fallows-1865",
     "firstName": "John",
     "lastName": "Fallows",
@@ -40530,19 +40225,6 @@
       "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season"
     ],
     "notes": "R-60: name as printed on the 1895-96 Everton season page; first name and birth not given there; placeholder 1865."
-  },
-  {
-    "id": "albert-boardman-1865-2",
-    "firstName": "Albert",
-    "lastName": "Boardman",
-    "born": "1870-12-04",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season",
-      "https://en.wikipedia.org/wiki/Albert_Boardman"
-    ],
-    "notes": "R-60: name as printed on the 1895-96 Stoke season page; first name and birth not given there; placeholder 1865."
   },
   {
     "id": "george-clawley-1865",
@@ -41423,19 +41105,6 @@
       "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
     ],
     "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used."
-  },
-  {
-    "id": "billy-gillespie-1865",
-    "firstName": "Billy",
-    "lastName": "Gillespie",
-    "born": "1873-10-02",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season",
-      "https://en.wikipedia.org/wiki/Billie_Gillespie"
-    ],
-    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
   {
     "id": "john-gunn-1865",
@@ -44677,9 +44346,10 @@
       "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=91",
       "https://www.londonhearts.com/scotland/games/19070406.html",
-      "https://www.englandstats.com/matches.php?mid=92"
+      "https://www.englandstats.com/matches.php?mid=92",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season"
     ],
-    "notes": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: st-bernards 1902-03. R-59: birth from his Wikipedia page (1879-06-03); identification by name, club category and era, not by name alone. | R-67: England caps in the Home Championship 1900-01 to 1905-06 (8): 14 Feb 1903 v Ireland (Molineux, Wolverhampton) for Tottenham Hotspur; 2 Mar 1903 v Wales (Fratton Park, Portsmouth) for Tottenham Hotspur; 4 Apr 1903 v Scotland (Bramall Lane, Sheffield) for Tottenham Hotspur; 12 Mar 1904 v Ireland (Solitude, Belfast) for Tottenham Hotspur; 9 Apr 1904 v Scotland (Celtic Park, Glasgow) for Tottenham Hotspur; 25 Feb 1905 v Ireland (Ayresome Park, Middlesbrough) for Tottenham Hotspur; 27 Mar 1905 v Wales (Anfield, Liverpool) for Tottenham Hotspur; 1 Apr 1905 v Scotland (The Crystal Palace, London) for Tottenham Hotspur. | R-79: England caps in the Home Championship 1906-07 to 1913-14 (8): 6 Apr 1907 v Scotland (St James' Park, Newcastle) for Tottenham Hotspur; 15 Feb 1908 v Ireland (Solitude, Belfast) for Tottenham Hotspur; 16 Mar 1908 v Wales (Racecourse Ground, Wrexham) for Tottenham Hotspur; 4 Apr 1908 v Scotland (Hampden Park, Glasgow) for Tottenham Hotspur; 13 Feb 1909 v Ireland (Park Avenue, Bradford) for Tottenham Hotspur; 15 Mar 1909 v Wales (City Ground, Nottingham) for Tottenham Hotspur; 12 Feb 1910 v Ireland (Solitude, Belfast) for Chelsea; 13 Mar 1911 v Wales (The Den, London) for Chelsea."
+    "notes": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: st-bernards 1902-03. R-59: birth from his Wikipedia page (1879-06-03); identification by name, club category and era, not by name alone. | R-67: England caps in the Home Championship 1900-01 to 1905-06 (8): 14 Feb 1903 v Ireland (Molineux, Wolverhampton) for Tottenham Hotspur; 2 Mar 1903 v Wales (Fratton Park, Portsmouth) for Tottenham Hotspur; 4 Apr 1903 v Scotland (Bramall Lane, Sheffield) for Tottenham Hotspur; 12 Mar 1904 v Ireland (Solitude, Belfast) for Tottenham Hotspur; 9 Apr 1904 v Scotland (Celtic Park, Glasgow) for Tottenham Hotspur; 25 Feb 1905 v Ireland (Ayresome Park, Middlesbrough) for Tottenham Hotspur; 27 Mar 1905 v Wales (Anfield, Liverpool) for Tottenham Hotspur; 1 Apr 1905 v Scotland (The Crystal Palace, London) for Tottenham Hotspur. | R-79: England caps in the Home Championship 1906-07 to 1913-14 (8): 6 Apr 1907 v Scotland (St James' Park, Newcastle) for Tottenham Hotspur; 15 Feb 1908 v Ireland (Solitude, Belfast) for Tottenham Hotspur; 16 Mar 1908 v Wales (Racecourse Ground, Wrexham) for Tottenham Hotspur; 4 Apr 1908 v Scotland (Hampden Park, Glasgow) for Tottenham Hotspur; 13 Feb 1909 v Ireland (Park Avenue, Bradford) for Tottenham Hotspur; 15 Mar 1909 v Wales (City Ground, Nottingham) for Tottenham Hotspur; 12 Feb 1910 v Ireland (Solitude, Belfast) for Chelsea; 13 Mar 1911 v Wales (The Den, London) for Chelsea. Merged duplicate vivian-woodward-1865-2. R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
   {
     "id": "archibald-scott-1865-2",
@@ -48707,9 +48377,10 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=66",
       "https://www.englandstats.com/matches.php?mid=70",
       "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1899_FA_Cup_final",
+      "https://londonhearts.com/scores/games/189804181.html"
     ],
-    "notes": "R-61: capped for England in the Home Championship 1892-93 to 1899-1900 (3): 17 Mar 1900 v Ireland (Lansdowne Road) for Sheffield United; 26 Mar 1900 v Wales (Arms Park) for Sheffield United; 7 Apr 1900 v Scotland (Celtic Park) for Sheffield United. | R-67: England caps in the Home Championship 1900-01 to 1905-06 (3): 14 Feb 1903 v Ireland (Molineux, Wolverhampton) for Sheffield United; 2 Mar 1903 v Wales (Fratton Park, Portsmouth) for Sheffield United; 4 Apr 1903 v Scotland (Bramall Lane, Sheffield) for Sheffield United. Merged duplicate harry-johnson-1865. R-69: the Sheffield United XI of the 1899 FA Cup final (15 April 1899; captain Ernest Needham, secretary John Nicholson); not a full squad; no nationality on the page. No nationality on the page; club country used. Same name staged elsewhere (not merged, other club): harry-johnson-1876."
+    "notes": "R-61: capped for England in the Home Championship 1892-93 to 1899-1900 (3): 17 Mar 1900 v Ireland (Lansdowne Road) for Sheffield United; 26 Mar 1900 v Wales (Arms Park) for Sheffield United; 7 Apr 1900 v Scotland (Celtic Park) for Sheffield United. | R-67: England caps in the Home Championship 1900-01 to 1905-06 (3): 14 Feb 1903 v Ireland (Molineux, Wolverhampton) for Sheffield United; 2 Mar 1903 v Wales (Fratton Park, Portsmouth) for Sheffield United; 4 Apr 1903 v Scotland (Bramall Lane, Sheffield) for Sheffield United. Merged duplicate harry-johnson-1865. R-69: the Sheffield United XI of the 1899 FA Cup final (15 April 1899; captain Ernest Needham, secretary John Nicholson); not a full squad; no nationality on the page. No nationality on the page; club country used. Same name staged elsewhere (not merged, other club): harry-johnson-1876. Merged duplicate william-johnson-1865. R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Country is the club's (not sourced; many of these men were Scots)."
   },
   {
     "id": "archie-turner-1877",
@@ -49145,9 +48816,10 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season",
-      "https://en.wikipedia.org/wiki/Billie_Gillespie"
+      "https://en.wikipedia.org/wiki/Billie_Gillespie",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season"
     ],
-    "notes": "R-65: name as printed on the 1897-98 page for this club; birth not given, placeholder 1865; nationality from the page flag."
+    "notes": "R-65: name as printed on the 1897-98 page for this club; birth not given, placeholder 1865; nationality from the page flag. Merged duplicate billy-gillespie-1865. R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
   {
     "id": "buxton-smith-1865",
@@ -52550,9 +52222,11 @@
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/1900_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1900_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players",
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
     ],
-    "notes": "R-70: 1900 FA Cup final XI of Bury (First Division, 12th; winners 4-0; captain Jack Pray, secretary Harry Spencer Hamer); the page names only these eleven; nationalities not on the page, so club country except where a note says otherwise. Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
+    "notes": "R-70: 1900 FA Cup final XI of Bury (First Division, 12th; winners 4-0; captain Jack Pray, secretary Harry Spencer Hamer); the page names only these eleven; nationalities not on the page, so club country except where a note says otherwise. Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country. Merged duplicate jack-darroch-1865. No birth year found, 1865 is a placeholder (Burnley precedent). Wednesday 1892-93 (18 apps) per the Wikipedia players list (Scotland). Staged `john-darroch-1865` (Vale of Leven 1890-91) may be the same man: not merged."
   },
   {
     "id": "tommy-davidson-1865",
@@ -56694,19 +56368,6 @@
     "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
   {
-    "id": "vivian-woodward-1865-2",
-    "firstName": "Vivian",
-    "lastName": "Woodward",
-    "born": "1879-06-03",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Tottenham_Hotspur_F.C._season",
-      "https://en.wikipedia.org/wiki/Vivian_Woodward"
-    ],
-    "notes": "R-74: name as printed on the 1900-01 page for this club; birth not given, placeholder 1865; nationality from the page flag."
-  },
-  {
     "id": "willie-foulke-1865",
     "firstName": "Willie",
     "lastName": "Foulke",
@@ -57999,18 +57660,6 @@
     "notes": "R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
   },
   {
-    "id": "jimmy-windridge-1865",
-    "firstName": "Jimmy",
-    "lastName": "Windridge",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Birmingham_F.C._season"
-    ],
-    "notes": "R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used."
-  },
-  {
     "id": "alf-common-1865",
     "firstName": "Alf",
     "lastName": "Common",
@@ -58506,9 +58155,9 @@
     "id": "sam-hardy-1865",
     "firstName": "Samuel",
     "lastName": "Hardy",
-    "born": "1865",
+    "born": "1882-08-26",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
@@ -58519,9 +58168,10 @@
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=89",
       "http://nifootball.blogspot.com/2010/11/075-16-february-1907.html",
-      "https://www.englandstats.com/matches.php?mid=90"
+      "https://www.englandstats.com/matches.php?mid=90",
+      "https://en.wikipedia.org/wiki/Sam_Hardy_(footballer)"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (15): 16 Feb 1907 v Ireland (Goodison Park, Liverpool) for Liverpool; 18 Mar 1907 v Wales (Craven Cottage, London) for Liverpool; 6 Apr 1907 v Scotland (St James' Park, Newcastle) for Liverpool; 4 Apr 1908 v Scotland (Hampden Park, Glasgow) for Liverpool; 13 Feb 1909 v Ireland (Park Avenue, Bradford) for Liverpool; 15 Mar 1909 v Wales (City Ground, Nottingham) for Liverpool; 3 Apr 1909 v Scotland (The Crystal Palace, London) for Liverpool; 12 Feb 1910 v Ireland (Solitude, Belfast) for Liverpool; 14 Mar 1910 v Wales (Cardiff Arms Park, Cardiff) for Liverpool; 2 Apr 1910 v Scotland (Hampden Park, Glasgow) for Liverpool; 10 Feb 1912 v Ireland (Dalymount Park, Dublin) for Liverpool; 5 Apr 1913 v Scotland (Stamford Bridge, London) for Aston Villa; 14 Feb 1914 v Ireland (Ayresome Park, Middlesbrough) for Aston Villa; 16 Mar 1914 v Wales (Ninian Park, Cardiff) for Aston Villa; 4 Apr 1914 v Scotland (Hampden Park, Glasgow) for Aston Villa. Clubs named in the cap sources: Liverpool, Aston Villa. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (15): 16 Feb 1907 v Ireland (Goodison Park, Liverpool) for Liverpool; 18 Mar 1907 v Wales (Craven Cottage, London) for Liverpool; 6 Apr 1907 v Scotland (St James' Park, Newcastle) for Liverpool; 4 Apr 1908 v Scotland (Hampden Park, Glasgow) for Liverpool; 13 Feb 1909 v Ireland (Park Avenue, Bradford) for Liverpool; 15 Mar 1909 v Wales (City Ground, Nottingham) for Liverpool; 3 Apr 1909 v Scotland (The Crystal Palace, London) for Liverpool; 12 Feb 1910 v Ireland (Solitude, Belfast) for Liverpool; 14 Mar 1910 v Wales (Cardiff Arms Park, Cardiff) for Liverpool; 2 Apr 1910 v Scotland (Hampden Park, Glasgow) for Liverpool; 10 Feb 1912 v Ireland (Dalymount Park, Dublin) for Liverpool; 5 Apr 1913 v Scotland (Stamford Bridge, London) for Aston Villa; 14 Feb 1914 v Ireland (Ayresome Park, Middlesbrough) for Aston Villa; 16 Mar 1914 v Wales (Ninian Park, Cardiff) for Aston Villa; 4 Apr 1914 v Scotland (Hampden Park, Glasgow) for Aston Villa. Clubs named in the cap sources: Liverpool, Aston Villa. Birth (1882-08-26) per https://en.wikipedia.org/wiki/Sam_Hardy_(footballer) (R-85).",
     "knownAs": "Sam Hardy"
   },
   {
@@ -58600,9 +58250,9 @@
     "id": "sam-young-1865",
     "firstName": "Samuel",
     "lastName": "Young",
-    "born": "1865",
+    "born": "1883-02-14",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
@@ -58611,9 +58261,10 @@
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=89",
       "http://nifootball.blogspot.com/2010/11/075-16-february-1907.html",
-      "https://www.londonhearts.com/scotland/games/19070316.html"
+      "https://www.londonhearts.com/scotland/games/19070316.html",
+      "https://en.wikipedia.org/wiki/Samuel_Young_(footballer)"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (9): 16 Feb 1907 v England (Goodison Park, Liverpool); 16 Mar 1907 v Scotland (Celtic Park, Glasgow) for Linfield; 15 Feb 1908 v England (Solitude, Belfast) for Linfield; 14 Mar 1908 v Scotland (Dalymount Park, Dublin) for Linfield; 13 Feb 1909 v England (Park Avenue, Bradford); 16 Mar 1912 v Scotland (Windsor Park, Belfast) for Linfield; 19 Jan 1914 v Wales (Racecourse Ground, Wrexham) for Linfield; 14 Feb 1914 v England (Ayresome Park, Middlesbrough) for Linfield; 14 Mar 1914 v Scotland (Windsor Park, Belfast) for Linfield. Name as printed: Sam Young; Samuel Young. Clubs named in the cap sources: Linfield. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (9): 16 Feb 1907 v England (Goodison Park, Liverpool); 16 Mar 1907 v Scotland (Celtic Park, Glasgow) for Linfield; 15 Feb 1908 v England (Solitude, Belfast) for Linfield; 14 Mar 1908 v Scotland (Dalymount Park, Dublin) for Linfield; 13 Feb 1909 v England (Park Avenue, Bradford); 16 Mar 1912 v Scotland (Windsor Park, Belfast) for Linfield; 19 Jan 1914 v Wales (Racecourse Ground, Wrexham) for Linfield; 14 Feb 1914 v England (Ayresome Park, Middlesbrough) for Linfield; 14 Mar 1914 v Scotland (Windsor Park, Belfast) for Linfield. Name as printed: Sam Young; Samuel Young. Clubs named in the cap sources: Linfield. Birth (1883-02-14) per https://en.wikipedia.org/wiki/Samuel_Young_(footballer): Samuel Young, born Belfast; Linfield, Airdrie, Portsmouth; 9 caps 1907-14 (R-85).",
     "knownAs": "Sam Young"
   },
   {
@@ -58641,30 +58292,33 @@
     "id": "arthur-h-hughes-1865",
     "firstName": "Arthur H",
     "lastName": "Hughes",
-    "born": "1865",
+    "born": "1883-07-14",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=85",
-      "http://nifootball.blogspot.com/2010/11/076-23-february-1907.html"
+      "http://nifootball.blogspot.com/2010/11/076-23-february-1907.html",
+      "https://en.wikipedia.org/wiki/Arthur_Hughes_(Welsh_footballer)",
+      "https://wrexhamafcarchive.co.uk/player.php?id=3285"
     ],
-    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (1): 23 Feb 1907 v Ireland (Solitude, Belfast) for Chirk. Clubs named in the cap sources: Chirk. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (1): 23 Feb 1907 v Ireland (Solitude, Belfast) for Chirk. Clubs named in the cap sources: Chirk. Birth (1883-07-14) per https://en.wikipedia.org/wiki/Arthur_Hughes_(Welsh_footballer): Arthur Howell Hughes, born Llangollen per the Wrexham AFC archive https://wrexhamafcarchive.co.uk/player.php?id=3285; Wikipedia gives July 1884 (archive date used, conflict kept) (R-85)."
   },
   {
     "id": "gordon-p-jones-1865",
     "firstName": "Gordon Peace",
     "lastName": "Jones",
-    "born": "1865",
+    "born": "1886",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=85",
       "http://nifootball.blogspot.com/2010/11/076-23-february-1907.html",
-      "https://www.londonhearts.com/scotland/games/19070304.html"
+      "https://www.londonhearts.com/scotland/games/19070304.html",
+      "https://en.wikipedia.org/wiki/Gordon_Jones_(footballer,_born_1886)"
     ],
-    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (2): 23 Feb 1907 v Ireland (Solitude, Belfast) for Wrexham; 4 Mar 1907 v Scotland (Racecourse Ground, Wrexham) for Wrexham. Name as printed: Gordon P Jones; Gordon Peace Jones. Clubs named in the cap sources: Wrexham. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (2): 23 Feb 1907 v Ireland (Solitude, Belfast) for Wrexham; 4 Mar 1907 v Scotland (Racecourse Ground, Wrexham) for Wrexham. Name as printed: Gordon P Jones; Gordon Peace Jones. Clubs named in the cap sources: Wrexham. Birth (1886) per https://en.wikipedia.org/wiki/Gordon_Jones_(footballer,_born_1886): Gordon Peace Jones, outside left, 2 caps 1907; the extract gives the year only (another database gives 23 Oct 1886, not used) (R-85)."
   },
   {
     "id": "charlie-morris-1880",
@@ -58823,26 +58477,27 @@
     "id": "tadger-stewart-1865",
     "firstName": "James",
     "lastName": "Stewart",
-    "born": "1865",
+    "born": "1883-01-15",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=90",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=87",
-      "https://www.englandstats.com/matches.php?mid=91"
+      "https://www.englandstats.com/matches.php?mid=91",
+      "https://en.wikipedia.org/wiki/James_Stewart_(footballer,_born_1883)"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (3): 18 Mar 1907 v Wales (Craven Cottage, London) for Sheffield Wednesday; 6 Apr 1907 v Scotland (St James' Park, Newcastle) for Sheffield Wednesday; 1 Apr 1911 v Scotland (Goodison Park, Liverpool) for Newcastle United. Clubs named in the cap sources: Sheffield Wednesday, Newcastle United. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (3): 18 Mar 1907 v Wales (Craven Cottage, London) for Sheffield Wednesday; 6 Apr 1907 v Scotland (St James' Park, Newcastle) for Sheffield Wednesday; 1 Apr 1911 v Scotland (Goodison Park, Liverpool) for Newcastle United. Clubs named in the cap sources: Sheffield Wednesday, Newcastle United. Birth (1883-01-15) per https://en.wikipedia.org/wiki/James_Stewart_(footballer,_born_1883): Sheffield Wednesday and Newcastle United, 3 England caps (R-85).",
     "knownAs": "Tadger Stewart"
   },
   {
     "id": "george-wall-1865",
     "firstName": "George",
     "lastName": "Wall",
-    "born": "1865",
+    "born": "1885-02-20",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
@@ -58852,9 +58507,10 @@
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=90",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=87",
-      "https://www.englandstats.com/matches.php?mid=92"
+      "https://www.englandstats.com/matches.php?mid=92",
+      "https://en.wikipedia.org/wiki/George_Wall"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (7): 18 Mar 1907 v Wales (Craven Cottage, London) for Manchester United; 15 Feb 1908 v Ireland (Solitude, Belfast) for Manchester United; 3 Apr 1909 v Scotland (The Crystal Palace, London) for Manchester United; 14 Mar 1910 v Wales (Cardiff Arms Park, Cardiff) for Manchester United; 2 Apr 1910 v Scotland (Hampden Park, Glasgow) for Manchester United; 23 Mar 1912 v Scotland (Hampden Park, Glasgow) for Manchester United; 15 Feb 1913 v Ireland (Windsor Park, Belfast) for Manchester United. Clubs named in the cap sources: Manchester United. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (7): 18 Mar 1907 v Wales (Craven Cottage, London) for Manchester United; 15 Feb 1908 v Ireland (Solitude, Belfast) for Manchester United; 3 Apr 1909 v Scotland (The Crystal Palace, London) for Manchester United; 14 Mar 1910 v Wales (Cardiff Arms Park, Cardiff) for Manchester United; 2 Apr 1910 v Scotland (Hampden Park, Glasgow) for Manchester United; 23 Mar 1912 v Scotland (Hampden Park, Glasgow) for Manchester United; 15 Feb 1913 v Ireland (Windsor Park, Belfast) for Manchester United. Clubs named in the cap sources: Manchester United. Birth (1885-02-20) per https://en.wikipedia.org/wiki/George_Wall (R-85)."
   },
   {
     "id": "andrew-wilson-1879",
@@ -58880,26 +58536,27 @@
     "id": "wattie-white-1865",
     "firstName": "Walter",
     "lastName": "White",
-    "born": "1865",
+    "born": "1882-05-15",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=91",
       "https://www.londonhearts.com/scotland/games/19070406.html",
-      "https://www.englandstats.com/matches.php?mid=94"
+      "https://www.englandstats.com/matches.php?mid=94",
+      "https://en.wikipedia.org/wiki/Walter_White_(Scottish_footballer)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (2): 6 Apr 1907 v England (St James' Park, Newcastle) for Bolton Wanderers; 4 Apr 1908 v England (Hampden Park, Glasgow) for Bolton Wanderers. Clubs named in the cap sources: Bolton Wanderers. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (2): 6 Apr 1907 v England (St James' Park, Newcastle) for Bolton Wanderers; 4 Apr 1908 v England (Hampden Park, Glasgow) for Bolton Wanderers. Clubs named in the cap sources: Bolton Wanderers. Birth (1882-05-15) per https://en.wikipedia.org/wiki/Walter_White_(Scottish_footballer): Bolton, 2 Scotland caps (R-85).",
     "knownAs": "Wattie White"
   },
   {
     "id": "alexander-craig-1865",
     "firstName": "Alexander",
     "lastName": "Craig",
-    "born": "1865",
+    "born": "1886-04-02",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
@@ -58907,9 +58564,10 @@
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=92",
       "http://nifootball.blogspot.com/2010/11/078-15-february-1908.html",
-      "https://www.londonhearts.com/scotland/games/19080314.html"
+      "https://www.londonhearts.com/scotland/games/19080314.html",
+      "https://en.wikipedia.org/wiki/Alex_Craig_(footballer)"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (7): 15 Feb 1908 v England (Solitude, Belfast) for Rangers; 14 Mar 1908 v Scotland (Dalymount Park, Dublin) for Rangers; 15 Mar 1909 v Scotland (Ibrox Park, Glasgow) for Rangers; 16 Mar 1912 v Scotland (Windsor Park, Belfast) for Rangers; 19 Jan 1914 v Wales (Racecourse Ground, Wrexham) for Morton; 14 Feb 1914 v England (Ayresome Park, Middlesbrough) for Morton; 14 Mar 1914 v Scotland (Windsor Park, Belfast) for Rangers. Name as printed: Alexander Craig; Sandy Craig. Clubs named in the cap sources: Rangers, Morton. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (7): 15 Feb 1908 v England (Solitude, Belfast) for Rangers; 14 Mar 1908 v Scotland (Dalymount Park, Dublin) for Rangers; 15 Mar 1909 v Scotland (Ibrox Park, Glasgow) for Rangers; 16 Mar 1912 v Scotland (Windsor Park, Belfast) for Rangers; 19 Jan 1914 v Wales (Racecourse Ground, Wrexham) for Morton; 14 Feb 1914 v England (Ayresome Park, Middlesbrough) for Morton; 14 Mar 1914 v Scotland (Windsor Park, Belfast) for Rangers. Name as printed: Alexander Craig; Sandy Craig. Clubs named in the cap sources: Rangers, Morton. Birth (1886-04-02) per https://en.wikipedia.org/wiki/Alex_Craig_(footballer): Alexander Breckenridge Craig, born Galway; Rangers; 9 caps 1908-14 (R-85)."
   },
   {
     "id": "denis-hannon-1888",
@@ -58933,15 +58591,16 @@
     "id": "harry-mercer-1865",
     "firstName": "Harry",
     "lastName": "Mercer",
-    "born": "1865",
+    "born": "1887-04-22",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=92",
-      "http://nifootball.blogspot.com/2010/11/078-15-february-1908.html"
+      "http://nifootball.blogspot.com/2010/11/078-15-february-1908.html",
+      "https://nifootball.blogspot.com/2007/12/harold-mercer.html"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (1): 15 Feb 1908 v England (Solitude, Belfast) for Linfield. Clubs named in the cap sources: Linfield. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (1): 15 Feb 1908 v England (Solitude, Belfast) for Linfield. Clubs named in the cap sources: Linfield. Birth (1887-04-22) per https://nifootball.blogspot.com/2007/12/harold-mercer.html: Harold Victor Aitken Mercer, born Enniskillen, Linfield; North Irish Horse gallery agrees (R-85)."
   },
   {
     "id": "sam-burnison-1865",
@@ -59008,9 +58667,10 @@
       "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=92",
       "http://nifootball.blogspot.com/2010/11/078-15-february-1908.html",
-      "https://www.englandstats.com/matches.php?mid=93"
+      "https://www.englandstats.com/matches.php?mid=93",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_Birmingham_F.C._season"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (4): 15 Feb 1908 v Ireland (Solitude, Belfast) for Chelsea; 16 Mar 1908 v Wales (Racecourse Ground, Wrexham) for Chelsea; 4 Apr 1908 v Scotland (Hampden Park, Glasgow) for Chelsea; 13 Feb 1909 v Ireland (Park Avenue, Bradford) for Chelsea. Clubs named in the cap sources: Chelsea. Birth from his Wikipedia page; identification by name, club and era.",
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (4): 15 Feb 1908 v Ireland (Solitude, Belfast) for Chelsea; 16 Mar 1908 v Wales (Racecourse Ground, Wrexham) for Chelsea; 4 Apr 1908 v Scotland (Hampden Park, Glasgow) for Chelsea; 13 Feb 1909 v Ireland (Park Avenue, Bradford) for Chelsea. Clubs named in the cap sources: Chelsea. Birth from his Wikipedia page; identification by name, club and era. Merged duplicate jimmy-windridge-1865. R-75: name as printed on the 1902-03 page for this club; birth not given, placeholder 1865; nationality not shown on the page, club country used.",
     "knownAs": "Jimmy Windridge"
   },
   {
@@ -59098,18 +58758,19 @@
     "id": "jeff-jones-1865",
     "firstName": "Jeffrey Woodward",
     "lastName": "Jones",
-    "born": "1865",
+    "born": "1886-02-27",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=90",
       "http://nifootball.blogspot.com/2010/11/080-11-april-1908.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=93"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=93",
+      "https://en.wikipedia.org/wiki/Jeffrey_Jones_(footballer)"
     ],
-    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (3): 11 Apr 1908 v Ireland (Athletic Ground, Aberdare) for Llandrindod Wells; 20 Mar 1909 v Ireland (Grosvenor Park, Belfast) for Llandrindod Wells; 5 Mar 1910 v Scotland (Rugby Park, Kilmarnock) for Llandrindod Wells. Name as printed: Jeff Jones; Jeffrey Woodward Jones. Clubs named in the cap sources: Llandrindod Wells. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (3): 11 Apr 1908 v Ireland (Athletic Ground, Aberdare) for Llandrindod Wells; 20 Mar 1909 v Ireland (Grosvenor Park, Belfast) for Llandrindod Wells; 5 Mar 1910 v Scotland (Rugby Park, Kilmarnock) for Llandrindod Wells. Name as printed: Jeff Jones; Jeffrey Woodward Jones. Clubs named in the cap sources: Llandrindod Wells. Birth (1886-02-27) per https://en.wikipedia.org/wiki/Jeffrey_Jones_(footballer): Jeffrey Woodward Jones, born Llandrindod Wells, 3 caps 1908-10 (R-85).",
     "knownAs": "Jeff Jones"
   },
   {
@@ -59138,43 +58799,46 @@
     "id": "walter-martin-watkins-1865",
     "firstName": "Walter Martin",
     "lastName": "Watkins",
-    "born": "1865",
+    "born": "1880-03-21",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=90",
-      "http://nifootball.blogspot.com/2010/11/080-11-april-1908.html"
+      "http://nifootball.blogspot.com/2010/11/080-11-april-1908.html",
+      "https://en.wikipedia.org/wiki/Mart_Watkins"
     ],
-    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (1): 11 Apr 1908 v Ireland (Athletic Ground, Aberdare) for Stoke City. Clubs named in the cap sources: Stoke City. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (1): 11 Apr 1908 v Ireland (Athletic Ground, Aberdare) for Stoke City. Clubs named in the cap sources: Stoke City. Birth (1880-03-21) per https://en.wikipedia.org/wiki/Mart_Watkins: Walter Martin Watkins, born Caersws, Stoke; 10 caps 1902-08 (R-85)."
   },
   {
     "id": "albert-v-hodgkinson-1865",
     "firstName": "Albert V",
     "lastName": "Hodgkinson",
-    "born": "1865",
+    "born": "1884-08-10",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=90",
-      "http://nifootball.blogspot.com/2010/11/080-11-april-1908.html"
+      "http://nifootball.blogspot.com/2010/11/080-11-april-1908.html",
+      "https://en.wikipedia.org/wiki/Bert_Hodgkinson"
     ],
-    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (1): 11 Apr 1908 v Ireland (Athletic Ground, Aberdare) for Southampton. Clubs named in the cap sources: Southampton. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (1): 11 Apr 1908 v Ireland (Athletic Ground, Aberdare) for Southampton. Clubs named in the cap sources: Southampton. Birth (1884-08-10) per https://en.wikipedia.org/wiki/Bert_Hodgkinson: Albert Victor Hodgkinson, Southampton 1907-09, 1 cap 1908 (R-85)."
   },
   {
     "id": "tommy-d-jones-1865",
     "firstName": "Tommy D",
     "lastName": "Jones",
-    "born": "1865",
+    "born": "1884",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=90",
-      "http://nifootball.blogspot.com/2010/11/080-11-april-1908.html"
+      "http://nifootball.blogspot.com/2010/11/080-11-april-1908.html",
+      "https://en.wikipedia.org/wiki/Thomas_Jones_(footballer,_born_1884)"
     ],
-    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (1): 11 Apr 1908 v Ireland (Athletic Ground, Aberdare) for Aberdare. Clubs named in the cap sources: Aberdare. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (1): 11 Apr 1908 v Ireland (Athletic Ground, Aberdare) for Aberdare. Clubs named in the cap sources: Aberdare. Birth (1884) per https://en.wikipedia.org/wiki/Thomas_Jones_(footballer,_born_1884): Thomas Jones of Aberdare Athletic, born Aberaman, 1 cap 1908; the title gives the year only (R-85)."
   },
   {
     "id": "joe-cottle-1886",
@@ -59195,23 +58859,24 @@
     "id": "jimmy-balfe-1865",
     "firstName": "Jimmy",
     "lastName": "Balfe",
-    "born": "1865",
+    "born": "1876-09-09",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=99",
-      "http://nifootball.blogspot.com/2010/11/081-13-february-1909.html"
+      "http://nifootball.blogspot.com/2010/11/081-13-february-1909.html",
+      "https://en.wikipedia.org/wiki/Jimmy_Balfe"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (1): 13 Feb 1909 v England (Park Avenue, Bradford). No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (1): 13 Feb 1909 v England (Park Avenue, Bradford). Birth (1876-09-09) per https://en.wikipedia.org/wiki/Jimmy_Balfe: James Balfe, born Dublin, Bohemians, 2 caps 1909-10 (R-85)."
   },
   {
     "id": "billy-lacey-1865",
     "firstName": "William",
     "lastName": "Lacey",
-    "born": "1865",
+    "born": "1889-09-24",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
@@ -59221,9 +58886,10 @@
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=99",
       "http://nifootball.blogspot.com/2010/11/081-13-february-1909.html",
-      "https://www.londonhearts.com/scotland/games/19090315.html"
+      "https://www.londonhearts.com/scotland/games/19090315.html",
+      "https://en.wikipedia.org/wiki/Bill_Lacey_(footballer)"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (12): 13 Feb 1909 v England (Park Avenue, Bradford); 15 Mar 1909 v Scotland (Ibrox Park, Glasgow) for Everton; 12 Feb 1910 v England (Solitude, Belfast); 19 Mar 1910 v Scotland (Windsor Park, Belfast) for Everton; 28 Jan 1911 v Wales (Windsor Park, Belfast); 11 Feb 1911 v England (Baseball Ground, Derby) for Everton; 18 Mar 1911 v Scotland (Celtic Park, Glasgow) for Everton; 10 Feb 1912 v England (Dalymount Park, Dublin); 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Liverpool; 19 Jan 1914 v Wales (Racecourse Ground, Wrexham) for Liverpool; 14 Feb 1914 v England (Ayresome Park, Middlesbrough) for Liverpool; 14 Mar 1914 v Scotland (Windsor Park, Belfast) for Everton. Name as printed: Billy Lacey; William Lacey. Clubs named in the cap sources: Everton, Liverpool. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (12): 13 Feb 1909 v England (Park Avenue, Bradford); 15 Mar 1909 v Scotland (Ibrox Park, Glasgow) for Everton; 12 Feb 1910 v England (Solitude, Belfast); 19 Mar 1910 v Scotland (Windsor Park, Belfast) for Everton; 28 Jan 1911 v Wales (Windsor Park, Belfast); 11 Feb 1911 v England (Baseball Ground, Derby) for Everton; 18 Mar 1911 v Scotland (Celtic Park, Glasgow) for Everton; 10 Feb 1912 v England (Dalymount Park, Dublin); 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Liverpool; 19 Jan 1914 v Wales (Racecourse Ground, Wrexham) for Liverpool; 14 Feb 1914 v England (Ayresome Park, Middlesbrough) for Liverpool; 14 Mar 1914 v Scotland (Windsor Park, Belfast) for Everton. Name as printed: Billy Lacey; William Lacey. Clubs named in the cap sources: Everton, Liverpool. Birth (1889-09-24) per https://en.wikipedia.org/wiki/Bill_Lacey_(footballer): William Lacey; Shelbourne, Liverpool, Everton, Linfield (R-85).",
     "knownAs": "Billy Lacey"
   },
   {
@@ -59246,9 +58912,9 @@
     "id": "george-a-wynn-1865",
     "firstName": "George Arthur",
     "lastName": "Wynn",
-    "born": "1865",
+    "born": "1886-10-14",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
@@ -59258,9 +58924,11 @@
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19090301.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=91",
-      "https://www.englandstats.com/matches.php?mid=100"
+      "https://www.englandstats.com/matches.php?mid=100",
+      "https://en.wikipedia.org/wiki/George_Wynn",
+      "https://wrexhamafcarchive.co.uk/player.php?id=3347"
     ],
-    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (11): 1 Mar 1909 v Scotland (Racecourse Ground, Wrexham) for Wrexham; 15 Mar 1909 v England (City Ground, Nottingham) for Wrexham; 20 Mar 1909 v Ireland (Grosvenor Park, Belfast) for Wrexham; 14 Mar 1910 v England (Cardiff Arms Park, Cardiff) for Manchester City; 28 Jan 1911 v Ireland (Windsor Park, Belfast) for Manchester City; 2 Mar 1912 v Scotland (Tynecastle Park, Edinburgh) for Manchester City; 11 Mar 1912 v England (Racecourse Ground, Wrexham) for Manchester City; 3 Mar 1913 v Scotland (Racecourse Ground, Wrexham) for Manchester City; 17 Mar 1913 v England (Ashton Gate, Bristol) for Manchester City; 28 Feb 1914 v Scotland (Celtic Park, Glasgow) for Manchester City; 16 Mar 1914 v England (Ninian Park, Cardiff) for Manchester City. Name as printed: George A Wynn; George Arthur Wynn; George A. Wynn. Clubs named in the cap sources: Wrexham, Manchester City. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (11): 1 Mar 1909 v Scotland (Racecourse Ground, Wrexham) for Wrexham; 15 Mar 1909 v England (City Ground, Nottingham) for Wrexham; 20 Mar 1909 v Ireland (Grosvenor Park, Belfast) for Wrexham; 14 Mar 1910 v England (Cardiff Arms Park, Cardiff) for Manchester City; 28 Jan 1911 v Ireland (Windsor Park, Belfast) for Manchester City; 2 Mar 1912 v Scotland (Tynecastle Park, Edinburgh) for Manchester City; 11 Mar 1912 v England (Racecourse Ground, Wrexham) for Manchester City; 3 Mar 1913 v Scotland (Racecourse Ground, Wrexham) for Manchester City; 17 Mar 1913 v England (Ashton Gate, Bristol) for Manchester City; 28 Feb 1914 v Scotland (Celtic Park, Glasgow) for Manchester City; 16 Mar 1914 v England (Ninian Park, Cardiff) for Manchester City. Name as printed: George A Wynn; George Arthur Wynn; George A. Wynn. Clubs named in the cap sources: Wrexham, Manchester City. Birth (1886-10-14) per https://en.wikipedia.org/wiki/George_Wynn: George Arthur Wynn, born Treflach near Oswestry; Wrexham, Manchester City, Coventry City; Wrexham AFC archive https://wrexhamafcarchive.co.uk/player.php?id=3347 gives the same date (R-85)."
   },
   {
     "id": "harold-paul-1886",
@@ -59304,27 +58972,29 @@
     "id": "james-main-1865",
     "firstName": "James",
     "lastName": "Main",
-    "born": "1865",
+    "born": "1886-05-29",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/19090315.html"
+      "https://www.londonhearts.com/scotland/games/19090315.html",
+      "https://en.wikipedia.org/wiki/James_Main_(footballer)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 15 Mar 1909 v Ireland (Ibrox Park, Glasgow) for Hibernian. Clubs named in the cap sources: Hibernian. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 15 Mar 1909 v Ireland (Ibrox Park, Glasgow) for Hibernian. Clubs named in the cap sources: Hibernian. Birth (1886-05-29) per https://en.wikipedia.org/wiki/James_Main_(footballer): Hibernian right back, died 29 Dec 1909 (R-85)."
   },
   {
     "id": "alexander-thomson-1865",
     "firstName": "Alexander",
     "lastName": "Thomson",
-    "born": "1865",
+    "born": "1877-02-18",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/19090315.html"
+      "https://www.londonhearts.com/scotland/games/19090315.html",
+      "https://en.wikipedia.org/wiki/Alexander_Thomson_(footballer)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 15 Mar 1909 v Ireland (Ibrox Park, Glasgow) for Airdrieonians. Clubs named in the cap sources: Airdrieonians. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 15 Mar 1909 v Ireland (Ibrox Park, Glasgow) for Airdrieonians. Clubs named in the cap sources: Airdrieonians. Birth (1877-02-18) per https://en.wikipedia.org/wiki/Alexander_Thomson_(footballer): Scottish inside forward; club not shown in the extract read (R-85)."
   },
   {
     "id": "charles-graham-webb-1865",
@@ -59420,24 +59090,25 @@
     "id": "jock-cameron-1865",
     "firstName": "John",
     "lastName": "Cameron",
-    "born": "1865",
+    "born": "1879-02-16",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1908%E2%80%9309_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=101",
-      "https://www.londonhearts.com/scotland/games/19090403.html"
+      "https://www.londonhearts.com/scotland/games/19090403.html",
+      "https://en.wikipedia.org/wiki/Jock_Cameron_(footballer)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 3 Apr 1909 v England (The Crystal Palace, London) for Chelsea. Clubs named in the cap sources: Chelsea. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 3 Apr 1909 v England (The Crystal Palace, London) for Chelsea. Clubs named in the cap sources: Chelsea. Birth (1879-02-16) per https://en.wikipedia.org/wiki/Jock_Cameron_(footballer): St Mirren, Blackburn 1904; the Chelsea spell was not shown in the extract read (R-85).",
     "knownAs": "Jock Cameron"
   },
   {
     "id": "pat-mccann-1865",
     "firstName": "Patrick",
     "lastName": "McCann",
-    "born": "1865",
+    "born": "1881-02-01",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
@@ -59445,9 +59116,10 @@
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=105",
       "http://nifootball.blogspot.com/2010/11/084-12-february-1910.html",
-      "https://www.londonhearts.com/scotland/games/19100319.html"
+      "https://www.londonhearts.com/scotland/games/19100319.html",
+      "https://nifootball.blogspot.com/2007/08/paddy-mccann.html"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (6): 12 Feb 1910 v England (Solitude, Belfast); 19 Mar 1910 v Scotland (Windsor Park, Belfast) for Belfast Celtic; 11 Feb 1911 v England (Baseball Ground, Derby) for Glentoran; 18 Mar 1911 v Scotland (Celtic Park, Glasgow) for Belfast Celtic; 10 Feb 1912 v England (Dalymount Park, Dublin); 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Glentoran. Name as printed: Pat McCann; Patrick McCann. Clubs named in the cap sources: Belfast Celtic, Glentoran. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (6): 12 Feb 1910 v England (Solitude, Belfast); 19 Mar 1910 v Scotland (Windsor Park, Belfast) for Belfast Celtic; 11 Feb 1911 v England (Baseball Ground, Derby) for Glentoran; 18 Mar 1911 v Scotland (Celtic Park, Glasgow) for Belfast Celtic; 10 Feb 1912 v England (Dalymount Park, Dublin); 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Glentoran. Name as printed: Pat McCann; Patrick McCann. Clubs named in the cap sources: Belfast Celtic, Glentoran. Birth (1881-02-01) per https://nifootball.blogspot.com/2007/08/paddy-mccann.html: Belfast Celtic then Glentoran from Dec 1910; 7 full caps 1910-13 (R-85).",
     "knownAs": "Pat McCann"
   },
   {
@@ -59572,61 +59244,65 @@
     "id": "bert-hall-1865",
     "firstName": "Bert",
     "lastName": "Hall",
-    "born": "1865",
+    "born": "1882",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=105",
-      "http://nifootball.blogspot.com/2010/11/084-12-february-1910.html"
+      "http://nifootball.blogspot.com/2010/11/084-12-february-1910.html",
+      "https://en.wikipedia.org/wiki/Bert_Hall_(footballer,_born_1882)"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 12 Feb 1910 v Ireland (Solitude, Belfast) for Aston Villa. Clubs named in the cap sources: Aston Villa. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 12 Feb 1910 v Ireland (Solitude, Belfast) for Aston Villa. Clubs named in the cap sources: Aston Villa. Birth (1882) per https://en.wikipedia.org/wiki/Bert_Hall_(footballer,_born_1882): Albert Edward Hall, Aston Villa and England; the extract gives years only (R-85)."
   },
   {
     "id": "george-law-1865",
     "firstName": "George",
     "lastName": "Law",
-    "born": "1865",
+    "born": "1885-12-13",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19100305.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=94",
-      "https://www.londonhearts.com/scotland/games/19100319.html"
+      "https://www.londonhearts.com/scotland/games/19100319.html",
+      "https://en.wikipedia.org/wiki/George_Law_(footballer,_born_1885)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (3): 5 Mar 1910 v Wales (Rugby Park, Kilmarnock) for Rangers; 19 Mar 1910 v Ireland (Windsor Park, Belfast) for Rangers; 2 Apr 1910 v England (Hampden Park, Glasgow) for Rangers. Clubs named in the cap sources: Rangers. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (3): 5 Mar 1910 v Wales (Rugby Park, Kilmarnock) for Rangers; 19 Mar 1910 v Ireland (Windsor Park, Belfast) for Rangers; 2 Apr 1910 v England (Hampden Park, Glasgow) for Rangers. Clubs named in the cap sources: Rangers. Birth (1885-12-13) per https://en.wikipedia.org/wiki/George_Law_(footballer,_born_1885): Arbroath, Rangers from 1907 (R-85)."
   },
   {
     "id": "andrew-devine-1865",
     "firstName": "Andrew",
     "lastName": "Devine",
-    "born": "1865",
+    "born": "1886-04-02",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19100305.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=94"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=94",
+      "https://en.wikipedia.org/wiki/Archie_Devine"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 5 Mar 1910 v Wales (Rugby Park, Kilmarnock) for Falkirk. Clubs named in the cap sources: Falkirk. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 5 Mar 1910 v Wales (Rugby Park, Kilmarnock) for Falkirk. Clubs named in the cap sources: Falkirk. Birth (1886-04-02) per https://en.wikipedia.org/wiki/Archie_Devine: Archibald Forbes Devine (Falkirk); the cap sources print Andrew, name difference kept (R-85)."
   },
   {
     "id": "george-robertson-1865-2",
     "firstName": "George",
     "lastName": "Robertson",
-    "born": "1865",
+    "born": "1885-03-07",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19100305.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=94",
-      "https://www.londonhearts.com/scotland/games/19120302.html"
+      "https://www.londonhearts.com/scotland/games/19120302.html",
+      "https://en.wikipedia.org/wiki/George_Robertson_(footballer,_born_1885)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (4): 5 Mar 1910 v Wales (Rugby Park, Kilmarnock) for Motherwell; 2 Mar 1912 v Wales (Tynecastle Park, Edinburgh) for Sheffield Wednesday; 15 Mar 1913 v Ireland (Dalymount Park, Dublin) for Sheffield Wednesday; 5 Apr 1913 v England (Stamford Bridge, London) for Sheffield Wednesday. Clubs named in the cap sources: Motherwell, Sheffield Wednesday. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (4): 5 Mar 1910 v Wales (Rugby Park, Kilmarnock) for Motherwell; 2 Mar 1912 v Wales (Tynecastle Park, Edinburgh) for Sheffield Wednesday; 15 Mar 1913 v Ireland (Dalymount Park, Dublin) for Sheffield Wednesday; 5 Apr 1913 v England (Stamford Bridge, London) for Sheffield Wednesday. Clubs named in the cap sources: Motherwell, Sheffield Wednesday. Birth (1885-03-07) per https://en.wikipedia.org/wiki/George_Robertson_(footballer,_born_1885): Motherwell, The Wednesday, 4 Scotland caps 1910-13 (R-85)."
   },
   {
     "id": "evan-jones-1888",
@@ -59664,30 +59340,32 @@
     "id": "george-sinclair-1865",
     "firstName": "George",
     "lastName": "Sinclair",
-    "born": "1865",
+    "born": "1884-12-12",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19100319.html",
       "https://www.londonhearts.com/scotland/games/19120302.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=100"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=100",
+      "https://en.wikipedia.org/wiki/George_Sinclair_(footballer)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (3): 19 Mar 1910 v Ireland (Windsor Park, Belfast) for Heart of Midlothian; 2 Mar 1912 v Wales (Tynecastle Park, Edinburgh) for Heart of Midlothian; 16 Mar 1912 v Ireland (Windsor Park, Belfast) for Heart of Midlothian. Clubs named in the cap sources: Heart of Midlothian. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (3): 19 Mar 1910 v Ireland (Windsor Park, Belfast) for Heart of Midlothian; 2 Mar 1912 v Wales (Tynecastle Park, Edinburgh) for Heart of Midlothian; 16 Mar 1912 v Ireland (Windsor Park, Belfast) for Heart of Midlothian. Clubs named in the cap sources: Heart of Midlothian. Birth (1884-12-12) per https://en.wikipedia.org/wiki/George_Sinclair_(footballer): George Leckie Sinclair, Hearts (R-85)."
   },
   {
     "id": "john-mctavish-1865",
     "firstName": "John",
     "lastName": "McTavish",
-    "born": "1865",
+    "born": "1885-06-07",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/19100319.html"
+      "https://www.londonhearts.com/scotland/games/19100319.html",
+      "https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 19 Mar 1910 v Ireland (Windsor Park, Belfast) for Falkirk. Clubs named in the cap sources: Falkirk. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 19 Mar 1910 v Ireland (Windsor Park, Belfast) for Falkirk. Clubs named in the cap sources: Falkirk. Birth (1885-06-07) per https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885): John Kay McTavish, Falkirk (R-85)."
   },
   {
     "id": "alexander-higgins-1885",
@@ -59948,18 +59626,19 @@
     "id": "jock-walker-1865",
     "firstName": "John",
     "lastName": "Walker",
-    "born": "1865",
+    "born": "1883-11-17",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19110306.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=98",
-      "https://www.londonhearts.com/scotland/games/19110318.html"
+      "https://www.londonhearts.com/scotland/games/19110318.html",
+      "https://en.wikipedia.org/wiki/Jock_Walker"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (9): 6 Mar 1911 v Wales (Ninian Park, Cardiff) for Swindon Town; 18 Mar 1911 v Ireland (Celtic Park, Glasgow) for Swindon Town; 1 Apr 1911 v England (Goodison Park, Liverpool) for Swindon Town; 2 Mar 1912 v Wales (Tynecastle Park, Edinburgh) for Swindon Town; 16 Mar 1912 v Ireland (Windsor Park, Belfast) for Swindon Town; 23 Mar 1912 v England (Hampden Park, Glasgow) for Swindon Town; 3 Mar 1913 v Wales (Racecourse Ground, Wrexham) for Swindon Town; 15 Mar 1913 v Ireland (Dalymount Park, Dublin) for Swindon Town; 5 Apr 1913 v England (Stamford Bridge, London) for Swindon Town. Clubs named in the cap sources: Swindon Town. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (9): 6 Mar 1911 v Wales (Ninian Park, Cardiff) for Swindon Town; 18 Mar 1911 v Ireland (Celtic Park, Glasgow) for Swindon Town; 1 Apr 1911 v England (Goodison Park, Liverpool) for Swindon Town; 2 Mar 1912 v Wales (Tynecastle Park, Edinburgh) for Swindon Town; 16 Mar 1912 v Ireland (Windsor Park, Belfast) for Swindon Town; 23 Mar 1912 v England (Hampden Park, Glasgow) for Swindon Town; 3 Mar 1913 v Wales (Racecourse Ground, Wrexham) for Swindon Town; 15 Mar 1913 v Ireland (Dalymount Park, Dublin) for Swindon Town; 5 Apr 1913 v England (Stamford Bridge, London) for Swindon Town. Clubs named in the cap sources: Swindon Town. Birth (1883-11-17) per https://en.wikipedia.org/wiki/Jock_Walker: John Walker, Swindon Town (R-85).",
     "knownAs": "Jock Walker"
   },
   {
@@ -59999,9 +59678,9 @@
     "id": "william-reid-1865-3",
     "firstName": "William",
     "lastName": "Reid",
-    "born": "1865",
+    "born": "1884-05-03",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
@@ -60009,24 +59688,26 @@
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19110306.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=98",
-      "https://www.londonhearts.com/scotland/games/19110318.html"
+      "https://www.londonhearts.com/scotland/games/19110318.html",
+      "https://en.wikipedia.org/wiki/Willie_Reid_(footballer,_born_1884)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (9): 6 Mar 1911 v Wales (Ninian Park, Cardiff) for Rangers; 18 Mar 1911 v Ireland (Celtic Park, Glasgow) for Rangers; 1 Apr 1911 v England (Goodison Park, Liverpool) for Rangers; 16 Mar 1912 v Ireland (Windsor Park, Belfast) for Rangers; 3 Mar 1913 v Wales (Racecourse Ground, Wrexham) for Rangers; 15 Mar 1913 v Ireland (Dalymount Park, Dublin) for Rangers; 5 Apr 1913 v England (Stamford Bridge, London) for Rangers; 14 Mar 1914 v Ireland (Windsor Park, Belfast) for Rangers; 4 Apr 1914 v England (Hampden Park, Glasgow) for Rangers. Clubs named in the cap sources: Rangers. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (9): 6 Mar 1911 v Wales (Ninian Park, Cardiff) for Rangers; 18 Mar 1911 v Ireland (Celtic Park, Glasgow) for Rangers; 1 Apr 1911 v England (Goodison Park, Liverpool) for Rangers; 16 Mar 1912 v Ireland (Windsor Park, Belfast) for Rangers; 3 Mar 1913 v Wales (Racecourse Ground, Wrexham) for Rangers; 15 Mar 1913 v Ireland (Dalymount Park, Dublin) for Rangers; 5 Apr 1913 v England (Stamford Bridge, London) for Rangers; 14 Mar 1914 v Ireland (Windsor Park, Belfast) for Rangers; 4 Apr 1914 v England (Hampden Park, Glasgow) for Rangers. Clubs named in the cap sources: Rangers. Birth (1884-05-03) per https://en.wikipedia.org/wiki/Willie_Reid_(footballer,_born_1884): Scottish striker, Rangers; Wikipedia extract read (R-85)."
   },
   {
     "id": "george-webb-1865",
     "firstName": "George",
     "lastName": "Webb",
-    "born": "1865",
+    "born": "1888-07-18",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=109",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=99",
-      "https://www.englandstats.com/matches.php?mid=110"
+      "https://www.englandstats.com/matches.php?mid=110",
+      "https://en.wikipedia.org/wiki/George_Webb_(footballer,_born_1888)"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (2): 13 Mar 1911 v Wales (The Den, London) for West Ham United; 1 Apr 1911 v Scotland (Goodison Park, Liverpool) for West Ham United. Clubs named in the cap sources: West Ham United. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (2): 13 Mar 1911 v Wales (The Den, London) for West Ham United; 1 Apr 1911 v Scotland (Goodison Park, Liverpool) for West Ham United. Clubs named in the cap sources: West Ham United. Birth (1888-07-18) per https://en.wikipedia.org/wiki/George_Webb_(footballer,_born_1888): George William Webb, West Ham United, 2 England caps; died 28 Mar 1915 (R-85)."
   },
   {
     "id": "angus-douglas-1889",
@@ -60046,33 +59727,35 @@
     "id": "jimmy-lawrence-1865",
     "firstName": "James",
     "lastName": "Lawrence",
-    "born": "1865",
+    "born": "1879-02-16",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1910%E2%80%9311_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=110",
       "https://www.londonhearts.com/scotland/games/19110401.html",
-      "https://en.wikipedia.org/wiki/1905_FA_Cup_final"
+      "https://en.wikipedia.org/wiki/1905_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/Jimmy_Lawrence"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 1 Apr 1911 v England (Goodison Park, Liverpool) for Newcastle United. Clubs named in the cap sources: Newcastle United. No birth year found, 1865 is a placeholder (Burnley precedent). R-82: name as printed on https://en.wikipedia.org/wiki/1905_FA_Cup_final for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England).",
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 1 Apr 1911 v England (Goodison Park, Liverpool) for Newcastle United. Clubs named in the cap sources: Newcastle United. Birth (1879-02-16) per https://en.wikipedia.org/wiki/Jimmy_Lawrence: Newcastle United goalkeeper 1904-22 (R-85). R-82: name as printed on https://en.wikipedia.org/wiki/1905_FA_Cup_final for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England).",
     "knownAs": "Jimmy Lawrence"
   },
   {
     "id": "pat-oconnell-1865",
     "firstName": "Patrick",
     "lastName": "O'Connell",
-    "born": "1865",
+    "born": "1887-03-08",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=111",
       "http://nifootball.blogspot.com/2010/11/090-10-february-1912.html",
-      "https://www.londonhearts.com/scotland/games/19120316.html"
+      "https://www.londonhearts.com/scotland/games/19120316.html",
+      "https://en.wikipedia.org/wiki/Patrick_O%27Connell_(footballer)"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (5): 10 Feb 1912 v England (Dalymount Park, Dublin); 16 Mar 1912 v Scotland (Windsor Park, Belfast) for Hull City; 19 Jan 1914 v Wales (Racecourse Ground, Wrexham) for Hull City; 14 Feb 1914 v England (Ayresome Park, Middlesbrough) for Hull City; 14 Mar 1914 v Scotland (Windsor Park, Belfast) for Hull City. Name as printed: Pat O'Connell; Patrick O'Connell. Clubs named in the cap sources: Hull City. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (5): 10 Feb 1912 v England (Dalymount Park, Dublin); 16 Mar 1912 v Scotland (Windsor Park, Belfast) for Hull City; 19 Jan 1914 v Wales (Racecourse Ground, Wrexham) for Hull City; 14 Feb 1914 v England (Ayresome Park, Middlesbrough) for Hull City; 14 Mar 1914 v Scotland (Windsor Park, Belfast) for Hull City. Name as printed: Pat O'Connell; Patrick O'Connell. Clubs named in the cap sources: Hull City. Birth (1887-03-08) per https://en.wikipedia.org/wiki/Patrick_O%27Connell_(footballer): Patrick O'Connell, Belfast Celtic, Sheffield Wednesday, Hull City, Manchester United (R-85).",
     "knownAs": "Pat O'Connell"
   },
   {
@@ -60115,17 +59798,18 @@
     "id": "jackie-mordue-1865",
     "firstName": "John",
     "lastName": "Mordue",
-    "born": "1865",
+    "born": "1886-12-13",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=111",
       "http://nifootball.blogspot.com/2010/11/090-10-february-1912.html",
-      "https://www.englandstats.com/matches.php?mid=114"
+      "https://www.englandstats.com/matches.php?mid=114",
+      "https://en.wikipedia.org/wiki/Jackie_Mordue"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (2): 10 Feb 1912 v Ireland (Dalymount Park, Dublin) for Sunderland; 15 Feb 1913 v Ireland (Windsor Park, Belfast) for Sunderland. Clubs named in the cap sources: Sunderland. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (2): 10 Feb 1912 v Ireland (Dalymount Park, Dublin) for Sunderland; 15 Feb 1913 v Ireland (Windsor Park, Belfast) for Sunderland. Clubs named in the cap sources: Sunderland. Birth (1886-12-13) per https://en.wikipedia.org/wiki/Jackie_Mordue: Sunderland, 2 England caps (R-85).",
     "knownAs": "Jackie Mordue"
   },
   {
@@ -60241,46 +59925,49 @@
     "id": "john-houston-1865",
     "firstName": "John",
     "lastName": "Houston",
-    "born": "1865",
+    "born": "1889",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19120316.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=103",
-      "http://nifootball.blogspot.com/2010/11/093-18-january-1913.html"
+      "http://nifootball.blogspot.com/2010/11/093-18-january-1913.html",
+      "https://en.wikipedia.org/wiki/Johnny_Houston"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (5): 16 Mar 1912 v Scotland (Windsor Park, Belfast) for Everton; 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Linfield; 15 Feb 1913 v England (Windsor Park, Belfast) for Everton; 15 Mar 1913 v Scotland (Dalymount Park, Dublin) for Everton; 14 Mar 1914 v Scotland (Windsor Park, Belfast) for Everton. Name as printed: John Houston; Johnny Houston. Clubs named in the cap sources: Everton, Linfield. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (5): 16 Mar 1912 v Scotland (Windsor Park, Belfast) for Everton; 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Linfield; 15 Feb 1913 v England (Windsor Park, Belfast) for Everton; 15 Mar 1913 v Scotland (Dalymount Park, Dublin) for Everton; 14 Mar 1914 v Scotland (Windsor Park, Belfast) for Everton. Name as printed: John Houston; Johnny Houston. Clubs named in the cap sources: Everton, Linfield. Birth (1889) per https://en.wikipedia.org/wiki/Johnny_Houston: Born Ahoghill, Everton and Linfield; sources give 14 May 1889 (Wikidata) and 17 Sep 1889, so only the year is kept (R-85)."
   },
   {
     "id": "james-mcknight-1865",
     "firstName": "James",
     "lastName": "McKnight",
-    "born": "1865",
+    "born": "1892-05-02",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19120316.html",
-      "https://www.londonhearts.com/scotland/games/19130315.html"
+      "https://www.londonhearts.com/scotland/games/19130315.html",
+      "https://en.wikipedia.org/wiki/James_McKnight_(footballer)"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (2): 16 Mar 1912 v Scotland (Windsor Park, Belfast) for Glentoran; 15 Mar 1913 v Scotland (Dalymount Park, Dublin) for Glentoran. Clubs named in the cap sources: Glentoran. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (2): 16 Mar 1912 v Scotland (Windsor Park, Belfast) for Glentoran; 15 Mar 1913 v Scotland (Dalymount Park, Dublin) for Glentoran. Clubs named in the cap sources: Glentoran. Birth (1892-05-02) per https://en.wikipedia.org/wiki/James_McKnight_(footballer): Born Newtownards; the NI blog gives 2 May 1892 on one page and 2 February 1892 on another (R-85)."
   },
   {
     "id": "joseph-enright-1865",
     "firstName": "Joseph",
     "lastName": "Enright",
-    "born": "1865",
+    "born": "1890-05-16",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/19120316.html"
+      "https://www.londonhearts.com/scotland/games/19120316.html",
+      "https://en.wikipedia.org/wiki/Joe_Enright"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (1): 16 Mar 1912 v Scotland (Windsor Park, Belfast) for Leeds City. Clubs named in the cap sources: Leeds City. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (1): 16 Mar 1912 v Scotland (Windsor Park, Belfast) for Leeds City. Clubs named in the cap sources: Leeds City. Birth (1890-05-16) per https://en.wikipedia.org/wiki/Joe_Enright: Joseph Thomas Enright, born Athlone; Shelbourne, Leeds City, 1 cap 1912 (R-85)."
   },
   {
     "id": "james-gordon-1865-2",
@@ -60303,14 +59990,15 @@
     "id": "alexander-bell-1865",
     "firstName": "Alexander",
     "lastName": "Bell",
-    "born": "1865",
+    "born": "1882-10-20",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/19120316.html"
+      "https://www.londonhearts.com/scotland/games/19120316.html",
+      "https://en.wikipedia.org/wiki/Alex_Bell_(footballer)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 16 Mar 1912 v Ireland (Windsor Park, Belfast) for Manchester United. Clubs named in the cap sources: Manchester United. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 16 Mar 1912 v Ireland (Windsor Park, Belfast) for Manchester United. Clubs named in the cap sources: Manchester United. Birth (1882-10-20) per https://en.wikipedia.org/wiki/Alex_Bell_(footballer): Manchester United and Blackburn Rovers wing half (R-85)."
   },
   {
     "id": "walter-aitkenhead-1887",
@@ -60330,15 +60018,16 @@
     "id": "david-mclean-1865",
     "firstName": "David",
     "lastName": "McLean",
-    "born": "1865",
+    "born": "1890-12-13",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=113",
-      "https://www.londonhearts.com/scotland/games/19120323.html"
+      "https://www.londonhearts.com/scotland/games/19120323.html",
+      "https://en.wikipedia.org/wiki/David_McLean_(footballer,_born_1890)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 23 Mar 1912 v England (Hampden Park, Glasgow) for Sheffield Wednesday. Clubs named in the cap sources: Sheffield Wednesday. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 23 Mar 1912 v England (Hampden Park, Glasgow) for Sheffield Wednesday. Clubs named in the cap sources: Sheffield Wednesday. Birth (1890-12-13) per https://en.wikipedia.org/wiki/David_McLean_(footballer,_born_1890): David Prophet McLean (R-85)."
   },
   {
     "id": "leo-f-newton-1865",
@@ -60358,50 +60047,53 @@
     "id": "david-walter-davies-1865",
     "firstName": "David Walter",
     "lastName": "Davies",
-    "born": "1865",
+    "born": "1886-10-04",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=102",
       "http://nifootball.blogspot.com/2010/11/092-13-april-1912.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=103"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=103",
+      "https://en.wikipedia.org/wiki/David_Davies_(footballer,_born_1888)"
     ],
-    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (2): 13 Apr 1912 v Ireland (Ninian Park, Cardiff) for Treharris; 18 Jan 1913 v Ireland (Grosvenor Park, Belfast) for Oldham Athletic. Clubs named in the cap sources: Treharris, Oldham Athletic. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (2): 13 Apr 1912 v Ireland (Ninian Park, Cardiff) for Treharris; 18 Jan 1913 v Ireland (Grosvenor Park, Belfast) for Oldham Athletic. Clubs named in the cap sources: Treharris, Oldham Athletic. Birth (1886-10-04) per https://en.wikipedia.org/wiki/David_Davies_(footballer,_born_1888): David Walter Davies, born Treharris; Wikipedia gives 4 Oct 1886 while Wikidata and a Treharris local-history page give 1 Oct 1888 (Wikipedia date used, conflict kept) (R-85)."
   },
   {
     "id": "jack-h-evans-1865",
     "firstName": "Jack H",
     "lastName": "Evans",
-    "born": "1865",
+    "born": "1889-01-31",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1911%E2%80%9312_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=102",
       "http://nifootball.blogspot.com/2010/11/092-13-april-1912.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=103"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=103",
+      "https://en.wikipedia.org/wiki/Jack_Evans_(footballer,_born_1889)"
     ],
-    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (3): 13 Apr 1912 v Ireland (Ninian Park, Cardiff) for Cardiff City; 18 Jan 1913 v Ireland (Grosvenor Park, Belfast) for Cardiff City; 28 Feb 1914 v Scotland (Celtic Park, Glasgow) for Cardiff City. Name as printed: Jack H Evans; John Hugh Evans. Clubs named in the cap sources: Cardiff City. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (3): 13 Apr 1912 v Ireland (Ninian Park, Cardiff) for Cardiff City; 18 Jan 1913 v Ireland (Grosvenor Park, Belfast) for Cardiff City; 28 Feb 1914 v Scotland (Celtic Park, Glasgow) for Cardiff City. Name as printed: Jack H Evans; John Hugh Evans. Clubs named in the cap sources: Cardiff City. Birth (1889-01-31) per https://en.wikipedia.org/wiki/Jack_Evans_(footballer,_born_1889): Born Bala, Cardiff City 1910-26, first Cardiff City cap 13 Apr 1912; date from Wikidata (R-85)."
   },
   {
     "id": "dave-rollo-1865",
     "firstName": "Dave",
     "lastName": "Rollo",
-    "born": "1865",
+    "born": "1890-08-26",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=103",
       "http://nifootball.blogspot.com/2010/11/093-18-january-1913.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=106"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=106",
+      "https://www.dib.ie/biography/rollo-david-davy-a7783"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (3): 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Linfield; 19 Jan 1914 v Wales (Racecourse Ground, Wrexham) for Linfield; 14 Feb 1914 v England (Ayresome Park, Middlesbrough) for Linfield. Clubs named in the cap sources: Linfield. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (3): 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Linfield; 19 Jan 1914 v Wales (Racecourse Ground, Wrexham) for Linfield; 14 Feb 1914 v England (Ayresome Park, Middlesbrough) for Linfield. Clubs named in the cap sources: Linfield. Birth (1890-08-26) per https://www.dib.ie/biography/rollo-david-davy-a7783: Dictionary of Irish Biography: born Belfast; Wikidata says 1891 (R-85)."
   },
   {
     "id": "larry-donnelly-1865",
@@ -60421,30 +60113,32 @@
     "id": "jack-mccandless-1865",
     "firstName": "Jack",
     "lastName": "McCandless",
-    "born": "1865",
+    "born": "1892-02-29",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=103",
-      "http://nifootball.blogspot.com/2010/11/093-18-january-1913.html"
+      "http://nifootball.blogspot.com/2010/11/093-18-january-1913.html",
+      "https://en.wikipedia.org/wiki/Jack_McCandless_(footballer)"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (1): 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Bradford Park Avenue. Clubs named in the cap sources: Bradford Park Avenue. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (1): 18 Jan 1913 v Wales (Grosvenor Park, Belfast) for Bradford Park Avenue. Clubs named in the cap sources: Bradford Park Avenue. Birth (1892-02-29) per https://en.wikipedia.org/wiki/Jack_McCandless_(footballer): John McCandless, born Coleraine, Bradford Park Avenue 1911-23; other databases give 1891 or 1888, Wikipedia date used (R-85)."
   },
   {
     "id": "william-e-bailiff-1865",
     "firstName": "William Ellis",
     "lastName": "Bailiff",
-    "born": "1865",
+    "born": "1882-03-19",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=103",
       "http://nifootball.blogspot.com/2010/11/093-18-january-1913.html",
-      "https://www.londonhearts.com/scotland/games/19130303.html"
+      "https://www.londonhearts.com/scotland/games/19130303.html",
+      "https://en.wikipedia.org/wiki/William_Ellis_Bailiff"
     ],
-    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (3): 18 Jan 1913 v Ireland (Grosvenor Park, Belfast) for Llanelly; 3 Mar 1913 v Scotland (Racecourse Ground, Wrexham) for Llanelly; 17 Mar 1913 v England (Ashton Gate, Bristol) for Llanelly. Name as printed: William E Bailiff; William Ellis Bailiff. Clubs named in the cap sources: Llanelly. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (3): 18 Jan 1913 v Ireland (Grosvenor Park, Belfast) for Llanelly; 3 Mar 1913 v Scotland (Racecourse Ground, Wrexham) for Llanelly; 17 Mar 1913 v England (Ashton Gate, Bristol) for Llanelly. Name as printed: William E Bailiff; William Ellis Bailiff. Clubs named in the cap sources: Llanelly. Birth (1882-03-19) per https://en.wikipedia.org/wiki/William_Ellis_Bailiff: Born Ruabon, Llanelly 1912-20, goalkeeper, 4 caps (R-85)."
   },
   {
     "id": "walter-o-davis-1888",
@@ -60484,16 +60178,17 @@
     "id": "peter-warren-1865",
     "firstName": "Peter",
     "lastName": "Warren",
-    "born": "1865",
+    "born": "1885",
     "country": "ireland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=114",
       "http://nifootball.blogspot.com/2010/11/094-15-february-1913.html",
-      "https://www.londonhearts.com/scotland/games/19130315.html"
+      "https://www.londonhearts.com/scotland/games/19130315.html",
+      "https://nifootball.blogspot.com/2008/11/peter-warren.html"
     ],
-    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (2): 15 Feb 1913 v England (Windsor Park, Belfast) for Shelbourne; 15 Mar 1913 v Scotland (Dalymount Park, Dublin) for Millwall. Clubs named in the cap sources: Shelbourne, Millwall. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Ireland caps in the Home Championship 1906-07 to 1913-14 (2): 15 Feb 1913 v England (Windsor Park, Belfast) for Shelbourne; 15 Mar 1913 v Scotland (Dalymount Park, Dublin) for Millwall. Clubs named in the cap sources: Shelbourne, Millwall. Birth (1885) per https://nifootball.blogspot.com/2008/11/peter-warren.html: NI football blog: born Dublin 1885, Sheffield Wednesday, Shelbourne, Millwall; year only (R-85)."
   },
   {
     "id": "billy-gillespie-1891",
@@ -60516,15 +60211,16 @@
     "id": "bob-benson-1865",
     "firstName": "Bob",
     "lastName": "Benson",
-    "born": "1865",
+    "born": "1883-02-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=114",
-      "http://nifootball.blogspot.com/2010/11/094-15-february-1913.html"
+      "http://nifootball.blogspot.com/2010/11/094-15-february-1913.html",
+      "https://en.wikipedia.org/wiki/Bob_Benson_(footballer)"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 15 Feb 1913 v Ireland (Windsor Park, Belfast) for Sheffield United. Clubs named in the cap sources: Sheffield United. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 15 Feb 1913 v Ireland (Windsor Park, Belfast) for Sheffield United. Clubs named in the cap sources: Sheffield United. Birth (1883-02-09) per https://en.wikipedia.org/wiki/Bob_Benson_(footballer): Robert William Benson, Sheffield United, born Whitehaven; died 19 Feb 1916 (R-85)."
   },
   {
     "id": "francis-cuggy-1889",
@@ -60547,15 +60243,16 @@
     "id": "tommy-boyle-1865",
     "firstName": "Thomas",
     "lastName": "Boyle",
-    "born": "1865",
+    "born": "1886-01-29",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=114",
-      "http://nifootball.blogspot.com/2010/11/094-15-february-1913.html"
+      "http://nifootball.blogspot.com/2010/11/094-15-february-1913.html",
+      "https://en.wikipedia.org/wiki/Tommy_Boyle_(footballer,_born_1886)"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 15 Feb 1913 v Ireland (Windsor Park, Belfast) for Burnley. Clubs named in the cap sources: Burnley. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 15 Feb 1913 v Ireland (Windsor Park, Belfast) for Burnley. Clubs named in the cap sources: Burnley. Birth (1886-01-29) per https://en.wikipedia.org/wiki/Tommy_Boyle_(footballer,_born_1886): Burnley captain (R-85).",
     "knownAs": "Tommy Boyle"
   },
   {
@@ -60628,29 +60325,31 @@
     "id": "bobby-orrock-1865",
     "firstName": "Bobby",
     "lastName": "Orrock",
-    "born": "1865",
+    "born": "1885-05-25",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19130303.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=104"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=104",
+      "https://en.wikipedia.org/wiki/Robert_Orrock"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 3 Mar 1913 v Wales (Racecourse Ground, Wrexham) for Falkirk. Clubs named in the cap sources: Falkirk. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 3 Mar 1913 v Wales (Racecourse Ground, Wrexham) for Falkirk. Clubs named in the cap sources: Falkirk. Birth (1885-05-25) per https://en.wikipedia.org/wiki/Robert_Orrock: Robert Abbie Orrock, Falkirk (R-85)."
   },
   {
     "id": "jimmy-campbell-1865",
     "firstName": "James",
     "lastName": "Campbell",
-    "born": "1865",
+    "born": "1886-03-26",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19130303.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=104"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=104",
+      "https://en.wikipedia.org/wiki/Jimmy_Campbell_(footballer,_born_1886)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 3 Mar 1913 v Wales (Racecourse Ground, Wrexham) for Sheffield Wednesday. Clubs named in the cap sources: Sheffield Wednesday. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 3 Mar 1913 v Wales (Racecourse Ground, Wrexham) for Sheffield Wednesday. Clubs named in the cap sources: Sheffield Wednesday. Birth (1886-03-26) per https://en.wikipedia.org/wiki/Jimmy_Campbell_(footballer,_born_1886): The Wednesday, 1 Scotland cap v Wales 3 Mar 1913 (R-85).",
     "knownAs": "Jimmy Campbell"
   },
   {
@@ -60672,14 +60371,15 @@
     "id": "tommy-logan-1865",
     "firstName": "Thomas",
     "lastName": "Logan",
-    "born": "1865",
+    "born": "1888-08-17",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/19130315.html"
+      "https://www.londonhearts.com/scotland/games/19130315.html",
+      "https://en.wikipedia.org/wiki/Tommy_Logan"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 15 Mar 1913 v Ireland (Dalymount Park, Dublin) for Falkirk. Clubs named in the cap sources: Falkirk. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 15 Mar 1913 v Ireland (Dalymount Park, Dublin) for Falkirk. Clubs named in the cap sources: Falkirk. Birth (1888-08-17) per https://en.wikipedia.org/wiki/Tommy_Logan: Falkirk and Chelsea (R-85).",
     "knownAs": "Tommy Logan"
   },
   {
@@ -60720,31 +60420,33 @@
     "id": "ernie-scattergood-1865",
     "firstName": "Ernest",
     "lastName": "Scattergood",
-    "born": "1865",
+    "born": "1887-05-29",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=115",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=105"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=105",
+      "https://en.wikipedia.org/wiki/Ernald_Scattergood"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 17 Mar 1913 v Wales (Ashton Gate, Bristol) for Derby County. Clubs named in the cap sources: Derby County. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 17 Mar 1913 v Wales (Ashton Gate, Bristol) for Derby County. Clubs named in the cap sources: Derby County. Birth (1887-05-29) per https://en.wikipedia.org/wiki/Ernald_Scattergood: Bradford Park Avenue and Derby County, 1 England cap 1913 (R-85).",
     "knownAs": "Ernie Scattergood"
   },
   {
     "id": "hugh-moffat-1865",
     "firstName": "Hugh",
     "lastName": "Moffat",
-    "born": "1865",
+    "born": "1885-01-24",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=115",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=105",
-      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players",
+      "https://en.wikipedia.org/wiki/Hugh_Moffat_(footballer)"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 17 Mar 1913 v Wales (Ashton Gate, Bristol) for Oldham Athletic. Clubs named in the cap sources: Oldham Athletic. No birth year found, 1865 is a placeholder (Burnley precedent). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1904-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 17 Mar 1913 v Wales (Ashton Gate, Bristol) for Oldham Athletic. Clubs named in the cap sources: Oldham Athletic. Birth (1885-01-24) per https://en.wikipedia.org/wiki/Hugh_Moffat_(footballer): Burnley and Oldham Athletic (R-85). R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players (list of players with 100+ appearances; career span 1904-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England)."
   },
   {
     "id": "joe-mccall-1886",
@@ -60768,34 +60470,36 @@
     "id": "charles-wallace-1865",
     "firstName": "Charles",
     "lastName": "Wallace",
-    "born": "1865",
+    "born": "1885-01-20",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=115",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=105",
       "https://www.englandstats.com/matches.php?mid=117",
-      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
+      "https://en.wikipedia.org/wiki/Charlie_Wallace"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (2): 17 Mar 1913 v Wales (Ashton Gate, Bristol) for Aston Villa; 14 Feb 1914 v Ireland (Ayresome Park, Middlesbrough) for Aston Villa. Clubs named in the cap sources: Aston Villa. No birth year found, 1865 is a placeholder (Burnley precedent). R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (2): 17 Mar 1913 v Wales (Ashton Gate, Bristol) for Aston Villa; 14 Feb 1914 v Ireland (Ayresome Park, Middlesbrough) for Aston Villa. Clubs named in the cap sources: Aston Villa. Birth (1885-01-20) per https://en.wikipedia.org/wiki/Charlie_Wallace: Aston Villa, Crystal Palace, Oldham Athletic (R-85)."
   },
   {
     "id": "harry-hampton-1865-2",
     "firstName": "Joseph Harold",
     "lastName": "Hampton",
-    "born": "1865",
+    "born": "1885-04-21",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1912%E2%80%9313_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=115",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=105",
-      "https://www.englandstats.com/matches.php?mid=116"
+      "https://www.englandstats.com/matches.php?mid=116",
+      "https://en.wikipedia.org/wiki/Harry_Hampton_(footballer,_born_1885)"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (4): 17 Mar 1913 v Wales (Ashton Gate, Bristol) for Aston Villa; 5 Apr 1913 v Scotland (Stamford Bridge, London) for Aston Villa; 16 Mar 1914 v Wales (Ninian Park, Cardiff) for Aston Villa; 4 Apr 1914 v Scotland (Hampden Park, Glasgow) for Aston Villa. Clubs named in the cap sources: Aston Villa. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (4): 17 Mar 1913 v Wales (Ashton Gate, Bristol) for Aston Villa; 5 Apr 1913 v Scotland (Stamford Bridge, London) for Aston Villa; 16 Mar 1914 v Wales (Ninian Park, Cardiff) for Aston Villa; 4 Apr 1914 v Scotland (Hampden Park, Glasgow) for Aston Villa. Clubs named in the cap sources: Aston Villa. Birth (1885-04-21) per https://en.wikipedia.org/wiki/Harry_Hampton_(footballer,_born_1885): Joseph Harry Hampton, Aston Villa, born Wellington, Shropshire; staged forename Harold differs from the page (R-85).",
     "knownAs": "Harry Hampton"
   },
   {
@@ -60871,16 +60575,17 @@
     "id": "ted-peers-1865",
     "firstName": "Edward John",
     "lastName": "Peers",
-    "born": "1865",
+    "born": "1886-12-31",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=106",
       "http://nifootball.blogspot.com/2010/11/096-19-january-1914.html",
-      "https://www.londonhearts.com/scotland/games/19140228.html"
+      "https://www.londonhearts.com/scotland/games/19140228.html",
+      "https://en.wikipedia.org/wiki/Teddy_Peers"
     ],
-    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (3): 19 Jan 1914 v Ireland (Racecourse Ground, Wrexham) for Wolverhampton Wanderers; 28 Feb 1914 v Scotland (Celtic Park, Glasgow) for Wolverhampton Wanderers; 16 Mar 1914 v England (Ninian Park, Cardiff) for Wolverhampton Wanderers. Name as printed: Ted Peers; Edward John Peers. Clubs named in the cap sources: Wolverhampton Wanderers. No birth year found, 1865 is a placeholder (Burnley precedent).",
+    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (3): 19 Jan 1914 v Ireland (Racecourse Ground, Wrexham) for Wolverhampton Wanderers; 28 Feb 1914 v Scotland (Celtic Park, Glasgow) for Wolverhampton Wanderers; 16 Mar 1914 v England (Ninian Park, Cardiff) for Wolverhampton Wanderers. Name as printed: Ted Peers; Edward John Peers. Clubs named in the cap sources: Wolverhampton Wanderers. Birth (1886-12-31) per https://en.wikipedia.org/wiki/Teddy_Peers: Edward John Peers, Wolverhampton Wanderers goalkeeper, 12 Wales caps; date from Wikidata via the Wikipedia page (R-85).",
     "knownAs": "Ted Peers"
   },
   {
@@ -60916,15 +60621,16 @@
     "id": "frank-buckley-1865",
     "firstName": "Frank",
     "lastName": "Buckley",
-    "born": "1865",
+    "born": "1882-11-09",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.englandstats.com/matches.php?mid=117",
-      "http://nifootball.blogspot.com/2010/11/097-14-february-1914.html"
+      "http://nifootball.blogspot.com/2010/11/097-14-february-1914.html",
+      "https://en.wikipedia.org/wiki/Frank_Buckley_(footballer)"
     ],
-    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 14 Feb 1914 v Ireland (Ayresome Park, Middlesbrough) for Derby County. Clubs named in the cap sources: Derby County. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (1): 14 Feb 1914 v Ireland (Ayresome Park, Middlesbrough) for Derby County. Clubs named in the cap sources: Derby County. Birth (1882-11-09) per https://en.wikipedia.org/wiki/Frank_Buckley_(footballer): Major Frank Buckley, later manager; the staged Derby County cap is matched on name and era (R-85)."
   },
   {
     "id": "danny-shea-1887",
@@ -60976,16 +60682,17 @@
     "id": "joseph-dodds-1865-2",
     "firstName": "Joseph",
     "lastName": "Dodds",
-    "born": "1865",
+    "born": "1887-07-14",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19140228.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=107",
-      "https://www.londonhearts.com/scotland/games/19140314.html"
+      "https://www.londonhearts.com/scotland/games/19140314.html",
+      "https://en.wikipedia.org/wiki/Joe_Dodds_(Scottish_footballer)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (3): 28 Feb 1914 v Wales (Celtic Park, Glasgow) for Celtic; 14 Mar 1914 v Ireland (Windsor Park, Belfast) for Celtic; 4 Apr 1914 v England (Hampden Park, Glasgow) for Celtic. Clubs named in the cap sources: Celtic. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (3): 28 Feb 1914 v Wales (Celtic Park, Glasgow) for Celtic; 14 Mar 1914 v Ireland (Windsor Park, Belfast) for Celtic; 4 Apr 1914 v England (Hampden Park, Glasgow) for Celtic. Clubs named in the cap sources: Celtic. Birth (1887-07-14) per https://en.wikipedia.org/wiki/Joe_Dodds_(Scottish_footballer): Celtic left back, 3 Scotland caps (R-85)."
   },
   {
     "id": "peter-pursell-1894",
@@ -61006,15 +60713,16 @@
     "id": "harry-anderson-1865",
     "firstName": "Harry",
     "lastName": "Anderson",
-    "born": "1865",
+    "born": "1888-07-17",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19140228.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=107"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=107",
+      "https://en.wikipedia.org/wiki/Harry_Anderson_(Scottish_footballer)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 28 Feb 1914 v Wales (Celtic Park, Glasgow) for Raith Rovers. Clubs named in the cap sources: Raith Rovers. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 28 Feb 1914 v Wales (Celtic Park, Glasgow) for Raith Rovers. Clubs named in the cap sources: Raith Rovers. Birth (1888-07-17) per https://en.wikipedia.org/wiki/Harry_Anderson_(Scottish_footballer): Henry Alexander Anderson, Raith Rovers (R-85)."
   },
   {
     "id": "alex-donaldson-1890",
@@ -61037,15 +60745,16 @@
     "id": "james-reid-1865-4",
     "firstName": "James",
     "lastName": "Reid",
-    "born": "1865",
+    "born": "1890-05-01",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19140228.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=107"
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=107",
+      "https://en.wikipedia.org/wiki/James_Reid_(footballer,_born_1890)"
     ],
-    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 28 Feb 1914 v Wales (Celtic Park, Glasgow) for Airdrieonians. Clubs named in the cap sources: Airdrieonians. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Scotland caps in the Home Championship 1906-07 to 1913-14 (1): 28 Feb 1914 v Wales (Celtic Park, Glasgow) for Airdrieonians. Clubs named in the cap sources: Airdrieonians. Birth (1890-05-01) per https://en.wikipedia.org/wiki/James_Reid_(footballer,_born_1890): James Greig Reid, Airdrieonians centre forward (R-85)."
   },
   {
     "id": "john-browning-1865",
@@ -61065,16 +60774,17 @@
     "id": "william-jennings-1865",
     "firstName": "William",
     "lastName": "Jennings",
-    "born": "1865",
+    "born": "1893-02-25",
     "country": "wales",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_British_Home_Championship",
       "https://www.londonhearts.com/scotland/games/19140228.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=107",
-      "https://www.englandstats.com/matches.php?mid=118"
+      "https://www.englandstats.com/matches.php?mid=118",
+      "https://en.wikipedia.org/wiki/Billy_Jennings_(Welsh_footballer)"
     ],
-    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (2): 28 Feb 1914 v Scotland (Celtic Park, Glasgow) for Bolton Wanderers; 16 Mar 1914 v England (Ninian Park, Cardiff) for Bolton Wanderers. Clubs named in the cap sources: Bolton Wanderers. No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-79: Wales caps in the Home Championship 1906-07 to 1913-14 (2): 28 Feb 1914 v Scotland (Celtic Park, Glasgow) for Bolton Wanderers; 16 Mar 1914 v England (Ninian Park, Cardiff) for Bolton Wanderers. Clubs named in the cap sources: Bolton Wanderers. Birth (1893-02-25) per https://en.wikipedia.org/wiki/Billy_Jennings_(Welsh_footballer): Bolton Wanderers (R-85)."
   },
   {
     "id": "thomas-james-matthias-1890",
@@ -66945,5 +66655,26 @@
     ],
     "notes": "R-84: Ricardo Zamora Martinez, born Barcelona; died 8 Sep 1978 Barcelona; first club Universitary SC 1915-16 (Espanyol 1916-19, Barcelona 1919-22, Espanyol 1922-30), so in no pre-1915 Copa XI.",
     "knownAs": "Zamora"
+  },
+  {
+    "id": "james-campbell-1875",
+    "firstName": "James Caughley",
+    "lastName": "Campbell",
+    "born": "1875-09-05",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://nifootball.blogspot.com/2006/09/",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
+    ],
+    "notes": "R-85: split from `james-campbell-1869`. Born Belfast 5 Sep 1875, died 20 Apr 1946, outside right, Cliftonville only (Northern Ireland football blog profile, September 2006 archive: 14 full caps and 1 goal 1897-1904, 4 Irish League caps 1897-1902; the staged Home Championship rows give 12 of the caps). Brother of Jack Campbell (Cliftonville, 1 cap 1896). Ireland caps in the Home Championship 1892-93 to 1899-1900 (8): 20 Feb 1897 v England (Trent Bridge); 27 Mar 1897 v Scotland (Ibrox Park) for Cliftonville; 19 Feb 1898 v Wales (The Oval (Council Field)) for Cliftonville; 5 Mar 1898 v England (Solitude); 26 Mar 1898 v Scotland (Solitude) for Cliftonville; 18 Feb 1899 v England (Roker Park); 3 Mar 1900 v Scotland (Solitude) for Cliftonville; 17 Mar 1900 v England (Lansdowne Road). | Ireland caps in the Home Championship 1900-01 to 1905-06 (4): 23 Feb 1901 v Scotland (Celtic Park, Glasgow) for Cliftonville; 1 Mar 1902 v Scotland (Grosvenor Park, Belfast) for Cliftonville; 14 Feb 1903 v England (Molineux, Wolverhampton); 26 Mar 1904 v Scotland (Dalymount Park, Dublin) for Cliftonville.",
+    "knownAs": "James Campbell"
   }
 ]

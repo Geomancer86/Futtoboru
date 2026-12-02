@@ -206,7 +206,7 @@
     "club": "dundee",
     "players": [
       "john-hillman-1865-2",
-      "robert-robinson-kelso-1865-2",
+      "robert-robinson-kelso-1865",
       "bernard-battles-1865",
       "robert-f-blyth-1865",
       "william-mcarthur-1865",
@@ -269,13 +269,13 @@
   {
     "club": "liverpool",
     "players": [
-      "william-donnelly-1865-3",
+      "william-donnelly-1865-2",
       "tom-wilkie-1865-2",
       "charlie-wilson-1865",
       "bill-goldie-1865",
       "bobby-colvin-1865",
       "john-walker-1865-4",
-      "thomas-cleghorn-1865-2",
+      "thomas-cleghorn-1865",
       "andrew-mccowie-1865",
       "joe-lumsden-1865",
       "harry-storer-1865",
@@ -340,9 +340,9 @@
     "club": "sheffield-united",
     "players": [
       "william-foulke-1874",
-      "harry-thickitt-1865",
+      "harry-thickett-1865",
       "bob-cain-1866",
-      "william-johnson-1865",
+      "harry-johnson-1876",
       "tommy-morren-1865",
       "harry-howard-1865",
       "walter-bennett-1865",
@@ -375,7 +375,7 @@
       "william-milne-1865",
       "tommy-niblo-1865",
       "jack-peddie-1865",
-      "james-stott-1865",
+      "jimmy-stott-1865",
       "william-smith-1865-5",
       "willie-wardrope-1865"
     ],
