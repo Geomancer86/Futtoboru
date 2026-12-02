@@ -322,6 +322,8 @@ public class CandidatesScreenTable extends VisTable {
                 actions.add(add).left();
             }
             actions.row();
+            actions.add(TrialControl.build(save, currentClub, p, today, this::updateDynamicComponents)).left();
+            actions.row();
             actions.add(CompareCard.button(() -> {
                 comparing = p.getId() != null && p.getId().equals(comparing) ? null : p.getId();
                 updateDynamicComponents();
