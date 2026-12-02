@@ -1,0 +1,128 @@
+[
+  {
+    "club": "clyde",
+    "ground": "barrowfield-park",
+    "players": [
+      "john-fortune-1865",
+      "alex-sawers-1865",
+      "james-maxwell-1865",
+      "william-bowie-1865",
+      "john-cherrie-1865",
+      "john-mclachlan-1865",
+      "thomas-mcintosh-1865",
+      "john-harvey-1865",
+      "william-sawers-1865",
+      "thomas-mcinnes-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189111281.html"
+  },
+  {
+    "club": "dumbarton",
+    "ground": "boghead-park",
+    "players": [
+      "john-mcleod-1866",
+      "daniel-watson-1865",
+      "alex-miller-1865",
+      "thomas-mcmillan-1865",
+      "richard-hill-boyle-1865",
+      "leitch-keir-1861",
+      "john-daniel-taylor-1865",
+      "james-galbraith-1865",
+      "john-miller-1870",
+      "james-mcnaught-1870",
+      "jack-bell-1868",
+      "alex-lang-1865",
+      "william-thomson-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108291.html, https://londonhearts.com/scores/games/189201021.html"
+  },
+  {
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "players": [
+      "jock-fairbairn-1871",
+      "jimmy-adams-1864",
+      "george-goodfellow-1865",
+      "isaac-begbie-1868",
+      "john-waterston-1865",
+      "john-stirling-1865",
+      "willie-taylor-1869",
+      "davie-ross-1865",
+      "davie-russell-1871",
+      "george-scott-1865",
+      "davie-baird-1869",
+      "robert-craigie-gray-1865",
+      "james-masterton-1865",
+      "johnny-hill-1860",
+      "james-fairbairn-1865",
+      "james-fraser-1868",
+      "david-ellis-1865",
+      "william-nicoll-1865",
+      "john-mcpherson-1863"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for Hearts' own matches in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108081.html, https://londonhearts.com/scores/games/189108181.html, https://londonhearts.com/scores/games/189108291.html, https://londonhearts.com/scores/games/189111211.html, https://londonhearts.com/scores/games/189111281.html, https://londonhearts.com/scores/games/189112121.html, https://londonhearts.com/scores/games/189112191.html, https://londonhearts.com/scores/games/189201011.html, https://londonhearts.com/scores/games/189201021.html, https://londonhearts.com/scores/games/189202131.html, https://londonhearts.com/scores/games/189202271.html, https://londonhearts.com/scores/games/189204021.html, https://londonhearts.com/scores/games/189204181.html, https://londonhearts.com/scores/games/189204231.html, https://londonhearts.com/scores/games/189205141.html, https://londonhearts.com/scores/games/189205161.html, https://londonhearts.com/scores/games/189205201.html, https://londonhearts.com/scores/games/189205211.html, https://londonhearts.com/scores/games/189205281.html, https://londonhearts.com/scores/games/189205311.html"
+  },
+  {
+    "club": "leith-athletic",
+    "ground": "bank-park",
+    "players": [
+      "robert-burnside-1865",
+      "robert-mccartney-1865",
+      "matthew-mcqueen-1865",
+      "george-mcmillan-1865",
+      "george-anderson-1865",
+      "alex-mcleod-1865",
+      "robert-clements-1865",
+      "alex-mathieson-1865",
+      "hugh-mcqueen-1865",
+      "peter-stevenson-1865",
+      "james-blessington-1865",
+      "james-henderson-1865-2",
+      "robert-laing-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108081.html, https://londonhearts.com/scores/games/189204021.html, https://londonhearts.com/scores/games/189205281.html"
+  },
+  {
+    "club": "rangers",
+    "ground": "ibrox-park-1887",
+    "players": [
+      "david-haddow-1869",
+      "tom-dunbar-1865",
+      "robert-marshall-1865",
+      "robert-scott-1865-2",
+      "david-mitchell-1866",
+      "bob-blyth-1865",
+      "neil-kerr-1871",
+      "john-mcpherson-1865",
+      "james-henderson-1865",
+      "hugh-mccreadie-1874",
+      "jock-drummond-1870",
+      "andrew-mccreadie-1863",
+      "john-barker-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189111211.html, https://londonhearts.com/scores/games/189204231.html"
+  },
+  {
+    "club": "st-bernards",
+    "players": [
+      "james-baillie-1865",
+      "james-philip-1865",
+      "george-hogg-1865-2",
+      "james-mcnab-1865",
+      "william-wardrop-1865",
+      "james-guthrie-1865",
+      "john-clark-1865",
+      "frank-w-scott-1865",
+      "william-mackay-1865",
+      "robert-marr-1865",
+      "mal-sutherland-1865",
+      "robert-foyer-1865",
+      "william-urquhart-baird-1865",
+      "george-mcdonald-1865",
+      "alexander-jack-christie-1865",
+      "harry-marshall-1865-2",
+      "george-anderson-1865-3"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108181.html, https://londonhearts.com/scores/games/189202271.html, https://londonhearts.com/scores/games/189205161.html"
+  }
+]
