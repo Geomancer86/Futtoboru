@@ -67,6 +67,58 @@ public final class PerceptionStars {
         return new Rating(true, lo, hi);
     }
 
+    /**
+     * STARS-01 (D46): an attribute value (3..23) its observer knows fully (the club's own men, R-04): exact stars, no
+     * doubt.
+     */
+    public static Rating exact(float value) {
+        int h = halves(value);
+        return new Rating(true, h, h);
+    }
+
+    /** the band edges of the attribute scale ({@code Perception.BANDS}): the four cuts between the five words */
+    static final float[] ATTRIBUTE_CUTS = { 7f, 11f, 15f, 19f };
+
+    /**
+     * STARS-01 (D46): a value on any scale whose five words are cut by four rising {@code cuts} (a match mark, a
+     * reputation...) as exact stars that read like an attribute's: the middle of a word's band is its whole star
+     * (band 2 = two stars), its edges the half stars either side, so a star and its word never disagree. For a
+     * judgement everyone sees the same (a mark in the paper, a man's name in the game).
+     */
+    public static Rating onScale(double value, double[] cuts) {
+        int h = halves(toAttributeScale(value, cuts));
+        return new Rating(true, h, h);
+    }
+
+    /** @return the band (1..5) of a value cut by four rising {@code cuts}: the index of its word */
+    public static int band(double value, double[] cuts) {
+        int band = 1;
+        for (double c : cuts) {
+            if (value >= c) {
+                band++;
+            }
+        }
+        return band;
+    }
+
+    /** the value moved onto the attribute scale, piecewise straight between the cuts (the outer bands as wide as their neighbours) */
+    static float toAttributeScale(double value, double[] cuts) {
+        if (cuts.length != ATTRIBUTE_CUTS.length) {
+            throw new IllegalArgumentException("four cuts, five words");
+        }
+        float width = ATTRIBUTE_CUTS[1] - ATTRIBUTE_CUTS[0];
+        if (value < cuts[0]) {
+            return (float) (ATTRIBUTE_CUTS[0] - (cuts[0] - value) / (cuts[1] - cuts[0]) * width);
+        }
+        for (int i = 0; i < cuts.length - 1; i++) {
+            if (value < cuts[i + 1]) {
+                return (float) (ATTRIBUTE_CUTS[i] + (value - cuts[i]) / (cuts[i + 1] - cuts[i]) * width);
+            }
+        }
+        int last = cuts.length - 1;
+        return (float) (ATTRIBUTE_CUTS[last] + (value - cuts[last]) / (cuts[last] - cuts[last - 1]) * width);
+    }
+
     /** @return an attribute value (3..23) in half stars, rounded, 2..10 */
     static int halves(float value) {
         double stars = 1 + (value - ONE_STAR) / POINTS_PER_STAR;

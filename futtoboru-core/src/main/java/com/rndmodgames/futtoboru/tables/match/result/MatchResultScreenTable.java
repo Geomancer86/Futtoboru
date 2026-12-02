@@ -696,18 +696,26 @@ public class MatchResultScreenTable extends VisTable {
         return table;
     }
 
-    private VisLabel ratingLabel(Match match, MatchRatings ratings, boolean home, int slot) {
+    /**
+     * STARS-01 (D46): one man's mark as his name, its word and stars (exact: everyone at the ground saw the same
+     * match); the figure only with "Show figures" on.
+     */
+    private com.badlogic.gdx.scenes.scene2d.Actor ratingLabel(Match match, MatchRatings ratings, boolean home,
+            int slot) {
         if (ratings.tenths((home ? 0 : TeamShape.SLOTS) + slot) == 0) {
             return new VisLabel("");
         }
         String name = MatchEvents.surname(game.getSession().getGame(), match,
                 MatchEvent.ref(home ? 0 : 1, slot));
-        VisLabel label = new VisLabel(LanguageModLoader.format("match_ratings_row", name != null ? name : "?",
-                GameFormat.decimal(ratings.rating(home, slot), 1)));
+        VisLabel label = new VisLabel(name != null ? name : "?");
         if (ratings.isMotm(home, slot)) {
             label.setColor(UiTheme.color("state.winner"));
         }
-        return label;
+        VisTable row = new VisTable();
+        row.add(label).left().width(UiTheme.size("col.long"));
+        row.add(com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable.markVerdict(ratings.rating(home, slot)))
+                .left();
+        return row;
     }
 
     private static void addHalfTime(VisTable table, MatchReport report) {

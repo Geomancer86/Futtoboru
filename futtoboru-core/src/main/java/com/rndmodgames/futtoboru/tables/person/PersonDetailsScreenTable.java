@@ -94,7 +94,10 @@ public class PersonDetailsScreenTable extends VisTable {
         pair(card, "player_birth_date", PersonDisplay.date(p.getBirthDate(), dateFormatter));
         pair(card, "age", d.age < 0 ? "-" : String.valueOf(d.age));
         pair(card, "current_country", PersonDisplay.country(p.getCurrentCountry()));
-        pair(card, "pd_reputation", d.reputation + " / 100");
+        // STARS-01 (D46): his name in the game as a word and stars, the figure only with "Show figures" on
+        Cards.pair(card, LanguageModLoader.getValue("pd_reputation"), com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                LanguageModLoader.getValue(ManagerDetailsData.reputationKey(d.reputation)),
+                ManagerDetailsData.reputationStars(d.reputation), GameFormat.integer(d.reputation), false));
         return card;
     }
 
@@ -114,8 +117,11 @@ public class PersonDetailsScreenTable extends VisTable {
             pair(card, "pd_since", GameFormat.mediumDate(d.inPostSince));
         }
         if (d.confidence >= 0) {
-            VisLabel confidence = new VisLabel(LanguageModLoader.getValue(Committee.confidenceKey(d.confidence)) + " (" + d.confidence + ")");
-            Cards.pair(card, LanguageModLoader.getValue("committee_confidence"), confidence);
+            // STARS-01 (D46): the committee's word and stars, the figure only with "Show figures" on
+            Cards.pair(card, LanguageModLoader.getValue("committee_confidence"),
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                            LanguageModLoader.getValue(Committee.confidenceKey(d.confidence)),
+                            ManagerDetailsData.confidenceStars(d.confidence), GameFormat.integer(d.confidence), false));
             pair(card, "pd_warnings", d.warnings + " / 2");
             if (d.targetPosition != null) {
                 pair(card, "pd_target", LanguageModLoader.getValue("pd_target_value").replace("{0}", String.valueOf(d.targetPosition)));

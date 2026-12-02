@@ -200,6 +200,19 @@ public final class PlayerDetailData {
                 : mark >= FAIR_FROM ? MarkWord.FAIR : MarkWord.POOR;
     }
 
+    /** placeholder (D30): below this a poor mark is one star, at or above it two ("poor" spans both) */
+    public static final double POOR_STAR_FROM = 4.5;
+    /** STARS-01 (D46): the cuts of a mark's five star bands: the word thresholds, "poor" split in two */
+    static final double[] MARK_CUTS = { POOR_STAR_FROM, FAIR_FROM, GOOD_FROM, GREAT_FROM };
+
+    /**
+     * STARS-01 (D46): a match mark as stars: fair three, good four, great five, poor one or two; exact, as everyone at
+     * the ground saw the same match.
+     */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating markStars(double mark) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(mark, MARK_CUTS);
+    }
+
     /**
      * @param marks the last marks, oldest first (the stored match ratings; nothing is drawn)
      * @return improving or going back when the newest two differ from the older ones by {@link #TREND_GAP}; steady

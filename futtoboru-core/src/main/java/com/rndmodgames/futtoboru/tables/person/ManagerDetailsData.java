@@ -18,6 +18,30 @@ import com.rndmodgames.futtoboru.data.Person;
  */
 public final class ManagerDetailsData {
 
+    /** STARS-01 (D46, placeholder D30): the cuts of a reputation's five words (0..100) */
+    static final double[] REPUTATION_CUTS = { 20, 40, 60, 80 };
+    /**
+     * STARS-01 (D46): the cuts of the committee's confidence as stars, at its words' thresholds
+     * ({@code Committee.confidenceKey}); "at the end of its patience" and "displeased" both under 35, one star.
+     */
+    static final double[] CONFIDENCE_CUTS = { 35, 50, 65, 80 };
+
+    /** @return the bundle key of a reputation's word ({@code pd_reputation_1} unknown .. {@code _5} famous) */
+    public static String reputationKey(int reputation) {
+        return "pd_reputation_" + com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.band(reputation,
+                REPUTATION_CUTS);
+    }
+
+    /** @return a reputation as exact stars: the football world knows a name the same way */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating reputationStars(int reputation) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(reputation, REPUTATION_CUTS);
+    }
+
+    /** @return the committee's confidence as exact stars: the secretary hears it from them in so many words */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating confidenceStars(int confidence) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(confidence, CONFIDENCE_CUTS);
+    }
+
     /** one past season of the club's league: the edition name, the club's place (0 = not in the table) and points */
     public record Season(String name, int position, int points, boolean champion) {
     }

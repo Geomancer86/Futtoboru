@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
 import com.rndmodgames.futtoboru.engine.fans.FanMeter;
 import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
+import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
@@ -40,6 +41,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.futtoboru.ui.GroundArt;
 import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -869,6 +871,9 @@ public class MatchPreviewScreenTable extends VisTable {
     private void addSheet(VisTable sheets, Match match, Club club, TeamSheet sheet) {
         SaveGame save = game.getSession().getGame();
         LocalDate date = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+        // STARS-01: another club's men are judged by our club's eyes (null without a club of our own)
+        ClubJudges judges = club != save.getCurrentClub() && save.getCurrentClub() != null
+                ? ClubJudges.of(save, save.getCurrentClub(), Futtoboru.randomOf(game)) : null;
 
         VisTable column = new VisTable(true);
         column.top().left();
@@ -931,11 +936,33 @@ public class MatchPreviewScreenTable extends VisTable {
             VisLabel pos = new VisLabel(LanguageModLoader.getValue(line.slot().labelKey()));
             pos.setColor(UiTheme.color("text.secondary"));
             column.add(pos).left().width(UiTheme.size("preview.col.pos"));
-            column.add(new VisLabel(line.player() != null ? GameFormat.decimal(line.rating(), 1) : "-")).right()
-                    .width(UiTheme.size("preview.col.rating"));
+            column.add(manStars(save, club, line, judges)).left().width(UiTheme.size("preview.col.rating"));
             column.row();
         }
         sheets.add(column).top().left().padLeft(UiTheme.space("md")).padRight(UiTheme.space("md"));
+    }
+
+    /**
+     * STARS-01 (D46): a man of an eleven as stars, the word on hover, never his figure (it was the hidden truth, the
+     * other side's too): our own man fully known in his place (R-04, his rating there); another club's man as our
+     * trainer's (else the club's) eye sees him ({@link ClubJudges#quality}), vaguer the less he has been seen, "no
+     * opinion" when never. The figure beside only with "Show figures" on, for our own men.
+     */
+    private Actor manStars(SaveGame save, Club club, MatchPreviewData.Line line, ClubJudges judges) {
+        if (line.player() == null) {
+            return new VisLabel("");
+        }
+        VisTable cell = new VisTable();
+        boolean own = club == save.getCurrentClub();
+        Perception.Range view = own ? Perception.exact((float) line.rating())
+                : judges != null ? judges.quality(line.player()) : Perception.UNSEEN;
+        PerceptionStars.Rating stars = own ? PerceptionStars.exact((float) line.rating()) : PerceptionStars.of(view);
+        String word = LanguageModLoader.getValue(view.seen() ? Perception.bandKey(view) : "perceive_no_opinion");
+        cell.add(PerceptionCard.starsWithWord(word, stars)).left();
+        if (own && GameOptions.showFigures()) {
+            cell.add(new VisLabel(GameFormat.decimal(line.rating(), 1))).left().padLeft(UiTheme.space("xxs"));
+        }
+        return cell;
     }
 
     /** The last results as W/D/L chips. */
