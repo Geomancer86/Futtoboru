@@ -30,3 +30,14 @@ Sources (English Wikipedia only, normal fetch, no bot checks, no refusals): the 
 1. Italy 1914-1925 (1914-15 Genoa/Northern title, Pro Vercelli 1921-22, Colombo split, 1920 Olympic squad, the Italian Wikipedia pages if reachable).
 2. Italian-language and RSSSF line-ups for the 1898-1914 finals and the 1910-14 internationals (Italy v Hungary, 1912 Stockholm Olympics squads); Casale's 1914 final XI.
 3. Genoa, Milan and Inter players 1900-1914 with births (Pasteur, De Vecchi, Garbutt, Cevenini family, Ferraris) and Italian clubs outside the north (Naples, Palermo, Lipton Cup).
+
+## Fold (R-91, 2026-12-02)
+- `incoming/R-91/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 21 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 32 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

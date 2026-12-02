@@ -21841,5 +21841,765 @@
       "https://en.wikipedia.org/wiki/1909_FA_Cup_final"
     ],
     "notes": "FA Cup final, 24 April 1909, Crystal Palace, attendance 71,401, referee Jim Mason (Staffordshire; some sources name T. P. Campbell): Manchester United 1-0 Bristol City (Sandy Turnbull 22nd); man of the match Billy Meredith. Manchester United (manager Ernest Mangnall, captain Charlie Roberts): Harry Moger; George Stacey, Vince Hayes; Dick Duckworth, Charlie Roberts, Alex Bell; Billy Meredith, Harold Halse, Jimmy Turnbull, Sandy Turnbull, George Wall. Bristol City (manager Harry Thickett): Harry Clay; Archie Annan, Joe Cottle; Pat Hanlin, Billy Wedlock, Arthur Spear; Fred Staniforth, Bob Hardy, Sam Gilligan, Andy Burton, Frank Hilton. The page prints the XIs under swapped headings; assigned by the scorer and the managers. United's route: Brighton and Hove Albion 1-0, Everton 1-0, Blackburn Rovers 6-1, Burnley 3-2 away, semi-final Newcastle United 1-0. City's route: Southampton 1-1 and 2-0, Bury 2-2 and 1-0, Norwich City 2-0, Glossop North End 0-0 and 1-0, semi-final Derby County 1-1 and 2-1. Manchester United's first FA Cup."
+  },
+  {
+    "id": "press-1898-genoa-first-championship-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-05-08",
+    "effective": "1898-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-genoa-first-championship-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898_Italian_Football_Championship",
+      "https://en.wikipedia.org/wiki/Genoa_C.F.C.",
+      "https://en.wikipedia.org/wiki/Internazionale_Torino"
+    ],
+    "notes": "Genoa champions: first Italian championship, one day (8 May 1898) at the Velodromo Umberto I, Turin, referee Adolf Jourdan, four clubs: semi-finals Internazionale Torino 2-1 FBC Torinese (9:00) and Ginnastica Torino 0-2 Genoa (11:00), final Internazionale Torino 1-2 Genoa a.e.t. (15:00, 100 spectators). Conflict: the Genoa club page gives the final as 3-1 a.e.t. (already staged event press-1898-genoa-first-italian-champion); this season page is taken for the semi-finals. No XI on any page."
+  },
+  {
+    "id": "press-1899-genoa-champion-1899",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-04-16",
+    "effective": "1899-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-genoa-champion-1899",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899_Italian_Football_Championship",
+      "https://en.wikipedia.org/wiki/Internazionale_Torino"
+    ],
+    "notes": "Genoa retain the title (second): knockout of four clubs after a Ligurian club (Sampierdarenese area) withdrew: Ginnastica Torino 2-0 FBC Torinese a.e.t. (2 April), Internazionale Torino 2-0 Ginnastica Torino (9 April), final Genoa 3-1 Internazionale Torino on 16 April (Ponte Carrega per the Internazionale Torino page; Albert Weber scored for Internazionale)."
+  },
+  {
+    "id": "press-1900-genoa-champion-1900",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-04-22",
+    "effective": "1900-04-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-genoa-champion-1900",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900_Italian_Football_Championship",
+      "https://en.wikipedia.org/wiki/Football_Club_Torinese"
+    ],
+    "notes": "Genoa third consecutive title: six clubs (Piedmont round robin of FBC Torinese, Juventus, Ginnastica Torino; Genoa 7-0 Sampierdarenese in Liguria; Milan the only Lombard entrant). Semi-final 15 April FBC Torinese 3-0 Milan; final 22 April, Turin: FBC Torinese 1-3 Genoa a.e.t. (1-1 after 90 minutes per the Torinese page). Juventus's first league match (lost 1-0 to Torinese on 11 March 1900) was in the Piedmont round."
+  },
+  {
+    "id": "press-1901-milan-first-title-1901",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-05-05",
+    "effective": "1901-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-milan-first-title-1901",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901_Italian_Football_Championship"
+    ],
+    "notes": "Milan's first title, ending Genoa's run: five clubs (Juventus, Ginnastica Torino, Milan, Mediolanum, Genoa as holder). Qualifying 14 April: Juventus 5-0 Ginnastica Torino, Milan 2-0 Mediolanum; semi-final 28 April Juventus 2-3 Milan; final 5 May at Genoa: Genoa 0-3 Milan a.e.t. Umberto Malvano top scorer with 4."
+  },
+  {
+    "id": "press-1902-genoa-champion-1902",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-04-13",
+    "effective": "1902-04-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-genoa-champion-1902",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Italian_Football_Championship"
+    ],
+    "notes": "Genoa's fourth title: seven clubs. Piedmont round robin of FBC Torinese, Juventus, Audace Torino, Ginnastica Torino (tie-break FBC Torinese 4-1 Juventus); Genoa 3-1 Andrea Doria and 2-0 Mediolanum in Liguria/Lombardy; semi-final 6 April FBC Torinese 3-4 Genoa a.e.t.; final 13 April Genoa 2-0 Milan."
+  },
+  {
+    "id": "press-1903-genoa-champion-1903",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-04-13",
+    "effective": "1903-04-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-genoa-champion-1903",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903_Italian_Football_Championship"
+    ],
+    "notes": "Genoa's fifth title: six clubs; Juventus beat FBC Torinese 5-0, Audace Torino 2-1 and Andrea Doria 7-1 and Milan 2-0 in the semi-final, then lost the final at Genoa 3-0 (13 April)."
+  },
+  {
+    "id": "press-1904-genoa-champion-1904",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-03-27",
+    "effective": "1904-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-genoa-champion-1904",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_Italian_Football_Championship"
+    ],
+    "notes": "Genoa's sixth title: five clubs (Juventus, FBC Torinese, Milan, Andrea Doria, Genoa as holder). Qualifying 6 March: Juventus 3-2 FBC Torinese, Milan 1-0 Andrea Doria; semi-final Milan 1-1 Juventus a.e.t. (13 March), replay Milan 0-3 Juventus (20 March); final 27 March Genoa 1-0 Juventus."
+  },
+  {
+    "id": "press-1905-juventus-first-title-1905",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-juventus-first-title-1905",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Italian_Football_Championship"
+    ],
+    "notes": "Juventus champion, the first title (played at the Velodromo Umberto I). New format after the 1905 FIFA affiliation: two clubs from each of Piedmont, Lombardy and Liguria in home-and-away regional ties (Juventus 4-0 FBC Torinese on aggregate; US Milanese beat Milan 10-9; Genoa beat Andrea Doria 1-0), then a round robin of three (home and away): Juventus 6 points (2W 2D, 9-3), Genoa 5, US Milanese 1. Dates not on the page."
+  },
+  {
+    "id": "press-1906-milan-champion-1906",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-05-06",
+    "effective": "1906-05-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-milan-champion-1906",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906_Italian_Football_Championship"
+    ],
+    "notes": "Milan's second title: Liguria and Lombardy two-legged qualifiers on 7 and 14 January (Genoa 4-1 Andrea Doria; Milan 6-4 US Milanese), Juventus the only Piedmont entrant; three-club round robin ended Milan 5, Juventus 5, Genoa 2. Play-off 29 April, Turin: Juventus 0-0 Milan a.e.t.; 6 May, Milan: Milan 2-0 Juventus (forfeit); Milan declared champion."
+  },
+  {
+    "id": "press-1907-milan-champion-1907",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-01-01",
+    "effective": "1907-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-milan-champion-1907",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907_Italian_Football_Championship"
+    ],
+    "notes": "Milan's third title: regional two-legged ties (Torino 6-2 Juventus; Andrea Doria 4-2 Genoa; Milan 7-0 US Milanese), then a round robin of three: Milan 6 points (10-3), Torino 5, Andrea Doria 1. First season of Torino (founded December 1906). Dates not on the page."
+  },
+  {
+    "id": "press-1908-pro-vercelli-first-title-1908",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-01-01",
+    "effective": "1908-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-pro-vercelli-first-title-1908",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908_Italian_Football_Championship",
+      "https://en.wikipedia.org/wiki/Football_in_Italy"
+    ],
+    "notes": "Pro Vercelli champions, the first title (Coppa Buni): Italian Championship open to Italian players only (the split of the previous November); Pro Vercelli beat Juventus 3-1 on aggregate (1 and 8 March) in Piedmont, Andrea Doria and US Milanese the only entrants of Liguria and Lombardy; round robin Pro Vercelli 6, US Milanese 5, Andrea Doria 1. Juventus won the parallel Federal Championship (foreigners allowed) but it was later annulled. Genoa, Milan and Torino boycotted."
+  },
+  {
+    "id": "press-1909-pro-vercelli-federal-title-1909",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-04-25",
+    "effective": "1909-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-pro-vercelli-federal-title-1909",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909_Italian_Football_Championship",
+      "https://en.wikipedia.org/wiki/Football_in_Italy"
+    ],
+    "notes": "Pro Vercelli win the 1909 Federal Championship (Coppa Oberti; foreigners resident in Italy allowed) by beating US Milanese 4-2 on aggregate (4 and 25 April, legs 2-0 and 2-2) after beating Genoa 4-3 on aggregate in the semi-final; Torino reached Round 2 over Juventus. Top scorer Amilcare Pizzi (9). The FIGC later recognised it as 'Campioni d'Italia 1909'; Juventus won the parallel Italian-only championship, which the FIGC disregarded."
+  },
+  {
+    "id": "press-1910-inter-first-title-1910",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-04-24",
+    "effective": "1910-04-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-inter-first-title-1910",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Prima_Categoria",
+      "https://en.wikipedia.org/wiki/Football_in_Italy"
+    ],
+    "notes": "Internazionale's first title: first round-robin league, nine clubs home and away (16 games each; Ausonia Milano the newcomer, last with 5 points). Inter and Pro Vercelli finished on 25 points; Inter won the play-off 10-3 at Vercelli on 24 April 1910 (Pro Vercelli fielded boys in protest at the date and were punished)."
+  },
+  {
+    "id": "press-1911-pro-vercelli-champion-1911",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-06-18",
+    "effective": "1911-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-pro-vercelli-champion-1911",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Prima_Categoria"
+    ],
+    "notes": "Pro Vercelli's third title: 13 clubs: nine-club northern round robin (Pro Vercelli 27 points, Milan 22, Torino 18) and a four-club Veneto-Emilia group (Vicenza won, Hellas Verona, Bologna, Venezia); national final 11 and 18 June: Pro Vercelli 3-0 and 2-1 (5-1 on aggregate) v Vicenza. Libertas refused to join."
+  },
+  {
+    "id": "press-1912-pro-vercelli-champion-1912",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-05-05",
+    "effective": "1912-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-pro-vercelli-champion-1912",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Prima_Categoria"
+    ],
+    "notes": "Pro Vercelli's fourth title: 14 clubs: ten-club northern round robin (Pro Vercelli 32 points, Milan 31, Genoa 24; Casale admitted through a pre-league tie v Racing Libertas) and a Veneto-Emilia group (Venezia won); final 28 April and 5 May: Venezia 0-6 and 0-7 Pro Vercelli (13-0 aggregate). Top scorer Carlo Rampini (28)."
+  },
+  {
+    "id": "press-1913-pro-vercelli-champion-1913",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-06-01",
+    "effective": "1913-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-pro-vercelli-champion-1913",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Prima_Categoria"
+    ],
+    "notes": "Pro Vercelli's fifth title: expanded to over 30 clubs with Central and Southern sections: three northern groups of six (Piedmont, Liguria-Lombardy, Veneto-Emilia; ten matchdays) (Pro Vercelli 18 points of 8 games, Genoa 13, Milan 12, Casale 11); Lazio won the Lazio group and the Central-Southern knockout (Lazio 3-2 on aggregate over Naples); national final 1 June 1913, Genoa: Pro Vercelli 6-0 Lazio."
+  },
+  {
+    "id": "press-1914-casale-champion-1914",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-07-12",
+    "effective": "1914-07-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-casale-champion-1914",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Prima_Categoria"
+    ],
+    "notes": "Casale's only title: 44 clubs, three northern groups of ten and the top two of each in a final group (Casale 16 points of 10, Genoa 14, Internazionale 11, Juventus 10, Vicenza 9, Hellas Verona 0); Central (Lazio) and Southern (Internazionale Napoli beat Naples) sections; national final 5 and 12 July 1914: Casale 7-1 and 2-0 Lazio (9-1). Top scorer Luigi Cevenini (37)."
+  },
+  {
+    "id": "press-1897-juventus-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-11-01",
+    "effective": "1897-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-juventus-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juventus_FC",
+      "https://en.wikipedia.org/wiki/History_of_Juventus_F.C."
+    ],
+    "notes": "Sport-Club Juventus founded in Turin by students of the Massimo d'Azeglio Lyceum (founding date unknown; 1 November 1897 by convention); renamed Foot-Ball Club Juventus in 1899."
+  },
+  {
+    "id": "press-1899-milan-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-12-18",
+    "effective": "1899-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-milan-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AC_Milan",
+      "https://en.wikipedia.org/wiki/History_of_AC_Milan",
+      "https://en.wikipedia.org/wiki/Herbert_Kilpin"
+    ],
+    "notes": "Milan Foot-Ball and Cricket Club founded in Milan by English expatriates led by Herbert Kilpin (the club says 16 December; the page says the evidence points to 18 December; charter lost)."
+  },
+  {
+    "id": "press-1900-lazio-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-09",
+    "effective": "1900-01-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-lazio-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SS_Lazio"
+    ],
+    "notes": "Societa Podistica Lazio founded in Rome's Prati district; Luigi Bigiarelli chose the eagle emblem. Amateur until 1910."
+  },
+  {
+    "id": "press-1903-pro-vercelli-football",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-08-03",
+    "effective": "1903-08-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-pro-vercelli-football",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Pro_Vercelli_1892",
+      "https://en.wikipedia.org/wiki/History_of_F.C._Pro_Vercelli_1892"
+    ],
+    "notes": "The football section of the gymnastics society Pro Vercelli (founded 1892) played its first official match on 3 August 1903 v Forza e Costanza."
+  },
+  {
+    "id": "press-1905-naples-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-naples-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.S.C._Napoli"
+    ],
+    "notes": "Naples Foot-Ball & Cricket Club founded by the sailor William Poths and Hector Bayon; Amedeo Salsi first president (some sources give 1904)."
+  },
+  {
+    "id": "press-1906-torino-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-12-03",
+    "effective": "1906-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-torino-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Torino_FC",
+      "https://en.wikipedia.org/wiki/Alfred_Dick_(entrepreneur)",
+      "https://en.wikipedia.org/wiki/History_of_Juventus_F.C."
+    ],
+    "notes": "Foot-Ball Club Torino founded at the Voigt brewery, Via Pietro Micca, Turin, by Juventus dissidents led by Alfred Dick with FBC Torinese; first match 16 December 1906 (3-1 v Pro Vercelli); first derby 13 January 1907."
+  },
+  {
+    "id": "press-1907-federal-championship-split",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-11-01",
+    "effective": "1907-11-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-federal-championship-split",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_in_Italy",
+      "https://en.wikipedia.org/wiki/1908_Italian_Football_Championship"
+    ],
+    "notes": "For 1908 the FIF ran an Italian Championship open only to Italian players and a Federal Championship allowing foreigners resident in Italy, to let weaker 'pure Italian' clubs win; Genoa, Milan and Torino boycotted both. Pro Vercelli won the Italian one, Juventus the Federal one (annulled by the FIGC as the 'spurious international' clubs boycotted)."
+  },
+  {
+    "id": "press-1908-inter-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-03-09",
+    "effective": "1908-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-inter-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inter_Milan",
+      "https://en.wikipedia.org/wiki/History_of_AC_Milan"
+    ],
+    "notes": "Football Club Internazionale founded in Milan by a group who left Milan over the signing of foreign players; Giorgio Muggiani spoke on the founding night; Giovanni Paramithiotti first president."
+  },
+  {
+    "id": "press-1909-figc-name-and-championships",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-01-01",
+    "effective": "1909-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-figc-name-and-championships",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation",
+      "https://en.wikipedia.org/wiki/Football_in_Italy",
+      "https://en.wikipedia.org/wiki/1909_Italian_Football_Championship"
+    ],
+    "notes": "At the annual elections in Milan the FIF adopted the name Federazione Italiana Giuoco del Calcio (FIGC) (under half of active clubs, voting by postcard on five names). Both the Italian-only and Federal championships ran again in 1909: most big clubs boycotted only the Italian one; the FIGC later recognised Pro Vercelli (Federal) as 1909 champions and disregarded Juventus (Italian)."
+  },
+  {
+    "id": "press-1909-bologna-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-10-03",
+    "effective": "1909-10-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-bologna-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bologna_F.C._1909"
+    ],
+    "notes": "Bologna FC founded in Bologna by Emilio Arnstein (Austrian), with Carlo Sandoni, Louis Rauch (president), Guido Della Valle and others; first match 20 March 1910 (9-1 v Virtus)."
+  },
+  {
+    "id": "press-1910-italy-france-first-international",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-05-15",
+    "effective": "1910-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-italy-france-first-international",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)",
+      "https://en.wikipedia.org/wiki/Virgilio_Fossati",
+      "https://en.wikipedia.org/wiki/Francesco_Cal%C3%AC",
+      "https://en.wikipedia.org/wiki/Pietro_Lana"
+    ],
+    "notes": "Italy's first official match, Arena Civica, Milan, 4,000 spectators, white shirts, 2-3-5: Italy 6-2 France (Lana 13', 59', 89' pen., Fossati 20', Rizzi 66', Debernardi 82'; France: Bellocq 49', Ducret 62'). XI per the en Italy page: De Simoni; Varisco, Cali; Trere, Fossati, Capello; Debernardi, Rizzi, Cevenini I, Lana, Boiocchi (captain Cali). Clubs of the XI are not on the page; 'Cevenini I' is not identified there (Aldo staged as an assumption). The Fossati page also says he scored."
+  },
+  {
+    "id": "press-1910-italy-hungary-26-may",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-05-26",
+    "effective": "1910-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-italy-hungary-26-may",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)",
+      "https://en.wikipedia.org/wiki/Renzo_De_Vecchi"
+    ],
+    "notes": "Hungary 6-1 Italy at the Millenaris Sporttelep, Budapest (12,000; Rizzi 88'); Renzo De Vecchi's debut as a substitute aged 16."
+  },
+  {
+    "id": "press-1911-marassi-opened",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-01-22",
+    "effective": "1911-01-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-marassi-opened",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris",
+      "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+    ],
+    "notes": "Stadio Marassi, Genoa, officially opened (Genoa v Internazionale in the first match); 20,000 (stadium page) or 25,000 (Genoa page). It hosted Italy v Austria on 22 December 1912 (1-3, 6,000)."
+  },
+  {
+    "id": "press-1912-central-southern-championships",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-10-01",
+    "effective": "1912-10-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-central-southern-championships",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Prima_Categoria",
+      "https://en.wikipedia.org/wiki/SS_Lazio"
+    ],
+    "notes": "For 1912-13 the championship expanded from 14 northern clubs to over 30 with Central (Tuscany, Lazio) and Southern (Campania) tournaments; Lazio and Naples took part; Lazio reached the national final (lost 6-0 to Pro Vercelli) and again in 1913-14 (lost 9-1 to Casale)."
+  },
+  {
+    "id": "press-1914-italy-france-29-march",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-03-29",
+    "effective": "1914-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-italy-france-29-march",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+    ],
+    "notes": "Italy 2-0 France at Campo Torino, Turin (Berardo 46', Cevenini 89'; 15,000); earlier Italy lost 3-4 to France there on 17 March 1912 (Rampini 2, Cevenini; the Felice Milano page says Italy lost 4-3)."
   }
 ]

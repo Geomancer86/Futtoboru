@@ -2662,5 +2662,135 @@
       "https://en.wikipedia.org/wiki/1907%E2%80%9308_Queens_Park_Rangers_F.C._season"
     ],
     "notes": "R-89 minimal record: the 1907-08 QPR season page names the ground as 'New Park Royal'; opening year, capacity, rent and ownership not researched."
+  },
+  {
+    "id": "ponte-carrega-genoa",
+    "name": "Ponte Carrega",
+    "description": "Genoa's football ground after Italians were admitted in 1897 (earlier the Piazza d'Armi at Campasso), in the north-west of the city. Staged site of the 1899 final (16 April 1899: Genoa 3-1 Internazionale Torino) according to the Internazionale Torino page; the 1899 season page names no venue.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Genoa_C.F.C.",
+      "https://en.wikipedia.org/wiki/Internazionale_Torino"
+    ],
+    "notes": "Opening year, capacity and coordinates not read. R-13 noted the ground without details."
+  },
+  {
+    "id": "piazza-d-armi-campasso",
+    "name": "Piazza d'Armi (Campasso)",
+    "description": "Genoa Cricket and Athletic Club's first ground, the Piazza d'Armi in the Campasso area of north-west Genoa, used for cricket and athletics from 1893.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Genoa_C.F.C."
+    ],
+    "notes": "Capacity not read."
+  },
+  {
+    "id": "velodromo-umberto-i",
+    "name": "Velodromo Umberto I",
+    "capacity": 15000,
+    "description": "Cycle track and football ground in Turin's La Crocetta district within the Corso Re Umberto park near the Mauriziano hospital; staged the first Italian championship on 8 May 1898. FBC Torinese played there from April 1900 to 1904, Juventus from 1904 to 1906 (including the 1905 title).",
+    "opened": 1895,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Velodromo_Umberto_I",
+      "https://en.wikipedia.org/wiki/1898_Italian_Football_Championship",
+      "https://en.wikipedia.org/wiki/History_of_Juventus_F.C."
+    ],
+    "notes": "Infobox: opened 1895, closed 1917, capacity 15,000. No demolition date on the page."
+  },
+  {
+    "id": "piazza-d-armi-turin",
+    "name": "Piazza d'Armi (Turin)",
+    "description": "Turin's military parade ground, used by Internazionale Torino, Juventus (until 1908 except 1905 and 1906) and Torino (Lato Ferrovia from January 1911, Lato Crocetta from February 1911). Staged Italy v Belgium on 1 May 1913 (1-0).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Torino_FC",
+      "https://en.wikipedia.org/wiki/Juventus_FC",
+      "https://en.wikipedia.org/wiki/Internazionale_Torino"
+    ],
+    "notes": "Opening year and capacity not read; the pages differ on how it split into pitches. The 'Campo di Corso Marsiglia' of the brief is not confirmed by any page read (Torino and Juventus pages do not mention it); not staged."
+  },
+  {
+    "id": "campo-corso-sebastopoli",
+    "name": "Campo di Corso Sebastopoli",
+    "description": "Juventus's pitch for internal competitions from 1909 to 1922.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juventus_FC"
+    ],
+    "notes": "Opening year and capacity not read."
+  },
+  {
+    "id": "stradale-stupinigi",
+    "name": "Campo di Stradale Stupinigi",
+    "description": "Torino's ground from late 1913; requisitioned for military use when the war began.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Torino_FC"
+    ],
+    "notes": "Capacity not read."
+  },
+  {
+    "id": "stadio-marassi-genoa",
+    "name": "Stadio Marassi",
+    "capacity": 25000,
+    "description": "Genoa's stadium, officially opened on 22 January 1911 (first match Genoa v Internazionale); later named Stadio Luigi Ferraris. Staged Italy's internationals of 22 December 1912 (1-3 v Austria) and 5 April 1914 (1-1 v Switzerland); the 1913 final (Pro Vercelli 6-0 Lazio, 1 June 1913) is placed in Genoa.",
+    "opened": 1911,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stadio_Luigi_Ferraris",
+      "https://en.wikipedia.org/wiki/Genoa_C.F.C.",
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Prima_Categoria"
+    ],
+    "notes": "Capacity 25,000 on the Genoa page, 20,000 'at first' on the stadium page (conflict). Coordinates 44.41639, 8.95250 (stadium page)."
+  },
+  {
+    "id": "arena-civica-milano",
+    "name": "Arena Civica",
+    "description": "Milan's civic arena; hosted Italy's first official match on 15 May 1910 (Italy 6-2 France, 4,000 spectators), Italy v Hungary 6 January 1911, v Switzerland 7 May 1911 and v Austria 11 January 1914 (15,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation",
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+    ],
+    "notes": "Opening year and capacity not read (the dedicated page 404ed)."
+  },
+  {
+    "id": "campo-acquabella",
+    "name": "Campo di Acquabella",
+    "description": "Milan's pitch from 1903 to 1905, with a raised bank for spectators.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AC_Milan"
+    ],
+    "notes": "Exact site not read."
+  },
+  {
+    "id": "campo-porta-monforte",
+    "name": "Campo di Porta Monforte",
+    "description": "Milan's ground from 1906 to 1914, with a ticket office and wooden stands.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AC_Milan"
+    ],
+    "notes": "Capacity not read."
+  },
+  {
+    "id": "campo-trotter-milano",
+    "name": "Campo Trotter",
+    "description": "Milan's first pitch, on the site where Milan Central railway station was later built; no dressing rooms or stands.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AC_Milan"
+    ],
+    "notes": "Years of use not read."
+  },
+  {
+    "id": "stadio-natale-palli",
+    "name": "Stadio Natale Palli",
+    "capacity": 5600,
+    "description": "Casale's ground in Casale Monferrato, capacity 5,600 (current figure on the club page).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Casale_F.B.C."
+    ],
+    "notes": "Opening year not read; the 1914 final-round matches at Casale are not dated on the pages read."
+  },
+  {
+    "id": "campo-torino-turin",
+    "name": "Campo Torino",
+    "description": "Turin ground named on the results page as venue of Italy's matches v France on 17 March 1912 (3-4) and 29 March 1914 (2-0).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+    ],
+    "notes": "Probably Torino's Piazza d'Armi/Stupinigi ground; not confirmed."
   }
 ]
