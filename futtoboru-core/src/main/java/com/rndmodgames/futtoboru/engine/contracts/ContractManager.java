@@ -324,6 +324,7 @@ public class ContractManager {
         c.setOfferSentDate(null);
         c.setRefusalReason(null);
         c.setRefusalShillings(null);
+        c.setRefusalClub(null);
         return true;
     }
 
@@ -354,6 +355,7 @@ public class ContractManager {
         c.setOfferSentDate(null);
         c.setRefusalReason(null);
         c.setRefusalShillings(null);
+        c.setRefusalClub(null);
         return more;
     }
 
@@ -434,18 +436,33 @@ public class ContractManager {
      */
     private void answer(Club club, Player p, PlayerContract c, int season, LocalDate today) {
         ContractBand band = bandOf(club, season + 1);
-        int age = ContractTerms.age(p, today);
         BigDecimal asking = ContractTerms.askingWage(p, band, today);
-        double chance = ContractTerms.acceptChance(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking, age);
+        // RET-02f: the one function the terms panel's word reads too (how he was treated moves it)
+        ContractTerms.Odds odds = ContractTerms.odds(game(), club, p, c, asking, today);
         RandomSource rng = random().fork("contracts:answer:" + season + ":" + c.getPlayerId());
-        c.setAnswer(ContractTerms.accepts(chance, rng) ? PlayerContract.Answer.ACCEPTED : PlayerContract.Answer.DECLINED);
-        // RET-01: why he said no, for the retained list
-        c.setRefusalReason(c.getAnswer() == PlayerContract.Answer.DECLINED
-                ? ContractTerms.refusalReason(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking) : null);
+        c.setAnswer(ContractTerms.accepts(odds.chance(), rng) ? PlayerContract.Answer.ACCEPTED
+                : PlayerContract.Answer.DECLINED);
+        // RET-01 / RET-02f: why he said no (the largest term against him), for the row and the letter
+        c.setRefusalReason(c.getAnswer() == PlayerContract.Answer.DECLINED ? refusalCause(c, odds, band) : null);
+        c.setRefusalClub(ContractTerms.REFUSED_ELSEWHERE.equals(c.getRefusalReason()) ? odds.courtedBy() : null);
         // RET-02e: the sum he named, kept so the row says what the letter said on any later day
         int more = ContractTerms.REFUSED_WAGE.equals(c.getRefusalReason())
                 ? ContractTerms.wantsMore(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking) : 0;
         c.setRefusalShillings(more > 0 ? more : null);
+    }
+
+    /**
+     * RET-02f: the reason a refusal gives: a professional who declines a second time with the wage offered at the
+     * band's ceiling will not stay on any terms the club can pay; otherwise the largest term against him.
+     */
+    static String refusalCause(PlayerContract c, ContractTerms.Odds odds, ContractBand band) {
+        if (!c.isAmateur() && c.getOffers() >= 2 && band != null) {
+            int ceiling = ContractBand.shillings(band.getSeasonWageMax());
+            if (ceiling > 0 && ContractBand.shillings(RetainedTerms.offeredWage(c)) >= ceiling) {
+                return ContractTerms.REFUSED_WILL_NOT_STAY;
+            }
+        }
+        return odds.cause();
     }
 
     // ------------------------------------------------------------------------------------------- the rollover
@@ -1086,12 +1103,20 @@ public class ContractManager {
         return LanguageModLoader.format("contracts_terms", Money.format(c.getWeeklyWage()));
     }
 
+    /** RET-02f: the sentence of each reason with no sum or club in it */
+    static final java.util.Map<String, String> REFUSAL_KEYS = java.util.Map.of(
+            ContractTerms.REFUSED_SPIRITS, "retained_answer_declined_spirits",
+            ContractTerms.REFUSED_PLACE, "retained_answer_declined_place",
+            ContractTerms.REFUSED_SUMMER, "retained_answer_declined_summer",
+            ContractTerms.REFUSED_WILL_NOT_STAY, "retained_answer_declined_will_not_stay");
+
     /**
      * RET-02e (RETAINED_LIST.md 5): the sentence of a man's answer to the terms sent, reason first, the one function
      * the replies letter, the retained list's row and the settled summary all use: "Holmes declines: he wants 5s more
      * a week.", "Ross declines though the terms are fair: he has terms from another club.", "Brown accepts: 30s a
      * week, 15s in summer.". Built from what the engagement holds (his answer, the terms offered, the refusal reason
-     * and the sum he named), so it reads the same on any day.
+     * and the sum he named, the club whose terms he has), so it reads the same on any day. RET-02f adds his spirits,
+     * his place, a summer cut and "he will not stay on any terms we can pay".
      *
      * @return the sentence, or "" while he has not answered
      */
@@ -1112,10 +1137,14 @@ public class ContractManager {
                     : LanguageModLoader.format("retained_answer_declined_wage_plain", name);
         }
         if (ContractTerms.REFUSED_ELSEWHERE.equals(reason)) {
+            if (c.getRefusalClub() != null) { // RET-02f: another club's approach, named
+                return LanguageModLoader.format("retained_answer_declined_elsewhere_named", name, c.getRefusalClub());
+            }
             return LanguageModLoader.format(c.isAmateur() ? "retained_answer_declined_amateur"
                     : "retained_answer_declined_elsewhere", name);
         }
-        return LanguageModLoader.format("retained_answer_declined", name);
+        String key = reason != null ? REFUSAL_KEYS.get(reason) : null; // RET-02f: spirits, place, summer cut, will not stay
+        return LanguageModLoader.format(key != null ? key : "retained_answer_declined", name);
     }
 
     /** {@link #replyLine(String, PlayerContract)} for a man by his full name */

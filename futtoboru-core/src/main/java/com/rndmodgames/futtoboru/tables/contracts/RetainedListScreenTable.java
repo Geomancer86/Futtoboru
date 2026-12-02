@@ -378,7 +378,8 @@ public class RetainedListScreenTable extends VisTable {
         switch (RetainedTerms.stateOf(c)) {
             case DRAFTED:
                 return LanguageModLoader.format("retained_row_drafted", offerTerms(c),
-                        text(RetainedTerms.likelyKey(RetainedTerms.chance(c, asking, ContractTerms.age(p, today)))));
+                        text(RetainedTerms.likelyKey(RetainedTerms.chance(game.getSession().getGame(), currentClub,
+                                p, c, asking, today))));
             case SENT:
                 return LanguageModLoader.format("retained_row_sent",
                         ContractManager.formatDate(c.getOfferSentDate().toLocalDate()));
@@ -598,7 +599,7 @@ public class RetainedListScreenTable extends VisTable {
         }
         if (state == RetainedTerms.RowState.UNDECIDED || state == RetainedTerms.RowState.DRAFTED
                 || state == RetainedTerms.RowState.DECLINED || state == RetainedTerms.RowState.SENT) {
-            double chance = RetainedTerms.chance(c, asks, ContractTerms.age(p, today));
+            double chance = RetainedTerms.chance(game.getSession().getGame(), currentClub, p, c, asks, today);
             String word = text(RetainedTerms.likelyKey(chance));
             String line = com.rndmodgames.futtoboru.system.GameOptions.showFigures()
                     ? LanguageModLoader.format("retained_terms_likely_figure", word, Math.round(chance * 100))

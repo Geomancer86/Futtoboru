@@ -118,6 +118,9 @@ class ContractSeasonTests extends BaseTest {
         LocalDateTime may = LocalDateTime.of(1889, 5, 1, 4, 0);
         game.setGameDate(may);
         contracts.afterDay(may);
+        // RET-02f re-pin: more of Preston's men now decline (spirits, place), so the player's club, which signs only
+        // through the committee's proposal (BUG-12), is short until the proposal is answered: agree to it
+        contracts.answerProposal(null, false);
         assertEquals(Integer.valueOf(1889), game.getContractsSeason());
         assertFalse(game.getFreeAgents().isEmpty(), "men not retained or who declined are free agents");
 

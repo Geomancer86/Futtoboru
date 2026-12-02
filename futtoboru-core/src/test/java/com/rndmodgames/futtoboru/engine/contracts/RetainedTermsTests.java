@@ -200,10 +200,11 @@ public class RetainedTermsTests extends BaseTest {
         assertEquals("retained_likely_doubtful", RetainedTerms.likelyKey(0.4));
         assertEquals("retained_likely_refuse", RetainedTerms.likelyKey(0.1));
         contracts.offerAsking(mine, pro);
-        int age = ContractTerms.age(proMan, APRIL.toLocalDate());
-        String asked = RetainedTerms.likelyKey(RetainedTerms.chance(pro, asking(proMan), age));
+        String asked = RetainedTerms.likelyKey(RetainedTerms.chance(world.game, mine, proMan, pro, asking(proMan),
+                APRIL.toLocalDate()));
         contracts.changeOfferedWage(mine, pro, -15);
-        String cut = RetainedTerms.likelyKey(RetainedTerms.chance(pro, asking(proMan), age));
+        String cut = RetainedTerms.likelyKey(RetainedTerms.chance(world.game, mine, proMan, pro, asking(proMan),
+                APRIL.toLocalDate()));
         assertEquals("retained_likely_certain", asked, "what he asks: he will sign");
         assertFalse(asked.equals(cut), "a cut of 15s changes the word");
     }
