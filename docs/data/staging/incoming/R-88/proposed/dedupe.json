@@ -1,0 +1,119 @@
+[
+  {
+    "keep": "john-anderson-1865-3",
+    "drop": "john-anderson-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Anderson_(footballer,_born_1881)"
+    ],
+    "notes": "R-88: Wikipedia page John Anderson (footballer, born 1881) puts one man at falkirk, heart-of-midlothian (year only; page names Dunfermline Athletic, Heart of Midlothian, Falkirk); same birth applied to both ids in staging_corrections.json."
+  },
+  {
+    "keep": "thomas-gilchrist-1865",
+    "drop": "thomas-gilchrist-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer)"
+    ],
+    "notes": "R-88: Wikipedia page Thomas Gilchrist (footballer) puts one man at motherwell, third-lanark (page names Third Lanark, Heart of Midlothian, Rangers, Kilmarnock, Motherwell); same birth applied to both ids in staging_corrections.json."
+  },
+  {
+    "keep": "thomas-gilchrist-1865",
+    "drop": "tom-gilchrist-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer)"
+    ],
+    "notes": "R-88: Wikipedia page Thomas Gilchrist (footballer) puts one man at heart-of-midlothian, third-lanark (page names Third Lanark, Heart of Midlothian, Rangers, Kilmarnock, Motherwell); same birth applied to both ids in staging_corrections.json."
+  },
+  {
+    "keep": "thomas-gilchrist-1865",
+    "drop": "tom-gilchrist-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Gilchrist_(footballer)"
+    ],
+    "notes": "R-88: Wikipedia page Thomas Gilchrist (footballer) puts one man at rangers, third-lanark (page names Third Lanark, Heart of Midlothian, Rangers, Kilmarnock, Motherwell); same birth applied to both ids in staging_corrections.json."
+  },
+  {
+    "keep": "thomas-findlay-1865-2",
+    "drop": "thomas-findlay-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Findlay"
+    ],
+    "notes": "R-88: Wikipedia page Tom Findlay puts one man at hibernian, motherwell (page names Kilmarnock, Motherwell, Port Glasgow Athletic); same birth applied to both ids in staging_corrections.json."
+  },
+  {
+    "keep": "william-allan-1865",
+    "drop": "william-allan-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Allan_(footballer,_born_1880)"
+    ],
+    "notes": "R-88: Wikipedia page William Allan (footballer, born 1880) puts one man at falkirk, hibernian (year only; page names East Stirlingshire, Falkirk, Hibernian); same birth applied to both ids in staging_corrections.json."
+  },
+  {
+    "keep": "andrew-donaldson-1865",
+    "drop": "andrew-donaldson-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Donaldson_(Scottish_footballer)"
+    ],
+    "notes": "R-88: Wikipedia page Andrew Donaldson (Scottish footballer) puts one man at celtic, motherwell (page names Motherwell, Airdrieonians, Celtic, Third Lanark); same birth applied to both ids in staging_corrections.json."
+  },
+  {
+    "keep": "patrick-travers-1865-2",
+    "drop": "patrick-travers-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paddy_Travers"
+    ],
+    "notes": "R-88: Wikipedia page Paddy Travers puts one man at aberdeen, celtic (page names Barnsley, Clyde (Celtic and Aberdeen by category)); same birth applied to both ids in staging_corrections.json."
+  },
+  {
+    "keep": "robert-templeton-1865-2",
+    "drop": "robert-templeton-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+    ],
+    "notes": "R-88: Wikipedia page Bobby Templeton (footballer, born 1880) puts one man at celtic, kilmarnock (page names Aston Villa, Newcastle United, Woolwich Arsenal, Celtic, Kilmarnock, Fulham); same birth applied to both ids in staging_corrections.json."
+  },
+  {
+    "keep": "donald-colman-1865",
+    "drop": "donald-colman-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_Colman"
+    ],
+    "notes": "R-88: Wikipedia page Donald Colman puts one man at aberdeen, motherwell (page names Aberdeen); same birth applied to both ids in staging_corrections.json."
+  },
+  {
+    "keep": "alex-barrie-1865-2",
+    "drop": "alex-barrie-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Barrie"
+    ],
+    "notes": "R-88: Wikipedia page Alex Barrie puts one man at kilmarnock, rangers (page names Kilmarnock, Rangers, St Bernard's, Sunderland); same birth applied to both ids in staging_corrections.json."
+  },
+  {
+    "keep": "john-alexander-goodwin-1865",
+    "drop": "john-goodwin-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Goodwin_(footballer)"
+    ],
+    "notes": "R-88: Wikipedia page John Goodwin (footballer) puts one man at kilmarnock, rangers (page names Rangers); same birth applied to both ids in staging_corrections.json."
+  },
+  {
+    "keep": "thomas-henry-atherton-1865",
+    "drop": "thomas-henry-atherton-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Atherton"
+    ],
+    "notes": "R-88: Wikipedia (Tommy Atherton, b. 8 Jan 1879) names Partick Thistle then Motherwell; the Motherwell 1904-05 line-up (page 190412311) names Thomas Henry Atherton, so the new -2 id is the staged man."
+  }
+]
