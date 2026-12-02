@@ -1,0 +1,777 @@
+[
+  {
+    "id": "patricio-barron-browne-1865",
+    "firstName": "Patricio Barron",
+    "lastName": "Browne",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Patricio_Browne",
+      "https://albicelestes.com/1906/argentina-uruguay"
+    ],
+    "notes": "Alumni defender/half (pl Wikipedia: Flores to 1903, Alumni 1905?-1910); 8 caps 1905-1910. Spelling Barron or Barrow Browne. Played Flores 1903 (RSSSF 1903), Alumni 1905-06. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "arnoldo-pencliffe-watson-hutton-1886",
+    "firstName": "Arnoldo Pencliffe",
+    "lastName": "Watson Hutton",
+    "born": "1886-08-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arnoldo_Watson_Hutton",
+      "https://albicelestes.com/1906/argentina-uruguay"
+    ],
+    "notes": "Born 20 Aug 1886 in Buenos Aires (en Wikipedia); Alumni 1902-1911, Belgrano Athletic 1911-14; forward, top scorer of Alumni in 1910 with 13 goals; Argentina caps from 21 Oct 1906. Son of Alexander Watson Hutton (alexander-watson-hutton-1853)."
+  },
+  {
+    "id": "harold-james-henman-1879",
+    "firstName": "Harold James",
+    "lastName": "Henman",
+    "born": "1879-01-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/H%C3%A9ctor_Henman",
+      "https://albicelestes.com/1906/argentina-uruguay"
+    ],
+    "notes": "Born 5 Jan 1879 in Oxford (pl Wikipedia); Alumni 1906, Argentina's single cap 21 Oct 1906 (also unofficial South Africa matches)."
+  },
+  {
+    "id": "wilfredo-a-stocks-1883",
+    "firstName": "Wilfredo A.",
+    "lastName": "Stocks",
+    "born": "1883-04-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Wilfredo_Stocks",
+      "https://albicelestes.com/1906/argentina-uruguay"
+    ],
+    "notes": "Born 5 Apr 1883 in Nottingham (pl Wikipedia); Quilmes 1905, Rosario Central 1905-07?, Belgrano Athletic; one cap 21 Oct 1906. A W. Stocks played for Barracas Athletic in 1902 (RSSSF), probably the same man (unsure)."
+  },
+  {
+    "id": "ricardo-l-coulthurst-1865",
+    "firstName": "Ricardo L.",
+    "lastName": "Coulthurst",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Ricardo_Coulthurst",
+      "https://albicelestes.com/1906/argentina-uruguay"
+    ],
+    "notes": "Quilmes goalkeeper; one cap, 21 Oct 1906 (RSSSF spells Robert Lawrence Coulthurs and lists him in goal on 15 Aug 1906, which albicelestes and pl Wikipedia contradict). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "zenon-diaz-1880",
+    "firstName": "Zenon",
+    "lastName": "Diaz",
+    "born": "1880-12-31",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Zen%C3%B3n_D%C3%ADaz",
+      "https://albicelestes.com/1906/uruguay-argentina"
+    ],
+    "notes": "Born 31 Dec 1880 in San Marcos (pl Wikipedia); Rosario Central 1903-1919; 6 caps 1906-1916."
+  },
+  {
+    "id": "jose-tristan-gonzalez-1865",
+    "firstName": "Jose Tristan",
+    "lastName": "Gonzalez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Trist%C3%A1n_Gonz%C3%A1lez",
+      "https://albicelestes.com/1906/uruguay-argentina"
+    ],
+    "notes": "Estudiantes forward, one cap and one goal (85', 15 Aug 1906 v Uruguay). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "armando-guillermo-ginocchio-1865",
+    "firstName": "Armando Guillermo",
+    "lastName": "Ginocchio",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Armando_Ginocchio",
+      "https://albicelestes.com/1907/argentina-uruguay"
+    ],
+    "notes": "Estudiantes then Newell's Old Boys; 5 caps 1907-1910. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "arturo-godfrey-jacobs-1865",
+    "firstName": "Arturo Godfrey",
+    "lastName": "Jacobs",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Arturo_Jacobs",
+      "https://albicelestes.com/1907/argentina-uruguay",
+      "https://www.rsssf.org/tablesa/arg1906.html"
+    ],
+    "notes": "Lomas 1904-06 (played Lomas in the 1906 final), Alumni 1907-12, Belgrano 1913; 8 caps 1907-1913. RSSSF spells Arthur Godfrey Jacobs. Not the same man as lawrence-jacobs or frederick-henry-jacobs (staged). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "haroldo-mcdonald-grant-1865",
+    "firstName": "Haroldo McDonald",
+    "lastName": "Grant",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Haroldo_Grant",
+      "https://albicelestes.com/1907/argentina-uruguay",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Belgrano Athletic, champion 1908; 6 caps 1907-1911. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "ricardo-bernardo-pertino-1865",
+    "firstName": "Ricardo Bernardo",
+    "lastName": "Pertino",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1907/argentina-uruguay",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Argentina 15 Aug 1907 (RSSSF full name). No pl Wikipedia page found. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "jose-claudio-susan-1865",
+    "firstName": "Jose Claudio",
+    "lastName": "Susan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Jos%C3%A9_Sus%C3%A1n",
+      "https://albicelestes.com/1907/argentina-uruguay",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Estudiantes 1905-1912; 2 caps (15 Aug 1907, 4 Oct 1908). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "maximiliano-antonio-susan-1888",
+    "firstName": "Maximiliano Antonio",
+    "lastName": "Susan",
+    "born": "1888-06-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Maximiliano_Sus%C3%A1n",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born 19 Jun 1888 (pl Wikipedia, no place); Estudiantes 1907-1915 (Alumni 1911); 22 caps and 8 goals 1908-1913. Brother of Jose Susan probably (unsure)."
+  },
+  {
+    "id": "ricardo-santiago-malbran-1865",
+    "firstName": "Ricardo Santiago",
+    "lastName": "Malbran",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Ricardo_Malbr%C3%A1n",
+      "https://albicelestes.com/1907/uruguay-argentina",
+      "https://www.rsssf.org/tablesa/arg1907.html"
+    ],
+    "notes": "San Isidro; 2 caps, 2 goals (both on 6 Oct 1907 at Montevideo). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "carlos-tomas-wilson-1889",
+    "firstName": "Carlos Tomas",
+    "lastName": "Wilson",
+    "born": "1889",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Carlos_Tom%C3%A1s_Wilson",
+      "https://albicelestes.com/1907/uruguay-argentina"
+    ],
+    "notes": "Born 1889 in Rosario (pl Wikipedia, year only); San Isidro 1907-1916; goalkeeper, 25 caps from 1907."
+  },
+  {
+    "id": "colin-campbell-1883",
+    "firstName": "Colin",
+    "lastName": "Campbell",
+    "born": "1883-02-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Colin_Campbell_(pi%C5%82karz_argenty%C5%84ski)",
+      "https://albicelestes.com/1907/uruguay-argentina"
+    ],
+    "notes": "Born 10 Feb 1883 in Buenos Aires (pl Wikipedia); Estudiantes; one cap, 6 Oct 1907. Chilean international Colin Campbell (1910 matches) is another man (unsure)."
+  },
+  {
+    "id": "guillermo-r-ross-1865",
+    "firstName": "Guillermo R.",
+    "lastName": "Ross",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Guillermo_Ross",
+      "https://albicelestes.com/1907/uruguay-argentina",
+      "https://www.rsssf.org/tablesa/arg1907.html"
+    ],
+    "notes": "Alumni; one cap, 6 Oct 1907; in Alumni XI v San Isidro, 22 Sep 1907. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "juan-antonio-murray-1865",
+    "firstName": "Juan Antonio",
+    "lastName": "Murray",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1907/uruguay-argentina",
+      "https://albicelestes.com/1909/uruguay-argentina"
+    ],
+    "notes": "Argentina 6 Oct 1907 and 19 Sep 1909 (albicelestes). No pl Wikipedia page found. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "juan-h-wood-1865",
+    "firstName": "Juan H.",
+    "lastName": "Wood",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Juan_Wood",
+      "https://albicelestes.com/1907/uruguay-argentina"
+    ],
+    "notes": "Belgrano Athletic; one cap, 6 Oct 1907. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "charles-whaley-1865",
+    "firstName": "Charles",
+    "lastName": "Whaley",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1907/uruguay-argentina"
+    ],
+    "notes": "Argentina 6 Oct 1907 (albicelestes only). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "lucio-burgos-1865",
+    "firstName": "Lucio",
+    "lastName": "Burgos",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1908/brazil-argentina",
+      "https://www.rsssf.org/tablesa/arg1907.html"
+    ],
+    "notes": "San Isidro forward (RSSSF 1907 line-up); two goals v the Rio XI, 9 Jul 1908 (unofficial). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "guillermo-campbell-1865",
+    "firstName": "Guillermo",
+    "lastName": "Campbell",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1908/brazil-argentina"
+    ],
+    "notes": "Goalkeeper v the Rio XI, 9 Jul 1908 (unofficial); albicelestes only. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "luis-vernet-amadeo-1865",
+    "firstName": "Luis (Jose Luis Alberto)",
+    "lastName": "Vernet Amadeo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1908/uruguay-argentina",
+      "https://rsssf.org/tablesl/lipton.html",
+      "https://www.rsssf.org/tablesa/arg1907.html"
+    ],
+    "notes": "San Isidro half (RSSSF 1907); Argentina 1908-1910. RSSSF full name Jose Luis Alberto Vernet Amadeo; albicelestes Luis. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "martin-jose-murphy-1890",
+    "firstName": "Martin Jose",
+    "lastName": "Murphy",
+    "born": "1890",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Mart%C3%ADn_Murphy",
+      "https://albicelestes.com/1908/uruguay-argentina"
+    ],
+    "notes": "Born 1890 in Argentina (pl Wikipedia, year only); Belgrano Athletic; 3 caps 1908-1910."
+  },
+  {
+    "id": "juan-rossi-1865",
+    "firstName": "Juan",
+    "lastName": "Rossi",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Juan_Rossi",
+      "https://albicelestes.com/1908/uruguay-argentina",
+      "https://www.rsssf.org/tablesa/arg1907.html"
+    ],
+    "notes": "San Isidro (Juan A. per pl Wikipedia, Juan S. in RSSSF 1907); 3 caps 1908-1913. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "jose-viale-1890",
+    "firstName": "Jose N.",
+    "lastName": "Viale",
+    "born": "1890-02",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Jos%C3%A9_Viale",
+      "https://albicelestes.com/1908/uruguay-argentina",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born Feb 1890 in Argentina (pl Wikipedia, month only); Newell's Old Boys 1905-1915; 19 caps and 8 goals 1908-1915."
+  },
+  {
+    "id": "haroldo-t-ratcliff-1865",
+    "firstName": "Haroldo T.",
+    "lastName": "Ratcliff",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Haroldo_Ratcliff",
+      "https://www.rsssf.org/tablesa/arg1904.html",
+      "https://albicelestes.com/1908/argentina-uruguay"
+    ],
+    "notes": "Belgrano Athletic about 1901-1910 (champion 1904 and 1908), in the 1904 title XI; 2 caps (1901 unofficial, 13 Sep 1908). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "eduardo-rothschild-1865",
+    "firstName": "Eduardo",
+    "lastName": "Rothschild",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Eduardo_Rothschild",
+      "https://albicelestes.com/1909/argentina-uruguay"
+    ],
+    "notes": "San Isidro; 3 caps 1909-1910. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "harold-lloyd-1865",
+    "firstName": "Harold",
+    "lastName": "Lloyd",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Harold_Lloyd_(pi%C5%82karz)",
+      "https://albicelestes.com/1909/uruguay-argentina"
+    ],
+    "notes": "Quilmes; one cap, 19 Sep 1909. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "jb-sheridan-1865",
+    "firstName": "J. B.",
+    "lastName": "Sheridan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1909/uruguay-argentina",
+      "https://albicelestes.com/1910/chile-argentina"
+    ],
+    "notes": "Argentina 19 Sep 1909 and 11 Sep 1910 (albicelestes only). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "elias-fernandez-1891",
+    "firstName": "Elias",
+    "lastName": "Fernandez",
+    "born": "1891",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/El%C3%ADas_Fern%C3%A1ndez",
+      "https://albicelestes.com/1909/uruguay-argentina",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born 1891 in Argentina (pl Wikipedia, year only); River Plate 1908-1911, San Isidro 1912-17; 15-16 caps 1909-1916."
+  },
+  {
+    "id": "james-henry-lawrie-1865",
+    "firstName": "James Henry",
+    "lastName": "Lawrie",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Henry_Lawrie",
+      "https://albicelestes.com/1909/argentina-uruguay-2",
+      "https://www.rsssf.org/tablesa/arg1906.html"
+    ],
+    "notes": "Lomas Athletic 1904?-1906 (in the 1906 final XI), Alumni 1907-1911 (RSSSF 22 Sep 1907 XI); 3 caps and 1 goal 1909-1911 (goal v Chile, 11 Sep 1910). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "juan-enrique-hayes-1891",
+    "firstName": "Juan Enrique (Harry)",
+    "lastName": "Hayes",
+    "born": "1891-01-20",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Harry_Hayes",
+      "https://albicelestes.com/1910/argentina-chile",
+      "https://rsssf.org/tablesl/lipton.html"
+    ],
+    "notes": "Born 20 Jan 1891 in Rosario, died 25 Jul 1976 (pl Wikipedia); Rosario Central 1907-1926; 21 caps and 8 goals; forward, spelt J. E. Hayes by en Wikipedia.",
+    "knownAs": "Harry"
+  },
+  {
+    "id": "enrique-rojo-1865",
+    "firstName": "Enrique",
+    "lastName": "Rojo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Enrique_Rojo",
+      "https://albicelestes.com/1910/argentina-chile"
+    ],
+    "notes": "Estudiantes goalkeeper; one cap, 27 May 1910. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "santiago-pio-gallino-1865",
+    "firstName": "Santiago Pio",
+    "lastName": "Gallino",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Santiago_Gallino",
+      "https://albicelestes.com/1910/argentina-chile",
+      "https://www.rsssf.org/tablesa/arg1907.html"
+    ],
+    "notes": "Gimnasia y Esgrima (in San Isidro's 22 Sep 1907 XI per RSSSF); 3 caps in 1910. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "alejandro-anibal-arturo-chiappe-1889",
+    "firstName": "Alejandro Anibal Arturo",
+    "lastName": "Chiappe",
+    "born": "1889-03-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Arturo_Chiappe",
+      "https://albicelestes.com/1910/argentina-chile"
+    ],
+    "notes": "Born 24 Mar 1889 in Buenos Aires (pl Wikipedia); River Plate 1908-1920; 13 caps 1910-1916.",
+    "knownAs": "Arturo"
+  },
+  {
+    "id": "manuel-paulino-gonzalez-1891",
+    "firstName": "Manuel Paulino",
+    "lastName": "Gonzalez",
+    "born": "1891",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Manuel_Paulino_Gonz%C3%A1lez",
+      "https://albicelestes.com/1910/argentina-chile"
+    ],
+    "notes": "Born 1891 in Argentina (pl Wikipedia, year only); Newell's Old Boys; 11 caps and 7 goals 1910-1913."
+  },
+  {
+    "id": "juan-olegario-gil-1865",
+    "firstName": "Juan Olegario",
+    "lastName": "Gil",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Juan_Olegario_Gil",
+      "https://albicelestes.com/1910/chile-argentina",
+      "https://www.rsssf.org/tablesa/arg1907.html"
+    ],
+    "notes": "San Isidro about 1907-1911; one cap, 11 Sep 1910. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "juan-jose-rithner-1890",
+    "firstName": "Juan Jose",
+    "lastName": "Rithner",
+    "born": "1890-01-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Juan_Jos%C3%A9_Rithner",
+      "https://albicelestes.com/1910/argentina-uruguay-2"
+    ],
+    "notes": "Born 5 Jan 1890 in Argentina (pl Wikipedia); Porteno from 1907 (champion 1912, 1914); goalkeeper, 10 caps 1910-1916."
+  },
+  {
+    "id": "tomas-gonzalez-1865",
+    "firstName": "Tomas",
+    "lastName": "Gonzalez",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1910/argentina-uruguay-2",
+      "https://www.rsssf.org/tablesa/arg1905.html"
+    ],
+    "notes": "Argentina 13 and 27 Nov 1910 (albicelestes); a Tomas Gonzalez played for Atletico Estudiantes in 1905 (RSSSF) (probably the same man, unsure). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "patricio-dillon-1865",
+    "firstName": "Patricio",
+    "lastName": "Dillon",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1902.html",
+      "https://www.rsssf.org/tablesa/arg1903.html"
+    ],
+    "notes": "Alumni forward in the RSSSF 1902 and 1903 line-ups. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "n-c-lea-1865",
+    "firstName": "N. C.",
+    "lastName": "Lea",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1903.html"
+    ],
+    "notes": "Alumni defender, RSSSF 5 Jul 1903 (Flores 0-10 Alumni). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "d-simmons-1865",
+    "firstName": "D.",
+    "lastName": "Simmons",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1903.html"
+    ],
+    "notes": "Alumni half, RSSSF 5 Jul 1903. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "f-jordan-1865",
+    "firstName": "F.",
+    "lastName": "Jordan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1903.html"
+    ],
+    "notes": "Alumni forward, RSSSF 5 Jul 1903 (printed Jordan with an accent). Not W. A. or H. H. Jordan (staged). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "eduardo-curran-1865",
+    "firstName": "Eduardo",
+    "lastName": "Curran",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1903.html"
+    ],
+    "notes": "Alumni forward, RSSSF 5 Jul 1903. Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "t-duncan-1865",
+    "firstName": "T.",
+    "lastName": "Duncan",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1907.html"
+    ],
+    "notes": "Alumni goalkeeper, RSSSF 22 Sep 1907 (Alumni 5-0 San Isidro). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "h-frasser-1865",
+    "firstName": "H.",
+    "lastName": "Frasser",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1904.html"
+    ],
+    "notes": "Belgrano Athletic half in the 1904 title XI (RSSSF 7 Aug 1904, spelling as printed). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "ha-ruggeroni-1865",
+    "firstName": "H. A.",
+    "lastName": "Ruggeroni",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1904.html"
+    ],
+    "notes": "Belgrano Athletic forward, 1904 title XI (RSSSF). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "norman-g-forrester-1865",
+    "firstName": "Norman G.",
+    "lastName": "Forrester",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1904.html"
+    ],
+    "notes": "Belgrano Athletic forward, 1904 title XI (RSSSF). Possibly the brother of Arturo Humphreys Forrester (staged, Belgrano); not merged (unsure). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "hb-knight-1865",
+    "firstName": "H. B.",
+    "lastName": "Knight",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1904.html"
+    ],
+    "notes": "Belgrano Athletic forward, 1904 title XI (RSSSF). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "s-riobo-1865",
+    "firstName": "S.",
+    "lastName": "Riobo",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1904.html"
+    ],
+    "notes": "Belgrano Athletic forward, 1904 title XI (RSSSF; the last letter of the surname is garbled in the page encoding, Riobo read). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "e-frilling-1865",
+    "firstName": "E.",
+    "lastName": "Frilling",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1904.html"
+    ],
+    "notes": "Belgrano Athletic forward, 1904 title XI (RSSSF). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "ricardo-e-green-1865",
+    "firstName": "Ricardo E.",
+    "lastName": "Green",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1906.html"
+    ],
+    "notes": "Lomas Athletic, XI in the 7 Oct 1906 championship final (RSSSF). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "r-walker-lomas-1865",
+    "firstName": "R.",
+    "lastName": "Walker",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1906.html"
+    ],
+    "notes": "Lomas Athletic, XI in the 7 Oct 1906 championship final (RSSSF). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "jack-b-campbell-1865",
+    "firstName": "Jack B.",
+    "lastName": "Campbell",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1906.html"
+    ],
+    "notes": "Lomas Athletic, XI in the 7 Oct 1906 championship final (RSSSF). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "oswald-saint-john-gebbie-1865",
+    "firstName": "Oswald Saint John",
+    "lastName": "Gebbie",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1906.html"
+    ],
+    "notes": "Lomas Athletic, XI in the 7 Oct 1906 championship final (RSSSF). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "otto-william-jamieson-pfeiffer-1865",
+    "firstName": "Otto William Jamieson",
+    "lastName": "Pfeiffer",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1906.html"
+    ],
+    "notes": "Lomas Athletic, XI in the 7 Oct 1906 championship final (RSSSF). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "robert-arthur-cotman-1865",
+    "firstName": "Robert Arthur",
+    "lastName": "Cotman",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1906.html"
+    ],
+    "notes": "Lomas Athletic, XI in the 7 Oct 1906 championship final (RSSSF). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "duncan-edward-cotman-1865",
+    "firstName": "Duncan Edward",
+    "lastName": "Cotman",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1906.html"
+    ],
+    "notes": "Lomas Athletic, XI in the 7 Oct 1906 championship final (RSSSF). Birth year not found (1865 placeholder, Burnley precedent)."
+  },
+  {
+    "id": "george-e-evans-1865",
+    "firstName": "George E.",
+    "lastName": "Evans",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1906.html"
+    ],
+    "notes": "Lomas Athletic, XI in the 7 Oct 1906 championship final (RSSSF). Birth year not found (1865 placeholder, Burnley precedent)."
+  }
+]
