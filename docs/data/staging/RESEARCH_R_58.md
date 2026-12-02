@@ -25,3 +25,8 @@ nachspielzeiten.de law-history pages (Laws 1, 3, 5, 7, 11, 12, 13, 14; each entr
 1. League AGM minutes 1893-1901 via Papers Past / Welsh Newspapers (maximum wage, bonuses, signing-on vote and day).
 2. Wikisource "Laws of the Game" 1892-1900 texts to fix IFAB meeting dates and Law 13 free-kick history.
 3. AFU 1898-1901 (Bell, Cameron, Saer) officials and the Southern League defection.
+
+## Fold (R-58, 2026-12-01)
+- `incoming/R-58/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
