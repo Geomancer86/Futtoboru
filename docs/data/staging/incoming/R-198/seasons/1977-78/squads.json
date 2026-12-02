@@ -1,0 +1,79 @@
+[
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "pat-jennings-1945",
+      "pat-rice-1949",
+      "sammy-nelson-1949",
+      "david-price-1955",
+      "david-oleary-1958",
+      "willie-young-1951",
+      "liam-brady-1956",
+      "alan-sunderland-1953",
+      "malcolm-macdonald-1950",
+      "frank-stapleton-1956",
+      "alan-hudson-1951",
+      "graham-rix-1957"
+    ],
+    "ground": "highbury",
+    "notes": "R-198: the XI and named substitutes of the FA Cup final 1978 (Arsenal) as printed on https://en.wikipedia.org/wiki/1978_FA_Cup_final."
+  },
+  {
+    "club": "ipswich-town",
+    "players": [
+      "paul-cooper-1953",
+      "george-burley-1956",
+      "mick-mills-1949",
+      "brian-talbot-1953",
+      "allan-hunter-1946",
+      "kevin-beattie-1953",
+      "roger-osborne-1950",
+      "john-wark-1957",
+      "paul-mariner-1953",
+      "david-geddis-1958",
+      "clive-woods-1947",
+      "mick-lambert-1950"
+    ],
+    "ground": "portman-road",
+    "notes": "R-198: the XI and named substitutes of the FA Cup final 1978 (Ipswich Town) as printed on https://en.wikipedia.org/wiki/1978_FA_Cup_final."
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "chris-woods-1959",
+      "viv-anderson-1956",
+      "frank-clark-1943",
+      "john-mcgovern-1949",
+      "larry-lloyd-1948",
+      "kenny-burns-1953",
+      "martin-o-neill-1952",
+      "ian-bowyer-1951",
+      "peter-withe-1951",
+      "tony-woodcock-1955",
+      "john-robertson-1953",
+      "john-ohare-1946",
+      "steve-elliott-1958"
+    ],
+    "ground": "city-ground-nottingham",
+    "notes": "R-198: the XI and named substitutes of the League Cup final 1978 (Nottingham Forest) as printed on https://en.wikipedia.org/wiki/1978_Football_League_Cup_final."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "ray-clemence-1948",
+      "phil-neal-1951",
+      "tommy-smith-1945",
+      "phil-thompson-1954",
+      "ray-kennedy-1951",
+      "emlyn-hughes-1947",
+      "kenny-dalglish-1951",
+      "jimmy-case-1954",
+      "steve-heighway-1947",
+      "terry-mcdermott-1951",
+      "ian-callaghan-1942",
+      "david-fairclough-1957"
+    ],
+    "ground": "anfield",
+    "notes": "R-198: the XI and named substitutes of the League Cup final 1978 (Liverpool) as printed on https://en.wikipedia.org/wiki/1978_Football_League_Cup_final."
+  }
+]
