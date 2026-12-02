@@ -670,6 +670,8 @@ public class FuttoboruGameEngine {
         // G-09: every club's training day (week plan or week away, condition, training injuries, AI weeks away)
         com.rndmodgames.futtoboru.engine.training.Training.daily(gameInstance.getCurrentGame(), newDate,
                 gameInstance.random(), messageManager);
+        // MOR-01a: Mondays, every man's spirits take the week gone (picked, results, wage, long injury)
+        com.rndmodgames.futtoboru.engine.morale.Spirits.weekly(gameInstance.getCurrentGame(), newDate);
 
         /**
          * STEP 5: Deliver scheduled messages AFTER advancing date

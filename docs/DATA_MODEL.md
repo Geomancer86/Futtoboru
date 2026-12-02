@@ -316,6 +316,7 @@ shipped files. Saves: `Club.training` (`ClubTraining`: days, intensity, chosen, 
 ## Committee night (D36-8a)
 
 `committee/rules.json` (pack level, `committee-rule`: `id`, `value`, `confidence`; ids 1077-1082), all `placeholder`: `confidence-threshold`, `rate-base`, `rate-per-point`, `rate-max`, `new-post-days`, `min-gain` (read by `CommitteeNight`).
+`morale/rules.json` (pack level, `spirits-rule`: `id`, `value`, `confidence`; ids 1084-1096), all `placeholder`: `level`, `min`, `max`, `drift`, `picked`, `left-out`, `win`, `loss`, `wage-short`, `wage-met`, `fine`, `long-injury-days`, `long-injury` (read by `Spirits`, MOR-01a). Save: `Player.spirits` (optional, absent reads as level).
 
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |

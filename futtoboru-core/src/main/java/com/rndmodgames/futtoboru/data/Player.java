@@ -125,6 +125,20 @@ public class Player implements Serializable {
      */
     private Double condition;
 
+    /**
+     * MOR-01a: his spirits, 0..100 ({@code engine.morale.Spirits}); null reads as level. Optional in saves. Does not
+     * enter the match result.
+     */
+    private Double spirits;
+
+    public Double getSpirits() {
+        return spirits;
+    }
+
+    public void setSpirits(Double spirits) {
+        this.spirits = spirits;
+    }
+
     public Double getCondition() {
         return condition;
     }

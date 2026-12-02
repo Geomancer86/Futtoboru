@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1084,
+  "next": 1097,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1065,6 +1065,21 @@
       "new-post-days": 1081,
       "min-gain": 1082,
       "new-season-days": 1083
+    },
+    "spirits-rule": {
+      "level": 1084,
+      "min": 1085,
+      "max": 1086,
+      "drift": 1087,
+      "picked": 1088,
+      "left-out": 1089,
+      "win": 1090,
+      "loss": 1091,
+      "wage-short": 1092,
+      "wage-met": 1093,
+      "fine": 1094,
+      "long-injury-days": 1095,
+      "long-injury": 1096
     },
     "pool-region": {
       "lancashire": 1005,
