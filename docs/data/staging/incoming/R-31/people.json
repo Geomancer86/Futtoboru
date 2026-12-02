@@ -1,0 +1,785 @@
+[
+  {
+    "id": "moses-sanders-1873",
+    "firstName": "Moses",
+    "lastName": "Sanders",
+    "born": "1873-09-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moses_Sanders",
+      "https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players"
+    ],
+    "notes": "Half back, born Preston; Preston North End 1891-99 (210 league apps) per the Wikipedia players list; his page gives no season split."
+  },
+  {
+    "id": "jimmy-turner-1866",
+    "firstName": "Jimmy",
+    "lastName": "Turner",
+    "born": "1866-10-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/662/1892_1/Bolton_Wanderers.html"
+    ],
+    "notes": "Left half, 28 apps for Bolton 1892-93 (national-football-teams.com). Core has `jimmy-turner-1865` (placeholder filler): probably the same man, not merged."
+  },
+  {
+    "id": "jim-cassidy-1865",
+    "firstName": "Jim",
+    "lastName": "Cassidy",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Scottish forward; Bolton 1889-98 (219 apps) per the Wikipedia players list; the list gives no first name beyond Jim."
+  },
+  {
+    "id": "john-somerville-1865",
+    "firstName": "John",
+    "lastName": "Somerville",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Scottish right back; Bolton 1890-1901 (293 apps) per the Wikipedia players list."
+  },
+  {
+    "id": "david-willocks-1871",
+    "firstName": "David",
+    "lastName": "Willocks",
+    "born": "1871-01-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Willocks",
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "David King Willocks, inside forward, born Arbroath; Bolton 1892-94 (32 apps, 8 goals; his page).",
+    "knownAs": "Davie Willocks"
+  },
+  {
+    "id": "jim-wilson-1865",
+    "firstName": "Jim",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Bolton 1892-94 (41 apps) per the Wikipedia 25-99 apps list."
+  },
+  {
+    "id": "james-mcnee-1865",
+    "firstName": "James",
+    "lastName": "McNee",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bolton 1889-93 (96 apps) per the Wikipedia 25-99 apps list (no position or nationality given; Scotland guessed from the name)."
+  },
+  {
+    "id": "harry-gardiner-1865",
+    "firstName": "Harry",
+    "lastName": "Gardiner",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Defender; Bolton 1890-94 (84 apps) per the Wikipedia 25-99 apps list."
+  },
+  {
+    "id": "jimmy-munro-1865",
+    "firstName": "Jimmy",
+    "lastName": "Munro",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Bolton 1890-93 (52 apps) per the Wikipedia 25-99 apps list."
+  },
+  {
+    "id": "handel-bentley-1865",
+    "firstName": "Handel",
+    "lastName": "Bentley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Bolton 1891-95 (50 apps) per the Wikipedia 25-99 apps list."
+  },
+  {
+    "id": "david-mcfetteridge-1865",
+    "firstName": "David",
+    "lastName": "McFetteridge",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Bolton 1891-93 (27 apps) per the Wikipedia 25-99 apps list."
+  },
+  {
+    "id": "james-dickenson-1865",
+    "firstName": "James",
+    "lastName": "Dickenson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bolton 1892-94 (47 apps) per the Wikipedia 25-99 apps list (no position or nationality given; England guessed)."
+  },
+  {
+    "id": "albert-smith-1869-2",
+    "firstName": "Albert",
+    "lastName": "Smith",
+    "born": "1869-07-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/694/1892_1/Nottingham_Forest.html"
+    ],
+    "notes": "Right half, 18 apps 1 goal for Forest 1892-93 (national-football-teams.com). Core has `albert-smith-1869` (born 1869-04-28): same man? not merged."
+  },
+  {
+    "id": "horace-pike-1869",
+    "firstName": "Horace",
+    "lastName": "Pike",
+    "born": "1869-12-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Horace_Pike",
+      "https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players"
+    ],
+    "notes": "Winger, born Keyworth; Notts Swifts 1888-92, Forest 1892-96; scored Forest's first League goal on 3 Sep 1892 (his page)."
+  },
+  {
+    "id": "dan-allsopp-1865",
+    "firstName": "Dan",
+    "lastName": "Allsopp",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Nottingham_Forest_F.C._players"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Goalkeeper; Forest 1892-1900 (245 apps) per the Wikipedia players list (spelt Allsopp there; Wikipedia page `Dan_Allsop` is 404)."
+  },
+  {
+    "id": "bob-brown-1870",
+    "firstName": "Bob",
+    "lastName": "Brown",
+    "born": "1870-08-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/9794/1892_1/The_Wednesday_Sheffield.html",
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+    ],
+    "notes": "Midfielder, 25 apps 7 goals for The Wednesday 1892-93 (national-football-teams.com); Wikipedia list: Wednesday 1892-94 (52 apps)."
+  },
+  {
+    "id": "fred-spiksley-1870",
+    "firstName": "Fred",
+    "lastName": "Spiksley",
+    "born": "1870-01-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/9794/1892_1/The_Wednesday_Sheffield.html"
+    ],
+    "notes": "Left winger, 26 apps 13 goals for The Wednesday 1892-93 (national-football-teams.com). Only the birth date is from that page; nothing else read."
+  },
+  {
+    "id": "bill-allan-1865",
+    "firstName": "Bill",
+    "lastName": "Allan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Goalkeeper; The Wednesday 1891-97 (116 apps) per the Wikipedia players list (Bill Allan, England)."
+  },
+  {
+    "id": "harry-brandon-1865",
+    "firstName": "Harry",
+    "lastName": "Brandon",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Wednesday 1891-98 (170 apps), Scotland, per the Wikipedia players list."
+  },
+  {
+    "id": "bruce-chalmers-1865",
+    "firstName": "Bruce",
+    "lastName": "Chalmers",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Wednesday 1892-93 (37 apps) per the Wikipedia players list (England)."
+  },
+  {
+    "id": "jack-darroch-1865",
+    "firstName": "Jack",
+    "lastName": "Darroch",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Wednesday 1892-93 (18 apps) per the Wikipedia players list (Scotland). Staged `john-darroch-1865` (Vale of Leven 1890-91) may be the same man: not merged."
+  },
+  {
+    "id": "harry-davis-1873",
+    "firstName": "Harry",
+    "lastName": "Davis",
+    "born": "1873",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+    ],
+    "notes": "Harry Davis (born 1873) per the Wikipedia players list; Wednesday 1892-99 (180 apps)."
+  },
+  {
+    "id": "fred-forman-1873",
+    "firstName": "Fred",
+    "lastName": "Forman",
+    "born": "1873-11-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/683/1892_1/Derby_County.html"
+    ],
+    "notes": "Striker, 4 apps 3 goals for Derby 1892-93 (national-football-teams.com; date as printed there: 8 Nov 1873)."
+  },
+  {
+    "id": "jimmy-methven-1868",
+    "firstName": "Jimmy",
+    "lastName": "Methven",
+    "born": "1868-12-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Methven"
+    ],
+    "notes": "James Methven, full back, born Ceres, Fife; Derby 1891-1906 (his page)."
+  },
+  {
+    "id": "jonathan-staley-1868",
+    "firstName": "Jonathan",
+    "lastName": "Staley",
+    "born": "1868",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jonathan_Staley"
+    ],
+    "notes": "Full back, born Newhall, Derbyshire; Derby 1891-1901, only sporadic first-team games until 1898-99 (his page)."
+  },
+  {
+    "id": "joe-leiper-1873",
+    "firstName": "Joe",
+    "lastName": "Leiper",
+    "born": "1873-03-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Leiper"
+    ],
+    "notes": "Joseph Leiper, full back, born Govan; Derby 1892-1900 (his page)."
+  },
+  {
+    "id": "bob-buchanan-1866",
+    "firstName": "Bob",
+    "lastName": "Buchanan",
+    "born": "1866-06-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/684/1892_1/Burnley_Fc.html"
+    ],
+    "notes": "Striker, 22 apps 8 goals for Burnley 1892-93 (national-football-teams.com). Staged `robert-buchanan-1865` (born 1866-06, Argentina) is another man (not merged)."
+  },
+  {
+    "id": "tommy-chambers-1872",
+    "firstName": "Tommy",
+    "lastName": "Chambers",
+    "born": "1872-12-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/684/1892_1/Burnley_Fc.html"
+    ],
+    "notes": "Thomas Chambers, striker, 16 apps 4 goals for Burnley 1892-93 (national-football-teams.com)."
+  },
+  {
+    "id": "harry-marshall-1872",
+    "firstName": "Harry",
+    "lastName": "Marshall",
+    "born": "1872-11-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/661/1892_1/Blackburn_Rovers.html"
+    ],
+    "notes": "Midfielder, 17 apps for Blackburn Rovers 1892-93 (national-football-teams.com)."
+  },
+  {
+    "id": "geordie-anderson-1865",
+    "firstName": "Geordie",
+    "lastName": "Anderson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Blackburn_Rovers_F.C._players"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Centre half; Blackburn 1892-97 and 1898-1900 (200 apps) per the Wikipedia players list (no nationality given there: Scotland guessed from the name)."
+  },
+  {
+    "id": "daniel-paton-1871",
+    "firstName": "Daniel",
+    "lastName": "Paton",
+    "born": "1871-12-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/659/1892_1/Aston_Villa_Fc.html"
+    ],
+    "notes": "Striker, 1 app for Aston Villa 1892-93 (national-football-teams.com; Scotland as printed there)."
+  },
+  {
+    "id": "charlie-hare-1865",
+    "firstName": "Charlie",
+    "lastName": "Hare",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Aston_Villa_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the Wikipedia 1892-93 Aston Villa season page; no other detail."
+  },
+  {
+    "id": "fred-erentz-1865",
+    "firstName": "Fred",
+    "lastName": "Erentz",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.mufcinfo.com/manupag/season/1892-1893"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Frederick Erentz, 32 apps for Newton Heath 1892-93 (mufcinfo season table); his mufcinfo page URL was not found."
+  },
+  {
+    "id": "james-coupar-1869",
+    "firstName": "James",
+    "lastName": "Coupar",
+    "born": "1869-03-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/coupar_james.html",
+      "https://www.mufcinfo.com/manupag/season/1892-1893"
+    ],
+    "notes": "Jimmy Coupar, forward, born Dundee; joined Newton Heath June 1892 from Dundee Our Boys (mufcinfo)."
+  },
+  {
+    "id": "tommy-fitzsimmons-1870",
+    "firstName": "Thomas",
+    "lastName": "Fitzsimmons",
+    "born": "1870-10-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/fitzsimmons_thomas.html",
+      "https://www.mufcinfo.com/manupag/season/1892-1893"
+    ],
+    "notes": "Tommy Fitzsimmons, inside left, born Annbank; joined November 1892 from Annbank (mufcinfo)."
+  },
+  {
+    "id": "james-colville-1865",
+    "firstName": "James",
+    "lastName": "Colville",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/colville_james.html",
+      "https://www.mufcinfo.com/manupag/season/1892-1893"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Outside left, Newton Heath Nov 1892 to May 1893, from Annbank (mufcinfo)."
+  },
+  {
+    "id": "john-davies-1865",
+    "firstName": "John",
+    "lastName": "Davies",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/davies_john.html",
+      "https://www.mufcinfo.com/manupag/season/1892-1893"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Goalkeeper, Newton Heath March 1892 to Nov 1893 (mufcinfo); 9 apps 1892-93."
+  },
+  {
+    "id": "james-brown-1865-2",
+    "firstName": "James",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.mufcinfo.com/manupag/season/1892-1893"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). 7 apps for Newton Heath 1892-93 (mufcinfo season table); no player page found, nationality guessed."
+  },
+  {
+    "id": "joe-cassidy-1872",
+    "firstName": "Joseph",
+    "lastName": "Cassidy",
+    "born": "1872-07-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/cassidy_joseph.html",
+      "https://www.mufcinfo.com/manupag/season/1892-1893"
+    ],
+    "notes": "Joe Cassidy, forward, born Dalziel; joined March 1893 from Blyth, to Celtic May 1893, back March 1895, sold to Manchester City March 1900 (mufcinfo)."
+  },
+  {
+    "id": "james-hendry-1865",
+    "firstName": "James",
+    "lastName": "Hendry",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/hendry_james.html",
+      "https://www.mufcinfo.com/manupag/season/1892-1893"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Outside left, signed 29 Sep 1892 from Alloa Athletic, back at Alloa by Nov 1892 (mufcinfo); 2 apps."
+  },
+  {
+    "id": "joseph-kinloch-1865",
+    "firstName": "Joseph",
+    "lastName": "Kinloch",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/kinloch_joseph.html",
+      "https://www.mufcinfo.com/manupag/season/1892-1893"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Outside right, born Blackburn, from St Mirren 11 Oct 1892 to June 1893 (mufcinfo); 1 app."
+  },
+  {
+    "id": "william-brady-1865",
+    "firstName": "William",
+    "lastName": "Brady",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/brady_william.html",
+      "https://www.mufcinfo.com/manupag/season/1892-1893"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Inside right, born Renton, from Dundee Harp 17 Jan 1893, back to Dundee Harp Feb 1893 (mufcinfo); 1 app."
+  },
+  {
+    "id": "william-mason-1865",
+    "firstName": "William",
+    "lastName": "Mason",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C._0%E2%80%931_Sheffield_United_F.C._(1893_Football_League_Test_Match)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Goalkeeper, Accrington line-up in the 22 Apr 1893 test match v Sheffield United (Wikipedia). Not Hearts `willie-mason-1865`. Nationality guessed."
+  },
+  {
+    "id": "william-hodge-1865-2",
+    "firstName": "William",
+    "lastName": "Hodge",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C._0%E2%80%931_Sheffield_United_F.C._(1893_Football_League_Test_Match)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Defender, Accrington in the 22 Apr 1893 test match (Wikipedia). Staged `william-hodge-1865` is the Rangers man (not merged). Nationality guessed."
+  },
+  {
+    "id": "charlie-ditchfield-1865",
+    "firstName": "Charlie",
+    "lastName": "Ditchfield",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C._0%E2%80%931_Sheffield_United_F.C._(1893_Football_League_Test_Match)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Defender, Accrington in the 22 Apr 1893 test match (Wikipedia). Nationality guessed."
+  },
+  {
+    "id": "w-bowie-1865",
+    "firstName": "W.",
+    "lastName": "Bowie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C._0%E2%80%931_Sheffield_United_F.C._(1893_Football_League_Test_Match)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Defender, Accrington in the 22 Apr 1893 test match (Wikipedia, initial only). Nationality guessed."
+  },
+  {
+    "id": "john-stevenson-1865",
+    "firstName": "John",
+    "lastName": "Stevenson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C._0%E2%80%931_Sheffield_United_F.C._(1893_Football_League_Test_Match)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Half back, Accrington in the 22 Apr 1893 test match (Wikipedia). Core `john-stevenson-1862` not assumed. Nationality guessed."
+  },
+  {
+    "id": "william-shuttleworth-1865",
+    "firstName": "William",
+    "lastName": "Shuttleworth",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C._0%E2%80%931_Sheffield_United_F.C._(1893_Football_League_Test_Match)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Half back, Accrington in the 22 Apr 1893 test match (Wikipedia). Nationality guessed."
+  },
+  {
+    "id": "tom-lea-1865",
+    "firstName": "Tom",
+    "lastName": "Lea",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C._0%E2%80%931_Sheffield_United_F.C._(1893_Football_League_Test_Match)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward, Accrington in the 22 Apr 1893 test match (Wikipedia). Not Wrexham `arthur-lea-1866`. Nationality guessed."
+  },
+  {
+    "id": "harry-cookson-1865",
+    "firstName": "Harry",
+    "lastName": "Cookson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C._0%E2%80%931_Sheffield_United_F.C._(1893_Football_League_Test_Match)",
+      "https://footballfacts.co.uk/clubs/england/accrington/accrington.php"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward, Accrington top scorer 1892-93 (29 apps, 15 goals; footballfacts.co.uk) and in the 22 Apr 1893 test match line-up. Nationality guessed."
+  },
+  {
+    "id": "harry-lea-1865",
+    "firstName": "Harry",
+    "lastName": "Lea",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C._0%E2%80%931_Sheffield_United_F.C._(1893_Football_League_Test_Match)"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward, Accrington in the 22 Apr 1893 test match (Wikipedia). Nationality guessed."
+  },
+  {
+    "id": "david-alexander-1869",
+    "firstName": "David",
+    "lastName": "Alexander",
+    "born": "1869-04-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/18974/1892_1/Accrington_Fc.html"
+    ],
+    "notes": "Centre forward, 6 apps 1 goal for Accrington 1892-93 (national-football-teams.com, which gives a date but no country: England guessed)."
+  },
+  {
+    "id": "william-chalmers-1860",
+    "firstName": "William",
+    "lastName": "Chalmers",
+    "born": "1860-07-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/10802/1892_1/Darwen_Fc.html"
+    ],
+    "notes": "Goalkeeper for Darwen 1892-93 (national-football-teams.com; country as printed there)."
+  },
+  {
+    "id": "william-mckennie-1865",
+    "firstName": "William",
+    "lastName": "McKennie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/darwen/darwen.php"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Darwen top scorer 1892-93 (24 apps, 16 goals; footballfacts.co.uk). Nationality guessed from the name."
+  },
+  {
+    "id": "harry-fletcher-1865",
+    "firstName": "Harry",
+    "lastName": "Fletcher",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Grimsby 1892-97, 1900-02, 1905-09 (273 apps, 92 goals in all) per the Wikipedia players list."
+  },
+  {
+    "id": "sandy-higgins-1865",
+    "firstName": "Sandy",
+    "lastName": "Higgins",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Centre back; Grimsby 1892-96 and 1911 per the Wikipedia players list."
+  },
+  {
+    "id": "arthur-worrall-1865",
+    "firstName": "Arthur",
+    "lastName": "Worrall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Burton Swifts top scorer 1892-93 (23 apps, 16 goals; footballfacts.co.uk). Nationality guessed."
+  },
+  {
+    "id": "a-montgomery-1865",
+    "firstName": "A.",
+    "lastName": "Montgomery",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bootle 1892-93: 22 apps, 13 goals (footballfacts.co.uk, initial only)."
+  },
+  {
+    "id": "willie-gallacher-1865",
+    "firstName": "Willie",
+    "lastName": "Gallacher",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bootle 1892-93: 24 apps, 11 goals (footballfacts.co.uk). Nationality guessed."
+  },
+  {
+    "id": "charles-mclafferty-1865",
+    "firstName": "Charles",
+    "lastName": "McLafferty",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bootle 1892-93: 24 apps, 10 goals (footballfacts.co.uk). Nationality guessed."
+  },
+  {
+    "id": "john-clarkin-1865",
+    "firstName": "John",
+    "lastName": "Clarkin",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bootle 1892-93: 10 apps, 8 goals (footballfacts.co.uk). Nationality guessed."
+  },
+  {
+    "id": "jim-brandon-1865",
+    "firstName": "Jim",
+    "lastName": "Brandon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bootle 1892-93: 8 apps, 5 goals (footballfacts.co.uk). Nationality guessed."
+  },
+  {
+    "id": "billie-hughes-1865",
+    "firstName": "Billie",
+    "lastName": "Hughes",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.national-football-teams.com/club/8276/1892_1/Bootle_Fc.html",
+      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php"
+    ],
+    "notes": "Defender, Bootle 1892-93 (22 apps, 1 goal on national-football-teams.com, year of birth only; 24 apps on footballfacts.co.uk, where he is William Hughes). Welsh per national-football-teams.com. Staged `william-hughes-1865` not assumed."
+  },
+  {
+    "id": "john-hutcheson-1865",
+    "firstName": "John",
+    "lastName": "Hutcheson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://footballfacts.co.uk/clubs/england/bootle/bootle.php"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bootle 1892-93: 22 apps, 0 goals (footballfacts.co.uk). Nationality guessed."
+  }
+]
