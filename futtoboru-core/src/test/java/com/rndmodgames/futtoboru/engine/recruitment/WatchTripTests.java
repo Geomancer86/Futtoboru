@@ -140,7 +140,7 @@ class WatchTripTests extends BaseTest {
         Player p = stranger(g, ai);
         BigDecimal balance = ai.getClubBalance();
         int fare = WatchTrips.farePence(g, ai, p);
-        assertTrue(WatchTrips.trainerWatches(g, ai, p, g.getGameDate(), root));
+        assertTrue(WatchTrips.trainerWatches(g, ai, p, g.getGameDate(), root, ClubJudges.of(g, ai, root)));
         WatchTrip trip = WatchTrips.pending(g, ai.getId(), p.getId());
         assertNotNull(trip);
         assertEquals(Observers.TRAINER, trip.getRole());
@@ -149,7 +149,8 @@ class WatchTripTests extends BaseTest {
         WatchTrips.daily(g, nextMonday(g.getGameDate()), root);
         Observers.Observer t = WatchTrips.watchers(g, ai, root).get(0);
         assertTrue(WatchTrips.hasSeen(g, t, p), "ninety minutes seen");
-        assertFalse(WatchTrips.trainerWatches(g, ai, p, g.getGameDate(), root), "he has seen him: the offer may go");
+        assertFalse(WatchTrips.trainerWatches(g, ai, p, g.getGameDate(), root, ClubJudges.of(g, ai, root)),
+                "he has seen him: the offer may go");
     }
 
     @Test

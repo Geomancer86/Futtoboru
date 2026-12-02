@@ -127,17 +127,19 @@ public final class WatchTrips {
 
     /**
      * The AI side (D31): the club's trainer is sent to see its first choice before an offer, when he has not seen him
-     * and the club can pay the fare.
+     * (in the stored exposure or the club's own matches, {@link ClubJudges}) and the club can pay the fare.
      *
      * @return true when a trip is on its way (the offer waits for his report)
      */
-    static boolean trainerWatches(SaveGame game, Club club, Player man, LocalDateTime now, RandomSource root) {
+    static boolean trainerWatches(SaveGame game, Club club, Player man, LocalDateTime now, RandomSource root,
+            ClubJudges judges) {
         if (pending(game, club.getId(), man.getId()) != null) {
             return true;
         }
         for (Observers.Observer o : watchers(game, club, root)) {
             if (Observers.TRAINER.equals(o.role())) {
-                return !hasSeen(game, o, man) && send(game, club, man, o.key(), now, root) != null;
+                // SCT-03: what he has seen includes the club's own matches against the man
+                return !judges.hasSeen(o, man) && send(game, club, man, o.key(), now, root) != null;
             }
         }
         return false;
