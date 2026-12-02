@@ -1,0 +1,67 @@
+[
+ {
+  "id": "estadio-municipal-doutor-novelli-junior-itu",
+  "name": "Estádio Municipal Doutor Novelli Júnior",
+  "description": "Municipal stadium of Ituano in Itu, São Paulo; capacity 16,749 (infobox).",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Ituano_Futebol_Clube"
+  ],
+  "notes": "R-243: Capacity as printed in the infobox; the page's Símbolos section gives 25 May 1947 as the opening day, which is the day after the club's founding and is kept as printed ('opened' 1947); coordinates not read.",
+  "capacity": 16749,
+  "opened": 1947
+ },
+ {
+  "id": "estadio-inca-garcilaso-de-la-vega-cusco",
+  "name": "Estadio Inca Garcilaso de la Vega",
+  "description": "Stadium of Cienciano in Cusco; capacity 42,000 (infobox), opened 1958.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Sportivo_Cienciano"
+  ],
+  "notes": "R-243: Capacity and opening year as printed in the infobox; coordinates not read.",
+  "capacity": 42000,
+  "opened": 1958
+ },
+ {
+  "id": "estadio-brigido-iriarte-caracas",
+  "name": "Estadio Brígido Iriarte",
+  "description": "Stadium of Deportivo Italia (Italchacao, later Petare) in El Paraíso, Caracas; capacity 10,000 (infobox), 9,800 in the text.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Deportivo_Petare_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-243: The infobox gives 4 July 2007 as the opening date while the body text says it opened as Estadio Nacional in 1937; the page does not reconcile them, so 'opened' is left empty; coordinates not read.",
+  "capacity": 10000
+ },
+ {
+  "id": "estadio-olimpico-metropolitano-de-merida",
+  "name": "Estadio Olímpico Metropolitano de Mérida",
+  "description": "Stadium of Estudiantes de Mérida in Mérida, Venezuela; capacity 42,500 (infobox), 42,200 in the text; opened 25 May 2007.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Estudiantes_de_M%C3%A9rida_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-243: Capacity and opening date as printed (opened 2007); the club played elsewhere before; coordinates not read.",
+  "capacity": 42500,
+  "opened": 2007
+ },
+ {
+  "id": "estadio-departamental-libertad-pasto",
+  "name": "Estadio Departamental Libertad",
+  "description": "Stadium of Deportivo Pasto in Pasto, Nariño; capacity 20,000, opened 1954.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Deportivo_Pasto"
+  ],
+  "notes": "R-243: Capacity and opening year as printed; coordinates not read.",
+  "capacity": 20000,
+  "opened": 1954
+ },
+ {
+  "id": "estadio-monumental-unsa-arequipa",
+  "name": "Estadio Monumental UNSA",
+  "description": "Stadium of FBC Melgar in Arequipa; capacity 60,060 (infobox), 60,000 in the text; opened 30 July 1995.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Foot_Ball_Club_Melgar"
+  ],
+  "notes": "R-243: Capacity and opening date as printed; coordinates not read.",
+  "capacity": 60060,
+  "opened": 1995
+ }
+]
