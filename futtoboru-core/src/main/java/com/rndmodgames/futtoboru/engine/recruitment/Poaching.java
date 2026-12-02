@@ -333,6 +333,16 @@ public final class Poaching {
                             Money.format(vote.bandWeekly()), vote.yes(), vote.no()));
         }
         if (!vote.approved()) {
+            // PT-FIX-RECRUIT: a vote that refuses the stretch must not leave the secretary empty-handed: he counters
+            // at the wage he may agree alone (the band), when that is more than the man earns and any earlier counter
+            PlayerContract held = own.getContractForPlayer(p.getId());
+            int now0 = held != null ? Signings.pence(held.getWeeklyWage()) : 0;
+            int band = Signings.pence(vote.bandWeekly());
+            if (band > now0 && (a.getCounterPence() == null || band > a.getCounterPence())) {
+                a.setCounterPence(band);
+                a.setReleased(false);
+                return Signings.SENT_BAND;
+            }
             return Signings.VOTED_DOWN;
         }
         a.setCounterPence(weeklyPence);
@@ -344,6 +354,9 @@ public final class Poaching {
     public static String counterAnswer(String result, int weeklyPence) {
         if (Signings.SENT.equals(result)) {
             return LanguageModLoader.format("poach_counter_result_sent", Signings.money(weeklyPence));
+        }
+        if (Signings.SENT_BAND.equals(result)) {
+            return LanguageModLoader.format("poach_counter_result_band", Signings.money(weeklyPence));
         }
         if (Signings.VOTED_DOWN.equals(result)) {
             return LanguageModLoader.format("poach_counter_result_voted_down", Signings.money(weeklyPence));

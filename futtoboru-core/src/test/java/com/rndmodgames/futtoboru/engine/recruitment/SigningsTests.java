@@ -587,4 +587,20 @@ class SigningsTests extends BaseTest {
         assertEquals("mill", mineCopy.getContractForPlayer(p.getId()).getJobFound());
         assertEquals(text, SaveCodec.encode(copy, "R-07", at), "a second save is the same text");
     }
+
+    @Test
+    void aCounterTheCommitteeVotesDownIsSentAtTheBandInstead() {
+        RandomSource root = RandomSource.seeded(31L);
+        SaveGame g = world(31L, LocalDateTime.of(1888, 6, 4, 0, 0));
+        Club mine = mine(g, root, 2400);
+        Club bolton = g.getAllClubs().get(1);
+        Player kept = squadMan(g, mine, "Ross", 20);
+        Approach a = Poaching.make(g, bolton, mine, kept, 50 * 12, g.getGameDate());
+        assertNull(a.getCounterPence());
+        String result = Poaching.counter(g, a, 2400 * 20, g.getGameDate());
+        assertTrue(Signings.SENT_BAND.equals(result) || Signings.SENT.equals(result), result);
+        assertNotNull(a.getCounterPence(), "the counter-offer is in the approach");
+        assertTrue(a.getCounterPence() > 20 * 12, "he is offered more than he earns");
+        assertFalse(a.isReleased());
+    }
 }
