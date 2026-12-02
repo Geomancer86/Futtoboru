@@ -148,5 +148,12 @@
     "removed": "danny-wilson-1960",
     "candidates": [],
     "reason": "age 49 in 2009-10: wrong same-name reuse; the right man is not staged (or ambiguous)"
+  },
+  {
+    "season": "2007",
+    "club": "sport-club-internacional-porto-alegre",
+    "removed": "edinho-1955",
+    "candidates": [],
+    "reason": "age 52 in 2007: wrong same-name reuse; the right man is not staged (or ambiguous)"
   }
 ]

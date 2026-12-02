@@ -32,3 +32,16 @@ Dead (404): en "2008-09, 2009-10, 2010-11 Uruguayan Primera División", es "Camp
 1. Uruguay 2008-2010 and Paraguay 2008-2010 with other page titles (es "Primera División de Uruguay 2008-09"/"Torneo Apertura 2008" style), then Chile, Colombia, Ecuador, Peru, Bolivia, Venezuela champions 2007-10 (R-243 method) and the Paulista/Carioca tables.
 2. Wikidata births for the remaining 114 placeholders of this batch.
 3. Copa Libertadores and Sudamericana 2007-10 knock-out scorers and the 2009/2010 Sudamericana semi-finals.
+
+## Fold (R-265, 2026-12-02)
+- `incoming/R-265/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 88 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 223 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2007/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2008/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2009/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2010/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

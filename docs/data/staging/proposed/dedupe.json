@@ -8060,5 +8060,71 @@
     ],
     "notes": "PM (R-262 flag): one career — Leeds 1998-2002 placeholder (R-242) and the Middlesbrough/Tottenham man b. 1980; distinctive name.",
     "applied": true
+  },
+  {
+    "keep": "julio-cesar-1979",
+    "drop": "julio-cesar-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1979-09-03 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "cristian-chivu-1980",
+    "drop": "cristian-chivu-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1980-10-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "goran-pandev-1983",
+    "drop": "goran-pandev-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1983-07-27 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "diego-milito-1979",
+    "drop": "diego-milito-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1979-06-12 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "mcdonald-mariga-1987",
+    "drop": "mcdonald-mariga-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1987-04-04 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "aquivaldo-mosquera-1981",
+    "drop": "aquivaldo-mosquera-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1981-06-22 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]

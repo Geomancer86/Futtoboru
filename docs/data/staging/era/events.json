@@ -439353,5 +439353,2353 @@
       "https://en.wikipedia.org/wiki/2006%E2%80%9307_Russian_Cup"
     ],
     "notes": "R-266: 2006-07 Russian Cup final, single match: FC Moscow 0-1 Lokomotiv Moscow after extra time (27 May 2007, 14:00 UTC+3, Luzhniki Stadium, Moscow, attendance 50,000, referee Yuri Baskakov). Scorer: O'Connor 102' (Lokomotiv). No shoot-out. Managers and line-ups not printed. Read from the third part of the page (offset 200000). Source: the page named in sources, read through the fetch tool (a small model summarised it), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-13",
+    "effective": "2007-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070613-copa-libertadores-2007-final-first-leg-boca-juniors-v-gremio",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: Boca Juniors 3-0 Grêmio at La Bombonera, Buenos Aires, 13 June 2007 (21:45 UTC-3). Goals: Rodrigo Palacio 18', Juan Román Riquelme 73', Patrício 89' (own goal; Grêmio). Referee Jorge Larrionda (Uruguay), assistants Wálter Rial and Edgardo Acosta, fourth official Líber Prudente; attendance 50,993 on the en page (39,993 on the es page); man of the match Juan Román Riquelme. Cards: Hugo Ibarra 13', Éver Banega 34', Neri Cardozo 64', Juan Román Riquelme 53' (yellow; Boca Juniors); Patrício 15', Sandro Goiano 53' (yellow) and sent off 58' (Grêmio). The en page prints the Boca Juniors line-up under the Grêmio heading and the Grêmio line-up with no heading; each line-up is assigned by coach (Miguel Ángel Russo Boca Juniors, Mano Menezes Grêmio). Boca Juniors XI (coach Miguel Ángel Russo): Mauricio Caranta, Hugo Ibarra, Cata Díaz, Claudio Morel, Rodrigo Palacio, Pablo Ledesma, Éver Banega (off 81'), Clemente Rodríguez, Neri Cardozo (off 67'), Juan Román Riquelme, Martín Palermo (captain); substitutes: Pablo Migliore, Matías Silvestre, Sebastián Battaglia (on 81'), Bruno Marioni, Guillermo Marino, Mauro Boselli, Jesús Dátolo (on 67'). Grêmio XI (coach Mano Menezes): Sebastián Saja, Patrício, William, Teco, Lúcio, Sandro Goiano, Tcheco (captain; off 80'), Diego Gavilán, Carlos Eduardo, Tuta (off 72'), Diego Souza; substitutes: Galatto, Rolando Schiavi, Edmílson, Bruno Teles, Lucas Leiva (on 72'), Ramón, Douglas (on 80')."
+  },
+  {
+    "id": "press-20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-20",
+    "effective": "2007-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070620-copa-libertadores-2007-final-second-leg-gremio-v-boca-juniors",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: Grêmio 0-2 Boca Juniors at Estádio Olímpico Monumental, Porto Alegre, 20 June 2007 (21:45 UTC-3); Boca Juniors win 5-0 on aggregate. Goals: Juan Román Riquelme 69', 81' (Boca Juniors). Referee Óscar Ruiz (Colombia), assistants Juan Carlos Bedoya and Jovani Zapata, fourth official Albert Duarte; attendance 51,851 in the match report and 53,952 in the infobox (the page is inconsistent); man of the match Juan Román Riquelme. Cards: Pablo Ledesma 74' (yellow; Boca Juniors); Lúcio 88', Lucas Leiva 70', Rolando Schiavi 84', Diego Souza 50' (yellow; Grêmio). The en page prints the Grêmio line-up under the Boca Juniors heading and the Boca Juniors line-up with no heading; each is assigned by coach. Grêmio XI (coach Mano Menezes): Sebastián Saja, Patrício, William, Teco (off 35'), Lúcio, Lucas Leiva, Tcheco (captain; off 46'), Diego Gavilán, Carlos Eduardo, Tuta (off 70'), Diego Souza; substitutes: Galatto, Rolando Schiavi (on 35'), Bruno Teles, Ramón, Everton (on 70'), Douglas, Márcio Amoroso (on 46'). Boca Juniors XI (coach Miguel Ángel Russo): Mauricio Caranta, Hugo Ibarra, Cata Díaz, Claudio Morel, Rodrigo Palacio (off 87'), Pablo Ledesma, Éver Banega (off 82'), Clemente Rodríguez, Neri Cardozo (off 59'), Juan Román Riquelme, Martín Palermo (captain); substitutes: Pablo Migliore, Matías Silvestre, Sebastián Battaglia (on 59'), Bruno Marioni, Sergio Órteman (on 82'), Mauro Boselli (on 87'), Jesús Dátolo."
+  },
+  {
+    "id": "press-20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-06-25",
+    "effective": "2008-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20080625-copa-libertadores-2008-final-first-leg-ldu-quito-v-fluminense",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: LDU Quito 4-2 Fluminense at Estadio Casa Blanca, Quito, 25 June 2008 (19:50 UTC-5). Goals: Claudio Bieler 2', Joffre Guerrón 29', Jairo Campos 34', Patricio Urrutia 45' (LDU Quito); Darío Conca 12', Thiago Neves 52' (Fluminense). Referee Carlos Chandía (Chile), assistants Cristian Julio and Lorenzo Acuña, fourth official Enrique Osses; attendance 26,262; man of the match not listed. Cards: Norberto Araujo 61', Enrique Vera 22', Patricio Urrutia 88', Claudio Bieler 41' (yellow; LDU Quito); Luiz Alberto 28', Ygor 43', Washington 68' (yellow; Fluminense). The en page prints the LDU Quito XI under the Fluminense heading; each XI is assigned by coach (Edgardo Bauza LDU Quito, Renato Gaúcho Fluminense). LDU Quito XI (coach Edgardo Bauza): José Francisco Cevallos, Renán Calle, Norberto Araujo, Jairo Campos, Paúl Ambrosi, Enrique Vera, Patricio Urrutia (captain), Luis Bolaños, Damián Manso (off 74'), Joffre Guerrón, Claudio Bieler (off 82'); substitutes: Daniel Viteri, Agustín Delgado (on 82'), Alfonso Obregón, Diego Calderón, Franklin Salas, William Araujo (on 74'), Edder Vaca. Fluminense XI (coach Renato Gaúcho): Fernando Henrique, Gabriel, Thiago Silva, Luiz Alberto (captain), Júnior César, Ygor, Arouca (off 67'), Cícero, Thiago Neves (off 90'), Darío Conca, Washington (off 72'); substitutes: Diego, Roger Machado (on 90'), Dodô (on 72'), Fabinho, Maurício (on 67'), Alan, Tartá."
+  },
+  {
+    "id": "press-20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quito",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-07-02",
+    "effective": "2008-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20080702-copa-libertadores-2008-final-second-leg-fluminense-v-ldu-quito",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: Fluminense 3-1 LDU Quito at Estádio do Maracanã, Rio de Janeiro, 2 July 2008 (21:50 UTC-3); 5-5 on aggregate, LDU Quito won 3-1 on penalties. Goals: Thiago Neves 12', 28', 56' (Fluminense); Luis Bolaños 6' (LDU Quito). Penalty shoot-out: LDU Quito scored Urrutia, Salas and Guerrón (Campos missed); Fluminense scored Cícero (Conca, Thiago Neves and Washington missed); José Francisco Cevallos saved three of four kicks. Referee Héctor Baldassi (Argentina), assistants Ricardo Casas and Hernán Maidana, fourth official Saúl Laverni; attendance 86,027; man of the match José Francisco Cevallos. Cards: Thiago Silva 106', Luiz Alberto 65' and sent off 120' (second yellow), Cícero 87' (Fluminense); José Francisco Cevallos 118', Enrique Vera 62', Joffre Guerrón 120', Claudio Bieler 31' (yellow; LDU Quito). The en page prints the Fluminense XI under the LDU Quito heading; each XI is assigned by coach. The page summary text also says the match was 3-1 \"after extra time\"; the score is stated as printed in the match box. Fluminense XI (coach Renato Gaúcho): Fernando Henrique, Gabriel (off 105'), Thiago Silva, Luiz Alberto (captain), Júnior César, Ygor (off 46'), Arouca (off 110'), Cícero, Thiago Neves, Darío Conca, Washington; substitutes: Ricardo Berna, Somália, Dodô (on 46'), Roger Machado (on 110'), Fabinho, Maurício (on 105'), Tartá. LDU Quito XI (coach Edgardo Bauza): José Francisco Cevallos, Jairo Campos, Renán Calle, Norberto Araujo, Paúl Ambrosi, Enrique Vera, Patricio Urrutia (captain), Joffre Guerrón, Damián Manso (off 88'), Luis Bolaños (off 105'), Claudio Bieler; substitutes: Daniel Viteri, Diego Calderón, Alfonso Obregón, Agustín Delgado, Byron Camacho, William Araujo (on 88'), Franklin Salas (on 105')."
+  },
+  {
+    "id": "press-20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-07-08",
+    "effective": "2009-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20090708-copa-libertadores-2009-final-first-leg-estudiantes-v-cruzeiro",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: Estudiantes (LP) 0-0 Cruzeiro at Estadio Único, La Plata, 8 July 2009 (21:50 UTC-3). Goals: none. Referee Jorge Larrionda (Uruguay), assistants Pablo Fandiño and Mauricio Espinosa, fourth official Martín Vázquez; attendance 52,000; man of the match Fábio (Cruzeiro). Cards: Rolando Schiavi 26', Leandro Benítez 14', Leandro Desábato 66' (yellow; Estudiantes); Wágner 39', Kléber 41', Gérson Magrão 64', Wellington Paulista 84' (yellow; Cruzeiro). The en page prints the line-ups under the wrong club headings; each is assigned by coach (Alejandro Sabella Estudiantes, Adílson Batista Cruzeiro). Shirt numbers on the page are inconsistent for Mariano Andújar (1 and 21). Estudiantes (LP) XI (coach Alejandro Sabella): Mariano Andújar, Christian Cellay, Rolando Schiavi, Leandro Desábato, Germán Ré, Rodrigo Braña, Enzo Pérez, Juan Sebastián Verón (captain), Leandro Benítez (off 75'), Mauro Boselli, Gastón Fernández (off 82'); substitutes: Damián Albil, Juan Díaz, Federico Fernández, Cristian Sánchez Prette, Maximiliano Núñez (on 75'), José Calderón, Juan Salgueiro (on 82'). Cruzeiro XI (coach Adílson Batista): Fábio (captain), Jonathan, Leonardo Silva, Anderson, Gérson Magrão (off 86'), Marquinhos Paraná, Henrique, Ramires, Wágner, Wellington Paulista, Kléber; substitutes: Andrey, Jancarlos, Fabinho (on 86'), Elicarlos, Bernardo, Thiago Ribeiro, Zé Carlos."
+  },
+  {
+    "id": "press-20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiantes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-07-15",
+    "effective": "2009-07-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20090715-copa-libertadores-2009-final-second-leg-cruzeiro-v-estudiantes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: Cruzeiro 1-2 Estudiantes (LP) at Mineirão, Belo Horizonte, 15 July 2009 (21:50 UTC-3); Estudiantes win 2-1 on aggregate. Goals: Henrique 52' (Cruzeiro); Gastón Fernández 57', Mauro Boselli 72' (Estudiantes). Referee Carlos Chandía (Chile), assistants Patricio Basualto and Francisco Mondría, fourth official Pablo Pozo; attendance 65,000; man of the match Juan Sebastián Verón. Cards: Juan Sebastián Verón 37', Rodrigo Braña 44' (yellow; Estudiantes); Kléber 37' (yellow; Cruzeiro). The en page prints the line-ups under the wrong club headings; each is assigned by coach. Cruzeiro XI (coach Adílson Batista): Fábio (captain), Jonathan, Leonardo Silva, Thiago Heleno, Gérson Magrão, Marquinhos Paraná, Henrique, Ramires, Wágner (off 71'), Wellington Paulista (off 74'), Kléber; substitutes: Andrey, Athirson (on 71'), Fabrício, Fabinho, Elicarlos, Bernardo, Thiago Ribeiro (on 74'). Estudiantes (LP) XI (coach Alejandro Sabella): Mariano Andújar, Christian Cellay, Rolando Schiavi, Leandro Desábato, Germán Ré, Rodrigo Braña (off 86'), Enzo Pérez, Juan Sebastián Verón (captain), Leandro Benítez (off 79'), Mauro Boselli, Gastón Fernández (off 90'); substitutes: Damián Albil, Juan Díaz (on 79'), Federico Fernández, Cristian Sánchez Prette (on 86'), Maximiliano Núñez, José Calderón (on 90'), Juan Salgueiro."
+  },
+  {
+    "id": "press-20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-08-11",
+    "effective": "2010-08-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores"
+    ],
+    "notes": "R-265: Guadalajara 1-2 Internacional at Estadio Omnilife, Zapopan, 11 August 2010 (19:50 UTC-5). Goals: Adolfo Bautista 45+2' (Guadalajara); Giuliano 73', Bolívar 76' (Internacional). Referee Héctor Baldassi (Argentina), assistants Ricardo Casas and Hernán Maidana, fourth official Saúl Laverni; attendance 49,500; man of the match Andrés D'Alessandro in the infobox (the article body credits Kléber: the page is inconsistent). Cards: Mario de Luna 90+2', Marco Fabián 75' (yellow; Guadalajara); Sandro 88' (yellow; Internacional). The en page prints the line-ups under the wrong club headings; each is assigned by coach (José Luis Real Guadalajara, Celso Roth Internacional). The card list on the page is garbled; only the entries above are staged. Guadalajara XI (coach José Luis Real): Luis Ernesto Michel, Jonny Magallón, Héctor Reynoso (captain), Mario de Luna, Miguel Ángel Ponce, Edgar Mejía, Xavier Báez (off 86'), Omar Arellano (off 69'), Adolfo Bautista, Marco Fabián (off 79'), Omar Bravo; substitutes: Sergio Arias, Dionicio Escalante (on 79'), Christian Pérez, Juan Antonio Ocampo, Patricio Araujo (on 69'), Ulises Dávila (on 86'), Michel Vázquez. Internacional XI (coach Celso Roth): Renan, Nei, Bolívar (captain), Índio, Kléber, Sandro, Pablo Guiñazú, Giuliano, Taison (off 86'), Andrés D'Alessandro, Alecsandro (off 34'); substitutes: Roberto Abbondanzieri, Fabiano Eller, Andrézinho, Glaydson, Wilson Tiago (on 86'), Rafael Sóbis, Everton (on 34')."
+  },
+  {
+    "id": "press-20100818-copa-libertadores-2010-final-second-leg-internacional-v-guadalajara",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-08-18",
+    "effective": "2010-08-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20100818-copa-libertadores-2010-final-second-leg-internacional-v-guadalajara",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores"
+    ],
+    "notes": "R-265: Internacional 3-2 Guadalajara at Estádio Beira-Rio, Porto Alegre, 18 August 2010 (22:00 UTC-3); Internacional win 5-3 on aggregate. Goals: Rafael Sóbis 61', Leandro Damião 75', Giuliano 88' (Internacional); Marco Fabián 42', Omar Bravo 90' (Guadalajara). Referee Óscar Ruiz (Colombia), assistants Abraham González and Humberto Clavijo, fourth official José Buitrago; attendance 56,000; man of the match Tinga. Cards: Bolívar 65' (Internacional); Mario de Luna 10', Marco Fabián 19' (yellow) and Omar Arellano sent off 87' (Guadalajara). The en page prints the line-ups under the wrong club headings; each is assigned by coach. Internacional XI (coach Celso Roth): Renan, Nei, Bolívar (captain), Índio, Kléber, Sandro, Tinga (off 84'), Pablo Guiñazú, Andrés D'Alessandro, Rafael Sóbis (off 65'), Taison (off 73'); substitutes: Roberto Abbondanzieri, Fabiano Eller, Giuliano (on 65'), Andrézinho, Glaydson, Wilson Tiago (on 84'), Leandro Damião (on 73'). Guadalajara XI (coach José Luis Real): Luis Ernesto Michel, Jonny Magallón, Héctor Reynoso (captain), Mario de Luna, Miguel Ángel Ponce (off 79'), Patricio Araujo, Xavier Báez (off 82'), Omar Arellano, Adolfo Bautista, Marco Fabián, Omar Bravo; substitutes: Sergio Arias, Dionicio Escalante (on 79'), Christian Pérez, Juan Antonio Ocampo, Ulises Dávila, Alberto Medina, Michel Vázquez (on 82')."
+  },
+  {
+    "id": "press-20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-16",
+    "effective": "2007-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071216-fifa-club-world-cup-2007-final-boca-juniors-v-milan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: Boca Juniors 2-4 Milan at Nissan Stadium (International Stadium Yokohama), Yokohama, 16 December 2007 (19:30 UTC+9). Goals: Rodrigo Palacio 22', Ledesma 85' (Boca Juniors); Filippo Inzaghi 21', 71', Alessandro Nesta 50', Kaká 61' (Milan). Referee Marco Rodríguez (Mexico), assistants José Luis Camargo and Pedro Rebollar (Mexico), fourth official Mark Shield (Australia); attendance 68,263; man of the match Kaká. Cards: Ibarra 40', Battaglia 55', Paletta 73' (yellow), Ledesma 88' (red; Boca Juniors); Ambrosini 22', Kaká 62' (yellow), Kaladze 77' (red; Milan). The en page prints the Boca Juniors line-up under the Milan heading and the Milan line-up with no heading; each is assigned by coach (Miguel Ángel Russo Boca Juniors, Carlo Ancelotti Milan). The page prints surnames only; first names are not printed except Álvaro González. Boca Juniors XI (coach Miguel Ángel Russo): Caranta, Ibarra, Maidana, Paletta, Morel, Battaglia, Álvaro González (off 67'), Banega, Cardozo (off 68'), Palacio, Palermo (captain); substitutes: Ledesma (on 67'), Gracián (on 68'). Milan XI (coach Carlo Ancelotti): Dida, Bonera, Nesta, Kaladze (sent off 77'), Maldini (captain), Pirlo, Gattuso (off 65'), Ambrosini, Seedorf (off 87'), Kaká, Inzaghi (off 76'); substitutes: Emerson (on 65'), Cafu (on 76'), Brocchi (on 87')."
+  },
+  {
+    "id": "press-20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-12-21",
+    "effective": "2008-12-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20081221-fifa-club-world-cup-2008-final-ldu-quito-v-manchester-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: LDU Quito 0-1 Manchester United at International Stadium Yokohama, Yokohama, 21 December 2008 (19:30 UTC+9). Goals: Wayne Rooney 73' (Manchester United). Referee Ravshan Irmatov (Uzbekistan), assistants Abdukhamidullo Rasulov (Uzbekistan) and Bahadyr Kochkorov (Kyrgyzstan), fourth official Yuichi Nishimura (Japan); attendance 68,682; man of the match not stated. Cards: José Cevallos 44', Jayro Campos 36', Renán Calle 66', William Araujo 71', Claudio Bieler 2' (yellow; LDU Quito); Nemanja Vidić sent off 49' (red), Anderson 70' (yellow; Manchester United). The en page prints the LDU Quito XI under the Manchester United heading and the Manchester United XI with no heading; each is assigned by coach (Edgardo Bauza LDU Quito, Alex Ferguson Manchester United). The page prints shirt 7 for both Urrutia and Bolaños (the LDU captain is not marked). LDU Quito XI (coach Edgardo Bauza): José Cevallos, Renán Calle, Diego Calderón, Norberto Araujo, Jayro Campos, William Araujo, Patricio Urrutia, Luis Bolaños, Néicer Reasco, Claudio Bieler, Damián Manso; substitutes: Paúl Ambrosi (on 77'), Pedro Larrea (on 82'), Reinaldo Navia (on 87'). Manchester United XI (coach Alex Ferguson): Edwin van der Sar, Rafael (off 85'), Rio Ferdinand (captain), Nemanja Vidić (sent off 49'), Patrice Evra, Michael Carrick, Anderson (off 88'), Cristiano Ronaldo, Park Ji-sung, Carlos Tevez (off 51'), Wayne Rooney; substitutes: Jonny Evans (on 51'), Gary Neville (on 85'), Darren Fletcher (on 88')."
+  },
+  {
+    "id": "press-20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-12-19",
+    "effective": "2009-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20091219-fifa-club-world-cup-2009-final-estudiantes-v-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: Estudiantes (LP) 1-2 Barcelona after extra time at Zayed Sports City Stadium, Abu Dhabi, 19 December 2009 (20:00 UTC+4). Goals: Mauro Boselli 37' (Estudiantes); Pedro 89', Lionel Messi 110' (Barcelona). Referee Benito Archundia (Mexico), assistants Héctor Vergara (Canada) and Marvin Torrentera (Mexico), fourth official Ravshan Irmatov (Uzbekistan), reserve assistant Abdukhamidullo Rasulov (Uzbekistan); attendance 43,050; man of the match not stated. Cards: Leandro Desábato 119', Juan Manuel Díaz 45+2', Enzo Pérez 65', Rodrigo Braña 119', Clemente Rodríguez 58', Matías Sánchez 94', Marcos Rojo 112' (yellow; Estudiantes); Víctor Valdés 118', Lionel Messi 23', Thierry Henry 82' (yellow; Barcelona); no red cards. The en page prints the line-ups under the wrong club headings (Estudiantes XI under Barcelona and the reverse); each is assigned by the nationalities and the score table. Estudiantes (LP) XI (coach Alejandro Sabella): Damián Albil, Leandro Desábato, Germán Ré (off 90+1'), Christian Cellay, Juan Manuel Díaz, Enzo Pérez (off 79'), Rodrigo Braña, Clemente Rodríguez, Juan Sebastián Verón (captain), Leandro Benítez (off 76'), Mauro Boselli; substitutes: Matías Sánchez (on 76'), Maximiliano Núñez (on 79'), Marcos Rojo (on 90+1'). Barcelona XI (coach Pep Guardiola): Víctor Valdés, Dani Alves, Gerard Piqué, Carles Puyol (captain), Eric Abidal, Seydou Keita (off 46'), Xavi, Sergio Busquets (off 79'), Lionel Messi, Thierry Henry (off 83'), Zlatan Ibrahimović; substitutes: Pedro (on 46'), Yaya Touré (on 79'), Jeffrén (on 83')."
+  },
+  {
+    "id": "press-20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-18",
+    "effective": "2010-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "democratic-republic-of-the-congo",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101218-fifa-club-world-cup-2010-final-tp-mazembe-v-internazionale",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup",
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final"
+    ],
+    "notes": "R-265: TP Mazembe 0-3 Internazionale at Zayed Sports City Stadium, Abu Dhabi, 18 December 2010 (21:00 UTC+4). Goals: Goran Pandev 13', Samuel Eto'o 17', Jonathan Biabiany 85' (Internazionale). Referee Yuichi Nishimura (Japan), assistants Toru Sagara and Toshiyuki Nagi (Japan), fourth official Víctor Hugo Carrillo (Peru), reserve assistant Jorge Yupanqui (Peru); attendance 42,174; man of the match not stated. Cards: Dioko Kaluyituka 12', Narcisse Ekanga 33', Mbenza Bedi 43', Jean Kasusula 84' (yellow; TP Mazembe); Thiago Motta 79' (yellow; Internazionale). No South American club plays in this final (staged as the tournament final; Internacional played the semi-final and the third-place match). The en page prints the TP Mazembe XI under the Internazionale heading; each is assigned by coach (Lamine N'Diaye TP Mazembe, Rafael Benítez Internazionale). TP Mazembe XI (coach Lamine N'Diaye): Robert Kidiaba, Eric Nkulukuta, Mbenza Bedi, Mihayo Kazembe (captain), Jean Kasusula, Joël Kimwaki, Narcisse Ekanga, Patou Kabangu, Given Singuluma, Ngandu Kasongo (off 46'), Dioko Kaluyituka (off 90'); substitutes: Déo Kanda (on 46'), Hervé Ndonga (on 90'). Internazionale XI (coach Rafael Benítez): Júlio César, Iván Córdoba, Lúcio, Cristian Chivu (off 54'), Maicon, Esteban Cambiasso, Thiago Motta (off 87'), Javier Zanetti (captain), Goran Pandev, Diego Milito (off 70'), Samuel Eto'o; substitutes: Dejan Stanković (on 54'), Jonathan Biabiany (on 70'), McDonald Mariga (on 87')."
+  },
+  {
+    "id": "press-20070531-recopa-sudamericana-2007-first-leg-pachuca-v-internacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-05-31",
+    "effective": "2007-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070531-recopa-sudamericana-2007-first-leg-pachuca-v-internacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007"
+    ],
+    "notes": "R-265: Pachuca 2-1 Internacional at Estadio Hidalgo, Pachuca de Soto, 31 May 2007 (half-time 1-1). Goals: Christian Giménez 17', 80' (Pachuca); Pato 4' (Internacional). Referee Carlos Chandía (Chile); attendance 10,080. Cards: none printed. Line-ups as printed (no substitutes, shirt numbers or minutes). Pachuca XI (coach Enrique Meza): Calero, Leobardo López, Aquivaldo Mosquera, Fernando Salazar, Fausto Pinto, Paul Aguilar, Jaime Correa, Gabriel Caballero, Luis Landín, Damián Álvarez, Christian Giménez. Internacional XI (coach Alexandre Gallo): Clemer, Ceará, Mineiro, Sidnei, Rubens Cardoso, Wellington Monteiro, Edinho, Pinga, Maycon, Fernandão, Alexandre Pato."
+  },
+  {
+    "id": "press-20070607-recopa-sudamericana-2007-second-leg-internacional-v-pachuca",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-07",
+    "effective": "2007-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070607-recopa-sudamericana-2007-second-leg-internacional-v-pachuca",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007"
+    ],
+    "notes": "R-265: Internacional 4-0 Pachuca at Estádio Beira-Rio, Porto Alegre, 7 June 2007 (half-time 1-0); Internacional win 5-2 on aggregate and the Recopa. Goals: Alex 30' (penalty), Pinga 50', Pato 64' (Internacional); Aquivaldo Mosquera 77' (own goal; Pachuca). Referee Sergio Pezzotta (Argentina); attendance 46,744. Cards: none printed. Line-ups as printed (no substitutes, shirt numbers or minutes). Internacional XI (coach Alexandre Gallo): Clemer, Ceará, Índio, Sidnei, Rubens Cardoso, Alex, Wellington Monteiro, Edinho, Pinga, Iarley, Alexandre Pato. Pachuca XI (coach Enrique Meza): Calero, Leobardo López, Aquivaldo Mosquera, Fernando Salazar, Fausto Pinto, Marvin Cabrera, Jaime Correa, Gabriel Caballero, Andrés Chitiva, Juan Carlos Cacho, Christian Giménez."
+  },
+  {
+    "id": "press-20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-08-13",
+    "effective": "2008-08-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20080813-recopa-sudamericana-2008-first-leg-arsenal-v-boca-juniors",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008"
+    ],
+    "notes": "R-265: Arsenal de Sarandí 1-3 Boca Juniors at Estadio Presidente Perón (El Cilindro), Avellaneda, 13 August 2008 (19:30 UTC-3; half-time 1-2). Goals: Facundo Sava 25' (Arsenal); Martín Palermo 21', Rodrigo Palacio 32', Sebastián Battaglia 90' (Boca Juniors); Palermo's penalty saved 20'. Referee Gabriel Favale; attendance 10,359. Cards: none printed. Starting XIs as printed (no substitutes). Arsenal de Sarandí XI (coach Daniel Garnero): Mario Cuenca, Javier Gandolfi, Josimar Mosquera, Aníbal Matellán, Damián Pérez, Sebastián Carrera, Carlos Casteglione, Cristian Pellerano, Javier Yacuzzi, Alejandro Gómez, Facundo Sava. Boca Juniors XI (coach Carlos Ischia): Mauricio Caranta, Hugo Ibarra, Julio César Cáceres, Gabriel Paletta, Claudio Morel Rodríguez, Fabián Vargas, Sebastián Battaglia, Jesús Dátolo, Leandro Gracián, Rodrigo Palacio, Martín Palermo."
+  },
+  {
+    "id": "press-20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-08-27",
+    "effective": "2008-08-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20080827-recopa-sudamericana-2008-second-leg-boca-juniors-v-arsenal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008"
+    ],
+    "notes": "R-265: Boca Juniors 2-2 Arsenal de Sarandí at La Bombonera (Estadio Alberto J. Armando), Buenos Aires, 27 August 2008 (20:00 UTC-3; half-time 1-0); Boca Juniors win 5-3 on aggregate and the Recopa. Goals: Rodrigo Palacio 7', Juan Román Riquelme 90+1' (Boca Juniors); Sebastián Carrera 58', Mauro Matos 69' (Arsenal); Carlos Báez (Arsenal) sent off 64'. Referee Saúl Laverni; attendance 37,357. Cards: Carlos Báez sent off 64' (Arsenal). Starting XIs as printed (no substitutes). Boca Juniors XI (coach Carlos Ischia): Mauricio Caranta, Hugo Ibarra, Julio César Cáceres, Gabriel Paletta, Claudio Morel Rodríguez, Fabián Vargas, Sebastián Battaglia, Jesús Dátolo, Juan Román Riquelme, Rodrigo Palacio, Lucas Viatri. Arsenal de Sarandí XI (coach Daniel Garnero): Cristian Campestrini, Darío Espínola, Carlos Báez, Aníbal Matellán, Cristian Díaz, Sebastián Carrera, Carlos Casteglione, Javier Yacuzzi, Alejandro Gómez, Mauro Matos, Luciano Leguizamón."
+  },
+  {
+    "id": "press-20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-06-25",
+    "effective": "2009-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20090625-recopa-sudamericana-2009-first-leg-internacional-v-ldu-quito",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009"
+    ],
+    "notes": "R-265: Internacional 0-1 LDU Quito at Estádio Beira-Rio, Porto Alegre, 25 June 2009 (21:50 UTC-3). Goals: Claudio Bieler 53' (LDU Quito). Referee Juan Ernesto Soto (Venezuela); attendance 30,284. Cards: none printed. Starting XIs as printed (the es page names the Internacional coach as Tite and the first-leg XI with Lauro in goal). Internacional XI (coach Tite): Lauro, Bolívar, Índio, Danny Morais, Marcelo Cordeiro, Sandro, Pablo Guiñazú (captain), Andrezinho, Andrés D'Alessandro, Taison, Alecsandro. LDU Quito XI (coach Jorge Fossati): Alexander Domínguez, Jairo Campos, Norberto Araujo, Renán Calle, Néicer Reasco, Ulises de la Cruz, Enrique Vera, Patricio Urrutia (captain), Paúl Ambrosi, Christian Lara, Claudio Bieler."
+  },
+  {
+    "id": "press-20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-07-09",
+    "effective": "2009-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20090709-recopa-sudamericana-2009-second-leg-ldu-quito-v-internacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009"
+    ],
+    "notes": "R-265: LDU Quito 3-0 Internacional at Estadio Casa Blanca, Quito, 9 July 2009 (19:50 UTC-5); LDU Quito win 4-0 on aggregate and the Recopa. Goals: Carlos Espínola 9', Claudio Bieler 41', Enrique Vera 53' (LDU Quito). Referee Carlos Chandía (Chile); attendance 55,000. Cards: none printed. Starting XIs as printed. LDU Quito XI (coach Jorge Fossati): Alexander Domínguez, Norberto Araujo, Carlos Espínola, Jairo Campos, Néicer Reasco, Ulises de la Cruz, Patricio Urrutia (captain), Enrique Vera, Paúl Ambrosi, Christian Lara, Claudio Bieler. Internacional XI (coach Tite): Lauro, Danilo Silva, Índio, Danny Morais, Kléber, Glaydson, Magrão, Pablo Guiñazú (captain), Andrés D'Alessandro, Taison, Nilmar."
+  },
+  {
+    "id": "press-20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-08-25",
+    "effective": "2010-08-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20100825-recopa-sudamericana-2010-first-leg-ldu-quito-v-estudiantes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010"
+    ],
+    "notes": "R-265: LDU Quito 2-1 Estudiantes (LP) at Estadio Casa Blanca, Quito, 25 August 2010 (20:15 UTC-5). Goals: Hernán Barcos 8', 17' (LDU Quito); Marcos Rojo 12' (Estudiantes). Referee Roberto Silvera (Uruguay); attendance 30,000. Cards: none printed. Starting XIs as printed with shirt numbers (not staged). LDU Quito XI: Alexander Domínguez, Paúl Ambrosi, Jorge Guagua, Néicer Reasco, Norberto Araujo, Diego Calderón, Christian Lara, Patricio Urrutia, William Araujo, Juan Manuel Salgueiro, Hernán Barcos. Estudiantes (LP) XI: César Taborda, Facundo Roncaglia, Germán Ré, Gabriel Mercado, Federico Fernández, Marcos Rojo, Juan Sebastián Verón, Rodrigo Braña, Leandro Benítez, Enzo Pérez, Leandro González."
+  },
+  {
+    "id": "press-20100908-recopa-sudamericana-2010-second-leg-estudiantes-v-ldu-quito",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-09-08",
+    "effective": "2010-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20100908-recopa-sudamericana-2010-second-leg-estudiantes-v-ldu-quito",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010"
+    ],
+    "notes": "R-265: Estudiantes (LP) 0-0 LDU Quito at Estadio Centenario, Quilmes, 8 September 2010 (21:15 UTC-3); LDU Quito win 2-1 on aggregate and the Recopa. Goals: none. Referee Carlos Simon (Brazil); attendance 24,000. Cards: none printed. Starting XIs as printed with shirt numbers (not staged); coaches not printed. Estudiantes (LP) XI: César Taborda, Germán Ré, Gabriel Mercado, Federico Fernández, Marcos Rojo, Juan Sebastián Verón, Rodrigo Braña, Leandro Benítez, Enzo Pérez, Leandro González, Gastón Fernández. LDU Quito XI: José Francisco Cevallos, Paúl Ambrosi, Jorge Guagua, Ulises de la Cruz, Néicer Reasco, Norberto Araujo, Diego Calderón, Patricio Urrutia, William Araujo, Hernán Barcos, Carlos Luna."
+  },
+  {
+    "id": "press-20071212-fifa-club-world-cup-2007-semi-final-etoile-du-sahel-v-boca-juniors",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-12",
+    "effective": "2007-12-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071212-fifa-club-world-cup-2007-semi-final-etoile-du-sahel-v-boca-juniors",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup"
+    ],
+    "notes": "R-265: Étoile du Sahel 0-1 Boca Juniors, semi-final, National Stadium, Tokyo, 12 December 2007 (19:30 UTC+9). Goal: Neri Cardozo 37' (Boca Juniors). Referee Claus Bo Larsen (Denmark); attendance 37,255."
+  },
+  {
+    "id": "press-20081217-fifa-club-world-cup-2008-semi-final-pachuca-v-ldu-quito",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-12-17",
+    "effective": "2008-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20081217-fifa-club-world-cup-2008-semi-final-pachuca-v-ldu-quito",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup"
+    ],
+    "notes": "R-265: Pachuca 0-2 LDU Quito, semi-final, National Stadium, Tokyo, 17 December 2008 (19:30 UTC+9). Goals: Claudio Bieler 4', Luis Bolaños 26' (LDU Quito). Referee Alberto Undiano Mallenco (Spain); attendance 33,366."
+  },
+  {
+    "id": "press-20091215-fifa-club-world-cup-2009-semi-final-pohang-steelers-v-estudiantes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-12-15",
+    "effective": "2009-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20091215-fifa-club-world-cup-2009-semi-final-pohang-steelers-v-estudiantes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup"
+    ],
+    "notes": "R-265: Pohang Steelers 1-2 Estudiantes (LP), semi-final, Mohammed bin Zayed Stadium, Abu Dhabi, 15 December 2009 (20:00 UTC+4). Goals: Denílson 71' (Pohang Steelers); Leandro Benítez 45+2', 53' (Estudiantes; the page prints \"Benítez\"). Referee Roberto Rosetti (Italy); attendance 22,626. The page's team table says Estudiantes entered at the quarter-finals but lists no quarter-final for them."
+  },
+  {
+    "id": "press-20101214-fifa-club-world-cup-2010-semi-final-tp-mazembe-v-internacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-14",
+    "effective": "2010-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "democratic-republic-of-the-congo"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101214-fifa-club-world-cup-2010-semi-final-tp-mazembe-v-internacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup"
+    ],
+    "notes": "R-265: TP Mazembe 2-0 Internacional, semi-final, Mohammed Bin Zayed Stadium, Abu Dhabi, 14 December 2010 (20:00 UTC+4). Goals: Patou Kabangu 53', Dioko Kaluyituka 85' (TP Mazembe; the page prints \"Kabangu\" and \"Kaluyituka\"). Referee Björn Kuipers (Netherlands); attendance 22,131."
+  },
+  {
+    "id": "press-20101218-fifa-club-world-cup-2010-match-for-third-place-internacional-v-seongnam-ilhwa-chunma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-18",
+    "effective": "2010-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101218-fifa-club-world-cup-2010-match-for-third-place-internacional-v-seongnam-ilhwa-chunma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup"
+    ],
+    "notes": "R-265: Internacional 4-2 Seongnam Ilhwa Chunma, match for third place, Zayed Sports City Stadium, Abu Dhabi, 18 December 2010 (18:00 UTC+4). Goals: Tinga 15', Alecsandro 27', 71', D'Alessandro 52' (Internacional); Molina 84', 90+3' (Seongnam). Referee Michael Hester (New Zealand); attendance 16,563."
+  },
+  {
+    "id": "press-20071130-copa-sudamericana-2007-final-first-leg-america-v-arsenal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-11-30",
+    "effective": "2007-11-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071130-copa-sudamericana-2007-final-first-leg-america-v-arsenal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Sudamericana_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Sudamericana"
+    ],
+    "notes": "R-265: América 2-3 Arsenal de Sarandí, final first leg, Estadio Azteca, Mexico City, 30 November 2007 (half-time 1-1). Goals: Salvador Cabañas 6', Argüello 55' (América); Aníbal Matellán 32', Alejandro Gómez 57', 66' (Arsenal). Referee Ricardo Grance (Paraguay); attendance 63,455; line-ups not printed."
+  },
+  {
+    "id": "press-20071205-copa-sudamericana-2007-final-second-leg-arsenal-v-america",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-05",
+    "effective": "2007-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071205-copa-sudamericana-2007-final-second-leg-arsenal-v-america",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Sudamericana_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Sudamericana"
+    ],
+    "notes": "R-265: Arsenal de Sarandí 1-2 América, final second leg, Estadio Presidente Perón (El Cilindro), Avellaneda, 5 December 2007 (half-time 0-1); Arsenal win the Copa Sudamericana on the away-goals rule. Goals: Andrizzi 83' (Arsenal); Díaz 18' (own goal), Silva 62' (América). Referee Óscar Ruiz (Colombia); attendance not published; line-ups not printed. The leg scores sum to 4-4 (the es text prints 3-3 and the en bracket 4-4)."
+  },
+  {
+    "id": "press-20081126-copa-sudamericana-2008-final-first-leg-estudiantes-v-internacional",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-11-26",
+    "effective": "2008-11-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20081126-copa-sudamericana-2008-final-first-leg-estudiantes-v-internacional",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Sudamericana_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Sudamericana"
+    ],
+    "notes": "R-265: Estudiantes (LP) 0-1 Internacional, final first leg, Estadio Ciudad de La Plata, La Plata, 26 November 2008 (half-time 0-1). Goal: Alex 34' (penalty; Internacional). Referee Carlos Amarilla (Paraguay); attendance 40,000; line-ups not printed."
+  },
+  {
+    "id": "press-20081203-copa-sudamericana-2008-final-second-leg-internacional-v-estudiantes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-12-03",
+    "effective": "2008-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20081203-copa-sudamericana-2008-final-second-leg-internacional-v-estudiantes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Sudamericana_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Sudamericana"
+    ],
+    "notes": "R-265: Internacional 1-1 Estudiantes (LP) after extra time, final second leg, Estádio Beira-Rio, Porto Alegre, 3 December 2008 (half-time 0-1); Internacional win 2-1 on aggregate and the Copa Sudamericana. Goals: Alayes 66' (Estudiantes); Nilmar 115' (Internacional). Referee Jorge Larrionda (Uruguay); attendance 51,803; line-ups not printed."
+  },
+  {
+    "id": "press-20091125-copa-sudamericana-2009-final-first-leg-ldu-quito-v-fluminense",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-11-25",
+    "effective": "2009-11-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20091125-copa-sudamericana-2009-final-first-leg-ldu-quito-v-fluminense",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_Copa_Sudamericana"
+    ],
+    "notes": "R-265: LDU Quito 5-1 Fluminense, final first leg, Estadio Casa Blanca, Quito, 25 November 2009 (18:50 UTC-5). Goals: Méndez 21', 44', 60', Salas 78', de la Cruz 87' (LDU Quito); Marquinho 1' (Fluminense). Referee Roberto Silvera (Uruguay); attendance 55,000."
+  },
+  {
+    "id": "press-20091202-copa-sudamericana-2009-final-second-leg-fluminense-v-ldu-quito",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-12-02",
+    "effective": "2009-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20091202-copa-sudamericana-2009-final-second-leg-fluminense-v-ldu-quito",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_Copa_Sudamericana"
+    ],
+    "notes": "R-265: Fluminense 3-0 LDU Quito, final second leg, Estádio do Maracanã (Mário Filho), Rio de Janeiro, 2 December 2009 (21:50, as printed); LDU Quito win 5-4 on aggregate and the Copa Sudamericana. Goals: Diguinho 14', Fred 43', Gum 72' (Fluminense). Referee Carlos Amarilla (Paraguay); attendance 65,822."
+  },
+  {
+    "id": "press-20101201-copa-sudamericana-2010-final-first-leg-goias-v-independiente",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-01",
+    "effective": "2010-12-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101201-copa-sudamericana-2010-final-first-leg-goias-v-independiente",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_Copa_Sudamericana"
+    ],
+    "notes": "R-265: Goiás 2-0 Independiente, final first leg, Estádio Serra Dourada, Goiânia, 1 December 2010 (22:00, as printed). Goals: Rafael Moura 14', Otacílio Neto 22' (Goiás). Referee Carlos Torres (Paraguay); attendance not listed."
+  },
+  {
+    "id": "press-20101208-copa-sudamericana-2010-final-second-leg-independiente-v-goias",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-08",
+    "effective": "2010-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101208-copa-sudamericana-2010-final-second-leg-independiente-v-goias",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_Copa_Sudamericana"
+    ],
+    "notes": "R-265: Independiente 3-1 Goiás after extra time, final second leg, Estadio Libertadores de América, Avellaneda, 8 December 2010 (21:00, as printed); 3-3 on aggregate, Independiente win 5-3 on penalties and the Copa Sudamericana. Goals: Jonathan Velázquez 19', Parra 27', 34' (Independiente); Rafael Moura 22' (Goiás) (the page prints \"J. Velázquez\"). Referee Óscar Ruiz (Colombia); attendance not listed."
+  },
+  {
+    "id": "press-20070620-boca-juniors-champions-copa-libertadores-2007",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-20",
+    "effective": "2007-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "mexico",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070620-boca-juniors-champions-copa-libertadores-2007",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: Boca Juniors won the 2007 Copa Libertadores over Grêmio, 5-0 (3-0, 2-0) on aggregate. Salvador Cabañas (América) 10 goals. 8 groups of 4, 96 group matches, every one with date and venue town from the es page (the first-round and knock-out lists as printed; every group table recomputed from the match list and equal to the printed table where one was read). First round, Group 1: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Libertad 6 4-1-1 9:4 13; 2. América 6 4-0-2 12:10 12; 3. Banfield 6 3-0-3 8:8 9; 4. El Nacional 6 0-1-5 4:11 1. Matches (home first; venue town after the date): 20 February (Quito) El Nacional 1-2 América; 20 February (Asunción) Libertad 1-0 Banfield; 27 February (Banfield) Banfield 4-1 El Nacional; 1 March (Ciudad de México) América 1-4 Libertad; 6 March (Quito) El Nacional 1-1 Libertad; 7 March (Ciudad de México) América 4-0 Banfield; 21 March (Banfield) Banfield 3-1 América; 22 March (Asunción) Libertad 1-0 El Nacional; 3 April (Quito) El Nacional 0-1 Banfield; 11 April (Asunción) Libertad 1-2 América; 18 April (Banfield) Banfield 0-1 Libertad; 18 April (Ciudad de México) América 2-1 El Nacional. First round, Group 2: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Necaxa 6 4-0-2 9:7 12; 2. São Paulo 6 3-2-1 11:4 11; 3. Audax Italiano 6 3-2-1 8:6 11; 4. Alianza Lima 6 0-0-6 2:13 0. Matches (home first; venue town after the date): 14 February (Santiago) Audax Italiano 0-0 São Paulo; 20 February (Lima) Alianza Lima 1-2 Necaxa; 28 February (São Paulo) São Paulo 4-0 Alianza Lima; 1 March (Aguascalientes) Necaxa 2-0 Audax Italiano; 13 March (Lima) Alianza Lima 1-3 Audax Italiano; 21 March (Aguascalientes) Necaxa 2-1 São Paulo; 27 March (Santiago) Audax Italiano 1-0 Alianza Lima; 4 April (São Paulo) São Paulo 3-0 Necaxa; 11 April (Santiago) Audax Italiano 2-1 Necaxa; 18 April (Lima) Alianza Lima 0-1 São Paulo; 25 April (São Paulo) São Paulo 2-2 Audax Italiano; 25 April (Aguascalientes) Necaxa 2-0 Alianza Lima. First round, Group 3: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Grêmio 6 3-1-2 4:4 10; 2. Cúcuta Deportivo 6 2-3-1 9:7 9; 3. Deportes Tolima 6 2-1-3 5:6 7; 4. Cerro Porteño 6 2-1-3 4:5 7. Matches (home first; venue town after the date): 13 February (Cúcuta) Cúcuta Deportivo 0-0 Deportes Tolima; 15 February (Asunción) Cerro Porteño 0-1 Grêmio; 27 February (Porto Alegre) Grêmio 0-0 Cúcuta Deportivo; 7 March (Ibagué) Deportes Tolima 1-0 Cerro Porteño; 13 March (Cúcuta) Cúcuta Deportivo 1-1 Cerro Porteño; 15 March (Ibagué) Deportes Tolima 1-0 Grêmio; 20 March (Ciudad del Este) Cerro Porteño 2-1 Cúcuta Deportivo; 27 March (Porto Alegre) Grêmio 1-0 Deportes Tolima; 10 April (Asunción) Cerro Porteño 1-0 Deportes Tolima; 11 April (Cúcuta) Cúcuta Deportivo 3-1 Grêmio; 24 April (Porto Alegre) Grêmio 1-0 Cerro Porteño; 24 April (Ibagué) Deportes Tolima 3-4 Cúcuta Deportivo. First round, Group 4: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Vélez Sarsfield 6 3-2-1 6:3 11; 2. Nacional 6 3-1-2 9:5 10; 3. Internacional 6 3-1-2 7:7 10; 4. Emelec 6 1-0-5 3:10 3. Matches (home first; venue town after the date): 13 February (Guayaquil) Emelec 0-1 Vélez Sarsfield; 21 February (Montevideo) Nacional 3-1 Internacional; 28 February (Porto Alegre) Internacional 3-0 Emelec; 28 February (Buenos Aires) Vélez Sarsfield 1-1 Nacional; 14 March (Buenos Aires) Vélez Sarsfield 3-0 Internacional; 22 March (Guayaquil) Emelec 1-0 Nacional; 28 March (Porto Alegre) Internacional 0-0 Vélez Sarsfield; 3 April (Montevideo) Nacional 3-1 Emelec; 10 April (Guayaquil) Emelec 1-2 Internacional; 12 April (Montevideo) Nacional 2-0 Vélez Sarsfield; 19 April (Porto Alegre) Internacional 1-0 Nacional; 19 April (Buenos Aires) Vélez Sarsfield 1-0 Emelec. First round, Group 5: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Flamengo 6 5-1-0 10:4 16; 2. Paraná 6 3-0-3 9:8 9; 3. Real Potosí 6 1-3-2 8:9 6; 4. U. A. Maracaibo 6 0-2-4 8:14 2. Matches (home first; venue town after the date): 14 February (Potosí) Real Potosí 2-2 Flamengo; 15 February (Maracaibo) U. A. Maracaibo 2-4 Paraná; 21 February (Curitiba) Paraná 2-0 Real Potosí; 21 February (Río de Janeiro) Flamengo 3-1 U. A. Maracaibo; 13 March (Maracaibo) U. A. Maracaibo 1-1 Real Potosí; 14 March (Curitiba) Paraná 0-1 Flamengo; 20 March (Potosí) Real Potosí 2-2 U. A. Maracaibo; 21 March (Río de Janeiro) Flamengo 1-0 Paraná; 4 April (Maracaibo) U. A. Maracaibo 1-2 Flamengo; 10 April (Potosí) Real Potosí 3-1 Paraná; 18 April (Río de Janeiro) Flamengo 1-0 Real Potosí; 18 April (Curitiba) Paraná 2-1 U. A. Maracaibo. First round, Group 6: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Colo-Colo 6 3-0-3 12:7 9; 2. Caracas 6 3-0-3 7:10 9; 3. Liga de Quito 6 2-2-2 7:8 8; 4. River Plate 6 2-2-2 5:6 8. Matches (home first; venue town after the date): 22 February (Santiago) Colo-Colo 1-2 River Plate; 22 February (Caracas) Caracas 1-0 Liga de Quito; 7 March (Quito) Liga de Quito 3-1 Colo-Colo; 8 March (Buenos Aires) River Plate 0-1 Caracas; 15 March (Quito) Liga de Quito 1-1 River Plate; 20 March (Cúcuta) Caracas 0-4 Colo-Colo; 29 March (Buenos Aires) River Plate 0-0 Liga de Quito; 30 March (Santiago) Colo-Colo 2-1 Caracas; 3 April (Santiago) Colo-Colo 4-0 Liga de Quito; 5 April (Cúcuta) Caracas 3-1 River Plate; 25 April (Buenos Aires) River Plate 1-0 Colo-Colo; 25 April (Quito) Liga de Quito 3-1 Caracas. First round, Group 7: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Toluca 6 4-0-2 10:6 12; 2. Boca Juniors 6 3-1-2 11:5 10; 3. Cienciano 6 3-0-3 12:9 9; 4. Bolívar 6 1-1-4 5:18 4. Matches (home first; venue town after the date): 14 February (La Paz) Bolívar 0-0 Boca Juniors; 21 February (Cuzco) Cienciano 1-2 Toluca; 27 February (Toluca de Lerdo) Toluca 1-2 Bolívar; 1 March (Buenos Aires) Boca Juniors 1-0 Cienciano; 8 March (Cuzco) Cienciano 5-1 Bolívar; 15 March (Toluca de Lerdo) Toluca 2-0 Boca Juniors; 22 March (Buenos Aires) Boca Juniors 3-0 Toluca; 28 March (La Paz) Bolívar 2-3 Cienciano; 4 April (Cuzco) Cienciano 3-0 Boca Juniors; 12 April (La Paz) Bolívar 0-2 Toluca; 26 April (Buenos Aires) Boca Juniors 7-0 Bolívar; 26 April (Toluca de Lerdo) Toluca 3-0 Cienciano. First round, Group 8: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list; no printed table read; the first two qualified): 1. Santos 6 6-0-0 12:1 18; 2. Defensor Sporting 6 3-0-3 8:7 9; 3. Gimnasia y Esgrima (LP) 6 3-0-3 9:10 9; 4. Deportivo Pasto 6 0-0-6 3:14 0. Matches (home first; venue town after the date): 13 February (Montevideo) Defensor Sporting 3-0 Gimnasia y Esgrima (LP); 21 February (Pasto) Deportivo Pasto 0-1 Santos; 1 March (Santos) Santos 1-0 Defensor Sporting; 6 March (La Plata) Gimnasia y Esgrima (LP) 3-2 Deportivo Pasto; 14 March (Santos) Santos 3-0 Gimnasia y Esgrima (LP); 15 March (Pasto) Deportivo Pasto 1-2 Defensor Sporting; 22 March (La Plata) Gimnasia y Esgrima (LP) 1-2 Santos; 28 March (Montevideo) Defensor Sporting 3-0 Deportivo Pasto; 5 April (Montevideo) Defensor Sporting 0-2 Santos; 5 April (Pasto) Deportivo Pasto 0-2 Gimnasia y Esgrima (LP); 19 April (La Plata) Gimnasia y Esgrima (LP) 3-0 Defensor Sporting; 19 April (Santos) Santos 3-0 Deportivo Pasto.  Knock-out ties (home first; venue town after the date): 2 May (Caracas) Caracas 2-2 Santos; 10 May (Santos) Santos 3-2 Caracas; aggregate Caracas 4-5 Santos. 2 May (Ciudad de México) América 3-0 Colo-Colo; 8 May (Santiago) Colo-Colo 2-1 América; aggregate América 4-2 Colo-Colo. 3 May (Cúcuta) Cúcuta Deportivo 5-1 Toluca; 8 May (Toluca) Toluca 2-0 Cúcuta Deportivo; aggregate Cúcuta Deportivo 5-3 Toluca. 3 May (Montevideo) Nacional 3-2 Necaxa; 10 May (Ciudad de México) Necaxa 0-1 Nacional; aggregate Nacional 4-2 Necaxa. 2 May (Montevideo) Defensor Sporting 3-0 Flamengo; 9 May (Río de Janeiro) Flamengo 2-0 Defensor Sporting; aggregate Defensor Sporting 3-2 Flamengo. 2 May (São Paulo) São Paulo 1-0 Grêmio; 9 May (Porto Alegre) Grêmio 2-0 São Paulo; aggregate São Paulo 1-2 Grêmio. 3 May (Curitiba) Paraná 1-2 Libertad; 10 May (Asunción) Libertad 1-1 Paraná; aggregate Paraná 2-3 Libertad. 2 May (Buenos Aires) Boca Juniors 3-0 Vélez Sarsfield; 9 May (Buenos Aires) Vélez Sarsfield 3-1 Boca Juniors; aggregate Boca Juniors 4-3 Vélez Sarsfield. 16 May (Ciudad de México) América 0-0 Santos; 23 May (Santos) Santos 2-1 América; aggregate América 1-2 Santos. 15 May (Cúcuta) Cúcuta Deportivo 2-0 Nacional; 22 May (Montevideo) Nacional 2-2 Cúcuta Deportivo; aggregate Cúcuta Deportivo 4-2 Nacional. 16 May (Montevideo) Defensor Sporting 2-0 Grêmio; 23 May (Porto Alegre) Grêmio 2-0 Defensor Sporting; aggregate Defensor Sporting 2-2 Grêmio. 17 May (Buenos Aires) Boca Juniors 1-1 Libertad; 24 May (Asunción) Libertad 0-2 Boca Juniors; aggregate Boca Juniors 3-1 Libertad. 30 May (Porto Alegre) Grêmio 2-0 Santos; 6 June (Santos) Santos 3-1 Grêmio; aggregate Grêmio 3-3 Santos. 31 May (Cúcuta) Cúcuta Deportivo 3-1 Boca Juniors; 7 June (Buenos Aires) Boca Juniors 3-0 Cúcuta Deportivo; aggregate Cúcuta Deportivo 3-4 Boca Juniors.  [Tables checked in code: W+D+L=P, points=3W+D, sum GF = sum GA.] 2007 notes: Group 7 Cienciano 3-0 Boca Juniors was printed without date or city in the later read; the date 4 April and the city Cuzco are from a row of the first read whose rival and score were cut off (so that row is matched to this score); the final first-leg attendance is 50,993 on the en page and 39,993 on the es page. Group 8 had no printed table in the text read (computed only)."
+  },
+  {
+    "id": "press-20080702-ldu-quito-champions-copa-libertadores-2008",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-07-02",
+    "effective": "2008-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "mexico",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20080702-ldu-quito-champions-copa-libertadores-2008",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2008",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2008_Copa_Libertadores"
+    ],
+    "notes": "R-265: LDU Quito won the 2008 Copa Libertadores over Fluminense, 5-5 (4-2, 1-3), 3-1 on penalties on aggregate. Salvador Cabañas (América) and Marcelo Martins (Cruzeiro) 8 goals each; best player Joffre Guerrón; 38 clubs from 11 countries, 138 matches, 358 goals. 8 groups of 4, 96 group matches, every one with date and venue town from the es page (the first-round and knock-out lists as printed; every group table recomputed from the match list and equal to the printed table where one was read). First phase (two-legged ties; aggregate, first leg, second leg as printed; venues and dates not read): Olmedo v Lanús 1-3 (1-0, 0-3) Lanús through; Cruzeiro v Cerro Porteño 6-3 (3-1, 3-2) Cruzeiro through; Arsenal v Mineros de Guayana 3-2 (2-0, 1-2) Arsenal through; Atlas v La Paz 2-1 (2-0, 0-1) Atlas through; Cienciano v Montevideo Wanderers 1-0 (1-0, 0-0) Cienciano through; Boyacá Chicó v Audax Italiano 4-4 (4-3, 0-1) Audax Italiano through on the away-goals rule. First round, Group 1: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Cruzeiro 6 3-2-1 11:7 11; 2. San Lorenzo 6 3-1-2 8:7 10; 3. Caracas 6 2-1-3 6:11 7; 4. Real Potosí 6 2-0-4 11:11 6. Matches (home first; venue town after the date): 12 February (Caracas) Caracas 2-0 San Lorenzo; 13 February (Belo Horizonte) Cruzeiro 3-0 Real Potosí; 21 February (Buenos Aires) San Lorenzo 0-0 Cruzeiro; 26 February (Caracas) Caracas 2-1 Real Potosí; 4 March (Belo Horizonte) Cruzeiro 3-0 Caracas; 11 March (Potosí) Real Potosí 2-3 San Lorenzo; 18 March (Caracas) Caracas 1-1 Cruzeiro; 25 March (Buenos Aires) San Lorenzo 1-0 Real Potosí; 1 April (Potosí) Real Potosí 3-1 Caracas; 3 April (Ipatinga) Cruzeiro 3-1 San Lorenzo; 16 April (Potosí) Real Potosí 5-1 Cruzeiro; 16 April (Buenos Aires) San Lorenzo 3-0 Caracas. First round, Group 2: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Estudiantes (LP) 6 3-2-1 9:5 11; 2. Lanús 6 2-4-0 9:6 10; 3. Deportivo Cuenca 6 1-3-2 2:5 6; 4. Danubio 6 1-1-4 5:9 4. Matches (home first; venue town after the date): 12 February (Cuenca) Deportivo Cuenca 1-0 Estudiantes (LP); 14 February (Lanús) Lanús 3-1 Danubio; 21 February (Cuenca) Deportivo Cuenca 0-0 Danubio; 26 February (La Plata) Estudiantes (LP) 0-0 Lanús; 5 March (Montevideo) Danubio 1-2 Estudiantes (LP); 13 March (Lanús) Lanús 0-0 Deportivo Cuenca; 18 March (La Plata) Estudiantes (LP) 2-0 Danubio; 20 March (Cuenca) Deportivo Cuenca 1-1 Lanús; 27 March (Montevideo) Danubio 2-0 Deportivo Cuenca; 2 April (Lanús) Lanús 3-3 Estudiantes (LP); 15 April (Montevideo) Danubio 1-2 Lanús; 15 April (La Plata) Estudiantes (LP) 2-0 Deportivo Cuenca. First round, Group 3: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Atlas 6 3-2-1 11:6 11; 2. Boca Juniors 6 3-1-2 12:9 10; 3. Colo-Colo 6 3-1-2 11:9 10; 4. U. A. Maracaibo 6 0-2-4 3:13 2. Matches (home first; venue town after the date): 20 February (Maracaibo) U. A. Maracaibo 1-1 Boca Juniors; 21 February (Guadalajara) Atlas 3-0 Colo-Colo; 28 February (Maracaibo) U. A. Maracaibo 1-3 Colo-Colo; 6 March (Buenos Aires) Boca Juniors 3-0 Atlas; 12 March (Guadalajara) Atlas 3-0 U. A. Maracaibo; 20 March (Santiago) Colo-Colo 2-0 Boca Juniors; 25 March (Maracaibo) U. A. Maracaibo 1-1 Atlas; 27 March (Buenos Aires) Boca Juniors 4-3 Colo-Colo; 8 April (Guadalajara) Atlas 3-1 Boca Juniors; 10 April (Santiago) Colo-Colo 2-0 U. A. Maracaibo; 22 April (Santiago) Colo-Colo 1-1 Atlas; 22 April (Buenos Aires) Boca Juniors 3-0 U. A. Maracaibo. First round, Group 4: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Flamengo 6 4-1-1 9:4 13; 2. Nacional 6 4-0-2 9:5 12; 3. Cienciano 6 2-1-3 5:9 7; 4. Coronel Bolognesi 6 0-2-4 0:5 2. Matches (home first; venue town after the date): 13 February (Tacna) Coronel Bolognesi 0-0 Flamengo; 14 February (Cuzco) Cienciano 2-1 Nacional; 19 February (Tacna) Coronel Bolognesi 0-1 Nacional; 27 February (Río de Janeiro) Flamengo 2-1 Cienciano; 6 March (Montevideo) Nacional 3-0 Flamengo; 11 March (Cuzco) Cienciano 1-0 Coronel Bolognesi; 19 March (Río de Janeiro) Flamengo 2-0 Nacional; 25 March (Tacna) Coronel Bolognesi 0-0 Cienciano; 3 April (Montevideo) Nacional 1-0 Coronel Bolognesi; 9 April (Cuzco) Cienciano 0-3 Flamengo; 23 April (Río de Janeiro) Flamengo 2-0 Coronel Bolognesi; 23 April (Montevideo) Nacional 3-1 Cienciano. First round, Group 5: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. River Plate 6 4-0-2 14:8 12; 2. América 6 3-0-3 10:10 9; 3. Universidad Católica 6 3-0-3 6:6 9; 4. Universidad San Martín 6 2-0-4 4:10 6. Matches (home first; venue town after the date): 13 February (Lima) Universidad San Martín 2-0 River Plate; 20 February (Ciudad de México) América 2-1 Universidad Católica; 26 February (Lima) Universidad San Martín 0-1 Universidad Católica; 27 February (Buenos Aires) River Plate 2-1 América; 12 March (Santiago) Universidad Católica 1-2 River Plate; 13 March (Ciudad de México) América 3-1 Universidad San Martín; 26 March (Buenos Aires) River Plate 2-0 Universidad Católica; 26 March (Lima) Universidad San Martín 1-0 América; 1 April (Santiago) Universidad Católica 1-0 Universidad San Martín; 2 April (Ciudad de México) América 4-3 River Plate; 17 April (Buenos Aires) River Plate 5-0 Universidad San Martín; 17 April (Santiago) Universidad Católica 2-0 América. First round, Group 6: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Cúcuta Deportivo 6 3-2-1 7:4 11; 2. Santos 6 3-1-2 13:6 10; 3. Guadalajara 6 3-0-3 8:5 9; 4. San José 6 1-1-4 4:17 4. Matches (home first; venue town after the date): 13 February (Cúcuta) Cúcuta Deportivo 0-0 Santos; 19 February (Guadalajara) Guadalajara 2-0 San José; 28 February (Cúcuta) Cúcuta Deportivo 0-0 San José; 4 March (Santos) Santos 1-0 Guadalajara; 11 March (Guadalajara) Guadalajara 0-1 Cúcuta Deportivo; 19 March (Oruro) San José 2-1 Santos; 27 March (Cúcuta) Cúcuta Deportivo 1-0 Guadalajara; 1 April (Santos) Santos 7-0 San José; 8 April (Oruro) San José 2-4 Cúcuta Deportivo; 9 April (Guadalajara) Guadalajara 3-2 Santos; 16 April (Santos) Santos 2-1 Cúcuta Deportivo; 16 April (Oruro) San José 0-3 Guadalajara. First round, Group 7: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list; no printed table read; the first two qualified): 1. São Paulo 6 3-2-1 6:4 11; 2. Atlético Nacional 6 2-2-2 8:5 8; 3. Sportivo Luqueño 6 2-1-3 8:10 7; 4. Audax Italiano 6 2-1-3 6:9 7. Matches (home first; venue town after the date): 19 February (Santiago) Audax Italiano 1-2 Sportivo Luqueño; 27 February (Medellín) Atlético Nacional 1-1 São Paulo; 5 March (São Paulo) São Paulo 2-1 Audax Italiano; 6 March (Medellín) Atlético Nacional 3-0 Sportivo Luqueño; 18 March (Santiago) Audax Italiano 1-0 Atlético Nacional; 20 March (Luque) Sportivo Luqueño 1-1 São Paulo; 2 April (São Paulo) São Paulo 1-0 Sportivo Luqueño; 3 April (Medellín) Atlético Nacional 1-1 Audax Italiano; 10 April (Luque) Sportivo Luqueño 1-3 Atlético Nacional; 10 April (Santiago) Audax Italiano 1-0 São Paulo; 23 April (Luque) Sportivo Luqueño 4-1 Audax Italiano; 23 April (São Paulo) São Paulo 1-0 Atlético Nacional. First round, Group 8: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list; no printed table read; the first two qualified): 1. Fluminense 6 4-1-1 11:3 13; 2. Liga de Quito 6 3-1-2 10:5 10; 3. Arsenal 6 3-0-3 6:14 9; 4. Libertad 6 1-0-5 5:10 3. Matches (home first; venue town after the date): 20 February (Sarandí) Arsenal 1-0 Libertad; 20 February (Quito) Liga de Quito 0-0 Fluminense; 4 March (Quito) Liga de Quito 2-0 Libertad; 5 March (Río de Janeiro) Fluminense 6-0 Arsenal; 12 March (Sarandí) Arsenal 0-1 Liga de Quito; 19 March (Asunción) Libertad 1-2 Fluminense; 26 March (Quito) Liga de Quito 6-1 Arsenal; 2 April (Río de Janeiro) Fluminense 2-0 Libertad; 8 April (Asunción) Libertad 3-1 Liga de Quito; 9 April (Sarandí) Arsenal 2-0 Fluminense; 16 April (Asunción) Libertad 1-2 Arsenal; 17 April (Río de Janeiro) Fluminense 1-0 Liga de Quito.  Knock-out ties (home first; venue town after the date): 29 April (Lanús) Lanús 0-1 Atlas; 6 May (Guadalajara) Atlas 2-2 Lanús; aggregate Lanús 2-3 Atlas. 29 April (Quito) Liga de Quito 2-0 Estudiantes (LP); 6 May (La Plata) Estudiantes (LP) 2-1 Liga de Quito; aggregate Liga de Quito 3-2 Estudiantes (LP). 30 April (Medellín) Atlético Nacional 1-2 Fluminense; 6 May (Río de Janeiro) Fluminense 1-0 Atlético Nacional; aggregate Atlético Nacional 1-3 Fluminense. 30 April (Montevideo) Nacional 0-0 São Paulo; 7 May (São Paulo) São Paulo 2-0 Nacional; aggregate Nacional 0-2 São Paulo. 30 April (Buenos Aires) Boca Juniors 2-1 Cruzeiro; 7 May (Belo Horizonte) Cruzeiro 1-2 Boca Juniors; aggregate Boca Juniors 4-2 Cruzeiro. 30 April (Ciudad de México) América 2-4 Flamengo; 7 May (Río de Janeiro) Flamengo 0-3 América; aggregate América 5-4 Flamengo. 1 May (Santos) Santos 2-0 Cúcuta Deportivo; 8 May (Cúcuta) Cúcuta Deportivo 0-2 Santos; aggregate Santos 4-0 Cúcuta Deportivo. 30 April (Buenos Aires) San Lorenzo 2-1 River Plate; 8 May (Buenos Aires) River Plate 2-2 San Lorenzo; aggregate San Lorenzo 4-3 River Plate. 14 May (São Paulo) São Paulo 1-0 Fluminense; 21 May (Río de Janeiro) Fluminense 3-1 São Paulo; aggregate São Paulo 2-3 Fluminense. 14 May (Buenos Aires) Boca Juniors 2-2 Atlas; 21 May (Guadalajara) Atlas 0-3 Boca Juniors; aggregate Boca Juniors 5-2 Atlas. 15 May (Ciudad de México) América 2-0 Santos; 22 May (Santos) Santos 1-0 América; aggregate América 2-1 Santos. 15 May (Buenos Aires) San Lorenzo 1-1 Liga de Quito; 22 May (Quito) Liga de Quito 1-1 San Lorenzo; aggregate San Lorenzo 2-2 Liga de Quito [penalties Liga de Quito 5-3 as printed]. 28 May (Avellaneda) Boca Juniors 2-2 Fluminense; 4 June (Río de Janeiro) Fluminense 3-1 Boca Juniors; aggregate Boca Juniors 3-5 Fluminense. 27 May (Ciudad de México) América 1-1 Liga de Quito; 3 June (Quito) Liga de Quito 0-0 América; aggregate América 1-1 Liga de Quito [Liga de Quito through on the away goal as printed]. 25 June (Quito) Liga de Quito 4-2 Fluminense; 2 July (Río de Janeiro) Fluminense 3-1 Liga de Quito; aggregate Liga de Quito 5-5 Fluminense [penalties Liga de Quito 3-1 as printed; aggregate 5-5].  [Tables checked in code: W+D+L=P, points=3W+D, sum GF = sum GA.] 2008 notes: the Group 6 match Guadalajara v Santos (9 April) is not printed in the es text read; its score 3-2 is from the en page 2008 Copa Libertadores (venue town Guadalajara from the es date line). The Group 5 and 6 tables equal the recomputed ones."
+  },
+  {
+    "id": "press-20090715-estudiantes-lp-champions-copa-libertadores-2009",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-07-15",
+    "effective": "2009-07-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "mexico",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20090715-estudiantes-lp-champions-copa-libertadores-2009",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2009",
+      "https://en.wikipedia.org/wiki/2009_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-265: Estudiantes (LP) won the 2009 Copa Libertadores over Cruzeiro, 2-1 (0-0, 2-1) on aggregate. Mauro Boselli (Estudiantes) 8 goals; best player Juan Sebastián Verón. 8 groups of 4, 96 group matches, every one with date and venue town from the es page (the first-round and knock-out lists as printed; every group table recomputed from the match list and equal to the printed table where one was read). First phase (two-legged ties; aggregate, first leg, second leg as printed; 27 January to 5 February 2009): Independiente Medellín v Peñarol 4-0 (4-0, 0-0); Sporting Cristal v Estudiantes (LP) 2-2 (2-1, 0-1); El Nacional v Nacional (PAR) 3-8 (0-5, 3-3); Deportivo Anzoátegui v Deportivo Cuenca 2-3 (2-0, 0-3); Palmeiras v Real Potosí 7-1 (5-1, 2-0); Universidad de Chile v Pachuca 2-2 (1-0, 1-2). The page prints the winners only as \"Ganador A-F\"; the fetch read does not say how the 2-2 ties were decided. First round, Group 1: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Sport Recife 6 4-1-1 10:7 13; 2. Palmeiras 6 3-1-2 9:7 10; 3. Colo-Colo 6 2-1-3 9:7 7; 4. Liga de Quito 6 1-1-4 6:13 4. Matches (home first; venue town after the date): 17 February (Quito) Liga de Quito 3-2 Palmeiras; 18 February (Santiago) Colo-Colo 1-2 Sport Recife; 3 March (São Paulo) Palmeiras 1-3 Colo-Colo; 4 March (Recife) Sport Recife 2-0 Liga de Quito; 12 March (Santiago) Colo-Colo 3-0 Liga de Quito; 8 April (Recife) Sport Recife 0-2 Palmeiras; 9 April (Quito) Liga de Quito 1-1 Colo-Colo; 15 April (São Paulo) Palmeiras 1-1 Sport Recife; 21 April (São Paulo) Palmeiras 2-0 Liga de Quito; 22 April (Recife) Sport Recife 2-1 Colo-Colo; 29 April (Quito) Liga de Quito 2-3 Sport Recife; 29 April (Santiago) Colo-Colo 0-1 Palmeiras. First round, Group 2: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Boca Juniors 6 5-0-1 11:3 15; 2. Deportivo Cuenca 6 3-1-2 9:4 10; 3. Deportivo Táchira 6 3-0-3 6:9 9; 4. Guaraní 6 0-1-5 5:15 1. Matches (home first; venue town after the date): 10 February (Asunción) Guaraní 1-2 Deportivo Táchira; 17 February (Buenos Aires) Boca Juniors 1-0 Deportivo Cuenca; 24 February (Cuenca) Deportivo Cuenca 4-0 Guaraní; 4 March (San Cristóbal) Deportivo Táchira 0-1 Boca Juniors; 11 March (San Cristóbal) Deportivo Táchira 1-0 Deportivo Cuenca; 17 March (Cuenca) Deportivo Cuenca 3-1 Deportivo Táchira; 18 March (Asunción) Guaraní 1-3 Boca Juniors; 9 April (Buenos Aires) Boca Juniors 3-1 Guaraní; 16 April (San Cristóbal) Deportivo Táchira 2-1 Guaraní; 23 April (Cuenca) Deportivo Cuenca 1-0 Boca Juniors; 30 April (Asunción) Guaraní 1-1 Deportivo Cuenca; 30 April (Buenos Aires) Boca Juniors 3-0 Deportivo Táchira. First round, Group 3: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Nacional (URU) 6 4-2-0 12:3 14; 2. Universidad San Martín 6 2-2-2 7:9 8; 3. River Plate 6 2-1-3 7:9 7; 4. Nacional (PAR) 6 1-1-4 7:12 4. Matches (home first; venue town after the date): 12 February (Montevideo) Nacional (URU) 2-1 Universidad San Martín; 12 February (Buenos Aires) River Plate 1-0 Nacional (PAR); 18 February (Asunción) Nacional (PAR) 0-3 Nacional (URU); 5 March (Lima) Universidad San Martín 2-1 River Plate; 12 March (Lima) Universidad San Martín 2-1 Nacional (PAR); 19 March (Montevideo) Nacional (URU) 3-0 River Plate; 7 April (Asunción) Nacional (PAR) 1-1 Universidad San Martín; 7 April (Buenos Aires) River Plate 0-0 Nacional (URU); 21 April (Lima) Universidad San Martín 1-1 Nacional (URU); 23 April (Asunción) Nacional (PAR) 4-2 River Plate; 30 April (Montevideo) Nacional (URU) 3-1 Nacional (PAR); 30 April (Buenos Aires) River Plate 3-0 Universidad San Martín. First round, Group 4: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. São Paulo 6 4-1-1 10:6 13; 2. Defensor Sporting 6 2-2-2 6:6 8; 3. Independiente Medellín 6 1-4-1 7:7 7; 4. América de Cali 6 0-3-3 3:7 3. Matches (home first; venue town after the date): 10 February (Montevideo) Defensor Sporting 1-0 América de Cali; 18 February (São Paulo) São Paulo 1-1 Independiente Medellín; 24 February (Medellín) Independiente Medellín 0-0 Defensor Sporting; 5 March (Cali) América de Cali 1-3 São Paulo; 10 March (Cali) América de Cali 1-1 Independiente Medellín; 17 March (Medellín) Independiente Medellín 0-0 América de Cali; 18 March (Montevideo) Defensor Sporting 0-1 São Paulo; 9 April (São Paulo) São Paulo 2-1 Defensor Sporting; 15 April (Medellín) Independiente Medellín 2-1 São Paulo; 16 April (Cali) América de Cali 0-0 Defensor Sporting; 22 April (Montevideo) Defensor Sporting 4-3 Independiente Medellín; 22 April (São Paulo) São Paulo 2-1 América de Cali. First round, Group 5: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Cruzeiro 6 4-1-1 9:5 13; 2. Estudiantes (LP) 6 3-1-2 9:4 10; 3. Deportivo Quito 6 2-2-2 6:9 8; 4. Universitario de Sucre 6 0-2-4 2:8 2. Matches (home first; venue town after the date): 12 February (Sucre) Universitario de Sucre 1-1 Deportivo Quito; 19 February (Belo Horizonte) Cruzeiro 3-0 Estudiantes (LP); 25 February (Quito) Deportivo Quito 1-1 Cruzeiro; 26 February (La Plata) Estudiantes (LP) 1-0 Universitario de Sucre; 4 March (Sucre) Universitario de Sucre 0-1 Cruzeiro; 10 March (Quito) Deportivo Quito 1-0 Estudiantes (LP); 18 March (Belo Horizonte) Cruzeiro 2-0 Universitario de Sucre; 19 March (La Plata) Estudiantes (LP) 4-0 Deportivo Quito; 8 April (La Plata) Estudiantes (LP) 4-0 Cruzeiro; 14 April (Quito) Deportivo Quito 3-1 Universitario de Sucre; 22 April (Belo Horizonte) Cruzeiro 2-0 Deportivo Quito; 22 April (Sucre) Universitario de Sucre 0-0 Estudiantes (LP). First round, Group 6: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Caracas 6 3-1-2 7:4 10; 2. Guadalajara 6 2-3-1 9:6 9; 3. Everton 6 2-2-2 7:10 8; 4. Lanús 6 0-4-2 5:8 4. Matches (home first; venue town after the date): 11 February (Lanús) Lanús 1-1 Guadalajara; 17 February (Viña del Mar) Everton 1-0 Caracas; 25 February (Caracas) Caracas 3-1 Lanús; 25 February (Guadalajara) Guadalajara 6-2 Everton; 3 March (Caracas) Caracas 2-0 Guadalajara; 11 March (Viña del Mar) Everton 1-1 Lanús; 11 March (Guadalajara) Guadalajara 1-0 Caracas; 17 March (Lanús) Lanús 1-2 Everton; 14 April (Caracas) Caracas 1-0 Everton; 14 April (Guadalajara) Guadalajara 0-0 Lanús; 29 April (Viña del Mar) Everton 1-1 Guadalajara; 29 April (Lanús) Lanús 1-1 Caracas. First round, Group 7: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Grêmio 6 5-1-0 11:1 16; 2. Universidad de Chile 6 3-1-2 8:6 10; 3. Boyacá Chicó 6 3-0-3 8:8 9; 4. Aurora 6 0-0-6 3:15 0. Matches (home first; venue town after the date): 10 February (Cochabamba) Aurora 0-3 Boyacá Chicó; 25 February (Porto Alegre) Grêmio 0-0 Universidad de Chile; 4 March (Coquimbo) Universidad de Chile 3-0 Aurora; 11 March (Tunja) Boyacá Chicó 0-1 Grêmio; 18 March (Tunja) Boyacá Chicó 3-0 Universidad de Chile; 25 March (Cochabamba) Aurora 1-2 Grêmio; 7 April (Porto Alegre) Grêmio 3-0 Aurora; 8 April (Santiago) Universidad de Chile 3-0 Boyacá Chicó; 15 April (Santiago) Universidad de Chile 0-2 Grêmio; 16 April (Tunja) Boyacá Chicó 2-1 Aurora; 28 April (Porto Alegre) Grêmio 3-0 Boyacá Chicó; 28 April (Cochabamba) Aurora 1-2 Universidad de Chile. First round, Group 8: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Libertad 6 4-0-2 7:5 12; 2. San Luis 6 2-2-2 7:7 8; 3. Universitario 6 2-2-2 6:7 8; 4. San Lorenzo 6 2-0-4 6:7 6. Matches (home first; venue town after the date): 11 February (Buenos Aires) San Lorenzo 4-1 San Luis; 11 February (Luque) Libertad 2-1 Universitario; 19 February (Lima) Universitario 1-0 San Lorenzo; 26 February (San Luis Potosí) San Luis 0-1 Libertad; 5 March (Luque) Libertad 2-0 San Lorenzo; 10 March (Lima) Universitario 0-0 San Luis; 18 March (Buenos Aires) San Lorenzo 0-1 Libertad; 18 March (San Luis Potosí) San Luis 2-2 Universitario; 7 April (Lima) Universitario 2-1 Libertad; 8 April (San Luis Potosí) San Luis 2-0 San Lorenzo; 28 April (Buenos Aires) San Lorenzo 2-0 Universitario; 28 April (Luque) Libertad 0-2 San Luis.  Knock-out ties (home first; venue town after the date): 6 May (Lima) Universidad San Martín 1-3 Grêmio; 13 May (Porto Alegre) Grêmio 2-0 Universidad San Martín; aggregate Universidad San Martín 1-5 Grêmio. 7 May (Cuenca) Deportivo Cuenca 2-1 Caracas; 12 May (Caracas) Caracas 4-0 Deportivo Cuenca; aggregate Deportivo Cuenca 2-5 Caracas. 7 May (Santiago) Universidad de Chile 1-2 Cruzeiro; 14 May (Belo Horizonte) Cruzeiro 1-0 Universidad de Chile; aggregate Universidad de Chile 1-3 Cruzeiro. 14 May (Montevideo) Defensor Sporting 2-2 Boca Juniors; 21 May (Buenos Aires) Boca Juniors 0-1 Defensor Sporting; aggregate Defensor Sporting 3-2 Boca Juniors. 7 May (La Plata) Estudiantes (LP) 3-0 Libertad; 14 May (Luque) Libertad 0-0 Estudiantes (LP); aggregate Estudiantes (LP) 3-0 Libertad. 5 May (São Paulo) Palmeiras 1-0 Sport Recife; 12 May (Recife) Sport Recife 1-0 Palmeiras; aggregate Palmeiras 1-1 Sport Recife [penalties Palmeiras 3-1 as printed]. 27 May (Caracas) Caracas 1-1 Grêmio; 17 June (Porto Alegre) Grêmio 0-0 Caracas; aggregate Caracas 1-1 Grêmio [Grêmio through on the away goal as printed]. 27 May (Belo Horizonte) Cruzeiro 2-1 São Paulo; 18 June (São Paulo) São Paulo 0-2 Cruzeiro; aggregate Cruzeiro 4-1 São Paulo. 28 May (Montevideo) Defensor Sporting 0-1 Estudiantes (LP); 18 June (La Plata) Estudiantes (LP) 1-0 Defensor Sporting; aggregate Defensor Sporting 0-2 Estudiantes (LP). 28 May (São Paulo) Palmeiras 1-1 Nacional (URU); 17 June (Montevideo) Nacional (URU) 0-0 Palmeiras; aggregate Palmeiras 1-1 Nacional (URU) [the page text read does not state how the tie was decided]. 24 June (Belo Horizonte) Cruzeiro 3-1 Grêmio; 2 July (Porto Alegre) Grêmio 2-2 Cruzeiro; aggregate Cruzeiro 5-3 Grêmio. 25 June (La Plata) Estudiantes (LP) 1-0 Nacional (URU); 1 July (Montevideo) Nacional (URU) 1-2 Estudiantes (LP); aggregate Estudiantes (LP) 3-1 Nacional (URU). 8 July (La Plata) Estudiantes (LP) 0-0 Cruzeiro; 15 July (Belo Horizonte) Cruzeiro 1-2 Estudiantes (LP); aggregate Estudiantes (LP) 2-1 Cruzeiro.  [Tables checked in code: W+D+L=P, points=3W+D, sum GF = sum GA.] 2009 notes: the quarter-final Palmeiras v Nacional (1-1, 0-0) is staged as printed; the es text read does not state how the tie was decided (Nacional played the semi-final); the semi-final legs Estudiantes v Nacional and Cruzeiro v Grêmio are as printed (the Grêmio v Cruzeiro second leg 2-2 on 2 July). Groups 5-8 tables are the printed ones read in the later part of the page and equal the recomputed ones. The octavos, quarter-final and semi-final listings are as read from a summary of the page text."
+  },
+  {
+    "id": "press-20100818-internacional-champions-copa-libertadores-2010",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-08-18",
+    "effective": "2010-08-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "mexico",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20100818-internacional-champions-copa-libertadores-2010",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2010",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/2010_Copa_Libertadores"
+    ],
+    "notes": "R-265: Internacional won the 2010 Copa Libertadores over Guadalajara, 5-3 (2-1 in Guadalajara, 3-2 in Porto Alegre) on aggregate. Thiago Ribeiro (Cruzeiro) 8 goals. 8 groups of 4, 96 group matches, every one with date and venue town from the es page (the first-round and knock-out lists as printed; every group table recomputed from the match list and equal to the printed table where one was read). First phase (two-legged ties; aggregate, first leg, second leg as printed): Deportivo Táchira v Libertad 2-3 (1-0, 1-3); Juan Aurich v Estudiantes Tecos 4-1 (2-0, 2-1); Colón v Universidad Católica 5-5 (3-2, 2-3), penalties 3-5; Real Potosí v Cruzeiro 1-8 (1-1, 0-7); Newell's Old Boys v Emelec 1-2 (0-0, 1-2); Junior v Racing 2-4 (2-2, 0-2). First round, Group 1: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Corinthians 6 5-1-0 9:3 16; 2. Racing 6 2-2-2 4:5 8; 3. Independiente Medellín 6 1-3-2 3:4 6; 4. Cerro Porteño 6 0-2-4 3:7 2. Matches (home first; venue town after the date): 11 February (Asunción) Cerro Porteño 1-1 Independiente Medellín; 24 February (São Paulo) Corinthians 2-1 Racing; 9 March (Montevideo) Racing 2-1 Cerro Porteño; 10 March (Bogotá) Independiente Medellín 1-1 Corinthians; 17 March (Asunción) Cerro Porteño 0-1 Corinthians; 18 March (Manizales) Independiente Medellín 0-0 Racing; 25 March (Montevideo) Racing 1-0 Independiente Medellín; 1 April (São Paulo) Corinthians 2-1 Cerro Porteño; 8 April (Medellín) Independiente Medellín 1-0 Cerro Porteño; 14 April (Montevideo) Racing 0-2 Corinthians; 22 April (São Paulo) Corinthians 1-0 Independiente Medellín; 22 April (Asunción) Cerro Porteño 0-0 Racing. First round, Group 2: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. São Paulo 6 4-1-1 9:2 13; 2. Once Caldas 6 3-2-1 8:5 11; 3. Monterrey 6 1-3-2 5:8 6; 4. Nacional 6 1-0-5 3:10 3. Matches (home first; venue town after the date): 9 February (Asunción) Nacional 0-2 Once Caldas; 10 February (São Paulo) São Paulo 2-0 Monterrey; 24 February (Monterrey) Monterrey 2-1 Nacional; 25 February (Manizales) Once Caldas 2-1 São Paulo; 10 March (Manizales) Once Caldas 1-1 Monterrey; 11 March (Asunción) Nacional 0-2 São Paulo; 17 March (Monterrey) Monterrey 2-2 Once Caldas; 18 March (São Paulo) São Paulo 3-0 Nacional; 31 March (Monterrey) Monterrey 0-0 São Paulo; 1 April (Manizales) Once Caldas 1-0 Nacional; 21 April (Asunción) Nacional 2-0 Monterrey; 21 April (São Paulo) São Paulo 1-0 Once Caldas. First round, Group 3: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Estudiantes (LP) 6 4-1-1 11:5 13; 2. Alianza Lima 6 4-0-2 12:7 12; 3. Juan Aurich 6 2-0-4 7:13 6; 4. Bolívar 6 1-1-4 3:8 4. Matches (home first; venue town after the date): 10 February (La Paz) Bolívar 1-3 Alianza Lima; 11 February (Quilmes) Estudiantes (LP) 5-1 Juan Aurich; 18 February (Lima) Alianza Lima 4-1 Estudiantes (LP); 24 February (Chiclayo) Juan Aurich 2-0 Bolívar; 9 March (La Paz) Bolívar 0-0 Estudiantes (LP); 10 March (Lima) Alianza Lima 2-0 Juan Aurich; 16 March (Chiclayo) Juan Aurich 4-2 Alianza Lima; 23 March (Quilmes) Estudiantes (LP) 2-0 Bolívar; 30 March (Chiclayo) Juan Aurich 0-2 Estudiantes (LP); 8 April (Lima) Alianza Lima 1-0 Bolívar; 20 April (La Paz) Bolívar 2-0 Juan Aurich; 20 April (Quilmes) Estudiantes (LP) 1-0 Alianza Lima. First round, Group 4: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Libertad 6 3-3-0 10:3 12; 2. Universitario 6 2-4-0 5:2 10; 3. Lanús 6 2-2-2 6:6 8; 4. Blooming 6 0-1-5 3:13 1. Matches (home first; venue town after the date): 9 February (Lanús) Lanús 0-2 Libertad; 11 February (Santa Cruz) Blooming 1-2 Universitario; 16 February (Asunción) Libertad 4-0 Blooming; 17 February (Lima) Universitario 2-0 Lanús; 25 February (Santa Cruz) Blooming 1-4 Lanús; 25 February (Lima) Universitario 0-0 Libertad; 23 March (Asunción) Libertad 1-1 Universitario; 24 March (Lanús) Lanús 1-0 Blooming; 30 March (Asunción) Libertad 1-1 Lanús; 6 April (Lima) Universitario 0-0 Blooming; 15 April (Santa Cruz) Blooming 1-2 Libertad; 15 April (Lanús) Lanús 0-0 Universitario. First round, Group 5: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Internacional 6 3-3-0 8:2 12; 2. Deportivo Quito 6 3-1-2 5:7 10; 3. Cerro 6 2-2-2 5:5 8; 4. Emelec 6 0-2-4 2:6 2. Matches (home first; venue town after the date): 9 February (Montevideo) Cerro 2-0 Deportivo Quito; 23 February (Porto Alegre) Internacional 2-1 Emelec; 11 March (Guayaquil) Emelec 1-2 Cerro; 11 March (Quito) Deportivo Quito 1-1 Internacional; 18 March (Rivera) Cerro 0-0 Internacional; 25 March (Quito) Deportivo Quito 1-0 Emelec; 31 March (Porto Alegre) Internacional 2-0 Cerro; 1 April (Guayaquil) Emelec 0-1 Deportivo Quito; 13 April (Quito) Deportivo Quito 2-1 Cerro; 14 April (Guayaquil) Emelec 0-0 Internacional; 22 April (Montevideo) Cerro 0-0 Emelec; 22 April (Porto Alegre) Internacional 3-0 Deportivo Quito. First round, Group 6: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Nacional 6 3-3-0 9:4 12; 2. Banfield 6 3-2-1 13:8 11; 3. Monarcas Morelia 6 1-2-3 4:8 5; 4. Deportivo Cuenca 6 1-1-4 7:13 4. Matches (home first; venue town after the date): 10 February (Banfield) Banfield 2-1 Monarcas Morelia; 11 February (Montevideo) Nacional 3-2 Deportivo Cuenca; 17 February (Cuenca) Deportivo Cuenca 1-4 Banfield; 23 February (Morelia) Monarcas Morelia 0-0 Nacional; 9 March (Cuenca) Deportivo Cuenca 2-0 Monarcas Morelia; 10 March (Montevideo) Nacional 2-2 Banfield; 16 March (Banfield) Banfield 0-2 Nacional; 16 March (Morelia) Monarcas Morelia 2-1 Deportivo Cuenca; 31 March (Morelia) Monarcas Morelia 1-1 Banfield; 7 April (Cuenca) Deportivo Cuenca 0-0 Nacional; 21 April (Montevideo) Nacional 2-0 Monarcas Morelia; 21 April (Banfield) Banfield 4-1 Deportivo Cuenca. First round, Group 7: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Vélez Sarsfield 6 4-1-1 10:5 13; 2. Cruzeiro 6 3-2-1 12:6 11; 3. Colo-Colo 6 2-2-2 8:10 8; 4. Deportivo Italia 6 0-1-5 4:13 1. Matches (home first; venue town after the date): 10 February (Buenos Aires) Vélez Sarsfield 2-0 Cruzeiro; 16 February (Santiago) Colo-Colo 1-0 Deportivo Italia; 23 February (Caracas) Deportivo Italia 0-1 Vélez Sarsfield; 24 February (Belo Horizonte) Cruzeiro 4-1 Colo-Colo; 11 March (Caracas) Deportivo Italia 2-2 Cruzeiro; 16 March (Santiago) Colo-Colo 1-1 Vélez Sarsfield; 24 March (Belo Horizonte) Cruzeiro 2-0 Deportivo Italia; 25 March (Buenos Aires) Vélez Sarsfield 2-1 Colo-Colo; 31 March (Belo Horizonte) Cruzeiro 3-0 Vélez Sarsfield; 6 April (Caracas) Deportivo Italia 2-3 Colo-Colo; 15 April (Santiago) Colo-Colo 1-1 Cruzeiro; 15 April (Buenos Aires) Vélez Sarsfield 4-0 Deportivo Italia. First round, Group 8: table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table; the first two qualified): 1. Universidad de Chile 6 3-3-0 10:6 12; 2. Flamengo 6 3-1-2 11:9 10; 3. Universidad Católica 6 1-4-1 5:5 7; 4. Caracas 6 0-2-4 5:11 2. Matches (home first; venue town after the date): 18 February (Viña del Mar) Universidad de Chile 1-0 Caracas; 24 February (Río de Janeiro) Flamengo 2-0 Universidad Católica; 9 March (Coquimbo) Universidad Católica 2-2 Universidad de Chile; 10 March (Caracas) Caracas 1-3 Flamengo; 17 March (Caracas) Caracas 0-0 Universidad Católica; 17 March (Santiago) Universidad de Chile 2-1 Flamengo; 24 March (Santiago) Universidad Católica 1-1 Caracas; 8 April (Río de Janeiro) Flamengo 2-2 Universidad de Chile; 13 April (Caracas) Caracas 1-3 Universidad de Chile; 14 April (Santiago) Universidad Católica 2-0 Flamengo; 21 April (Santiago) Universidad de Chile 0-0 Universidad Católica; 21 April (Río de Janeiro) Flamengo 3-2 Caracas.  Knock-out ties (home first; venue town after the date): 28 April (Río de Janeiro) Flamengo 1-0 Corinthians; 5 May (São Paulo) Corinthians 2-1 Flamengo; aggregate Flamengo 2-2 Corinthians [Flamengo through on away goals as printed]. 27 April (Guadalajara) Guadalajara 3-0 Vélez Sarsfield; 4 May (Buenos Aires) Vélez Sarsfield 2-0 Guadalajara; aggregate Guadalajara 3-2 Vélez Sarsfield. 29 April (Lima) Alianza Lima 0-1 Universidad de Chile; 6 May (Santiago) Universidad de Chile 2-2 Alianza Lima; aggregate Alianza Lima 2-3 Universidad de Chile. 29 April (Manizales) Once Caldas 0-0 Libertad; 6 May (Asunción) Libertad 2-1 Once Caldas; aggregate Once Caldas 1-2 Libertad. 28 April (Lima) Universitario 0-0 São Paulo; 4 May (São Paulo) São Paulo 0-0 Universitario; aggregate Universitario 0-0 São Paulo [penalties São Paulo 3-1 as printed]. 29 April (Belo Horizonte) Cruzeiro 3-1 Nacional; 5 May (Montevideo) Nacional 0-3 Cruzeiro; aggregate Cruzeiro 6-1 Nacional. 27 April (San Luis Potosí) San Luis 0-1 Estudiantes (LP); 5 May (Quilmes) Estudiantes (LP) 3-1 San Luis; aggregate San Luis 1-4 Estudiantes (LP). 28 April (Banfield) Banfield 3-1 Internacional; 6 May (Porto Alegre) Internacional 2-0 Banfield; aggregate Banfield 3-3 Internacional [Internacional through on away goals as printed]. 12 May (Río de Janeiro) Flamengo 2-3 Universidad de Chile; 20 May (Santiago) Universidad de Chile 1-2 Flamengo; aggregate Flamengo 4-4 Universidad de Chile [Universidad de Chile through on away goals as printed]. 11 May (Guadalajara) Guadalajara 3-0 Libertad; 18 May (Asunción) Libertad 2-0 Guadalajara; aggregate Guadalajara 3-2 Libertad. 12 May (Belo Horizonte) Cruzeiro 0-2 São Paulo; 19 May (São Paulo) São Paulo 2-0 Cruzeiro; aggregate Cruzeiro 0-4 São Paulo. 13 May (Porto Alegre) Internacional 1-0 Estudiantes (LP); 20 May (Quilmes) Estudiantes (LP) 2-1 Internacional; aggregate Internacional 2-2 Estudiantes (LP) [Internacional through on away goals as printed]. 27 July (Ciudad de México) Guadalajara 1-1 Universidad de Chile; 3 August (Santiago) Universidad de Chile 0-2 Guadalajara; aggregate Guadalajara 3-1 Universidad de Chile. 28 July (Porto Alegre) Internacional 1-0 São Paulo; 5 August (São Paulo) São Paulo 2-1 Internacional; aggregate Internacional 2-2 São Paulo [the page text read does not state how the tie was decided]. 11 August (Zapopan) Guadalajara 1-2 Internacional; 18 August (Porto Alegre) Internacional 3-2 Guadalajara; aggregate Guadalajara 3-5 Internacional.  [Tables checked in code: W+D+L=P, points=3W+D, sum GF = sum GA.] 2010 notes: the Group 6 match Monarcas Morelia v Banfield (31 March, 1-1) comes from the en page (the es line was cut off); the semi-final Internacional v São Paulo second leg is 2-1 for São Paulo (5 August), and the page text read does not state the aggregate decision."
+  },
+  {
+    "id": "press-20071216-milan-champions-fifa-club-world-cup-2007",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-16",
+    "effective": "2007-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "australia",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "democratic-republic-of-the-congo",
+        "ecuador",
+        "egypt",
+        "england",
+        "iran",
+        "italy",
+        "japan",
+        "mexico",
+        "new-zealand",
+        "papua-new-guinea",
+        "paraguay",
+        "peru",
+        "south-korea",
+        "spain",
+        "tunisia",
+        "united-arab-emirates",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071216-milan-champions-fifa-club-world-cup-2007",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_FIFA_Club_World_Cup"
+    ],
+    "notes": "R-265: Milan won the 2007 FIFA Club World Cup, 4-2 over Boca Juniors in the final (Yokohama, 16 December 2007); Urawa Red Diamonds third (2-2 with Étoile du Sahel, 4-2 on penalties, 16 December), Étoile du Sahel fourth. Matches as printed: play-off 7 December National Stadium Tokyo Sepahan 3-1 Waitakere United (Emad 3', 4', Abu Al-Hail 47'; Waitakere: Aghili 74' own goal; referee Marco Rodríguez; 24,788); quarter-final 9 December Tokyo Étoile du Sahel 1-0 Pachuca (Narry 85'; Mark Shield; 34,934); quarter-final 10 December Toyota Sepahan 1-3 Urawa Red Diamonds (Karimi 80'; Nagai 32', Washington 54', Aghili 70' own goal; Coffi Codjia; 33,263); (the fetched bracket text also listed a quarter-final Boca Juniors 2-1 Waitakere United on 10 December; Waitakere United had lost the 7 December play-off to Sepahan and the South American champion enters at the semi-final, so that line is a reading error of the page summary and is not staged); semi-final 12 December Tokyo Étoile du Sahel 0-1 Boca Juniors (Cardozo 37'; Claus Bo Larsen; 37,255); semi-final 13 December Yokohama Urawa Red Diamonds 0-1 Milan (Seedorf 68'; Jorge Larrionda; 67,005); third place 16 December Yokohama Étoile du Sahel 2-2 Urawa Red Diamonds (Ben Frej 5' pen., Chermiti 75'; Washington 35', 70'; Peter O'Leary; 53,363). Final line-ups are on the staged final event. (R-265; the page prints no tournament header read)"
+  },
+  {
+    "id": "press-20081221-manchester-united-champions-fifa-club-world-cup-2008",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-12-21",
+    "effective": "2008-12-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "australia",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "democratic-republic-of-the-congo",
+        "ecuador",
+        "egypt",
+        "england",
+        "iran",
+        "italy",
+        "japan",
+        "mexico",
+        "new-zealand",
+        "papua-new-guinea",
+        "paraguay",
+        "peru",
+        "south-korea",
+        "spain",
+        "tunisia",
+        "united-arab-emirates",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20081221-manchester-united-champions-fifa-club-world-cup-2008",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup"
+    ],
+    "notes": "R-265: Manchester United won the 2008 FIFA Club World Cup, 1-0 over LDU Quito in the final (Yokohama, 21 December 2008); Gamba Osaka third. Matches as printed: play-off 11 December Tokyo Adelaide United 2-1 Waitakere United (Mullen 39', Dodd 83'; Seaman 34'; Mohamed Benouza; 19,777); quarter-final 13 December Tokyo Al Ahly 2-4 Pachuca after extra time (Pinto 28' own goal, Flávio 44'; Montes 47', Giménez 72', 110', Álvarez 98'; Ravshan Irmatov; 30,158); quarter-final 14 December Toyota Adelaide United 0-1 Gamba Osaka (Endō 23'; Pablo Pozo; 38,141); semi-final 17 December Tokyo Pachuca 0-2 LDU Quito; semi-final 18 December Yokohama Gamba Osaka 3-5 Manchester United (Yamazaki 74', Endō 85' pen., Hashimoto 90+1'; Vidić 28', Ronaldo 45+1', Rooney 75', 79', Fletcher 78'; Benito Archundia; 67,618); fifth place 18 December Yokohama Al Ahly 0-1 Adelaide United (Cristiano 7'; Peter O'Leary; 35,154); third place 21 December Yokohama Pachuca 0-1 Gamba Osaka (Yamazaki 29'; Pablo Pozo; 62,619). (R-265; the page prints no tournament header read)"
+  },
+  {
+    "id": "press-20091219-barcelona-champions-fifa-club-world-cup-2009",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-12-19",
+    "effective": "2009-12-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "australia",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "democratic-republic-of-the-congo",
+        "ecuador",
+        "egypt",
+        "england",
+        "iran",
+        "italy",
+        "japan",
+        "mexico",
+        "new-zealand",
+        "papua-new-guinea",
+        "paraguay",
+        "peru",
+        "south-korea",
+        "spain",
+        "tunisia",
+        "united-arab-emirates",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20091219-barcelona-champions-fifa-club-world-cup-2009",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup"
+    ],
+    "notes": "R-265: Barcelona won the 2009 FIFA Club World Cup, 2-1 after extra time over Estudiantes (LP) in the final (Abu Dhabi, 19 December 2009); Pohang Steelers third. Matches as printed: play-off 9 December Abu Dhabi Al-Ahli 0-2 Auckland City (Dickinson 45', Coombes 67'; Carlos Eugênio Simon; 14,856); quarter-final 11 December TP Mazembe 1-2 Pohang Steelers (Bedi 28'; Denílson 50', 78'; Peter O'Leary; 9,627); quarter-final 12 December Auckland City 0-3 Atlante (Arreola 36', Bermúdez 69', Silva 90+1'; Coffi Codjia; 7,222); semi-final 15 December Pohang Steelers 1-2 Estudiantes; semi-final 16 December Atlante 1-3 Barcelona (Rojas 5'; Busquets 35', Messi 55', Pedro 67'; Carlos Eugênio Simon; 40,955); fifth place 16 December TP Mazembe 2-3 Auckland City (Kasongo 60', Kasusula 67'; Hayne 29', 72', Van Steeden 90+4'; Benito Archundia; 4,200); third place 19 December Pohang Steelers 1-1 Atlante, 4-3 on penalties (Denílson 42'; Márquez Lugo 46'; Matthew Breeze; 13,814). (R-265; the page prints no tournament header read)"
+  },
+  {
+    "id": "press-20101218-internazionale-champions-fifa-club-world-cup-2010",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-18",
+    "effective": "2010-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "australia",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "democratic-republic-of-the-congo",
+        "ecuador",
+        "egypt",
+        "england",
+        "iran",
+        "italy",
+        "japan",
+        "mexico",
+        "new-zealand",
+        "papua-new-guinea",
+        "paraguay",
+        "peru",
+        "south-korea",
+        "spain",
+        "tunisia",
+        "united-arab-emirates",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101218-internazionale-champions-fifa-club-world-cup-2010",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup"
+    ],
+    "notes": "R-265: Internazionale won the 2010 FIFA Club World Cup, 3-0 over TP Mazembe in the final (Abu Dhabi, 18 December 2010); Internacional third, 4-2 over Seongnam Ilhwa Chunma. Matches as printed: play-off 8 December Al-Wahda 3-0 Hekari United (Hugo 40', Baiano 44', Jumaa 71'; Daniel Bennett; 23,895); quarter-final 10 December TP Mazembe 1-0 Pachuca (Bedi 21'; Yuichi Nishimura; 17,960); quarter-final 11 December Al-Wahda 1-4 Seongnam Ilhwa Chunma (Baiano 27'; Molina 4', Ognenovski 30', Choi Sung-Kuk 71', Cho Dong-Geon 81'; Víctor Hugo Carrillo; 30,625); semi-final 14 December TP Mazembe 2-0 Internacional; semi-final 15 December Seongnam Ilhwa Chunma 0-3 Internazionale (Stanković 3', Zanetti 32', Milito 73'; Roberto Moreno; 35,995); fifth place 15 December Pachuca 2-2 Al-Wahda, 4-2 on penalties (Cvitanich 82', 89'; Matar 44', Khamees 77'; Daniel Bennett; 10,908). (R-265; the page prints no tournament header read)"
+  },
+  {
+    "id": "press-20070607-recopa-sudamericana-2007-internacional-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-07",
+    "effective": "2007-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "mexico",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070607-recopa-sudamericana-2007-internacional-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2007",
+      "https://en.wikipedia.org/wiki/Recopa_Sudamericana"
+    ],
+    "notes": "R-265: Internacional won the 2007 Recopa Sudamericana over Pachuca, 5-2 (1-2, 4-0) on aggregate (legs as staged in the two leg events)."
+  },
+  {
+    "id": "press-20080827-recopa-sudamericana-2008-boca-juniors-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-08-27",
+    "effective": "2008-08-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "mexico",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20080827-recopa-sudamericana-2008-boca-juniors-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2008",
+      "https://en.wikipedia.org/wiki/Recopa_Sudamericana"
+    ],
+    "notes": "R-265: Boca Juniors won the 2008 Recopa Sudamericana over Arsenal de Sarandí, 5-3 (3-1, 2-2) on aggregate (legs as staged in the two leg events)."
+  },
+  {
+    "id": "press-20090709-recopa-sudamericana-2009-ldu-quito-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-07-09",
+    "effective": "2009-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "mexico",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20090709-recopa-sudamericana-2009-ldu-quito-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2009",
+      "https://en.wikipedia.org/wiki/Recopa_Sudamericana"
+    ],
+    "notes": "R-265: LDU Quito won the 2009 Recopa Sudamericana over Internacional, 4-0 (1-0, 3-0) on aggregate (legs as staged in the two leg events)."
+  },
+  {
+    "id": "press-20100908-recopa-sudamericana-2010-ldu-quito-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-09-08",
+    "effective": "2010-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "mexico",
+        "paraguay",
+        "peru",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20100908-recopa-sudamericana-2010-ldu-quito-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010",
+      "https://en.wikipedia.org/wiki/Recopa_Sudamericana"
+    ],
+    "notes": "R-265: LDU Quito won the 2010 Recopa Sudamericana over Estudiantes (LP), 2-1 (2-1, 0-0) on aggregate (legs as staged in the two leg events)."
+  },
+  {
+    "id": "press-20070626-copa-america-2007-group-a-uruguay-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-26",
+    "effective": "2007-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070626-copa-america-2007-group-a-uruguay-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group A: Uruguay 0-3 Peru at Estadio Metropolitano de Mérida, Mérida, 26 June 2007 (kick-off 18:05 local). Scorers: Villalta 27', Mariño 70', Guerrero 88' (89' on the es page). Referee Carlos Amarilla (Paraguay); attendance 23,000; es page: attendance 32,000."
+  },
+  {
+    "id": "press-20070626-copa-america-2007-group-a-venezuela-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-26",
+    "effective": "2007-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070626-copa-america-2007-group-a-venezuela-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group A: Venezuela 2-2 Bolivia at Estadio Polideportivo de Pueblo Nuevo, San Cristóbal, 26 June 2007 (kick-off 20:50 local). Scorers: Maldonado 20', Páez 55' (Venezuela); Moreno 38', Arce 84' (Bolivia). Referee Mauricio Reinoso (Ecuador); attendance 40,000; es page: attendance 42,000."
+  },
+  {
+    "id": "press-20070630-copa-america-2007-group-a-bolivia-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-30",
+    "effective": "2007-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070630-copa-america-2007-group-a-bolivia-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group A: Bolivia 0-1 Uruguay at Estadio Polideportivo de Pueblo Nuevo, San Cristóbal, 30 June 2007 (kick-off 16:05 local). Scorers: Sánchez 58' (Uruguay). Referee Baldomero Toledo (United States); attendance 40,000; es page: attendance 18,000."
+  },
+  {
+    "id": "press-20070630-copa-america-2007-group-a-venezuela-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-30",
+    "effective": "2007-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070630-copa-america-2007-group-a-venezuela-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group A: Venezuela 2-0 Peru at Estadio Polideportivo de Pueblo Nuevo, San Cristóbal, 30 June 2007 (kick-off 18:20 local). Scorers: Cichero 48', Arismendi 79' (Venezuela). Referee Benito Archundia (Mexico; the es page prints Armando Archundia); attendance 40,000."
+  },
+  {
+    "id": "press-20070703-copa-america-2007-group-a-peru-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-03",
+    "effective": "2007-07-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070703-copa-america-2007-group-a-peru-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group A: Peru 2-2 Bolivia at Estadio Metropolitano de Mérida, Mérida, 3 July 2007 (kick-off 18:35 local). Scorers: Pizarro 34', 85' (Peru); Moreno 24', Campos 45' (Bolivia). Referee Carlos Chandía (Chile); attendance 42,000; es page: attendance 31,650."
+  },
+  {
+    "id": "press-20070703-copa-america-2007-group-a-venezuela-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-03",
+    "effective": "2007-07-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070703-copa-america-2007-group-a-venezuela-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group A: Venezuela 0-0 Uruguay at Estadio Metropolitano de Mérida, Mérida, 3 July 2007 (kick-off 20:50 local). Scorers: none. Referee Carlos Simon (Brazil); attendance 42,000; es page: attendance 42,200."
+  },
+  {
+    "id": "press-20070627-copa-america-2007-group-b-ecuador-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-27",
+    "effective": "2007-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070627-copa-america-2007-group-b-ecuador-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group B: Ecuador 2-3 Chile at Polideportivo Cachamay, Ciudad Guayana, 27 June 2007 (kick-off 18:35 local). Scorers: Valencia 16', Benítez 23' (Ecuador); Suazo 20', 80', Villanueva 86' (Chile). Referee Óscar Ruiz (Colombia); attendance 35,000; pt page: attendance 45,000."
+  },
+  {
+    "id": "press-20070627-copa-america-2007-group-b-brazil-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-27",
+    "effective": "2007-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070627-copa-america-2007-group-b-brazil-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group B: Brazil 0-2 Mexico at Polideportivo Cachamay, Ciudad Guayana, 27 June 2007 (kick-off 20:50 local). Scorers: Castillo 23', Morales 28' (Mexico). Referee Sergio Pezzotta (Argentina); attendance 40,000; pt page: attendance 45,000."
+  },
+  {
+    "id": "press-20070701-copa-america-2007-group-b-brazil-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-01",
+    "effective": "2007-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070701-copa-america-2007-group-b-brazil-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group B: Brazil 3-0 Chile at Estadio Monumental de Maturín, Maturín, 1 July 2007 (kick-off 16:05 local). Scorers: Robinho 36' (penalty), 84', 87' (Brazil). Referee Carlos Torres (Paraguay); attendance 52,000; pt page: attendance 51,300."
+  },
+  {
+    "id": "press-20070701-copa-america-2007-group-b-mexico-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-01",
+    "effective": "2007-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070701-copa-america-2007-group-b-mexico-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group B: Mexico 2-1 Ecuador at Estadio Monumental de Maturín, Maturín, 1 July 2007 (kick-off 18:20 local). Scorers: Castillo 21', Bravo 79' (Mexico); Méndez 84' (Ecuador). Referee René Ortubé (Bolivia); attendance 52,000; pt page: attendance 51,300."
+  },
+  {
+    "id": "press-20070704-copa-america-2007-group-b-mexico-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-04",
+    "effective": "2007-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070704-copa-america-2007-group-b-mexico-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group B: Mexico 0-0 Chile at Estadio Olímpico Luis Ramos, Puerto la Cruz, 4 July 2007 (kick-off 18:35 local). Scorers: none. Referee Carlos Amarilla (Paraguay); attendance 38,000; pt page: attendance 40,000."
+  },
+  {
+    "id": "press-20070704-copa-america-2007-group-b-brazil-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-04",
+    "effective": "2007-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070704-copa-america-2007-group-b-brazil-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group B: Brazil 1-0 Ecuador at Estadio Olímpico Luis Ramos, Puerto la Cruz, 4 July 2007 (kick-off 20:50 local). Scorers: Robinho 56' (penalty) (Brazil). Referee Sergio Pezzotta (Argentina); attendance 38,000."
+  },
+  {
+    "id": "press-20070628-copa-america-2007-group-c-paraguay-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-28",
+    "effective": "2007-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070628-copa-america-2007-group-c-paraguay-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group C: Paraguay 5-0 Colombia at Estadio José Pachencho Romero, Maracaibo, 28 June 2007 (kick-off 18:35 local). Scorers: Santa Cruz 30', 46', 80', Cabañas 84', 88' (Paraguay). Referee Jorge Larrionda (Uruguay); attendance 34,500; pt page: attendance 40,000."
+  },
+  {
+    "id": "press-20070628-copa-america-2007-group-c-argentina-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-28",
+    "effective": "2007-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070628-copa-america-2007-group-c-argentina-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group C: Argentina 4-1 United States at Estadio José Pachencho Romero, Maracaibo, 28 June 2007 (kick-off 20:50 local). Scorers: Crespo 11', 60', Aimar 76', Tevez 84' (Argentina); Johnson 9' (penalty) (United States). Referee Carlos Chandía (Chile); attendance 34,500; pt page: attendance 45,080."
+  },
+  {
+    "id": "press-20070702-copa-america-2007-group-c-united-states-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-02",
+    "effective": "2007-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070702-copa-america-2007-group-c-united-states-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group C: United States 1-3 Paraguay at Estadio Agustín Tovar, Barinas, 2 July 2007 (kick-off 18:35 local). Scorers: Clark 35' (United States); Barreto 29', Cardozo 56', Cabañas 90+2' (Paraguay). Referee Víctor Rivera (Peru); attendance 28,200; pt page: attendance 28,500."
+  },
+  {
+    "id": "press-20070702-copa-america-2007-group-c-argentina-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-02",
+    "effective": "2007-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070702-copa-america-2007-group-c-argentina-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group C: Argentina 4-2 Colombia at Estadio José Pachencho Romero, Maracaibo, 2 July 2007 (kick-off 20:50 local). Scorers: Crespo 20' (penalty), Riquelme 34', 45', D. Milito 90+1' (Argentina); E. Perea 10', Castrillón 76' (Colombia). Referee Carlos Simon (Brazil); attendance 40,000; pt page: attendance 46,000."
+  },
+  {
+    "id": "press-20070705-copa-america-2007-group-c-colombia-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-05",
+    "effective": "2007-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070705-copa-america-2007-group-c-colombia-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group C: Colombia 1-0 United States at Estadio Metropolitano de Lara, Barquisimeto, 5 July 2007 (kick-off 18:35 local). Scorers: Castrillón 15' (Colombia). Referee Manuel Andarcia (Venezuela); attendance 37,500; pt page: Cabudare, attendance 40,300."
+  },
+  {
+    "id": "press-20070705-copa-america-2007-group-c-argentina-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-05",
+    "effective": "2007-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070705-copa-america-2007-group-c-argentina-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group C: Argentina 1-0 Paraguay at Estadio Metropolitano de Lara, Barquisimeto, 5 July 2007 (kick-off 20:50 local). Scorers: Mascherano 79' (Argentina). Referee Jorge Larrionda (Uruguay); attendance 37,500; pt page: Cabudare, attendance 40,300."
+  },
+  {
+    "id": "press-20070707-copa-america-2007-quarter-final-venezuela-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-07",
+    "effective": "2007-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070707-copa-america-2007-quarter-final-venezuela-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Quarter-final: Venezuela 1-4 Uruguay at Estadio Polideportivo de Pueblo Nuevo, San Cristóbal, 7 July 2007 (kick-off 18:05 local). Scorers: Arango 41' (Venezuela); Forlán 38', 90+1', García 64', Rodríguez 86' (Uruguay). Referee Carlos Chandía (Chile); attendance 41,200."
+  },
+  {
+    "id": "press-20070707-copa-america-2007-quarter-final-chile-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-07",
+    "effective": "2007-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070707-copa-america-2007-quarter-final-chile-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Quarter-final: Chile 1-6 Brazil at Estadio Olímpico Luis Ramos, Puerto la Cruz, 7 July 2007 (kick-off 20:50 local). Scorers: Suazo 76' (Chile); Juan 16', Baptista 23', Robinho 27', 50', Josué 68', Vágner Love 85' (Brazil). Referee Jorge Larrionda (Uruguay); attendance 38,000."
+  },
+  {
+    "id": "press-20070708-copa-america-2007-quarter-final-mexico-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-08",
+    "effective": "2007-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070708-copa-america-2007-quarter-final-mexico-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Quarter-final: Mexico 6-0 Paraguay at Estadio Monumental de Maturín, Maturín, 8 July 2007 (kick-off 16:05 local). Scorers: Castillo 5' (penalty), 38', Torrado 27', Arce 79', Blanco 87' (penalty), Bravo 90+1' (Mexico). Referee Sergio Pezzotta (Argentina); attendance 52,000."
+  },
+  {
+    "id": "press-20070708-copa-america-2007-quarter-final-argentina-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-08",
+    "effective": "2007-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070708-copa-america-2007-quarter-final-argentina-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Quarter-final: Argentina 4-0 Peru at Estadio Metropolitano de Lara, Barquisimeto, 8 July 2007 (kick-off 18:50 local). Scorers: Riquelme 47', 85', Messi 61', Mascherano 75' (Argentina). Referee Carlos Simon (Brazil); attendance 38,800."
+  },
+  {
+    "id": "press-20070710-copa-america-2007-semi-final-uruguay-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-10",
+    "effective": "2007-07-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070710-copa-america-2007-semi-final-uruguay-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Semi-final: Uruguay 2-2 Brazil at Estadio José Pachencho Romero, Maracaibo, 10 July 2007 (kick-off 20:50 local). Scorers: Forlán 36' (41' on the es page), Abreu 69' (70') (Uruguay); Maicon 13' (12'), Baptista 41' (45') (Brazil). Brazil win 5-4 on penalties (the es and pt pages print the shoot-out as Uruguay 4, Brazil 5; the taker lists are garbled in the summary read and are not staged). Referee Óscar Ruiz (Colombia) on the es and pt pages (not stated on the en text read); attendance 46,000 (es and pt pages)."
+  },
+  {
+    "id": "press-20070711-copa-america-2007-semi-final-mexico-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-11",
+    "effective": "2007-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070711-copa-america-2007-semi-final-mexico-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Semi-final: Mexico 0-3 Argentina at Polideportivo Cachamay, Ciudad Guayana, 11 July 2007 (kick-off 20:50 local). Scorers: Heinze 45', Messi 61', Riquelme 65' (penalty) (Argentina). Referee Carlos Chandía (Chile); attendance 41,600."
+  },
+  {
+    "id": "press-20070714-copa-america-2007-third-place-uruguay-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-14",
+    "effective": "2007-07-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070714-copa-america-2007-third-place-uruguay-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Third place: Uruguay 1-3 Mexico at Estadio Olímpico de la UCV, Caracas, 14 July 2007 (kick-off 17:05 local). Scorers: Abreu 22' (Uruguay); Blanco 36' (penalty), Bravo 68', Guardado 76' (Mexico). Referee Mauricio Reinoso (Ecuador); attendance 25,000."
+  },
+  {
+    "id": "press-20070715-brazil-champions-copa-america-2007",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-15",
+    "effective": "2007-07-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "mexico",
+        "paraguay",
+        "peru",
+        "united-states",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070715-brazil-champions-copa-america-2007",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Brazil won the 2007 Copa América (Venezuela, 26 June - 15 July 2007), 3-0 over Argentina in the final at Maracaibo; third place Mexico (3-1 over Uruguay at Caracas), fourth Uruguay. Top scorer and best player Robinho (6 goals), best young player Lionel Messi (as printed on the en page). Three groups of four (top two and the two best third-placed sides are not asserted; the eight quarter-finalists are as printed): Group A table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Venezuela 3 1-2-0 4:2 5; 2. Peru 3 1-1-1 5:4 4; 3. Uruguay 3 1-1-1 1:3 4; 4. Bolivia 3 0-2-1 4:5 2. Group B table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Mexico 3 2-1-0 4:1 7; 2. Brazil 3 2-0-1 4:2 6; 3. Chile 3 1-1-1 3:5 4; 4. Ecuador 3 0-0-3 3:6 0. Group C table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Argentina 3 3-0-0 9:3 9; 2. Paraguay 3 2-0-1 8:2 6; 3. Colombia 3 1-0-2 3:9 3; 4. United States 3 0-0-3 2:8 0. Quarter-finals 7-8 July: Venezuela 1-4 Uruguay, Chile 1-6 Brazil, Mexico 6-0 Paraguay, Argentina 4-0 Peru; semi-finals 10-11 July: Uruguay 2-2 Brazil (Brazil 5-4 on penalties), Mexico 0-3 Argentina. Every match is a staged event with scorers, venue, referee and attendance (the en page is primary; the es and pt pages differ on several attendances and referees and the differences are in the match notes)."
+  },
+  {
+    "id": "press-20070715-copa-america-2007-final-brazil-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-15",
+    "effective": "2007-07-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070715-copa-america-2007-final-brazil-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica_final",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_Am%C3%A9rica_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-265: Copa América 2007 final: Brazil 3-0 Argentina at Estadio José Pachencho Romero (José Encarnación Romero), Maracaibo, 15 July 2007 (17:05 UTC-4). Goals: Júlio Baptista 4', Roberto Ayala 40' (own goal; Argentina), Dani Alves 69' (Brazil). Referee Carlos Amarilla (Paraguay); assistants Wálter Rial (Uruguay) and Luis Sánchez (Venezuela), fourth official Manuel Andarcia (Venezuela) (es page); attendance 40,000 (en page), 42,000 (es page), 44,000 (es tournament page). Cards: Doni 51', Alex 37', Gilberto 54', Júlio Baptista 68', Josué 82' (yellow; Brazil); Mascherano 44', Tevez 75' (yellow; Argentina). Shirt numbers differ between the en and es pages for Doni (12 and 1); the XIs agree. Brazil XI (coach Dunga): Doni, Maicon, Alex, Juan (captain), Gilberto, Mineiro, Josué, Elano (off 34'), Júlio Baptista, Robinho (off 90'), Vágner Love (off 90'); substitutes: Dani Alves (on 34'), Fernando (on 90'), Diego (on 90'). Argentina XI (coach Alfio Basile): Roberto Abbondanzieri, Javier Zanetti, Roberto Ayala (captain), Gabriel Milito, Gabriel Heinze, Esteban Cambiasso (off 59'), Javier Mascherano, Juan Sebastián Verón (off 67'), Lionel Messi, Juan Román Riquelme, Carlos Tevez; substitutes: Pablo Aimar (on 59'), Lucho González (on 67'). "
+  },
+  {
+    "id": "press-20071231-argentina-clausura-2007-san-lorenzo-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-31",
+    "effective": "2007-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071231-argentina-clausura-2007-san-lorenzo-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2006-07_(Argentina)"
+    ],
+    "notes": "R-265: Clausura 2007: champion San Lorenzo (14th title as printed), runner-up Boca Juniors (39 points); top scorer Martín Palermo 11; the page gives only the whole season dates (4 August 2006 to 17 June 2007), not the Clausura dates; no title decider (San Lorenzo won on the table). The page says Newell's Old Boys lost three points for disturbances on Clausura matchday 2; the Clausura row (22 points) shows no deduction, the penalty is in the overall standings. Final table (columns: team, played, W-D-L, GF:GA, points): 1. San Lorenzo 19 14-3-2 34:17 45; 2. Boca Juniors 19 11-6-2 38:20 39; 3. Estudiantes (LP) 19 10-7-2 28:17 37; 4. River Plate 19 9-6-4 26:16 33; 5. Arsenal 19 8-6-5 31:24 30; 6. Lanús 19 7-7-5 24:19 28; 7. Colón 19 7-7-5 28:24 28; 8. Argentinos Juniors 19 6-8-5 21:17 26; 9. Vélez Sarsfield 19 7-5-7 22:26 26; 10. Godoy Cruz 19 7-4-8 24:22 25; 11. Independiente 19 6-7-6 23:24 25; 12. Rosario Central 19 7-3-9 17:21 24; 13. Racing Club 19 5-8-6 28:30 23; 14. Newell's Old Boys 19 6-4-9 21:30 22; 15. Nueva Chicago 19 5-6-8 19:28 21; 16. Banfield 19 5-4-10 22:30 19; 17. Belgrano 19 4-6-9 24:27 18; 18. Gimnasia y Esgrima (LP) 19 4-5-10 19:28 17; 19. Gimnasia y Esgrima (J) 19 4-5-10 11:22 17; 20. Quilmes 19 3-3-13 18:36 12 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20071231-argentina-apertura-2007-lanus-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-31",
+    "effective": "2007-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071231-argentina-apertura-2007-lanus-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2007-08_(Argentina)"
+    ],
+    "notes": "R-265: Apertura 2007: champion Lanús (first title), runner-up Tigre (34 points); top scorer Germán Denis 18; dates not given for the tournament alone (season 3 August 2007 to 22 June 2008); no deductions printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Lanús 19 11-5-3 34:21 38; 2. Tigre 19 10-4-5 28:20 34; 3. Banfield 19 10-2-7 22:21 32; 4. Boca Juniors 19 9-4-6 32:18 31; 5. Argentinos Juniors 19 9-4-6 29:20 31; 6. Estudiantes (LP) 19 8-6-5 27:19 30; 7. Huracán 19 8-6-5 24:22 30; 8. San Lorenzo 19 8-5-6 29:27 29; 9. Independiente 19 8-4-7 33:23 28; 10. Vélez Sarsfield 19 8-3-8 25:25 27; 11. Newell's Old Boys 19 8-3-8 16:22 27; 12. Arsenal 19 7-5-7 19:24 26; 13. Racing Club 19 7-4-8 23:24 25; 14. River Plate 19 6-5-8 31:33 23; 15. Colón 19 6-4-9 19:22 22; 16. Olimpo 19 6-4-9 18:24 22; 17. Gimnasia y Esgrima (J) 19 5-5-9 22:31 20; 18. Gimnasia y Esgrima (LP) 19 5-4-10 15:27 19; 19. San Martín (SJ) 19 5-3-11 18:29 18; 20. Rosario Central 19 2-8-9 21:33 14 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20081231-argentina-clausura-2008-river-plate-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-12-31",
+    "effective": "2008-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20081231-argentina-clausura-2008-river-plate-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2007-08_(Argentina)"
+    ],
+    "notes": "R-265: Clausura 2008: champion River Plate (35th title overall as printed), runner-up Boca Juniors (39 points; Estudiantes (LP) also 39, third on goal difference); top scorer Darío Cvitanich 13; dates not given for the tournament alone (season ended 22 June 2008); no deductions printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. River Plate 19 13-4-2 29:13 43; 2. Boca Juniors 19 11-6-2 33:15 39; 3. Estudiantes (LP) 19 11-6-2 29:16 39; 4. San Lorenzo 19 11-2-6 30:21 35; 5. Vélez Sarsfield 19 9-5-5 24:17 32; 6. Independiente 19 8-7-4 25:15 31; 7. Argentinos Juniors 19 9-3-7 23:24 30; 8. Newell's Old Boys 19 8-5-6 21:19 29; 9. Rosario Central 19 7-6-6 26:23 27; 10. Arsenal 19 7-4-8 22:25 25; 11. Colón 19 6-5-8 25:27 23; 12. Banfield 19 6-4-9 36:36 22; 13. Huracán 19 5-7-7 15:17 22; 14. Tigre 19 6-4-9 24:37 22; 15. Olimpo 19 6-2-11 21:32 20; 16. Lanús 19 5-3-11 26:39 18; 17. Gimnasia y Esgrima (LP) 19 4-5-10 19:26 17; 18. San Martín (SJ) 19 5-2-12 20:30 17; 19. Gimnasia y Esgrima (J) 19 2-9-8 20:28 15; 20. Racing Club 19 2-9-8 14:22 15 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20081223-argentina-apertura-2008-boca-juniors-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-12-23",
+    "effective": "2008-12-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20081223-argentina-apertura-2008-boca-juniors-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2008-09_(Argentina)"
+    ],
+    "notes": "R-265: Apertura 2008: champion Boca Juniors, which won a three-team play-off with Tigre and San Lorenzo (all on 39 points): 17 December Tigre 1-2 San Lorenzo, 20 December San Lorenzo 1-3 Boca Juniors, 23 December Boca Juniors 0-1 Tigre; the page does not state the runner-up (Tigre second in the play-off table, San Lorenzo third); top scorer José Sand 15; season began 8 August 2008; no deductions printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Boca Juniors 19 12-3-4 33:21 39; 2. Tigre 19 12-3-4 31:19 39; 3. San Lorenzo 19 12-3-4 34:17 39; 4. Lanús 19 11-4-4 34:23 37; 5. Newell's Old Boys 19 8-7-4 26:18 31; 6. Arsenal 19 8-4-7 26:27 28; 7. Estudiantes (LP) 19 8-4-7 24:25 28; 8. Gimnasia y Esgrima (LP) 19 6-9-4 17:15 27; 9. Vélez Sarsfield 19 7-5-7 22:27 26; 10. Colón 19 5-8-6 29:25 23; 11. Argentinos Juniors 19 5-8-6 25:26 23; 12. Godoy Cruz 19 6-5-8 25:28 23; 13. Banfield 19 5-8-6 18:21 23; 14. Racing Club 19 5-7-7 19:22 22; 15. Gimnasia y Esgrima (J) 19 6-3-10 19:31 21; 16. San Martín (T) 19 5-5-9 15:18 20; 17. Huracán 19 5-5-9 18:29 20; 18. Independiente 19 4-6-9 15:23 18; 19. Rosario Central 19 4-3-12 20:26 15; 20. River Plate 19 2-8-9 20:29 14 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20091231-argentina-clausura-2009-velez-sarsfield-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-12-31",
+    "effective": "2009-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20091231-argentina-clausura-2009-velez-sarsfield-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2008-09_(Argentina)"
+    ],
+    "notes": "R-265: Clausura 2009: champion Vélez Sarsfield (40 points), second Huracán (38; the page does not call it runner-up); top scorer José Sand 13; tournament dates not given (season ended 5 July 2009); no deductions or title decider printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Vélez Sarsfield 19 11-7-1 29:13 40; 2. Huracán 19 12-2-5 35:19 38; 3. Lanús 19 12-2-5 32:26 38; 4. Colón 19 10-4-5 29:19 34; 5. Racing Club 19 8-6-5 23:21 30; 6. Estudiantes (LP) 19 8-5-6 22:18 29; 7. Gimnasia y Esgrima (LP) 19 7-7-5 23:21 28; 8. River Plate 19 7-6-6 24:25 27; 9. Godoy Cruz 19 7-5-7 23:26 26; 10. Rosario Central 19 7-4-8 23:21 25; 11. San Lorenzo 19 7-3-9 27:26 24; 12. Banfield 19 6-5-8 25:25 23; 13. Tigre 19 6-5-8 24:25 23; 14. Boca Juniors 19 6-4-9 22:25 22; 15. Newell's Old Boys 19 4-9-6 21:22 21; 16. Independiente 19 6-3-10 22:36 21; 17. San Martín (T) 19 5-5-9 20:23 20; 18. Arsenal 19 4-6-9 19:30 18; 19. Gimnasia y Esgrima (J) 19 4-5-10 15:24 17; 20. Argentinos Juniors 19 2-9-8 19:32 15 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20091231-argentina-apertura-2009-banfield-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-12-31",
+    "effective": "2009-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20091231-argentina-apertura-2009-banfield-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2009-10_(Argentina)"
+    ],
+    "notes": "R-265: Apertura 2009: champion Banfield (41 points), runner-up Newell's Old Boys (39); top scorer Santiago Silva 14; the page gives only the whole championship dates (21 August 2009 to 16 May 2010); no deductions or title decider printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Banfield 19 12-5-2 25:11 41; 2. Newell's Old Boys 19 12-3-4 26:15 39; 3. Colón 19 10-4-5 27:16 34; 4. Independiente 19 10-4-5 30:20 34; 5. Vélez Sarsfield 19 10-4-5 29:21 34; 6. Argentinos Juniors 19 8-8-3 29:20 32; 7. San Lorenzo 19 9-5-5 28:20 32; 8. Estudiantes (LP) 19 9-4-6 28:19 31; 9. Lanús 19 8-7-4 26:17 31; 10. Rosario Central 19 8-7-4 21:14 31; 11. Boca Juniors 19 7-6-6 28:24 27; 12. Arsenal 19 7-6-6 20:24 27; 13. Atlético Tucumán 19 6-4-9 24:32 22; 14. River Plate 19 5-6-8 23:26 21; 15. Chacarita Juniors 19 5-4-10 18:25 19; 16. Racing Club 19 4-5-10 17:26 17; 17. Godoy Cruz 19 3-7-9 18:28 16; 18. Gimnasia y Esgrima (LP) 19 3-4-12 16:29 13; 19. Huracán 19 2-5-12 12:34 11; 20. Tigre 19 2-2-15 18:42 8 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20101231-argentina-clausura-2010-argentinos-juniors-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-31",
+    "effective": "2010-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101231-argentina-clausura-2010-argentinos-juniors-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2009-10_(Argentina)"
+    ],
+    "notes": "R-265: Clausura 2010: champion Argentinos Juniors (41 points), runner-up Estudiantes (LP) (40); top scorer Mauro Boselli 13; the page gives only the whole championship dates (21 August 2009 to 16 May 2010); no deductions or title decider printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Argentinos Juniors 19 12-5-2 35:23 41; 2. Estudiantes (LP) 19 12-4-3 33:14 40; 3. Godoy Cruz 19 11-4-4 28:14 37; 4. Independiente 19 10-4-5 25:18 34; 5. Banfield 19 9-5-5 24:16 32; 6. Newell's Old Boys 19 8-6-5 32:18 30; 7. Lanús 19 8-5-6 25:23 29; 8. Racing Club 19 9-2-8 21:22 29; 9. Vélez Sarsfield 19 7-6-6 25:20 27; 10. Huracán 19 7-5-7 21:22 26; 11. Tigre 19 7-3-9 28:26 24; 12. Gimnasia y Esgrima (LP) 19 6-6-7 21:29 24; 13. River Plate 19 6-4-9 16:21 22; 14. Colón 19 4-9-6 20:32 21; 15. San Lorenzo 19 6-2-11 16:21 20; 16. Boca Juniors 19 5-5-9 28:35 20; 17. Rosario Central 19 3-10-6 12:19 19; 18. Arsenal 19 5-4-10 19:33 19; 19. Chacarita Juniors 19 4-1-14 22:33 13; 20. Atlético Tucumán 19 1-10-8 14:26 13 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20101231-argentina-apertura-2010-estudiantes-lp-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-31",
+    "effective": "2010-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101231-argentina-apertura-2010-estudiantes-lp-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_2010-11_(Argentina)"
+    ],
+    "notes": "R-265: Apertura 2010: champion Estudiantes (LP) (45 points), runner-up Vélez Sarsfield (43); top scorers Santiago Silva and Denis Stracqualursi 11 each; began 6 August 2010, end date not on the page; no deductions or title decider printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Estudiantes (LP) 19 14-3-2 32:8 45; 2. Vélez Sarsfield 19 13-4-2 33:9 43; 3. Arsenal 19 9-5-5 22:19 32; 4. River Plate 19 8-7-4 21:18 31; 5. Godoy Cruz 19 7-8-4 32:25 29; 6. Racing Club 19 8-5-6 25:18 29; 7. Lanús 19 8-4-7 20:25 28; 8. All Boys 19 7-5-7 24:23 26; 9. Newell's Old Boys 19 6-8-5 13:12 26; 10. Colón 19 7-5-7 21:29 26; 11. Tigre 19 7-4-8 24:24 25; 12. Boca Juniors 19 7-4-8 20:20 25; 13. Argentinos Juniors 19 6-6-7 22:21 24; 14. San Lorenzo 19 6-6-7 18:20 24; 15. Banfield 19 4-8-7 20:19 20; 16. Quilmes 19 4-7-8 14:23 19; 17. Olimpo 19 5-3-11 18:26 18; 18. Huracán 19 4-4-11 16:33 16; 19. Gimnasia y Esgrima (LP) 19 3-6-10 13:23 15; 20. Independiente 19 2-8-9 13:26 14 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20071202-brazil-brasileiro-2007-serie-a-sao-paulo-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-02",
+    "effective": "2007-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071202-brazil-brasileiro-2007-serie-a-sao-paulo-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2007_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-265: Campeonato Brasileiro Série A 2007: champion São Paulo (5th title, four rounds early), runner-up Santos; 12 May to 2 December 2007; top scorer Josiel (Paraná) 20 goals; relegated Corinthians, Paraná, Juventude, América de Natal; no deducted points shown on the page (América de Natal 17 points as printed). Final table (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 38 23-8-7 55:19 77; 2. Santos 38 19-5-14 57:47 62; 3. Flamengo 38 17-10-11 55:49 61; 4. Fluminense 38 16-13-9 57:39 61; 5. Cruzeiro 38 18-6-14 73:59 60; 6. Grêmio 38 17-7-14 44:43 58; 7. Palmeiras 38 16-10-12 48:47 58; 8. Atlético Mineiro 38 15-10-13 63:51 55; 9. Botafogo 38 14-13-11 62:58 55; 10. Vasco da Gama 38 15-9-14 58:47 54; 11. Internacional 38 15-9-14 49:44 54; 12. Atlético Paranaense 38 14-12-12 51:50 54; 13. Figueirense 38 14-11-13 57:56 53; 14. Sport 38 14-9-15 54:55 51; 15. Náutico 38 14-7-17 66:63 49; 16. Goiás 38 13-6-19 49:62 45; 17. Corinthians 38 10-14-14 40:50 44; 18. Paraná 38 11-8-19 42:64 41; 19. Juventude 38 11-8-19 43:65 41; 20. América de Natal 38 4-5-29 24:80 17 [checked in code: rows failing a check are kept as printed and flagged: sum GF 1047 != sum GA 1048; each row GF minus GA equals the printed goal difference, so the printed table itself does not sum]"
+  },
+  {
+    "id": "press-20081207-brazil-brasileiro-2008-serie-a-sao-paulo-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-12-07",
+    "effective": "2008-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20081207-brazil-brasileiro-2008-serie-a-sao-paulo-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2008_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-265: Campeonato Brasileiro Série A 2008: champion São Paulo (6th title), runner-up Grêmio; 10 May to 7 December 2008; top scorers Keirrison (Coritiba), Kléber Pereira (Santos) and Washington (Fluminense) 21 goals each; relegated Figueirense, Vasco da Gama, Portuguesa, Ipatinga; no deducted points shown on the page. Final table (columns: team, played, W-D-L, GF:GA, points): 1. São Paulo 38 21-12-5 66:36 75; 2. Grêmio 38 21-9-8 59:35 72; 3. Cruzeiro 38 21-4-13 59:44 67; 4. Palmeiras 38 19-8-11 55:45 65; 5. Flamengo 38 18-10-10 67:48 64; 6. Internacional 38 15-9-14 48:47 54; 7. Botafogo 38 15-8-15 51:44 53; 8. Goiás 38 14-11-13 57:47 53; 9. Coritiba 38 14-11-13 55:48 53; 10. Vitória 38 15-7-16 48:44 52; 11. Sport 38 14-10-14 48:45 52; 12. Atlético Mineiro 38 12-12-14 50:61 48; 13. Atlético Paranaense 38 12-9-17 45:54 45; 14. Fluminense 38 11-12-15 49:48 45; 15. Santos 38 11-12-15 44:53 45; 16. Náutico 38 11-11-16 44:54 44; 17. Figueirense 38 11-11-16 49:72 44; 18. Vasco da Gama 38 11-7-20 56:72 40; 19. Portuguesa 38 9-11-18 48:70 38; 20. Ipatinga 38 9-8-21 37:66 35 [checked in code: rows failing a check are kept as printed and flagged: sum GF 1035 != sum GA 1033; each row GF minus GA equals the printed goal difference, so the printed table itself does not sum]"
+  },
+  {
+    "id": "press-20091206-brazil-brasileiro-2009-serie-a-flamengo-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2009-12-06",
+    "effective": "2009-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20091206-brazil-brasileiro-2009-serie-a-flamengo-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2009_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-265: Campeonato Brasileiro Série A 2009: champion Flamengo (5th title), runner-up Internacional; 9 May to 6 December 2009; top scorers Adriano (Flamengo) and Diego Tardelli (Atlético Mineiro) 19 goals each; relegated Coritiba, Santo André, Náutico, Sport; no deducted points noted on the page. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Flamengo 38 19-10-9 58:44 67; 2. Internacional 38 19-8-11 65:44 65; 3. São Paulo 38 18-11-9 57:42 65; 4. Cruzeiro 38 18-8-12 58:53 62; 5. Palmeiras 38 17-11-10 58:45 62; 6. Avaí 38 15-12-11 61:52 57; 7. Atlético Mineiro 38 16-8-14 55:56 56; 8. Grêmio 38 15-10-13 67:46 55; 9. Goiás 38 15-10-13 64:65 55; 10. Corinthians 38 14-10-14 50:54 52; 11. Grêmio Barueri 38 12-13-13 59:52 49; 12. Santos 38 12-13-13 58:58 49; 13. Vitória 38 13-9-16 51:57 48; 14. Athletico Paranaense 38 13-9-16 42:49 48; 15. Botafogo 38 11-14-13 52:58 47; 16. Fluminense 38 11-13-14 49:56 46; 17. Coritiba 38 12-9-17 48:60 45; 18. Santo André 38 11-8-19 46:61 41; 19. Náutico 38 10-8-20 48:71 38; 20. Sport 38 7-10-21 48:71 31 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20101205-brazil-brasileiro-2010-serie-a-fluminense-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2010-12-05",
+    "effective": "2010-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20101205-brazil-brasileiro-2010-serie-a-fluminense-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2010_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-265: Campeonato Brasileiro Série A 2010: champion Fluminense (3rd title; 1-0 over Guarani in the last round), runner-up Cruzeiro; 8 May (first round played 9 May) to 5 December 2010; top scorer Jonas (Grêmio) 23 goals; relegated Grêmio Prudente, Goiás, Guarani, Vitória (Vitória lost the tie-break to Atlético-GO on fewer wins); Grêmio Prudente 28 points after a 3-point deduction (31 before) for fielding a suspended player as printed. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Fluminense 38 20-11-7 62:36 71; 2. Cruzeiro 38 20-9-9 53:38 69; 3. Corinthians 38 19-11-8 65:41 68; 4. Grêmio 38 17-12-9 68:43 63; 5. Atlético Paranaense 38 17-9-12 43:45 60; 6. Botafogo 38 14-17-7 54:42 59; 7. Internacional 38 16-10-12 48:41 58; 8. Santos 38 15-11-12 63:50 56; 9. São Paulo 38 15-10-13 54:54 55; 10. Palmeiras 38 12-14-12 42:43 50; 11. Vasco da Gama 38 11-16-11 43:45 49; 12. Ceará 38 10-17-11 35:44 47; 13. Atlético Mineiro 38 13-6-19 52:64 45; 14. Flamengo 38 9-17-12 41:44 44; 15. Avaí 38 11-10-17 49:58 43; 16. Atlético Goianiense 38 11-9-18 51:57 42; 17. Vitória 38 9-15-14 42:48 42; 18. Guarani 38 8-13-17 33:53 37; 19. Goiás 38 8-9-21 41:68 33; 20. Grêmio Prudente 38 7-10-21 39:64 28 [checked in code: rows failing a check are kept as printed and flagged: Grêmio Prudente 3W+D=31 printed 28]"
+  },
+  {
+    "id": "press-20081231-uruguay-2007-08-aggregate-defensor-sporting-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2008-12-31",
+    "effective": "2008-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20081231-uruguay-2007-08-aggregate-defensor-sporting-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007%E2%80%9308_Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-265: 2007-08 Uruguayan Primera División: champion Defensor Sporting (4th title) after winning the semi-final over Peñarol (1-2 on aggregate as printed) and finishing first in the aggregate table; the page names no runner-up (Peñarol won the Clausura and lost the semi-final); Apertura standings through 9 December 2007, Clausura and aggregate through 1 June 2008, the Liguilla Pre-Libertadores first-place tiebreaker Nacional 1-0 Defensor Sporting on 27 July 2008 (Nacional took Uruguay 1 for the Copa Libertadores, Defensor Sporting Uruguay 2); top scorers Richard Porta (River Plate) and Christian Stuani (Danubio) 19 each; no deductions listed (Juventud, Cerro and Fénix had their relegation-table statistics doubled because they were promoted); relegated Fénix, Miramar Misiones and Progreso; table source RSSSF as cited on the page. The exact title-decider date is not on the page. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Defensor Sporting 30 21-3-6 67:37 66; 2. River Plate 30 19-4-7 85:44 61; 3. Nacional 30 16-7-7 52:33 55; 4. Peñarol 30 16-6-8 61:38 54; 5. Rampla Juniors 30 13-8-9 34:44 47; 6. Danubio 30 13-7-10 58:47 46; 7. Montevideo Wanderers 30 13-5-12 44:51 44; 8. Liverpool 30 12-7-11 55:45 43; 9. Juventud 30 10-10-10 30:29 40; 10. Cerro 30 9-10-11 30:39 37; 11. Tacuarembó 30 9-7-14 33:50 34; 12. Fénix 30 7-11-12 33:39 32; 13. Central Español 30 9-5-16 38:52 32; 14. Progreso 30 9-2-19 37:68 29; 15. Miramar Misiones 30 8-3-19 27:47 27; 16. Bella Vista 30 6-5-19 31:52 23 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20070707-paraguay-apertura-2007-sportivo-luqueno-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-07",
+    "effective": "2007-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070707-paraguay-apertura-2007-sportivo-luqueno-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_2007"
+    ],
+    "notes": "R-265: Apertura 2007: champion Sportivo Luqueño, second Cerro Porteño (43 points; the page does not call it runner-up); 16 February to 7 July 2007; top scorer César Cáceres Cañete (Sportivo Luqueño) 13; no deductions mentioned. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Sportivo Luqueño 22 14-5-3 45:22 47; 2. Cerro Porteño 22 13-4-5 42:18 43; 3. Libertad 22 11-7-4 30:16 40; 4. Olimpia 22 10-8-4 29:21 38; 5. 3 de Febrero 22 8-6-8 23:25 30; 6. Nacional 22 6-8-8 25:23 26; 7. Tacuary 22 7-5-10 20:32 26; 8. Sportivo Trinidense 22 6-6-10 24:39 24; 9. Sol de América 22 5-8-9 19:29 23; 10. 12 de Octubre 22 6-5-11 27:38 23; 11. 2 de Mayo 22 4-9-9 24:32 21; 12. Guaraní 22 3-7-12 26:39 16 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20071202-paraguay-clausura-2007-libertad-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-02",
+    "effective": "2007-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071202-paraguay-clausura-2007-libertad-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_2007"
+    ],
+    "notes": "R-265: Clausura 2007: champion Libertad, second Cerro Porteño (49 points); 3 August to 2 December 2007; top scorer Fabio Ramos (Nacional) 15; the overall title final Libertad v Sportivo Luqueño is staged separately (first leg 9 December 1-1 at Feliciano Cáceres, second leg 14 December Libertad 2-0 at Defensores del Chaco as printed); no deductions mentioned. Final table (columns: team, played, W-D-L, GF:GA, points): 1. Libertad 22 17-4-1 36:14 55; 2. Cerro Porteño 22 15-4-3 52:21 49; 3. Olimpia 22 11-5-6 33:23 38; 4. Sol de América 22 9-7-6 32:24 34; 5. Nacional 22 9-7-6 37:30 34; 6. 12 de Octubre 22 7-5-10 23:29 26; 7. Guaraní 22 6-7-9 24:27 25; 8. Tacuary 22 6-7-9 25:29 25; 9. Sportivo Trinidense 22 5-9-8 15:18 24; 10. Sportivo Luqueño 22 5-4-13 24:41 19; 11. 3 de Febrero 22 5-4-13 21:41 19; 12. 2 de Mayo 22 2-7-13 16:41 13 [checked in code: W+D+L=P, points=3W+D and sum GF = sum GA hold for every row]"
+  },
+  {
+    "id": "press-20071214-paraguay-2007-final-libertad-v-sportivo-luqueno",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-12-14",
+    "effective": "2007-12-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20071214-paraguay-2007-final-libertad-v-sportivo-luqueno",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_2007"
+    ],
+    "notes": "R-265: Paraguayan championship 2007 final between the Apertura champion Sportivo Luqueño and the Clausura champion Libertad (as printed): first leg 9 December 2007 at Feliciano Cáceres (Luque) 1-1, second leg 14 December 2007 at Defensores del Chaco (Asunción) Libertad 2-0 (the second-leg line gives Libertad 2-0 and the page text says Libertad won the title over Sportivo Luqueño, the runner-up; scorers not read). Aggregate Libertad 3-1."
   }
 ]
