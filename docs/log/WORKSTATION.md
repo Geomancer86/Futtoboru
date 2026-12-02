@@ -627,3 +627,4 @@
 - 2026-12-02 · MERGE · R-261 @ 8f654a97, folded (7 corrections) · 2006 World Cup; every World Cup 1930-2006 staged; validate 0 errors, age check 0; branch deleted (D49). CLAIM R-265 South America 2007-10.
 - 2026-12-02 · MERGE · R-263 @ 95cac552 (partial), folded · continental Europe 2006-10; validate 0 errors; branch deleted (D49). CLAIM R-266 Europe's other leagues + cup finals 2006-10.
 - 2026-12-02 · MERGE · R-264 @ 4128b685, folded · Scotland/Wales/Ireland 2006-10; age check pulled 2 wrong-namesake entries (Danny Wilson) to review; validate 0 errors; branch deleted (D49). CLAIM R-267 rest of the world 2006-10.
+- 2026-12-02 · MERGE · R-266 @ 1b554d1c, folded · Europe's other leagues + cup finals 2006-10; validate 0 errors; branch deleted (D49). CLAIM R-268 European club gap fill 2.
