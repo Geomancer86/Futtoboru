@@ -301,6 +301,117 @@ class StarsScreensLayoutTest {
         }
     }
 
+    /**
+     * STARS-03 (D46): clubs by hearsay on the job board and the club browser (a standing column: word and stars), and
+     * the player detail's fan meter in words and stars, at both sizes: no figure, no percentage.
+     */
+    @Test
+    void theThirdBatchJudgesInWordsAndStars() {
+        Club mine = game.getCurrentClub();
+        Set<String> standingWords = new HashSet<>();
+        for (int i = 1; i <= 5; i++) {
+            standingWords.add(word("club_standing_" + i));
+        }
+        standingWords.add(word("perceive_no_opinion"));
+        Set<String> meterWords = new HashSet<>();
+        meterWords.add(word("player_fan_meter_top"));
+        for (int i = 1; i <= 5; i++) {
+            for (int t = 0; t <= 5; t++) {
+                meterWords.add(LanguageModLoader.format("player_fan_meter_" + i, word("fan_tier_" + t)));
+            }
+        }
+        Set<Long> distinct = new HashSet<>();
+        for (Club c : game.getAllClubs()) {
+            if (c != null && c.getId() != null) {
+                distinct.add(c.getId());
+            }
+        }
+        // one opening on the board: another club's board post, vacated for the test and restored after
+        Club advertiser = null;
+        com.rndmodgames.futtoboru.data.Profession post = null;
+        for (com.rndmodgames.futtoboru.data.Profession p : application.getSession().database().getProfessions()) {
+            if (com.rndmodgames.futtoboru.engine.jobs.ClubStaffManager.isBoardPost(p)) {
+                post = p;
+                break;
+            }
+        }
+        assertNotNull(post, "a board post");
+        for (Club c : game.getAllClubs()) {
+            if (c != null && c.getId() != null && !c.getId().equals(mine.getId())) {
+                advertiser = c;
+                break;
+            }
+        }
+        Long holder = advertiser.getStaff().remove(post.getId());
+        com.rndmodgames.futtoboru.data.jobs.JobOpening opening = new com.rndmodgames.futtoboru.data.jobs.JobOpening(
+                advertiser, post, game.getGameDate());
+        opening.setId(Long.MAX_VALUE - 11);
+        game.getActiveJobOpenings().add(opening);
+        List<String> findings = new ArrayList<>();
+        try {
+            for (float[] size : SIZES) {
+                thirdBatchAt(size, mine, standingWords, meterWords, distinct.size(), findings);
+            }
+        } finally {
+            game.getActiveJobOpenings().remove(opening);
+            if (holder != null) {
+                advertiser.getStaff().put(post.getId(), holder);
+            }
+        }
+        if (!findings.isEmpty()) {
+            fail(findings.size() + " finding(s):\n  " + String.join("\n  ", findings));
+        }
+    }
+
+    private void thirdBatchAt(float[] size, Club mine, Set<String> standingWords, Set<String> meterWords,
+            int clubs, List<String> findings) {
+        {
+            String config = (int) size[2] + "x" + (int) size[3] + " ";
+            UiScale.setSetting(size[0]);
+            UiScale.setSystemScale(size[1]);
+            graphics.set((int) size[2], (int) size[3]);
+            MainGameScreen screen = new MainGameScreen(application);
+            try {
+                screen.resize((int) size[2], (int) size[3]);
+                screen.render(1 / 60f);
+
+                // the job board: a standing per opening
+                List<Actor> board = open(screen, m -> m.setActiveMainScreen(GameScreenId.JOB_BOARD));
+                long rows = labels(board).stream().filter(l -> "job-row".equals(l.getName())).count();
+                assertTrue(rows > 0, "the opening is on the board");
+                expectStars(findings, config + "job board", board, (int) rows, false);
+                expectWords(findings, config + "job board", board, standingWords, (int) rows);
+                noFigure(findings, config + "job board", board);
+                noPercent(findings, config + "job board", board);
+
+                // the club browser: a standing per club
+                List<Actor> browser = open(screen, m -> m.setActiveMainScreen(GameScreenId.CLUB_BROWSER));
+                expectStars(findings, config + "club browser", browser, clubs, false);
+                expectWords(findings, config + "club browser", browser, standingWords, clubs);
+                noFigure(findings, config + "club browser", browser);
+                noPercent(findings, config + "club browser", browser);
+
+                // the player detail: the fan meter in words and stars, never "37% of the way"
+                List<Actor> detail = open(screen, m -> {
+                    m.setSelectedPlayer(mine.getPlayers().get(0));
+                    m.setActiveMainScreen(GameScreenId.PLAYER_DETAIL);
+                });
+                expectWords(findings, config + "player detail fan meter", detail, meterWords, 1);
+                noPercent(findings, config + "player detail", detail);
+            } finally {
+                screen.dispose();
+            }
+        }
+    }
+
+    private static void noPercent(List<String> findings, String where, List<Actor> actors) {
+        for (Label l : labels(actors)) {
+            if (l.getText().toString().matches(".*\\d+\\s?%.*")) {
+                findings.add(where + ": a percentage shows: \"" + l.getText() + "\"");
+            }
+        }
+    }
+
     /** with "Show figures" on, the figure comes back beside the word (the debug view keeps numbers) */
     @Test
     void showFiguresBringsTheFigureBack() {

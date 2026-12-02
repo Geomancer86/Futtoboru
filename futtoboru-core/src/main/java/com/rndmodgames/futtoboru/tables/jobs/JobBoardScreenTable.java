@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.data.jobs.JobApplication;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.engine.jobs.ClubHearsay;
 import com.rndmodgames.futtoboru.engine.jobs.JobManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.Log;
@@ -31,6 +32,9 @@ import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.tables.jobs.JobBoardData.Column;
 import com.rndmodgames.futtoboru.tables.jobs.JobBoardData.Row;
 import com.rndmodgames.futtoboru.tables.recruitment.ListControls;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -52,7 +56,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public class JobBoardScreenTable extends VisTable {
 
-    private static final int COLUMNS = 7;
+    private static final int COLUMNS = 8;
 
     /** QOL-13: sort and filter, kept while the screen lives (the session) */
     private final ListControls<Column> controls = new ListControls<>(null, JobBoardData::defaultDescending, false);
@@ -152,6 +156,7 @@ public class JobBoardScreenTable extends VisTable {
         jobsListTable.row();
         jobsListTable.add(controls.heading("table_club", Column.CLUB, refresh)).width(UiTheme.size("col.wide"));
         jobsListTable.add(controls.heading("jobs_division", Column.DIVISION, refresh)).width(UiTheme.size("col.label"));
+        jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_standing"))).width(UiTheme.size("col.wide"));
         jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.number"));
         jobsListTable.add(controls.heading("jobs_salary", Column.WAGE, refresh)).width(UiTheme.size("col.wide"));
         jobsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_contract"))).width(UiTheme.size("col.number"));
@@ -168,6 +173,7 @@ public class JobBoardScreenTable extends VisTable {
                     .width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
             return;
         }
+        Club observer = currentGame.getCurrentClub();
         for (Row<JobOpening> r : shown) {
             JobOpening job = r.ref();
             Club club = currentGame.getClubById(job.getClubId());
@@ -180,6 +186,8 @@ public class JobBoardScreenTable extends VisTable {
             VisLabel divisionName = new VisLabel(r.division());
             divisionName.setEllipsis(true);
             jobsListTable.add(divisionName).width(UiTheme.size("col.label"));
+            // STARS-03 (D46): the club's standing as he hears it, in words and stars
+            jobsListTable.add(standing(currentGame, observer, club)).left().width(UiTheme.size("col.wide"));
             jobsListTable.add(new VisLabel(profession.getName())).width(UiTheme.size("col.number"));
             // QOL-13: the wage in words against the board, the figure after it
             String word = LanguageModLoader.getValue(JobBoardData.WAGE_KEYS[JobBoardData.wageBand(r.salaryPence(),
@@ -216,6 +224,20 @@ public class JobBoardScreenTable extends VisTable {
             }
             jobsListTable.add(applyButton).width(UiTheme.size("col.number"));
         }
+    }
+
+    /**
+     * STARS-03 (D46): a club's standing by hearsay ({@link ClubHearsay}) as its word and stars, the figure only with
+     * "Show figures", the sources on hover (also the club browser's column).
+     */
+    static VisTable standing(SaveGame game, Club observer, Club club) {
+        ClubHearsay.Facts facts = ClubHearsay.factsOf(game, observer, club);
+        com.rndmodgames.futtoboru.engine.recruitment.Perception.Range r = ClubHearsay.of(facts);
+        VisTable cell = PerceptionCard.verdict(LanguageModLoader.getValue(ClubHearsay.wordKey(r)),
+                PerceptionStars.onScale(r, ClubHearsay.CUTS),
+                r.seen() ? com.rndmodgames.localization.GameFormat.integer(Math.round(r.centre())) : null, false);
+        return UiTooltips.tipText(cell, LanguageModLoader.format("club_standing_why",
+                facts == null ? 0 : facts.contact()));
     }
 
     /** QOL-13: a salary in pence (the figure behind its wage word); 0 when unknown. */

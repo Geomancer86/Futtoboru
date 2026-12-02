@@ -319,4 +319,23 @@ public final class PlayerDetailData {
     private static int value(Integer i) {
         return i == null ? 0 : i;
     }
+
+    /** STARS-03 (D46): the cuts of the fan meter (0-100 % of the way to the next tier): five words, the stars alike */
+    public static final double[] FAN_METER_CUTS = { 20, 40, 60, 80 };
+
+    /**
+     * STARS-03 (D46): the bundle key of the fan meter's words ({@code player_fan_meter_1} barely started ..
+     * {@code _5} nearly there; {@code player_fan_meter_top} at the top tier, {@code percent} below 0).
+     */
+    public static String fanMeterKey(int percent) {
+        return percent < 0 ? "player_fan_meter_top"
+                : "player_fan_meter_" + com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.band(percent,
+                        FAN_METER_CUTS);
+    }
+
+    /** STARS-03 (D46): the fan meter as exact stars (the crowd's voice is plain); five at the top tier */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating fanMeterStars(int percent) {
+        return percent < 0 ? com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(5)
+                : com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(percent, FAN_METER_CUTS);
+    }
 }
