@@ -281,3 +281,4 @@
 - 2026-12-01 · MERGE · R-44 @ 5035d17f, folded (178 corrections) · 79 births via Wikipedia categories; validate_staging 0 errors. CLAIM R-47 `ws/R-R-47` Argentina 9.
 - 2026-12-01 · MERGE · R-46 @ 8531ad09, folded · thin; Everton 1894-95 ground fixed to Goodison; validate_staging 0 errors. CLAIM R-48 `ws/R-R-48` Uruguay 3.
 - 2026-12-01 · MERGE · R-45 @ 7bfda556, folded · Hearts 1896-98; validate_staging 0 errors. CLAIM R-49 `ws/R-R-49`.
+- 2026-12-01 · MERGE · R-47 @ e0685fda, folded (4 corrections) · Argentina 1911-14 men + 12 big clubs; validate_staging 0 errors. CLAIM R-50 `ws/R-R-50`.

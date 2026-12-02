@@ -6,7 +6,7 @@
       "antonio-marquez-1865",
       "antonio-piaggio-1865"
     ],
-    "notes": "albicelestes, 22 Sep 1912 (Rithner, Marquez, Piaggio, all Porteno)."
+    "notes": "albicelestes, 22 Sep 1912 (Rithner, Marquez, Piaggio, all Porteno). R-47: men named for this club in the albicelestes Argentina XIs of 1912-09-22 (club as printed there). No line-up of the club's own matches read."
   },
   {
     "club": "river-plate-buenos-aires",
@@ -14,6 +14,94 @@
       "alejandro-anibal-arturo-chiappe-1889",
       "antonio-ameal-1865"
     ],
-    "notes": "albicelestes: Ameal 15 Aug 1912, Chiappe 6 Oct and 1 Dec 1912 (River Plate)."
+    "notes": "albicelestes: Ameal 15 Aug 1912, Chiappe 6 Oct and 1 Dec 1912 (River Plate). R-47: men named for this club in the albicelestes Argentina XIs of 1912-08-15, 1912-10-06, 1912-12-01 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "argentino-de-quilmes",
+    "players": [
+      "geronimo-badaracco-1865",
+      "juan-johnston-1865",
+      "pascual-polimeni-1865",
+      "pedro-bleo-calomino-1892"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1912-09-22 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "belgrano-athletic-club",
+    "players": [
+      "arnoldo-pencliffe-watson-hutton-1886"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1912-08-25, 1912-10-06 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "club-atletico-independiente",
+    "players": [
+      "ernesto-sande-1865"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1912-09-22 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "club-atletico-san-isidro",
+    "players": [
+      "alberto-olivari-1865",
+      "carlos-tomas-wilson-1889",
+      "jose-morroni-1865",
+      "juan-jose-bello-1865"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1912-08-15, 1912-08-25, 1912-10-06, 1912-12-01 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "estudiantes-buenos-aires",
+    "players": [
+      "maximiliano-antonio-susan-1888"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1912-08-15, 1912-08-25, 1912-10-06 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "gimnasia-y-esgrima-buenos-aires",
+    "players": [
+      "antonio-apraiz-1865",
+      "arturo-reparaz-1865",
+      "santiago-sayanes-1865"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1912-09-22 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "newells-old-boys",
+    "players": [
+      "carlos-gonzalez-1865",
+      "jose-viale-1890",
+      "manuel-paulino-gonzalez-1891"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1912-08-15, 1912-08-25, 1912-10-06, 1912-12-01 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "players": [
+      "carlos-pearson-1865",
+      "cirilo-russ-1865",
+      "ernesto-brown-1865",
+      "jorge-gibson-brown-1865",
+      "juan-dodds-brown-1865",
+      "robert-buck-1865"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1912-08-15, 1912-08-25, 1912-10-06, 1912-12-01 (club as printed there). No line-up of the club's own matches read. Printed \"Quilmes\" taken as Quilmes Athletic (quilmes-cricket-club)."
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "players": [
+      "alberto-andres-marcovecchio-1893",
+      "alberto-bernardino-ohaco-1889",
+      "juan-hospital-1893"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1912-08-15, 1912-12-01 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "rosario-central",
+    "players": [
+      "juan-enrique-hayes-1891",
+      "pablo-molina-1865"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1912-08-15, 1912-08-25, 1912-10-06 (club as printed there). No line-up of the club's own matches read."
   }
 ]

@@ -22,3 +22,24 @@ Alumni men map to staged records (Jorge Brown = jorge-gibson-brown-1865, Juan Do
 1. Births for the 41 placeholders via es/pl category pages of Quilmes, San Isidro, Gimnasia, Porteno, Argentino de Quilmes, Belgrano Athletic, and Revista El Grafico/Historia y Futbol bios.
 2. Grounds for Racing (Alsina y Colon), Boca (Dársena Sur, Isla Demarchi), Independiente (Crucecita), Estudiantes LP (1st Avenue), Kimberley.
 3. FAF 1912-14 tables (Independiente, Atlanta, Kimberley, Huracan squads).
+
+## Fold (R-47, 2026-12-01)
+- `incoming/R-47/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 47 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1911/squads.json`: 5 new, 0 identical, 3 differing, 0 squads unioned
+- `seasons/1912/squads.json`: 10 new, 0 identical, 2 differing, 0 squads unioned
+- `seasons/1913/squads.json`: 12 new, 0 identical, 2 differing, 0 squads unioned
+- `seasons/1914/squads.json`: 5 new, 0 identical, 1 differing, 0 squads unioned
+- `text/en/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1911/squads.json: `club-atletico-san-isidro` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1911/squads.json: `estudiantes-buenos-aires` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1911/squads.json: `porteno-athletic-club` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912/squads.json: `porteno-athletic-club` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1912/squads.json: `river-plate-buenos-aires` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913/squads.json: `porteno-athletic-club` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1913/squads.json: `river-plate-buenos-aires` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1914/squads.json: `porteno-athletic-club` differs from the top-level record (top-level kept, sources/notes merged)
