@@ -118,7 +118,16 @@ class BetterTermsTests extends BaseTest {
 
     @Test
     void aWageOverTheBandWithoutAVoteInHandIsVotedDownAndNothingChanges() {
-        Player p = man(mine, 90); // 90s raised to 104s: far over the band, no committee to carry it
+        Player p = man(mine, 90); // 90s raised to 104s: far over the band, a doubtful, stingy committee
+        // FIX-RED2: the vote is the members' (a club without a committee is a bug now, not an automatic 0-1)
+        com.rndmodgames.futtoboru.data.ClubCommittee committee = new com.rndmodgames.futtoboru.data.ClubCommittee();
+        committee.setConfidence(20);
+        for (int i = 0; i < 4; i++) {
+            com.rndmodgames.futtoboru.data.CommitteeMember m = new com.rndmodgames.futtoboru.data.CommitteeMember();
+            m.setGenerosity(0.2);
+            committee.getMembers().add(m);
+        }
+        mine.setCommittee(committee);
         double before = Spirits.of(p);
         assertEquals(BetterTerms.VOTED_DOWN, BetterTerms.raise(game, mine, p, MON));
         assertEquals(90, shillings(mine, p));

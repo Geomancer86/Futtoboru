@@ -74,7 +74,12 @@ public final class Committee {
         int yes = 0;
         int no = 0;
         if (committee == null || committee.getMembers().isEmpty()) {
-            return new WageDecision(false, true, 0, 1, band);
+            // FIX-RED2: every club has its committee from the new game's setup (CommitteeManager.ensureAll); a vote
+            // without one is a bug, never a silent 0-1. Tests fail on it; the game refuses without claiming a vote.
+            assert false : "a wage vote at " + club.getName() + " with no committee";
+            com.rndmodgames.futtoboru.system.Log.error(com.rndmodgames.futtoboru.system.Log.ENGINE_GAME, "Committee",
+                    "a wage vote at " + club.getName() + " with no committee: refused, no vote");
+            return new WageDecision(false, false, 0, 0, band);
         }
         for (CommitteeMember member : committee.getMembers()) {
             if (member.getGenerosity() + mood >= 0.5) {
