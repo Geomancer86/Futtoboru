@@ -1034,8 +1034,42 @@ public class MainMenuManager {
          */
         parentTable.top().left();
         fitContent();
+        addBackToMatchBar();
 
         syncMenuState();
+    }
+
+    /** Name of the "Back to the match" button, for the headless flow test. */
+    public static final String BACK_TO_MATCH_NAME = "hub-back-to-match";
+
+    /**
+     * MD-01a: a "Back to the match" bar over a screen whose Back leads to the match preview (opened from the hub);
+     * the mouse's Back button and Esc do the same.
+     */
+    private void addBackToMatchBar() {
+        if (!com.rndmodgames.futtoboru.tables.match.preview.MatchHub.showsBackBar(history.screens())
+                || parentTable.getChildren().size != 1) {
+            return;
+        }
+        Actor content = parentTable.getChildren().first();
+        parentTable.clearChildren();
+        VisTable bar = new VisTable(true);
+        bar.setBackground(com.rndmodgames.futtoboru.tables.competitions.CompetitionUi.card());
+        VisTextButton back = new VisTextButton(LanguageModLoader.getValue("hub_back_to_match"),
+                UiTheme.style("button.primary"));
+        back.setName(BACK_TO_MATCH_NAME);
+        back.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                Log.info(Log.UI_MENU, "MainMenuManager", "Back to the match");
+                goBack();
+            }
+        });
+        bar.add(back).left().pad(UiTheme.space("xs"));
+        bar.add(com.rndmodgames.futtoboru.tables.competitions.CompetitionUi.dim(
+                LanguageModLoader.getValue("hub_back_note"))).left().growX();
+        parentTable.add(bar).growX().top().row();
+        parentTable.add(content).grow();
     }
     
     /**

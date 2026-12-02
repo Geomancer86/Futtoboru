@@ -36,6 +36,7 @@ import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 import com.rndmodgames.futtoboru.ui.GroundArt;
 import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -155,7 +156,6 @@ public class MatchPreviewScreenTable extends VisTable {
             this.row();
             this.add(note).center();
         }
-        buildButtons(future);
 
         // G-01 / F-08: both expected elevens side by side in their shape, each with kit swatch, position, rating
         SaveGame save = game.getSession().getGame();
@@ -163,6 +163,10 @@ public class MatchPreviewScreenTable extends VisTable {
         Club away = save.getClubById(match.getAwayClubId()) != null ? save.getClubById(match.getAwayClubId()) : awayClub;
         TeamSheet homeSheet = TeamSheets.preview(match, home, true, save, game.random());
         TeamSheet awaySheet = TeamSheets.preview(match, away, false, save, game.random());
+
+        // MD-01a: the day's hub (four steps with their state), then the main buttons
+        buildHub(match, home, homeSheet, away, awaySheet);
+        buildButtons(future);
 
         // PT-C01-3: who is the stronger side, in the committee's eyes, with each side's place and form
         buildStrength(home, homeSheet, away, awaySheet);
@@ -265,7 +269,82 @@ public class MatchPreviewScreenTable extends VisTable {
         return null;
     }
 
-    /** Watch (new engine), Play match, Team sheet. */
+    /** Prefix of the names of the hub's step buttons (the step's enum name follows), for the headless flow test. */
+    public static final String HUB_STEP_NAME = "hub-step-";
+
+    /**
+     * MD-01a (PT1-07): the strip of the four steps for the player's side, each with its title (the button that opens
+     * it), its state in a word and one line. A step still coming is disabled with a tooltip. Nothing when the player's
+     * club is neither side.
+     */
+    private void buildHub(Match match, Club home, TeamSheet homeSheet, Club away, TeamSheet awaySheet) {
+        SaveGame save = game.getSession().getGame();
+        Club mine = save.getCurrentClub();
+        if (mine == null || (mine != home && mine != away)) {
+            return;
+        }
+        boolean isHome = mine == home;
+        TeamSheet sheet = isHome ? homeSheet : awaySheet;
+        TeamSheets.Check check = sheet != null ? TeamSheets.check(sheet, mine) : null;
+        boolean night = sheet != null
+                && TeamSheets.committeeChangeFor(match, mine, isHome, save, game.random()) != null;
+        String captain = null;
+        if (sheet != null && sheet.getCaptainId() != null) {
+            Player p = TeamSheets.squadById(mine).get(sheet.getCaptainId());
+            captain = p != null ? name(p) : null;
+        }
+        VisTable strip = new VisTable(true);
+        for (MatchHub.StepView view : MatchHub.steps(check, night, captain)) {
+            strip.add(stepCard(view)).top().width(UiTheme.size("preview.hub.step")).pad(UiTheme.space("xs"));
+        }
+        this.row();
+        this.add(strip).center().padTop(UiTheme.space("xs"));
+    }
+
+    private VisTable stepCard(MatchHub.StepView view) {
+        VisTable card = new VisTable();
+        card.setBackground(CompetitionUi.card());
+        card.pad(UiTheme.space("sm"));
+        VisTextButton open = new VisTextButton(LanguageModLoader.getValue(view.step().titleKey()));
+        open.setName(HUB_STEP_NAME + view.step().name());
+        if (view.opens()) {
+            open.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    openStep(view.step());
+                }
+            });
+        } else {
+            open.setDisabled(true);
+            UiTooltips.tip(open, MatchHub.COMING_TIP);
+        }
+        card.add(open).growX().row();
+        VisLabel state = new VisLabel(LanguageModLoader.getValue(view.state().labelKey()));
+        state.setColor(UiTheme.color(switch (view.state()) {
+            case DONE -> "state.positive";
+            case WARNING -> "state.critical";
+            case TO_DO -> "state.warning";
+            case COMING -> "text.secondary";
+        }));
+        card.add(state).left().padTop(UiTheme.space("xs")).row();
+        VisLabel line = new VisLabel(LanguageModLoader.format(view.lineKey(), view.args().toArray()));
+        line.setWrap(true);
+        if (view.state() == MatchHub.State.COMING) {
+            line.setColor(UiTheme.color("text.secondary"));
+        }
+        card.add(line).left().growX();
+        return card;
+    }
+
+    private void openStep(MatchHub.Step step) {
+        Log.info(Log.UI_MENU, "MatchPreview", "Hub step " + step);
+        MainMenuManager menu = game.getGameEngine() != null ? game.getGameEngine().getMainMenuManager() : null;
+        if (menu != null && step == MatchHub.Step.TEAM_SHEET) {
+            menu.openTeamSheet();
+        }
+    }
+
+    /** Watch (new engine), Play match. */
     private void buildButtons(boolean future) {
         VisTable buttons = new VisTable(true);
         // E-21f, BUG-04: only with "New (beta)" selected in Settings can the match be watched (on that engine); with
@@ -301,18 +380,7 @@ public class MatchPreviewScreenTable extends VisTable {
         if (!future) {
             buttons.add(play).pad(UiTheme.space("sm"));
         }
-        VisTextButton sheet = new VisTextButton(LanguageModLoader.getValue("preview_team_sheet"));
-        sheet.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                Log.info(Log.UI_MENU, "MatchPreview", "Open team sheet");
-                MainMenuManager menu = game.getGameEngine().getMainMenuManager();
-                if (menu != null) {
-                    menu.openTeamSheet();
-                }
-            }
-        });
-        buttons.add(sheet).pad(UiTheme.space("sm"));
+        // MD-01a: the team sheet is the hub's step 2 (no second button for it here)
         this.row();
         this.add(buttons).center();
         if (watchable) {

@@ -265,6 +265,12 @@ class ScreenSweepTest {
             }, id));
         }
         targets.add(new Target("team sheet", MainMenuManager::openTeamSheet, GameScreenId.MAIN_SQUAD));
+        // MD-01a: the preview of Preston's next match is the hub (four steps); its team sheet has the back bar
+        targets.add(new Target("match hub", m -> m.showMatchPreview(nextMatch()), GameScreenId.MATCH_PREVIEW));
+        targets.add(new Target("team sheet from the match hub", m -> {
+            m.showMatchPreview(nextMatch());
+            m.openTeamSheet();
+        }, GameScreenId.MAIN_SQUAD));
         targets.add(new Target("match result with ticker", MainMenuManager::showLatestMatchResultWithTicker,
                 GameScreenId.MATCH_RESULT));
         Map<String, Message> letters = new LinkedHashMap<>();
@@ -280,6 +286,17 @@ class ScreenSweepTest {
             }, GameScreenId.INBOX));
         }
         return targets;
+    }
+
+    /** the club's next match with both sides known, not played (null: none) */
+    private static com.rndmodgames.futtoboru.data.Match nextMatch() {
+        for (com.rndmodgames.futtoboru.data.Match m : game.getCurrentClub().getScheduledMatches()) {
+            if (m != null && m.getHomeClubId() != null && m.getAwayClubId() != null
+                    && !Boolean.TRUE.equals(m.getIsPlayed()) && m.getMatchDateTime() != null) {
+                return m;
+            }
+        }
+        return null;
     }
 
     /** the selection a drill-down needs, as the screen that leads to it sets it */
