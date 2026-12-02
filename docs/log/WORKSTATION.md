@@ -301,3 +301,5 @@
 - 2026-12-01 · MERGE · R-61 @ 740de8c0, folded (172 corrections) · Home Championship 1893-1900; validate_staging 0 errors. CLAIM R-65 `ws/R-R-65` season 1897-98.
 - 2026-12-01 · MERGE · R-63 @ 096c41a7, folded · Southern League 1894-1901; validate_staging 0 errors. CLAIM R-66 `ws/R-R-66` Scotland 3.
 - 2026-12-01 · MERGE · R-64 @ 786bc2a7, folded · Scottish League structure 1890-1900; validate_staging 0 errors. Told R-66 airdrieonians now exists. CLAIM R-67 `ws/R-R-67`.
+- 2026-12-01 · MERGE · R-65 @ fdd113d2, folded · season 1897-98 + 1898 expansion; validate_staging 0 errors. CLAIM R-68 `ws/R-R-68`.
+- 2026-12-01 · MERGE · PT1-newcareer @ 325cf995 · PT1-01 date of birth = day/month/year boxes in locale order (`DateOfBirthSelectBox`, ages 20-60 placeholder), PT1-02 no sideways scroll on New Career (`FitSelectBox` ellipsis, `FlowGrid` cards wrap), `NewCareerScreenLayoutTest` (slow) at 960x540/1280x720/1920x1080. Guards + tests green on the merge. Sonnet.

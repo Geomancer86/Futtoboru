@@ -4702,5 +4702,42 @@
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Football_League"
     ],
     "notes": "R-64 minimal record: Glasgow club, one of five founders of the Scottish Football Alliance in 1891 (with Clyde, Linthouse, Thistle, Partick Thistle). Division Two 1893-94: 18 games, 3 won, 3 drawn, 12 lost, 29-66, 9 points, 8th equal; not re-elected, replaced by Airdrieonians/Dundee Wanderers. Founding date and ground not found (the Wikipedia page for the club does not exist at the tried URLs)."
+  },
+  {
+    "id": "barnsley",
+    "name": "Barnsley",
+    "fullName": "Barnsley Football Club",
+    "founded": 1887,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barnsley_F.C."
+    ],
+    "notes": "R-65 minimal record: Wikipedia gives founding 1887 (as Barnsley St Peter's, per the club's history; not checked on a page this batch), Oakwell from 1888, Football League Second Division from 1898 (election part of the four-club expansion, see league-1898-second-division-new-clubs). Votes and date not found."
+  },
+  {
+    "id": "glossop-north-end",
+    "name": "Glossop North End",
+    "fullName": "Glossop North End Association Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glossop_North_End_A.F.C.",
+      "https://en.wikipedia.org/wiki/North_Road,_Glossop"
+    ],
+    "notes": "R-65 minimal record: elected to the Football League Second Division in 1898 for 1898-99 with the help of chairman and benefactor Samuel Hill-Wood; played at North Road from 1898 (first League match 3 Sep 1898, 4-1 v Blackburn Rovers). Founding year and earlier league not read this batch."
+  },
+  {
+    "id": "new-brighton-tower",
+    "name": "New Brighton Tower",
+    "fullName": "New Brighton Tower Football Club",
+    "founded": 1896,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_Brighton_Tower_F.C.",
+      "https://en.wikipedia.org/wiki/Tower_Athletic_Ground"
+    ],
+    "notes": "R-65 minimal record: the works club of the New Brighton Tower company, formed 1896 (Wikipedia), Lancashire League champions 1897-98 in the first season there, elected to the Football League Second Division in 1898; played at the Tower Athletic Ground; resigned in September 1901 over finances (last match 27 April 1901, 1-0 Woolwich Arsenal). Finished fourth in 1900-01."
   }
 ]

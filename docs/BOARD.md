@@ -7,7 +7,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| WS lane A: PT1-01 New Career date of birth as day/month/year select boxes (locale order, no free text) + PT1-02 New Career no horizontal overflow (Argentina/Córdoba) — sitting 1 | WORKSTATION | `ws/PT1-newcareer` | 2026-12-01 |
 | WS lane B: PT1-03 main game screen maximized: fills the window, nothing past the edge — sitting 1 | WORKSTATION | `ws/PT1-03-maximize` | 2026-12-01 |
 | WS lane A: WHY-01a → WHY-01b → R-07f → RET-01 → FIN-02 (chunk 5; WHY-01a = one-day touch of `engine/committee`, records BOOK3PRO's `committee_mover_debt`) | WORKSTATION | `ws/LANE-A3` | 2026-12-02 |
 | WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |

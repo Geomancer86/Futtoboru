@@ -10,6 +10,7 @@ import java.util.function.Function;
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.files.FileHandle;
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.ui.Cell;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisSelectBox;
@@ -17,6 +18,7 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.City;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.State;
+import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -30,10 +32,12 @@ public class CountryAndCitySelectBox extends VisTable {
     private State selectedState;
     private City selectedCity;
 
-    private final VisSelectBox<Country> countrySelectBox = new VisSelectBox<>();
-    private final VisSelectBox<State> stateSelectBox = new VisSelectBox<>();
+    private final VisSelectBox<Country> countrySelectBox = new FitSelectBox<>();
+    private final VisSelectBox<State> stateSelectBox = new FitSelectBox<>();
     private final VisLabel stateLabel = new VisLabel("");
     private final Function<Country, List<String>> towns;
+    private final Cell<VisSelectBox<Country>> countryCell;
+    private final Cell<VisSelectBox<State>> stateCell;
 
     /** a selector over these countries, without towns (provinces from the states files only) */
     public CountryAndCitySelectBox(List<Country> countries) {
@@ -67,14 +71,37 @@ public class CountryAndCitySelectBox extends VisTable {
             }
         });
 
-        super.add(countryLabel);
-        super.add(countrySelectBox);
-        super.add(stateLabel);
-        super.add(stateSelectBox).grow();
+        // PT1-02: the labels above, the boxes below in two columns of a set width (long names end with "...")
+        super.add(countryLabel).left();
+        super.add(stateLabel).left().row();
+        countryCell = super.add(countrySelectBox).left().fillX();
+        stateCell = super.add(stateSelectBox).left().fillX();
 
         if (!countries.isEmpty()) {
             fillPlaces(countries.get(0));
         }
+    }
+
+    /**
+     * PT1-02: each box is at most {@code width} wide and shrinks (to nothing at worst) when its table has less room,
+     * so a long country or town name never widens the form.
+     */
+    public void setBoxWidth(float width) {
+        countryCell.prefWidth(width).maxWidth(width).minWidth(UiTheme.space("none"));
+        stateCell.prefWidth(width).maxWidth(width).minWidth(UiTheme.space("none"));
+        invalidateHierarchy();
+    }
+
+    /** selects the province or town of this name in the second box; false when the country has none of that name */
+    public boolean selectPlace(String name) {
+        for (State place : stateSelectBox.getItems()) {
+            if (place.getName() != null && place.getName().equals(name)) {
+                stateSelectBox.setSelected(place);
+                selectedState = place;
+                return true;
+            }
+        }
+        return false;
     }
 
     /** selects this country (when listed) and its first province or town */
