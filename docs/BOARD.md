@@ -7,6 +7,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
+| WS lane A: PT1-05 back to the match preview + PT1-07 mouse Back button (navigation) | WORKSTATION | `ws/PT1-nav` | 2026-12-01 |
+| WS lane B: PT1-11 ticker Skip does nothing + PT1-08 the draw on the single main button (match-day flow) | WORKSTATION | `ws/PT1-flow` | 2026-12-01 |
+| WS lane C: PT1-06 help line on every setting + PT1-04 candidates' trainer view: key words bold, a rating whose precision follows the observer | WORKSTATION | `ws/PT1-help` | 2026-12-01 |
+| WS design: RET-02 retained list redesign (PT1-09/10) + MD-01 match day experience (PT1-07 pre-match, PT1-12 watched match) — Fable, docs | WORKSTATION | `ws/PT1-design` | 2026-12-01 |
 | WS lane A: WHY-01a → WHY-01b → R-07f → RET-01 → FIN-02 (chunk 5; WHY-01a = one-day touch of `engine/committee`, records BOOK3PRO's `committee_mover_debt`) | WORKSTATION | `ws/LANE-A3` | 2026-12-02 |
 | WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |
 | UI-REG Registrations and approaches screen (pending registrations, poaching approaches, open offers) + unknown screen ids fall back to Home | BOOK3PRO | `b3/UI-REG` | 2026-12-01 |
