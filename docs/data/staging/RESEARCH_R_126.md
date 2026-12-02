@@ -32,3 +32,13 @@ Corrections to review: `patsy-gallacher-1865` is linked to Patrick Gallacher by 
 1. The England opponents of 1938-39 (Germany XI of Berlin 1938, Italy 1939, Scotland 1939) from per-match pages, plus Hampden 149,269 crowd context.
 2. The 1938 Charity Shield (Arsenal v Preston, September 1938) squads and the 1939 FA Cup semi-finals (Portsmouth 2-1 Huddersfield, Wolves 5-0 Grimsby) with XIs.
 3. Wartime football 1939-45: the regional leagues' tables, the War Cups, guest players and the Wembley wartime internationals.
+
+## Fold (R-126, 2026-12-02)
+- `incoming/R-126/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 39 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 45 new, 0 identical, 2 differing, 0 squads unioned
+- `seasons/1938-39/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/staging_corrections.json: `('person', 'charlie-thomson-1865-2', 'country', '"scotland"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'charlie-thomson-1865-2', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)

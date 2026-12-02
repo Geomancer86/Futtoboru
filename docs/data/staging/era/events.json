@@ -55581,7 +55581,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/eng-intres30.html"
     ],
-    "notes": "R-121: England v Scotland, 1938-04-09, Wembley Stadium, London: England 0-1 (England first), attendance 93,267. England scorers and opponent: none (Scotland: Walker 6'). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+    "notes": "R-121: England v Scotland, 1938-04-09, Wembley Stadium, London: England 0-1 (England first), attendance 93,267. England scorers and opponent: none (Scotland: Walker 6'). Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-126: England XI (RSSSF, same page; referee Hamilton (Northern Ireland)): Victor Woodley (Chelsea); Bert Sproston (Leeds United), Eddie Hapgood (Arsenal, captain); Ken Willingham (Huddersfield Town), Wilf Copping (Arsenal), Stan Cullis (Wolverhampton Wanderers); Willie Hall (Tottenham Hotspur), Stanley Matthews (Stoke City), Micky Fenton (Middlesbrough), Eric Stephenson (Leeds United), Cliff Bastin (Arsenal)."
   },
   {
     "id": "press-1938-1026-england-v-rest-of-europe",
@@ -55604,7 +55604,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/eng-intres30.html"
     ],
-    "notes": "R-121: England v Rest of Europe, 1938-10-26, Highbury, London: England 3-0 (England first), attendance 40,185. England scorers and opponent: Hall 20', Lawton 39', Goulden 73'; unofficial by FIFA (the FA awarded caps at the time), per the RSSSF note. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+    "notes": "R-121: England v Rest of Europe, 1938-10-26, Highbury, London: England 3-0 (England first), attendance 40,185. England scorers and opponent: Hall 20', Lawton 39', Goulden 73'; unofficial by FIFA (the FA awarded caps at the time), per the RSSSF note. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-126: England XI (RSSSF, same page; referee Jewell (England)): Victor Woodley (Chelsea); Bert Sproston (Tottenham Hotspur), Eddie Hapgood (Arsenal, captain); Ken Willingham (Huddersfield Town), Stan Cullis (Wolverhampton Wanderers), Wilf Copping (Arsenal); Stanley Matthews (Stoke City), Willie Hall (Tottenham Hotspur), Tommy Lawton (Everton), Leonard Goulden (West Ham United), Walter Boyes (Everton)."
   },
   {
     "id": "press-1938-1109-england-v-norway",
@@ -55628,7 +55628,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/eng-intres30.html"
     ],
-    "notes": "R-121: England v Norway, 1938-11-09, St James Park, Newcastle: England 4-0 (England first), attendance 39,887. England scorers and opponent: Smith 13' and 40', Dix 20', Lawton 35'; friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+    "notes": "R-121: England v Norway, 1938-11-09, St James Park, Newcastle: England 4-0 (England first), attendance 39,887. England scorers and opponent: Smith 13' and 40', Dix 20', Lawton 35'; friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-126: England XI (RSSSF, same page; referee Martin (Scotland)): Victor Woodley (Chelsea); Bert Sproston (Manchester City), Eddie Hapgood (Arsenal, captain); Ken Willingham (Huddersfield Town), Stan Cullis (Wolverhampton Wanderers), Doug Wright (Newcastle United); Stanley Matthews (Stoke City), Frank Broome (Aston Villa), Tommy Lawton (Everton), Ronald Dix (Derby County), Reg Smith (Millwall)."
   },
   {
     "id": "press-1938-1116-england-v-northern-ireland",
@@ -55652,7 +55652,7 @@
     "sources": [
       "https://www.rsssf.org/tablese/eng-intres30.html"
     ],
-    "notes": "R-121: England v Northern Ireland, 1938-11-16, Old Trafford, Manchester: England 7-0 (England first), attendance 40,386. England scorers and opponent: Lawton 8', Hall 36', 38', 40', 55' and 65', Matthews 75'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used)."
+    "notes": "R-121: England v Northern Ireland, 1938-11-16, Old Trafford, Manchester: England 7-0 (England first), attendance 40,386. England scorers and opponent: Lawton 8', Hall 36', 38', 40', 55' and 65', Matthews 75'. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-126: England XI (RSSSF, same page; referee Craigmoyle (Scotland)): Victor Woodley (Chelsea); William Morris (Wolverhampton Wanderers), Eddie Hapgood (Arsenal, captain); Ken Willingham (Huddersfield Town), Stan Cullis (Wolverhampton Wanderers), Joe Mercer (Everton); Stanley Matthews (Stoke City), Willie Hall (Tottenham Hotspur), Tommy Lawton (Everton), Eric Stephenson (Leeds United), Reg Smith (Millwall)."
   },
   {
     "id": "press-1927-0814-mitropa-cup-first-matches",
@@ -61086,5 +61086,407 @@
       "https://en.wikipedia.org/wiki/Swiss_Cup"
     ],
     "notes": "R-123: Swiss Cup 1934-35 final: Lausanne-Sport 10-0 Nordstern Basel. The page gives no dates or venues (season-level date), except where noted."
+  },
+  {
+    "id": "press-1939-everton-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1939-05-01",
+    "effective": "1939-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-everton-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+    ],
+    "notes": "R-126: Everton won the 1938-39 First Division with 59 points (27-5-10, 88-52), ahead of Wolverhampton Wanderers (55) and Charlton Athletic (50). Tommy Lawton (Everton) topped the scorers with 35. Birmingham and Leicester City were relegated; Blackburn Rovers and Sheffield United came up. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against, wins = losses over the division, points descending): 1 Everton 27-5-10 88-52 59; 2 Wolverhampton Wanderers 22-11-9 88-39 55; 3 Charlton Athletic 22-6-14 75-59 50; 4 Middlesbrough 20-9-13 93-74 49; 5 Arsenal 19-9-14 55-41 47; 6 Derby County 19-8-15 66-55 46; 7 Stoke City 17-12-13 71-68 46; 8 Bolton Wanderers 15-15-12 67-58 45; 9 Preston North End 16-12-14 63-59 44; 10 Grimsby Town 16-11-15 61-69 43; 11 Liverpool 14-14-14 62-63 42; 12 Aston Villa 16-9-17 71-60 41; 13 Leeds United 16-9-17 59-67 41; 14 Manchester United 11-16-15 57-65 38; 15 Blackpool 12-14-16 56-68 38; 16 Sunderland 13-12-17 54-67 38; 17 Portsmouth 12-13-17 47-70 37; 18 Brentford 14-8-20 53-74 36; 19 Huddersfield Town 12-11-19 58-64 35; 20 Chelsea 12-9-21 64-80 33; 21 Birmingham 12-8-22 62-84 32; 22 Leicester City 9-11-22 48-82 29."
+  },
+  {
+    "id": "press-1939-blackburn-rovers-second-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1939-05-01",
+    "effective": "1939-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-blackburn-rovers-second-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+    ],
+    "notes": "R-126: Blackburn Rovers won the 1938-39 Second Division with 55 points (25-5-12, 94-60) and went up with Sheffield United (54); Sheffield Wednesday third (53). Hugh Billington (top scorer, 28 goals). Norwich City and Tranmere Rovers were relegated (Tranmere finished on 17 points, 6 wins). Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against, wins = losses over the division, points descending): 1 Blackburn Rovers 25-5-12 94-60 55; 2 Sheffield United 20-14-8 69-41 54; 3 Sheffield Wednesday 21-11-10 88-59 53; 4 Coventry City 21-8-13 62-45 50; 5 Manchester City 21-7-14 96-72 49; 6 Chesterfield 20-9-13 69-52 49; 7 Luton Town 22-5-15 82-66 49; 8 Tottenham Hotspur 19-9-14 67-62 47; 9 Newcastle United 18-10-14 61-48 46; 10 West Bromwich Albion 18-9-15 89-72 45; 11 West Ham United 17-10-15 70-52 44; 12 Fulham 17-10-15 61-55 44; 13 Millwall 14-14-14 64-53 42; 14 Burnley 15-9-18 50-56 39; 15 Plymouth Argyle 15-8-19 49-55 38; 16 Bury 12-13-17 65-74 37; 17 Bradford (Park Avenue) 12-11-19 61-82 35; 18 Southampton 13-9-20 56-82 35; 19 Swansea Town 11-12-19 50-83 34; 20 Nottingham Forest 10-11-21 49-82 31; 21 Norwich City 13-5-24 50-91 31; 22 Tranmere Rovers 6-5-31 39-99 17."
+  },
+  {
+    "id": "press-1939-barnsley-third-north-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1939-05-01",
+    "effective": "1939-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-barnsley-third-north-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+    ],
+    "notes": "R-126: Barnsley won the 1938-39 Third Division North with 67 points (30-7-5, 94-34) and were promoted; Doncaster Rovers second (56), Bradford City third (52). Wally Hunt (Carlisle United) topped the scorers with 32. Accrington Stanley, bottom on 20 points, were re-elected; the page lists no club failing re-election. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against, wins = losses over the division, points descending): 1 Barnsley 30-7-5 94-34 67; 2 Doncaster Rovers 21-14-7 87-47 56; 3 Bradford City 22-8-12 89-56 52; 4 Southport 20-10-12 75-54 50; 5 Oldham Athletic 22-5-15 76-59 49; 6 Chester 20-9-13 88-70 49; 7 Hull City 18-10-14 83-74 46; 8 Crewe Alexandra 19-6-17 82-70 44; 9 Stockport County 17-9-16 91-77 43; 10 Gateshead 14-14-14 74-67 42; 11 Rotherham United 17-8-17 64-64 42; 12 Halifax Town 13-16-13 52-54 42; 13 Barrow 16-9-17 66-65 41; 14 Wrexham 17-7-18 66-79 41; 15 Rochdale 15-9-18 92-82 39; 16 New Brighton 15-9-18 68-73 39; 17 Lincoln City 12-9-21 66-92 33; 18 Darlington 13-7-22 62-92 33; 19 Carlisle United 13-7-22 66-111 33; 20 York City 12-8-22 64-92 32; 21 Hartlepools United 12-7-23 55-94 31; 22 Accrington Stanley 7-6-29 49-103 20."
+  },
+  {
+    "id": "press-1939-newport-county-third-south-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1939-05-01",
+    "effective": "1939-05-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-newport-county-third-south-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+    ],
+    "notes": "R-126: Newport County won the 1938-39 Third Division South with 55 points (22-11-9, 58-45) and were promoted; Crystal Palace second (52), Brighton & Hove Albion third (49). Ben Morton (Swindon Town) topped the scorers with 28. Bristol Rovers, bottom on 33 points, were re-elected; Ipswich Town is listed on the page as the new club in the League. Full table (W-D-L GF-GA Pts; every row checked in code: W+D+L = 42, 2W+D = points, goals for = goals against, wins = losses over the division, points descending): 1 Newport County 22-11-9 58-45 55; 2 Crystal Palace 20-12-10 71-52 52; 3 Brighton & Hove Albion 19-11-12 68-49 49; 4 Watford 17-12-13 62-51 46; 5 Reading 16-14-12 69-59 46; 6 Queens Park Rangers 15-14-13 68-49 44; 7 Ipswich Town 16-12-14 62-52 44; 8 Bristol City 16-12-14 61-63 44; 9 Swindon Town 18-8-16 72-77 44; 10 Aldershot 16-12-14 53-66 44; 11 Notts County 17-9-16 59-54 43; 12 Southend United 16-9-17 61-64 41; 13 Cardiff City 15-11-16 61-65 41; 14 Exeter City 13-14-15 65-82 40; 15 Bournemouth & Boscombe Athletic 13-13-16 52-58 39; 16 Mansfield Town 12-15-15 44-62 39; 17 Northampton Town 15-8-19 51-58 38; 18 Port Vale 14-9-19 52-58 37; 19 Torquay United 14-9-19 54-70 37; 20 Clapton Orient 11-13-18 53-55 35; 21 Walsall 11-11-20 68-69 33; 22 Bristol Rovers 10-13-19 55-61 33."
+  },
+  {
+    "id": "fa-1939-cup-final-portsmouth-wolverhampton-wanderers",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1939-04-29",
+    "effective": "1939-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fa-1939-cup-final-portsmouth-wolverhampton-wanderers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+    ],
+    "notes": "R-126: Portsmouth 4-1 Wolverhampton Wanderers at Wembley (Empire Stadium), 29 April 1939, 15:00, attendance 99,370, referee T. Thompson (Lemington, Newcastle upon Tyne). Goals: Bert Barlow 29', John Anderson 43', Cliff Parker 46' and 71' (Portsmouth); Dicky Dorsett 54' (Wolves). King George VI presented the cup to Portsmouth captain Jimmy Guthrie. Portsmouth (manager Jack Tinn, captain Jimmy Guthrie; XI order GK, RB, LB, RH, CH, LH, OR, IR, CF, IL, OL): Harry Walker; Lew Morgan, Bill Rochford; Jimmy Guthrie, Tommy Rowe, Guy Wharton; Fred Worrall, Jimmy McAlinden, John Anderson, Bert Barlow, Cliff Parker. Wolverhampton Wanderers (manager Major Frank Buckley, captain Stan Cullis): Alec Scott; Bill Morris, Frank Taylor; Tom Galley, Stan Cullis, Joe Gardiner; Stan Burton, Alex McIntosh, Dennis Westcott, Dicky Dorsett, Teddy Maguire. The page's headings are swapped (the first XI sits under the Wolves heading but its captain, manager and scorers are Portsmouth's): assigned by the captains, managers and scorers. Route, Portsmouth: Lincoln City 4-0, West Bromwich Albion 2-0, West Ham United 2-0, Preston North End 1-0, Huddersfield Town 2-1 (semi-final, Highbury). Wolves: Bradford Park Avenue 3-1, Leicester City 5-1, Liverpool 4-1, Everton 2-0, Grimsby Town 5-0 (semi-final, Old Trafford). The page says nothing of broadcasts. Portsmouth were 17th in the League this season (37 points) and the Cup holders when the war stopped football in 1939; Wolves were runners-up in the First Division."
+  },
+  {
+    "id": "press-1938-0514-germany-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-05-14",
+    "effective": "1938-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0514-germany-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-126: Germany v England, 1938-05-14: Germany 3-6 England, Olympiastadion, Berlin, attendance 105,000 (half-time 2-4). England scorers: Bastin 15', Robinson 26' and 49', Broome 29', Matthews 42', Goulden 85'; Germany: Gellesch 20', Gauchel 44', Pesser 77'. The match is remembered for the Nazi salute: the en.wikipedia article of Stanley Matthews says the England players were told to give the salute as a policy of appeasement, an order that came from the Football Association under instruction from the British government (the lane read no per-match article for it); the same page has Matthews scoring after the better of his marker Reinhold Muenzenberg. England XI (as RSSSF prints it, GK, backs, half-backs, forwards; referee Langenus (Belgium); coach text Committee unless noted): Victor Woodley (Chelsea); Bert Sproston (Leeds United), Eddie Hapgood (Arsenal, captain); Ken Willingham (Huddersfield Town), Alf Young (Huddersfield Town), Don Welsh (Charlton Athletic); Stanley Matthews (Stoke City), John Robinson (Sheffield Wednesday), Frank Broome (Aston Villa), Leonard Goulden (West Ham United), Cliff Bastin (Arsenal). Source RSSSF (England international results 1930-39); the XI and clubs are as printed there (names in the printed form, e.g. John Robinson = Jackie Robinson of Sheffield Wednesday)."
+  },
+  {
+    "id": "press-1938-0521-switzerland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-05-21",
+    "effective": "1938-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0521-switzerland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-126: Switzerland v England, 1938-05-21: Switzerland 2-1 England, Hardturm, Zurich, attendance 25,000 (half-time 1-1). England scorer: Bastin 33' (penalty); Switzerland: Aeby, Abegglen (no minutes printed). The same eleven as in Berlin. England XI (as RSSSF prints it, GK, backs, half-backs, forwards; referee Bauwens (Germany); coach text Committee unless noted): Victor Woodley (Chelsea); Bert Sproston (Leeds United), Eddie Hapgood (Arsenal, captain); Ken Willingham (Huddersfield Town), Alf Young (Huddersfield Town), Don Welsh (Charlton Athletic); Stanley Matthews (Stoke City), John Robinson (Sheffield Wednesday), Frank Broome (Aston Villa), Leonard Goulden (West Ham United), Cliff Bastin (Arsenal). Source RSSSF (England international results 1930-39); the XI and clubs are as printed there (names in the printed form, e.g. John Robinson = Jackie Robinson of Sheffield Wednesday)."
+  },
+  {
+    "id": "press-1938-0526-france-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-05-26",
+    "effective": "1938-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-0526-france-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-126: France v England, 1938-05-26: France 2-4 England, Stade Olympique de Colombes, attendance 45,168 (half-time 2-3). England scorers: Broome 6', Drake 34' and 40', Bastin 85' (penalty); France: Jordan 32', Nicolas 36'. England XI (as RSSSF prints it, GK, backs, half-backs, forwards; referee Baert (Belgium); coach text Committee unless noted): Victor Woodley (Chelsea); Bert Sproston (Leeds United), Eddie Hapgood (Arsenal, captain); Ken Willingham (Huddersfield Town), Alf Young (Huddersfield Town), Stan Cullis (Wolverhampton Wanderers); Frank Broome (Aston Villa), Stanley Matthews (Stoke City), Ted Drake (Arsenal), Leonard Goulden (West Ham United), Cliff Bastin (Arsenal). Source RSSSF (England international results 1930-39); the XI and clubs are as printed there (names in the printed form, e.g. John Robinson = Jackie Robinson of Sheffield Wednesday)."
+  },
+  {
+    "id": "press-1938-1022-wales-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1938-10-22",
+    "effective": "1938-10-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1938-1022-wales-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-126: Wales v England, 1938-10-22: Wales 4-2 England, Ninian Park, Cardiff, attendance 55,000 (half-time 2-2). England scorers: Lawton 27' (penalty), Matthews 35'; Wales: Astley (2), Hopkins, B. Jones. England XI (as RSSSF prints it, GK, backs, half-backs, forwards; referee Hamilton (Northern Ireland); coach text Committee unless noted): Victor Woodley (Chelsea); Bert Sproston (Tottenham Hotspur), Eddie Hapgood (Arsenal, captain); Ken Willingham (Huddersfield Town), Alf Young (Huddersfield Town), Wilf Copping (Arsenal); Stanley Matthews (Stoke City), John Robinson (Sheffield Wednesday), Tommy Lawton (Everton), Leonard Goulden (West Ham United), Walter Boyes (Everton). Source RSSSF (England international results 1930-39); the XI and clubs are as printed there (names in the printed form, e.g. John Robinson = Jackie Robinson of Sheffield Wednesday)."
+  },
+  {
+    "id": "press-1939-0415-scotland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-04-15",
+    "effective": "1939-04-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0415-scotland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-126: Scotland v England, 1939-04-15: Scotland 1-2 England, Hampden Park, Glasgow, attendance 149,269 (half-time 1-0). England scorers: Beasley 67', Lawton 88'; Scotland: Dougall 20'. England XI (as RSSSF prints it, GK, backs, half-backs, forwards; referee Hamilton (Northern Ireland); coach text Committee unless noted): Victor Woodley (Chelsea); William Morris (Wolverhampton Wanderers), Eddie Hapgood (Arsenal, captain); Ken Willingham (Huddersfield Town), Stan Cullis (Wolverhampton Wanderers), Joe Mercer (Everton); Stanley Matthews (Stoke City), Willie Hall (Tottenham Hotspur), Tommy Lawton (Everton), Leonard Goulden (West Ham United), Albert Beasley (Huddersfield Town). Source RSSSF (England international results 1930-39); the XI and clubs are as printed there (names in the printed form, e.g. John Robinson = Jackie Robinson of Sheffield Wednesday)."
+  },
+  {
+    "id": "press-1939-0513-italy-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-05-13",
+    "effective": "1939-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0513-italy-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-126: Italy v England, 1939-05-13: Italy 2-2 England, San Siro, Milan, attendance 70,000 (half-time 0-1). England scorers: Lawton 19', Hall 77'; Italy: Biavati 49', Piola 64'. England XI (as RSSSF prints it, GK, backs, half-backs, forwards; referee Bauwens (Germany); coach text Committee unless noted): Victor Woodley (Chelsea); George Male (Arsenal), Eddie Hapgood (Arsenal, captain); Ken Willingham (Huddersfield Town), Stan Cullis (Wolverhampton Wanderers), Joe Mercer (Everton); Stanley Matthews (Stoke City), Willie Hall (Tottenham Hotspur), Tommy Lawton (Everton), Leonard Goulden (West Ham United), Frank Broome (Aston Villa). Source RSSSF (England international results 1930-39); the XI and clubs are as printed there (names in the printed form, e.g. John Robinson = Jackie Robinson of Sheffield Wednesday)."
+  },
+  {
+    "id": "press-1939-0518-yugoslavia-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-05-18",
+    "effective": "1939-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0518-yugoslavia-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-126: Yugoslavia v England, 1939-05-18: Yugoslavia 2-1 England, SK Belgrade Stadium, attendance 35,000 (half-time 1-0). England scorer: Broome 21'; Yugoslavia: Glisovic, Perlic (no minutes printed). Coach text on the page: Thomas Whittaker (other matches: Committee). England XI (as RSSSF prints it, GK, backs, half-backs, forwards; referee Capdeville (France); coach text Committee unless noted): Victor Woodley (Chelsea); George Male (Arsenal), Eddie Hapgood (Arsenal, captain); Ken Willingham (Huddersfield Town), Stan Cullis (Wolverhampton Wanderers), Joe Mercer (Everton); Stanley Matthews (Stoke City), Willie Hall (Tottenham Hotspur), Tommy Lawton (Everton), Leonard Goulden (West Ham United), Frank Broome (Aston Villa). Source RSSSF (England international results 1930-39); the XI and clubs are as printed there (names in the printed form, e.g. John Robinson = Jackie Robinson of Sheffield Wednesday)."
+  },
+  {
+    "id": "press-1939-0524-romania-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-05-24",
+    "effective": "1939-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0524-romania-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng-intres30.html"
+    ],
+    "notes": "R-126: Romania v England, 1939-05-24: Romania 0-2 England, ANEF Stadium, Bucharest, attendance 40,000 (half-time 0-1). England scorers: Goulden 7', Welsh 52'. England XI (as RSSSF prints it, GK, backs, half-backs, forwards; referee Langenus (Belgium); coach text Committee unless noted): Victor Woodley (Chelsea); George Male (Arsenal, captain), William Morris (Wolverhampton Wanderers); Joe Mercer (Everton), Stan Cullis (Wolverhampton Wanderers), Wilf Copping (Leeds United); Leslie Smith (Brentford), Don Welsh (Charlton Athletic), Tommy Lawton (Everton), Leonard Goulden (West Ham United), Frank Broome (Aston Villa). Source RSSSF (England international results 1930-39); the XI and clubs are as printed there (names in the printed form, e.g. John Robinson = Jackie Robinson of Sheffield Wednesday)."
+  },
+  {
+    "id": "press-1939-0903-football-league-abandoned",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1939-09-03",
+    "effective": "1939-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-0903-football-league-abandoned",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_Football_League",
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_in_English_football"
+    ],
+    "notes": "R-126: the 1939-40 Football League was abandoned after three matches. The page says the kick-off in all divisions was on Saturday 26 August 1939 and the third round was played the day after Germany invaded Poland, on 2 September (\"the last fixtures before the leagues were abandoned\"); Britain declared war on Germany on 3 September 1939 (the brief gives 3 Sep: the last fixtures were 2 Sep, the abandonment follows the 3 Sep declaration). Large gatherings were suspended under the Emergency Powers (Defence) Act 1939; the 1939-40 in English football page adds that on 4 September the government banned sport and over thirty midweek League fixtures were called off. No promotion, relegation or re-election followed; the League resumed in 1946-47; the FA Cup 1939-40 stopped after the extra-preliminary round and its entry fees were honoured for 1945-46. Blackpool led the First Division with 6 points from 3 wins. First Division table after three matches (W-D-L GF-GA Pts; every row checked in code: W+D+L = 3, 2W+D = points, goals for = goals against): 1 Blackpool 3-0-0 5-2 6; 2 Sheffield United 2-1-0 3-1 5; 3 Arsenal 2-1-0 8-4 5; 4 Liverpool 2-0-1 6-3 4; 5 Everton 1-2-0 5-4 4; 6 Bolton Wanderers 2-0-1 6-5 4; 7 Derby County 2-0-1 3-3 4; 8 Charlton Athletic 2-0-1 3-4 4; 9 Stoke City 1-1-1 7-4 3; 10 Manchester United 1-1-1 5-3 3; 11 Brentford 1-1-1 3-3 3; 12 Chelsea 1-1-1 4-4 3; 13 Grimsby Town 1-1-1 2-4 3; 14 Aston Villa 1-0-2 3-3 2; 15 Sunderland 1-0-2 6-7 2; 16 Wolverhampton Wanderers 0-2-1 3-4 2; 17 Huddersfield Town 1-0-2 2-3 2; 18 Portsmouth 1-0-2 3-5 2; 19 Preston North End 0-2-1 0-2 2; 20 Blackburn Rovers 0-1-2 3-5 1; 21 Middlesbrough 0-1-2 3-8 1; 22 Leeds United 0-1-2 0-2 1. Others: Second Division Luton Town 5, Birmingham 5, Leicester City 4; Third North Accrington Stanley 6, Halifax Town 5, Chester 5 (Darlington 5); Third South Reading 5, Exeter City 5, Notts County 4. The 1938-39 clubs Blackburn Rovers and Sheffield United were the promoted pair in this First Division."
+  },
+  {
+    "id": "press-1939-regional-wartime-leagues",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1939-10-01",
+    "effective": "1939-10-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-regional-wartime-leagues",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_in_English_football",
+      "https://en.wikipedia.org/wiki/Wartime_League"
+    ],
+    "notes": "R-126: in place of the abandoned League, regional wartime leagues were played in 1939-40 (the 1939-40 in English football page lists the winners): North West League Bury; North East League Huddersfield Town; West League Stoke City; East Midland League Chesterfield; Midland League Wolverhampton Wanderers; South West League Plymouth Argyle; South A Arsenal; South B Queens Park Rangers; South C Tottenham Hotspur; South D Crystal Palace; the Football League War Cup went to West Ham United. Appearances in these competitions do not count in official records; clubs fielded guest players. The date is a month: the Wartime League page (read through the summarising fetch, less reliable) says games began in October 1939 with attendance limits at first 8,000 and later 15,000 and a fifty-mile travel limit; those details are unconfirmed. Winners were decided in spring 1940."
+  },
+  {
+    "id": "press-1940-0608-football-league-war-cup-final",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1940-06-08",
+    "effective": "1940-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-0608-football-league-war-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_War_Cup"
+    ],
+    "notes": "R-126: the 1939-40 Football League War Cup final: West Ham United 1-0 Blackburn Rovers at Wembley, 8 June 1940, attendance 42,399, goal Sam Small. The competition had 137 games including replays, in about nine weeks before the final, ties usually over two legs. Blackburn Rovers had won the 1938-39 Second Division."
   }
 ]
