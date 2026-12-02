@@ -1,0 +1,142 @@
+[
+ {
+  "id": "novese",
+  "name": "Novese",
+  "fullName": "Unione Sportiva Novese",
+  "founded": 1919,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.S.D._Novese",
+   "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922",
+   "https://en.wikipedia.org/wiki/1921%E2%80%9322_Prima_Categoria"
+  ],
+  "notes": "R-107: Novi Ligure, Piedmont; white and light blue; Stadio Costante Girardengo today (3,500). FIGC champions of 1921-22 (beat Sampierdarenese in a replay at Cremona), the only title; 12th and last in Group B in 1923-24 (14 points)."
+ },
+ {
+  "id": "us-livorno",
+  "name": "Livorno",
+  "fullName": "Unione Sportiva Livorno 1915",
+  "founded": 1915,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.S._Livorno_1915",
+   "https://en.wikipedia.org/wiki/1919%E2%80%9320_Prima_Categoria",
+   "https://en.wikipedia.org/wiki/1920%E2%80%9321_Prima_Categoria"
+  ],
+  "notes": "R-107: founded 15 February 1915. Lost the 1920 national final to Inter (2-3, Bologna, 20 June), lost the 1921 Southern final to Pisa (0-1, 3 July). Staged as Livorno; the FIGC 1921-22 pages call the side Pro Livorno."
+ },
+ {
+  "id": "calcio-padova",
+  "name": "Padova",
+  "fullName": "Associazione Calcio Padova",
+  "founded": 1910,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Calcio_Padova",
+   "https://en.wikipedia.org/wiki/1922%E2%80%9323_Prima_Divisione",
+   "https://en.wikipedia.org/wiki/1923%E2%80%9324_Prima_Divisione"
+  ],
+  "notes": "R-107: founded 29 January 1910 as ACP. Group C winner of 1922-23 (won the tie-break v Alessandria 2-1 a.e.t., 3 June 1923, Milan) and third in the final round, the best result of its first years; second in Group A in 1923-24 (29 points). Not the same club as Petrarca Padova (the 1921-22 Veneto side)."
+ },
+ {
+  "id": "us-alessandria",
+  "name": "Alessandria",
+  "fullName": "Unione Sportiva Alessandria",
+  "founded": 1912,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/U.S._Alessandria_Calcio_1912",
+   "https://en.wikipedia.org/wiki/1920%E2%80%9321_Prima_Categoria",
+   "https://en.wikipedia.org/wiki/1925%E2%80%9326_Prima_Divisione"
+  ],
+  "notes": "R-107: Alessandria Foot-Ball Club formed 18 February 1912 (Enrico Bado, Amilcare Savojardo, Alfredo Ratti); merged in November 1920 with US Alessandria (1915) and kept the grey shirt. English coach George Arthur Smith from 1913 developed Baloncieri and Carcano. Beat Modena 4-0 in a 1921 play-off, lost 0-4 to Pro Vercelli (10 July 1921); won the 1925-26 qualification round for the National Division. Moccagatta ground built 1929."
+ },
+ {
+  "id": "pisa-sc",
+  "name": "Pisa",
+  "fullName": "Pisa Sporting Club",
+  "founded": 1909,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pisa_S.C.",
+   "https://en.wikipedia.org/wiki/1920%E2%80%9321_Prima_Categoria",
+   "https://en.wikipedia.org/wiki/1923%E2%80%9324_Prima_Divisione"
+  ],
+  "notes": "R-107: founded 1909. 1921 Southern champions (1-0 v Livorno, 3 July, Bologna) and national finalists (lost 1-2 to Pro Vercelli, 24 July 1921, Turin); fifth in Group B 1923-24 (22 points)."
+ },
+ {
+  "id": "modena-fc",
+  "name": "Modena",
+  "fullName": "Modena Football Club",
+  "founded": 1912,
+  "country": "italy",
+  "origin": "merger",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Modena_F.C.",
+   "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season",
+   "https://en.wikipedia.org/wiki/1920%E2%80%9321_Prima_Categoria"
+  ],
+  "notes": "R-107: formed 5 April 1912 by the merger of Audax Modena and the Associazione Studentesca del Calcio Modena; yellow and blue; first match v Venezia, 3 November 1912, Piazza d'Armi. Coppa Federale 1916: the Modena page says they won it, the Milan page says Milan won ahead of Juventus, Modena and Genoa (conflict, Milan page followed). Lost the 1921 Group B play-off 0-4 to Alessandria and went with the CCI in 1921."
+ },
+ {
+  "id": "spezia-calcio",
+  "name": "Spezia",
+  "fullName": "Spezia Foot-Ball Club",
+  "founded": 1906,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Spezia_Calcio",
+   "https://en.wikipedia.org/wiki/1923%E2%80%9324_Prima_Divisione",
+   "https://en.wikipedia.org/wiki/1924%E2%80%9325_Prima_Divisione"
+  ],
+  "notes": "R-107: founded 10 October 1906 by the Swiss banker Hermann Hurni (Hurny); Stadio Alberto Picco its home since 1919. Won the 1923-24 qualification play-off (10 points), last in Group A in 1924-25 (relegated), won the Seconda Divisione in 1925-26."
+ },
+ {
+  "id": "ac-legnano",
+  "name": "Legnano",
+  "fullName": "Football Club Legnano",
+  "founded": 1913,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/A.C._Legnano",
+   "https://en.wikipedia.org/wiki/1920%E2%80%9321_Prima_Categoria",
+   "https://en.wikipedia.org/wiki/1922%E2%80%9323_Prima_Divisione"
+  ],
+  "notes": "R-107: founded 1913; Stadio Giovanni Mari its ground since 1921; presidents Aldo Visconti and Eugenio Tosi (1913-16), Antonio Bernocchi (1917-24). Level on 8 points with Torino in Group C of 1920-21, drew 1-1 a.e.t. at Vercelli on 26 June 1921, and both clubs then resigned from the FIGC. Goalkeeper Angelo Cameroni capped in 1920; Luigi Allemandi played here four seasons from 1921."
+ },
+ {
+  "id": "novara-calcio",
+  "name": "Novara",
+  "fullName": "Novara Calcio",
+  "founded": 1908,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Novara_F.C.",
+   "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/1914%E2%80%9315_Prima_Categoria"
+  ],
+  "notes": "R-107: infobox 1908 (the students' Football Association Studenti, December 1908); league debut 3 November 1912 (lost 2-1 at Torino). Three men of Italy's 1920 Olympic squad (Marucco, Meneghetti, Reynaudi) played here."
+ },
+ {
+  "id": "fortitudo-roma",
+  "name": "Fortitudo Roma",
+  "fullName": "Fortitudo Roma",
+  "founded": 1908,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fortitudo-Pro_Roma_SGS",
+   "https://en.wikipedia.org/wiki/1921%E2%80%9322_Prima_Divisione",
+   "https://en.wikipedia.org/wiki/1919%E2%80%9320_Prima_Categoria"
+  ],
+  "notes": "R-107: Fortitudo of Rome's Borgo district, football section founded 1908. Lost the 1920 Southern final to Livorno (2-3, 13 June, Bologna); Southern champions of the CCI championship in 1921-22 and lost the national final 2-8 on aggregate to Pro Vercelli; merged with Pro Roma in 1926 and dissolved 7 June 1927 when Roma was formed."
+ }
+]
