@@ -1,0 +1,2348 @@
+[
+  {
+    "id": "arthur-johnson-1865",
+    "firstName": "Arthur",
+    "lastName": "Johnson",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "rafael-molera-1865",
+    "firstName": "Rafael",
+    "lastName": "Molera",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "mario-giralt-1865",
+    "firstName": "Mario",
+    "lastName": "Giralt",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "armando-giralt-1885",
+    "firstName": "Armando",
+    "lastName": "Giralt",
+    "born": "1885",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Armando_Giralt",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: Born Havana (the page categories say 1883: conflict); died 21 Apr 1948 Madrid; Madrid FC 1900-03 and 1904-07, Club Espanol de Madrid 1903-04 and 1907-10, CD Espanol 1910-12."
+  },
+  {
+    "id": "patache-giralt-madrid-1865",
+    "firstName": "",
+    "lastName": "Patache Giralt",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "enrique-normand-1865",
+    "firstName": "Enrique",
+    "lastName": "Normand",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "pedro-parages-1883",
+    "firstName": "Pedro",
+    "lastName": "Parages",
+    "born": "1883-12-17",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Pedro_Parages",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: Born Madrid; died 15 Feb 1950, Saint-Loubes (Gironde); Madrid FC 1902-09; financed the O'Donnell stadium."
+  },
+  {
+    "id": "miguel-de-valdeterrazo-1865",
+    "firstName": "Miguel",
+    "lastName": "de Valdeterrazo",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "federico-revuelto-1865",
+    "firstName": "Federico",
+    "lastName": "Revuelto",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "manuel-vallarino-1865",
+    "firstName": "Manuel",
+    "lastName": "Vallarino",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "alejandro-acha-1865",
+    "firstName": "Alejandro",
+    "lastName": "Acha",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "luis-silva-1865",
+    "firstName": "Luis",
+    "lastName": "Silva",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "amado-arana-1865",
+    "firstName": "Amado",
+    "lastName": "Arana",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "enrique-goiri-1865",
+    "firstName": "Enrique",
+    "lastName": "Goiri",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "george-cockram-1865",
+    "firstName": "George",
+    "lastName": "Cockram",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "manuel-ansoleaga-1865",
+    "firstName": "Manuel",
+    "lastName": "Ansoleaga",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "eduardo-montejo-1879",
+    "firstName": "Eduardo",
+    "lastName": "Montejo",
+    "born": "1879-08-15",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Eduardo_Montejo",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "R-84: Eduardo Maria Montejo Aristegui, born Deusto (Bilbao); died 14 Apr 1962; one of seven Athletic founders in 1898; Copa 1903 and 1904."
+  },
+  {
+    "id": "raymond-cazeaux-1882",
+    "firstName": "Raymond",
+    "lastName": "Cazeaux",
+    "born": "1882-02-18",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Raymond_Cazeaux",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "R-84: Raymond Jerome Cazeaux, born Stoke Newington (London); died 1 Jun 1957; Athletic, 1902 Bizcaya."
+  },
+  {
+    "id": "walter-evans-1865",
+    "firstName": "Walter",
+    "lastName": "Evans",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "manuel-alcalde-1865",
+    "firstName": "Manuel",
+    "lastName": "Alcalde",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "jose-angel-berraondo-1865",
+    "firstName": "José Ángel",
+    "lastName": "Berraondo",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "telesforo-alvarez-1865",
+    "firstName": "Telesforo",
+    "lastName": "Álvarez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "eugenio-bisbal-1865",
+    "firstName": "Eugenio",
+    "lastName": "Bisbal",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "luciano-lizarraga-1865",
+    "firstName": "Luciano",
+    "lastName": "Lizárraga",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "antonio-alonso-1865",
+    "firstName": "Antonio",
+    "lastName": "Alonso",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "quincho-yarza-1865",
+    "firstName": "Quincho",
+    "lastName": "Yarza",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "javier-prado-1865",
+    "firstName": "Javier",
+    "lastName": "Prado",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "hermenegildo-garcia-1865",
+    "firstName": "Hermenegildo",
+    "lastName": "García",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "jose-irizar-1865",
+    "firstName": "José",
+    "lastName": "Irízar",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "charles-robert-ruesch-1865",
+    "firstName": "Charles Robert",
+    "lastName": "Ruesch",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "tomas-murga-1865",
+    "firstName": "Tomás",
+    "lastName": "Murga",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "davies-athletic-1865",
+    "firstName": "",
+    "lastName": "Davies",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "luis-romero-de-tejada-1865",
+    "firstName": "Luis",
+    "lastName": "Romero de Tejada",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "william-llewellyn-dyer-1865",
+    "firstName": "William Llewellyn",
+    "lastName": "Dyer",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "benigno-larrea-1865",
+    "firstName": "Benigno",
+    "lastName": "Larrea",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1905",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "manuel-yarza-1865",
+    "firstName": "Manuel",
+    "lastName": "Yarza",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "remigio-eguren-1865",
+    "firstName": "Remigio",
+    "lastName": "Eguren",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "ignacio-allende-1865",
+    "firstName": "Ignacio",
+    "lastName": "Allende",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "miguel-angel-de-uribe-1865",
+    "firstName": "Miguel Ángel",
+    "lastName": "de Uribe",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "joaquin-elosegui-1865",
+    "firstName": "Joaquín",
+    "lastName": "Elósegui",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "eustaquio-celada-1865",
+    "firstName": "Eustaquio",
+    "lastName": "Celada",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "raimundo-moreno-1865",
+    "firstName": "Raimundo",
+    "lastName": "Moreno",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "pascual-manzarraga-1865",
+    "firstName": "Pascual",
+    "lastName": "Manzárraga",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "jose-quirante-1865",
+    "firstName": "José",
+    "lastName": "Quirante",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "fernando-asuero-1865",
+    "firstName": "Fernando",
+    "lastName": "Asuero",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "alfonso-sena-1865",
+    "firstName": "Alfonso",
+    "lastName": "Sena",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "juan-goyoaga-1865",
+    "firstName": "Juan",
+    "lastName": "Goyoaga",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "juan-arzuaga-1865",
+    "firstName": "Juan",
+    "lastName": "Arzuaga",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "c-f-simmons-1865",
+    "firstName": "C. F.",
+    "lastName": "Simmons",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "eranueva-vizcaya-1865",
+    "firstName": "",
+    "lastName": "Eranueva",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "lindsey-madrid-1865",
+    "firstName": "",
+    "lastName": "Lindsey",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "edmundo-novoa-1865",
+    "firstName": "Edmundo",
+    "lastName": "Novoa",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "jose-maria-aspiunza-1865",
+    "firstName": "José María",
+    "lastName": "Aspiunza",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "cipriano-prada-1865",
+    "firstName": "Cipriano",
+    "lastName": "Prada",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "raul-lopez-1865",
+    "firstName": "Raúl",
+    "lastName": "López",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "manuel-ocana-1865",
+    "firstName": "Manuel",
+    "lastName": "Ocaña",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "cesar-rodriguez-1865",
+    "firstName": "César",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "antonio-conde-1865",
+    "firstName": "Antonio",
+    "lastName": "Conde",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "manuel-baraja-1865",
+    "firstName": "Manuel",
+    "lastName": "Baraja",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "adolfo-posada-1865",
+    "firstName": "Adolfo",
+    "lastName": "Posada",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "francisco-estevez-1865",
+    "firstName": "Francisco",
+    "lastName": "Estévez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "c-were-1865",
+    "firstName": "C.",
+    "lastName": "Were",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "nagel-vigo-1865",
+    "firstName": "",
+    "lastName": "Nagel",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "j-rodriguez-1865",
+    "firstName": "J.",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "pedro-bea-1865",
+    "firstName": "Pedro",
+    "lastName": "Bea",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "manuel-arocena-1865",
+    "firstName": "Manuel",
+    "lastName": "Arocena",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "domingo-arrillaga-1865",
+    "firstName": "Domingo",
+    "lastName": "Arrillaga",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "bonifacio-echeverria-1865",
+    "firstName": "Bonifacio",
+    "lastName": "Echeverría",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "jose-rodriguez-ciclista-1865",
+    "firstName": "José",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "miguel-sena-1865",
+    "firstName": "Miguel",
+    "lastName": "Sena",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "mariano-lacort-1865",
+    "firstName": "Mariano",
+    "lastName": "Lacort",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "jose-bireben-1865",
+    "firstName": "José",
+    "lastName": "Birebén",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "pablo-lemmel-1865",
+    "firstName": "Pablo",
+    "lastName": "Lemmel",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "jose-carruana-1865",
+    "firstName": "José",
+    "lastName": "Carruana",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "mendez-espanol-madrid-1865",
+    "firstName": "",
+    "lastName": "Méndez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "jose-manuel-kindelan-1865",
+    "firstName": "José Manuel",
+    "lastName": "Kindelán",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "heredia-espanol-madrid-1865",
+    "firstName": "",
+    "lastName": "Heredia",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "patache-giralt-espanol-madrid-1865",
+    "firstName": "",
+    "lastName": "Patache Giralt",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "morales-espanol-madrid-1865",
+    "firstName": "",
+    "lastName": "Morales",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "rodriguez-espanol-madrid-1865",
+    "firstName": "",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1909"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "luis-astorquia-1865",
+    "firstName": "Luis",
+    "lastName": "Astorquia",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "jose-maria-amann-1865",
+    "firstName": "José María",
+    "lastName": "Amann",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "cameron-athletic-1865",
+    "firstName": "",
+    "lastName": "Cameron",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "jose-maria-belauste-1889",
+    "firstName": "José María",
+    "lastName": "Belauste",
+    "born": "1889-05-15",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Belauste",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Born Bilbao; died 4 Sep 1964 Mexico City; full name Jose Maria Belaustegigoitia Landaluce; Athletic only (1906-26 per the infobox).",
+    "knownAs": "Belauste"
+  },
+  {
+    "id": "grapham-athletic-1865",
+    "firstName": "",
+    "lastName": "Grapham",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "luis-hurtado-1865",
+    "firstName": "Luis",
+    "lastName": "Hurtado",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "remigio-iza-1865",
+    "firstName": "Remigio",
+    "lastName": "Iza",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "burns-athletic-1865",
+    "firstName": "",
+    "lastName": "Burns",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "a-veitch-1865",
+    "firstName": "A.",
+    "lastName": "Veitch",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "luis-iceta-1890",
+    "firstName": "Luis",
+    "lastName": "Iceta",
+    "born": "1890-08-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Luis_Iceta",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Luis Iceta Zubiaur, born Bilbao; died 24 Jan 1966; Athletic midfielder 1910-16, captain in 1914.",
+    "knownAs": "Iceta"
+  },
+  {
+    "id": "perez-vasconia-1865",
+    "firstName": "",
+    "lastName": "Pérez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "goitisolo-vasconia-1865",
+    "firstName": "",
+    "lastName": "Goitisolo",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "irureta-vasconia-1865",
+    "firstName": "",
+    "lastName": "Irureta",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "luis-saura-1865",
+    "firstName": "Luis",
+    "lastName": "Saura",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "joan-sola-1865",
+    "firstName": "Joan",
+    "lastName": "Solá",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "paco-bru-1865",
+    "firstName": "Paco",
+    "lastName": "Bru",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "manuel-amechazurra-1865",
+    "firstName": "Manuel",
+    "lastName": "Amechazurra",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "arsenio-comamala-1865",
+    "firstName": "Arsenio",
+    "lastName": "Comamala",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "enric-peris-1865",
+    "firstName": "Enric",
+    "lastName": "Peris",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "joan-grau-1865",
+    "firstName": "Joan",
+    "lastName": "Grau",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "percy-wallace-1865",
+    "firstName": "Percy",
+    "lastName": "Wallace",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "charles-wallace-1865",
+    "firstName": "Charles",
+    "lastName": "Wallace",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "jose-rodriguez-1865",
+    "firstName": "José",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "garcia-espanol-madrid-1865",
+    "firstName": "",
+    "lastName": "García",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "f-alvarez-1865",
+    "firstName": "F.",
+    "lastName": "Álvarez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "s-navarro-1865",
+    "firstName": "S.",
+    "lastName": "Navarro",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "gregorio-espanol-madrid-1865",
+    "firstName": "",
+    "lastName": "Gregorio",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "alvarez-buylla-espanol-madrid-1865",
+    "firstName": "",
+    "lastName": "Álvarez-Buylla",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "roque-allende-1865",
+    "firstName": "Roque",
+    "lastName": "Allende",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "perico-mandiola-1865",
+    "firstName": "Perico",
+    "lastName": "Mandiola",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "luis-belaunde-1865",
+    "firstName": "Luis",
+    "lastName": "Belaunde",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "severino-zuazo-1889",
+    "firstName": "Severino",
+    "lastName": "Zuazo",
+    "born": "1889-05-16",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Severino_Zuazo",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Born Bilbao; died 20 Jul 1980; full name Severino Zuazo Ugalde; Athletic 1908-14."
+  },
+  {
+    "id": "manolo-garnica-1865",
+    "firstName": "Manolo",
+    "lastName": "Garnica",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "andrew-veitch-1865",
+    "firstName": "Andrew",
+    "lastName": "Veitch",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "alejandro-smith-ybarra-1865",
+    "firstName": "Alejandro",
+    "lastName": "Smith Ybarra",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "pedro-gibert-1865",
+    "firstName": "Pedro",
+    "lastName": "Gibert",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "alfredo-massana-1891",
+    "firstName": "Alfredo",
+    "lastName": "Massana",
+    "born": "1891-07-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alfredo_Massana",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Alfred Massana i Urgelles, born Barcelona; died 24 Mar 1924 Barcelona; X Sporting from 1907, Espanyol, FC Barcelona 1911-16; brother of Santiago Massana."
+  },
+  {
+    "id": "alvarez-espanyol-1865",
+    "firstName": "",
+    "lastName": "Álvarez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "heredia-espanyol-1865",
+    "firstName": "",
+    "lastName": "Heredia",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "santiago-massana-1865",
+    "firstName": "Santiago",
+    "lastName": "Massana",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911",
+      "https://es.wikipedia.org/wiki/Alfredo_Massana"
+    ],
+    "notes": "R-84: Captain of Espanyol in the 1911 final XI; brother of Alfredo Massana (Santiago Massana i Urgelles per the Alfredo page); no birth read."
+  },
+  {
+    "id": "placido-buylla-1865",
+    "firstName": "Plácido",
+    "lastName": "Buylla",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "beovide-barenys-1865",
+    "firstName": "Beovide",
+    "lastName": "Barenys",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "manuel-castillo-1865",
+    "firstName": "Manuel",
+    "lastName": "Castillo",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "emilio-sempere-1865",
+    "firstName": "Emilio",
+    "lastName": "Sempere",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1911"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "luis-rene-1865",
+    "firstName": "Luis",
+    "lastName": "Reñé",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "berdie-barcelona-1865",
+    "firstName": "",
+    "lastName": "Berdié",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "enrique-peris-1865",
+    "firstName": "Enrique",
+    "lastName": "Peris",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "estevez-barcelona-1865",
+    "firstName": "",
+    "lastName": "Estévez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "jose-rodriguez-morales-1865",
+    "firstName": "José",
+    "lastName": "Rodríguez Morales",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "francisco-armet-1865",
+    "firstName": "Francisco",
+    "lastName": "Armet",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "pola-gimnastica-1865",
+    "firstName": "",
+    "lastName": "Pola",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "roca-gimnastica-1865",
+    "firstName": "",
+    "lastName": "Roca",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "jose-carruana-gimnastica-1865",
+    "firstName": "José",
+    "lastName": "Carruana",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "francisco-baonza-1865",
+    "firstName": "Francisco",
+    "lastName": "Baonza",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "montoto-gimnastica-1865",
+    "firstName": "",
+    "lastName": "Montoto",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "espinosa-gimnastica-1865",
+    "firstName": "",
+    "lastName": "Espinosa",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "eulogio-uribarri-1865",
+    "firstName": "Eulogio",
+    "lastName": "Uríbarri",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "ricardo-uribarri-1865",
+    "firstName": "Ricardo",
+    "lastName": "Uríbarri",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "guzman-gimnastica-1865",
+    "firstName": "",
+    "lastName": "Guzmán",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "apolinario-rodriguez-gimnastica-1865",
+    "firstName": "Apolinario",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1912"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "castejon-barcelona-1865",
+    "firstName": "",
+    "lastName": "Castejón",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "bori-barcelona-1865",
+    "firstName": "",
+    "lastName": "Bori",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "oller-barcelona-1865",
+    "firstName": "",
+    "lastName": "Oller",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "apolinario-rodriguez-1865",
+    "firstName": "Apolinario",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "paulino-alcantara-1896",
+    "firstName": "Paulino",
+    "lastName": "Alcántara",
+    "born": "1896-10-07",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Paulino_Alc%C3%A1ntara",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Paulino Alcantara Riestra, born Iloilo (Philippines); died 13 Feb 1964 Barcelona; FC Barcelona 1912-16; 5 Spain caps. Came on for Oller in the 23 Mar 1913 UECF play-off."
+  },
+  {
+    "id": "agustin-eizaguirre-1865",
+    "firstName": "Agustín",
+    "lastName": "Eizaguirre",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "eguia-realsociedad-1865",
+    "firstName": "",
+    "lastName": "Eguía",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "mariano-arrate-1892",
+    "firstName": "Mariano",
+    "lastName": "Arrate",
+    "born": "1892-08-12",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Mariano_Arrate",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Mariano Arrate Esnaola, born San Sebastian; died 24 Dec 1963 San Sebastian; Luchana, San Sebastian, Real Sociedad 1911-24."
+  },
+  {
+    "id": "arruti-realsociedad-1865",
+    "firstName": "",
+    "lastName": "Arruti",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "alberto-machimbarrena-1865",
+    "firstName": "Alberto",
+    "lastName": "Machimbarrena",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "eusebio-leturia-1865",
+    "firstName": "Eusebio",
+    "lastName": "Leturia",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "juan-artola-1865",
+    "firstName": "Juan",
+    "lastName": "Artola",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "eugenio-rezola-1865",
+    "firstName": "Eugenio",
+    "lastName": "Rezola",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "jose-minondo-1865",
+    "firstName": "José",
+    "lastName": "Minondo",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "ayestaran-racing-1865",
+    "firstName": "",
+    "lastName": "Ayestarán",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "manuel-carrasco-1865",
+    "firstName": "Manuel",
+    "lastName": "Carrasco",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "arocena-racing-1865",
+    "firstName": "",
+    "lastName": "Arocena",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "boada-racing-1865",
+    "firstName": "",
+    "lastName": "Boada",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "izaguirre-racing-1865",
+    "firstName": "",
+    "lastName": "Izaguirre",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "rodriguez-racing-1865",
+    "firstName": "",
+    "lastName": "Rodríguez",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "san-bartolome-racing-1865",
+    "firstName": "",
+    "lastName": "San Bartolomé",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "inarra-racing-1865",
+    "firstName": "",
+    "lastName": "Iñarra",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "patricio-arabolaza-1893",
+    "firstName": "Patricio",
+    "lastName": "Arabolaza",
+    "born": "1893-03-17",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Patricio_Arabolaza",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Patricio Arabolaza Aramburu, born Irun; died 12 Mar 1935 Irun; Racing de Irun 1909-15, Real Union 1915-23."
+  },
+  {
+    "id": "retegui-racing-1865",
+    "firstName": "",
+    "lastName": "Retegui",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "ignacio-arabolaza-1865",
+    "firstName": "Ignacio",
+    "lastName": "Arabolaza",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "echart-racing-1865",
+    "firstName": "",
+    "lastName": "Echart",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "cecilio-ibarreche-1892",
+    "firstName": "Cecilio",
+    "lastName": "Ibarreche",
+    "born": "1892-04-14",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Cecilio_Ibarreche",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Cecilio Ibarreche Aramburu, born Bilbao; died 2 May 1961 Bilbao; Athletic goalkeeper 1913-17."
+  },
+  {
+    "id": "luis-maria-solaun-1893",
+    "firstName": "Luis María",
+    "lastName": "Solaun",
+    "born": "1893-08-14",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Luis_Mar%C3%ADa_Solaun",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Luis Maria Calixto de Solaun e Ygartua, born Plentzia; died 19 Jan 1980 Bilbao; Athletic 1912-23."
+  },
+  {
+    "id": "esteban-eguia-1890",
+    "firstName": "Esteban",
+    "lastName": "Eguía",
+    "born": "1890-05-02",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Esteban_Egu%C3%ADa",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Esteban Eguia Hormaechea, born Getxo; died 20 May 1934 Getxo; Athletic 1912-18."
+  },
+  {
+    "id": "ramon-belauste-1891",
+    "firstName": "Ramón",
+    "lastName": "Belauste",
+    "born": "1891-10-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Ram%C3%B3n_Belauste",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913",
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Ramon Belausteguigoitia Landaluce (Belauste II), born Llodio; died 1 Jan 1981 Madrid; Athletic winger 1910-22.",
+    "knownAs": "Belauste II"
+  },
+  {
+    "id": "cortadi-athletic-1865",
+    "firstName": "",
+    "lastName": "Cortadi",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "pinillos-athletic-1865",
+    "firstName": "",
+    "lastName": "Pinillos",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "aquilino-gomez-acedo-1865",
+    "firstName": "Aquilino",
+    "lastName": "Gómez-Acedo",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "german-echebarria-1865",
+    "firstName": "Germán",
+    "lastName": "Echebarría",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "alfonso-gonzalez-1865",
+    "firstName": "Alfonso",
+    "lastName": "González",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
+  },
+  {
+    "id": "puig-espanya-1865",
+    "firstName": "",
+    "lastName": "Puig",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "prat-espanya-1865",
+    "firstName": "",
+    "lastName": "Prat",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "marine-espanya-1865",
+    "firstName": "",
+    "lastName": "Mariné",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "salvo-i-espanya-1865",
+    "firstName": "",
+    "lastName": "Salvo I",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "casellas-espanya-1865",
+    "firstName": "",
+    "lastName": "Casellas",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "salvo-ii-espanya-1865",
+    "firstName": "",
+    "lastName": "Salvo II",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "coletas-espanya-1865",
+    "firstName": "",
+    "lastName": "Coletas",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "baro-espanya-1865",
+    "firstName": "",
+    "lastName": "Baró",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "bellavista-espanya-1865",
+    "firstName": "",
+    "lastName": "Bellavista",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "passani-espanya-1865",
+    "firstName": "",
+    "lastName": "Passani",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "villena-espanya-1865",
+    "firstName": "",
+    "lastName": "Villena",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914"
+    ],
+    "notes": "R-84: Printed by surname only in the es.wikipedia XI; no first name or birth read."
+  },
+  {
+    "id": "ricardo-zamora-1901",
+    "firstName": "Ricardo",
+    "lastName": "Zamora",
+    "born": "1901-01-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Ricardo_Zamora"
+    ],
+    "notes": "R-84: Ricardo Zamora Martinez, born Barcelona; died 8 Sep 1978 Barcelona; first club Universitary SC 1915-16 (Espanyol 1916-19, Barcelona 1919-22, Espanyol 1922-30), so in no pre-1915 Copa XI.",
+    "knownAs": "Zamora"
+  }
+]

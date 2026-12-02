@@ -1,0 +1,36 @@
+[
+  {
+    "club": "madrid-fc",
+    "players": [
+      "arthur-johnson-1865",
+      "rafael-molera-1865",
+      "mario-giralt-1865",
+      "armando-giralt-1885",
+      "patache-giralt-madrid-1865",
+      "enrique-normand-1865",
+      "pedro-parages-1883",
+      "miguel-de-valdeterrazo-1865",
+      "antonio-neyra-1865",
+      "federico-revuelto-1865",
+      "manuel-vallarino-1865"
+    ],
+    "notes": "R-84: XI of the final, 8 Apr 1903 as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "alejandro-acha-1865",
+      "luis-silva-1865",
+      "amado-arana-1865",
+      "enrique-goiri-1865",
+      "george-cockram-1865",
+      "manuel-ansoleaga-1865",
+      "alejandro-de-la-sota-1865",
+      "eduardo-montejo-1879",
+      "juan-astorquia-1865",
+      "raymond-cazeaux-1882",
+      "walter-evans-1865"
+    ],
+    "notes": "R-84: XI of the final, 8 Apr 1903 as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1903); men printed by surname only have club-specific placeholder ids"
+  }
+]

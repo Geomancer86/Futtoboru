@@ -1,0 +1,36 @@
+[
+  {
+    "club": "madrid-fc",
+    "players": [
+      "lindsey-madrid-1865",
+      "jose-angel-berraondo-1865",
+      "edmundo-novoa-1865",
+      "jose-maria-aspiunza-1865",
+      "enrique-normand-1865",
+      "manuel-yarza-1865",
+      "manuel-prast-1865",
+      "antonio-neyra-1865",
+      "federico-revuelto-1865",
+      "cipriano-prada-1865",
+      "pedro-parages-1883"
+    ],
+    "notes": "R-84: XI of the final, 12 Apr 1908 as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "real-vigo-sporting",
+    "players": [
+      "raul-lopez-1865",
+      "quincho-yarza-1865",
+      "manuel-ocana-1865",
+      "cesar-rodriguez-1865",
+      "antonio-conde-1865",
+      "manuel-baraja-1865",
+      "adolfo-posada-1865",
+      "francisco-estevez-1865",
+      "c-were-1865",
+      "nagel-vigo-1865",
+      "j-rodriguez-1865"
+    ],
+    "notes": "R-84: XI of the final, 12 Apr 1908 as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1908); men printed by surname only have club-specific placeholder ids"
+  }
+]

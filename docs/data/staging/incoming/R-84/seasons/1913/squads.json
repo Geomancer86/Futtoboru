@@ -1,0 +1,73 @@
+[
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "luis-rene-1865",
+      "jose-irizar-1865",
+      "manuel-amechazurra-1865",
+      "castejon-barcelona-1865",
+      "alfredo-massana-1891",
+      "bori-barcelona-1865",
+      "roma-forns-1865",
+      "oller-barcelona-1865",
+      "berdie-barcelona-1865",
+      "apolinario-rodriguez-1865",
+      "enrique-peris-1865",
+      "paulino-alcantara-1896"
+    ],
+    "notes": "R-84: XI of the UECF play-off, 23 Mar 1913 (Barcelona 2-1 Real Sociedad) as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "real-sociedad",
+    "players": [
+      "agustin-eizaguirre-1865",
+      "eguia-realsociedad-1865",
+      "mariano-arrate-1892",
+      "arruti-realsociedad-1865",
+      "alberto-machimbarrena-1865",
+      "eusebio-leturia-1865",
+      "juan-artola-1865",
+      "alfonso-sena-1865",
+      "domingo-arrillaga-1865",
+      "eugenio-rezola-1865",
+      "jose-minondo-1865"
+    ],
+    "notes": "R-84: XI of the UECF play-off, 23 Mar 1913 (Barcelona 2-1 Real Sociedad) as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "racing-club-irun",
+    "players": [
+      "ayestaran-racing-1865",
+      "manuel-carrasco-1865",
+      "arocena-racing-1865",
+      "boada-racing-1865",
+      "izaguirre-racing-1865",
+      "rodriguez-racing-1865",
+      "san-bartolome-racing-1865",
+      "inarra-racing-1865",
+      "patricio-arabolaza-1893",
+      "retegui-racing-1865",
+      "ignacio-arabolaza-1865",
+      "echart-racing-1865"
+    ],
+    "notes": "R-84: XI of the FECF final, 22 Mar 1913 (2-2; the 23 Mar replay differed: Echart for Rodríguez, Gómez-Acedo for Belauste II) as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "cecilio-ibarreche-1892",
+      "luis-hurtado-1865",
+      "luis-maria-solaun-1893",
+      "esteban-eguia-1890",
+      "jose-maria-belauste-1889",
+      "luis-iceta-1890",
+      "ramon-belauste-1891",
+      "severino-zuazo-1889",
+      "rafael-moreno-aranzadi-1892",
+      "cortadi-athletic-1865",
+      "pinillos-athletic-1865",
+      "aquilino-gomez-acedo-1865"
+    ],
+    "notes": "R-84: XI of the FECF final, 22 Mar 1913 (2-2; the 23 Mar replay differed: Echart for Rodríguez, Gómez-Acedo for Belauste II) as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1913); men printed by surname only have club-specific placeholder ids"
+  }
+]
