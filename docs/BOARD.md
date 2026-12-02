@@ -12,7 +12,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FIX-LEDGER EconomySeasonTests red: balance change ≠ income − expenses by 0.75/1.25 (DIS-01 fine and/or other one-offs not in the test ledger); D31 | BOOK3PRO | `b3/FIX-LEDGER` | 2026-12-02 |
 | DIS-02 FA discipline by complaint after the match: commission, suspension by letter with dates (H-DIS; no match-engine change) | BOOK3PRO | `b3/DIS-02` | 2026-12-02 |
 | WS fix (D45): FIX-CORNERS the ECS world almost never gives a corner (0 against 63 goal kicks in seeded m1) | WORKSTATION | `ws/FIX-CORNERS` | 2026-12-02 |
-| WS fix: FIX-RED4 Jenkins #206 red: FIX-RED2's assert hits committee-less test fixtures (UnrestRequestsTests, OpenToOffersTests) → a vote creates the missing committee | WORKSTATION | `ws/FIX-RED4` | 2026-12-02 |
 | WS lane: QOL-13 sort and filter on the job board, match history and the gate book (PARITY mid; December plan exhausted) | WORKSTATION | `ws/QOL-13` | 2026-12-02 |
 | WS lane: QOL-14 the letter tray: search inside it, file a letter away | WORKSTATION | `ws/QOL-14` | 2026-12-02 |
 | WS lane: RET-02g the world's April: AI clubs decide through RetainedAdvice; "Not retained elsewhere"; committee memory for a decision against advice | WORKSTATION | `ws/RET-02g` | 2026-12-02 |
