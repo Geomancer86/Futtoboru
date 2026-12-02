@@ -1,0 +1,14 @@
+{
+  "club": {
+    "quilmes-cricket-club": {
+      "hook": "El club de cricket que fue Quilmes Athletic y hoy es el Quilmes.",
+      "history": [
+        "El Quilmes Cricket Club se fundó el 5 de noviembre de 1897 por ingleses residentes en Quilmes, con William Morgan y J. Pembroke Jones a la cabeza, para jugar al cricket. En marzo de 1898 se creó la sección de fútbol y en 1900 el club se afilió a la Asociación Argentina y fue tercero en su primera temporada de liga. En octubre de 1901 pasó a llamarse Quilmes Athletic Club."
+      ],
+      "sources": [
+        "https://cihf.com.ar/wp-content/uploads/2025/06/boletin41.pdf",
+        "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+      ]
+    }
+  }
+}
