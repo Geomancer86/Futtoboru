@@ -1,0 +1,1435 @@
+[
+ {
+  "id": "ruben-palacios-1865",
+  "firstName": "Rubén",
+  "lastName": "Palacios",
+  "born": "1865-01-01",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1975 final, first leg; Copa Libertadores 1975 final, second leg; Copa Libertadores 1975 final, play-off (Unión Española); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Unión Española, or two men), so a placeholder. Country = chile (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "reinaldo-hoffmann-1865",
+  "firstName": "Reinaldo",
+  "lastName": "Hoffmann",
+  "born": "1865-01-01",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1975 final, first leg (Unión Española); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Unión Española, or two men), so a placeholder. Country = chile (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "alejandro-trujillo-1952",
+  "firstName": "Alejandro",
+  "lastName": "Trujillo",
+  "born": "1952-03-26",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q84065121"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Unión Española). Country = chile (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1975 final, first leg; Copa Libertadores 1975 final, second leg; Copa Libertadores 1975 final, play-off."
+ },
+ {
+  "id": "jorge-spedaletti-1947",
+  "firstName": "Jorge",
+  "lastName": "Spedaletti",
+  "born": "1947-09-24",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q9012740"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Unión Española). Country = chile (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1975 final, first leg; Copa Libertadores 1975 final, second leg; Copa Libertadores 1975 final, play-off."
+ },
+ {
+  "id": "eddio-inostroza-1946",
+  "firstName": "Eddio",
+  "lastName": "Inostroza",
+  "born": "1946-09-03",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q5817580"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Unión Española). Country = chile (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1975 final, first leg; Copa Libertadores 1975 final, second leg; Copa Libertadores 1975 final, play-off."
+ },
+ {
+  "id": "luis-miranda-1865",
+  "firstName": "Luis",
+  "lastName": "Miranda",
+  "born": "1865-01-01",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1975 final, first leg (Unión Española); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Unión Española, or two men), so a placeholder. Country = chile (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "jose-alberto-perez-1947",
+  "firstName": "José Alberto",
+  "lastName": "Pérez",
+  "born": "1947-08-03",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q3810385"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Independiente). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1975 final, first leg; Copa Libertadores 1975 final, second leg; Copa Libertadores 1975 final, play-off."
+ },
+ {
+  "id": "ricardo-ruiz-moreno-1865",
+  "firstName": "Ricardo",
+  "lastName": "Ruiz Moreno",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1975 final, first leg; Copa Libertadores 1975 final, second leg; Copa Libertadores 1975 final, play-off (Independiente); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Independiente, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "mario-maldonado-1865",
+  "firstName": "Mario",
+  "lastName": "Maldonado",
+  "born": "1865-01-01",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1975 final, second leg; Copa Libertadores 1975 final, play-off (Unión Española); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Unión Española, or two men), so a placeholder. Country = chile (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "manuel-gaete-1865",
+  "firstName": "Manuel",
+  "lastName": "Gaete",
+  "born": "1865-01-01",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1975_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1975 final, play-off (Unión Española); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Unión Española, or two men), so a placeholder. Country = chile (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "raul-plassmann-1944",
+  "firstName": "Raul",
+  "lastName": "Plassmann",
+  "born": "1944-07-27",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q1616952"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Cruzeiro). Country = brazil (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off; Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Intercontinental Cup 1976, first leg; Intercontinental Cup 1976, second leg."
+ },
+ {
+  "id": "morais-1865",
+  "firstName": "",
+  "lastName": "Morais",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off; Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Intercontinental Cup 1976, first leg; Intercontinental Cup 1976, second leg (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "darci-1865",
+  "firstName": "",
+  "lastName": "Darci",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off; Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "vanderlei-1865",
+  "firstName": "",
+  "lastName": "Vanderlei",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off; Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Intercontinental Cup 1976, first leg; Intercontinental Cup 1976, second leg (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "wilson-piazza-1865",
+  "firstName": "Wilson",
+  "lastName": "Piazza",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off; Intercontinental Cup 1976, first leg; Intercontinental Cup 1976, second leg (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "eduardo-1865",
+  "firstName": "",
+  "lastName": "Eduardo",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off; Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Intercontinental Cup 1976, first leg; Intercontinental Cup 1976, second leg (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "ze-carlos-1865-2",
+  "firstName": "Zé",
+  "lastName": "Carlos",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off; Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Intercontinental Cup 1976, first leg; Intercontinental Cup 1976, second leg (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "joaozinho-1865",
+  "firstName": "",
+  "lastName": "Joãozinho",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off; Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Intercontinental Cup 1976, first leg; Intercontinental Cup 1976, second leg (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "palhinha-1865",
+  "firstName": "",
+  "lastName": "Palhinha",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off; Intercontinental Cup 1976, first leg; Intercontinental Cup 1976, second leg (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "valdo-1865",
+  "firstName": "",
+  "lastName": "Valdo",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, play-off (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "ronaldo-1865",
+  "firstName": "",
+  "lastName": "Ronaldo",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "pablo-comelles-1865",
+  "firstName": "Pablo",
+  "lastName": "Comelles",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off (River Plate); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding River Plate, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "daniel-lonardi-1865",
+  "firstName": "Daniel",
+  "lastName": "Lonardi",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, play-off (River Plate); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding River Plate, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "hector-lopez-1865",
+  "firstName": "Héctor",
+  "lastName": "López",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg (River Plate); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding River Plate, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "juan-jose-lopez-1950",
+  "firstName": "Juan José",
+  "lastName": "López",
+  "born": "1950-10-31",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q921446"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, River Plate). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg."
+ },
+ {
+  "id": "reinaldo-merlo-1950",
+  "firstName": "Reinaldo",
+  "lastName": "Merlo",
+  "born": "1950-05-20",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q2435943"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, River Plate). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off."
+ },
+ {
+  "id": "alejandro-sabella-1954",
+  "firstName": "Alejandro",
+  "lastName": "Sabella",
+  "born": "1954-11-05",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q456000"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, River Plate). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off."
+ },
+ {
+  "id": "pedro-alexis-gonzalez-1946",
+  "firstName": "Pedro Alexis",
+  "lastName": "González",
+  "born": "1946-03-10",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q6068090"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, River Plate). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off."
+ },
+ {
+  "id": "leopoldo-luque-1949",
+  "firstName": "Leopoldo",
+  "lastName": "Luque",
+  "born": "1949-05-03",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q372086"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, River Plate). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off."
+ },
+ {
+  "id": "luis-landaburu-1953",
+  "firstName": "Luís",
+  "lastName": "Landaburu",
+  "born": "1953-09-22",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q5983739"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, River Plate). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1976 final, first leg; Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off."
+ },
+ {
+  "id": "daniel-passarella-1953",
+  "firstName": "Daniel",
+  "lastName": "Passarella",
+  "born": "1953-05-25",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q15802"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, River Plate). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1976 final, second leg."
+ },
+ {
+  "id": "norberto-alonso-1953",
+  "firstName": "Norberto",
+  "lastName": "Alonso",
+  "born": "1953-01-04",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q94949"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, River Plate). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off."
+ },
+ {
+  "id": "hector-artico-1865",
+  "firstName": "Héctor",
+  "lastName": "Ártico",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, second leg; Copa Libertadores 1976 final, play-off (River Plate); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding River Plate, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "alberto-urquiza-1865",
+  "firstName": "Alberto",
+  "lastName": "Urquiza",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, play-off (River Plate); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding River Plate, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "daniel-crespo-1865",
+  "firstName": "Daniel",
+  "lastName": "Crespo",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1976 final, play-off (River Plate); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding River Plate, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "vicente-pernia-1949",
+  "firstName": "Vicente",
+  "lastName": "Pernía",
+  "born": "1949-04-25",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q3065508"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Boca Juniors). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg; Intercontinental Cup 1977, first leg (played 1978); Intercontinental Cup 1977, second leg (played 1978)."
+ },
+ {
+  "id": "roberto-mouzo-1953",
+  "firstName": "Roberto",
+  "lastName": "Mouzo",
+  "born": "1953-01-08",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q937809"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Boca Juniors). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg; Intercontinental Cup 1977, first leg (played 1978)."
+ },
+ {
+  "id": "alberto-tarantini-1955",
+  "firstName": "Alberto",
+  "lastName": "Tarantini",
+  "born": "1955-12-03",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q455135"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Boca Juniors). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off."
+ },
+ {
+  "id": "carlos-veglio-1946",
+  "firstName": "Carlos",
+  "lastName": "Veglio",
+  "born": "1946-08-27",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q5042755"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Boca Juniors). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Copa Libertadores 1978 final, second leg; Intercontinental Cup 1977, second leg (played 1978)."
+ },
+ {
+  "id": "ruben-sune-1947",
+  "firstName": "Rubén",
+  "lastName": "Suñé",
+  "born": "1947-03-07",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q1396287"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Boca Juniors). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg; Intercontinental Cup 1977, first leg (played 1978); Intercontinental Cup 1977, second leg (played 1978)."
+ },
+ {
+  "id": "mario-zanabria-1948",
+  "firstName": "Mario",
+  "lastName": "Zanabria",
+  "born": "1948-10-01",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q2064076"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Boca Juniors). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg; Intercontinental Cup 1977, first leg (played 1978); Intercontinental Cup 1977, second leg (played 1978)."
+ },
+ {
+  "id": "ernesto-mastrangelo-1948",
+  "firstName": "Ernesto",
+  "lastName": "Mastrángelo",
+  "born": "1948-07-05",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q3057275"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Boca Juniors). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg; Intercontinental Cup 1977, first leg (played 1978); Intercontinental Cup 1977, second leg (played 1978)."
+ },
+ {
+  "id": "daniel-s-pavon-1865",
+  "firstName": "Daniel S.",
+  "lastName": "Pavón",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Intercontinental Cup 1977, first leg (played 1978) (Boca Juniors); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Boca Juniors, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "dario-felman-1951",
+  "firstName": "Darío",
+  "lastName": "Felman",
+  "born": "1951-10-25",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q3702889"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Boca Juniors). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Intercontinental Cup 1977, second leg (played 1978)."
+ },
+ {
+  "id": "jose-luis-tesare-1954",
+  "firstName": "José Luis",
+  "lastName": "Tesare",
+  "born": "1954-01-01",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q27988289"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Boca Juniors). Country = argentina (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Intercontinental Cup 1977, second leg (played 1978)."
+ },
+ {
+  "id": "hector-bernabitti-1865",
+  "firstName": "Héctor",
+  "lastName": "Bernabitti",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1977 final, first leg (Boca Juniors); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Boca Juniors, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "eli-carlos-1865",
+  "firstName": "Eli",
+  "lastName": "Carlos",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "eli-mendes-1865",
+  "firstName": "Eli",
+  "lastName": "Mendes",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "neca-1865",
+  "firstName": "",
+  "lastName": "Neca",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1977 final, first leg; Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "livio-1865",
+  "firstName": "",
+  "lastName": "Livio",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "jorge-ribolzi-1865",
+  "firstName": "Jorge",
+  "lastName": "Ribolzi",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1977 final, second leg; Copa Libertadores 1977 final, play-off; Intercontinental Cup 1977, first leg (played 1978) (Boca Juniors); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Boca Juniors, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "carlos-ortiz-1865",
+  "firstName": "Carlos",
+  "lastName": "Ortíz",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1977 final, second leg (Boca Juniors); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Boca Juniors, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "jorge-benitez-1865",
+  "firstName": "Jorge",
+  "lastName": "Benítez",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1977 final, play-off; Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg; Intercontinental Cup 1977, first leg (played 1978) (Boca Juniors); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Boca Juniors, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "mariano-1865",
+  "firstName": "",
+  "lastName": "Mariano",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1977_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1977 final, play-off (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "pedro-zape-1949",
+  "firstName": "Pedro",
+  "lastName": "Zape",
+  "born": "1949-06-03",
+  "country": "colombia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q949933"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Deportivo Cali). Country = colombia (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg."
+ },
+ {
+  "id": "william-ospina-1865",
+  "firstName": "William",
+  "lastName": "Ospina",
+  "born": "1865-01-01",
+  "country": "colombia",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg (Deportivo Cali); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Deportivo Cali, or two men), so a placeholder. Country = colombia (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "fernando-castro-1865",
+  "firstName": "Fernando",
+  "lastName": "Castro",
+  "born": "1865-01-01",
+  "country": "colombia",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg (Deportivo Cali); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Deportivo Cali, or two men), so a placeholder. Country = colombia (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "henry-caicedo-1951",
+  "firstName": "Henry",
+  "lastName": "Caicedo",
+  "born": "1951-07-18",
+  "country": "colombia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q41885012"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Deportivo Cali). Country = colombia (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg."
+ },
+ {
+  "id": "miguel-escobar-1945",
+  "firstName": "Miguel",
+  "lastName": "Escobar",
+  "born": "1945-04-18",
+  "country": "colombia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q41884982"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Deportivo Cali). Country = colombia (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg."
+ },
+ {
+  "id": "cesar-valverde-1951",
+  "firstName": "César",
+  "lastName": "Valverde",
+  "born": "1951-08-23",
+  "country": "colombia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q17624611"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Deportivo Cali). Country = colombia (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg."
+ },
+ {
+  "id": "rafael-otero-1954",
+  "firstName": "Rafael",
+  "lastName": "Otero",
+  "born": "1954-12-14",
+  "country": "colombia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q17651763"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Deportivo Cali). Country = colombia (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg."
+ },
+ {
+  "id": "angel-landucci-1865",
+  "firstName": "Ángel",
+  "lastName": "Landucci",
+  "born": "1865-01-01",
+  "country": "colombia",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg (Deportivo Cali); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Deportivo Cali, or two men), so a placeholder. Country = colombia (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "hector-achilli-1865",
+  "firstName": "Héctor",
+  "lastName": "Achilli",
+  "born": "1865-01-01",
+  "country": "colombia",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1978 final, first leg (Deportivo Cali); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Deportivo Cali, or two men), so a placeholder. Country = colombia (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "jose-fernandez-1865",
+  "firstName": "José",
+  "lastName": "Fernández",
+  "born": "1865-01-01",
+  "country": "colombia",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1978 final, first leg (Deportivo Cali); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Deportivo Cali, or two men), so a placeholder. Country = colombia (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "angel-torres-1952",
+  "firstName": "Ángel",
+  "lastName": "Torres",
+  "born": "1952-05-08",
+  "country": "colombia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q8076915"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Deportivo Cali). Country = colombia (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg."
+ },
+ {
+  "id": "heriberto-correa-1865",
+  "firstName": "Heriberto",
+  "lastName": "Correa",
+  "born": "1865-01-01",
+  "country": "colombia",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg (Deportivo Cali); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Deportivo Cali, or two men), so a placeholder. Country = colombia (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "hector-jaramillo-1865",
+  "firstName": "Héctor",
+  "lastName": "Jaramillo",
+  "born": "1865-01-01",
+  "country": "colombia",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1978 final, first leg (Deportivo Cali); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Deportivo Cali, or two men), so a placeholder. Country = colombia (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "carlos-rodriguez-1865",
+  "firstName": "Carlos",
+  "lastName": "Rodríguez",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1978 final, first leg (Boca Juniors); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Boca Juniors, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "miguel-bordon-1865",
+  "firstName": "Miguel",
+  "lastName": "Bordón",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg; Intercontinental Cup 1977, first leg (played 1978); Intercontinental Cup 1977, second leg (played 1978) (Boca Juniors); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Boca Juniors, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "carlos-horacio-salinas-1865",
+  "firstName": "Carlos Horacio",
+  "lastName": "Salinas",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg; Intercontinental Cup 1977, first leg (played 1978); Intercontinental Cup 1977, second leg (played 1978) (Boca Juniors); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Boca Juniors, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "hugo-perotti-1865",
+  "firstName": "Hugo",
+  "lastName": "Perotti",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1978 final, first leg; Copa Libertadores 1978 final, second leg (Boca Juniors); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Boca Juniors, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "nestor-scotta-1948",
+  "firstName": "Néstor",
+  "lastName": "Scotta",
+  "born": "1948-04-07",
+  "country": "colombia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q7071485"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Deportivo Cali). Country = colombia (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1978 final, second leg."
+ },
+ {
+  "id": "alberto-j-benitez-1865",
+  "firstName": "Alberto J.",
+  "lastName": "Benítez",
+  "born": "1865-01-01",
+  "country": "colombia",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores"
+  ],
+  "notes": "R-199: printed in Copa Libertadores 1978 final, second leg (Deportivo Cali); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Deportivo Cali, or two men), so a placeholder. Country = colombia (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "diego-umana-1951",
+  "firstName": "Diego",
+  "lastName": "Umaña",
+  "born": "1951-03-12",
+  "country": "colombia",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/1978_Copa_Libertadores",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q5806062"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Deportivo Cali). Country = colombia (the club's country; nationality not read on the pages). Printed in Copa Libertadores 1978 final, second leg."
+ },
+ {
+  "id": "udo-horsmann-1952",
+  "firstName": "Udo",
+  "lastName": "Horsmann",
+  "born": "1952-03-30",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q468126"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Bayern Munich). Country = germany (the club's country; nationality not read on the pages). Printed in Intercontinental Cup 1976, first leg; Intercontinental Cup 1976, second leg."
+ },
+ {
+  "id": "karl-heinz-rummenigge-1955",
+  "firstName": "Karl-Heinz",
+  "lastName": "Rummenigge",
+  "born": "1955-09-25",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q152871"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Bayern Munich). Country = germany (the club's country; nationality not read on the pages). Printed in Intercontinental Cup 1976, first leg; Intercontinental Cup 1976, second leg."
+ },
+ {
+  "id": "ozires-1865",
+  "firstName": "",
+  "lastName": "Ozires",
+  "born": "1865-01-01",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1976, first leg; Intercontinental Cup 1976, second leg (Cruzeiro); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Cruzeiro, or two men), so a placeholder. Country = brazil (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "dirceu-lopes-1946",
+  "firstName": "Dirceu",
+  "lastName": "Lopes",
+  "born": "1946-09-03",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q2570335"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Cruzeiro). Country = brazil (the club's country; nationality not read on the pages). Printed in Intercontinental Cup 1976, first leg; Intercontinental Cup 1976, second leg."
+ },
+ {
+  "id": "sepp-wei-1952",
+  "firstName": "Sepp",
+  "lastName": "Weiß",
+  "born": "1952-03-13",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q826557"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Bayern Munich). Country = germany (the club's country; nationality not read on the pages). Printed in Intercontinental Cup 1976, second leg."
+ },
+ {
+  "id": "fred-arbinger-1957",
+  "firstName": "Fred",
+  "lastName": "Arbinger",
+  "born": "1957-06-06",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup",
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q871176"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Bayern Munich). Country = germany (the club's country; nationality not read on the pages). Printed in Intercontinental Cup 1976, second leg."
+ },
+ {
+  "id": "santos-1865",
+  "firstName": "",
+  "lastName": "Santos",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, first leg (played 1978) (Boca Juniors); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Boca Juniors, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "alvarez-1865",
+  "firstName": "",
+  "lastName": "Álvarez",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, first leg (played 1978) (Boca Juniors); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Boca Juniors, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "kleff-1865",
+  "firstName": "",
+  "lastName": "Kleff",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, first leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "vogts-1865",
+  "firstName": "",
+  "lastName": "Vogts",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, first leg (played 1978); Intercontinental Cup 1977, second leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "hannes-1865",
+  "firstName": "",
+  "lastName": "Hannes",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, first leg (played 1978); Intercontinental Cup 1977, second leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "wohlers-1865",
+  "firstName": "",
+  "lastName": "Wohlers",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, first leg (played 1978); Intercontinental Cup 1977, second leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "bonhof-1865",
+  "firstName": "",
+  "lastName": "Bonhof",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, first leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "schafer-1865",
+  "firstName": "",
+  "lastName": "Schäfer",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, first leg (played 1978); Intercontinental Cup 1977, second leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "del-haye-1865",
+  "firstName": "",
+  "lastName": "Del'Haye",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, first leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "wimmer-1865",
+  "firstName": "",
+  "lastName": "Wimmer",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, first leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "carsten-nielsen-1955",
+  "firstName": "Carsten",
+  "lastName": "Nielsen",
+  "born": "1955-08-12",
+  "country": "germany",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup",
+   "https://query.wikidata.org/sparql",
+   "https://www.wikidata.org/wiki/Q325247"
+  ],
+  "notes": "R-199: birth from Wikidata (exact label, footballer, the club list holds the club the match page places him at, Borussia Mönchengladbach). Country = germany (the club's country; nationality not read on the pages). Printed in Intercontinental Cup 1977, first leg (played 1978); Intercontinental Cup 1977, second leg (played 1978)."
+ },
+ {
+  "id": "kulik-1865",
+  "firstName": "",
+  "lastName": "Kulik",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, first leg (played 1978); Intercontinental Cup 1977, second leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "lienen-1865",
+  "firstName": "",
+  "lastName": "Lienen",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, first leg (played 1978); Intercontinental Cup 1977, second leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "danner-1865",
+  "firstName": "",
+  "lastName": "Danner",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, first leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "kneib-1865",
+  "firstName": "",
+  "lastName": "Kneib",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, second leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "ringels-1865",
+  "firstName": "",
+  "lastName": "Ringels",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, second leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "bruns-1865",
+  "firstName": "",
+  "lastName": "Bruns",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, second leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "simonsen-1865",
+  "firstName": "",
+  "lastName": "Simonsen",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, second leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "lausen-1865",
+  "firstName": "",
+  "lastName": "Lausen",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, second leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "gores-1865",
+  "firstName": "",
+  "lastName": "Gores",
+  "born": "1865-01-01",
+  "country": "germany",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, second leg (played 1978) (Borussia Mönchengladbach); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Borussia Mönchengladbach, or two men), so a placeholder. Country = germany (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "jose-maria-suarez-1865",
+  "firstName": "José María",
+  "lastName": "Suárez",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, second leg (played 1978) (Boca Juniors); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Boca Juniors, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ },
+ {
+  "id": "saldano-1865",
+  "firstName": "",
+  "lastName": "Saldaño",
+  "born": "1865-01-01",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1977_Intercontinental_Cup"
+  ],
+  "notes": "R-199: printed in Intercontinental Cup 1977, second leg (played 1978) (Boca Juniors); no birth printed on the pages read and Wikidata gave no usable match (no exact label, no match with a club list holding Boca Juniors, or two men), so a placeholder. Country = argentina (the club's country; nationality not read on the pages)."
+ }
+]

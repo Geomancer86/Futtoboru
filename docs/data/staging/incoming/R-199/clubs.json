@@ -1,0 +1,28 @@
+[
+ {
+  "id": "deportivo-cuenca",
+  "name": "Deportivo Cuenca",
+  "fullName": "Deportivo Cuenca",
+  "founded": 1971,
+  "country": "ecuador",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Deportivo_Cuenca",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
+  ],
+  "notes": "R-199: founded 4 March 1971 in Cuenca (the history section says the project became reality at a February 1971 session in the Salón de la Ciudad of the municipality; the dates do not match). The page names no formal founders: it credits Alejandro Serrano Aguilar (then mayor), Polivio Vázquez and Alfredo Pena with shaping the idea, and Gilbert Sotomayor, Ricardo Ordóñez and Bolívar Lupercio of the Commission of Sports with the initial management. Ground: Estadio Alejandro Serrano Aguilar, 20,000. Runner-up of the Ecuadorian league in 1975 and 1976 (champion lists: LDU Quito 1975, El Nacional 1976); the 1976 Copa Libertadores group 2 (with LDU Quito, Bolívar and Guabirá; Cuenca lost the first-place play-off 1-2 to LDU Quito) and the 1977 Copa Libertadores (group 3 with Internacional, El Nacional and Corinthians, last with 3 points). Serie B titles 1972 and 1995, Serie A title 2004. The page does not explicitly list a 1975 Libertadores participation."
+ },
+ {
+  "id": "union-huaral",
+  "name": "Unión Huaral",
+  "fullName": "Club Sport Unión Huaral",
+  "founded": 1947,
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Uni%C3%B3n_Huaral",
+   "https://en.wikipedia.org/wiki/1976_Copa_Libertadores"
+  ],
+  "notes": "R-199: founded 20 September 1947 in Huaral from a neighbourhood team formed by young men who met at Nicolás Pintado's home and called themselves 'Club Unión' because most lived on Unión Street. Ground Estadio Julio Lores Colán, 6,000, named after Julio Lores, who played for Peru at the 1930 World Cup. Peruvian champions in 1976 (first title, the first club outside Lima and Callao to win) and 1989, runner-up in 1974. Copa Libertadores: the page says it qualified in 1975 and 1977 'after winning the First Division' and went out in the first round both times (the 1975 first round group 5: Universitario, Peñarol, Montevideo Wanderers, Unión Huaral last on 3 points; 1977 group 5: second with 6 points, Portuguesa first), reaching the second round in 1990. The champion list read for 1975 names Alianza Lima as 1975 champion, so the page's qualification wording is unsure for 1975."
+ }
+]

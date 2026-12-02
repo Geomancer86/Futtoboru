@@ -1,0 +1,14 @@
+[
+ {
+  "id": "estadio-mineirao",
+  "name": "Estádio Governador Magalhães Pinto (Mineirão)",
+  "opened": 1965,
+  "capacity": 66658,
+  "description": "Stadium in Pampulha, Belo Horizonte, Minas Gerais (coordinates 19°51′57″S 43°58′15″W, decimal -19.86583, -43.97083), opened 5 September 1965; nicknames Mineirão and Gigante da Pampulha. Home of Cruzeiro from 1965 and of Atlético Mineiro 1965-2023. Capacity 66,658 today, record attendance 132,834 (1997 Campeonato Mineiro final, Cruzeiro v Villa Nova). Staged the first international final held in Minas Gerais, the first leg of the 1976 Copa Libertadores final (Cruzeiro 4-1 River Plate, 21 July 1976), the 1976 Intercontinental Cup second leg (Cruzeiro 0-0 Bayern Munich, 21 December 1976) and the second leg of the 1977 Libertadores final.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto",
+   "https://en.wikipedia.org/wiki/1976_Intercontinental_Cup"
+  ],
+  "notes": "R-199: capacity is today's figure (the page gives none for 1976-77); the stadium page was read to character 100,000 of 123,815."
+ }
+]
