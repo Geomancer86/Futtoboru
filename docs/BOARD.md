@@ -19,6 +19,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CRAM-MATCH-UI: Match settings tab + expose the ECS graphics-quality switches in-game + fix G-1 (GraphicsQuality.adoptRenderer no caller), per MATCH_AUDIO_GRAPHICS MP-01/02 | WORKSTATION | `ws/CRAM-MATCH-UI` | 2026-12-02 |
 | CRAM-WORLD: read-only "World" settings mirror (season, match engine, seed + any world options) + badge non-default/World choices on the New Career summary & save header, serving the "why" lines, per SETTINGS_V2 §3-4 | WORKSTATION | `ws/CRAM-WORLD` | 2026-12-02 |
 | CRAM-FIGURES: upgrade Show-figures to the D46 3-way dial (words / words+stars / figures; default words+stars) wired to the rating surfaces (PerceptionStars/StarRating), per SETTINGS_V2 §4-5 | WORKSTATION | `ws/CRAM-FIGURES` | 2026-12-02 |
+| CRAM-MONEY (producer: ship now): £sd money display format (Period default £sd; Settings row + GameFormat); internal money value unchanged so EconomySeasonTests stay green, per ERA_ECONOMY_MONEY | WORKSTATION | `ws/CRAM-MONEY` | 2026-12-02 |
+| CRAM-INFLATION (producer: ship now, defaults A): inflation World option Off/Reduced/Historical (default Historical, ~1-3%/yr) + small annual finance drift; keep/repin EconomySeasonTests, per ERA_ECONOMY_MONEY | WORKSTATION | `ws/CRAM-INFLATION` | 2026-12-02 |
+| CRAM-AUDIO-TEST (producer-designed): in-game Sound test panel in the Match settings tab — a small match-engine-styled window that plays candidate samples + the matching sprite animation, for auditioning; NO match-wide audio until approved, per MATCH_AUDIO_GRAPHICS | WORKSTATION | `ws/CRAM-AUDIO-TEST` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
