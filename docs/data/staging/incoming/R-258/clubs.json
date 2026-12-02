@@ -1,0 +1,611 @@
+[
+ {
+  "id": "paulista-futebol-clube",
+  "name": "Paulista",
+  "fullName": "Paulista Futebol Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Paulista_Futebol_Clube"
+  ],
+  "notes": "R-258: club of Jundiaí, São Paulo. The page dates the club to 17 May 1909 (a refounding by Companhia Paulista railway employees, supporters and players of the former Jundiahy Foot Ball Club of 1903); founders not named. Red, black and white; nicknames Galo da Japi, Tricolor Jundiaiense. Ground Estádio Dr. Jayme Cintra, Jundiaí, capacity 13,905, opened 30 May 1957. Copa do Brasil 2005, Série C 2001, Copa Paulista 1999, 2010, 2011; Paulista A2 1919, 1921, 1968, 2001; runner-up in the 2004 Campeonato Paulista. Série B 2003-06: 9th, 9th, 15th, 5th; Paulista A1 2003-06: 11th, runner-up, 6th, 12th. First 100,000 of 140,112 characters read.",
+  "founded": 1909,
+  "nameHistory": [
+   {
+    "name": "Jundiahy Foot Ball Club",
+    "from": 1903,
+    "to": 1908,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Paulista_Futebol_Clube"
+    ]
+   },
+   {
+    "name": "Lousano Paulista Futebol Clube",
+    "from": 1990,
+    "to": 1998,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Paulista_Futebol_Clube"
+    ]
+   },
+   {
+    "name": "Etti Jundiaí Futebol",
+    "from": 1998,
+    "to": 2002,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Paulista_Futebol_Clube"
+    ]
+   },
+   {
+    "name": "Jundiaí Futebol Limitada",
+    "from": 2002,
+    "to": 2002,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Paulista_Futebol_Clube"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "associacao-desportiva-cabofriense",
+  "name": "Cabofriense",
+  "fullName": "Associação Desportiva Cabofriense",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Cabofriense"
+  ],
+  "notes": "R-258: club of Cabo Frio, Rio de Janeiro state; founded 1 January 1997 as a Clube Fênix of Associação Atlética Cabofriense, Cabo Frio Futebol Clube 1999-2001. Founders and founding place not printed. Tricolor Praiano; white kit with green and red details. Ground Alair Corrêa (Correão), capacity 4,200, opening year not printed. Carioca Série A2 1986, 1998, 2002, 2010, 2013; runner-up Série C 1997. No 2003-06 league results printed.",
+  "founded": 1997,
+  "nameHistory": [
+   {
+    "name": "Cabo Frio Futebol Clube",
+    "from": 1999,
+    "to": 2001,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Cabofriense"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "marilia-atletico-clube",
+  "name": "Marília",
+  "fullName": "Marília Atlético Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Mar%C3%ADlia_Atl%C3%A9tico_Clube"
+  ],
+  "notes": "R-258: club of Marília, São Paulo; founded 12 April 1942 by Benedito Alves Delfino as Esporte Clube Comercial, Marília Atlético Clube from 11 July 1947. Blue and white; MAC, Tigrão. Ground Estádio Bento de Abreu Sampaio Vidal (Abreuzão), capacity 19,800, opening year not printed. Paulista A2 1971 and 2002; Copa São Paulo 1979. 2003-06: Paulista 11th (relegation play-off), 10th, 12th, escaped relegation on the last day; Série B 4th, 6th in the first phase, 2nd in the first phase, 9th.",
+  "founded": 1942,
+  "nameHistory": [
+   {
+    "name": "Esporte Clube Comercial",
+    "from": 1942,
+    "to": 1947,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Mar%C3%ADlia_Atl%C3%A9tico_Clube"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "esporte-clube-santo-andre",
+  "name": "Santo André",
+  "fullName": "Esporte Clube Santo André",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Esporte_Clube_Santo_Andr%C3%A9"
+  ],
+  "notes": "R-258: club of Santo André, São Paulo; founded 18 September 1967 as Santo André Futebol Clube (professional launch 20 January 1968), Esporte Clube Santo André from 22 March 1975; founders not named (the idea came from the Liga de Futebol under Wigand Rodrigues dos Santos). Ramalhão; blue, green, yellow and white, blue and white from 1975. Ground Estádio Bruno José Daniel, capacity 12,000, opening year not printed. Copa do Brasil 2004 (2-0 over Flamengo in the final at the Maracanã), Copa Paulista 2003 and 2014, Paulista A2 1975, 1981, 2008, 2016, 2019; Série C runner-up 2003 behind Ituano and promoted; 2005 Copa Libertadores group stage (6-0 over Deportivo Táchira).",
+  "founded": 1967,
+  "nameHistory": [
+   {
+    "name": "Santo André Futebol Clube",
+    "from": 1967,
+    "to": 1975,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Esporte_Clube_Santo_Andr%C3%A9"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "figueirense-futebol-clube",
+  "name": "Figueirense",
+  "fullName": "Figueirense Futebol Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Figueirense_Futebol_Clube"
+  ],
+  "notes": "R-258: club of Florianópolis, Santa Catarina; founded 12 June 1921 as Figueirense Foot Ball Club at the house of Ulisses Carlos Tolentino, rua Padre Roma 27, by 27 founders (named on the page), in the former Bairro da Figueira. Black and white; Alvinegro, Furacão do Estreito. Ground Estádio Orlando Scarpelli, capacity 19,584, partly opened 12 June 1960 (1-1 v Atlético Catarinense). Campeonato Catarinense 18 titles (1932 to 2018 including 2002, 2003, 2004, 2006), Torneio Mercosul 1995. 2006: seventh in the Brasileiro, the best finish by a Santa Catarina club to then. First 100,000 of 290,765 characters read.",
+  "founded": 1921,
+  "nameHistory": [
+   {
+    "name": "Figueirense Foot Ball Club",
+    "from": 1921,
+    "to": 1921,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Figueirense_Futebol_Clube"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nova-iguacu-futebol-clube",
+  "name": "Nova Iguaçu",
+  "fullName": "Nova Iguaçu Futebol Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Nova_Igua%C3%A7u_Futebol_Clube"
+  ],
+  "notes": "R-258: club of Nova Iguaçu, Rio de Janeiro; founded 1 April 1990 in a 40 m² room on Rua Topázio 10 by 25 liberal professionals led by Jânio Moraes (president since the founding; the former player Zinho named as a founder). Orange; Laranja Mecânica da Baixada. Ground Estádio Jânio Moraes (Laranjão), capacity 4,700 (infobox) or 3,500 (text), inaugurated 2008 (history) or built 2009 (stadium section). Carioca A2 2005, 2016, 2020; Copa Rio 2008 and 2012. 2005: won the final phase of the second division and was promoted; 2006: 10th overall.",
+  "founded": 1990
+ },
+ {
+  "id": "brasiliense-futebol-clube",
+  "name": "Brasiliense",
+  "fullName": "Brasiliense Futebol Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Brasiliense_Futebol_Clube"
+  ],
+  "notes": "R-258: club of Taguatinga, Distrito Federal; founded 1 August 2000 by the former senator Luiz Estevão, who bought the sporting rights of Atlântida Futebol Clube. Green, yellow and white; Jacaré. Ground Boca do Jacaré (Estádio Elmo Serejo Farias, Serejão), capacity 27,000, in use from 2001, opening year not printed. Série C 2002, Série B 2004, Campeonato Brasiliense 2004, 2005, 2006 among 11 titles. 2005: 22nd in the Série A and relegated. First 100,000 of 108,666 characters read.",
+  "founded": 2000
+ },
+ {
+  "id": "clube-atletico-sorocaba",
+  "name": "Atlético Sorocaba",
+  "fullName": "Clube Atlético Sorocaba",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Sorocaba"
+  ],
+  "notes": "R-258: club of Sorocaba, São Paulo; founded 21 February 1991 (founding place and founders not printed). Red and yellow; Galo. Ground Walter Ribeiro, Sorocaba, capacity 13,722, opening year not printed. Copa Paulista 2008, Paulista B2 1993; Paulista A2 runner-up 2003. Paulista 2003 (A2) 2nd, 2004 (A1) 15th, 2005 (A1) 19th, 2006 (A2) 12th; Série C 2003 41st, 2004 17th, 2005 15th. Names Clube Atlético Minercal, Constecca/Sedox and Leite Moça belong to its basketball teams (years not printed).",
+  "founded": 1991
+ },
+ {
+  "id": "oeste-futebol-clube",
+  "name": "Oeste",
+  "fullName": "Oeste Futebol Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Oeste_Futebol_Clube"
+  ],
+  "notes": "R-258: club of Itápolis, São Paulo, later of Osasco; founded 25 January 1921 in Itápolis as Oeste Futebol Clube by two brothers from Rio de Janeiro (names not printed); the page says Flamengo's colours were adopted at the founding; the page is headed Osasco Sporting, the name announced on 26 December 2025. Ground Estádio Municipal Prefeito José Liberatti, Osasco, capacity 17,430, opening year not printed. Série C 2012, Copa Paulista 1981, Paulista A2 2003, A3 1992 and 2002. 2004: eight Paulista matches with a 12-point deduction for an irregular line-up, relegated. 2005 and 2006 not printed. First 100,000 characters read.",
+  "founded": 1921
+ },
+ {
+  "id": "arsenal-de-sarandi",
+  "name": "Arsenal",
+  "fullName": "Arsenal Fútbol Club",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Arsenal_de_Sarand%C3%AD"
+  ],
+  "notes": "R-258: club of Sarandí, Avellaneda; founded 11 January 1957 in the former bar Las 3 FFF by Héctor and Julio Humberto Grondona with 15 others (named on the page). Celeste with a red diagonal band (the colours of Racing, Independiente and River Plate's band as printed); El Viaducto. Ground Estadio Julio Humberto Grondona, Sarandí, capacity 18,300, opened 22 August 1964. First Primera División season 2002 (first match 28 July 2002 v Olimpo); Clausura 2012, Supercopa Argentina 2012, Copa Argentina 2012-13, Copa Sudamericana 2007, Copa Suruga Bank 2008. 2003-06 not printed. First 100,000 of 328,370 characters read.",
+  "founded": 1957
+ },
+ {
+  "id": "club-atletico-olimpo",
+  "name": "Olimpo",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Olimpo"
+  ],
+  "notes": "R-258: club of Bahía Blanca; founded 15 October 1910 in a modest house on the first street of Sarmiento by Emilio Cabral, Natalio Reynoso, Nicolás Pezzutti, Silverio Granda and others (named on the page). Yellow and black; Aurinegro. Ground Estadio Roberto Carminatti, capacity 14,067, opened 22 January 1942. First Primera División season 1984 (Torneo Nacional, out in the round of 16); Liga del Sur 28 titles; Primera B Nacional 2001-02, 2006-07, 2009-10. 2002-03: 10th in the aggregate, Clausura 2003 fifth with 31 points; Apertura 2003 18th with 20. First 100,000 of 373,528 characters read.",
+  "founded": 1910
+ },
+ {
+  "id": "instituto-atletico-central-cordoba",
+  "name": "Instituto",
+  "fullName": "Instituto Atlético Central Córdoba",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Instituto_Atl%C3%A9tico_Central_C%C3%B3rdoba"
+  ],
+  "notes": "R-258: club of Córdoba; founded 8 August 1918 at an assembly of employees of the Ferrocarril Central Córdoba as Instituto Ferrocarril Central Córdoba, Instituto Atlético Central Córdoba from the statutes of 31 January 1924 (founders named on the page). Red and white; La Gloria. Ground Estadio Monumental Presidente Perón, Córdoba, capacity 22,000 (infobox) or 26,000 (lead), opened 15 August 1951. National AFA competition from 1973; Primera B Nacional 1998-99 and 2003-04. 2003-04 promoted; 2004-05 19th in the Apertura, 9th in the Clausura, survived the promotion play-off; 2005-06 20th and 19th, relegated. First 100,000 of 325,216 characters read.",
+  "founded": 1918,
+  "nameHistory": [
+   {
+    "name": "Instituto Ferrocarril Central Córdoba",
+    "from": 1918,
+    "to": 1924,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Instituto_Atl%C3%A9tico_Central_C%C3%B3rdoba"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-atletico-de-rafaela",
+  "name": "Atlético de Rafaela",
+  "fullName": "Asociación Mutual Social y Deportiva Atlético de Rafaela",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Rafaela"
+  ],
+  "notes": "R-258: club of Rafaela, Santa Fe; founded 13 January 1907 as Club Atlético Argentino de Rafaela (assembly presided by Atilio Brambilla, first president Eduardo Ripamonti), Club Atlético de Rafaela in the minutes of 20 January 1914, official by the statutes of 3 May 1915. Celeste and white; La Crema. Ground Estadio Nuevo Monumental, capacity 20,660, opened 3 March 2004 (the earlier Monumental opened 10 October 1953). First Primera División season 2003-04: Apertura 2003 17 points, Clausura 2004 26 points, lost the promotion play-off to Huracán (Tres Arroyos) and was relegated; Primera B Nacional 2004-05 to 2009-10. First 100,000 of 208,099 characters read.",
+  "founded": 1907,
+  "nameHistory": [
+   {
+    "name": "Club Atlético Argentino de Rafaela",
+    "from": 1907,
+    "to": 1915,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Rafaela"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "godoy-cruz-antonio-tomba",
+  "name": "Godoy Cruz",
+  "fullName": "Club Deportivo Godoy Cruz Antonio Tomba",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Godoy_Cruz_Antonio_Tomba"
+  ],
+  "notes": "R-258: club of Godoy Cruz, Mendoza; founded 1 June 1921 as Club Sportivo Godoy Cruz (idea at the Bar Victoria; first president Romero Garay); the page gives conflicting dates for the name after the merger with the Bodega Antonio Tomba club (1930, 1933, 1941). Blue and white; Tomba, Bodeguero. Ground Estadio Feliciano Gambarte, capacity 21,000, opened 3 October 1959. First reached Primera División in 2006: Primera B Nacional Apertura 2005 (40 points), promotion final v Nueva Chicago 3-1 at home on 20 May 2006, 4-2 on aggregate. Liga Mendocina titles 1944 to 1990. First 100,000 of 342,404 characters read. The page prints 2002-05 Apertura/Clausura positions that belong to the earlier, lower-division seasons as printed.",
+  "founded": 1921,
+  "nameHistory": [
+   {
+    "name": "Club Sportivo Godoy Cruz",
+    "from": 1921,
+    "to": 1930,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Deportivo_Godoy_Cruz_Antonio_Tomba"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rangers-talca",
+  "name": "Rangers",
+  "fullName": "Club Social de Deportes Rangers",
+  "country": "chile",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_de_Deportes_Rangers"
+  ],
+  "notes": "R-258: club of Talca; founded 2 November 1902 as Rangers Foot-Ball Club by José María Bravo (first president), Jorge and Guillermo Donoso and others, former members of Club 18 de Septiembre. Red and black; Piducanos, Rojinegros. Ground Estadio Bicentenario Iván Azócar Bernales, Talca, capacity 16,070, opened 22 November 1930. Runner-up in Primera División 1969 and Apertura 2002; Primera B 1988, 1993, Apertura 1997. 2003 Apertura and Clausura playoffs reached (out to Deportes Puerto Montt and Universidad de Concepción); relegated in 2006 after losing the promotion play-off to Lota Schwager on penalties; promoted back 2007. First 100,000 of 317,088 characters read.",
+  "founded": 1902
+ },
+ {
+  "id": "rocha-futbol-club",
+  "name": "Rocha",
+  "fullName": "Rocha Fútbol Club",
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Rocha_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-258: club of the department of Rocha, founded 1 August 1999 by about forty institutions of the Rocha regional leagues to represent the whole department (founding clubs listed on the page). Celeste; Celeste del Este, Primer Campeón del Interior. Ground Estadio Municipal Doctor Mario Sobrero, Rocha, capacity 10,000, opening year not printed. Apertura 2005-06 (the first by an interior club) but runner-up to Nacional in the final play-offs; Segunda División Apertura 2003 (final 4-1 over Paysandú); relegated 2001, promoted 2003 (1-0 v Cerro Largo, 27 November), relegated again 2007 after play-offs with Progreso; 2006 Copa Libertadores group stage third of four with 5 points. The page's account of the 2005 match v Nacional is inconsistent (2-0 up at 60 minutes against a 3-2 defeat). First 100,000 of 169,484 characters read.",
+  "founded": 1999
+ },
+ {
+  "id": "plaza-colonia",
+  "name": "Plaza Colonia",
+  "fullName": "Club Plaza de Deportes Colonia",
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Plaza_Colonia_de_Deportes"
+  ],
+  "notes": "R-258: club of Colonia del Sacramento; founded 22 April 1917 by Profesor Alberto Suppici as Plaza (Club Plaza de Deportes); Colonia was added at the AUF's request on entering professional football, around the 1999 talks and the 2000 season. White with green trim; Patas blancas. Ground Estadio Juan Gaspar Prandi, Colonia del Sacramento, capacity 3,000 to 6,168 in the infobox ('over 6,000' and 'over 4,500' in the text), opened 22 April 1967 (the infobox also lists 1977). Clausura 2015-16 and Apertura 2021. AUF table: 2003 17th (34 played, 23 points), 2004 10th (18 points), 2005 16th, 2005-06 13th and relegated after losing a series to Cerro. First 100,000 of 160,471 characters read. The R-258 Uruguay tables print both 'Plaza Colonia' and 'Deportivo Colonia' as separate clubs.",
+  "founded": 1917,
+  "nameHistory": [
+   {
+    "name": "Plaza",
+    "from": 1917,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Plaza_Colonia_de_Deportes"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "centro-atletico-fenix",
+  "name": "Fénix",
+  "fullName": "Centro Atlético Fénix",
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Centro_Atl%C3%A9tico_F%C3%A9nix"
+  ],
+  "notes": "R-258: club of Capurro, Montevideo; founded 7 July 1916 by 'un grupo de muchachos de la zona' (names not printed). White and violet; Albivioletas, La Máquina de Capurro. Ground Estadio Parque Capurro, Montevideo, capacity 8,000 (infobox) or over 5,500 (text), opened 1938. Seven Segunda División titles (last 2008-09), two Liguilla Pre-Libertadores titles. 2003 Copa Libertadores: 6-1 v Cruz Azul and 4-0 v The Strongest; 2004: 2-1 v Vélez Sarsfield. First 100,000 of 172,432 characters read. The Argentine Club Atlético Fénix (Pilar) is another club.",
+  "founded": 1916
+ },
+ {
+  "id": "club-sportivo-miramar-misiones",
+  "name": "Miramar Misiones",
+  "fullName": "Club Sportivo Miramar Misiones",
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Miramar_Misiones"
+  ],
+  "notes": "R-258: club of Montevideo formed on 25 June 1980 by the merger of Misiones Football Club (founded 26 March 1906 in a conventillo in Pocitos) and Sportivo Miramar (founded 17 October 1915); Albion-Miramar was a temporary merger in 1976. Colours white, black and red; Cebritas. Ground Estadio Luis Méndez Piana, Parque Batlle, Montevideo, capacity 6,500 (infobox) or 4,000 (text), opened 5 December 1958. The palmarés table is garbled on the page: printed items are the Supercopa de Clubes AUF-OFI 2021, Primera División Amateur 2021 and Segunda División 1986 and 2023. Back in Primera División in 2003 and in it to 2007-08; Pablo Granoche top scorer of the 2005 season with 16 goals; centenary in 2006. First 100,000 characters read. Not the staged sportivo-miramar-montevideo.",
+  "founded": 1980,
+  "nameHistory": [
+   {
+    "name": "Misiones Football Club",
+    "from": 1906,
+    "to": 1980,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Miramar_Misiones"
+    ]
+   },
+   {
+    "name": "Sportivo Miramar",
+    "from": 1915,
+    "to": 1980,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Miramar_Misiones"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "union-atletico-maracaibo",
+  "name": "UA Maracaibo",
+  "fullName": "Club Deportivo Unión Atlético Maracaibo Sociedad Civil",
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Uni%C3%B3n_Atl%C3%A9tico_Maracaibo"
+  ],
+  "notes": "R-258: club of Maracaibo, Zulia; founded 16 January 2001 (founding place and founders not printed; Freddy Ellie first coach). Blue and red, the colours of Maracaibo's flag; UAM. Ground Estadio José Encarnación Romero (Pachencho Romero), capacity 40,800 (infobox) or 45,000 (stadium section), opened 17 August 1968. Primera División 2004-05, Apertura 2004 and 2005, Clausura 2003, 2005 and 2007; runner-up 2002-03, 2005-06 and 2006-07; Copa Venezuela runner-up 2007. Took over the top-flight rights of Zulianos FC; sold its rights to Yaracuyanos FC after 2008-09; refounded in 2021 as FundaUAM in the Tercera División. The page says the club was formerly known as Unión Atlético Zulia and Unión Maracaibo, with no dates. The page's 2003 line says the club won the Clausura and lost the final to Caracas FC.",
+  "founded": 2001
+ },
+ {
+  "id": "aragua-futbol-club",
+  "name": "Aragua FC",
+  "fullName": "Sociedad Civil Aragua F.C., Club de Fútbol y Fútbol Sala",
+  "country": "venezuela",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Aragua_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-258: club of Maracay, Aragua; founded 20 August 2002 (founding place not printed; Marlon Sánchez headed the first board, Octavio and Rocío de May led the project, Víctor Dos Santos first president). Yellow and red from the Aragua flag, early kits white and blue; Aurirrojos. Ground Estadio Olímpico Hermanos Ghersi Páez, Maracay, capacity 12,000, opened 1964. First official match 30 October 2002, 1-0 over Caracas B in the Segunda División; Segunda División 2004-05; first Primera season 2005-06 (Apertura 5th, Clausura 6th, aggregate 6th with 47 points); Copa Venezuela 2007. First 100,000 of 121,600 characters read.",
+  "founded": 2002
+ },
+ {
+  "id": "boyaca-chico-fc",
+  "name": "Boyacá Chicó",
+  "fullName": "Boyacá Chicó Fútbol Club",
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Boyac%C3%A1_Chic%C3%B3_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-258: club founded 26 March 2002 as Bogotá Chicó (the Chicó district of Chapinero, Bogotá; Eduardo Pimentel named as co-founder); refounded 14 January 2005 and moved to Tunja as Boyacá Chicó; sponsored name Manpower Chicó in the 2003 season. Blue and orange; Los Ajedrezados. Ground Estadio La Independencia, Tunja, capacity 20,000 (infobox) or 20,630 after 2009, opened 1993. Torneo Apertura 2008, its first Primera A title. 2003: won Group A and the promotion final against Pumas de Casanare; 2004: 17th in the Apertura, four points clear of relegation; 2006 stayed in Primera A. First 100,000 of 269,961 characters read.",
+  "founded": 2002,
+  "nameHistory": [
+   {
+    "name": "Bogotá Chicó Fútbol Club",
+    "from": 2002,
+    "to": 2005,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Boyac%C3%A1_Chic%C3%B3_F%C3%BAtbol_Club"
+    ]
+   },
+   {
+    "name": "Manpower Chicó",
+    "from": 2003,
+    "to": 2003,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Boyac%C3%A1_Chic%C3%B3_F%C3%BAtbol_Club"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "centauros-villavicencio",
+  "name": "Centauros",
+  "fullName": "Corporación Deportiva Centauros Villavicencio",
+  "country": "colombia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Centauros_Villavicencio"
+  ],
+  "notes": "R-258: club of Villavicencio, Meta; founded 14 January 2002 (place and founders not printed). Sky blue; Los Indomables. Ground Estadio Manuel Calle Lombana (Macal), capacity 13,000, opened 1958. Categoría Primera B 2002. 2003 Apertura 4th in the round-robin and out in the semi-final group stage; Finalización 18th; reclassification 11th with 53 points; relegation table 18th with 135 points (relegated). The page records the move to Popayán as Universitario de Popayán approved on 19 May 2011 for Primera B 2012.",
+  "founded": 2002,
+  "nameHistory": [
+   {
+    "name": "Universitario de Popayán",
+    "from": 2011,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Centauros_Villavicencio"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ldu-loja",
+  "name": "LDU Loja",
+  "fullName": "Liga Deportiva Universitaria de Loja",
+  "country": "ecuador",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Liga_Deportiva_Universitaria_de_Loja"
+  ],
+  "notes": "R-258: club of Loja, born from the Universidad Nacional de Loja, founded 26 November 1979 (founders not printed). White, red and green; La Garra del Oso. Ground Estadio Reina del Cisne, Loja, capacity 13,359 (infobox) or 14,935 (lead and stadium section), opened 7 September 1980. Segunda Categoría 2003 (back to Serie B), Serie B runner-up 2004, Serie B 2010; played Serie A in 2005 (lost 5-0 to Deportivo Quito on 13 February, 7-1 to El Nacional on 6 November). Spelt LDU(L) in the R-258 Ecuador tables.",
+  "founded": 1979
+ },
+ {
+  "id": "manta-fc",
+  "name": "Manta FC",
+  "fullName": "Manta Fútbol Club",
+  "country": "ecuador",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Manta_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-258: club of Manta, Manabí; founded 27 July 1998 (founding place and founders not printed). Celeste and white; Atuneros, Buque Pesquero. Ground Estadio Jocay, Manta, capacity 22,000, opened 14 January 1962. Serie B champion 29 November 2008, its first; 2003 was its Serie A debut, finished last and returned to Serie B. First 100,000 of 220,296 characters read.",
+  "founded": 1998
+ },
+ {
+  "id": "union-central-tarija",
+  "name": "Unión Central",
+  "country": "bolivia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Uni%C3%B3n_Central"
+  ],
+  "notes": "R-258: club of Tarija (the page is headed Club Unión Tarija); founded 8 April 1980 as Club Unión Central by Ricardo Rogelio Rengel, Mirko Romero, Lionel Piérola, Francesco Cercato and others (named on the page); refounded 8 April 2008 as Club Unión Tarija. Green, white away; Verdolaga. Ground Estadio IV Centenario, Tarija, capacity 20,000, opened 11 January 1950. Copa Simón Bolívar 1998; Primera A (ATF) 1987, 1997, 2007. 2003 Apertura 9th, Clausura 6th in group A; 2004 Apertura 8th and Clausura 8th; 2006 lost the indirect relegation series to Destroyers. Matches the table rows 'Unión Central' of the R-258 Bolivia tables (Apertura 2003 9th, Apertura 2004 8th).",
+  "founded": 1980,
+  "nameHistory": [
+   {
+    "name": "Club Unión Tarija",
+    "from": 2008,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Uni%C3%B3n_Central"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "la-paz-fc",
+  "name": "La Paz FC",
+  "fullName": "La Paz Fútbol Club",
+  "country": "bolivia",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/La_Paz_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-258: club of La Paz; founded 5 June 1989 (infobox; 30 May 1989 in the 'Datos del club' section) by Mauricio González (Mauricio González Sfeir) as Club Atlético Gonzáles (or Atlético González). Blue shirt with red stripes; Azulgranas, Los Bulldogs. Ground Estadio Hernando Siles, La Paz, capacity 42,000, opened 16 January 1930. Copa Simón Bolívar 2003; Campeonato Paceño 1996, 1997, 2000, 2002, 2003. 2004 Apertura 7th of 12 (31 points), 2005-06 Adecuación 7th, Apertura 6th, Clausura 12th; 2006 Segundo Torneo 6th in group A. No Primera División title; runner-up Clausura 2007 and Apertura 2008.",
+  "founded": 1989,
+  "nameHistory": [
+   {
+    "name": "Club Atlético Gonzáles",
+    "from": 1989,
+    "sources": [
+     "https://es.wikipedia.org/wiki/La_Paz_F%C3%BAtbol_Club"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tacuary-football-club",
+  "name": "Tacuary",
+  "fullName": "Tacuary Football Club",
+  "country": "paraguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Tacuary"
+  ],
+  "notes": "R-258: club of Asunción (barrio Jara); founded 10 December 1923 as '9 de junio' (probably after the 1922-23 revolution), refounded as Tacuary after the name was questioned (year not printed); founding place and founders not printed. Black vertical stripe on white, an all-lilac alternate kit; El Buque, El Tacua. Ground Toribio Vargas, capacity 3,000, opened 1960. Tercera División 1953, 1961, 1983, 1999; Segunda División 2002; Liguilla Pre-Sudamericana 2006. In Primera División from 2003; best finish 3rd in 2004 and 2006; Copa Libertadores 2005 first stage v Palmeiras 2-2 at home, 0-2 away. Not the staged sportivo-san-lorenzo, which only bore the name Tacuary Sport in 1930.",
+  "founded": 1923,
+  "nameHistory": [
+   {
+    "name": "9 de junio",
+    "from": 1923,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Tacuary"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sport-colombia-fernando-de-la-mora",
+  "name": "Sport Colombia",
+  "fullName": "Club Sport Colombia",
+  "country": "paraguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Sport_Colombia"
+  ],
+  "notes": "R-258: club of Fernando de la Mora; founded 1 November 1924 in the Zavala Cué area, then part of San Lorenzo (Fernando de la Mora was created in 1939), by 'unos entusiastas jóvenes' (names not printed). Colours not printed; El Toro Fernandino. Ground Estadio Alfonso Colmán, Fernando de la Mora, capacity 7,000, opened 1987. Segunda División 1940, 1944, 1945, 1950, 1985, 1992; Tercera División 1969, 2007. Primera División seasons 2002-2004, Segunda División 2005-2006 as printed; no 2003-06 standings printed.",
+  "founded": 1924
+ },
+ {
+  "id": "club-atletico-3-de-febrero",
+  "name": "3 de Febrero",
+  "fullName": "Club Atlético 3 de Febrero",
+  "country": "paraguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_3_de_Febrero"
+  ],
+  "notes": "R-258: club of Ciudad del Este; founded 20 November 1970 by Francisco Romero, Lucas Gómez Martínez (first president), Luis Mariano Fernández Pico, Juan Eudes Pereira, Aníbal Montiel, Óscar Ojeda Villar and others (founding place not printed). Red; El Gigante del Interior, El Rojo del Este. Ground Estadio Antonio Aranda, capacity 30,000 (infobox) or about 28,000 (text), opened 1999 (infobox; the text says built in 1972 and remodelled in 1999). Segunda División (Intermedia) 2004, 2013, 2017; Tercera División 2000; Copa Verano 2005. 2005 Apertura 4th (28 points), Clausura 4th (28); 2006 Apertura 10th of 11 (19), Clausura 9th of 11 (17). First 100,000 of 105,461 characters read.",
+  "founded": 1970
+ },
+ {
+  "id": "club-sportivo-2-de-mayo",
+  "name": "2 de Mayo",
+  "fullName": "Club Sportivo 2 de Mayo",
+  "country": "paraguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_2_de_Mayo"
+  ],
+  "notes": "R-258: club of Pedro Juan Caballero; founded 6 December 1935 by veterans returning from the Chaco War (first president Sadek Scandar; founding place and founders not printed). Colours not printed; El Gallo Norteño. Ground Estadio Río Parapití (Monumental Albiceleste), capacity 25,000, opened 1999 (infobox; the text says inaugurated in 1977). Segunda División 2005; Tercera División 2003, 2011, 2017; Liga Deportiva del Amambay 13 titles. 2003 Copa de Campeones de la UFI, giving a place in the División Intermedia; 2005 Intermedia champion and promoted; best Primera finish 4th in 2006.",
+  "founded": 1935
+ },
+ {
+  "id": "universidad-san-martin-de-porres",
+  "name": "Universidad San Martín",
+  "fullName": "Club Deportivo Universidad de San Martín de Porres S.A.",
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Universidad_San_Mart%C3%ADn_de_Porres"
+  ],
+  "notes": "R-258: club of Lima founded 21 January 2004 by the Universidad de San Martín de Porres (founders not named). White and dark blue; Los Santos, La Muelita. Ground Villa Deportiva USMP, Lima, capacity 1,217, opened 25 August 2004. Primera División 3 titles (last 2010). 2004: 12th in the Descentralizado, last in the Apertura with 10 points, saved in the Clausura; 2005: 4th (7th in the Apertura, 2nd in the Clausura), Copa Sudamericana 2006; 2006: 6th, out of the Copa Sudamericana 2006 to Coronel Bolognesi. First 100,000 of 197,004 characters read.",
+  "founded": 2004
+ },
+ {
+  "id": "universidad-cesar-vallejo",
+  "name": "Universidad César Vallejo",
+  "fullName": "Club Deportivo Universidad César Vallejo",
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Universidad_C%C3%A9sar_Vallejo"
+  ],
+  "notes": "R-258: club of Trujillo, La Libertad; founded 6 January 1996 by César Acuña Peralta. Orange and dark blue; Los Poetas, La UCV. Ground Estadio César Acuña Peralta, Huanchaco, Trujillo, capacity 2,000, opened 12 April 2025. Segunda División 2 titles (last 2018), Torneo del Inca 2015. 2003: won the Copa Perú and promotion (final v Deportivo Educación at the Estadio Nacional); 2004 first Primera season; relegated 2005. First 100,000 of 201,570 characters read.",
+  "founded": 1996
+ },
+ {
+  "id": "sport-ancash",
+  "name": "Sport Áncash",
+  "fullName": "Sport Áncash Fútbol Club",
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Sport_%C3%81ncash"
+  ],
+  "notes": "R-258: club of Huaraz; founded 1935 by emigrants from Celendín (Cajamarca) (founders not named), refounded 1960 and registered in 1967; 1970 Club Deportivo Comunitario Laboral Sport Ancash after the earthquake, Club Deportivo Sport Ancash 2004, Sport Ancash Fútbol Club from September 2013 after the club disappeared and was refounded. Green and yellow; La Amenaza Verde. Ground Estadio Rosas Pampa, Huaraz, capacity 20,000, opened 1945 (reopened 2010). Copa Perú 2004 (final v Deportivo Municipal 1-0 in Huaraz, 1-3 at the Estadio Nacional as printed); 2005 first Primera season mid-table; 2006 ninth. First 100,000 of 104,403 characters read.",
+  "founded": 1935,
+  "nameHistory": [
+   {
+    "name": "Club Deportivo Comunitario Laboral Sport Ancash",
+    "from": 1970,
+    "to": 2004,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Sport_%C3%81ncash"
+    ]
+   },
+   {
+    "name": "Club Deportivo Sport Ancash",
+    "from": 2004,
+    "to": 2013,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Sport_%C3%81ncash"
+    ]
+   }
+  ]
+ }
+]
