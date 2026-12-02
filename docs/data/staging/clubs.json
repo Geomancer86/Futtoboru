@@ -8533,5 +8533,53 @@
       "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
     ],
     "notes": "R-116: formed in 1897 as Mansfield Wesleyans (named for the Wesleyan church); Field Mill since 1919; elected to the Third Division South in 1931, 20th in 1931-32 and moved to the Third Division North. Nickname the Stags."
+  },
+  {
+    "id": "chacarita-juniors",
+    "name": "Chacarita Juniors",
+    "fullName": "Club Atlético Chacarita Juniors",
+    "founded": 1906,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Chacarita_Juniors"
+    ],
+    "notes": "Founded 1 May 1906 by friends of the San Bernardo parish in the premises of the 17th section of the Socialist Party (Dorrego and Giribone, now Córdoba), Buenos Aires. One of the eighteen clubs of the 1931 Liga Argentina de Football; its first professional match was a draw away at Boca Juniors on 31 May 1931; 1931 final position 7th (42 points). Ground not staged: the page's stadium dates from 2011 (earlier ground in San Martín 1945-2005); the 1930s ground was not read."
+  },
+  {
+    "id": "ferro-carril-oeste",
+    "name": "Ferro Carril Oeste",
+    "fullName": "Club Ferro Carril Oeste",
+    "founded": 1904,
+    "country": "argentina",
+    "origin": "works",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste"
+    ],
+    "notes": "Founded 28 July 1904 in Caballito, Buenos Aires, by 95 employees of the Ferrocarril Oeste de Buenos Aires company. One of the founders of the Liga Argentina de Football and tenth in the 1931 championship (32 points). The page gives two inauguration dates for its stadium (8 Dec 1904 or 2 Jan 1905); the stadium is not staged."
+  },
+  {
+    "id": "magallanes",
+    "name": "Magallanes",
+    "fullName": "Club Deportivo Magallanes",
+    "founded": 1897,
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Magallanes"
+    ],
+    "notes": "Founded 27 October 1897 under the Escuela Normal de Preceptores de Santiago as 'Club Atlético Escuela Normal', renamed Magallanes in 1904. One of the eight founders of the Liga Profesional de Football (May 1933); champion 1933, 1934 and 1935, the first champion of Chilean professional football and the first Chilean tricampeón. Current stadium Luis Navarro Avilés, San Bernardo (not staged)."
+  },
+  {
+    "id": "sao-paulo-futebol-clube",
+    "name": "São Paulo",
+    "fullName": "São Paulo Futebol Clube",
+    "founded": 1930,
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/São_Paulo_Futebol_Clube"
+    ],
+    "notes": "Founded 25 January 1930 by the merger of AA das Palmeiras with many players and some officials of Club Athletico Paulistano, which closed its football department in 1929; it played on the Chácara da Floresta inherited from AA das Palmeiras ('São Paulo da Floresta'). Campeão paulista 1931; runner-up of the 1933 and 1934 APEA championships. In May 1935 it merged with Clube de Regatas Tietê and ended its football department; former members re-founded the club on 16 December 1935."
   }
 ]

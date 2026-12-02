@@ -32,3 +32,17 @@ Carioca 1931-32 and Chile 1931-32 champions, Paraguay 1931 table; Uruguay 1934-3
 1. Argentina 1936-40 (champions, 1937 South American Championship) and the grounds of the Liga clubs.
 2. Brazil 1933-38: Torneio Rio-São Paulo, Friedenreich, CBD v FBF, men of the 1934 and 1938 World Cups.
 3. Chile 1931-32 and the Liga Profesional's eight founding clubs; Paraguay 1936-40.
+
+## Fold (R-118, 2026-12-02)
+- `incoming/R-118/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 44 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 26 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1931/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1932/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1935/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

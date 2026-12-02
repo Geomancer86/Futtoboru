@@ -48792,5 +48792,1038 @@
       "https://en.wikipedia.org/wiki/Arsenal_tube_station"
     ],
     "notes": "R-116: Gillespie Road station on the Piccadilly line (opened by the Great Northern, Piccadilly and Brompton Railway on 15 December 1906) was renamed Arsenal (Highbury Hill) on 31 October 1932, after a campaign by the club that Herbert Chapman was 'a particularly keen advocate' of; Arsenal had moved from Woolwich to Highbury in 1913. The suffix was dropped around 1960. The page gives no date for the campaign and does not say who approved the rename; one cited source is titled 'Arsenal Underground Station Renamed Earlier Than Believed', so the 1932 date may be contested."
+  },
+  {
+    "id": "press-1931-0410-argentina-players-strike",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-04-10",
+    "effective": "1931-04-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0410-argentina-players-strike",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
+    ],
+    "notes": "Argentine footballers began a strike on 10 April 1931 demanding recognition as professionals and regular transfers between clubs (es Wikipedia, 1931 Primera División). Professionalism had until then been 'encubierto' (hidden) under the amateur association. The strike led to the breakaway of eighteen clubs the next month."
+  },
+  {
+    "id": "press-1931-0519-liga-argentina-de-football-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-05-19",
+    "effective": "1931-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0519-liga-argentina-de-football-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)",
+      "https://es.wikipedia.org/wiki/Asociación_Argentina_de_Football_(Amateurs_y_Profesionales)"
+    ],
+    "notes": "Eighteen clubs left the official association and founded the dissident Liga Argentina de Football (19 May 1931 on the 1931 Primera División page). The AAF page dates the representatives' meeting 10 May 1931 and its succession table 18 May 1931: dates conflict, 19 May kept. The eighteen: Argentinos Juniors, Atlanta, Boca Juniors, Chacarita Juniors, Estudiantes (LP), Ferro Carril Oeste, Gimnasia y Esgrima (LP), Huracán, Independiente, Lanús, Platense, Quilmes, Racing Club, River Plate, San Lorenzo, Talleres (RdE), Tigre and Vélez Sarsfield. The Liga stayed outside FIFA until its 1934 merger. On 20 Jun 1931 the official body, the Asociación Argentina de Football, took the name 'Amateurs y Profesionales' and kept running its own amateur-side tournament (17 clubs per the R-113 note, not re-read)."
+  },
+  {
+    "id": "press-1931-0531-liga-argentina-first-professional-matchday",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-05-31",
+    "effective": "1931-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0531-liga-argentina-first-professional-matchday",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)",
+      "https://es.wikipedia.org/wiki/Club_Atlético_Chacarita_Juniors"
+    ],
+    "notes": "First professional championship of Argentina starts on 31 May 1931: eighteen clubs, double round-robin, 34 matches each, played to 6 Jan 1932 (two pending matches later). Chacarita Juniors' first professional match was a draw away at Boca Juniors the same day (Chacarita page)."
+  },
+  {
+    "id": "press-1932-0106-boca-champions-liga-argentina-1931",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-01-06",
+    "effective": "1932-01-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-0106-boca-champions-liga-argentina-1931",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
+    ],
+    "notes": "Boca Juniors champions of the first professional tournament (seventh title overall, first of the professional era), clinched one round early; the page's end date is 6 Jan 1932. Table (Pts): 1 Boca Juniors 50 (22-6-6, 85-49); 2 San Lorenzo 45; 3 Estudiantes (LP) 44 (103 goals scored); 4 River Plate 44; 5 Racing Club 43; 6 Independiente 43; 7 Chacarita Juniors 42; 8 Huracán 33; 9 Vélez Sarsfield 33; 10 Ferro Carril Oeste 32; 11 Argentinos Juniors 31; 12 Gimnasia y Esgrima (LP) 30; 13 Platense 29; 14 Quilmes 29; 15 Talleres (RdE) 24; 16 Tigre 23; 17 Lanús 22; 18 Atlanta 15. Top scorer Alberto Zozaya (Estudiantes LP) 33 goals."
+  },
+  {
+    "id": "press-1932-0313-ferreyra-joins-river-plate",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-03-13",
+    "effective": "1932-03-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-0313-ferreyra-joins-river-plate",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Bernabé_Ferreyra",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1932_(Argentina)"
+    ],
+    "notes": "Bernabé Ferreyra, forward of Tigre (1929-31), moved to River Plate in early 1932 for 35,000 pesos, which his es page calls the highest transfer fee in world football to that date; the 1932 season page says River's payment for his registration gave the club the nickname 'Millonarios' (no amount there; his own page does not list that nickname). The page says the club recovered the 10,000-peso signing bonus by the third match. He scored twice on his River debut on 13 Mar 1932 against Chacarita Juniors (the date used here) and 19 goals in 12 consecutive matchdays."
+  },
+  {
+    "id": "press-1932-1120-river-plate-champions-1932",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-11-20",
+    "effective": "1932-11-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-1120-river-plate-champions-1932",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1932_(Argentina)"
+    ],
+    "notes": "River Plate champions of the 1932 Liga Argentina tournament (13 Mar to Nov 1932, 18 clubs, no promotion or relegation). River and Independiente finished level on 50 points; River won the playoff 3-0 on 20 Nov 1932 at El Gasómetro (first professional title, second overall). Racing 49, Boca Juniors 46. Top scorer Bernabé Ferreyra, 43 goals in the scorers table (44 in the infobox; his own page says 47 in all competitions). The 1932 page names an amateur parallel ('de la AFAP') only in a see-also link, and that page was a dead link (404)."
+  },
+  {
+    "id": "press-1933-1119-san-lorenzo-champions-1933",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-11-19",
+    "effective": "1933-11-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-1119-san-lorenzo-champions-1933",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1933_(Argentina)"
+    ],
+    "notes": "San Lorenzo champions of the 1933 tournament (12 Mar to 19 Nov 1933, 18 clubs, 34 matchdays), its first title of the professional era, decided on the last matchday with a 1-0 win away at Chacarita Juniors. Boca Juniors 49 (San Lorenzo 50), Racing 48, River Plate 46. Top scorer Francisco Varallo (Boca Juniors) 34. The league relegated six clubs for 1934 (Quilmes, Tigre, Talleres RdE, Lanús, Atlanta, Argentinos Juniors); Atlanta and Argentinos Juniors merged ('Unión Atlanta-Argentinos Juniors'), as did Talleres (RdE) and Lanús. The text names the Liga Argentina de Football as organiser, the infobox the AFA."
+  },
+  {
+    "id": "press-1934-1103-liga-argentina-merges-into-afa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-11-03",
+    "effective": "1934-11-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-1103-liga-argentina-merges-into-afa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1934_(Argentina)",
+      "https://es.wikipedia.org/wiki/Asociación_Argentina_de_Football_(Amateurs_y_Profesionales)"
+    ],
+    "notes": "On 3 November 1934 the Liga Argentina de Football merged with the Asociación Argentina de Football (Amateurs y Profesionales) into the Asociación del Football Argentino (AFA), from then the only governing body of Argentine football; Dr. Ernesto F. Malbec was acting president during the unification. Its first tournament under that name was 1935 (the AAF page); the 1934 championship page lists the AFA as organiser because the merger fell in mid-season."
+  },
+  {
+    "id": "press-1934-1223-boca-juniors-champions-1934",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-12-23",
+    "effective": "1934-12-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-1223-boca-juniors-champions-1934",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1934_(Argentina)"
+    ],
+    "notes": "Boca Juniors champions of the 1934 tournament (18 Mar to 23 Dec 1934, 14 clubs): eighth title overall, second of the professional era, clinched one round early with a 5-1 home win over Platense. Independiente 54 (Boca 55), San Lorenzo 51, River Plate 50. Top scorer Evaristo Barrera (Racing Club) 34."
+  },
+  {
+    "id": "press-1935-1222-boca-juniors-champions-1935",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-12-22",
+    "effective": "1935-12-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-1222-boca-juniors-champions-1935",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1935_(Argentina)"
+    ],
+    "notes": "Boca Juniors champions of the 1935 AFA Primera División (17 Mar to 22 Dec 1935, 18 clubs) with 58 points; Independiente 55, San Lorenzo 49, Vélez Sarsfield 46. Top scorer Agustín Cosso (Vélez Sarsfield) 33 goals."
+  },
+  {
+    "id": "press-1932-0429-uruguay-professional-league-created",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-04-29",
+    "effective": "1932-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-0429-uruguay-professional-league-created",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_División_1932"
+    ],
+    "notes": "The AUF General Assembly created the professional league on 29 April 1932; eleven of the twelve remaining clubs of the 1931 first division took part (Misiones moved to the amateur league). On 11 May 1932 Capurro and Olimpia merged to form River Plate, leaving ten clubs. The first professional goal was scored by Miguel Barceló of Defensor in the 8th minute. The tournament ran from 22 May 1932 to 11 Feb 1933."
+  },
+  {
+    "id": "press-1933-0211-penarol-first-professional-champions-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-02-11",
+    "effective": "1933-02-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-0211-penarol-first-professional-champions-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_División_1932"
+    ],
+    "notes": "Peñarol champions of the first professional Uruguayan championship (22 May 1932 to 11 Feb 1933; its tenth AUF title). Table: Peñarol 40 points (17-6-4, 54-26), Rampla Juniors 35, Nacional 32, Defensor 31. Top scorer Juan M. Labraga (Rampla Juniors) 17. The club was CURCC until its 1913-14 rename (staged id curcc)."
+  },
+  {
+    "id": "press-1931-wanderers-champions-uruguay-1931",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-12-31",
+    "effective": "1931-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-wanderers-champions-uruguay-1931",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Primera_División"
+    ],
+    "notes": "Montevideo Wanderers champions of the 1931 (last amateur) Uruguayan Primera División, its third title; the en champions list carries no note on that season. Year only."
+  },
+  {
+    "id": "press-1934-1118-nacional-champions-uruguay-1933",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-11-18",
+    "effective": "1934-11-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-1118-nacional-champions-uruguay-1933",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_División_1933"
+    ],
+    "notes": "Nacional champions of the 1933 Uruguayan championship, 'the longest championship in the world': played during 1933 and decided on 18 Nov 1934 when Nacional beat Peñarol 3-2 in the final playoff (both on 46 points; earlier playoffs on 27 May 1934, halted at minute 70 in the incident called 'el gol de la valija', 25 Aug and 2 Sep 1934 ended 0-0 or were suspended). Ten clubs, 135 matches, 404 goals; Nacional's 12th title and first professional. Top scorer José Pedro Young (Peñarol) 33."
+  },
+  {
+    "id": "press-1934-nacional-champions-uruguay-1934",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-12-31",
+    "effective": "1934-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-nacional-champions-uruguay-1934",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Primera_División"
+    ],
+    "notes": "Nacional champions of the 1934 Uruguayan Primera División (13th title) per the en champions list; year only."
+  },
+  {
+    "id": "press-1935-penarol-champions-uruguay-1935",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-12-31",
+    "effective": "1935-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-penarol-champions-uruguay-1935",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Primera_División"
+    ],
+    "notes": "Peñarol champions of the 1935 Uruguayan Primera División (11th title) per the en champions list; year only."
+  },
+  {
+    "id": "press-1932-paulista-apea-palestra-italia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-12-18",
+    "effective": "1932-12-18",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-paulista-apea-palestra-italia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1932"
+    ],
+    "notes": "Palestra Itália (now Palmeiras) won the 1932 Campeonato Paulista of the APEA (1 May to 18 Dec), its fourth title; São Paulo runner-up; top scorer Romeu Pellicciari (Palestra Itália) 18 goals."
+  },
+  {
+    "id": "press-1932-0110-paulista-1931-sao-paulo-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-01-10",
+    "effective": "1932-01-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-0110-paulista-1931-sao-paulo-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1931",
+      "https://pt.wikipedia.org/wiki/São_Paulo_Futebol_Clube"
+    ],
+    "notes": "São Paulo Futebol Clube (founded 25 Jan 1930 by the merger of AA das Palmeiras with most of the football men of Paulistano) won the 1931 Campeonato Paulista of the APEA, its first title, with the title match on 10 Jan 1932; Palestra Itália runner-up; top scorer Feitiço (Santos) 39 goals."
+  },
+  {
+    "id": "press-1933-1112-paulista-apea-first-professional-palestra",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-11-12",
+    "effective": "1933-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-1112-paulista-apea-first-professional-palestra",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1933_(APEA)"
+    ],
+    "notes": "In 1933 Brazilian football turned professional. The APEA's 1933 Paulista, called the first professional state championship of Brazil (after the 1933 Torneio Rio-São Paulo), was decided on 12 Nov 1933 at 15:00: Palestra Itália 1-0 São Paulo (Avelino 71, about 35,000 present), the club's fifth title. Eight clubs: Palestra Itália, São Paulo, Portuguesa, Corinthians, Santos, São Bento, Ypiranga, Sírio. São Paulo's top scorer Waldemar de Brito 31 goals. Arthur Friedenreich, who opposed professionalism, scored the first 'remunerated' goal in Brazilian football. The page says paying players had been unofficial for decades and that the move clashed with the CBD's amateur principles."
+  },
+  {
+    "id": "press-1933-1231-paulista-fpf-albion-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-12-31",
+    "effective": "1933-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-1231-paulista-fpf-albion-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1933_(FPF)"
+    ],
+    "notes": "The rival Federação Paulista de Football (not today's FPF of 1941) ran its own 1933 Paulista from 4 July to 31 Dec 1933 with ten clubs; Albion won its first title, União Guarany runner-up. The current FPF recognised both this winner and the APEA winners in 2021."
+  },
+  {
+    "id": "press-1934-0826-paulista-apea-palestra-1934",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-08-26",
+    "effective": "1934-08-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0826-paulista-apea-palestra-1934",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1934_(APEA)"
+    ],
+    "notes": "Palestra Itália won the 1934 APEA Paulista (title decided 26 Aug 1934, its sixth and third in a row, keeping the trophy for good): Palestra Itália 25 points, São Paulo 23, Portuguesa 18, Corinthians 17, Santos 13, Ypiranga 8, Clube Atlético Paulista 6, Sírio 2; top scorer Romeu Pellicciari 13."
+  },
+  {
+    "id": "press-1934-1231-paulista-fpf-fiorentino-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-12-31",
+    "effective": "1934-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-1231-paulista-fpf-fiorentino-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1934_(FPF)"
+    ],
+    "notes": "Fiorentino (now Juventus-SP) won the 1934 championship of the Federação Paulista de Football, second and last edition; Hespanha (Jabaquara) runner-up. Palestra Itália and Corinthians left the APEA and founded the Liga de Futebol Paulista, which began in 1935. Year only."
+  },
+  {
+    "id": "press-1936-0112-paulista-apea-portuguesa-1935",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-01-12",
+    "effective": "1936-01-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0112-paulista-apea-portuguesa-1935",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1935_(APEA)"
+    ],
+    "notes": "Portuguesa won the 1935 APEA Paulista (16 Jun 1935 to 12 Jan 1936), its first title: it and Ypiranga ended level, the first playoff (2-2, date given as 5 Jan or 5 Feb) was awarded to Portuguesa after Ypiranga left the field, the second ended 5-2 on 12 Jan 1936. Top scorer Figueiredo (Ypiranga) 19."
+  },
+  {
+    "id": "press-1935-1117-paulista-lpf-santos-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-11-17",
+    "effective": "1935-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-1117-paulista-lpf-santos-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1935_(LPF)"
+    ],
+    "notes": "Santos won the first Campeonato da Liga de Futebol Paulista (LPF) in 1935, its first state title: decisive match 17 Nov 1935, Corinthians 0-2 Santos at the Estádio Alfredo Schürig. Seven clubs (Santos, Palestra Itália, Corinthians, Hespanha, Portuguesa Santista, Paulista, Juventus); Palestra Itália runner-up; top scorer Teleco (Corinthians) 9."
+  },
+  {
+    "id": "press-1933-1112-carioca-lcf-professional-bangu",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-11-12",
+    "effective": "1933-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-1112-carioca-lcf-professional-bangu",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1933_(LCF)",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1933_(AMEA)"
+    ],
+    "notes": "Rio split over professionalism in 1933. America, Bonsucesso, Bangu, Fluminense and Vasco da Gama founded the Liga Carioca de Football (LCF) to adopt professionalism; Flamengo left the rival amateur AMEA tournament after three matches and joined it. The LCF's 1933 championship (six clubs: America, Bangu, Bonsucesso, Flamengo, Fluminense, Vasco da Gama; 30 matches, 117 goals) ended on 12 Nov 1933 at Laranjeiras: Bangu 4-0 Fluminense, Bangu's first title; top scorer Tião (Bangu) 13. The AMEA's own 1933 championship (ten clubs, recognised by the CBD and FIFA, led by Botafogo and Flamengo before Flamengo left, accusing it of 'amadorismo marrom') was won by Botafogo (6th title), Olaria runner-up, top scorer Nilo (Botafogo) 19. São Cristóvão also left the AMEA for the LCF second division."
+  },
+  {
+    "id": "press-1934-carioca-lcf-vasco-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-07-29",
+    "effective": "1934-07-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-carioca-lcf-vasco-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1934_(LCF)"
+    ],
+    "notes": "Vasco da Gama won the 1934 LCF Carioca (champion's matches 1 Apr to 29 Jul 1934; its fourth title); seven clubs: Vasco, São Cristóvão (runner-up), America, Bangu, Fluminense, Flamengo, Bonsucesso. Top scorer Alfredinho (Flamengo) 10. The end date is the last listed Vasco match, not stated by the page."
+  },
+  {
+    "id": "press-1934-carioca-amea-botafogo-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-12-02",
+    "effective": "1934-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-carioca-amea-botafogo-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1934_(AMEA)"
+    ],
+    "notes": "Botafogo won the last AMEA Carioca (7th title; champion's matches 22 Apr to 2 Dec 1934). Ten clubs began; Confiança, SC Brasil, Cocotá, Engenho de Dentro and River withdrew after disputes, leaving Botafogo, Mavílis, Andarahy (runner-up), Olaria and Portuguesa. Top scorer Bianco (Andarahy) 13."
+  },
+  {
+    "id": "press-1934-1211-fmd-founded-rio",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-12-11",
+    "effective": "1934-12-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-1211-fmd-founded-rio",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1935_(FMD)"
+    ],
+    "notes": "The Federação Metropolitana de Desportos (FMD) was founded on 11 December 1934 at Botafogo's headquarters and absorbed the AMEA; until the 1937 merger two Rio leagues, the FMD and the Liga Carioca de Football, ran parallel championships."
+  },
+  {
+    "id": "press-1935-carioca-fmd-botafogo-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-12-31",
+    "effective": "1935-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-carioca-fmd-botafogo-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1935_(FMD)"
+    ],
+    "notes": "Botafogo won the 1935 FMD Carioca (8th title, fourth in a row), Vasco da Gama runner-up; eight clubs (Botafogo, Vasco, São Cristóvão, Andarahy, Bangu, Madureira, Carioca EC, Olaria); top scorer Landislau (Bangu) 18. Dates not given. The LCF held its own 1935 edition at the same time."
+  },
+  {
+    "id": "press-1935-carioca-lcf-america-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-12-31",
+    "effective": "1935-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-carioca-lcf-america-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1935_(LCF)"
+    ],
+    "notes": "America won the 1935 LCF Carioca (its 6th title), Fluminense runner-up; six clubs (America, Fluminense, Flamengo, Bonsucesso, Modesto, Portuguesa); top scorer China (Bonsucesso) 16. Dates not given."
+  },
+  {
+    "id": "press-1935-0106-copa-america-argentina-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-01-06",
+    "effective": "1935-01-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0106-copa-america-argentina-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1935",
+      "https://albicelestes.com/1935/argentina-chile"
+    ],
+    "notes": "South American Championship 1935 (Lima), 1935-01-06: Argentina 4-1 Chile (half-time 1-1), Estadio Nacional; attendance 25,000; referee Miguel Serra Hurtado (Peru). Scorers: Carmona 8 (Chile); Lauri 28, Arrieta 49, García 57, Masantonio 71. Argentina XI (albicelestes, no positions): Antonio Sastre (Independiente); Herminio Masantonio (Huracán); Arturo Arrieta (San Lorenzo); Fernando Bello (Independiente); Rodolfo De Jonge (Independiente); Antonio De Mare (Racing Club); Miguel Ángel Lauri (Estudiantes LP); José María Minella (Gimnasia y Esgrima LP); José Arturo Scarcella (Racing Club); Carlos Wilson (Talleres de Remedios de Escalada); Vicente Zito (Racing Club), replaced by Diego García (San Lorenzo) at 46'. Chile: Roberto Cortes, Carlos Vidal, Carlos Aranda, Enrique Araneda, Moises Aviles (Enrique Sorrel 44'), Arturo Carmona, Ascanio Cortes, Carlos Giudice, Guillermo Gornall, Guillermo Rivero, C. Welch (no clubs)."
+  },
+  {
+    "id": "press-1935-0113-copa-america-uruguay-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-01-13",
+    "effective": "1935-01-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0113-copa-america-uruguay-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1935"
+    ],
+    "notes": "South American Championship 1935, 1935-01-13: Uruguay 1-0 Peru (0-0), Estadio Nacional, Lima; Castro 80; attendance 25,000; referee Humberto Reginatto (Chile)."
+  },
+  {
+    "id": "press-1935-0118-copa-america-uruguay-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-01-18",
+    "effective": "1935-01-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0118-copa-america-uruguay-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1935"
+    ],
+    "notes": "South American Championship 1935, 1935-01-18: Uruguay 2-1 Chile (1-0), Estadio Nacional, Lima; Ciocca 33 and 55; Giudice 54 (Chile); attendance 13,000; referee José Artemio Serra (Peru)."
+  },
+  {
+    "id": "press-1935-0120-copa-america-peru-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-01-20",
+    "effective": "1935-01-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0120-copa-america-peru-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1935",
+      "https://albicelestes.com/1935/peru-argentina"
+    ],
+    "notes": "South American Championship 1935, 1935-01-20: Argentina 4-1 Peru (1-1), Estadio Nacional, Lima; attendance 21,000; referee César Pioli (Uruguay). Scorers: Fernández 2 (Peru); Masantonio 10, 61 and 81; García 50. Argentina XI (albicelestes): Antonio Sastre (Independiente); Herminio Masantonio (Huracán); Arturo Arrieta (San Lorenzo); Fernando Bello (Independiente); Rodolfo De Jonge (Independiente); Antonio De Mare (Racing Club); Diego García (San Lorenzo); Miguel Ángel Lauri (Estudiantes LP); José María Minella (Gimnasia y Esgrima LP); José Arturo Scarcella (Racing Club); Carlos Wilson (Talleres de Remedios de Escalada). Peru (no clubs): Juan Valdivieso, Alberto Denegri, Domingo García, José María Lavalle, Alejandro Villanueva, Jorge Alcalde, Vicente Arce, Arturo Fernández, Teodoro Fernández, Narciso León, José Morales; substitutions Rivero for Denegri, Jorge Góngora for Teodoro Fernández (13'), Mario De Las Casas for Narciso León."
+  },
+  {
+    "id": "press-1935-0126-copa-america-peru-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-01-26",
+    "effective": "1935-01-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0126-copa-america-peru-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1935"
+    ],
+    "notes": "South American Championship 1935, 1935-01-26: Peru 1-0 Chile (1-0), Estadio Nacional, Lima; Montellanos 5; attendance 12,000; referee Eduardo Forte (Argentina). First Peru v Chile meeting in the source's list and Peru's first win over Chile."
+  },
+  {
+    "id": "press-1935-0127-copa-america-uruguay-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-01-27",
+    "effective": "1935-01-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-0127-copa-america-uruguay-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1935",
+      "https://albicelestes.com/1935/uruguay-argentina"
+    ],
+    "notes": "South American Championship 1935, 1935-01-27: Uruguay 3-0 Argentina (3-0), Estadio Nacional, Lima, deciding the title; Castro 18, Taboada 28, Ciocca 36; attendance 30,000; referee Humberto Reginatto (Chile). Argentina XI (albicelestes): Antonio Sastre (Independiente); Herminio Masantonio (Huracán); Arturo Arrieta (San Lorenzo); Fernando Bello (Independiente; off 25' for Sebastián Gualco, San Lorenzo); Rodolfo De Jonge (Independiente); Antonio De Mare (Racing Club; off 31' for Roberto Sbarra, Estudiantes LP); Diego García (San Lorenzo; off 29' for Vicente Zito, Racing Club); Miguel Ángel Lauri (Estudiantes LP); José María Minella (Gimnasia y Esgrima LP); José Arturo Scarcella (Racing Club); Carlos Wilson (Talleres de Remedios de Escalada). Uruguay (no clubs): Enrique Ballestrero, José Nasazzi, Lorenzo Fernández, Héctor Castro, Braulio Castro, Aníbal Ciocca, Enrique Fernández, Agenor Muniz, Marcelino Pérez, Alberto Taboada, Erebo Zunino (off 75' for Luis Denis)."
+  },
+  {
+    "id": "press-1935-copa-america-uruguay-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-01-27",
+    "effective": "1935-01-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "chile",
+        "peru",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-copa-america-uruguay-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1935"
+    ],
+    "notes": "South American Championship 1935 (XIII edition, 6 to 27 Jan 1935, Estadio Nacional, Lima, capacity 40,000; four teams, six matches, 18 goals, 126,000 present): Uruguay champions (seventh title) with 6 points, Argentina 4, Peru 2, Chile 0. Top scorer Herminio Masantonio (Argentina) 4; Aníbal Ciocca 3; Diego García and Héctor Castro 2. Best player José Nasazzi. Champion and runner-up were to go to the 1936 Berlin Olympics; Uruguay and Argentina were named but, for economic reasons, Peru took both places. The es page prints no XIs; the albicelestes pages spell the ground 'Nacional Santa Beatriz'."
+  },
+  {
+    "id": "press-1931-olimpia-champions-paraguay-1931",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-12-31",
+    "effective": "1931-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-olimpia-champions-paraguay-1931",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_División_de_Paraguay"
+    ],
+    "notes": "Olimpia (8th title) won the 1931 Paraguayan Primera División, Libertad runner-up. Year only."
+  },
+  {
+    "id": "press-1932-chaco-war-paraguayan-championship-suspended",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-12-31",
+    "effective": "1932-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-chaco-war-paraguayan-championship-suspended",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_División_de_Paraguay"
+    ],
+    "notes": "The Paraguayan Primera División was not played in 1932, 1933 and 1934 because of the Chaco War (Guerra del Chaco). The page gives no month dates for the suspension; 1932 is the first missing year."
+  },
+  {
+    "id": "press-1935-cerro-porteno-champions-paraguay-1935",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-12-31",
+    "effective": "1935-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-cerro-porteno-champions-paraguay-1935",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_División_de_Paraguay"
+    ],
+    "notes": "Cerro Porteño (5th title) won the 1935 Paraguayan Primera División, Sol de América runner-up, when play resumed after the Chaco War. Year only."
+  },
+  {
+    "id": "press-1933-0531-liga-profesional-football-chile-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-05-31",
+    "effective": "1933-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-0531-liga-profesional-football-chile-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_División_de_Chile",
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Magallanes"
+    ],
+    "notes": "The Liga Profesional de Football (of Santiago) was founded on 31 May 1933 (es Primera División page; Magallanes' page says May 1933) when eight clubs broke away from the Asociación de Football de Santiago, where covert professionalism and the Depression had left some clubs in financial trouble. Magallanes was one of the eight; the other seven were not named on the pages read."
+  },
+  {
+    "id": "press-1933-magallanes-champions-chile-1933",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-12-31",
+    "effective": "1933-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-magallanes-champions-chile-1933",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_División_de_Chile",
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Magallanes"
+    ],
+    "notes": "Magallanes won the first official championship of Chilean professional football (1933, eight founding clubs, single round) by beating Colo-Colo in a deciding match at the Campos de Sports de Ñuñoa; first title. Exact dates not read."
+  },
+  {
+    "id": "press-1934-magallanes-champions-chile-1934",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-12-31",
+    "effective": "1934-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-magallanes-champions-chile-1934",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_División_de_Chile"
+    ],
+    "notes": "Magallanes won again in 1934, unbeaten (95.45 per cent); the Asociación de Football de Santiago had reintegrated its dissident clubs and four AFS teams joined. Year only."
+  },
+  {
+    "id": "press-1935-magallanes-champions-chile-1935",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-12-31",
+    "effective": "1935-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-magallanes-champions-chile-1935",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_División_de_Chile",
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Magallanes"
+    ],
+    "notes": "Magallanes won a third straight title in 1935 (first Chilean tricampeón), six teams, the first Chilean championship in two rounds. Year only."
   }
 ]
