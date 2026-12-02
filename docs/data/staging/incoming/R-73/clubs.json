@@ -1,0 +1,28 @@
+[
+  {
+    "id": "upton-park-fc",
+    "name": "Upton Park",
+    "fullName": "Upton Park Football Club",
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1900_Summer_Olympics",
+      "https://en.wikipedia.org/wiki/Football_at_the_1900_Summer_Olympics_%E2%80%93_Men's_team_squads",
+      "https://en.wikipedia.org/wiki/Upton_Park_F.C."
+    ],
+    "notes": "R-73: London amateur club (Upton Park, then Essex); represented Great Britain at the 1900 Paris Olympics and won the football gold medal, beating Club Francais 4-0 on 20 Sep 1900 with some guest players (Fulham, Crouch End Vampires and Bridport men). Founding year not read on the pages used."
+  },
+  {
+    "id": "west-auckland",
+    "name": "West Auckland",
+    "fullName": "West Auckland Football Club",
+    "country": "england",
+    "founded": 1893,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Auckland_F.C.",
+      "https://en.wikipedia.org/wiki/Sir_Thomas_Lipton_Trophy"
+    ],
+    "notes": "R-73: County Durham mining village side, founded 1893, nickname West; won the Sir Thomas Lipton Trophy in Turin in 1909 (2-0 Winterthur) and 1911 (6-1 Juventus) and kept it. The club folded in 1912 and was reconstituted as West Auckland Town in 1914. Present ground Darlington Road (capacity 2,000); the 1909-11 ground not read."
+  }
+]
