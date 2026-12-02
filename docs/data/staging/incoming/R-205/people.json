@@ -1,0 +1,1238 @@
+[
+ {
+  "id": "alan-brazil-1959",
+  "firstName": "Alan",
+  "lastName": "Brazil",
+  "born": "1959-06-15",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2632690",
+   "https://www.londonhearts.com/scotland/games/19800528.html",
+   "https://www.londonhearts.com/scotland/games/19800531.html",
+   "https://www.londonhearts.com/scotland/games/19820224.html",
+   "https://www.londonhearts.com/scotland/games/19820323.html",
+   "https://www.londonhearts.com/scotland/games/19820428.html",
+   "https://www.londonhearts.com/scotland/games/19820524.html"
+  ],
+  "notes": "R-205: born 1959-06-15 per Wikidata Q2632690 (exact name; club list includes Ipswich Town, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0528-poland-v-scotland-1980; press-1980-0531-hungary-v-scotland-1980; press-1982-0224-spain-v-scotland-1982; press-1982-0323-scotland-v-netherlands-1982; press-1982-0428-northern-ireland-v-scotland-home-championship-1982; press-1982-0524-scotland-v-wales-home-championship-1982."
+ },
+ {
+  "id": "allan-evans-1956",
+  "firstName": "Allan",
+  "lastName": "Evans",
+  "born": "1956-10-12",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1353781",
+   "https://www.londonhearts.com/scotland/games/19820323.html",
+   "https://www.londonhearts.com/scotland/games/19820428.html"
+  ],
+  "notes": "R-205: born 1956-10-12 per Wikidata Q1353781 (exact name; club list includes Aston Villa, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0323-scotland-v-netherlands-1982; press-1982-0428-northern-ireland-v-scotland-home-championship-1982."
+ },
+ {
+  "id": "alex-mcleish-1959",
+  "firstName": "Alex",
+  "lastName": "McLeish",
+  "born": "1959-01-21",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q316701",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(March)",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(December)",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_Scottish_League_Cup",
+   "https://www.londonhearts.com/scotland/games/19800326.html"
+  ],
+  "notes": "R-205: born 1959-01-21 per Wikidata Q316701 (exact name; club list includes Aberdeen, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0522-scottish-cup-final-aberdeen-rangers; press-1979-0331-scottish-league-cup-final-rangers-aberdeen; press-1979-1208-scottish-league-cup-final-dundee-united-aberdeen; press-1979-1212-scottish-league-cup-final-replay-dundee-united-aberdeen; press-1980-0326-scotland-v-portugal-euro-qualifier-1980; press-1980-0516-northern-ireland-v-scotland-home-championship-1980; press-1980-0521-scotland-v-wales-home-championship-1980; press-1980-0528-poland-v-scotland-1980."
+ },
+ {
+  "id": "alan-hansen-1955",
+  "firstName": "Alan",
+  "lastName": "Hansen",
+  "born": "1955-06-13",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q374189",
+   "https://www.londonhearts.com/scotland/games/19790519.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.londonhearts.com/scotland/games/19790602.html",
+   "https://www.londonhearts.com/scotland/games/19791121.html",
+   "https://www.londonhearts.com/scotland/games/19800326.html",
+   "https://www.londonhearts.com/scotland/games/19820224.html"
+  ],
+  "notes": "R-205: born 1955-06-13 per Wikidata Q374189 (exact name; club list includes Liverpool, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0519-wales-v-scotland-home-championship-1979; press-1979-0602-scotland-v-argentina-1979; press-1979-1121-belgium-v-scotland-euro-qualifier-1980; press-1980-0326-scotland-v-portugal-euro-qualifier-1980; press-1982-0224-spain-v-scotland-1982; press-1982-0428-northern-ireland-v-scotland-home-championship-1982; press-1982-0524-scotland-v-wales-home-championship-1982."
+ },
+ {
+  "id": "ally-mcleod-1951",
+  "firstName": "Ally",
+  "lastName": "McLeod",
+  "born": "1951-01-01",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2838744",
+   "https://en.wikipedia.org/wiki/1979_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_in_Scottish_football"
+  ],
+  "notes": "R-205: born 1951-01-01 per Wikidata Q2838744 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0512-scottish-cup-final-rangers-hibernian; press-1979-0528-scottish-cup-final-second-replay-rangers-hibernian."
+ },
+ {
+  "id": "ally-dawson-1958",
+  "firstName": "Ally",
+  "lastName": "Dawson",
+  "born": "1958-02-25",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4733406",
+   "https://en.wikipedia.org/wiki/1979_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_in_Scottish_football",
+   "https://en.wikipedia.org/wiki/1980_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(March)"
+  ],
+  "notes": "R-205: born 1958-02-25 per Wikidata Q4733406 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0512-scottish-cup-final-rangers-hibernian; press-1979-0528-scottish-cup-final-second-replay-rangers-hibernian; press-1980-0510-scottish-cup-final-celtic-rangers; press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1982-0522-scottish-cup-final-aberdeen-rangers; press-1979-0331-scottish-league-cup-final-rangers-aberdeen; press-1980-0528-poland-v-scotland-1980."
+ },
+ {
+  "id": "billy-thomson-1958",
+  "firstName": "Billy",
+  "lastName": "Thomson",
+  "born": "1958-02-10",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4913387",
+   "https://www.londonhearts.com/scotland/games/19800516.html",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19810519.html"
+  ],
+  "notes": "R-205: born 1958-02-10 per Wikidata Q4913387 (exact name; club list includes St Mirren, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0516-northern-ireland-v-scotland-home-championship-1980; press-1981-0519-scotland-v-northern-ireland-home-championship-1981."
+ },
+ {
+  "id": "ally-brazil-1958",
+  "firstName": "Ally",
+  "lastName": "Brazil",
+  "born": "1958-12-10",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4733398",
+   "https://en.wikipedia.org/wiki/1979_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_in_Scottish_football"
+  ],
+  "notes": "R-205: born 1958-12-10 per Wikidata Q4733398 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0512-scottish-cup-final-rangers-hibernian; press-1979-0528-scottish-cup-final-second-replay-rangers-hibernian."
+ },
+ {
+  "id": "billy-kirkwood-1958",
+  "firstName": "Billy",
+  "lastName": "Kirkwood",
+  "born": "1958-09-01",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4912856",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(December)",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1981%E2%80%9382_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1958-09-01 per Wikidata Q4912856 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1979-1212-scottish-league-cup-final-replay-dundee-united-aberdeen; press-1981-1128-scottish-league-cup-final-rangers-dundee-united."
+ },
+ {
+  "id": "andy-geddes-1959",
+  "firstName": "Andy",
+  "lastName": "Geddes",
+  "born": "1959-10-27",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4760701",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1959-10-27 per Wikidata Q4760701 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-1206-scottish-league-cup-final-dundee-united-dundee."
+ },
+ {
+  "id": "chris-marustik-1961",
+  "firstName": "Chris",
+  "lastName": "Marustik",
+  "born": "1961-08-10",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5107359",
+   "https://www.londonhearts.com/scotland/games/19820524.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-205: born 1961-08-10 per Wikidata Q5107359 (exact name; club list includes Swansea City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0524-scotland-v-wales-home-championship-1982."
+ },
+ {
+  "id": "bobby-campbell-1956",
+  "firstName": "Bobby",
+  "lastName": "Campbell",
+  "born": "1956-09-13",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3938368",
+   "https://www.londonhearts.com/scotland/games/19820428.html"
+  ],
+  "notes": "R-205: born 1956-09-13 per Wikidata Q3938368 (exact name; club list includes Bradford City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0428-northern-ireland-v-scotland-home-championship-1982."
+ },
+ {
+  "id": "bobby-hutchinson-1953",
+  "firstName": "Bobby",
+  "lastName": "Hutchinson",
+  "born": "1953-06-19",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4935161",
+   "https://en.wikipedia.org/wiki/1979_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_in_Scottish_football"
+  ],
+  "notes": "R-205: born 1953-06-19 per Wikidata Q4935161 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0512-scottish-cup-final-rangers-hibernian; press-1979-0516-scottish-cup-final-replay-rangers-hibernian; press-1979-0528-scottish-cup-final-second-replay-rangers-hibernian."
+ },
+ {
+  "id": "billy-urquhart-1957",
+  "firstName": "Billy",
+  "lastName": "Urquhart",
+  "born": "1957-12-25",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4913412",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(March)",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1957-12-25 per Wikidata Q4913412 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0331-scottish-league-cup-final-rangers-aberdeen."
+ },
+ {
+  "id": "byron-stevenson-1956",
+  "firstName": "Byron",
+  "lastName": "Stevenson",
+  "born": "1956-09-07",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q725570",
+   "https://www.londonhearts.com/scotland/games/19790519.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.londonhearts.com/scotland/games/19820524.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-205: born 1956-09-07 per Wikidata Q725570 (exact name; club list includes Leeds United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0519-wales-v-scotland-home-championship-1979; press-1982-0524-scotland-v-wales-home-championship-1982."
+ },
+ {
+  "id": "cammy-fraser-1957",
+  "firstName": "Cammy",
+  "lastName": "Fraser",
+  "born": "1957-07-22",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5026870",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1957-07-22 per Wikidata Q5026870 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-1206-scottish-league-cup-final-dundee-united-dundee."
+ },
+ {
+  "id": "billy-williamson-1952",
+  "firstName": "Billy",
+  "lastName": "Williamson",
+  "born": "1952-09-29",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4913475",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1952-09-29 per Wikidata Q4913475 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-1206-scottish-league-cup-final-dundee-united-dundee."
+ },
+ {
+  "id": "bobby-geddes-1960",
+  "firstName": "Bobby",
+  "lastName": "Geddes",
+  "born": "1960-08-12",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4935027",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1960-08-12 per Wikidata Q4935027 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-1206-scottish-league-cup-final-dundee-united-dundee."
+ },
+ {
+  "id": "bobby-glennie-1957",
+  "firstName": "Bobby",
+  "lastName": "Glennie",
+  "born": "1957-10-02",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4935042",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1957-10-02 per Wikidata Q4935042 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-1206-scottish-league-cup-final-dundee-united-dundee."
+ },
+ {
+  "id": "chic-mclelland-1953",
+  "firstName": "Chic",
+  "lastName": "McLelland",
+  "born": "1953-03-24",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5095378",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(March)",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1953-03-24 per Wikidata Q5095378 (exact name; club list includes Aberdeen, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0331-scottish-league-cup-final-rangers-aberdeen."
+ },
+ {
+  "id": "david-giles-1956",
+  "firstName": "David",
+  "lastName": "Giles",
+  "born": "1956-09-21",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5234131",
+   "https://www.londonhearts.com/scotland/games/19800521.html",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_British_Home_Championship"
+  ],
+  "notes": "R-205: born 1956-09-21 per Wikidata Q5234131 (exact name; club list includes Swansea City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0521-scotland-v-wales-home-championship-1980."
+ },
+ {
+  "id": "eamonn-bannon-1958",
+  "firstName": "Eamonn",
+  "lastName": "Bannon",
+  "born": "1958-04-18",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2440556",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(December)",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final"
+  ],
+  "notes": "R-205: born 1958-04-18 per Wikidata Q2440556 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1979-1208-scottish-league-cup-final-dundee-united-aberdeen; press-1979-1212-scottish-league-cup-final-replay-dundee-united-aberdeen; press-1980-1206-scottish-league-cup-final-dundee-united-dundee; press-1981-1128-scottish-league-cup-final-rangers-dundee-united; press-1979-1219-scotland-v-belgium-euro-qualifier-1980."
+ },
+ {
+  "id": "doug-rougvie-1956",
+  "firstName": "Doug",
+  "lastName": "Rougvie",
+  "born": "1956-05-24",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5300874",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(March)",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(December)",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1956-05-24 per Wikidata Q5300874 (exact name; club list includes Aberdeen, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0522-scottish-cup-final-aberdeen-rangers; press-1979-0331-scottish-league-cup-final-rangers-aberdeen; press-1979-1208-scottish-league-cup-final-dundee-united-aberdeen; press-1979-1212-scottish-league-cup-final-replay-dundee-united-aberdeen."
+ },
+ {
+  "id": "dougie-bell-1959",
+  "firstName": "Dougie",
+  "lastName": "Bell",
+  "born": "1959-09-05",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5301121",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final"
+  ],
+  "notes": "R-205: born 1959-09-05 per Wikidata Q5301121 (exact name; club list includes Aberdeen, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0522-scottish-cup-final-aberdeen-rangers."
+ },
+ {
+  "id": "colin-mcadam-1951",
+  "firstName": "Colin",
+  "lastName": "McAdam",
+  "born": "1951-08-28",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5145341",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final"
+  ],
+  "notes": "R-205: born 1951-08-28 per Wikidata Q5145341 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1982-0522-scottish-cup-final-aberdeen-rangers."
+ },
+ {
+  "id": "colin-campbell-1956",
+  "firstName": "Colin",
+  "lastName": "Campbell",
+  "born": "1956-12-01",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5144955",
+   "https://en.wikipedia.org/wiki/1979_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_in_Scottish_football"
+  ],
+  "notes": "R-205: born 1956-12-01 per Wikidata Q5144955 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0512-scottish-cup-final-rangers-hibernian; press-1979-0528-scottish-cup-final-second-replay-rangers-hibernian."
+ },
+ {
+  "id": "davie-dodds-1958",
+  "firstName": "Davie",
+  "lastName": "Dodds",
+  "born": "1958-09-23",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5241697",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1981%E2%80%9382_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1958-09-23 per Wikidata Q5241697 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1980-1206-scottish-league-cup-final-dundee-united-dundee; press-1981-1128-scottish-league-cup-final-rangers-dundee-united."
+ },
+ {
+  "id": "derek-hamilton-1958",
+  "firstName": "Derek",
+  "lastName": "Hamilton",
+  "born": "1958-08-26",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5262013",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(December)",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1958-08-26 per Wikidata Q5262013 (exact name; club list includes Aberdeen, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-1208-scottish-league-cup-final-dundee-united-aberdeen; press-1979-1212-scottish-league-cup-final-replay-dundee-united-aberdeen."
+ },
+ {
+  "id": "derek-stark-1958",
+  "firstName": "Derek",
+  "lastName": "Stark",
+  "born": "1958-11-19",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5262380",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(December)",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1981%E2%80%9382_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1958-11-19 per Wikidata Q5262380 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1979-1208-scottish-league-cup-final-dundee-united-aberdeen; press-1979-1212-scottish-league-cup-final-replay-dundee-united-aberdeen; press-1981-1128-scottish-league-cup-final-rangers-dundee-united."
+ },
+ {
+  "id": "frank-mcgarvey-1956",
+  "firstName": "Frank",
+  "lastName": "McGarvey",
+  "born": "1956-03-17",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3082714",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_Premier_Division",
+   "https://en.wikipedia.org/wiki/1980_Scottish_Cup_final",
+   "https://www.londonhearts.com/scotland/games/19790522.html",
+   "https://www.londonhearts.com/scotland/games/19790602.html"
+  ],
+  "notes": "R-205: born 1956-03-17 per Wikidata Q3082714 (exact name; club list includes Celtic, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-celtic-scottish-premier-division-champions-1980-81; press-1980-0510-scottish-cup-final-celtic-rangers; press-1979-0522-scotland-v-northern-ireland-home-championship-1979; press-1979-0602-scotland-v-argentina-1979."
+ },
+ {
+  "id": "gordon-dalziel-1962",
+  "firstName": "Gordon",
+  "lastName": "Dalziel",
+  "born": "1962-03-16",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5585048",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1981%E2%80%9382_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1962-03-16 per Wikidata Q5585048 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0522-scottish-cup-final-aberdeen-rangers; press-1981-1128-scottish-league-cup-final-rangers-dundee-united."
+ },
+ {
+  "id": "george-wood-1952",
+  "firstName": "George",
+  "lastName": "Wood",
+  "born": "1952-09-26",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q665851",
+   "https://www.londonhearts.com/scotland/games/19790522.html",
+   "https://www.londonhearts.com/scotland/games/19790602.html",
+   "https://www.londonhearts.com/scotland/games/19820428.html"
+  ],
+  "notes": "R-205: born 1952-09-26 per Wikidata Q665851 (exact name; club list includes Everton, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0522-scotland-v-northern-ireland-home-championship-1979; press-1979-0602-scotland-v-argentina-1979; press-1982-0428-northern-ireland-v-scotland-home-championship-1982."
+ },
+ {
+  "id": "felix-healy-1955",
+  "firstName": "Felix",
+  "lastName": "Healy",
+  "born": "1955-09-27",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q742692",
+   "https://www.londonhearts.com/scotland/games/19820428.html"
+  ],
+  "notes": "R-205: born 1955-09-27 per Wikidata Q742692 (exact name; club list includes Coleraine, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0428-northern-ireland-v-scotland-home-championship-1982."
+ },
+ {
+  "id": "eric-sinclair-1954",
+  "firstName": "Eric",
+  "lastName": "Sinclair",
+  "born": "1954-01-13",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5387517",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1954-01-13 per Wikidata Q5387517 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-1206-scottish-league-cup-final-dundee-united-dundee."
+ },
+ {
+  "id": "gordon-rae-1958",
+  "firstName": "Gordon",
+  "lastName": "Rae",
+  "born": "1958-05-03",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5585704",
+   "https://en.wikipedia.org/wiki/1979_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_in_Scottish_football"
+  ],
+  "notes": "R-205: born 1958-05-03 per Wikidata Q5585704 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0512-scottish-cup-final-rangers-hibernian; press-1979-0516-scottish-cup-final-replay-rangers-hibernian; press-1979-0528-scottish-cup-final-second-replay-rangers-hibernian."
+ },
+ {
+  "id": "eric-black-1963",
+  "firstName": "Eric",
+  "lastName": "Black",
+  "born": "1963-10-01",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2757880",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final"
+  ],
+  "notes": "R-205: born 1963-10-01 per Wikidata Q2757880 (exact name; club list includes Aberdeen, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0522-scottish-cup-final-aberdeen-rangers."
+ },
+ {
+  "id": "george-mcgeachie-1959",
+  "firstName": "George",
+  "lastName": "McGeachie",
+  "born": "1959-02-05",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5542312",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1959-02-05 per Wikidata Q5542312 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-1206-scottish-league-cup-final-dundee-united-dundee."
+ },
+ {
+  "id": "george-stewart-1947",
+  "firstName": "George",
+  "lastName": "Stewart",
+  "born": "1947-08-29",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5544854",
+   "https://en.wikipedia.org/wiki/1979_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_in_Scottish_football"
+  ],
+  "notes": "R-205: born 1947-08-29 per Wikidata Q5544854 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0512-scottish-cup-final-rangers-hibernian; press-1979-0528-scottish-cup-final-second-replay-rangers-hibernian."
+ },
+ {
+  "id": "ian-rush-1961",
+  "firstName": "Ian",
+  "lastName": "Rush",
+  "born": "1961-10-20",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q219354",
+   "https://www.londonhearts.com/scotland/games/19800521.html",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19820524.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-205: born 1961-10-20 per Wikidata Q219354 (exact name; club list includes Liverpool, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0521-scotland-v-wales-home-championship-1980; press-1982-0524-scotland-v-wales-home-championship-1982; press-1982-0527-wales-v-northern-ireland-home-championship-1982; press-1982-0602-france-v-wales-1982."
+ },
+ {
+  "id": "jim-leighton-1958",
+  "firstName": "Jim",
+  "lastName": "Leighton",
+  "born": "1958-07-24",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q352209",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final"
+  ],
+  "notes": "R-205: born 1958-07-24 per Wikidata Q352209 (exact name; club list includes Aberdeen, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0522-scottish-cup-final-aberdeen-rangers."
+ },
+ {
+  "id": "ian-redford-1960",
+  "firstName": "Ian",
+  "lastName": "Redford",
+  "born": "1960-04-05",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5982675",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1981%E2%80%9382_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1960-04-05 per Wikidata Q5982675 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1981-1128-scottish-league-cup-final-rangers-dundee-united."
+ },
+ {
+  "id": "ian-walsh-1958",
+  "firstName": "Ian",
+  "lastName": "Walsh",
+  "born": "1958-09-04",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3147332",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1970%E2%80%931979)",
+   "https://www.londonhearts.com/scotland/games/19800521.html",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19810516.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-205: born 1958-09-04 per Wikidata Q3147332 (exact name; club list includes Crystal Palace, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0911-wales-v-republic-of-ireland-1979; press-1980-0521-scotland-v-wales-home-championship-1980; press-1981-0516-wales-v-scotland-home-championship-1981; press-1982-0524-scotland-v-wales-home-championship-1982."
+ },
+ {
+  "id": "gordon-strachan-1957",
+  "firstName": "Gordon",
+  "lastName": "Strachan",
+  "born": "1957-02-09",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q314095",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(March)",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(December)",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_Scottish_League_Cup",
+   "https://www.londonhearts.com/scotland/games/19800516.html"
+  ],
+  "notes": "R-205: born 1957-02-09 per Wikidata Q314095 (exact name; club list includes Aberdeen, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0522-scottish-cup-final-aberdeen-rangers; press-1979-0331-scottish-league-cup-final-rangers-aberdeen; press-1979-1208-scottish-league-cup-final-dundee-united-aberdeen; press-1979-1212-scottish-league-cup-final-replay-dundee-united-aberdeen; press-1980-0516-northern-ireland-v-scotland-home-championship-1980; press-1980-0521-scotland-v-wales-home-championship-1980; press-1980-0528-poland-v-scotland-1980; press-1980-0531-hungary-v-scotland-1980."
+ },
+ {
+  "id": "jeremy-charles-1959",
+  "firstName": "Jeremy",
+  "lastName": "Charles",
+  "born": "1959-09-26",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6181214",
+   "https://www.londonhearts.com/scotland/games/19810516.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-205: born 1959-09-26 per Wikidata Q6181214 (exact name; club list includes Swansea City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0516-wales-v-scotland-home-championship-1981."
+ },
+ {
+  "id": "gregor-stevens-1955",
+  "firstName": "Gregor",
+  "lastName": "Stevens",
+  "born": "1955-01-13",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5606678",
+   "https://en.wikipedia.org/wiki/1980_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1981%E2%80%9382_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1955-01-13 per Wikidata Q5606678 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0510-scottish-cup-final-celtic-rangers; press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1981-1128-scottish-league-cup-final-rangers-dundee-united."
+ },
+ {
+  "id": "hamish-mcalpine-1948",
+  "firstName": "Hamish",
+  "lastName": "McAlpine",
+  "born": "1948-01-21",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3782870",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(December)",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final"
+  ],
+  "notes": "R-205: born 1948-01-21 per Wikidata Q3782870 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1979-1208-scottish-league-cup-final-dundee-united-aberdeen; press-1979-1212-scottish-league-cup-final-replay-dundee-united-aberdeen; press-1980-1206-scottish-league-cup-final-dundee-united-dundee; press-1981-1128-scottish-league-cup-final-rangers-dundee-united."
+ },
+ {
+  "id": "jim-bett-1959",
+  "firstName": "Jim",
+  "lastName": "Bett",
+  "born": "1959-11-25",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2626818",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1981%E2%80%9382_Scottish_League_Cup",
+   "https://www.londonhearts.com/scotland/games/19820323.html"
+  ],
+  "notes": "R-205: born 1959-11-25 per Wikidata Q2626818 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1982-0522-scottish-cup-final-aberdeen-rangers; press-1981-1128-scottish-league-cup-final-rangers-dundee-united; press-1982-0323-scotland-v-netherlands-1982."
+ },
+ {
+  "id": "kevin-ratcliffe-1960",
+  "firstName": "Kevin",
+  "lastName": "Ratcliffe",
+  "born": "1960-11-12",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1555434",
+   "https://www.londonhearts.com/scotland/games/19810516.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-205: born 1960-11-12 per Wikidata Q1555434 (exact name; club list includes Everton, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0516-wales-v-scotland-home-championship-1981."
+ },
+ {
+  "id": "keith-pontin-1956",
+  "firstName": "Keith",
+  "lastName": "Pontin",
+  "born": "1956-06-14",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6384891",
+   "https://www.londonhearts.com/scotland/games/19800521.html",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_British_Home_Championship"
+  ],
+  "notes": "R-205: born 1956-06-14 per Wikidata Q6384891 (exact name; club list includes Cardiff City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0521-scotland-v-wales-home-championship-1980."
+ },
+ {
+  "id": "john-hewitt-1963",
+  "firstName": "John",
+  "lastName": "Hewitt",
+  "born": "1963-02-09",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6239147",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final"
+  ],
+  "notes": "R-205: born 1963-02-09 per Wikidata Q6239147 (exact name; club list includes Aberdeen, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0522-scottish-cup-final-aberdeen-rangers."
+ },
+ {
+  "id": "john-mcclelland-1955",
+  "firstName": "John",
+  "lastName": "McClelland",
+  "born": "1955-12-07",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1583216",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final",
+   "https://www.londonhearts.com/scotland/games/19800516.html",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19810519.html",
+   "https://www.londonhearts.com/scotland/games/19820428.html"
+  ],
+  "notes": "R-205: born 1955-12-07 per Wikidata Q1583216 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0522-scottish-cup-final-aberdeen-rangers; press-1980-0516-northern-ireland-v-scotland-home-championship-1980; press-1981-0519-scotland-v-northern-ireland-home-championship-1981; press-1982-0428-northern-ireland-v-scotland-home-championship-1982."
+ },
+ {
+  "id": "john-macdonald-1961",
+  "firstName": "John",
+  "lastName": "MacDonald",
+  "born": "1961-04-15",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6246063",
+   "https://en.wikipedia.org/wiki/1980_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1981%E2%80%9382_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1961-04-15 per Wikidata Q6246063 (exact name; club list includes Rangers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0510-scottish-cup-final-celtic-rangers; press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1982-0522-scottish-cup-final-aberdeen-rangers; press-1981-1128-scottish-league-cup-final-rangers-dundee-united."
+ },
+ {
+  "id": "les-barr-1952",
+  "firstName": "Les",
+  "lastName": "Barr",
+  "born": "1952-11-18",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6529204",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1952-11-18 per Wikidata Q6529204 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-1206-scottish-league-cup-final-dundee-united-dundee."
+ },
+ {
+  "id": "john-holt-1956",
+  "firstName": "John",
+  "lastName": "Holt",
+  "born": "1956-11-21",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10395121",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(December)",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final"
+  ],
+  "notes": "R-205: born 1956-11-21 per Wikidata Q10395121 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1979-1208-scottish-league-cup-final-dundee-united-aberdeen; press-1979-1212-scottish-league-cup-final-replay-dundee-united-aberdeen; press-1980-1206-scottish-league-cup-final-dundee-united-dundee; press-1981-1128-scottish-league-cup-final-rangers-dundee-united."
+ },
+ {
+  "id": "mark-mcghee-1957",
+  "firstName": "Mark",
+  "lastName": "McGhee",
+  "born": "1957-05-25",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q644909",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(December)",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1957-05-25 per Wikidata Q644909 (exact name; club list includes Aberdeen, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0522-scottish-cup-final-aberdeen-rangers; press-1979-1208-scottish-league-cup-final-dundee-united-aberdeen; press-1979-1212-scottish-league-cup-final-replay-dundee-united-aberdeen."
+ },
+ {
+  "id": "mike-conroy-1957",
+  "firstName": "Mike",
+  "lastName": "Conroy",
+  "born": "1957-07-31",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10509017",
+   "https://en.wikipedia.org/wiki/1980_Scottish_Cup_final"
+  ],
+  "notes": "R-205: born 1957-07-31 per Wikidata Q10509017 (exact name; club list includes Celtic, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0510-scottish-cup-final-celtic-rangers."
+ },
+ {
+  "id": "murdo-macleod-1958",
+  "firstName": "Murdo",
+  "lastName": "MacLeod",
+  "born": "1958-09-24",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1501866",
+   "https://en.wikipedia.org/wiki/1980_Scottish_Cup_final"
+  ],
+  "notes": "R-205: born 1958-09-24 per Wikidata Q1501866 (exact name; club list includes Celtic, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0510-scottish-cup-final-celtic-rangers."
+ },
+ {
+  "id": "neale-cooper-1963",
+  "firstName": "Neale",
+  "lastName": "Cooper",
+  "born": "1963-11-24",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6984216",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final"
+  ],
+  "notes": "R-205: born 1963-11-24 per Wikidata Q6984216 (exact name; club list includes Aberdeen, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0522-scottish-cup-final-aberdeen-rangers."
+ },
+ {
+  "id": "neil-simpson-1961",
+  "firstName": "Neil",
+  "lastName": "Simpson",
+  "born": "1961-11-15",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3337838",
+   "https://en.wikipedia.org/wiki/1982_Scottish_Cup_final"
+  ],
+  "notes": "R-205: born 1961-11-15 per Wikidata Q3337838 (exact name; club list includes Aberdeen, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0522-scottish-cup-final-aberdeen-rangers."
+ },
+ {
+  "id": "nigel-stevenson-1958",
+  "firstName": "Nigel",
+  "lastName": "Stevenson",
+  "born": "1958-11-02",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7032660",
+   "https://www.londonhearts.com/scotland/games/19820524.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-205: born 1958-11-02 per Wikidata Q7032660 (exact name; club list includes Swansea City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0524-scotland-v-wales-home-championship-1982."
+ },
+ {
+  "id": "noel-brotherston-1956",
+  "firstName": "Noel",
+  "lastName": "Brotherston",
+  "born": "1956-11-18",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2634120",
+   "https://www.londonhearts.com/scotland/games/19800516.html",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19820428.html"
+  ],
+  "notes": "R-205: born 1956-11-18 per Wikidata Q2634120 (exact name; club list includes Blackburn Rovers, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0516-northern-ireland-v-scotland-home-championship-1980; press-1980-0523-wales-v-northern-ireland-home-championship-1980; press-1982-0428-northern-ireland-v-scotland-home-championship-1982."
+ },
+ {
+  "id": "paul-hegarty-1954",
+  "firstName": "Paul",
+  "lastName": "Hegarty",
+  "born": "1954-07-25",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2778621",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(December)",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final"
+  ],
+  "notes": "R-205: born 1954-07-25 per Wikidata Q2778621 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1979-1208-scottish-league-cup-final-dundee-united-aberdeen; press-1979-1212-scottish-league-cup-final-replay-dundee-united-aberdeen; press-1980-1206-scottish-league-cup-final-dundee-united-dundee; press-1981-1128-scottish-league-cup-final-rangers-dundee-united; press-1979-0519-wales-v-scotland-home-championship-1979; press-1979-0522-scotland-v-northern-ireland-home-championship-1979."
+ },
+ {
+  "id": "paul-price-1954",
+  "firstName": "Paul",
+  "lastName": "Price",
+  "born": "1954-03-23",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7153011",
+   "https://www.londonhearts.com/scotland/games/19800521.html",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_British_Home_Championship",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)",
+   "https://www.londonhearts.com/scotland/games/19810516.html"
+  ],
+  "notes": "R-205: born 1954-03-23 per Wikidata Q7153011 (exact name; club list includes Luton Town, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0521-scotland-v-wales-home-championship-1980; press-1981-0224-republic-of-ireland-v-wales-1981; press-1981-0516-wales-v-scotland-home-championship-1981."
+ },
+ {
+  "id": "paul-sturrock-1956",
+  "firstName": "Paul",
+  "lastName": "Sturrock",
+  "born": "1956-10-10",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2533562",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(December)",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final"
+  ],
+  "notes": "R-205: born 1956-10-10 per Wikidata Q2533562 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1979-1208-scottish-league-cup-final-dundee-united-aberdeen; press-1979-1212-scottish-league-cup-final-replay-dundee-united-aberdeen; press-1980-1206-scottish-league-cup-final-dundee-united-dundee; press-1981-1128-scottish-league-cup-final-rangers-dundee-united; press-1981-0516-wales-v-scotland-home-championship-1981; press-1981-0519-scotland-v-northern-ireland-home-championship-1981."
+ },
+ {
+  "id": "peter-nicholas-1959",
+  "firstName": "Peter",
+  "lastName": "Nicholas",
+  "born": "1959-11-10",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2696817",
+   "https://www.londonhearts.com/scotland/games/19790519.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.londonhearts.com/scotland/games/19800521.html",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19810516.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-205: born 1959-11-10 per Wikidata Q2696817 (exact name; club list includes Crystal Palace, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0519-wales-v-scotland-home-championship-1979; press-1980-0521-scotland-v-wales-home-championship-1980; press-1981-0516-wales-v-scotland-home-championship-1981; press-1982-0524-scotland-v-wales-home-championship-1982; press-1979-0602-malta-v-wales-euro-qualifier-1980; press-1982-0527-wales-v-northern-ireland-home-championship-1982."
+ },
+ {
+  "id": "steve-archibald-1956",
+  "firstName": "Steve",
+  "lastName": "Archibald",
+  "born": "1956-09-27",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q522325",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(March)",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_Scottish_League_Cup",
+   "https://en.wikipedia.org/wiki/1979_Scottish_League_Cup_final_(December)",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_Scottish_League_Cup",
+   "https://www.londonhearts.com/scotland/games/19800326.html",
+   "https://www.londonhearts.com/scotland/games/19800516.html"
+  ],
+  "notes": "R-205: born 1956-09-27 per Wikidata Q522325 (exact name; club list includes Aberdeen, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0331-scottish-league-cup-final-rangers-aberdeen; press-1979-1208-scottish-league-cup-final-dundee-united-aberdeen; press-1979-1212-scottish-league-cup-final-replay-dundee-united-aberdeen; press-1980-0326-scotland-v-portugal-euro-qualifier-1980; press-1980-0516-northern-ireland-v-scotland-home-championship-1980; press-1980-0528-poland-v-scotland-1980; press-1980-0531-hungary-v-scotland-1980; press-1981-0519-scotland-v-northern-ireland-home-championship-1981."
+ },
+ {
+  "id": "steve-brown-1961",
+  "firstName": "Steve",
+  "lastName": "Brown",
+  "born": "1961-10-21",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q21003860",
+   "https://en.wikipedia.org/wiki/1979_Scottish_Cup_final"
+  ],
+  "notes": "R-205: born 1961-10-21 per Wikidata Q21003860 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0516-scottish-cup-final-replay-rangers-hibernian; press-1979-0528-scottish-cup-final-second-replay-rangers-hibernian."
+ },
+ {
+  "id": "robbie-james-1957",
+  "firstName": "Robbie",
+  "lastName": "James",
+  "born": "1957-03-23",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7340921",
+   "https://www.londonhearts.com/scotland/games/19790519.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
+   "https://www.londonhearts.com/scotland/games/19820524.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)"
+  ],
+  "notes": "R-205: born 1957-03-23 per Wikidata Q7340921 (exact name; club list includes Swansea City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0519-wales-v-scotland-home-championship-1979; press-1982-0524-scotland-v-wales-home-championship-1982; press-1979-0525-northern-ireland-v-wales-home-championship-1979; press-1982-0324-spain-v-wales-1982."
+ },
+ {
+  "id": "terry-boyle-1958",
+  "firstName": "Terry",
+  "lastName": "Boyle",
+  "born": "1958-10-29",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7704135",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1980%E2%80%931989)",
+   "https://www.londonhearts.com/scotland/games/19810516.html"
+  ],
+  "notes": "R-205: born 1958-10-29 per Wikidata Q7704135 (exact name; club list includes Crystal Palace, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0224-republic-of-ireland-v-wales-1981; press-1981-0516-wales-v-scotland-home-championship-1981."
+ },
+ {
+  "id": "ralph-milne-1961",
+  "firstName": "Ralph",
+  "lastName": "Milne",
+  "born": "1961-05-13",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3929795",
+   "https://en.wikipedia.org/wiki/1981_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1981_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1981%E2%80%9382_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1961-05-13 per Wikidata Q3929795 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0509-scottish-cup-final-rangers-dundee-united; press-1981-0512-scottish-cup-final-replay-rangers-dundee-united; press-1981-1128-scottish-league-cup-final-rangers-dundee-united."
+ },
+ {
+  "id": "ray-stewart-1959",
+  "firstName": "Ray",
+  "lastName": "Stewart",
+  "born": "1959-09-07",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3420562",
+   "https://www.londonhearts.com/scotland/games/19810516.html",
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://www.londonhearts.com/scotland/games/19810519.html",
+   "https://www.londonhearts.com/scotland/games/19820524.html"
+  ],
+  "notes": "R-205: born 1959-09-07 per Wikidata Q3420562 (exact name; club list includes West Ham United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0516-wales-v-scotland-home-championship-1981; press-1981-0519-scotland-v-northern-ireland-home-championship-1981; press-1982-0524-scotland-v-wales-home-championship-1982."
+ },
+ {
+  "id": "peter-weir-1958",
+  "firstName": "Peter",
+  "lastName": "Weir",
+  "born": "1958-01-18",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7177639",
+   "https://www.londonhearts.com/scotland/games/19800516.html",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19800521.html",
+   "https://www.londonhearts.com/scotland/games/19800528.html",
+   "https://www.londonhearts.com/scotland/games/19800531.html"
+  ],
+  "notes": "R-205: born 1958-01-18 per Wikidata Q7177639 (exact name; club list includes St Mirren, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0516-northern-ireland-v-scotland-home-championship-1980; press-1980-0521-scotland-v-wales-home-championship-1980; press-1980-0528-poland-v-scotland-1980; press-1980-0531-hungary-v-scotland-1980."
+ },
+ {
+  "id": "ray-stephen-1962",
+  "firstName": "Ray",
+  "lastName": "Stephen",
+  "born": "1962-12-09",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2408296",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1962-12-09 per Wikidata Q2408296 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-1206-scottish-league-cup-final-dundee-united-dundee."
+ },
+ {
+  "id": "peter-mackie-1958",
+  "firstName": "Peter",
+  "lastName": "Mackie",
+  "born": "1958-01-17",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1845596",
+   "https://en.wikipedia.org/wiki/1980_Scottish_League_Cup_final",
+   "https://en.wikipedia.org/wiki/1980%E2%80%9381_Scottish_League_Cup"
+  ],
+  "notes": "R-205: born 1958-01-17 per Wikidata Q1845596 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-1206-scottish-league-cup-final-dundee-united-dundee."
+ },
+ {
+  "id": "vic-davidson-1950",
+  "firstName": "Vic",
+  "lastName": "Davidson",
+  "born": "1950-11-08",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7924774",
+   "https://en.wikipedia.org/wiki/1980_Scottish_Cup_final"
+  ],
+  "notes": "R-205: born 1950-11-08 per Wikidata Q7924774 (exact name; club list includes Celtic, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0510-scottish-cup-final-celtic-rangers."
+ },
+ {
+  "id": "tony-higgins-1954",
+  "firstName": "Tony",
+  "lastName": "Higgins",
+  "born": "1954-06-03",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7822570",
+   "https://en.wikipedia.org/wiki/1979_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1978%E2%80%9379_in_Scottish_football"
+  ],
+  "notes": "R-205: born 1954-06-03 per Wikidata Q7822570 (exact name; club list includes Hibernian, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0512-scottish-cup-final-rangers-hibernian; press-1979-0528-scottish-cup-final-second-replay-rangers-hibernian."
+ },
+ {
+  "id": "davie-provan-1956",
+  "firstName": "Davie",
+  "lastName": "Provan",
+  "born": "1956-05-08",
+  "country": "scotland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2633426",
+   "https://en.wikipedia.org/wiki/1980_Scottish_Cup_final",
+   "https://www.londonhearts.com/scotland/games/19791121.html",
+   "https://www.londonhearts.com/scotland/games/19791219.html",
+   "https://www.londonhearts.com/scotland/games/19800326.html",
+   "https://www.londonhearts.com/scotland/games/19800516.html",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_British_Home_Championship"
+  ],
+  "notes": "R-205: born 1956-05-08 per Wikidata Q2633426 (exact name (the Wikidata label is 'David Provan'); club list includes Celtic, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0510-scottish-cup-final-celtic-rangers; press-1979-1121-belgium-v-scotland-euro-qualifier-1980; press-1979-1219-scotland-v-belgium-euro-qualifier-1980; press-1980-0326-scotland-v-portugal-euro-qualifier-1980; press-1980-0516-northern-ireland-v-scotland-home-championship-1980; press-1981-0516-wales-v-scotland-home-championship-1981; press-1982-0428-northern-ireland-v-scotland-home-championship-1982."
+ },
+ {
+  "id": "malachy-donaghy-1957",
+  "firstName": "Malachy",
+  "lastName": "Donaghy",
+  "born": "1957-09-13",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q648928",
+   "https://www.londonhearts.com/scotland/games/19800516.html",
+   "https://en.wikipedia.org/wiki/1979%E2%80%9380_British_Home_Championship",
+   "https://www.londonhearts.com/scotland/games/19810519.html",
+   "https://www.londonhearts.com/scotland/games/19820428.html"
+  ],
+  "notes": "R-205: born 1957-09-13 per Wikidata Q648928 (exact name (the Wikidata label is 'Mal Donaghy'); club list includes Luton Town, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-0516-northern-ireland-v-scotland-home-championship-1980; press-1981-0519-scotland-v-northern-ireland-home-championship-1981; press-1982-0428-northern-ireland-v-scotland-home-championship-1982."
+ },
+ {
+  "id": "jimmy-cleary-1956",
+  "firstName": "Jimmy",
+  "lastName": "Cleary",
+  "born": "1956-05-27",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6194227",
+   "https://www.londonhearts.com/scotland/games/19820428.html"
+  ],
+  "notes": "R-205: born 1956-05-27 per Wikidata Q6194227 (exact name (the Wikidata label is 'Jim Cleary'); club list includes Glentoran, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1982-0428-northern-ireland-v-scotland-home-championship-1982."
+ },
+ {
+  "id": "vic-moreland-1957",
+  "firstName": "Vic",
+  "lastName": "Moreland",
+  "born": "1957-06-15",
+  "country": "ireland",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7926171",
+   "https://www.londonhearts.com/scotland/games/19790522.html"
+  ],
+  "notes": "R-205: born 1957-06-15 per Wikidata Q7926171 (exact name (the Wikidata label is 'Victor Moreland'); club list includes Derby County, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1979-0522-scotland-v-northern-ireland-home-championship-1979."
+ },
+ {
+  "id": "john-oneill-1865-2",
+  "firstName": "John",
+  "lastName": "O'Neill",
+  "born": "1865",
+  "country": "ireland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19810519.html",
+   "https://www.londonhearts.com/scotland/games/19820428.html"
+  ],
+  "notes": "R-205: birth not staged (placeholder 1865): no Wikidata record by the printed name with a club list holding a club the pages place him at. Named in: press-1981-0519-scotland-v-northern-ireland-home-championship-1981; press-1982-0428-northern-ireland-v-scotland-home-championship-1982. Country is the nation of his club or national side in the matches printed."
+ },
+ {
+  "id": "tommy-sloan-1865",
+  "firstName": "Tommy",
+  "lastName": "Sloan",
+  "born": "1865",
+  "country": "ireland",
+  "confidence": "placeholder",
+  "sources": [
+   "https://www.londonhearts.com/scotland/games/19790522.html"
+  ],
+  "notes": "R-205: birth not staged (placeholder 1865): no Wikidata record by the printed name with a club list holding a club the pages place him at. Named in: press-1979-0522-scotland-v-northern-ireland-home-championship-1979. Country is the nation of his club or national side in the matches printed."
+ }
+]
