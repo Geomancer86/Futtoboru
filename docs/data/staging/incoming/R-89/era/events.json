@@ -1,0 +1,243 @@
+[
+  {
+    "id": "press-1908-manchester-united-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1908-04-01",
+    "effective": "1908-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-manchester-united-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League"
+    ],
+    "notes": "Manchester United won the 1907-08 First Division with 52 points (23 won, 6 drawn, 9 lost, 81-48), nine ahead of Aston Villa and Manchester City (43 each): their first English title. 38 games each. Top scorer Enoch West (Nottingham Forest) 27. Bolton Wanderers (19th, 33) and Birmingham (20th, 30) relegated. Full table as printed (W-D-L GF-GA Pts): 1 Manchester United 23-6-9 81-48 52 (champions); 2 Aston Villa 17-9-12 77-59 43; 3 Manchester City 16-11-11 62-54 43; 4 Newcastle United 15-12-11 65-54 42; 5 The Wednesday 19-4-15 73-64 42; 6 Middlesbrough 17-7-14 54-45 41; 7 Bury 14-11-13 58-61 39; 8 Liverpool 16-6-16 68-61 38; 9 Nottingham Forest 13-11-14 59-62 37; 10 Bristol City 12-12-14 58-61 36; 11 Everton 15-6-17 58-64 36; 12 Preston North End 12-12-14 47-53 36; 13 Chelsea 14-8-16 53-62 36; 14 Blackburn Rovers 12-12-14 51-63 36; 15 Woolwich Arsenal 12-12-14 51-63 36; 16 Sunderland 16-3-19 78-75 35; 17 Sheffield United 12-11-15 52-58 35; 18 Notts County 13-8-17 39-51 34; 19 Bolton Wanderers 14-5-19 52-58 33 (relegated); 20 Birmingham 9-12-17 40-60 30 (relegated). Manchester United then met Southern League champions Queens Park Rangers in the first FA Charity Shield (see press-1908-charity-shield-first-match-manchester-united-qpr). Month only: the title date is not on the page."
+  },
+  {
+    "id": "press-1908-bradford-city-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1908-04-01",
+    "effective": "1908-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-bradford-city-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League"
+    ],
+    "notes": "Bradford City won the 1907-08 Second Division with 54 points (24 won, 6 drawn, 8 lost, 90-42), two ahead of Leicester Fosse (52); both promoted: Bradford City's first title and first season in the top flight in 1908-09. Oldham Athletic (third, 50) and Fulham (fourth, 49) finished in their first League season. Top scorer John (Jacky) Smith (Hull City) 27. Full table as printed (W-D-L GF-GA Pts): 1 Bradford City 24-6-8 90-42 54 (champions, promoted); 2 Leicester Fosse 21-10-7 72-47 52 (promoted); 3 Oldham Athletic 22-6-10 76-42 50; 4 Fulham 22-5-11 82-49 49; 5 West Bromwich Albion 19-9-10 61-39 47; 6 Derby County 21-4-13 77-45 46; 7 Burnley 20-6-12 67-50 46; 8 Hull City 21-4-13 73-62 46; 9 Wolverhampton Wanderers 15-7-16 50-45 37; 10 Stoke 16-5-17 57-52 37 (left the League); 11 Gainsborough Trinity 14-7-17 47-71 35; 12 Leeds City 12-8-18 53-65 32; 13 Stockport County 12-8-18 48-67 32; 14 Clapton Orient 11-10-17 40-65 32; 15 Blackpool 11-9-18 51-58 31; 16 Barnsley 12-6-20 54-68 30; 17 Glossop 11-8-19 54-74 30; 18 Grimsby Town 11-8-19 43-71 30; 19 Chesterfield Town 6-11-21 46-92 23 (re-elected); 20 Lincoln City 9-3-26 46-83 21 (failed re-election). The page's table marks Stoke 10th with (R) and its infobox lists Stoke as resigned from the League; see press-1908-stoke-lose-league-place. Month only: the date is not on the page."
+  },
+  {
+    "id": "league-1908-promotion-relegation-reelection",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1908-06-01",
+    "effective": "1908-06-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1908-promotion-relegation-reelection",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League",
+      "https://en.wikipedia.org/wiki/Stoke_City_F.C.",
+      "https://en.wikipedia.org/wiki/Lincoln_City_F.C."
+    ],
+    "notes": "End of 1907-08: First Division Bolton Wanderers and Birmingham relegated, Second Division Bradford City (champions) and Leicester Fosse promoted. Second Division bottom: Lincoln City (20th, 21 points) failed re-election and went to the Midland League; Chesterfield Town (19th, 23) were re-elected; Stoke, 10th, lost their League place (see press-1908-stoke-lose-league-place). Tottenham Hotspur and Bradford Park Avenue were elected in their place (the 1908-09 League page: new clubs 'to replace Lincoln City and Stoke'; see press-1908-tottenham-elected-football-league and press-1908-bradford-park-avenue-elected-football-league). Re-election rule: the bottom three faced it from 1894-95 to 1920-21. No vote counts or meeting date on the pages read (month placeholder)."
+  },
+  {
+    "id": "press-1908-stoke-lose-league-place",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1908-06-01",
+    "effective": "1908-06-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-stoke-lose-league-place",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stoke_City_F.C.",
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League"
+    ],
+    "notes": "Stoke were relegated from the First Division in 1907 with severe financial problems, finished tenth in the 1907-08 Second Division (16-5-17, 57-52, 37 points) and then went bankrupt: the Stoke City page says 'In 1908, Stoke lost their League status' and that the club entered liquidation; it was saved but not re-elected until 1915, playing meanwhile in the Birmingham and District League and the Southern League. The 1907-08 League page lists Stoke as resigned from the League in its infobox; the Stoke page does not use the word. Tottenham Hotspur and Bradford Park Avenue replaced Stoke and Lincoln City. Month a placeholder."
+  },
+  {
+    "id": "press-1908-fa-cup-final-wolverhampton-newcastle",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1908-04-25",
+    "effective": "1908-04-25",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-fa-cup-final-wolverhampton-newcastle",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908_FA_Cup_final"
+    ],
+    "notes": "FA Cup final, 25 April 1908, Crystal Palace, attendance 74,967, referee T. P. Campbell: Wolverhampton Wanderers 3-1 Newcastle United (Kenneth Hunt 40th, George Hedley 43rd, Billy Harrison 85th; James Howie 73rd for Newcastle). Wolves (captain Billy Wooldridge, manager Jack Addenbrooke), Second Division ninth in 1907-08: Tommy Lunn; Jackery Jones, Ted Collins; Kenneth Hunt, Billy Wooldridge, Alf Bishop; Billy Harrison, Jack Shelton, George Hedley, Wally Radford, Jack Pedley. Newcastle (captain Colin Veitch, manager Frank Watt), fourth in the First Division: Jimmy Lawrence; Billy McCracken, Dick Pudan; Alex Gardner, Colin Veitch, Peter McWilliam; Jock Rutherford, James Howie, Bill Appleyard, Finlay Speedie, George Wilson. The page prints the two XIs under swapped headings; assigned by the scorers (Hunt, Hedley, Harrison are in the Wolves XI, Howie in Newcastle's). Wolves' route: Bradford City 1-1 and 1-0 (replay), Bury 2-0, Swindon Town 2-0, Stoke 1-0 away, semi-final Southampton 2-0 at Stamford Bridge. Newcastle's route: Nottingham Forest 2-0, West Ham United 2-0, Liverpool 3-1, Grimsby Town 5-1, semi-final Fulham 6-0 at Anfield (still the record semi-final win). The trophy was presented to Wooldridge by the Lord Mayor of London, Sir John Bell. Wolves' third Cup."
+  },
+  {
+    "id": "press-1908-charity-shield-first-match-manchester-united-qpr",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1908-04-27",
+    "effective": "1908-04-27",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-charity-shield-first-match-manchester-united-qpr",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908_FA_Charity_Shield"
+    ],
+    "notes": "The first FA Charity Shield (it replaced the Sheriff of London Charity Shield after the FA refused to provide a professional club for that event), 27 April 1908, Stamford Bridge, 17:30, attendance 6,000, rain: Manchester United (League champions, manager Ernest Mangnall) 1-1 Queens Park Rangers (Southern League champions, manager James Cowan); Billy Meredith 60th for United, Frank Cannon 11th for QPR; QPR goalkeeper Charlie Shaw saved a George Stacey penalty. Manchester United: Harry Moger; George Stacey, Herbert Burgess; Dick Duckworth, Charlie Roberts (captain), Alex Bell; Billy Meredith, Jimmy Bannister, Jimmy Turnbull, Sandy Turnbull, George Wall. QPR: Charlie Shaw; John MacDonald, Joe Fidler; Evelyn Lintott, John McLean, Samuel Downing; Fred Pentland, Frank Cannon, Percy Skilton, Alfred Gittins, Billy Barnes. The page does not label the line-up blocks by team; attributed from the managers and scorers. Lord Kinnaird then suggested a replay in the autumn (see press-1908-charity-shield-replay-manchester-united-qpr)."
+  },
+  {
+    "id": "press-1908-charity-shield-replay-manchester-united-qpr",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1908-08-29",
+    "effective": "1908-08-29",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-charity-shield-replay-manchester-united-qpr",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908_FA_Charity_Shield"
+    ],
+    "notes": "Charity Shield replay, 29 August 1908, Stamford Bridge, 16:00, attendance 50,000, referee Jack Howcroft (Lancashire): Manchester United 4-0 Queens Park Rangers (Jimmy Turnbull 25th, 30th, 75th; George Wall 56th). Fred Pentland had moved to Middlesbrough and his request to play for QPR was declined; Jack Picken replaced Sandy Turnbull for United. Manchester United: Harry Moger; George Stacey, Herbert Burgess; Dick Duckworth, Charlie Roberts (captain), Alex Bell; Billy Meredith, Jimmy Bannister, Jimmy Turnbull, Jack Picken, George Wall. QPR: Charlie Shaw; John MacDonald, J. Fidler (initial as printed), Evelyn Lintott, John McLean, Samuel Downing, J. MacNaught (initial as printed), Frank Cannon, Percy Skilton, Alfred Gittins, Billy Barnes (the page prints the headings swapped: the block under 'Queens Park Rangers' is United's, containing the scorers Turnbull and Wall; assigned by the scorers). United took the Shield."
+  },
+  {
+    "id": "press-1909-newcastle-united-league-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1909-04-01",
+    "effective": "1909-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-newcastle-united-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League"
+    ],
+    "notes": "Newcastle United won the 1908-09 First Division with 53 points (24 won, 5 drawn, 9 lost, 65-41), seven ahead of Everton (46) and nine ahead of Sunderland (44): their third title in five years. 38 games each. Top scorer Bert Freeman (Everton) 38. Manchester City (19th, 34) and Leicester Fosse (20th, 25) relegated. Full table as printed (W-D-L GF-GA Pts): 1 Newcastle United 24-5-9 65-41 53 (champions); 2 Everton 18-10-10 82-57 46; 3 Sunderland 21-2-15 78-63 44; 4 Blackburn Rovers 14-13-11 61-50 41; 5 The Wednesday 17-6-15 67-61 40; 6 Woolwich Arsenal 14-10-14 52-49 38; 7 Aston Villa 14-10-14 58-56 38; 8 Bristol City 13-12-13 45-58 38; 9 Middlesbrough 14-9-15 59-53 37; 10 Preston North End 13-11-14 48-44 37; 11 Chelsea 14-9-15 56-61 37; 12 Sheffield United 14-9-15 51-59 37; 13 Manchester United 15-7-16 58-68 37; 14 Nottingham Forest 14-8-16 66-57 36; 15 Notts County 14-8-16 51-48 36; 16 Liverpool 15-6-17 57-65 36; 17 Bury 14-8-16 63-77 36; 18 Bradford City 12-10-16 47-47 34; 19 Manchester City 15-4-19 67-69 34 (relegated); 20 Leicester Fosse 8-9-21 54-102 25 (relegated). Month only: the title date is not on the page."
+  },
+  {
+    "id": "press-1909-bolton-wanderers-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1909-04-01",
+    "effective": "1909-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-bolton-wanderers-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League"
+    ],
+    "notes": "Bolton Wanderers won the 1908-09 Second Division with 52 points (24 won, 4 drawn, 10 lost, 59-28) on goal average from newly elected Tottenham Hotspur (51, goal average 2.094 against 2.107) and West Bromwich Albion (51, 2.074); Bolton and Tottenham were promoted at once, Tottenham in their first League season. Top scorer Alf Bentley (Derby County) 24. Full table as printed (W-D-L GF-GA Pts): 1 Bolton Wanderers 24-4-10 59-28 52 (champions, promoted); 2 Tottenham Hotspur 20-11-7 67-32 51 (promoted); 3 West Bromwich Albion 19-13-6 56-27 51; 4 Hull City 19-6-13 63-39 44; 5 Derby County 16-11-11 55-41 43; 6 Oldham Athletic 17-6-15 55-43 40; 7 Wolverhampton Wanderers 14-11-13 56-48 39; 8 Glossop 15-8-15 57-53 38; 9 Gainsborough Trinity 15-8-15 49-70 38; 10 Fulham 13-11-14 58-48 37; 11 Birmingham 14-9-15 58-61 37; 12 Leeds City 14-7-17 43-53 35; 13 Grimsby Town 14-7-17 41-54 35; 14 Burnley 13-7-18 51-58 33; 15 Clapton Orient 12-9-17 37-49 33; 16 Bradford Park Avenue 13-6-19 51-59 32; 17 Barnsley 11-10-17 48-57 32; 18 Stockport County 14-3-21 39-71 31; 19 Chesterfield Town 11-8-19 37-67 30 (failed re-election); 20 Blackpool 9-11-18 46-68 29 (re-elected). Month only: the date is not on the page."
+  },
+  {
+    "id": "league-1909-promotion-relegation-reelection",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1909-06-01",
+    "effective": "1909-06-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1909-promotion-relegation-reelection",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Football_League",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League",
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C.",
+      "https://en.wikipedia.org/wiki/Lincoln_City_F.C."
+    ],
+    "notes": "End of 1908-09: First Division Manchester City and Leicester Fosse relegated, Second Division Bolton Wanderers (champions) and Tottenham Hotspur promoted. Second Division bottom: Chesterfield Town (19th, 30 points) failed re-election and returned to the Midland League; Blackpool (20th, 29) were re-elected. Lincoln City, Midland League champions 1908-09, won immediate re-election and appear as the one new club of the 1909-10 Second Division (the pages do not say outright that Lincoln took Chesterfield's place, but the division stayed at 20 clubs). Bradford Park Avenue (16th) and Tottenham were the 1908-09 new clubs. No vote counts or meeting date on the pages read (month placeholder)."
+  },
+  {
+    "id": "press-1909-fa-cup-final-manchester-united-bristol-city",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1909-04-24",
+    "effective": "1909-04-24",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-fa-cup-final-manchester-united-bristol-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909_FA_Cup_final"
+    ],
+    "notes": "FA Cup final, 24 April 1909, Crystal Palace, attendance 71,401, referee Jim Mason (Staffordshire; some sources name T. P. Campbell): Manchester United 1-0 Bristol City (Sandy Turnbull 22nd); man of the match Billy Meredith. Manchester United (manager Ernest Mangnall, captain Charlie Roberts): Harry Moger; George Stacey, Vince Hayes; Dick Duckworth, Charlie Roberts, Alex Bell; Billy Meredith, Harold Halse, Jimmy Turnbull, Sandy Turnbull, George Wall. Bristol City (manager Harry Thickett): Harry Clay; Archie Annan, Joe Cottle; Pat Hanlin, Billy Wedlock, Arthur Spear; Fred Staniforth, Bob Hardy, Sam Gilligan, Andy Burton, Frank Hilton. The page prints the XIs under swapped headings; assigned by the scorer and the managers. United's route: Brighton and Hove Albion 1-0, Everton 1-0, Blackburn Rovers 6-1, Burnley 3-2 away, semi-final Newcastle United 1-0. City's route: Southampton 1-1 and 2-0, Bury 2-2 and 1-0, Norwich City 2-0, Glossop North End 0-0 and 1-0, semi-final Derby County 1-1 and 2-1. Manchester United's first FA Cup."
+  }
+]
