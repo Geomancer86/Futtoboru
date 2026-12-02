@@ -1,0 +1,61 @@
+[
+ {
+  "club": "borussia-monchengladbach",
+  "players": [
+   "wolfgang-kneib-1952",
+   "frank-schaffer-1952",
+   "winfried-schafer-1950",
+   "wilfried-hannes-1957",
+   "norbert-ringels-1956",
+   "lothar-matthaus-1865",
+   "christian-kulik-1952",
+   "carsten-nielsen-1955",
+   "karl-del-haye-1955",
+   "harald-nickel-1953",
+   "ewald-lienen-1953",
+   "steen-thychosen-1958",
+   "ralf-bodeker-1958",
+   "jurgen-fleer-1957"
+  ],
+  "notes": "R-207: XIs of the 1980 UEFA Cup final (3-2, 0-1 v Eintracht Frankfurt; manager Jupp Heynckes, captain Christian Kulik); substitutes Steen Thychosen, Ralf Boedeker, Karl Del'Haye."
+ },
+ {
+  "club": "eintracht-frankfurt",
+  "players": [
+   "jurgen-pahl-1956",
+   "willi-neuberger-1946",
+   "bruno-pezzey-1955",
+   "charly-korbel-1865",
+   "horst-ehrmantraut-1955",
+   "werner-lorant-1948",
+   "ronny-borchers-1865",
+   "bernd-nickel-1949",
+   "cha-bum-kun-1953",
+   "harald-karger-1956",
+   "bernd-holzenbein-1946",
+   "norbert-nachtweih-1957",
+   "wolfgang-trapp-1957",
+   "fred-schaub-1960"
+  ],
+  "notes": "R-207: XIs of the 1980 UEFA Cup final (2-3, 1-0 v Gladbach, winners on away goals; manager Friedel Rausch, captain Bernd Hoelzenbein); Norbert Nachtweih and Wolfgang Trapp on in leg 1, Fred Schaub on 77' in leg 2."
+ },
+ {
+  "club": "madrid-fc",
+  "players": [
+   "mariano-garcia-remon-1950",
+   "andres-sabido-1957",
+   "jose-antonio-camacho-1955",
+   "pirri-madrid-fc-1865",
+   "gregorio-benito-real-madrid-1865",
+   "vicente-del-bosque-1950",
+   "juanito-1954",
+   "angel-real-madrid-1865",
+   "santillana-1952",
+   "uli-stielike-1954",
+   "laurie-cunningham-1956",
+   "francisco-garcia-hernandez-1954",
+   "roberto-martinez-real-madrid-1865"
+  ],
+  "notes": "R-207: XI of the 1980 Copa del Rey final (6-1 v Castilla; manager Vujadin Boskov, captain Pirri); Francisco Garcia Hernandez on 63', Roberto Martinez on 82'."
+ }
+]
