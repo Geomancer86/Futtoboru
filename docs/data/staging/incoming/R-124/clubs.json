@@ -1,0 +1,201 @@
+[
+  {
+    "id": "as-roma",
+    "name": "Roma",
+    "fullName": "Associazione Sportiva Roma",
+    "founded": 1927,
+    "origin": "merger",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AS_Roma",
+      "https://en.wikipedia.org/wiki/Campo_Testaccio",
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Divisione_Nazionale"
+    ],
+    "notes": "R-124: Founded in spring 1927 (infobox 7 June 1927) on the initiative of Italo Foschi, a Fascist party figure, by merging Roman FC, SS Alba-Audace and Fortitudo-Pro Roma so that the capital had a club to rival the northern giants; all three founders had been relegated, and the FIGC gave Roma a wild card for the Divisione Nazionale. Colours carmine red and golden yellow ('I Giallorossi'). 1927-28 at the Motovelodromo Appio (Alba-Audace's), then Campo Testaccio (opened 3 Nov 1929) until 1940. Finishes: 1927-28 Group B 8th (18 points), 1928-29 Group A 3rd (40), 1929-30 6th (36), 1930-31 2nd to Juventus (51; Rodolfo Volk top scorer), 1931-32 3rd (40), 1932-33 5th (39), 1933-34 5th (40), 1934-35 4th (35; Enrique Guaita top scorer, 28), 1935-36 one point behind Bologna under Luigi Barbesino. Captain Attilio Ferraris IV; Guido Masetti and Fulvio Bernardini key men."
+  },
+  {
+    "id": "acf-fiorentina",
+    "name": "Fiorentina",
+    "fullName": "Associazione Calcio Fiorentina",
+    "founded": 1926,
+    "origin": "merger",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ACF_Fiorentina",
+      "https://en.wikipedia.org/wiki/Stadio_Artemio_Franchi_(Florence)",
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Divisione_Nazionale",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Serie_A"
+    ],
+    "notes": "R-124: Founded in autumn 1926 (infobox 29 August 1926) by Luigi Ridolfi Vay da Verrazzano, merging CS Firenze and PG Libertas to give Florence a club that could rival the northern sides. Three seasons in the lower leagues after a rough start, then Serie A from 1931 (the page's text; 1928-29 Divisione Nazionale Group B 16th with 12 points). Stadio Giovanni Berta opened 1931 (see stadio-giovanni-berta-florence); signed the Uruguayan striker Pedro Petrone, joint Serie A top scorer 1931-32 (25). Serie A finishes: 1931-32 4th (39 points), 1932-33 5th (39), 1933-34 6th (36), 1934-35 3rd (39)."
+  },
+  {
+    "id": "ssc-napoli",
+    "name": "Napoli",
+    "fullName": "Associazione Calcio Napoli",
+    "founded": 1926,
+    "origin": "merger",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SSC_Napoli",
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Divisione_Nazionale",
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Serie_A"
+    ],
+    "notes": "R-124: Formed as Associazione Calcio Napoli on 25 August 1926 under the president Giorgio Ascarelli as the renamed Internaples (formed October 1922 when Naples FBC merged with US Internazionale Napoli, see internazionale-napoli); pressure to 'Italianize' clubs a likely factor. Sky-blue shirts and white shorts. Reached the 1925-26 Lega Sud final, which earned a Divisione Nazionale place. First season 1926-27: 0 wins, 1 draw, 17 defeats, 7-61, 1 point, then readmitted by the FIGC; moved from Terme di Agnano to the Stadio Militare dell'Arenaccia in 1926, then Stadio Vesuvio/Giorgio Ascarelli (see stadio-giorgio-ascarelli-naples). William Garbutt managed in the early 1930s. Serie A finishes: 1929-30 5th (37 points), 1930-31 6th (37), 1931-32 9th (35), 1932-33 3rd (42, level with Bologna), 1933-34 3rd (46), 1934-35 7th (29)."
+  },
+  {
+    "id": "ripensia-timisoara",
+    "name": "Ripensia",
+    "fullName": "Fotbal Club Ripensia Timisoara",
+    "founded": 1928,
+    "origin": "other",
+    "country": "romania",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ripensia_Timi%C8%99oara"
+    ],
+    "notes": "R-124: Founded on 21 October 1928 in Timisoara by Dr Cornel Lazar; also called Ripi. Romanian league champions 1932-33, 1934-35, 1935-36 and 1937-38; Romanian Cup winners 1933-34 and 1935-36. Historic home Electrica (now UMT). Dissolved in 1948 under the communist regime (merged into Electrica Timisoara); re-established in 2012. Stefan Dobay and Rudolf Burger among its greats (Burger coached it 1939-40); eight of its men were in Romania's 1934 World Cup squad."
+  },
+  {
+    "id": "zamalek-sc",
+    "name": "Zamalek",
+    "fullName": "Zamalek Sporting Club",
+    "founded": 1911,
+    "origin": "other",
+    "country": "egypt",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zamalek_SC"
+    ],
+    "notes": "R-124: Founded on 5 January 1911 in Cairo as the 'Kasr el-nil club' (a 1912 newspaper report says Cairo International Sports Club). Grounds: land of the former water company on Boulak (now 26 July) Street, the Bulaq stadium, then from winter 1924 the Nile's west bank west of Gezira (now El-Balloon Theater site); new headquarters opened October 1928. Won the Sultan Hussein Cup 1921 and 1922, the first Egypt Cup 1922, Cairo League 1928-29, 1929-30, 1931-32 and 1933-34, King Fouad Cup 1925 and 1934, Egypt Cup 1931-32 (2-1 v Al Ahly) and 1934-35 (3-0 v Al Ahly). Renamed Nady Farouk El Awal in 1941 under royal sponsorship. Seven men in Egypt's 1934 World Cup squad, six in the 1936 Olympic squad."
+  },
+  {
+    "id": "al-ahly",
+    "name": "Al Ahly",
+    "fullName": "Al Ahly Sporting Club",
+    "founded": 1907,
+    "origin": "other",
+    "country": "egypt",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al_Ahly_SC"
+    ],
+    "notes": "R-124: Founded on 24 April 1907 in Cairo; Omar Lotfy, a law student and president of the High School Students Club, is credited with the idea. First president Alfred Mitchell-Innes (a British adviser to the Ministry of Finance), succeeded on 2 April 1908 by Aziz Ezzat, the first Egyptian president. Official opening of the main building 26 February 1909; first stadium Al-Hawsh ('the courtyard') built that year, later Mokhtar El-Tetsh Stadium. First Sultan Hussein Cup 1923 (v Zamalek; seven wins, a record, to the last edition of 1938), first King Farouk (Egypt) Cup 1924 (4-1 v El Sekka El Hadid), Cairo League 1936-37 and 1937-38."
+  },
+  {
+    "id": "lyn-fotball",
+    "name": "Lyn",
+    "fullName": "Lyn Fotball",
+    "founded": 1896,
+    "origin": "other",
+    "country": "norway",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lyn_Fotball"
+    ],
+    "notes": "R-124: Founded on 3 March 1896 at St. Hanshaugen, Oslo. Norwegian Cup winners four times in a row 1908-11; Oslo champions 1915, 1917, 1922, 1926, 1930, 1935, 1936 and 1937. Six Lyn men (Jorgen Juve, the captain, Arne Brustad among them) were in the Norway team that took bronze at the 1936 Olympics. Plays at Bislett today (the page names it as the current home, not the 1930s ground)."
+  },
+  {
+    "id": "odds-ballklubb",
+    "name": "Odd",
+    "fullName": "Odds Ballklubb",
+    "founded": 1894,
+    "origin": "other",
+    "country": "norway",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Odds_Ballklubb"
+    ],
+    "notes": "R-124: Skien club; the page gives 31 March 1894 as the founding date of the football department. Norwegian Cup winners 1903, 1904, 1905, 1906, 1913, 1915, 1919, 1922, 1924, 1926 and 1931 (the page lists none for 1900 or 1934). Home today Skagerak Arena (12,000); the 1930s ground is not on the page."
+  },
+  {
+    "id": "pogon-lwow",
+    "name": "Pogon Lwow",
+    "fullName": "Pogon Lwow",
+    "founded": 1904,
+    "origin": "school",
+    "country": "poland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pogo%C5%84_Lw%C3%B3w"
+    ],
+    "notes": "R-124: Founded in spring 1904 in Lwow (then Lemberg, Austria-Hungary) as a sports-gymnastics club at the city's Fourth High School, inspired by the gymnastics teacher Dr Eugeniusz Piasecki. Polish champions 1922, 1923, 1925 and 1926; runners-up 1932, 1933 and 1935 (Ekstraklasa 1930 7th, 1931 4th, 1934 6th, 1936 6th, 1937 6th, 1938 5th, 1939 unfinished, 3rd in August). Ground: Marshal Edward Rydz-Smigly Sports Park, Jan Kilinski Street, Lwow, about 10,000. Competitions stopped in September 1939; the club was disbanded in 1945 after Lwow went to the Soviet Union. Michal Matyas top scorer of 1935 (22 of its 55 league goals), Jan Wasiewicz midfielder, Spirydion Albanski goalkeeper."
+  },
+  {
+    "id": "legia-warszawa",
+    "name": "Legia Warszawa",
+    "fullName": "Wojskowy Klub Sportowy Legia Warszawa",
+    "founded": 1916,
+    "origin": "other",
+    "country": "poland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Legia_Warsaw"
+    ],
+    "notes": "R-124: Formed between 5 and 15 March 1916 (infobox 14 March) as Druzyna Sportowa Legia, the football club of the Polish Legions; reactivated on 14 March 1920 as Wojskowy Klub Sportowy Warszawa (Legia from 1922 or 1923, the page gives both). Warsaw A-class until 1927, then the new Polish league (debut 6-1 at Lodz). The Polish Army Stadium on Lazienkowska Street opened in 1930 after three years of construction. 1930 missed the title by three points, 1931 by one; 1935 one point above relegated Cracovia; 1938 withdrew to play friendlies after the play-offs."
+  },
+  {
+    "id": "polonia-warszawa",
+    "name": "Polonia Warszawa",
+    "fullName": "Klub Sportowy Polonia Warszawa",
+    "founded": 1911,
+    "origin": "school",
+    "country": "poland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Polonia_Warsaw"
+    ],
+    "notes": "R-124: Formed on 19 November 1911 as a union of several gymnasium school teams (name proposed by Waclaw 'Denhoff' Czarnocki); first match that day, 3-4 v Korona Warsaw; officially registered 15 October 1915 under German occupation; first derby with Legia 29 April 1917 (1-1). Second in the first Polish championship season (1921), joint champions in 1926 (the page's wording), best Polish club of 1938. Own stadium at 6 Konwiktorska Street built 1925-28 (damaged in the Warsaw Uprising, rebuilt by the 1950s). Polish champions 1946."
+  },
+  {
+    "id": "wisla-krakow",
+    "name": "Wisla Krakow",
+    "fullName": "Towarzystwo Sportowe Wisla Krakow",
+    "founded": 1906,
+    "origin": "school",
+    "country": "poland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wis%C5%82a_Krak%C3%B3w"
+    ],
+    "notes": "R-124: Founded in 1906 in Krakow by students of the Second Practical School, inspired by their professor Tadeusz Lopuszanski. Won the first league decider at Katowice in autumn 1927 (2-0 over 1. FC Kattowitz), champion 1927 and 1928 per the honours list (the page does not list 1936 as a title but as a runners-up place). The Henryk Reyman Stadium on Reymonta Street dates from 1953, so it was not the 1930s ground. Operated secretly under the German occupation."
+  },
+  {
+    "id": "cracovia",
+    "name": "Cracovia",
+    "fullName": "Krakowski Klub Sportowy Cracovia",
+    "founded": 1906,
+    "origin": "other",
+    "country": "poland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cracovia_(football_club)"
+    ],
+    "notes": "R-124: Founded on 13 June 1906 in Krakow. Polish champions 1921 (the first championship), 1930, 1932 and 1937 (and 1948). Plays at the Jozef Pilsudski Cracovia Stadium (15,016 today; the 1930s ground is not on the page). Wilhelm Gora is among its notable Polish players."
+  },
+  {
+    "id": "warta-poznan",
+    "name": "Warta Poznan",
+    "fullName": "Klub Sportowy Warta Poznan",
+    "founded": 1912,
+    "origin": "other",
+    "country": "poland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Warta_Pozna%C5%84"
+    ],
+    "notes": "R-124: Established on 15 June 1912 in Poznan. First Polish title in 1929 under the Hungarian coach Bela Furst (15 wins in 24 league matches, 33 goals conceded, the fewest). No 1930s title: third in 1932, 1935 and 1936, second in 1938. The city gave Warta large sports grounds in 1920 (Edmund Szyc Stadium, the Ogrodek ground). Friedrich Scherfke played 1925-39 and shared the 1932 top-scorer title (15 goals with Kajetan Kryszkiewicz)."
+  },
+  {
+    "id": "ruch-chorzow",
+    "name": "Ruch Chorzow",
+    "fullName": "Klub Sportowy Ruch Chorzow",
+    "founded": 1920,
+    "origin": "other",
+    "country": "poland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruch_Chorz%C3%B3w"
+    ],
+    "notes": "R-124: Founded on 20 April 1920 in Bismarckhutte (Hajduki) as KS Ruch Bismarkhuta (1920-23; Chorzow from 1923 per the page's naming). Polish champions 1933, 1934, 1935, 1936 and 1938; Teodor Peterek and Gerard Wodarz, with Ernst Wilimowski (joined in winter 1933), were 'the three kings' of the 1934, 1935, 1936 and 1938 titles. The stadium (9,300 today) was built in 1934-35."
+  },
+  {
+    "id": "sport-boys",
+    "name": "Sport Boys",
+    "fullName": "Club Sport Boys Association",
+    "founded": 1927,
+    "origin": "other",
+    "country": "peru",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sport_Boys"
+    ],
+    "notes": "R-124: Founded on 28 July 1927 in Callao by a group of young fans helping Gualberto Lizarraga start his own club (the page gives no origin of the name). Peruvian champions 1935, 1937 and 1958. Home Estadio Miguel Grau (17,000 today). Jorge and Teodoro Alcalde and Segundo Castillo were in Peru's 1936 Olympic squad with the club printed on the squad page."
+  }
+]

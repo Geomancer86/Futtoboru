@@ -1,0 +1,287 @@
+[
+  {
+    "id": "press-1926-0825-napoli-founded-1926",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-08-25",
+    "effective": "1926-08-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-0825-napoli-founded-1926",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SSC_Napoli"
+    ],
+    "notes": "Associazione Calcio Napoli formed on 25 August 1926 as the renamed Internaples, president Giorgio Ascarelli. First Divisione Nazionale season 1926-27: 0 wins, 1 draw, 17 losses, 7-61, 1 point, then readmitted by the FIGC."
+  },
+  {
+    "id": "press-1926-0829-fiorentina-founded-1926",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-08-29",
+    "effective": "1926-08-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-0829-fiorentina-founded-1926",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ACF_Fiorentina"
+    ],
+    "notes": "Associazione Calcio Fiorentina founded (infobox 29 August 1926; the article text says autumn 1926) by the marquis Luigi Ridolfi Vay da Verrazzano from CS Firenze and PG Libertas. Serie A from 1931."
+  },
+  {
+    "id": "press-1927-0607-roma-founded-1927",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-06-07",
+    "effective": "1927-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-0607-roma-founded-1927",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AS_Roma",
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Divisione_Nazionale"
+    ],
+    "notes": "Associazione Sportiva Roma founded (infobox 7 June 1927; the text says spring 1927) on Italo Foschi's initiative by merging Roman FC, Alba-Audace and Fortitudo-Pro Roma at the end of the 1926-27 season, by Fascist pressure (Alba-Audace and Roman FC had been 'forced by fascist authorities to merge into Fortitudo-Pro Roma'); the FIGC gave the new club a wild card for the Divisione Nazionale."
+  },
+  {
+    "id": "press-1927-torino-champion-revoked-1927",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-06-30",
+    "effective": "1927-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-torino-champion-revoked-1927",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Divisione_Nazionale"
+    ],
+    "notes": "Divisione Nazionale 1926-27 (the first season after the Viareggio Charter): two groups of ten, the top three of each into a six-club final round. Torino won the final round (14 points) but the title was revoked during the following season for alleged match fixing in a derby against Juventus; the page lists the champion as 'not awarded'. Group A: Juventus 18 12-3-3 44-10 27; Internazionale 18 12-3-3 49-22 27; Genoa 18 10-4-4 37-15 24; Casale 18 9-3-6 24-22 21; Pro Vercelli 18 7-6-5 27-22 20; Modena 18 6-6-6 21-27 18; Brescia 18 6-3-9 28-35 15; Hellas Verona 18 6-3-9 19-35 15; Alba-Audace Roma 18 5-2-11 25-32 12; Napoli 18 0-1-17 7-61 1. Group B: Torino 18 12-2-4 52-25 26; Milan 18 11-2-5 41-27 24; Bologna 18 11-2-5 38-26 24; Alessandria 18 9-3-6 42-24 21; Livorno 18 9-2-7 32-28 20; Sampierdarenese 18 9-2-7 31-36 20; Padova 18 7-1-10 29-44 15; Andrea Doria 18 5-3-10 16-31 13; Cremonese 18 6-0-12 19-35 12; Fortitudo-Pro Roma 18 2-1-15 18-42 5. Final round: Torino 10 7-0-3 17-15 14; Bologna 10 5-2-3 14-6 12; Juventus 10 5-1-4 24-13 11; Genoa 10 4-1-5 15-21 9; Internazionale 10 3-2-5 13-16 8; Milan 10 2-2-6 13-25 6. (Club P W-D-L GF-GA Pts.) Top scorer Anton Powolny (Internazionale, 22); Libonatti (Torino) 21, Gino Rossetti (Torino) 19. Alba-Audace and Fortitudo-Pro Roma merged into the new Roma; Napoli, Cremonese later readmitted."
+  },
+  {
+    "id": "press-1928-torino-champion-1928",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-06-30",
+    "effective": "1928-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-torino-champion-1928",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1927%E2%80%9328_Divisione_Nazionale"
+    ],
+    "notes": "Torino champions of 1927-28 (14 matches in the final round: 8 wins, 3 draws, 3 defeats, 33-18, 19 points), top scorer Julio Libonatti (Torino, 35). Two groups of eleven, the top four of each into an eight-club final. Group A: Torino 20 14-2-4 78-19 30; Genoa 20 13-3-4 42-21 29; Alessandria 20 12-4-4 59-20 28; Milan 20 10-6-4 35-23 26; Brescia 20 9-3-8 30-37 21; Pro Vercelli 20 7-4-9 29-27 18; Cremonese 20 7-3-10 33-34 17; Padova 20 7-3-10 24-36 17; Napoli 20 5-5-10 23-54 15; Lazio 20 4-3-13 17-45 11; Reggiana 20 1-6-13 23-77 8. Group B: Bologna 20 10-7-3 44-16 27; Juventus 20 9-6-5 37-24 24; Casale 20 8-8-4 35-27 24; Internazionale 20 9-6-5 40-32 24; Modena 20 7-8-5 39-28 22; Novara 20 8-5-7 28-29 21; Pro Patria 20 8-4-8 30-34 20; Roma 20 6-6-8 31-30 18; Livorno 20 7-3-10 32-37 17; La Dominante 20 4-6-10 26-40 14; Hellas Verona 20 2-5-13 21-66 9. Final round: Torino 14 8-3-3 33-18 19; Genoa 14 7-3-4 30-27 17; Alessandria 14 6-4-4 31-25 16; Juventus 14 7-2-5 23-17 16; Bologna 14 5-5-4 28-18 15; Milan 14 5-4-5 21-24 14; Internazionale 14 5-1-8 27-37 11; Casale 14 1-2-11 14-41 4. (Club P W-D-L GF-GA Pts.) The page is flagged as needing more citations."
+  },
+  {
+    "id": "press-1929-bologna-champion-1929",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-06-30",
+    "effective": "1929-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-bologna-champion-1929",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Divisione_Nazionale"
+    ],
+    "notes": "Bologna champions of 1928-29 (second title), the last Divisione Nazionale: 32 clubs in two non-geographical groups of sixteen (30 matches each), the winners Bologna (Group B) and Torino (Group A) meeting in a two-legged final. As printed: Bologna won the first leg 3-1 and lost the second (0-1), level on 2 points each, and a tie-break played in Rome was won 1-0 by Bologna (venues and dates not on the page). Group A: Torino 30 21-6-3 115-31 48; Milan 30 18-6-6 64-34 42; Roma 30 17-6-7 71-34 40; Alessandria 30 16-8-6 64-47 40; Pro Patria 30 15-6-9 68-52 36; Modena 30 14-7-9 59-51 35; Livorno 30 13-6-11 61-62 32; Padova 30 11-8-11 53-58 30; Triestina 30 12-5-13 60-68 29; Casale 30 8-7-15 59-72 23; La Dominante 30 8-7-15 38-68 23; Novara 30 8-7-15 40-77 23; Bari 30 6-10-14 38-61 22; Atalanta 30 6-9-15 27-53 21; Prato 30 7-5-18 36-63 19; Legnano 30 7-4-19 33-68 18. Group B (Fiumana 15 after a 1-point deduction): Bologna 30 22-5-3 84-32 49; Juventus 30 16-9-5 76-25 41; Brescia 30 18-5-7 67-35 41; Genova 1893 30 17-5-8 71-35 39; Pro Vercelli 30 16-6-8 71-40 38; Ambrosiana 30 16-3-11 95-38 35; Cremonese 30 14-5-11 46-43 33; Lazio 30 13-3-14 47-39 29; Napoli 30 11-7-12 61-64 29; Biellese 30 11-6-13 34-56 28; Venezia 30 10-5-15 53-65 25; Pistoiese 30 9-7-14 36-65 25; Hellas Verona 30 10-5-15 32-73 25; Fiumana 30 4-8-18 32-73 15; Reggiana 30 3-7-20 51-103 13; Fiorentina 30 5-2-23 26-96 12. (Club P W-D-L GF-GA Pts.) Top scorers Gino Rossetti (Torino, 36), Giuseppe Meazza (Ambrosiana, 33), Angelo Schiavio (Bologna, 30). The page's own columns do not balance (Group A goals for 886, against 899; Group B wins 195, losses 197), staged as printed. Italy's Mitropa Cup places were settled by a Juventus-Milan and an Inter-Genoa play-off; a Lazio-Napoli qualifier (2-2 a.e.t.) was void and both clubs entered the first Serie A."
+  },
+  {
+    "id": "press-1930-ambrosiana-champion-1930",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-06-30",
+    "effective": "1930-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-ambrosiana-champion-1930",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1929%E2%80%9330_Serie_A",
+      "https://en.wikipedia.org/wiki/%C3%81rp%C3%A1d_Weisz",
+      "https://en.wikipedia.org/wiki/Giuseppe_Meazza"
+    ],
+    "notes": "First Serie A season: 18 clubs in one nationwide round-robin (34 matches, two points for a win), Ambrosiana (Inter) champions with 50 points under Arpad Weisz, their third title; Genoa 48 and Juventus 45 followed. Padova and Cremonese relegated. Top scorer Giuseppe Meazza (Ambrosiana, 31). Table (club P W-D-L GF-GA Pts): Ambrosiana 34 22-6-6 85-38 50; Genoa 34 20-8-6 63-36 48; Juventus 34 19-7-8 56-31 45; Torino 34 16-7-11 52-31 39; Napoli 34 14-9-11 61-51 37; Roma 34 15-6-13 73-52 36; Bologna 34 14-8-12 56-46 36; Alessandria 34 14-8-12 55-49 36; Pro Vercelli 34 12-9-13 52-60 33; Brescia 34 13-7-14 45-56 33; Milan 34 11-10-13 52-48 32; Modena 34 11-8-15 48-55 30; Pro Patria 34 12-6-16 46-64 30; Livorno 34 12-5-17 51-79 29; Lazio 34 10-8-16 49-50 28; Triestina 34 11-6-17 42-78 28; Padova 34 11-4-19 52-78 26; Cremonese 34 4-8-22 31-83 16. Ambrosiana and Genoa qualified for the 1930 Mitropa Cup. The page's goals columns do not balance (969 for, 985 against); staged as printed."
+  },
+  {
+    "id": "press-1931-juventus-champion-1931",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-06-30",
+    "effective": "1931-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-juventus-champion-1931",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930%E2%80%9331_Serie_A",
+      "https://en.wikipedia.org/wiki/Carlo_Carcano"
+    ],
+    "notes": "Juventus champions of Serie A 1930-31 (third title, the first of five in a row) with 55 points under Carlo Carcano; Roma second with 51 (the capital's first challenge), Bologna 48. Livorno and Legnano relegated. Top scorer Rodolfo Volk (Roma): 29 in the table, 28 in the infobox. Table (club P W-D-L GF-GA Pts): Juventus 34 25-5-4 79-37 55; Roma 34 22-7-5 87-31 51; Bologna 34 21-6-7 81-33 48; Genova 1893 34 22-3-9 58-47 47; Ambrosiana 34 15-8-11 60-45 38; Napoli 34 18-1-15 54-49 37; Torino 34 14-8-12 52-43 36; Lazio 34 15-5-14 45-44 35; Brescia 34 13-8-13 51-55 34; Pro Vercelli 34 13-7-14 60-60 33; Modena 34 14-5-15 61-66 33; Milan 34 12-7-15 48-53 31; Alessandria 34 10-6-18 52-67 26; Triestina 34 8-9-17 32-55 25; Pro Patria 34 8-7-19 37-61 23; Casale 34 8-5-21 31-64 21; Livorno 34 6-8-20 34-71 20; Legnano 34 6-7-21 30-71 19."
+  },
+  {
+    "id": "press-1932-juventus-champion-1932",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-06-30",
+    "effective": "1932-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-juventus-champion-1932",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Serie_A",
+      "https://en.wikipedia.org/wiki/Carlo_Carcano"
+    ],
+    "notes": "Juventus champions of Serie A 1931-32 (fourth title) with 54 points, 4 ahead of Bologna; Roma third, Fiorentina fourth in their first Serie A season. Brescia (after a relegation play-off lost to Bari, 2-1 in Bologna) and Modena relegated. Joint top scorers Pedro Petrone (Fiorentina) and Angelo Schiavio (Bologna), 25. Table (club P W-D-L GF-GA Pts): Juventus 34 24-6-4 89-38 54; Bologna 34 21-8-5 85-33 50; Roma 34 16-8-10 53-42 40; Fiorentina 34 16-7-11 54-35 39; Milan 34 15-9-10 57-40 39; Ambrosiana-Inter 34 15-8-11 67-52 38; Alessandria 34 15-8-11 66-53 38; Torino 34 14-9-11 64-53 37; Napoli 34 13-9-12 48-46 35; Pro Patria 34 9-13-12 37-55 31; Genova 1893 34 11-8-15 48-56 30; Casale 34 12-4-18 51-67 28; Lazio 34 10-7-17 45-53 27; Triestina 34 8-11-15 42-61 27; Pro Vercelli 34 10-7-17 35-54 27; Bari 34 9-7-18 36-64 25; Brescia 34 8-9-17 31-60 25; Modena 34 7-8-19 41-87 22."
+  },
+  {
+    "id": "press-1933-juventus-champion-1933",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-06-30",
+    "effective": "1933-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-juventus-champion-1933",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Serie_A",
+      "https://en.wikipedia.org/wiki/Carlo_Carcano"
+    ],
+    "notes": "Juventus champions of Serie A 1932-33 (fifth title) with 54 points; Ambrosiana-Inter 46, Bologna and Napoli 42. Bari and Pro Patria relegated. Top scorer Felice Borel (Juventus, 29). Table (club P W-D-L GF-GA Pts): Juventus 34 25-4-5 83-23 54; Ambrosiana-Inter 34 19-8-7 80-53 46; Bologna 34 15-12-7 69-33 42; Napoli 34 18-6-10 64-38 42; Roma 34 14-11-9 58-35 39; Fiorentina 34 16-7-11 48-38 39; Torino 34 14-8-12 65-54 36; Genova 1893 34 13-8-13 58-60 34; Triestina 34 14-6-14 41-56 34; Lazio 34 12-9-13 42-44 33; Milan 34 11-10-13 57-62 32; Pro Vercelli 34 13-3-18 42-58 29; Palermo 34 11-7-16 28-58 29; Padova 34 8-12-14 43-55 28; Alessandria 34 10-8-16 42-60 28; Casale 34 9-6-19 35-75 24; Bari 34 8-6-20 40-68 22; Pro Patria 34 8-5-21 46-71 21."
+  },
+  {
+    "id": "press-1934-juventus-champion-1934",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-06-30",
+    "effective": "1934-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-juventus-champion-1934",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Serie_A",
+      "https://en.wikipedia.org/wiki/Carlo_Carcano",
+      "https://en.wikipedia.org/wiki/Gianpiero_Combi"
+    ],
+    "notes": "Juventus champions of Serie A 1933-34 (sixth title, fourth in a row under Carlo Carcano) with 53 points; Ambrosiana-Inter 49, Napoli 46. Padova, Genoa and Casale relegated. Top scorer Felice Borel (Juventus): 31 in the table, 32 in the infobox. Table (club P W-D-L GF-GA Pts): Juventus 34 23-7-4 88-31 53; Ambrosiana-Inter 34 20-9-5 66-24 49; Napoli 34 19-8-7 46-30 46; Bologna 34 16-10-8 53-33 42; Roma 34 16-8-10 56-32 40; Fiorentina 34 12-12-10 46-53 36; Pro Vercelli 34 12-10-12 41-37 34; Livorno 34 11-12-11 47-45 34; Milan 34 12-9-13 50-49 33; Lazio 34 11-9-14 48-66 31; Triestina 34 10-10-14 38-40 30; Brescia 34 11-7-16 39-47 29; Torino 34 9-11-14 47-57 29; Alessandria 34 12-5-17 43-54 29; Palermo 34 10-9-15 39-51 29; Padova 34 9-9-16 32-49 27; Genova 1893 34 8-8-18 33-55 24; Casale 34 4-9-21 32-91 17."
+  },
+  {
+    "id": "press-1935-juventus-champion-1935",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-06-30",
+    "effective": "1935-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1935-juventus-champion-1935",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934%E2%80%9335_Serie_A",
+      "https://en.wikipedia.org/wiki/Carlo_Carcano"
+    ],
+    "notes": "Juventus champions of Serie A 1934-35 (seventh title, fifth in a row) with 44 points in a 16-club, 30-match season; Ambrosiana-Inter 42, Fiorentina 39; both top two went to the 1935 Mitropa Cup. Carcano was removed in December 1934 (his page), so the title was not won by him throughout. Livorno and Pro Vercelli relegated. Top scorer Enrique Guaita (Roma, 28). Table (club P W-D-L GF-GA Pts): Juventus 30 18-8-4 45-22 44; Ambrosiana-Inter 30 15-12-3 58-24 42; Fiorentina 30 15-9-6 39-23 39; Roma 30 14-7-9 63-38 35; Lazio 30 13-6-11 55-46 32; Bologna 30 11-8-11 46-34 30; Napoli 30 10-9-11 39-38 29; Alessandria 30 12-5-13 44-48 29; Palermo 30 9-11-10 27-34 29; Milan 30 8-11-11 36-38 27; Triestina 30 11-5-14 33-44 27; Brescia 30 10-7-13 29-45 27; Sampierdarenese 30 9-8-13 29-42 26; Torino 30 8-9-13 37-45 25; Livorno 30 8-8-14 28-54 24; Pro Vercelli 30 5-5-20 21-54 15."
+  }
+]
