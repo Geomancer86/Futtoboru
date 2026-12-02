@@ -818,6 +818,8 @@ public class FuttoboruGameEngine {
         // D31 / G-12a: the AI clubs fix their friendlies (Mondays of the playing season), before the clashes check
         step("friendlies.ai", () -> new com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger(gameInstance)
                 .arrangeAiFriendlies());
+        // GATE-02: the AI clubs review their admission (Mondays), through the same GatePrice step the player uses
+        step("gate.ai", () -> com.rndmodgames.futtoboru.engine.finances.AiGatePrices.weekly(gameInstance.getCurrentGame()));
 
         step("clubs.matches", () -> {
             for (Club currentClub : gameInstance.getCurrentGame().getAllClubs()) {

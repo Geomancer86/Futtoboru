@@ -81,7 +81,7 @@ public final class GateBook {
         minPerDay = Math.min(Math.max(minPerDay, 1), maxPerDay);
         long until = Math.max(0, ChronoUnit.DAYS.between(today != null ? today : day, day));
         int days = (int) Math.min(SELLING_DAYS, until + 1);
-        BigDecimal admission = ClubEconomy.pounds(GatePrice.pence(home, economy, match.getMatchType()));
+        BigDecimal admission = ClubEconomy.pounds(GatePrice.matchPence(home, economy, match));
         int least = Math.min(ceiling, days * minPerDay);
         int most = Math.min(ceiling, days * maxPerDay);
         return new ExpectedGate(pounds(admission, least), pounds(admission, most));
@@ -146,7 +146,11 @@ public final class GateBook {
         Match probe = new Match();
         probe.setMatchType(matchType);
         probe.setHomeClubId(home.getId());
-        probe.setMatchDateTime(today.plusDays(SELLING_DAYS - 1).atTime(FriendlyArranger.KICK_OFF_HOUR, 0));
+        LocalDate day = today.plusDays(SELLING_DAYS - 1);
+        while (Holidays.isHoliday(day)) {
+            day = day.plusDays(1); // the panel shows the ordinary day; a holiday is a step up (GATE-02)
+        }
+        probe.setMatchDateTime(day.atTime(FriendlyArranger.KICK_OFF_HOUR, 0));
         for (Match m : home.getScheduledMatches()) {
             if (m != null && m.getMatchType() != null && m.getMatchType() == matchType
                     && home.getId().equals(m.getHomeClubId()) && m.getMatchDateTime() != null
