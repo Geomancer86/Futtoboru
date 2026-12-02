@@ -1,0 +1,39 @@
+[
+  {
+    "club": "ac-milan",
+    "players": [
+      "sebastiano-rossi-1964",
+      "mauro-tassotti-1960",
+      "filippo-galli-1963",
+      "paolo-maldini-1968",
+      "christian-panucci-1973",
+      "zvonimir-boban-1968",
+      "demetrio-albertini-1971",
+      "marcel-desailly-1968",
+      "roberto-donadoni-1963",
+      "dejan-savicevic-1966",
+      "daniele-massaro-1961",
+      "stefano-nava-1969"
+    ],
+    "notes": "R-227: the 1994 Champions League final (XI and the used substitute; unused substitutes not staged) as printed on https://en.wikipedia.org/wiki/1994_UEFA_Champions_League_final."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "andoni-zubizarreta-1961",
+      "albert-ferrer-1970",
+      "pep-guardiola-1971",
+      "ronald-koeman-1963",
+      "miguel-angel-nadal-1966",
+      "jose-mari-bakero-1963",
+      "sergi-barjuan-fc-barcelona-1865",
+      "hristo-stoichkov-1966",
+      "guillermo-amor-1967",
+      "romario-1966",
+      "txiki-begiristain-1964",
+      "eusebio-sacristan-1964",
+      "quique-estebaranz-1965"
+    ],
+    "notes": "R-227: the 1994 Champions League final (XI and the two used substitutes; unused substitutes not staged) as printed on https://en.wikipedia.org/wiki/1994_UEFA_Champions_League_final."
+  }
+]
