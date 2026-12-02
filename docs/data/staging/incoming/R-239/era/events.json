@@ -1613,10 +1613,10 @@
   "scope": {
    "countries": [
     "brazil",
-    "france",
     "croatia",
-    "netherlands",
-    "england"
+    "england",
+    "france",
+    "netherlands"
    ]
   },
   "effects": [],
@@ -1700,5 +1700,2933 @@
    "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup"
   ],
   "notes": "R-239: the eight seeded teams of the 1998 World Cup were announced on 3 December 1997 at the Stade Vélodrome, Marseille; the group draw was conducted by Joseph Blatter, then FIFA general secretary (the page read prints no date for the group draw itself). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so line-ups, minutes, cards and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0901-world-cup-qualifier-moldova-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-09-01",
+  "effective": "1996-09-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "moldova"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0901-world-cup-qualifier-moldova-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres95.html",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 2, 1996-09-01: Moldova 0-3 England at Republic Stadium, Chisinau; attendance 9,500. Referee Koho (Finland); half-time 0-2. Goals: England: Nick Barmby 24'; Paul Gascoigne 25'; Alan Shearer 61'. England XI as RSSSF prints it (names in the printed order, 'on' minute for those who came on; positions and the player replaced are not printed): David Seaman, Gary Neville, Stuart Pearce, Gareth Southgate, Gary Pallister, Andy Hinchcliffe, David Beckham, Paul Gascoigne, David Batty (on 81'), Alan Shearer (c), Paul Ince, Nick Barmby, Matthew Le Tissier (on 81'). England's Group 2 result: first, 19 points (Italy 18), qualified directly. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1009-world-cup-qualifier-england-v-poland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-10-09",
+  "effective": "1996-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1009-world-cup-qualifier-england-v-poland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres95.html",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 2, 1996-10-09: England 2-1 Poland at Wembley Stadium, London; attendance 74,663. Referee Krug (Germany); half-time 2-1. Goals: Poland: Marek Citko 6'; England: Alan Shearer 24', 37'. England XI as RSSSF prints it (names in the printed order, 'on' minute for those who came on; positions and the player replaced are not printed): David Seaman, Gary Neville, Stuart Pearce, Andy Hinchcliffe, Gareth Southgate, Gary Pallister (on 62'), Paul Ince, David Beckham, Paul Gascoigne, Alan Shearer (c), Les Ferdinand, Steve McManaman. England's Group 2 result: first, 19 points (Italy 18), qualified directly. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1109-world-cup-qualifier-georgia-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-11-09",
+  "effective": "1996-11-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "georgia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1109-world-cup-qualifier-georgia-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres95.html",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 2, 1996-11-09: Georgia 0-2 England at Boris Paichadze Stadium, Tbilisi ('Tblisi' as printed); attendance 75,000. Referee Monteiro (Portugal); half-time 0-2. Goals: England: Teddy Sheringham 15'; Les Ferdinand 37'. England XI as RSSSF prints it (names in the printed order, 'on' minute for those who came on; positions and the player replaced are not printed): David Seaman, Andy Hinchcliffe, Sol Campbell, Gareth Southgate, Tony Adams (c), Paul Ince, David Beckham, Paul Gascoigne, Les Ferdinand, Ian Wright (on 81'), Teddy Sheringham, David Batty. England's Group 2 result: first, 19 points (Italy 18), qualified directly. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0212-world-cup-qualifier-england-v-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-02-12",
+  "effective": "1997-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0212-world-cup-qualifier-england-v-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres95.html",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 2, 1997-02-12: England 0-1 Italy at Wembley Stadium, London; attendance 75,055. Referee Puhl (Hungary); half-time 0-1. Goals: Italy: Gianfranco Zola 19'. England XI as RSSSF prints it (names in the printed order, 'on' minute for those who came on; positions and the player replaced are not printed): Ian Walker, Gary Neville, Stuart Pearce, Paul Ince, Sol Campbell, Graeme Le Saux, David Beckham, Matthew Le Tissier, Les Ferdinand (on 61'), Alan Shearer (c), David Batty, Ian Wright (on 89'), Steve McManaman, Paul Merson (on 77'). England's Group 2 result: first, 19 points (Italy 18), qualified directly. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0430-world-cup-qualifier-england-v-georgia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-04-30",
+  "effective": "1997-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "georgia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0430-world-cup-qualifier-england-v-georgia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres95.html",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 2, 1997-04-30: England 2-0 Georgia at Wembley Stadium, London; attendance 71,208. Referee Harrel (France); half-time 1-0. Goals: England: Teddy Sheringham 43'; Alan Shearer 90'. England XI as RSSSF prints it (names in the printed order, 'on' minute for those who came on; positions and the player replaced are not printed): David Seaman, Gary Neville, Graeme Le Saux, Sol Campbell, Tony Adams, Gareth Southgate (on 88'), Paul Ince, Jamie Redknapp (on 78'), David Beckham, David Batty, Alan Shearer (c), Teddy Sheringham, Robert Lee. England's Group 2 result: first, 19 points (Italy 18), qualified directly. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0531-world-cup-qualifier-poland-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-05-31",
+  "effective": "1997-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0531-world-cup-qualifier-poland-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres95.html",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 2, 1997-05-31: Poland 0-2 England at Slaski Stadium, Chorzow; attendance 35,000. Referee Meier (Switzerland); half-time 0-1. Goals: England: Alan Shearer 5'; Teddy Sheringham 90'. England XI as RSSSF prints it (names in the printed order, 'on' minute for those who came on; positions and the player replaced are not printed): David Seaman, Gary Neville, Graeme Le Saux, Gareth Southgate, Sol Campbell, Paul Ince, David Beckham, Philip Neville (on 88'), Paul Gascoigne, David Batty (on 17'), Alan Shearer (c), Teddy Sheringham, Robert Lee. England's Group 2 result: first, 19 points (Italy 18), qualified directly. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0910-world-cup-qualifier-england-v-moldova",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-09-10",
+  "effective": "1997-09-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "moldova"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0910-world-cup-qualifier-england-v-moldova",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres95.html",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 2, 1997-09-10: England 4-0 Moldova at Wembley Stadium, London; attendance 74,102. Referee Nilsson (Sweden); half-time 1-0. Goals: England: Paul Scholes 28'; Ian Wright 46', 90'; Paul Gascoigne 81'. England XI as RSSSF prints it (names in the printed order, 'on' minute for those who came on; positions and the player replaced are not printed): David Seaman (c), Gary Neville, Philip Neville, Gareth Southgate, Sol Campbell, David Batty, David Beckham, Stuart Ripley (on 68'), Nicky Butt (on 76'), Paul Gascoigne, Les Ferdinand, Stan Collymore (on 83'), Ian Wright, Paul Scholes. England's Group 2 result: first, 19 points (Italy 18), qualified directly. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1011-world-cup-qualifier-italy-v-england",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-11",
+  "effective": "1997-10-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1011-world-cup-qualifier-italy-v-england",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.rsssf.org/tablese/eng-intres95.html",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 2, 1997-10-11: Italy 0-0 England at Stadio Olimpico, Rome; attendance 81,200. Referee Van der Ende (Netherlands); half-time 0-0. Goals: none. England XI as RSSSF prints it (names in the printed order, 'on' minute for those who came on; positions and the player replaced are not printed): David Seaman, Graeme Le Saux, Gareth Southgate, Sol Campbell, Tony Adams, Paul Ince (c), David Beckham, Paul Gascoigne, Nicky Butt (on 88'), Ian Wright, Teddy Sheringham, David Batty. England's Group 2 result: first, 19 points (Italy 18), qualified directly. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0831-world-cup-qualifier-austria-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-08-31",
+  "effective": "1996-08-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0831-world-cup-qualifier-austria-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 4, 1996-08-31: Austria 0-0 Scotland at Ernst-Happel-Stadion, Vienna; attendance 29,500. none. Referees and line-ups are not printed on the page read. Scotland finished second (23 points; Austria 25) and qualified as the best runner-up. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1005-world-cup-qualifier-latvia-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-10-05",
+  "effective": "1996-10-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "latvia",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1005-world-cup-qualifier-latvia-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 4, 1996-10-05: Latvia 0-2 Scotland at Stadionas Daugava, Riga; attendance 9,500. Scotland: John Collins, Darren Jackson (order and minutes not printed). Referees and line-ups are not printed on the page read. Scotland finished second (23 points; Austria 25) and qualified as the best runner-up. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1110-world-cup-qualifier-scotland-v-sweden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-11-10",
+  "effective": "1996-11-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1110-world-cup-qualifier-scotland-v-sweden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 4, 1996-11-10: Scotland 1-0 Sweden at Ibrox Stadium, Glasgow; attendance 46,738. Scotland: John McGinlay (minute not printed). Referees and line-ups are not printed on the page read. Scotland finished second (23 points; Austria 25) and qualified as the best runner-up. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0211-world-cup-qualifier-estonia-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-02-11",
+  "effective": "1997-02-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "estonia",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0211-world-cup-qualifier-estonia-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 4, 1997-02-11: Estonia 0-0 Scotland at Stade Louis II, Monaco (the page marks the venue neutral); attendance 3,766. none. Referees and line-ups are not printed on the page read. Scotland finished second (23 points; Austria 25) and qualified as the best runner-up. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0329-world-cup-qualifier-scotland-v-estonia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-03-29",
+  "effective": "1997-03-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "estonia",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0329-world-cup-qualifier-scotland-v-estonia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 4, 1997-03-29: Scotland 2-0 Estonia at Rugby Park, Kilmarnock; attendance 17,996. Scotland: Tom Boyd; an own goal (minutes not printed). Referees and line-ups are not printed on the page read. Scotland finished second (23 points; Austria 25) and qualified as the best runner-up. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0402-world-cup-qualifier-scotland-v-austria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-04-02",
+  "effective": "1997-04-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "austria",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0402-world-cup-qualifier-scotland-v-austria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 4, 1997-04-02: Scotland 2-0 Austria at Celtic Park, Glasgow; attendance 43,295. Scotland: Kevin Gallacher (2) (minutes not printed). Referees and line-ups are not printed on the page read. Scotland finished second (23 points; Austria 25) and qualified as the best runner-up. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0430-world-cup-qualifier-sweden-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-04-30",
+  "effective": "1997-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "scotland",
+    "sweden"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0430-world-cup-qualifier-sweden-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 4, 1997-04-30: Sweden 2-1 Scotland at Ullevi Stadion, Gothenburg; attendance 40,302. Scotland: Kevin Gallacher (minute not printed); Sweden's scorers not printed. Referees and line-ups are not printed on the page read. Scotland finished second (23 points; Austria 25) and qualified as the best runner-up. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0608-world-cup-qualifier-belarus-v-scotland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-08",
+  "effective": "1997-06-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belarus",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0608-world-cup-qualifier-belarus-v-scotland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 4, 1997-06-08: Belarus 0-1 Scotland at Dinamo Stadium, Minsk; attendance 12,000. Scotland: Gary McAllister (minute not printed). Referees and line-ups are not printed on the page read. Scotland finished second (23 points; Austria 25) and qualified as the best runner-up. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0907-world-cup-qualifier-scotland-v-belarus",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-09-07",
+  "effective": "1997-09-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belarus",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0907-world-cup-qualifier-scotland-v-belarus",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 4, 1997-09-07: Scotland 4-1 Belarus at Pittodrie Stadium, Aberdeen; attendance 20,160. Scotland: Kevin Gallacher (2), David Hopkin (2) (minutes not printed); Belarus' scorer not printed. Referees and line-ups are not printed on the page read. Scotland finished second (23 points; Austria 25) and qualified as the best runner-up. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1011-world-cup-qualifier-scotland-v-latvia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-11",
+  "effective": "1997-10-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "latvia",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1011-world-cup-qualifier-scotland-v-latvia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 4, 1997-10-11: Scotland 2-0 Latvia at Celtic Park, Glasgow; attendance 47,613. Scotland: Kevin Gallacher, Gordon Durie (minutes not printed). Referees and line-ups are not printed on the page read. Scotland finished second (23 points; Austria 25) and qualified as the best runner-up. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0602-world-cup-qualifier-san-marino-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-02",
+  "effective": "1996-06-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "san-marino",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0602-world-cup-qualifier-san-marino-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 7, 1996-06-02: San Marino 0-5 Wales at not printed (the summary read the date as 2 June 1996 and gave no venue); attendance not printed. not printed. Referees not printed. Wales finished fourth of five (7 points). FLAG: Wales' Group 7 had 8 matches; the page read gave the 7 listed here plus this one; the score of the 1996-06-02 match is the group matrix (San Marino 0-5 Wales) and the date is the summary's reading. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0831-world-cup-qualifier-wales-v-san-marino",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-08-31",
+  "effective": "1996-08-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "san-marino",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0831-world-cup-qualifier-wales-v-san-marino",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 7, 1996-08-31: Wales 6-0 San Marino at National Stadium, Cardiff; attendance 15,150. Wales: Dean Saunders (2), Mark Hughes (2), Andy Melville, John Robinson (minutes not printed). Referees not printed. Wales finished fourth of five (7 points). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1005-world-cup-qualifier-wales-v-netherlands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-10-05",
+  "effective": "1996-10-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1005-world-cup-qualifier-wales-v-netherlands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 7, 1996-10-05: Wales 1-3 Netherlands at National Stadium, Cardiff; attendance 34,560. Wales: Dean Saunders (minute not printed). Referees not printed. Wales finished fourth of five (7 points). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1109-world-cup-qualifier-netherlands-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-11-09",
+  "effective": "1996-11-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1109-world-cup-qualifier-netherlands-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 7, 1996-11-09: Netherlands 7-1 Wales at Philips Stadion, Eindhoven; attendance 26,210. Wales: Dean Saunders (minute not printed). Referees not printed. Wales finished fourth of five (7 points). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1214-world-cup-qualifier-wales-v-turkey",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-14",
+  "effective": "1996-12-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "turkey",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1214-world-cup-qualifier-wales-v-turkey",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 7, 1996-12-14: Wales 0-0 Turkey at National Stadium, Cardiff; attendance 12,500. none. Referees not printed. Wales finished fourth of five (7 points). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0329-world-cup-qualifier-wales-v-belgium",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-03-29",
+  "effective": "1997-03-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0329-world-cup-qualifier-wales-v-belgium",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 7, 1997-03-29: Wales 1-2 Belgium at Ninian Park, Cardiff; attendance 14,650. Wales: Gary Speed (minute not printed). Referees not printed. Wales finished fourth of five (7 points). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0820-world-cup-qualifier-turkey-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-08-20",
+  "effective": "1997-08-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "turkey",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0820-world-cup-qualifier-turkey-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 7, 1997-08-20: Turkey 6-4 Wales at Ali Sami Yen Stadium, Istanbul; attendance 9,710. Wales: Nathan Blake, Robbie Savage, Dean Saunders, Andy Melville (minutes not printed). Referees not printed. Wales finished fourth of five (7 points). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1011-world-cup-qualifier-belgium-v-wales",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-11",
+  "effective": "1997-10-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1011-world-cup-qualifier-belgium-v-wales",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1980%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 7, 1997-10-11: Belgium 3-2 Wales at Stade Roi Baudouin, Brussels; attendance 19,233. Wales: Mark Pembridge, Ryan Giggs (minutes not printed). Referees not printed. Wales finished fourth of five (7 points). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0831-world-cup-qualifier-liechtenstein-v-republic-of-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-08-31",
+  "effective": "1996-08-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "liechtenstein"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0831-world-cup-qualifier-liechtenstein-v-republic-of-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 8, 1996-08-31: Liechtenstein 0-5 Republic of Ireland at Sportpark Eschen-Mauren, Eschen; attendance 3,900. Referee Shmolik (Belarus). Ireland: Townsend 5'; Keith O'Neill 9'; Quinn 12', 61'; Harte 20'. Republic of Ireland finished second in Group 8 (18 points; Romania 28) and went to the play-off. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1009-world-cup-qualifier-republic-of-ireland-v-macedonia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-10-09",
+  "effective": "1996-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "north-macedonia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1009-world-cup-qualifier-republic-of-ireland-v-macedonia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 8, 1996-10-09: Republic of Ireland 3-0 Macedonia at Lansdowne Road, Dublin; attendance 31,671. Referee Fisker (Denmark). Ireland: McAteer 8'; Cascarino 46', 70'. Republic of Ireland finished second in Group 8 (18 points; Romania 28) and went to the play-off. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1110-world-cup-qualifier-republic-of-ireland-v-iceland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-11-10",
+  "effective": "1996-11-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iceland",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1110-world-cup-qualifier-republic-of-ireland-v-iceland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 8, 1996-11-10: Republic of Ireland 0-0 Iceland at Lansdowne Road, Dublin; attendance 33,069. Referee Ormandjiev (Bulgaria). none. Republic of Ireland finished second in Group 8 (18 points; Romania 28) and went to the play-off. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0402-world-cup-qualifier-macedonia-v-republic-of-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-04-02",
+  "effective": "1997-04-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "north-macedonia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0402-world-cup-qualifier-macedonia-v-republic-of-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 8, 1997-04-02: Macedonia 3-2 Republic of Ireland at City Stadium, Skopje; attendance 11,000. Referee Trentalange (Italy). Macedonia: Stojkovski 28' (pen.), 44' (pen.); Hristov 59'; Ireland: McLoughlin 8'; David Kelly 78'. Republic of Ireland finished second in Group 8 (18 points; Romania 28) and went to the play-off. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0430-world-cup-qualifier-romania-v-republic-of-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-04-30",
+  "effective": "1997-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0430-world-cup-qualifier-romania-v-republic-of-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 8, 1997-04-30: Romania 1-0 Republic of Ireland at Steaua Stadium, Bucharest; attendance 25,000. Referee van der Ende (Netherlands). Romania: Ilie 33'. Republic of Ireland finished second in Group 8 (18 points; Romania 28) and went to the play-off. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0521-world-cup-qualifier-republic-of-ireland-v-liechtenstein",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-05-21",
+  "effective": "1997-05-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "liechtenstein"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0521-world-cup-qualifier-republic-of-ireland-v-liechtenstein",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 8, 1997-05-21: Republic of Ireland 5-0 Liechtenstein at Lansdowne Road, Dublin; attendance 33,200. Referee Boutenko (Russia). Ireland: Connolly 28', 34', 41'; Cascarino 61', 80'. Republic of Ireland finished second in Group 8 (18 points; Romania 28) and went to the play-off. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0820-world-cup-qualifier-republic-of-ireland-v-lithuania",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-08-20",
+  "effective": "1997-08-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "lithuania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0820-world-cup-qualifier-republic-of-ireland-v-lithuania",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 8, 1997-08-20: Republic of Ireland 0-0 Lithuania at Lansdowne Road, Dublin; attendance 32,620. Referee Monteiro Coroado (Portugal). none. Republic of Ireland finished second in Group 8 (18 points; Romania 28) and went to the play-off. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0906-world-cup-qualifier-iceland-v-republic-of-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-09-06",
+  "effective": "1997-09-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iceland",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0906-world-cup-qualifier-iceland-v-republic-of-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 8, 1997-09-06: Iceland 2-4 Republic of Ireland at Laugardalsvöllur, Reykjavík; attendance 3,981. Referee Kulusic (Croatia). Iceland: Gunnarsson 45'; Sigurðsson 47'; Ireland: Connolly 13'; Roy Keane 55', 65'; Kennedy 79'. Republic of Ireland finished second in Group 8 (18 points; Romania 28) and went to the play-off. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0910-world-cup-qualifier-lithuania-v-republic-of-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-09-10",
+  "effective": "1997-09-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "lithuania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0910-world-cup-qualifier-lithuania-v-republic-of-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 8, 1997-09-10: Lithuania 1-2 Republic of Ireland at Žalgiris Stadium, Vilnius; attendance 7,000. Referee Bikas (Greece). Lithuania: Ziukas 51'; Ireland: Cascarino 17', 72'. Republic of Ireland finished second in Group 8 (18 points; Romania 28) and went to the play-off. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1011-world-cup-qualifier-republic-of-ireland-v-romania",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-11",
+  "effective": "1997-10-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ireland",
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1011-world-cup-qualifier-republic-of-ireland-v-romania",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 8, 1997-10-11: Republic of Ireland 1-1 Romania at Lansdowne Road, Dublin; attendance 34,500. Referee Levnikov (Russia). Ireland: Cascarino 83'; Romania: Hagi 53'. Republic of Ireland finished second in Group 8 (18 points; Romania 28) and went to the play-off. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1029-world-cup-qualifier-republic-of-ireland-v-belgium",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-29",
+  "effective": "1997-10-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1029-world-cup-qualifier-republic-of-ireland-v-belgium",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA play-off, 1997-10-29: Republic of Ireland 1-1 Belgium at Lansdowne Road, Dublin; attendance 32,305. Referee Vágner (Hungary). Ireland: Irwin 7'; Belgium: Nilis 69'. Play-off, first leg. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1115-world-cup-qualifier-belgium-v-republic-of-ireland",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-11-15",
+  "effective": "1997-11-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "ireland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1115-world-cup-qualifier-belgium-v-republic-of-ireland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1990%E2%80%931999)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA play-off, 1997-11-15: Belgium 2-1 Republic of Ireland at Stade Roi Baudouin, Brussels; attendance 31,455. Referee Benkö (Austria). Belgium: Oliveira 25', Nilis 69'; Ireland: Houghton 58'. Play-off, 3-2 on aggregate to Belgium (Belgium qualified). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1011-uefa-1998-world-cup-qualifying-group-1",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-11",
+  "effective": "1997-10-11",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "croatia",
+    "denmark"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1011-uefa-1998-world-cup-qualifying-group-1",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 1, final table and result matrix as printed on the qualification page (no match dates, venues or scorers are printed; dated here to 11 October 1997 only as the last-matchday placeholder, dateCertainty year). Final table (team, played, W-D-L, GF-GA, points): Denmark 8, 5-2-1, 14-6, 17; Croatia 8, 4-3-1, 17-12, 15; Greece 8, 4-2-2, 11-4, 14; Bosnia and Herzegovina 8, 3-0-5, 9-14, 9; Slovenia 8, 0-1-7, 5-20, 1. Results, home team first: Denmark-Croatia 3-1, Denmark-Greece 2-1, Denmark-Bosnia 2-0, Denmark-Slovenia 4-0; Croatia-Denmark 1-1, Croatia-Greece 1-1, Croatia-Bosnia 3-2, Croatia-Slovenia 3-3; Greece-Denmark 0-0, Greece-Croatia 0-1, Greece-Bosnia 3-0, Greece-Slovenia 2-0; Bosnia-Denmark 3-0, Bosnia-Croatia 1-4, Bosnia-Greece 0-1, Bosnia-Slovenia 1-0; Slovenia-Denmark 0-2, Slovenia-Croatia 1-3, Slovenia-Greece 0-3, Slovenia-Bosnia 1-2. Denmark qualified; Croatia went to the play-off.. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1011-uefa-1998-world-cup-qualifying-group-2",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-11",
+  "effective": "1997-10-11",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "england",
+    "italy",
+    "poland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1011-uefa-1998-world-cup-qualifying-group-2",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 2, final table and result matrix as printed on the qualification page (no match dates, venues or scorers are printed; dated here to 11 October 1997 only as the last-matchday placeholder, dateCertainty year). Final table (team, played, W-D-L, GF-GA, points): England 8, 6-1-1, 15-2, 19; Italy 8, 5-3-0, 11-1, 18; Poland 8, 3-1-4, 10-12, 10; Georgia 8, 3-1-4, 7-9, 10; Moldova 8, 0-0-8, 2-21, 0. Results, home team first: England-Italy 0-1, England-Poland 2-1, England-Georgia 2-0, England-Moldova 4-0; Italy-England 0-0, Italy-Poland 3-0, Italy-Georgia 1-0, Italy-Moldova 3-0; Poland-England 0-2, Poland-Italy 0-0, Poland-Georgia 4-1, Poland-Moldova 2-1; Georgia-England 0-2, Georgia-Italy 0-0, Georgia-Poland 3-0, Georgia-Moldova 2-0; Moldova-England 0-3, Moldova-Italy 1-3, Moldova-Poland 0-3, Moldova-Georgia 0-1. England qualified; Italy went to the play-off. England's eight matches are staged separately with RSSSF XIs.. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1011-uefa-1998-world-cup-qualifying-group-3",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-11",
+  "effective": "1997-10-11",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1011-uefa-1998-world-cup-qualifying-group-3",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 3, final table and result matrix as printed on the qualification page (no match dates, venues or scorers are printed; dated here to 11 October 1997 only as the last-matchday placeholder, dateCertainty year). Final table (team, played, W-D-L, GF-GA, points): Norway 8, 6-2-0, 21-2, 20; Hungary 8, 3-3-2, 10-8, 12; Finland 8, 3-2-3, 11-12, 11; Switzerland 8, 3-1-4, 11-12, 10; Azerbaijan 8, 1-0-7, 3-22, 3. Results, home team first: Norway-Hungary 3-0, Norway-Finland 1-1, Norway-Switzerland 5-0, Norway-Azerbaijan 5-0; Hungary-Norway 1-1, Hungary-Finland 1-0, Hungary-Switzerland 1-1, Hungary-Azerbaijan 3-1; Finland-Norway 0-4, Finland-Hungary 1-1, Finland-Switzerland 2-3, Finland-Azerbaijan 3-0; Switzerland-Norway 0-1, Switzerland-Hungary 1-0, Switzerland-Finland 1-2, Switzerland-Azerbaijan 5-0; Azerbaijan-Norway 0-1, Azerbaijan-Hungary 0-3, Azerbaijan-Finland 1-2, Azerbaijan-Switzerland 1-0. Norway qualified.. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1011-uefa-1998-world-cup-qualifying-group-4",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-11",
+  "effective": "1997-10-11",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "austria",
+    "belarus",
+    "scotland"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1011-uefa-1998-world-cup-qualifying-group-4",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 4, final table and result matrix as printed on the qualification page (no match dates, venues or scorers are printed; dated here to 11 October 1997 only as the last-matchday placeholder, dateCertainty year). Final table (team, played, W-D-L, GF-GA, points): Austria 10, 8-1-1, 17-4, 25; Scotland 10, 7-2-1, 15-3, 23; Sweden 10, 7-0-3, 16-9, 21; Latvia 10, 3-1-6, 10-14, 10; Estonia 10, 1-1-8, 4-16, 4; Belarus 10, 1-1-8, 5-21, 4. Results, home team first: Austria-Scotland 0-0, Austria-Sweden 1-0, Austria-Latvia 2-1, Austria-Estonia 2-0, Austria-Belarus 4-0; Scotland-Austria 2-0, Scotland-Sweden 1-0, Scotland-Latvia 2-0, Scotland-Estonia 2-0, Scotland-Belarus 4-1; Sweden-Austria 0-1, Sweden-Scotland 2-1, Sweden-Latvia 1-0, Sweden-Estonia 1-0, Sweden-Belarus 5-1; Latvia-Austria 1-3, Latvia-Scotland 0-2, Latvia-Sweden 1-2, Latvia-Estonia 1-0, Latvia-Belarus 2-0; Estonia-Austria 0-3, Estonia-Scotland 0-0, Estonia-Sweden 2-3, Estonia-Latvia 1-3, Estonia-Belarus 1-0; Belarus-Austria 0-1, Belarus-Scotland 0-1, Belarus-Sweden 1-2, Belarus-Latvia 1-1, Belarus-Estonia 1-0. Austria qualified; Scotland qualified as the best runner-up. Scotland's ten matches are staged separately.. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1011-uefa-1998-world-cup-qualifying-group-5",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-11",
+  "effective": "1997-10-11",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "bulgaria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1011-uefa-1998-world-cup-qualifying-group-5",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 5, final table and result matrix as printed on the qualification page (no match dates, venues or scorers are printed; dated here to 11 October 1997 only as the last-matchday placeholder, dateCertainty year). Final table (team, played, W-D-L, GF-GA, points): Bulgaria 8, 6-0-2, 18-9, 18; Russia 8, 5-2-1, 19-5, 17; Israel 8, 4-1-3, 9-7, 13; Cyprus 8, 3-1-4, 10-15, 10; Luxembourg 8, 0-0-8, 2-22, 0. Results, home team first: Bulgaria-Russia 1-0, Bulgaria-Israel 1-0, Bulgaria-Cyprus 4-1, Bulgaria-Luxembourg 4-0; Russia-Bulgaria 4-2, Russia-Israel 2-0, Russia-Cyprus 4-0, Russia-Luxembourg 3-0; Israel-Bulgaria 2-1, Israel-Russia 1-1, Israel-Cyprus 2-0, Israel-Luxembourg 1-0; Cyprus-Bulgaria 1-3, Cyprus-Russia 1-1, Cyprus-Israel 2-0, Cyprus-Luxembourg 2-0; Luxembourg-Bulgaria 1-2, Luxembourg-Russia 0-4, Luxembourg-Israel 0-3, Luxembourg-Cyprus 1-3. Bulgaria qualified; Russia went to the play-off as runner-up (Italy beat Russia).. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1011-uefa-1998-world-cup-qualifying-group-6",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-11",
+  "effective": "1997-10-11",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1011-uefa-1998-world-cup-qualifying-group-6",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 6, final table and result matrix as printed on the qualification page (no match dates, venues or scorers are printed; dated here to 11 October 1997 only as the last-matchday placeholder, dateCertainty year). Final table (team, played, W-D-L, GF-GA, points): Spain 10, 8-2-0, 26-6, 26; FR Yugoslavia 10, 7-2-1, 29-7, 23; Czech Republic 10, 5-1-4, 16-6, 16; Slovakia 10, 5-1-4, 18-14, 16; Faroe Islands 10, 2-0-8, 10-31, 6; Malta 10, 0-0-10, 2-37, 0. Results, home team first: Spain-FRY 2-0, Spain-Czech 1-0, Spain-Slovakia 4-1, Spain-Faroe 3-1, Spain-Malta 4-0; FRY-Spain 1-1, FRY-Czech 1-0, FRY-Slovakia 2-0, FRY-Faroe 3-1, FRY-Malta 6-0; Czech-Spain 0-0, Czech-FRY 1-2, Czech-Slovakia 3-0, Czech-Faroe 2-0, Czech-Malta 6-0; Slovakia-Spain 1-2, Slovakia-FRY 1-1, Slovakia-Czech 2-1, Slovakia-Faroe 3-0, Slovakia-Malta 6-0; Faroe-Spain 2-6, Faroe-FRY 1-8, Faroe-Czech 0-2, Faroe-Slovakia 1-2, Faroe-Malta 2-1; Malta-Spain 0-3, Malta-FRY 0-5, Malta-Czech 0-1, Malta-Slovakia 0-2, Malta-Faroe 1-2. Spain qualified; FR Yugoslavia went to the play-off (the country slug serbia stands for FR Yugoslavia).. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1011-uefa-1998-world-cup-qualifying-group-7",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-11",
+  "effective": "1997-10-11",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "belgium",
+    "netherlands",
+    "turkey",
+    "wales"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1011-uefa-1998-world-cup-qualifying-group-7",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 7, final table and result matrix as printed on the qualification page (no match dates, venues or scorers are printed; dated here to 11 October 1997 only as the last-matchday placeholder, dateCertainty year). Final table (team, played, W-D-L, GF-GA, points): Netherlands 8, 6-1-1, 26-4, 19; Belgium 8, 6-0-2, 20-11, 18; Turkey 8, 4-2-2, 21-9, 14; Wales 8, 2-1-5, 20-21, 7; San Marino 8, 0-0-8, 0-42, 0 (the Wales GA of 21 as printed does not reconcile with the Wales results below; staged as printed). Results, home team first: Netherlands-Belgium 3-1, Netherlands-Turkey 0-0, Netherlands-Wales 7-1, Netherlands-San Marino 4-0; Belgium-Netherlands 0-3, Belgium-Turkey 2-1, Belgium-Wales 3-2, Belgium-San Marino 6-0; Turkey-Netherlands 1-0, Turkey-Belgium 1-3, Turkey-Wales 6-4, Turkey-San Marino 7-0; Wales-Netherlands 1-3, Wales-Belgium 1-2, Wales-Turkey 0-0, Wales-San Marino 6-0; San Marino-Netherlands 0-6, San Marino-Belgium 0-3, San Marino-Turkey 0-5, San Marino-Wales 0-5. Netherlands qualified; Belgium went to the play-off. Wales' matches are staged separately.. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1011-uefa-1998-world-cup-qualifying-group-8",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-11",
+  "effective": "1997-10-11",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "romania"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1011-uefa-1998-world-cup-qualifying-group-8",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 8, final table and result matrix as printed on the qualification page (no match dates, venues or scorers are printed; dated here to 11 October 1997 only as the last-matchday placeholder, dateCertainty year). Final table (team, played, W-D-L, GF-GA, points): Romania 10, 9-1-0, 37-4, 28; Republic of Ireland 10, 5-3-2, 22-8, 18; Lithuania 10, 5-2-3, 11-8, 17; Macedonia 10, 4-1-5, 22-18, 13; Iceland 10, 2-3-5, 11-16, 9; Liechtenstein 10, 0-0-10, 3-52, 0. Results, home team first: Romania-Ireland 1-0, Romania-Lithuania 3-0, Romania-Macedonia 4-2, Romania-Iceland 4-0, Romania-Liechtenstein 8-0; Ireland-Romania 1-1, Ireland-Lithuania 0-0, Ireland-Macedonia 3-0, Ireland-Iceland 0-0, Ireland-Liechtenstein 5-0; Lithuania-Romania 0-1, Lithuania-Ireland 1-2, Lithuania-Macedonia 2-0, Lithuania-Iceland 2-0, Lithuania-Liechtenstein 2-1; Macedonia-Romania 0-3, Macedonia-Ireland 3-2, Macedonia-Lithuania 1-2, Macedonia-Iceland 1-0, Macedonia-Liechtenstein 3-0; Iceland-Romania 0-4, Iceland-Ireland 2-4, Iceland-Lithuania 0-0, Iceland-Macedonia 1-1, Iceland-Liechtenstein 4-0; Liechtenstein-Romania 1-8, Liechtenstein-Ireland 0-5, Liechtenstein-Lithuania 0-2, Liechtenstein-Macedonia 1-11, Liechtenstein-Iceland 0-4. Romania qualified; Republic of Ireland went to the play-off. Ireland's matches are staged separately.. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1011-uefa-1998-world-cup-qualifying-group-9",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-11",
+  "effective": "1997-10-11",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1011-uefa-1998-world-cup-qualifying-group-9",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA Group 9, final table and result matrix as printed on the qualification page (no match dates, venues or scorers are printed; dated here to 11 October 1997 only as the last-matchday placeholder, dateCertainty year). Final table (team, played, W-D-L, GF-GA, points): Germany 10, 6-4-0, 23-9, 22; Ukraine 10, 6-2-2, 10-6, 20; Portugal 10, 5-4-1, 12-4, 19; Armenia 10, 1-5-4, 8-17, 8; Northern Ireland 10, 1-4-5, 6-10, 7; Albania 10, 1-1-8, 7-20, 4. Results, home team first: Germany-Ukraine 2-0, Germany-Portugal 1-1, Germany-Armenia 4-0, Germany-Northern Ireland 1-1, Germany-Albania 4-3; Ukraine-Germany 0-0, Ukraine-Portugal 2-1, Ukraine-Armenia 1-1, Ukraine-Northern Ireland 2-1, Ukraine-Albania 1-0; Portugal-Germany 0-0, Portugal-Ukraine 1-0, Portugal-Armenia 3-1, Portugal-Northern Ireland 1-0, Portugal-Albania 2-0; Armenia-Germany 1-5, Armenia-Ukraine 0-2, Armenia-Portugal 0-0, Armenia-Northern Ireland 0-0, Armenia-Albania 3-0; Northern Ireland-Germany 1-3, Northern Ireland-Ukraine 0-1, Northern Ireland-Portugal 0-0, Northern Ireland-Armenia 1-1, Northern Ireland-Albania 2-0; Albania-Germany 2-3, Albania-Ukraine 0-1, Albania-Portugal 0-3, Albania-Armenia 1-1, Albania-Northern Ireland 1-0. Germany qualified; Ukraine went to the play-off. Northern Ireland's dated matches were not reachable on the results page read (the page text was cut before 1996-97): only this matrix is staged; Northern Ireland has no country slug in the pack.. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1029-uefa-1998-world-cup-qualifying-play-offs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-10-29",
+  "effective": "1997-10-29",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "belgium",
+    "croatia",
+    "ireland",
+    "italy",
+    "russia",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1029-uefa-1998-world-cup-qualifying-play-offs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(UEFA)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, UEFA play-offs (two legs; scores as the qualification page prints them, no dates, venues or scorers there): Republic of Ireland 1-1 Belgium and Belgium 2-1 Republic of Ireland (Belgium 3-2 on aggregate; both legs are staged with dates from the Ireland results page); Russia 1-1 Italy and Italy 1-0 Russia (Italy 2-1); Croatia 2-0 Ukraine and Ukraine 1-1 Croatia (Croatia 3-1); Hungary 1-7 FR Yugoslavia and FR Yugoslavia 5-0 Hungary (the page prints the aggregate as 1-12 against the leg scores 1-7 and 0-5; staged as printed, and the home order of the two legs is as the summary read it). Qualified UEFA teams (15): France (hosts), Denmark, England, Norway, Austria, Bulgaria, Spain, Netherlands, Romania, Germany, Scotland (best runner-up), and by play-off Croatia, Italy, Belgium, FR Yugoslavia. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1116-afc-1998-world-cup-qualifying-third-round-iran-v-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-11-16",
+  "effective": "1997-11-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1116-afc-1998-world-cup-qualifying-third-round-iran-v-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, AFC third round (play-off of the two second-round runners-up), 16 November 1997 at Larkin Stadium, Johor Bahru, Malaysia: Iran 2-3 Japan after extra time (golden goal); attendance 22,000; referee Manuel Diaz Vega. Iran: Azizi 46', Daei 58'. Japan: Nakayama 39', Jo 75', Okano 118'. Iran then played the inter-confederation play-off against Australia (the two legs are staged separately) and, as the AFC page prints, advanced to the World Cup. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1101-afc-1998-world-cup-qualifying-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-11-01",
+  "effective": "1997-11-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "iran",
+    "japan",
+    "saudi-arabia",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1101-afc-1998-world-cup-qualifying-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, AFC first round and second round as the qualification page prints the final tables (team, P-W-D-L, GF-GA, points; no match dates, venues or scorers on the page). First round (10 groups, top team advances; group 10 played once): 1 Saudi Arabia 6-5-1-0, 18-1, 16, Malaysia 11, Chinese Taipei 4, Bangladesh 3; 2 Iran 6-5-1-0, 39-3, 16, Syria 10, Kyrgyzstan 9, Maldives 0 (0-59); 3 UAE 4-3-1-0, 7-1, 10, Jordan 4, Bahrain 3; 4 Japan 6-5-1-0, 31-1, 16, Oman 13, Macau 4, Nepal 1; 5 Uzbekistan 6-5-1-0, 20-3, 16, Yemen 8, Indonesia 7, Cambodia 1; 6 South Korea 4-3-1-0, 9-1, 10, Thailand 4, Hong Kong 3; 7 Kuwait 4-4-0-0, 10-1, 12, Lebanon 4, Singapore 1; 8 China 6-5-1-0, 13-2, 16, Tajikistan 13, Turkmenistan 6, Vietnam 0; 9 Kazakhstan 4-4-0-0, 15-2, 12, Iraq 6, Pakistan 0; 10 Qatar 3-3-0-0, 14-0, 9, Sri Lanka 4, India 4, Philippines 0. Second round, Group A: Saudi Arabia 8-4-2-2, 8-6, 14; Iran 8-3-3-2, 13-8, 12; China 11; Qatar 10; Kuwait 8. Group B: South Korea 8-6-1-1, 19-7, 19; Japan 8-3-4-1, 17-9, 13; UAE 9; Uzbekistan 6; Kazakhstan 6. The group winners (Saudi Arabia, South Korea) qualified; the runners-up (Iran, Japan) played each other. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1122-world-cup-play-off-iran-v-australia-first-leg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-11-22",
+  "effective": "1997-11-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1122-world-cup-play-off-iran-v-australia-first-leg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(AFC%E2%80%93OFC_play-off)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-239: 1998 World Cup inter-confederation play-off (AFC v OFC), first leg, 22 November 1997 (kick-off 21:10 IRST) at Azadi Stadium, Tehran: Iran 1-1 Australia; attendance 128,000; referee Pierluigi Pairetto (Italy); man of the match Harry Kewell. Goals: Harry Kewell 19' (Australia); Khodadad Azizi 39' (Iran). Iran XI (manager Valdeir Vieira): Ahmad Reza Abedzadeh (1, c), Mehdi Mahdavikia (2), Mohammad Khakpour (4), Reza Shahroudi (16), Afshin Peyrovani (5), Ali Reza Mansourian (7), Hamid Estili (9), Mehdi Pashazadeh (20), Naeim Saadavi (23), Khodadad Azizi (11), Ali Daei (10); substitutes not used: Nima Nakisa, Ali Akbar Ostad-Asadi, Majid Namjoo-Motlagh, Mehrdad Minavand, Javad Zarincheh, Farhad Majidi, Ebrahim Tahami. Australia XI (manager Terry Venables): Mark Bosnich (1), Steve Horvat (4), Craig Moore (2), Alex Tobin (5, c), Robbie Slater (7), Ned Zelic (6), Craig Foster (8), Aurelio Vidmar (10), Tony Vidmar (3), Mark Viduka (9), Harry Kewell (11); substitutes: Zeljko Kalac, Milan Ivanovic, Stan Lazaridis, Ernie Tapai, Josip Skoko, Graham Arnold, John Aloisi (none shown as used). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1129-world-cup-play-off-iran-v-australia-second-leg",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-11-29",
+  "effective": "1997-11-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1129-world-cup-play-off-iran-v-australia-second-leg",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(AFC%E2%80%93OFC_play-off)",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(AFC)"
+  ],
+  "notes": "R-239: 1998 World Cup inter-confederation play-off (AFC v OFC), second leg, 29 November 1997 (kick-off 20:15 AEDT) at the Melbourne Cricket Ground, Melbourne: Australia 2-2 Iran (3-3 on aggregate, Iran qualified on away goals as printed); attendance 85,022; referee Sandor Puhl (Hungary); man of the match Khodadad Azizi. Goals: Harry Kewell 32', Aurelio Vidmar 48' (Australia); Karim Bagheri 76', Khodadad Azizi 80' (Iran). Australia XI (manager Terry Venables): Mark Bosnich (1), Steve Horvat (4), Craig Moore (2), Alex Tobin (5, c), Stan Lazaridis (3), Robbie Slater (7), Ned Zelic (6), Craig Foster (8), Aurelio Vidmar (10), Harry Kewell (11), Mark Viduka (9). Iran XI (manager Valdeir Vieira): Ahmadreza Abedzadeh (1, c), Mohammad Khakpour (4), Afshin Peyrovani (5), Mehdi Pashazadeh (20), Naeim Saadavi (23), Mehdi Mahdavikia (2), Karim Bagheri (6), Reza Shahroudi (16), Hamid Reza Estili (9), Khodadad Azizi (11), Ali Daei (10). FLAG: the page's team headings for this leg are swapped and the line-ups were assigned by player; no substitutions are printed; the page's manager line reads 'Terry Venales' (typo) for Venables. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0916-ofc-world-cup-qualifier-papua-new-guinea-v-solomon-islands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-09-16",
+  "effective": "1996-09-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "papua-new-guinea",
+    "solomon-islands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0916-ofc-world-cup-qualifier-papua-new-guinea-v-solomon-islands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC first round Melanesian group, 1996-09-16: Papua New Guinea 1-1 Solomon Islands at Lae. Scorers (minutes as printed): Richard Daniel 15' (PNG); Eddie Rukumana 71' (SOL). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0918-ofc-world-cup-qualifier-solomon-islands-v-vanuatu",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-09-18",
+  "effective": "1996-09-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "solomon-islands",
+    "vanuatu"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0918-ofc-world-cup-qualifier-solomon-islands-v-vanuatu",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC first round Melanesian group, 1996-09-18: Solomon Islands 1-1 Vanuatu at Lae. Scorers (minutes as printed): Noel Berry 16' (SOL); Iau Tuan Naukoot 37' (VAN). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0920-ofc-world-cup-qualifier-papua-new-guinea-v-vanuatu",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-09-20",
+  "effective": "1996-09-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "papua-new-guinea",
+    "vanuatu"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0920-ofc-world-cup-qualifier-papua-new-guinea-v-vanuatu",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC first round Melanesian group, 1996-09-20: Papua New Guinea 2-1 Vanuatu at Lae. Scorers (minutes as printed): Reginal Garo 27' (VAN); Batman Furigi 88', Roy Karang 89' (PNG). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1111-ofc-world-cup-qualifier-tonga-v-cook-islands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-11-11",
+  "effective": "1996-11-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cook-islands",
+    "tonga"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1111-ofc-world-cup-qualifier-tonga-v-cook-islands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC first round Polynesian group, 1996-11-11: Tonga 2-0 Cook Islands at Nuku'alofa. Scorers (minutes as printed): Timote Moleni 20', 67' (TGA). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1113-ofc-world-cup-qualifier-western-samoa-v-cook-islands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-11-13",
+  "effective": "1996-11-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cook-islands",
+    "samoa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1113-ofc-world-cup-qualifier-western-samoa-v-cook-islands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC first round Polynesian group, 1996-11-13: Western Samoa 2-1 Cook Islands at Nuku'alofa. Scorers (minutes as printed): T. Tapunuu 10', Michael Junior Palusami 20' (WSM); Mani Stenter 68' (COK). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1115-ofc-world-cup-qualifier-tonga-v-western-samoa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-11-15",
+  "effective": "1996-11-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "samoa",
+    "tonga"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1115-ofc-world-cup-qualifier-tonga-v-western-samoa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC first round Polynesian group, 1996-11-15: Tonga 1-0 Western Samoa at Nuku'alofa. Scorers (minutes as printed): Tolutau Vane 29' (TGA). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0215-ofc-world-cup-qualifier-tonga-v-solomon-islands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-02-15",
+  "effective": "1997-02-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "solomon-islands",
+    "tonga"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0215-ofc-world-cup-qualifier-tonga-v-solomon-islands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC first round play-off, first leg, 1997-02-15: Tonga 0-4 Solomon Islands at Nuku'alofa. Scorers (minutes as printed): George Kiriau 34', Robert Seni 73', Noel Berry 85', Augustine Peli 87' (SOL). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0301-ofc-world-cup-qualifier-solomon-islands-v-tonga",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-03-01",
+  "effective": "1997-03-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "solomon-islands",
+    "tonga"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0301-ofc-world-cup-qualifier-solomon-islands-v-tonga",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC first round play-off, second leg (Solomon Islands 13-0 on aggregate), 1997-03-01: Solomon Islands 9-0 Tonga at Honiara. Scorers (minutes as printed): Noel Berry 3', 41', 57'; Eddie Rukumana 12'; Danny Wabo 37'; Robert Seni 61', 63', 74'; George Kiriau 66' (SOL). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0531-ofc-world-cup-qualifier-papua-new-guinea-v-new-zealand",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-05-31",
+  "effective": "1997-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "new-zealand",
+    "papua-new-guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0531-ofc-world-cup-qualifier-papua-new-guinea-v-new-zealand",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC second round Group 2, 1997-05-31: Papua New Guinea 1-0 New Zealand at Port Moresby. Scorers (minutes as printed): Francis Niakuam 80' (PNG). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0607-ofc-world-cup-qualifier-fiji-v-new-zealand",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-07",
+  "effective": "1997-06-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "fiji",
+    "new-zealand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0607-ofc-world-cup-qualifier-fiji-v-new-zealand",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC second round Group 2, 1997-06-07: Fiji 0-1 New Zealand at Ba. Scorers (minutes as printed): Chris Jackson 80' (pen.) (NZL). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0611-ofc-world-cup-qualifier-australia-v-solomon-islands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-11",
+  "effective": "1997-06-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "solomon-islands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0611-ofc-world-cup-qualifier-australia-v-solomon-islands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC second round Group 1, 1997-06-11: Australia 13-0 Solomon Islands at Sydney. Scorers (minutes as printed): Damian Mori 2', 15', 36', 65', 80'; John Aloisi 33', 53', 81', 86', 87'; Craig Foster 68'; Ernie Tapai 78'; Mark Bosnich 88' (pen.). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0611-ofc-world-cup-qualifier-new-zealand-v-papua-new-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-11",
+  "effective": "1997-06-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "new-zealand",
+    "papua-new-guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0611-ofc-world-cup-qualifier-new-zealand-v-papua-new-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC second round Group 2, 1997-06-11: New Zealand 7-0 Papua New Guinea at Auckland. Scorers (minutes as printed): Vaughan Coveny 10', 13', 67'; Wynton Rufer 22', 31'; Simon Elliott 40'; Tim Stevens 80'. Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0613-ofc-world-cup-qualifier-australia-v-tahiti",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-13",
+  "effective": "1997-06-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0613-ofc-world-cup-qualifier-australia-v-tahiti",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC second round Group 1, 1997-06-13: Australia 5-0 Tahiti at Sydney. Scorers (minutes as printed): Aurelio Vidmar 14'; Paul Trimboli 37', 42'; Graham Arnold 47'; Matthew Bingley 66'. Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0615-ofc-world-cup-qualifier-solomon-islands-v-tahiti",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-15",
+  "effective": "1997-06-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "solomon-islands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0615-ofc-world-cup-qualifier-solomon-islands-v-tahiti",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC second round Group 1, 1997-06-15: Solomon Islands 4-1 Tahiti at Sydney. Scorers (minutes as printed): Robert Seni 37'; Noel Berry 39', 80'; Moses Toata 89' (SOL); Jean Ludivion 82' (TAH). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0615-ofc-world-cup-qualifier-fiji-v-papua-new-guinea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-15",
+  "effective": "1997-06-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "fiji",
+    "papua-new-guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0615-ofc-world-cup-qualifier-fiji-v-papua-new-guinea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC second round Group 2, 1997-06-15: Fiji 3-1 Papua New Guinea at Suva. Scorers (minutes as printed): Solome Pita 22'; Esala Masinisau 26'; Liuai Duguga 89' (FIJ); Wesley Waiwai 68' (PNG). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0617-ofc-world-cup-qualifier-solomon-islands-v-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-17",
+  "effective": "1997-06-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "solomon-islands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0617-ofc-world-cup-qualifier-solomon-islands-v-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC second round Group 1, 1997-06-17: Solomon Islands 2-6 Australia at Sydney. Scorers (minutes as printed): Robbie Slater 15'; Graham Arnold 17'; Jimmy Kaierea 38' (own goal, SOL); Ernie Tapai 47', 51'; Aurelio Vidmar 75' (pen.) (AUS); Augustine Peli 59', Batram Suri 65' (SOL). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0618-ofc-world-cup-qualifier-new-zealand-v-fiji",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-18",
+  "effective": "1997-06-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "fiji",
+    "new-zealand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0618-ofc-world-cup-qualifier-new-zealand-v-fiji",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC second round Group 2, 1997-06-18: New Zealand 5-0 Fiji at Auckland. Scorers (minutes as printed): Wynton Rufer 17', 77'; Vaughan Coveny 63'; Nik Viljoen 80'; Riki van Steeden 85'. Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0619-ofc-world-cup-qualifier-tahiti-v-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-19",
+  "effective": "1997-06-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0619-ofc-world-cup-qualifier-tahiti-v-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC second round Group 1, 1997-06-19: Tahiti 0-2 Australia at Sydney. Scorers (minutes as printed): Ned Zelic 8'; Paul Trimboli 86' (AUS). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0621-ofc-world-cup-qualifier-tahiti-v-solomon-islands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-21",
+  "effective": "1997-06-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "solomon-islands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0621-ofc-world-cup-qualifier-tahiti-v-solomon-islands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC second round Group 1, 1997-06-21: Tahiti 1-1 Solomon Islands at Sydney. Scorers (minutes as printed): Jean-Loup Rousseau 38' (TAH); Jeffrey Kwaomae 43' (SOL). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0621-ofc-world-cup-qualifier-papua-new-guinea-v-fiji",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-21",
+  "effective": "1997-06-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "fiji",
+    "papua-new-guinea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0621-ofc-world-cup-qualifier-papua-new-guinea-v-fiji",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC second round Group 2, 1997-06-21: Papua New Guinea 0-1 Fiji at Port Moresby. Scorers (minutes as printed): Alivate Driu 1' (FIJ). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0628-ofc-world-cup-qualifier-new-zealand-v-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-28",
+  "effective": "1997-06-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "new-zealand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0628-ofc-world-cup-qualifier-new-zealand-v-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC final round, first leg, 1997-06-28: New Zealand 0-3 Australia at Mount Smart Stadium, Auckland. Scorers (minutes as printed): John Aloisi 18'; Aurelio Vidmar 42'; Craig Foster 67' (AUS). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0706-ofc-world-cup-qualifier-australia-v-new-zealand",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-07-06",
+  "effective": "1997-07-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "new-zealand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0706-ofc-world-cup-qualifier-australia-v-new-zealand",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC final round, second leg (Australia 5-0 on aggregate; Australia went to the play-off v Iran), 1997-07-06: Australia 2-0 New Zealand at Sydney Football Stadium, Sydney. Scorers (minutes as printed): Ned Zelic 6'; Graham Arnold 54' (AUS). Attendances, referees and line-ups are not printed on the page read (the page's shorthand: Western Samoa for Samoa). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0621-ofc-1998-world-cup-qualifying-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-21",
+  "effective": "1997-06-21",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "australia",
+    "new-zealand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0621-ofc-1998-world-cup-qualifying-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(OFC)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, OFC tables as printed (P-W-D-L, GF-GA, points). First round Melanesian group: Papua New Guinea 2-1-1-0, 3-2, 4 (advanced); Solomon Islands 2-0-2-0, 2-2, 2 (play-off); Vanuatu 2-0-1-1, 2-3, 1. Polynesian group: Tonga 2-2-0-0, 3-0, 6 (play-off); Western Samoa 3 pts; Cook Islands 0. Second round Group 1: Australia 4-4-0-0, 26-2, 12; Solomon Islands 4 pts; Tahiti 1. Group 2: New Zealand 4-3-0-1, 13-1, 9; Fiji 6; Papua New Guinea 3. Final round: Australia beat New Zealand 5-0 on aggregate and met Iran in the inter-confederation play-off. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0424-conmebol-world-cup-qualifier-venezuela-v-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-04-24",
+  "effective": "1996-04-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0424-conmebol-world-cup-qualifier-venezuela-v-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-04-24: Venezuela 0-2 Uruguay. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0424-conmebol-world-cup-qualifier-ecuador-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-04-24",
+  "effective": "1996-04-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0424-conmebol-world-cup-qualifier-ecuador-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-04-24: Ecuador 4-1 Peru. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0424-conmebol-world-cup-qualifier-colombia-v-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-04-24",
+  "effective": "1996-04-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0424-conmebol-world-cup-qualifier-colombia-v-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-04-24: Colombia 1-0 Paraguay. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0424-conmebol-world-cup-qualifier-argentina-v-bolivia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-04-24",
+  "effective": "1996-04-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0424-conmebol-world-cup-qualifier-argentina-v-bolivia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-04-24: Argentina 3-1 Bolivia. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0602-conmebol-world-cup-qualifier-ecuador-v-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-02",
+  "effective": "1996-06-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0602-conmebol-world-cup-qualifier-ecuador-v-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-06-02: Ecuador 2-0 Argentina. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0602-conmebol-world-cup-qualifier-uruguay-v-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-02",
+  "effective": "1996-06-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0602-conmebol-world-cup-qualifier-uruguay-v-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-06-02: Uruguay 0-2 Paraguay. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0602-conmebol-world-cup-qualifier-venezuela-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-02",
+  "effective": "1996-06-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0602-conmebol-world-cup-qualifier-venezuela-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-06-02: Venezuela 1-1 Chile. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0602-conmebol-world-cup-qualifier-peru-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-06-02",
+  "effective": "1996-06-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0602-conmebol-world-cup-qualifier-peru-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-06-02: Peru 1-1 Colombia. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0706-conmebol-world-cup-qualifier-chile-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-06",
+  "effective": "1996-07-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0706-conmebol-world-cup-qualifier-chile-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-07-06: Chile 4-1 Ecuador. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0707-conmebol-world-cup-qualifier-colombia-v-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-07",
+  "effective": "1996-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0707-conmebol-world-cup-qualifier-colombia-v-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-07-07: Colombia 3-1 Uruguay. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0707-conmebol-world-cup-qualifier-peru-v-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-07",
+  "effective": "1996-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0707-conmebol-world-cup-qualifier-peru-v-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-07-07: Peru 0-0 Argentina. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0707-conmebol-world-cup-qualifier-bolivia-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-07",
+  "effective": "1996-07-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0707-conmebol-world-cup-qualifier-bolivia-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-07-07: Bolivia 6-1 Venezuela. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0901-conmebol-world-cup-qualifier-ecuador-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-09-01",
+  "effective": "1996-09-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0901-conmebol-world-cup-qualifier-ecuador-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-09-01: Ecuador 1-0 Venezuela. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0901-conmebol-world-cup-qualifier-bolivia-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-09-01",
+  "effective": "1996-09-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0901-conmebol-world-cup-qualifier-bolivia-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-09-01: Bolivia 0-0 Peru. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0901-conmebol-world-cup-qualifier-colombia-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-09-01",
+  "effective": "1996-09-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0901-conmebol-world-cup-qualifier-colombia-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-09-01: Colombia 4-1 Chile. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0901-conmebol-world-cup-qualifier-argentina-v-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-09-01",
+  "effective": "1996-09-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0901-conmebol-world-cup-qualifier-argentina-v-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-09-01: Argentina 1-1 Paraguay. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1008-conmebol-world-cup-qualifier-uruguay-v-bolivia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-10-08",
+  "effective": "1996-10-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1008-conmebol-world-cup-qualifier-uruguay-v-bolivia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-10-08: Uruguay 1-0 Bolivia. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1009-conmebol-world-cup-qualifier-ecuador-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-10-09",
+  "effective": "1996-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1009-conmebol-world-cup-qualifier-ecuador-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-10-09: Ecuador 0-1 Colombia. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1009-conmebol-world-cup-qualifier-venezuela-v-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-10-09",
+  "effective": "1996-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1009-conmebol-world-cup-qualifier-venezuela-v-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-10-09: Venezuela 2-5 Argentina. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1009-conmebol-world-cup-qualifier-paraguay-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-10-09",
+  "effective": "1996-10-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1009-conmebol-world-cup-qualifier-paraguay-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-10-09: Paraguay 2-1 Chile. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1110-conmebol-world-cup-qualifier-bolivia-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-11-10",
+  "effective": "1996-11-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1110-conmebol-world-cup-qualifier-bolivia-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-11-10: Bolivia 2-2 Colombia. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1110-conmebol-world-cup-qualifier-peru-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-11-10",
+  "effective": "1996-11-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1110-conmebol-world-cup-qualifier-peru-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-11-10: Peru 4-1 Venezuela. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1110-conmebol-world-cup-qualifier-paraguay-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-11-10",
+  "effective": "1996-11-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1110-conmebol-world-cup-qualifier-paraguay-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-11-10: Paraguay 1-0 Ecuador. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1112-conmebol-world-cup-qualifier-chile-v-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-11-12",
+  "effective": "1996-11-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1112-conmebol-world-cup-qualifier-chile-v-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-11-12: Chile 1-0 Uruguay. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1215-conmebol-world-cup-qualifier-bolivia-v-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-15",
+  "effective": "1996-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1215-conmebol-world-cup-qualifier-bolivia-v-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-12-15: Bolivia 0-0 Paraguay. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1215-conmebol-world-cup-qualifier-venezuela-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-15",
+  "effective": "1996-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1215-conmebol-world-cup-qualifier-venezuela-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-12-15: Venezuela 0-2 Colombia. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1215-conmebol-world-cup-qualifier-argentina-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-15",
+  "effective": "1996-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1215-conmebol-world-cup-qualifier-argentina-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-12-15: Argentina 1-1 Chile. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1996-1215-conmebol-world-cup-qualifier-uruguay-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-12-15",
+  "effective": "1996-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "peru",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-1215-conmebol-world-cup-qualifier-uruguay-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1996-12-15: Uruguay 2-0 Peru. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0112-conmebol-world-cup-qualifier-venezuela-v-paraguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-01-12",
+  "effective": "1997-01-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0112-conmebol-world-cup-qualifier-venezuela-v-paraguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-01-12: Venezuela 0-2 Paraguay. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0112-conmebol-world-cup-qualifier-bolivia-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-01-12",
+  "effective": "1997-01-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0112-conmebol-world-cup-qualifier-bolivia-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-01-12: Bolivia 2-0 Ecuador. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0112-conmebol-world-cup-qualifier-uruguay-v-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-01-12",
+  "effective": "1997-01-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0112-conmebol-world-cup-qualifier-uruguay-v-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-01-12: Uruguay 0-0 Argentina. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0112-conmebol-world-cup-qualifier-peru-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-01-12",
+  "effective": "1997-01-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0112-conmebol-world-cup-qualifier-peru-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-01-12: Peru 2-1 Chile. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0212-conmebol-world-cup-qualifier-ecuador-v-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-02-12",
+  "effective": "1997-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0212-conmebol-world-cup-qualifier-ecuador-v-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-02-12: Ecuador 4-0 Uruguay. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0212-conmebol-world-cup-qualifier-bolivia-v-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-02-12",
+  "effective": "1997-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "bolivia",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0212-conmebol-world-cup-qualifier-bolivia-v-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-02-12: Bolivia 1-1 Chile. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0212-conmebol-world-cup-qualifier-colombia-v-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-02-12",
+  "effective": "1997-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "colombia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0212-conmebol-world-cup-qualifier-colombia-v-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-02-12: Colombia 0-1 Argentina. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0212-conmebol-world-cup-qualifier-paraguay-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-02-12",
+  "effective": "1997-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0212-conmebol-world-cup-qualifier-paraguay-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-02-12: Paraguay 2-1 Peru. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0402-conmebol-world-cup-qualifier-bolivia-v-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-04-02",
+  "effective": "1997-04-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0402-conmebol-world-cup-qualifier-bolivia-v-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-04-02: Bolivia 2-1 Argentina. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0402-conmebol-world-cup-qualifier-peru-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-04-02",
+  "effective": "1997-04-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ecuador",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0402-conmebol-world-cup-qualifier-peru-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-04-02: Peru 1-1 Ecuador. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0402-conmebol-world-cup-qualifier-uruguay-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-04-02",
+  "effective": "1997-04-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0402-conmebol-world-cup-qualifier-uruguay-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-04-02: Uruguay 3-1 Venezuela. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0402-conmebol-world-cup-qualifier-paraguay-v-colombia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-04-02",
+  "effective": "1997-04-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "paraguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0402-conmebol-world-cup-qualifier-paraguay-v-colombia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-04-02: Paraguay 2-1 Colombia. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0429-conmebol-world-cup-qualifier-chile-v-venezuela",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-04-29",
+  "effective": "1997-04-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0429-conmebol-world-cup-qualifier-chile-v-venezuela",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-04-29: Chile 6-0 Venezuela. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0430-conmebol-world-cup-qualifier-argentina-v-ecuador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-04-30",
+  "effective": "1997-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "ecuador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0430-conmebol-world-cup-qualifier-argentina-v-ecuador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-04-30: Argentina 2-1 Ecuador. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0430-conmebol-world-cup-qualifier-paraguay-v-uruguay",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-04-30",
+  "effective": "1997-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "paraguay",
+    "uruguay"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0430-conmebol-world-cup-qualifier-paraguay-v-uruguay",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-04-30: Paraguay 3-1 Uruguay. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0430-conmebol-world-cup-qualifier-colombia-v-peru",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-04-30",
+  "effective": "1997-04-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "colombia",
+    "peru"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0430-conmebol-world-cup-qualifier-colombia-v-peru",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL single round-robin of nine teams (Brazil qualified as holders), 1997-04-30: Colombia 0-1 Peru. Venue, attendance, scorers and line-ups are not printed on the page read; the page text ended after matchday 11 (30 April 1997), so later matchdays are not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+ },
+ {
+  "id": "press-1997-1116-conmebol-1998-world-cup-qualifying-final-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-11-16",
+  "effective": "1997-11-16",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "argentina",
+    "bolivia",
+    "chile",
+    "colombia",
+    "ecuador",
+    "paraguay",
+    "peru",
+    "uruguay",
+    "venezuela"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-1116-conmebol-1998-world-cup-qualifying-final-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_qualification_(CONMEBOL)"
+  ],
+  "notes": "R-239: 1998 World Cup qualifying, CONMEBOL final table as printed (P, W-D-L, GF-GA, points): Argentina 16, 8-6-2, 23-13, 30; Paraguay 16, 9-2-5, 21-14, 29; Colombia 16, 8-4-4, 23-15, 28; Chile 16, 7-4-5, 32-18, 25; Peru 16, 7-4-5, 19-20, 25; Ecuador 16, 6-3-7, 22-21, 21; Uruguay 16, 6-3-7, 18-21, 21; Bolivia 16, 4-5-7, 18-21, 17; Venezuela 16, 0-3-13, 8-41, 3. The page's own introduction says Brazil qualified automatically and four of the other nine teams would qualify; the page read does not name the qualifiers. The date is a placeholder for the last matchday (not printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
  }
 ]
