@@ -1040,15 +1040,12 @@ public class PlayerDetailScreenTable extends VisTable {
         infoTable.row();
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_fan_meter"))).left().width(UiTheme.size("col.label"));
         int toNext = com.rndmodgames.futtoboru.engine.fans.FanMeter.percentToNext(currentPlayer, club);
-        VisTable meter = new VisTable(true);
-        com.kotcrab.vis.ui.widget.VisProgressBar bar = new com.kotcrab.vis.ui.widget.VisProgressBar(0, 100, 1, false);
-        bar.setValue(toNext < 0 ? 100 : toNext);
-        meter.add(bar).width(UiTheme.size("col.label")).left();
-        meter.add(new VisLabel(toNext < 0 ? LanguageModLoader.getValue("player_fan_meter_top")
-                : LanguageModLoader.format("player_fan_meter_line", toNext,
-                        LanguageModLoader.getValue(com.rndmodgames.futtoboru.history.HistoryFacts.tierKey(h.tier + 1)))))
-                .left();
-        infoTable.add(meter).left();
+        // STARS-03 (D46): the meter in words and stars ("halfway to Favourite"), the % only with "Show figures"
+        String meterWord = LanguageModLoader.format(PlayerDetailData.fanMeterKey(toNext),
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.history.HistoryFacts.tierKey(h.tier + 1)));
+        infoTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(meterWord,
+                PlayerDetailData.fanMeterStars(toNext), toNext < 0 ? null
+                        : LanguageModLoader.format("player_fan_meter_figure", toNext), false)).left();
         if (h.knownAs != null) {
             infoTable.row();
             infoTable.add(Cards.dim(LanguageModLoader.getValue("player_known_as"))).left().width(UiTheme.size("col.label"));

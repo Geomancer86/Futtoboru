@@ -34,6 +34,9 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  * @author Geomancer86
  */
 public class ClubBrowserScreenTable extends VisTable {
+
+    /** STARS-03: name, country, standing, open posts, actions */
+    private static final int COLUMNS = 5;
     
     Game game;
     SaveGame currentGame;
@@ -54,7 +57,7 @@ public class ClubBrowserScreenTable extends VisTable {
         
         // Title
         this.row();
-        this.add(Cards.heading(LanguageModLoader.getValue("club_browser"), "heading")).colspan(4).left()
+        this.add(Cards.heading(LanguageModLoader.getValue("club_browser"), "heading")).colspan(COLUMNS).left()
                 .padLeft(UiTheme.space("sm"));
         this.row();
         this.addSeparator();
@@ -66,7 +69,7 @@ public class ClubBrowserScreenTable extends VisTable {
         clubsScrollPane.setFadeScrollBars(false);
         
         this.row();
-        this.add(clubsScrollPane).grow().colspan(4);
+        this.add(clubsScrollPane).grow().colspan(COLUMNS);
         
         updateDynamicComponents();
     }
@@ -82,7 +85,7 @@ public class ClubBrowserScreenTable extends VisTable {
         
         if (allClubs == null || allClubs.isEmpty()) {
             clubsListTable.row();
-            clubsListTable.add(Cards.prose(LanguageModLoader.getValue("jobs_no_clubs"), "text.secondary")).colspan(4)
+            clubsListTable.add(Cards.prose(LanguageModLoader.getValue("jobs_no_clubs"), "text.secondary")).colspan(COLUMNS)
                     .left().width(UiTheme.size("text.wrap")).pad(UiTheme.space("sm"));
             return;
         }
@@ -91,13 +94,15 @@ public class ClubBrowserScreenTable extends VisTable {
         clubsListTable.row();
         clubsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_club_name"))).width(UiTheme.size("col.club"));
         clubsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_country"))).width(UiTheme.size("col.label"));
+        clubsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_standing"))).width(UiTheme.size("col.wide"));
         clubsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_open_positions"))).width(UiTheme.size("col.label"));
         clubsListTable.add(new VisLabel(LanguageModLoader.getValue("jobs_actions"))).width(UiTheme.size("col.wide"));
         clubsListTable.row();
-        clubsListTable.addSeparator().colspan(4); // V-01: full width, not the first column only
+        clubsListTable.addSeparator().colspan(COLUMNS); // V-01: full width, not the first column only
         
         // Clubs (J-01: each club once, also in a game whose club list has it twice)
         java.util.Set<Long> listed = new java.util.HashSet<>();
+        Club observer = currentGame.getCurrentClub();
         for (Club club : allClubs) {
             if (club == null || club.getId() == null || !listed.add(club.getId())) {
                 continue;
@@ -141,6 +146,9 @@ public class ClubBrowserScreenTable extends VisTable {
             });
             clubsListTable.add(clubNameLabel).width(UiTheme.size("col.club"));
             clubsListTable.add(new VisLabel(countryName)).width(UiTheme.size("col.label"));
+            // STARS-03 (D46): the club's standing as he hears it, in words and stars
+            clubsListTable.add(JobBoardScreenTable.standing(currentGame, observer, club)).left()
+                    .width(UiTheme.size("col.wide"));
             // U-20 lane D: the open posts as a chip (vacant in the vacant colour, none muted)
             clubsListTable.add(new StatusChip(LanguageModLoader.format("jobs_vacant", openPositions),
                     openPositions > 0 ? "status.vacant" : "text.muted")).left();
