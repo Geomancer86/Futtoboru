@@ -1,0 +1,67 @@
+{
+  "club": {
+    "deportes-quindio": {
+      "hook": "El club de Armenia que en su tercera temporada ya era subcampeón.",
+      "history": [
+        "Deportes Quindío se fundó el 8 de enero de 1951 por empresarios del sur de Caldas, entre ellos Nepomuceno Jaramillo, Félix Salazar Santacoloma, Julián Velásquez, Antonio Hadad, Ramón Gómez Salazar y Josué Moreno Jaramillo, y jugó ese año su primera temporada profesional. Su primer partido como local, el 19 de marzo de 1951, fue una victoria 3-1 sobre el Deportes Caldas, y terminó quinto de dieciocho. Fue quinto otra vez en 1952, subcampeón en 1953 (detrás de Millonarios, con Mario Garelli como goleador con 20 goles) y en 1954, tercero en 1955 y campeón en 1956, su único título de liga. Juega en el estadio Centenario de Armenia."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportes_Quind%C3%ADo"
+      ]
+    },
+    "boca-juniors-de-cali": {
+      "hook": "El equipo caleño de los años de El Dorado, dos veces subcampeón de liga.",
+      "history": [
+        "El histórico Boca Juniors de Cali se fundó el 25 de septiembre de 1937 en Cali y desapareció en 1957 tras nueve años de actividad profesional (el club del mismo nombre fundado en 2019 es otro distinto). Ganó la Copa Colombia 1950-51, fue subcampeón de Millonarios en el campeonato de 1951 (110 goles, el mejor ataque del torneo) y en 1952, y tercero en 1953."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Boca_Juniors_de_Cali"
+      ]
+    },
+    "palestino": {
+      "hook": "El club de la comunidad palestina de Chile, subcampeón en su primer año en Primera.",
+      "history": [
+        "Palestino se fundó el 20 de agosto de 1920 en Santiago (algunas fuentes dicen el 8 de agosto) como Palestina Football Club por miembros de la colonia palestina residente en Chile. Ganó la Segunda División en 1952, tras vencer a Rangers en un desempate en Rancagua (2-2 y 4-2 en los penales), y en 1953, su primera temporada en Primera División, fue subcampeón detrás de Colo-Colo con 33 puntos. Ganó su primer título de Primera en 1955 con nueve puntos de ventaja."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Palestino"
+      ]
+    },
+    "ponte-preta-campinas": {
+      "hook": "La 'Macaca' de Campinas, el club más antiguo del interior paulista.",
+      "history": [
+        "La Associação Atlética Ponte Preta se fundó el 11 de agosto de 1900 en Campinas; según el relato de su página, en una reunión en un terreno baldío bajo dos árboles paineira, que la misma página llama una leyenda romántica. Su primer presidente fue Pedro Vieira da Silva. Ganó el Campineiro de 1912 y la segunda división del Paulista en 1927 y 1933, y en 1946 la 'Campanha dos Tijolos' reunió 250.000 ladrillos en dos meses para su estadio, hoy el Moisés Lucarelli. A Lucarelli se atribuye la ley de acceso (Lei do Acesso) del fútbol paulista desde 1948. En 1951 ganó el campeonato del interior y en 1952 fue el primer club del interior en fichar extranjeros, los uruguayos Cabreira y Raul Dias."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Ponte_Preta"
+      ]
+    },
+    "guarani-campinas": {
+      "hook": "El Bugre de Campinas, que inauguró el Brinco de Ouro venciendo al Palmeiras en 1953.",
+      "history": [
+        "El Guarani se fundó el 2 de abril de 1911 en Campinas como Guarany Foot-Ball Club por doce jóvenes reunidos en la Praça Carlos Gomes; la página dice que la reunión fue el 1 de abril y que la fecha se movió para evitar las bromas del día de los inocentes. El nombre viene de la ópera Il Guarany de Carlos Gomes. Su primer estadio se inauguró el 15 de julio de 1923 con una victoria 1-0 sobre el Paulistano. El club se profesionalizó en 1947, ganó la segunda división en 1949 y fue así el segundo club del interior en llegar a la primera del estado, y el 31 de mayo de 1953 inauguró el estadio Brinco de Ouro da Princesa con un 3-1 al Palmeiras."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Guarani_Futebol_Clube"
+      ]
+    },
+    "cucuta-deportivo": {
+      "hook": "El club fronterizo que fue tercero en la gran temporada de 1951.",
+      "history": [
+        "El Cúcuta Deportivo se fundó el 10 de septiembre de 1924 en Cúcuta como Cúcuta Foot-ball Club. Debutó en el profesionalismo en 1950, quinto de dieciséis, y en 1951 terminó tercero de dieciocho, con los uruguayos Schubert Gambetta y Eusebio Tejera en la plantilla. La crisis económica lo golpeó en 1952 y 1953, no jugó el campeonato de 1954 y volvió en 1955, terminando octavo. Su estadio, el General Santander, se inauguró el 6 de mayo de 1948."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Cuc%C3%BAta_Deportivo"
+      ]
+    },
+    "sol-de-america-asuncion": {
+      "hook": "Los Dragones Azules de Asunción, otra vez subcampeones en 1952.",
+      "history": [
+        "Sol de América se fundó el 22 de marzo de 1909 en Asunción y llegó a la primera división en 1910 como subcampeón de la Segunda. Fue subcampeón de liga en 1912, 1913, 1935, 1940 y 1946, y en 1952 compartió el subcampeonato con Libertad detrás de Presidente Hayes. Descendió en 1964 y ganó la Segunda al año siguiente para volver."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sol_de_Am%C3%A9rica_(Asunci%C3%B3n)"
+      ]
+    }
+  }
+}

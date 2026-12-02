@@ -1,0 +1,67 @@
+{
+  "club": {
+    "deportes-quindio": {
+      "hook": "The club of Armenia that came from nowhere to finish second in its third season.",
+      "history": [
+        "Deportes Quindío was founded on 8 January 1951 by businessmen from the south of Caldas, among them Nepomuceno Jaramillo, Félix Salazar Santacoloma, Julián Velásquez, Antonio Hadad, Ramón Gómez Salazar and Josué Moreno Jaramillo, and played its first professional season that year. Its first home match, on 19 March 1951, was a 3-1 win over Deportes Caldas, and it finished fifth of eighteen. It was fifth again in 1952, then runner-up in 1953 (behind Millonarios, with Mario Garelli the top scorer on 20 goals) and in 1954, third in 1955 and champion in 1956, its only league title. The club plays at the Estadio Centenario in Armenia."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportes_Quind%C3%ADo"
+      ]
+    },
+    "boca-juniors-de-cali": {
+      "hook": "Cali's side of the El Dorado years, twice league runner-up.",
+      "history": [
+        "The historic Boca Juniors de Cali was founded on 25 September 1937 in Cali and disappeared in 1957 after nine years of professional activity (the club of the same name founded in 2019 is a different one). It won the 1950-51 Copa Colombia, finished runner-up to Millonarios in the 1951 league (110 goals, the competition's best attack) and in 1952, and third in 1953."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Boca_Juniors_de_Cali"
+      ]
+    },
+    "palestino": {
+      "hook": "The club of Chile's Palestinian community, runner-up in its first top-flight year.",
+      "history": [
+        "Palestino was founded on 20 August 1920 in Santiago (some sources say 8 August) as Palestina Football Club by members of the Palestinian community living in Chile. It won the Segunda División in 1952, beating Rangers in a play-off at Rancagua (2-2, then 4-2 on penalties), and in 1953, its first season in the Primera División, finished runner-up to Colo-Colo with 33 points. It won its first top-flight title in 1955 with a nine-point lead."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Palestino"
+      ]
+    },
+    "ponte-preta-campinas": {
+      "hook": "The 'Macaca' of Campinas, the oldest club of the interior.",
+      "history": [
+        "The Associação Atlética Ponte Preta was founded on 11 August 1900 in Campinas, in the story told on its page at a meeting on a vacant lot under two paineira trees, which the same page calls a romantic legend. Its first president was Pedro Vieira da Silva. It won the 1912 Campeonato Campineiro and the second division of the Paulista in 1927 and 1933, and in 1946 the 'Campanha dos Tijolos' raised 250,000 bricks in two months for its stadium, today the Moisés Lucarelli. Lucarelli is credited with the access law (Lei do Acesso) of São Paulo football from 1948. In 1951 it won the interior championship, and in 1952 it became the first club of the interior to sign foreign players, the Uruguayans Cabreira and Raul Dias."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Ponte_Preta"
+      ]
+    },
+    "guarani-campinas": {
+      "hook": "The Bugre of Campinas, who opened the Brinco de Ouro by beating Palmeiras in 1953.",
+      "history": [
+        "Guarani was founded on 2 April 1911 in Campinas as Guarany Foot-Ball Club by twelve young men who met at the Praça Carlos Gomes; the page says the real meeting was on 1 April and the date was moved to avoid April Fools' jokes. The name comes from Carlos Gomes's opera Il Guarany. Its first stadium opened on 15 July 1923 with a 1-0 win over Paulistano. The club turned professional in 1947, won the second division in 1949 and so became the second club of the interior to reach the state's top division, and on 31 May 1953 opened the Estádio Brinco de Ouro da Princesa with a 3-1 win over Palmeiras."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Guarani_Futebol_Clube"
+      ]
+    },
+    "cucuta-deportivo": {
+      "hook": "The border club that finished third in Colombia's biggest season.",
+      "history": [
+        "Cúcuta Deportivo was founded on 10 September 1924 in Cúcuta as Cúcuta Foot-ball Club. It made its professional debut in 1950, finishing fifth of sixteen, and in 1951 finished third of eighteen, with the Uruguayans Schubert Gambetta and Eusebio Tejera in its side. Economic crisis hit it in 1952 and 1953, it stayed out of the 1954 championship and returned in 1955, finishing eighth. Its ground, the Estadio General Santander, opened on 6 May 1948."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Cuc%C3%BAta_Deportivo"
+      ]
+    },
+    "sol-de-america-asuncion": {
+      "hook": "The Dragones Azules of Asunción, runners-up again in 1952.",
+      "history": [
+        "Sol de América was founded on 22 March 1909 in Asunción and reached the first division in 1910 as runner-up of the Segunda. It was league runner-up in 1912, 1913, 1935, 1940 and 1946, and in 1952 shared the runner-up place with Libertad behind Presidente Hayes. It was relegated in 1964 and won the Segunda the next year to return."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sol_de_Am%C3%A9rica_(Asunci%C3%B3n)"
+      ]
+    }
+  }
+}
