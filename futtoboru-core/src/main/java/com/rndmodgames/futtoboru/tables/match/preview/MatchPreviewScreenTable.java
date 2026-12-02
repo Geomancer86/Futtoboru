@@ -767,48 +767,62 @@ public class MatchPreviewScreenTable extends VisTable {
         return l;
     }
 
-    /** Watch (new engine), Play match. */
+    /** MD-01e: prefix of the names of the hub's ways to follow the match (the mode's enum name follows). */
+    public static final String FOLLOW_NAME = "hub-follow-";
+
+    /**
+     * MD-01e: the main button offers how to follow the match: the remembered way first (the primary button), then
+     * the others; Watch only with "New (beta)" in Settings, otherwise disabled with a tooltip saying why. A press
+     * remembers the choice (Settings shows it) and plays the match that way.
+     */
     private void buildButtons(boolean future) {
+        if (future) { // BUG-03: a future fixture is only looked at
+            return;
+        }
+        // E-21f, BUG-04: only with "New (beta)" selected in Settings can the match be watched (on that engine)
+        boolean watchable = game.getGameEngine() != null && game.getGameEngine().canWatchMatch();
         VisTable buttons = new VisTable(true);
-        // E-21f, BUG-04: only with "New (beta)" selected in Settings can the match be watched (on that engine); with
-        // the instant engine there is no Watch button
-        boolean watchable = !future && game.getGameEngine() != null && game.getGameEngine().canWatchMatch();
-        if (watchable) {
-            VisTextButton watch = new VisTextButton(LanguageModLoader.getValue("watch_match"),
-                    UiTheme.style("button.primary"));
-            watch.addListener(new ChangeListener() {
+        buttons.add(new VisLabel(LanguageModLoader.getValue("follow_title"))).padRight(UiTheme.space("xs"));
+        boolean first = true;
+        for (GameOptions.FollowMode mode : GameOptions.followChoices(GameOptions.followMode(), watchable)) {
+            VisTextButton b = first ? new VisTextButton(LanguageModLoader.getValue(mode.labelKey()),
+                    UiTheme.style("button.primary")) : new VisTextButton(LanguageModLoader.getValue(mode.labelKey()));
+            first = false;
+            b.setName(FOLLOW_NAME + mode.name());
+            if (mode == GameOptions.FollowMode.WATCH && !watchable) {
+                b.setDisabled(true);
+                UiTooltips.tip(b, "follow_watch_off_tip");
+            }
+            b.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    Log.info(Log.UI_MENU, "MatchPreview", "Watch match");
-                    MainMenuManager menu = game.getGameEngine().getMainMenuManager();
-                    if (menu != null) {
-                        menu.watchMatch();
+                    if (b.isDisabled()) {
+                        return;
                     }
+                    follow(mode);
                 }
             });
-            buttons.add(watch).pad(UiTheme.space("sm"));
-        }
-        VisTextButton play = new VisTextButton(LanguageModLoader.getValue("preview_play_match"),
-                UiTheme.style("button.primary"));
-        play.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                Log.info(Log.UI_MENU, "MatchPreview", "Play match");
-                MainMenuManager menu = game.getGameEngine().getMainMenuManager();
-                if (menu != null && menu.getTopMenu() != null) {
-                    menu.getTopMenu().matchResult();
-                }
-            }
-        });
-        if (!future) {
-            buttons.add(play).pad(UiTheme.space("sm"));
+            buttons.add(b).pad(UiTheme.space("sm"));
         }
         // MD-01a: the team sheet is the hub's step 2 (no second button for it here)
         this.row();
         this.add(buttons).center();
-        if (watchable) {
-            this.row();
-            this.add(CompetitionUi.dim(LanguageModLoader.getValue("watch_match_beta_note"))).center();
+        this.row();
+        this.add(CompetitionUi.dim(LanguageModLoader.getValue(watchable ? "watch_match_beta_note"
+                : "follow_note"))).center();
+    }
+
+    /** MD-01e: remembers {@code mode} and plays the match that way (the top bar's Match Result reads the choice). */
+    private void follow(GameOptions.FollowMode mode) {
+        Log.info(Log.UI_MENU, "MatchPreview", "Play match, follow: " + mode);
+        if (game.preferences != null) {
+            game.preferences.updateFollowMode(mode);
+        } else {
+            GameOptions.setFollowMode(mode);
+        }
+        MainMenuManager menu = game.getGameEngine() != null ? game.getGameEngine().getMainMenuManager() : null;
+        if (menu != null && menu.getTopMenu() != null) {
+            menu.getTopMenu().matchResult();
         }
     }
 

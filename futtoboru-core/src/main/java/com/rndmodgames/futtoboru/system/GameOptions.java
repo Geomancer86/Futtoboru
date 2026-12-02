@@ -43,7 +43,68 @@ public final class GameOptions {
     /** MD-02b: which name labels the watched match shows; the ball carrier by default */
     private static LabelPass.Mode labelMode = LabelPass.Mode.BALL;
 
+    /**
+     * MD-01e: how the player follows his match at kick-off: the result only (straight to the report), minute by
+     * minute (the ticker), or watched on the new engine (only with "New (beta)" in Settings).
+     */
+    public enum FollowMode {
+        RESULT, TICKER, WATCH;
+
+        /** the bundle key of its button and Settings choice ({@code follow_result}...) */
+        public String labelKey() {
+            return "follow_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved mode ("RESULT", "TICKER", "WATCH"); the default when null or unknown */
+        public static FollowMode parse(String saved) {
+            if (saved != null) {
+                for (FollowMode mode : values()) {
+                    if (mode.name().equalsIgnoreCase(saved.trim())) {
+                        return mode;
+                    }
+                }
+            }
+            return DEFAULT_FOLLOW_MODE;
+        }
+    }
+
+    /** MD-01e: minute by minute, what Play match did before the choice */
+    public static final FollowMode DEFAULT_FOLLOW_MODE = FollowMode.TICKER;
+    private static FollowMode followMode = DEFAULT_FOLLOW_MODE;
+
     private GameOptions() {
+    }
+
+    /** MD-01e: the last way the player chose to follow a match */
+    public static FollowMode followMode() {
+        return followMode;
+    }
+
+    /** MD-01e: null keeps the default */
+    public static void setFollowMode(FollowMode mode) {
+        followMode = mode == null ? DEFAULT_FOLLOW_MODE : mode;
+    }
+
+    /**
+     * MD-01e: the way a one-press play follows the match: the remembered one, minute by minute when it is Watch and
+     * the match cannot be watched (the instant engine is selected).
+     */
+    public static FollowMode followModeFor(FollowMode remembered, boolean watchable) {
+        FollowMode mode = remembered == null ? DEFAULT_FOLLOW_MODE : remembered;
+        return mode == FollowMode.WATCH && !watchable ? FollowMode.TICKER : mode;
+    }
+
+    /** MD-01e: the hub's choices, the one a press of Play uses first, then the others in their order */
+    public static java.util.List<FollowMode> followChoices(FollowMode remembered, boolean watchable) {
+        FollowMode first = followModeFor(remembered, watchable);
+        java.util.List<FollowMode> out = new java.util.ArrayList<>();
+        out.add(first);
+        for (FollowMode mode : FollowMode.values()) {
+            if (mode != first) {
+                out.add(mode);
+            }
+        }
+        return out;
     }
 
     public static LabelPass.Mode labelMode() {
@@ -145,6 +206,7 @@ public final class GameOptions {
         showFigures = preferences.getShowFigures();
         feedLevel = preferences.getFeedLevel();
         labelMode = preferences.getLabelMode();
+        followMode = preferences.getFollowMode();
         for (StopRule rule : StopRule.values()) {
             setStop(rule, preferences.getStopRule(rule.id()));
         }
@@ -155,6 +217,7 @@ public final class GameOptions {
         showFigures = false;
         feedLevel = DEFAULT_FEED_LEVEL;
         labelMode = LabelPass.Mode.BALL;
+        followMode = DEFAULT_FOLLOW_MODE;
         STOPS.addAll(EnumSet.allOf(StopRule.class));
     }
 }

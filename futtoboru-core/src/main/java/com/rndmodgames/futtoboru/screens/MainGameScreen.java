@@ -328,6 +328,11 @@ public class MainGameScreen implements Screen {
     private MatchWatchView watch;
     private FuttoboruGameEngine.WatchSession watchSession;
 
+    /** MD-01e: true while a watched match takes the window (the headless flow test). */
+    boolean watching() {
+        return watch != null;
+    }
+
     private void startWatch(FuttoboruGameEngine.WatchSession session) {
         watchSession = session;
         watch = new MatchWatchView((Futtoboru) game, session, () -> { });

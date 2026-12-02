@@ -148,7 +148,7 @@ class MatchHubFlowTest {
             assertHub(screen, "first showing");
 
             // nothing touched: Play match is one press away
-            assertNotNull(buttonWithText(screen.stage().getRoot(), LanguageModLoader.getValue("preview_play_match")),
+            assertNotNull(screen.stage().getRoot().findActor(MatchPreviewScreenTable.FOLLOW_NAME + "RESULT"),
                     "Play match on the hub");
 
             // MD-01b step 1: the other side opens in place and comes back, by its bar and by Back; read, it is done
@@ -423,7 +423,7 @@ class MatchHubFlowTest {
                     "step 4 done");
             assertNotNull(labelWithText(screen.stage().getRoot(), LanguageModLoader.format("hub_word_said",
                     LanguageModLoader.getValue("word_name_steady"))), "the word named on the hub");
-            assertNotNull(buttonWithText(screen.stage().getRoot(), LanguageModLoader.getValue("preview_play_match")),
+            assertNotNull(screen.stage().getRoot().findActor(MatchPreviewScreenTable.FOLLOW_NAME + "RESULT"),
                     "Play match still one press away");
 
             // opened again: the chosen word is marked, and another can be chosen

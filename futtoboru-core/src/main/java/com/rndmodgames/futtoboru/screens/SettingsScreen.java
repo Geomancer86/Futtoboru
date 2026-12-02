@@ -83,6 +83,7 @@ public class SettingsScreen implements Screen {
     static final String MATCH_ENGINE = "match_engine";
     /** DESK-01d: "Show figures" and the stop rules ("stop_fixtures" ...) */
     static final String SHOW_FIGURES = "show_figures";
+    static final String FOLLOW_MODE = "follow_mode";
     static final String STOP_PREFIX = "stop_";
     private static final String SETTINGS_KEY_PREFIX = "settings_";
     /** PT1-06: the hover text of a stop rule ({@code settings_stop_fixtures_tip}) */
@@ -204,6 +205,7 @@ public class SettingsScreen implements Screen {
         model.add(TAB_LOOK, THEME, ShellTheme.DEFAULT_ID, prefs != null ? prefs.getUiTheme() : ShellOptions.themeId());
         model.add(TAB_LOOK, REDUCE_MOTION, Boolean.toString(false), Boolean.toString(ShellOptions.reducedMotion()));
         model.add(TAB_GAMEPLAY, MATCH_ENGINE, MatchEngine.INSTANT, MatchEngines.selectedId());
+        model.add(TAB_GAMEPLAY, FOLLOW_MODE, GameOptions.DEFAULT_FOLLOW_MODE.name(), GameOptions.followMode().name());
         model.add(TAB_GAMEPLAY, SHOW_FIGURES, Boolean.toString(false), Boolean.toString(GameOptions.showFigures()));
         for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
             model.add(TAB_GAMEPLAY, STOP_PREFIX + rule.id(), Boolean.toString(true),
@@ -369,6 +371,16 @@ public class SettingsScreen implements Screen {
         engine.setDisabled(MatchEngines.flagGiven());
         row(pane, MATCH_ENGINE, text("match_engine"), engine,
                 MatchEngines.flagGiven() ? text("match_engine_locked") : text("match_engine_note"));
+
+        // MD-01e: how the match is followed at kick-off (the hub offers the last choice first)
+        GameOptions.FollowMode[] modes = GameOptions.FollowMode.values();
+        String[] modeLabels = new String[modes.length];
+        for (int i = 0; i < modes.length; i++) {
+            modeLabels[i] = text(modes[i].labelKey());
+        }
+        ShellChoice follow = skin.segmented(modeLabels, GameOptions.FollowMode.parse(model.get(FOLLOW_MODE)).ordinal(),
+                i -> change(FOLLOW_MODE, modes[i].name()));
+        row(pane, FOLLOW_MODE, text("settings_follow_mode"), follow, text("settings_follow_mode_help"));
 
         // DESK-01d: words by default, figures beside them when on (R-FUT-D19)
         row(pane, SHOW_FIGURES, text("settings_show_figures"), toggle(SHOW_FIGURES), text("settings_show_figures_help"));
@@ -613,6 +625,9 @@ public class SettingsScreen implements Screen {
             break;
         case SHOW_FIGURES:
             game.preferences.updateShowFigures(Boolean.parseBoolean(value));
+            break;
+        case FOLLOW_MODE:
+            game.preferences.updateFollowMode(GameOptions.FollowMode.parse(value));
             break;
         default:
             for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
