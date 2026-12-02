@@ -473,6 +473,7 @@ public class PlayerDetailScreenTable extends VisTable {
             // G-04: no bonus rows: the old generated bonuses (goal, appearance, league win) were never paid and no
             // 1888 source gives any (a signing-on present comes in the 1890s)
             addReleaseButton(contractTable, contract);
+            addBetterTermsButton(contractTable, contract);
         } else {
             contractTable.row();
             contractTable.add(new VisLabel(LanguageModLoader.getValue("player_no_contract_found"))).colspan(2).left();
@@ -518,6 +519,54 @@ public class PlayerDetailScreenTable extends VisTable {
         contractTable.row();
         if (reason != null) {
             VisLabel whyLabel = new VisLabel(reason);
+            whyLabel.setWrap(true);
+            whyLabel.setColor(UiTheme.color("state.negative"));
+            contractTable.add(whyLabel).left().colspan(2).width(UiTheme.size("col.wide"));
+            contractTable.row();
+        }
+    }
+
+    /**
+     * SQD-02: "Better terms" on one of the player's own professionals, in any month: the new weekly wage is on the
+     * button, the question says what changes, and the committee votes first when the wage is over its band or the
+     * club's means. Nothing changes until the answer is yes.
+     */
+    private void addBetterTermsButton(VisTable contractTable, com.rndmodgames.futtoboru.data.PlayerContract contract) {
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club mine = save != null ? save.getCurrentClub() : null;
+        if (mine == null || !com.rndmodgames.futtoboru.engine.recruitment.Shortlists.isHuman(save, squadOf(currentPlayer))) {
+            return;
+        }
+        final Player man = currentPlayer;
+        final int oldPence = com.rndmodgames.futtoboru.data.ContractBand.shillings(contract.getWeeklyWage()) * 12;
+        final int newPence = com.rndmodgames.futtoboru.engine.recruitment.BetterTerms.proposedPence(contract);
+        String why = com.rndmodgames.futtoboru.engine.recruitment.BetterTerms.whyNot(mine, man,
+                save.getGameDate().toLocalDate());
+        VisTextButton terms = new VisTextButton(LanguageModLoader.format("terms_button",
+                com.rndmodgames.futtoboru.engine.finances.Money.format(
+                        com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(newPence))));
+        terms.setDisabled(why != null);
+        terms.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                if (terms.isDisabled()) {
+                    return;
+                }
+                com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.betterTerms(terms.getStage(),
+                        man.getPerson().getName() + " " + man.getPerson().getLastname(), oldPence, newPence, () -> {
+                            String result = com.rndmodgames.futtoboru.engine.recruitment.BetterTerms.raise(save, mine,
+                                    man, newPence, save.getGameDate());
+                            com.rndmodgames.futtoboru.ui.UiDialogs.info(terms.getStage(),
+                                    LanguageModLoader.getValue("terms_title"),
+                                    com.rndmodgames.futtoboru.engine.recruitment.BetterTerms.answer(result, newPence));
+                            updateDynamicComponents(man);
+                        });
+            }
+        });
+        contractTable.add(terms).left().colspan(2);
+        contractTable.row();
+        if (why != null) {
+            VisLabel whyLabel = new VisLabel(LanguageModLoader.getValue(why));
             whyLabel.setWrap(true);
             whyLabel.setColor(UiTheme.color("state.negative"));
             contractTable.add(whyLabel).left().colspan(2).width(UiTheme.size("col.wide"));
