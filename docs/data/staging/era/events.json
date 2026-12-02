@@ -8972,5 +8972,204 @@
       "https://en.wikipedia.org/wiki/1893%E2%80%9394_FA_Cup"
     ],
     "notes": "Notts County 4-1 Bolton Wanderers at Goodison Park, Liverpool, 31 March 1894, 37,000 (official); referee C. J. Hughes (Cheshire). Scorers: Arthur Watson 20', Jimmy Logan 31', 57', 60' (hat-trick, 'Logan's final'; the second FA Cup final hat-trick), Jim Cassidy 89' for Bolton. Notts County (captain David Calderhead; Second Division): George Toone; Fay Harper, Jack Hendry; Charlie Bramley, David Calderhead, Alf Shelton; Arthur Watson, Sam Donnelly, Jimmy Logan, Dan Bruce, Harry Daft. Bolton: John Sutcliffe; John Somerville, Di Jones; Alex Paton, Archie Hughes, Harry Gardiner; Jim Wilson, Robert Tannahill, Jim Cassidy, Joe Dickenson, Handel Bentley (Jimmy Turner withdrawn on the day, Gardiner took his place). First Second Division club to win the Cup (only eight clubs have won it from below the top tier); County's only Cup win, their second final (lost 1891); Bolton's first final."
+  },
+  {
+    "id": "press-1895-sunderland-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1895-04-01",
+    "effective": "1895-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-sunderland-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Liverpool_F.C._season"
+    ],
+    "notes": "Sunderland won the 1894-95 First Division (their third title) with 47 points from 30 games (21-5-4, 80-37), five ahead of Everton (42), Aston Villa 39, Preston 35. Sixteen clubs, 2 points a win, goal average to separate ties. Bottom: Liverpool 22, Derby County 23, Stoke 24 (14th) and West Bromwich Albion 24 (13th by goal average). Top scorer John Campbell 22. 240 matches, 917 goals, average attendance 7,431; biggest win Sunderland 8-0 Derby (1 Sep 1894); highest crowd 35,000, Everton 2-2 Sunderland (27 Oct 1894). Month only: the last match day is not on the page."
+  },
+  {
+    "id": "press-1895-bury-second-division-champions",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1895-04-01",
+    "effective": "1895-04-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-bury-second-division-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+    ],
+    "notes": "Bury won the 1894-95 Second Division at their first attempt (23-2-5, 78-33, 48 points), then won the test match against Liverpool and were promoted. Sixteen clubs; new this season: Bury, Burton Wanderers, Leicester Fosse (page 'New Clubs'). Notts County 39 and Newton Heath 38 (3rd, level with Leicester Fosse on points) took the test-match places; bottom Crewe Alexandra 10 points. Top scorer David Skea 22; Manchester City 11-3 Lincoln City (23 Mar 1895). The Second Division table is marked 'citation needed' on the page. Month only."
+  },
+  {
+    "id": "press-1895-test-match-bury-liverpool",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1895-04-27",
+    "effective": "1895-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-test-match-bury-liverpool",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Liverpool_F.C._season"
+    ],
+    "notes": "Test match, 27 April 1895, Ewood Park (Blackburn), 5,000: Bury (Second Division champions) 1-0 Liverpool (First Division, 16th). Millar scored in the 32nd minute (Liverpool season page); that page also records Montgomery sent off in the 76th minute. Bury were promoted; Liverpool went down."
+  },
+  {
+    "id": "press-1895-test-match-derby-notts-county",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1895-04-27",
+    "effective": "1895-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-test-match-derby-notts-county",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+    ],
+    "notes": "Test match, 27 April 1895, Filbert Street (Leicester), 8,000: Derby County (First Division, 15th) 2-1 Notts County (Second Division, 2nd). Derby kept their place; Notts County stayed in the Second Division."
+  },
+  {
+    "id": "press-1895-test-match-stoke-newton-heath",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1895-04-27",
+    "effective": "1895-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-test-match-stoke-newton-heath",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newton_Heath_F.C._season"
+    ],
+    "notes": "Test match, 27 April 1895, 10,000: Stoke (First Division, 14th) 3-0 Newton Heath (Second Division, 3rd). The League page gives the Athletic Ground; the Newton Heath season page says 'Vale Park', an anachronism (Vale Park opened in 1950), so the venue stays unresolved. Stoke kept their place; Newton Heath stayed down."
+  },
+  {
+    "id": "league-1895-loughborough-elected-walsall-out",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1895-05-01",
+    "effective": "1895-05-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1895-loughborough-elected-walsall-out",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League",
+      "https://en.wikipedia.org/wiki/Loughborough_F.C.",
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ],
+    "notes": "Annual meeting of 1895 (the day is not on any page read; 1 May is a placeholder after the test matches, certainty year). Walsall Town Swifts (14th of 16 in the Second Division on 20 points) failed to be re-elected (the 1894-95 League page says they resigned; the Walsall page says they failed re-election) and moved to Fellows Park for the new season; Loughborough, Midland League champions 1894-95, were elected to the Second Division after Millwall Athletic turned down an invitation; Lincoln City (13th, level on points) and Burslem Port Vale (15th) were re-elected. Votes not found. Note: Blackpool and Gainsborough Trinity were elected a year later (1896), not 1895."
+  },
+  {
+    "id": "fa-1895-cup-semi-finals",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1895-03-16",
+    "effective": "1895-03-16",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1895-cup-semi-finals",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_FA_Cup"
+    ],
+    "notes": "FA Cup semi-finals, both Saturday 16 March 1895: Aston Villa 2-1 Sunderland (Ewood Park, Blackburn) and West Bromwich Albion 2-0 The Wednesday (Racecourse Ground, Derby), no replays. Third round proper, 2 March 1895: Villa 6-2 Nottingham Forest, The Wednesday 2-0 Everton, Albion 1-0 Wolves, Sunderland 2-1 Bolton. The 16 First Division clubs and six Second Division clubs entered at the first round proper along with eight qualifiers."
+  },
+  {
+    "id": "fa-1895-cup-final-villa-west-bromwich",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1895-04-20",
+    "effective": "1895-04-20",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.fa-1895-cup-final-villa-west-bromwich",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895_FA_Cup_final",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_FA_Cup"
+    ],
+    "notes": "Aston Villa 1-0 West Bromwich Albion, Crystal Palace, Sydenham, 20 April 1895, attendance 42,560, referee J. Lewis. Bob Chatt scored after about 30 seconds (the fastest goal in a Cup final; reports put it between 30 and 39 seconds; Ward and Griffin's book says John Devey scored after Chatt's shot ricocheted off his knee, but the FA credits Chatt). Villa: Wilkes; Spencer, Welford; Reynolds, Cowan, Russell; Athersmith, Chatt, Devey (captain), Hodgetts, Smith (secretary-manager George Ramsay). West Bromwich Albion: Reader; Williams, Horton; Perry, Higgins, Taggart; Bassett, McLeod, Richards, Hutchinson, Banks (manager Edward Stephenson). Villa's second Cup win; the first final at Crystal Palace."
+  },
+  {
+    "id": "press-1895-fa-cup-stolen",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1895-09-11",
+    "effective": "1895-09-11",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-fa-cup-stolen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FA_Cup_trophy",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_FA_Cup"
+    ],
+    "notes": "The FA Cup, in Aston Villa's keeping, was stolen overnight from the shop window of William Shillcock, a football fitter, in Newton Row, Birmingham: police put the theft between 21:30 on Wednesday 11 September 1895 and 7:30 next morning, with cash from a drawer (the FA Cup trophy page says a shoe shop). It was never recovered despite a 10 pound reward. The FA fined Villa 25 pounds for a replacement; Howard Vaughton, a former Villa player turned silversmith, made a copy that was used until 1911. In 1958 Harry Burge, aged 80, claimed in the Sunday Pictorial that he stole it and melted it into counterfeit half-crowns; detectives judged a conviction unrealistic."
   }
 ]

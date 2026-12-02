@@ -48,3 +48,21 @@ Wikipedia: 1894-95 Football League, 1894-95 FA Cup, 1895 FA Cup final, FA Cup tr
 1. 1894-95 depth: Liverpool's 26-man squad table (apps, Scots) and Bury's, plus births via Wikipedia categories for the new Manchester City / Newcastle / Port Vale placeholders (R-53 method), and the Newton Heath match tables.
 2. 1895 League AGM details and 1894-95 Second Division clubs' squads with no Wikipedia page (Burton Wanderers, Leicester Fosse, Grimsby, Darwen, Notts County, Arsenal): the Leicestershire Football Archive PDFs for Fosse 1894-95, Burton club-history sites.
 3. 1895-96 structure (Loughborough in, Walsall out, the 1896 election of Blackpool and Gainsborough, Rotherham's resignation) with the 1896 test matches.
+
+## Fold (R-55, 2026-12-01)
+- `incoming/R-55/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 57 new, 0 identical, 6 differing, 0 squads unioned
+- `places.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1894-95/squads.json`: 4 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `joe-ryder-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `willie-thompson-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `robert-willis-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-baddeley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joseph-boughey-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-edwards-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1894-95/squads.json: `west-bromwich-albion` differs from the top-level record (top-level kept, sources/notes merged)

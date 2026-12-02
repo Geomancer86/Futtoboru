@@ -444,9 +444,17 @@
     "players": [
       "jack-reynolds-1865",
       "steve-smith-1874",
-      "howard-spencer-1875"
+      "howard-spencer-1875",
+      "tom-wilkes-1874",
+      "james-welford-1865",
+      "jimmy-cowan-1868",
+      "george-russell-1865-2",
+      "charlie-athersmith-1865",
+      "bob-chatt-1865",
+      "john-devey-1866",
+      "dennis-hodgetts-1863"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Villa XIs v Everton 18 Jan and 24 Apr 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia: Reynolds 1893-97, Smith 1893-1901, Spencer 1892-1907); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/january1895.html, https://www.bluecorrespondent.co.uk/1894-95/april1895.html"
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (Villa XIs v Everton 18 Jan and 24 Apr 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia: Reynolds 1893-97, Smith 1893-1901, Spencer 1892-1907); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/january1895.html, https://www.bluecorrespondent.co.uk/1894-95/april1895.html R-55: the XI of the 1895 FA Cup final (Villa 1-0 West Bromwich Albion, Crystal Palace, 20 Apr 1895; John Devey captain; secretary-manager George Ramsay). Final page lists Wilkes; Spencer, Welford, Reynolds; Cowan, Russell, Athersmith; Chatt, Devey, Hodgetts, Smith. Not a full squad. Sources: https://en.wikipedia.org/wiki/1895_FA_Cup_final"
   },
   {
     "club": "burnley",
@@ -466,9 +474,18 @@
     "ground": "stoney-lane",
     "players": [
       "billy-bassett-1869",
-      "roddy-mcleod-1865"
+      "roddy-mcleod-1865",
+      "joe-reader-1866",
+      "billy-williams-1876",
+      "jack-horton-1863",
+      "tom-perry-1871",
+      "tom-higgins-1874",
+      "jack-taggart-1872",
+      "billy-richards-1874",
+      "thomas-hutchinson-1865",
+      "jack-banks-1865"
     ],
-    "notes": "R-43: men named in the opposing XIs printed for Everton matches (WBA XIs v Everton 1 and 15 Oct, 3 Dec 1894, 23 Mar 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/october1894.html, https://www.bluecorrespondent.co.uk/1894-95/december1894.html, https://www.bluecorrespondent.co.uk/1894-95/march1895.html"
+    "notes": "R-43: men named in the opposing XIs printed for Everton matches (WBA XIs v Everton 1 and 15 Oct, 3 Dec 1894, 23 Mar 1895), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1894-95/october1894.html, https://www.bluecorrespondent.co.uk/1894-95/december1894.html, https://www.bluecorrespondent.co.uk/1894-95/march1895.html R-55: the XI of the 1895 FA Cup final (lost 0-1 to Aston Villa, 20 Apr 1895; manager Edward Stephenson). Not a full squad. Sources: https://en.wikipedia.org/wiki/1895_FA_Cup_final"
   },
   {
     "club": "blackburn-rovers",
@@ -537,5 +554,114 @@
       "george-ross-1865"
     ],
     "notes": "R-46: list rows starting 1894 (Division Two champions 1894-95); player pages checked. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+  },
+  {
+    "club": "ardwick",
+    "ground": "hyde-road",
+    "players": [
+      "walter-bowman-1865",
+      "mitchell-calvey-1865",
+      "frank-dyer-1865",
+      "archie-ferguson-1865",
+      "pat-finnerhan-1872",
+      "george-hutchinson-1865",
+      "robert-jones-1865",
+      "tommy-little-1865",
+      "george-mann-1865-2",
+      "james-mcbride-1865-2",
+      "wally-mcreddie-1871",
+      "billy-meredith-1874",
+      "bob-milarvie-1864",
+      "joseph-nash-1865",
+      "david-robson-1865",
+      "alexander-rowan-1865",
+      "james-sharples-1865",
+      "henry-smith-1865",
+      "harry-tompkinson-1865",
+      "john-walker-1865-5",
+      "alec-wallace-1865",
+      "charlie-williams-1873"
+    ],
+    "notes": "R-55: Manchester City (Ardwick renamed 16 Apr 1894; staged club id ardwick) 1894-95 squad table with apps, Second Division, manager Joshua Parlby. Reused ids: Bowman, Ferguson, Milarvie, Robson (Ardwick 1891-93), McReddie and Rowan (matched by name only, see RESEARCH). Source: https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season"
+  },
+  {
+    "club": "newcastle-united",
+    "ground": "st-james-park-newcastle",
+    "players": [
+      "john-hynd-1865",
+      "joe-ryder-1865",
+      "harry-jeffrey-1865",
+      "robert-mcdermid-1865-3",
+      "thomas-rogers-1865",
+      "robert-crielly-1865",
+      "willie-graham-1865",
+      "joseph-mckane-1865",
+      "thomas-rendell-1865",
+      "thomas-crate-1865",
+      "charles-dickson-1865-2",
+      "richard-hedley-1865",
+      "john-mcnee-1865-2",
+      "william-milne-1865",
+      "patrick-o-brien-1865-2",
+      "john-smith-1865-4",
+      "willie-thompson-1865",
+      "joseph-wallace-1865",
+      "robert-willis-1865"
+    ],
+    "notes": "R-55: 1894-95 squad table (Second Division, 10th). Reused ids from the staged Newcastle East End 1892-93 squad (same club): Jeffrey, Crielly, W. Graham, McKane, Crate, J. Wallace. Initial-only entries skipped (W Lowery, W. A. Ward, J Laverick, T Cambell) and the two with a '?' (Haynes, Donaldson). Source: https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season"
+  },
+  {
+    "club": "burslem-port-vale",
+    "ground": "athletic-ground-cobridge",
+    "players": [
+      "tom-baddeley-1865",
+      "albert-boardman-1865",
+      "george-eccles-1865",
+      "teddy-morse-1865",
+      "dick-ray-1865",
+      "jim-beech-1865",
+      "joseph-boughey-1865",
+      "james-holdcroft-1865",
+      "ted-mcdonald-1865",
+      "jos-randles-1865",
+      "eric-regan-1865",
+      "jimmy-scarratt-1865",
+      "jack-smith-1865-2",
+      "alf-wood-1865",
+      "fred-belfield-1865",
+      "billy-beats-1865",
+      "meshach-dean-1865",
+      "billy-eardley-1865",
+      "dick-evans-1865",
+      "frederick-marple-1865",
+      "charlie-mason-1865",
+      "jim-mason-1865",
+      "joe-frail-1865",
+      "john-edwards-1865",
+      "frank-haslam-1865",
+      "james-smith-1865-2",
+      "walter-wilson-1865"
+    ],
+    "notes": "R-55: 1894-95 squad table (Second Division, 15th, re-elected), including the five who left during the season (Frail, Edwards, Haslam, J. Smith, Wilson). Reused from 1892-93: Randles, Scarratt, Wood, Beats, Dean, Frail, James Smith (page says Scottish, staged england). Source: https://en.wikipedia.org/wiki/1894%E2%80%9395_Port_Vale_F.C._season"
+  },
+  {
+    "club": "newton-heath",
+    "ground": "bank-street-clayton",
+    "players": [
+      "dick-smith-1865",
+      "john-dow-1865",
+      "john-clarkin-1865-2",
+      "john-mccartney-1865-2",
+      "bob-donaldson-1865",
+      "william-davidson-1865-3",
+      "jack-peters-1865",
+      "james-mcnaught-1870",
+      "george-millar-1865-2",
+      "fred-erentz-1865",
+      "charles-rothwell-1865",
+      "joe-cassidy-1872",
+      "willie-stewart-1870"
+    ],
+    "notes": "R-55: the 13 goalscorers named on the season page's match tables (no squad table): not a full squad. Second Division 3rd, lost the test match 0-3 to Stoke. Reused: Donaldson, McNaught, Erentz, Cassidy, Stewart. Source: https://en.wikipedia.org/wiki/1894%E2%80%9395_Newton_Heath_F.C._season"
   }
 ]
