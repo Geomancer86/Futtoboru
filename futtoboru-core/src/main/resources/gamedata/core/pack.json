@@ -13,6 +13,7 @@
     "competitions.json",
     "committee/rules.json",
     "continents.json",
+    "morale/rules.json",
     "countries.json",
     "era/baseline.json",
     "era/events.json",

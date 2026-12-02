@@ -89,11 +89,13 @@ public class GameData {
     public static final String FAN_RULE = "fan-rule";
     // D36-8a committee night rules
     public static final String COMMITTEE_RULE = "committee-rule";
+    // MOR-01a spirits rules
+    public static final String SPIRITS_RULE = "spirits-rule";
 
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
-            TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE);
+            TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE);
 
     /** R-02 / R-11a: the grades that may have no source (validate.py UNSOURCED_OK). */
     static final Set<String> UNSOURCED_OK = new HashSet<>(Arrays.asList("estimate", "placeholder"));
@@ -352,6 +354,8 @@ public class GameData {
         // G-10: one record per fan-meter rule
         spec("committee_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
+        spec("spirits_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
+                "strs!", "notes", "str");
         spec("fan_rule", "id", "str!", "rule", "enum:fan_rule_kind!", "value", "num!", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("upbringing", "style", "str!", "tendencies", "attrs!", "chance", "num!", "confidence",
@@ -397,6 +401,7 @@ public class GameData {
         PACK_FILES.put("training/rules.json", new String[] { "training_rule", TRAINING_RULE });
         PACK_FILES.put("training/templates.json", new String[] { "training_template", TRAINING_TEMPLATE });
         PACK_FILES.put("committee/rules.json", new String[] { "committee_rule", COMMITTEE_RULE });
+        PACK_FILES.put("morale/rules.json", new String[] { "spirits_rule", SPIRITS_RULE });
         PACK_FILES.put("fans.json", new String[] { "fan_rule", FAN_RULE });
         SEASON_FILES.put("squads.json", new String[] { "squad", null });
         SEASON_FILES.put("nationality_modifiers.json", new String[] { "nationality_modifier", null });
@@ -1478,6 +1483,7 @@ public class GameData {
             checkInjury(v, where);
             return;
         case "committee_rule":
+        case "spirits_rule":
             checkSourced(v, where);
             return;
         case "fan_rule":
