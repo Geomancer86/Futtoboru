@@ -297,3 +297,4 @@
 - 2026-12-01 · NOTE · sitting 1 (producer, build 4fdd58f6): stopped at 3 UI bugs before testing further: PT1-01 date of birth is free text (wants select boxes, locale order), PT1-02 New Career horizontal scrollbar with Argentina/Córdoba (Your career panel off screen), PT1-03 main game screen maximized overflows (unplayable). Log: no exceptions.
 - 2026-12-01 · CLAIM · `ws/PT1-newcareer` (PT1-01, PT1-02) and `ws/PT1-03-maximize` (Opus), D31 before feature work.
 - 2026-12-01 · MERGE · R-62 @ e8d7d007, folded · season 1896-97; validate_staging 0 errors. CLAIM R-63 `ws/R-R-63` Southern League.
+- 2026-12-01 · MERGE · R-59 @ 91b219b1, folded (136 corrections) · Hearts 1901-04 + Scottish births; validate_staging 0 errors. CLAIM R-64 `ws/R-R-64` Scottish League 1890-1900.

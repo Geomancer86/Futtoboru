@@ -30,3 +30,18 @@ george-mcwattie-1865 (Hibernian/Queen's Park/Hearts), martin-moran-1865, andrew-
 1. Hearts 1904-05 to 1905-06 by the same method (`/scores/sea/1904-05.html`), plus Celtic, Rangers, Aberdeen, Tottenham as minimal clubs if wanted.
 2. Births for the remaining ~800 placeholders at Rangers, Celtic, Clyde, St Mirren, Port Glasgow, Arbroath, Raith, Falkirk and the English clubs (Sheffield United, Newcastle United) via their category pages, using a surname-filtered prompt per page.
 3. Dedupe pass for the unsure pairs above and the cross-club same-name pairs (~150).
+
+## Fold (R-59, 2026-12-01)
+- `incoming/R-59/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 333 new, 0 identical, 5 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 136 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1901-02/squads.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1902-03/squads.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1903-04/squads.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `john-cameron-1865-5` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-robertson-1865-3` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-mcdonald-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-campbell-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-logan-1865-4` differs from the top-level record (top-level kept, sources/notes merged)
