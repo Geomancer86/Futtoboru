@@ -25,7 +25,7 @@
       "jimmy-cantrell-1865",
       "harry-cooch-1865",
       "mart-watkins-1865-2",
-      "watty-corbett-1865"
+      "walter-corbett-1880"
     ],
     "notes": "R-82: Wikipedia season page appearance list (no table: names, flags, apps; positions not given); manager George Ramsay, Howard Spencer and Joe Bache shared the captaincy; the page lists Freddie Miles as Alf Miles (the 1905 Cup final page prints Alf Miles, Bert Hall for Albert Hall). Plus the 1905 FA Cup final XI (15 April 1905). Not a full squad if the page lists only appearances; no entry copied from another season. Sources: https://en.wikipedia.org/wiki/1904%E2%80%9305_Aston_Villa_F.C._season, https://en.wikipedia.org/wiki/1905_FA_Cup_final",
     "ground": "villa-park"
@@ -34,13 +34,13 @@
     "club": "ardwick",
     "players": [
       "john-edmondson-1865",
-      "jack-hillman-1865",
-      "james-buchan-1865-2",
+      "jack-hillman-1871",
+      "james-buchan-1865",
       "herbert-burgess-1883",
       "tommy-hynds-1865",
       "george-dorsett-1865",
       "jimmy-bannister-1865",
-      "frank-booth-1865",
+      "frank-booth-1882",
       "billie-gillespie-1865",
       "lot-jones-1865",
       "billy-meredith-1874",
@@ -65,7 +65,7 @@
       "nat-robinson-1865",
       "john-glover-1865-2",
       "ambrose-hartwell-1865",
-      "frank-stokes-1865-2",
+      "frank-stokes-1865",
       "billy-beer-1865",
       "jack-bird-1865",
       "jim-dougherty-1865",
@@ -155,20 +155,20 @@
       "john-fitchett-1865",
       "vince-hayes-1865",
       "dick-holden-1865",
-      "alex-bell-1865",
+      "alexander-bell-1865",
       "alex-downie-1865",
       "dick-duckworth-1865",
       "billy-griffiths-1865",
-      "charlie-roberts-1865",
+      "charles-roberts-1883",
       "sandy-robertson-1865",
       "jack-allan-1865",
-      "tommy-arkesden-1865",
+      "thomas-arkesden-1865",
       "clem-beddow-1865",
       "billy-grassam-1865-2",
       "william-hartwell-1865",
       "george-lyons-1865",
       "charles-mackie-1865-2",
-      "jack-peddie-1865-2",
+      "jack-peddie-1865",
       "alex-robertson-1865-4",
       "alf-schofield-1865-2",
       "harry-williams-1865-2",
@@ -216,7 +216,7 @@
       "harry-davies-1865-2",
       "walter-goodin-1865",
       "tom-jones-1865",
-      "ambrose-langley-1865-2",
+      "ambrose-langley-1870",
       "joe-leiper-1865",
       "bill-martin-1865",
       "andrew-raisbeck-1865-2",
@@ -240,9 +240,9 @@
       "jack-carr-1865",
       "alex-gardner-1865",
       "andy-aitken-1865",
-      "peter-mcwilliam-1865",
-      "jock-rutherford-1865",
-      "james-howie-1865-2",
+      "peter-mcwilliam-1879",
+      "jock-rutherford-1884",
+      "james-howie-1865",
       "bill-appleyard-1865",
       "colin-veitch-1865",
       "bert-gosnell-1880"
@@ -257,15 +257,15 @@
       "walter-balmer-1865",
       "jack-crelley-1865",
       "jimmy-settle-1875",
-      "walter-abbott-1865-2",
-      "jack-sharp-1865",
+      "walter-abbott-1865",
+      "jack-sharp-1878",
       "tom-booth-1874",
       "sandy-young-1865",
       "bob-balmer-1865",
       "harry-makepeace-1865",
-      "thomas-mcdermott-1865-3",
+      "thomas-mcdermott-1865",
       "harold-hardman-1882",
-      "billy-scott-1865"
+      "william-scott-1882"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Everton_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Everton_F.C._players",
     "ground": "goodison-park"
@@ -275,12 +275,12 @@
     "players": [
       "dick-jackson-1865",
       "james-farquhar-1865",
-      "billy-hogg-1865",
-      "jimmy-watson-1865",
+      "william-hogg-1879",
+      "james-watson-1865",
       "jimmy-gemmell-1865",
       "dusty-rhodes-1865",
       "arthur-bridgett-1865-2",
-      "george-holley-1865"
+      "george-holley-1885"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players",
     "ground": "roker-park"
@@ -296,9 +296,11 @@
       "john-lang-1865",
       "joe-lievesley-1865",
       "bert-lipsham-1865",
-      "ernest-needham-1873"
+      "ernest-needham-1873",
+      "fred-priest-1875",
+      "bernard-wilkinson-1878"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players R-90: men a Wikipedia 'List of Sheffield United players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record.",
     "ground": "bramall-lane"
   },
   {
@@ -309,15 +311,26 @@
       "harry-burton-1865",
       "harry-chapman-1865",
       "tommy-crawshaw-1865",
-      "harry-davis-1873"
+      "harry-davis-1873",
+      "robert-ferrier-1865",
+      "bill-hemmingfield-1865",
+      "willie-layton-1865",
+      "jack-lyall-1865",
+      "john-napier-malloch-1865",
+      "herod-ruddlesdin-1876",
+      "george-simpson-1865",
+      "vivian-simpson-1865",
+      "fred-spiksley-1870",
+      "tadger-stewart-1865",
+      "andrew-wilson-1879"
     ],
-    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players",
+    "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players R-90: men a Wikipedia 'List of Sheffield Wednesday players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record.",
     "ground": "owlerton-hillsborough"
   },
   {
     "club": "blackburn-rovers",
     "players": [
-      "bob-crompton-1865",
+      "bob-crompton-1879",
       "fred-blackburn-1865",
       "sammy-mcclure-1865",
       "arnie-whittaker-1865",
@@ -333,7 +346,7 @@
   {
     "club": "bolton-wanderers",
     "players": [
-      "walter-white-1865",
+      "wattie-white-1865",
       "sam-marsh-1865"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players",
@@ -343,7 +356,7 @@
     "club": "preston-north-end",
     "players": [
       "peter-mcbride-1877",
-      "harry-wilcox-1865-2",
+      "harry-wilcox-1865",
       "dicky-bond-1865",
       "percy-smith-1865",
       "james-wilson-1865-3"
@@ -357,10 +370,10 @@
       "john-dick-1865",
       "jimmy-jackson-1865-2",
       "archie-cross-1865",
-      "jimmy-ashcroft-1865",
+      "james-ashcroft-1878",
       "tommy-briercliffe-1865",
       "bill-gooing-1865",
-      "tim-coleman-1865",
+      "tim-coleman-1881",
       "roddy-mceachrane-1865",
       "percy-sands-1865",
       "archie-gray-1865",
@@ -385,7 +398,7 @@
     "players": [
       "horace-pike-1869",
       "frank-forman-1865",
-      "alf-spouncer-1865",
+      "alf-spouncer-1877",
       "grenville-morris-1877",
       "harry-linacre-1865",
       "sammy-timmins-1865",
@@ -398,7 +411,7 @@
     "club": "wolverhampton-wanderers",
     "players": [
       "billy-annis-1865",
-      "tom-baddeley-1865-2",
+      "tom-baddeley-1865",
       "jackery-jones-1865",
       "tommy-lunn-1865",
       "jack-miller-1865",
@@ -424,7 +437,7 @@
   {
     "club": "west-bromwich-albion",
     "players": [
-      "jesse-pennington-1865"
+      "jesse-pennington-1883"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_West_Bromwich_Albion_F.C._players",
     "ground": "the-hawthorns"
@@ -436,10 +449,10 @@
       "james-bradley-1865",
       "george-baddeley-1865",
       "charlie-burgess-1865",
-      "leigh-richmond-roose-1865",
+      "leigh-roose-1877",
       "alf-smith-1865-2",
       "mart-watkins-1865",
-      "albert-sturgess-1865",
+      "albert-sturgess-1882",
       "ross-fielding-1865"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Stoke_City_F.C._players",
@@ -450,7 +463,7 @@
     "players": [
       "george-ross-1865",
       "jack-plant-1871",
-      "archie-montgomery-1865-2",
+      "archie-montgomery-1865",
       "joe-leeming-1865",
       "charles-sagar-1865",
       "billy-wood-1865",
@@ -479,14 +492,14 @@
   {
     "club": "bristol-city",
     "players": [
-      "billy-jones-1865-2",
+      "william-jones-1876",
       "peter-chambers-1865",
       "harry-clay-1865",
       "billy-tuft-1865",
       "dick-wombwell-1865-2",
-      "sam-gilligan-1865",
+      "samuel-gilligan-1865",
       "arthur-spear-1865",
-      "harry-thickett-1865-2"
+      "harry-thickett-1865"
     ],
     "notes": "R-82: men whose career span on https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players covers 1904-05 (the club list of players with 100+ appearances, read from its first 100,000 characters; a span is not an appearance record, so a man may have missed the season). Rule: 1903-04 needs first year <= 1903 and last >= 1904; 1904-05 needs first <= 1904 and last >= 1905. Partial squad; no entry copied from another season. Source: https://en.wikipedia.org/wiki/List_of_Bristol_City_F.C._players",
     "ground": "ashton-gate"
@@ -901,5 +914,38 @@
       "george-sneddon-1865"
     ],
     "notes": "R-88: men printed in 2 further londonhearts.com match page(s) of 1904-05 (190410291, 190501021); appended to the existing squad, not a full-season list."
+  },
+  {
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "players": [
+      "jimmy-methven-1868",
+      "steve-bloomer-1874",
+      "charles-leckie-1865",
+      "benjamin-warren-1879",
+      "charlie-morris-1880",
+      "george-davis-1881",
+      "george-richards-1865-2",
+      "harry-maskrey-1880",
+      "ben-hall-1865",
+      "john-davis-1865"
+    ],
+    "notes": "R-90: men a Wikipedia 'List of Derby County players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record."
+  },
+  {
+    "club": "bradford-city",
+    "ground": "valley-parade-bradford",
+    "players": [
+      "jack-forrest-1865-2",
+      "john-graham-1865-3",
+      "fred-halliday-1865",
+      "jimmy-mclean-1865",
+      "john-mcmillan-1871",
+      "jimmy-millar-1865",
+      "george-robinson-1865-2",
+      "willie-wilson-1865",
+      "james-conlin-1881"
+    ],
+    "notes": "R-90: men a Wikipedia 'List of Bradford City players' row (100+ appearances) places at the club by the R-43 span rule (first year <= season start, last year >= season end); only men missing from the staged squad are listed here (fold unions them); a span is not an appearance record."
   }
 ]

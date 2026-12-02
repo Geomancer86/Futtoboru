@@ -32,3 +32,37 @@
 1. Remaining 200 placeholders via Wikipedia category ranges (R-71) for Blackpool, Hull City, Chelsea, Manchester City 1903-06 (men with pages not linked to the club in Wikidata).
 2. The same Wikidata method for the Scottish placeholders of R-83 (about 500 men in 1903-07 squads) and the 1889-1902 English placeholders still on 1865.
 3. Leeds City 1906-07 and Bradford City 1904-07 squads from match reports (the scorers-only page of Leeds exists for 1905-06 only).
+
+## Fold (R-90, 2026-12-02)
+- `incoming/R-90/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 18 new, 0 identical, 5 differing, 0 squads unioned
+- `proposed/dedupe.json`: 74 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 808 new, 0 identical, 9 differing, 0 squads unioned
+- `seasons/1903-04/squads.json`: 1 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1904-05/squads.json`: 2 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1905-06/squads.json`: 3 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1906-07/squads.json`: 3 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `albert-bartlett-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fred-farren-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-handley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-hanger-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `david-murray-1865-2` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'james-blessington-1865', 'james-blessington-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'billy-hogg-1865', 'born', '"1879-05-29"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'billy-hogg-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'bob-birkett-1865', 'born', '"1874-11-17"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'bob-birkett-1865', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'jack-peddie-1865-2', 'born', '"1876-03-03"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'jack-peddie-1865-2', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'james-blessington-1865-2', 'born', '"1874-02-28"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'james-blessington-1865-2', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/staging_corrections.json: `('person', 'tom-robertson-1865-2', 'confidence', '"unverified"')` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1903-04/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1903-04/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1904-05/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1904-05/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1905-06/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1906-07/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
