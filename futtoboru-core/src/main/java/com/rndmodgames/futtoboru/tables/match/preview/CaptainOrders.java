@@ -7,6 +7,7 @@ import java.util.Locale;
 import com.rndmodgames.futtoboru.data.ClubStyle;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.StandingOrder;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
@@ -151,6 +152,21 @@ public final class CaptainOrders {
     public static void setStyle(TeamSheet sheet, ClubStyle style) {
         if (sheet != null && style != null) {
             sheet.setStyle(style);
+        }
+    }
+
+    /** MATCH-02: the captain's answer to the standing order ({@code orders_answer_standing_ahead_tight}). */
+    public static String standingAnswerKey(StandingOrder order) {
+        return "orders_answer_standing_" + StandingOrder.orNone(order).name().toLowerCase(Locale.ROOT);
+    }
+
+    /**
+     * MATCH-02: sets the standing order for the change of ends from the card (kept on the sheet with the other orders;
+     * it does not undo the orders given: it is a separate instruction).
+     */
+    public static void setStandingOrder(TeamSheet sheet, StandingOrder order) {
+        if (sheet != null) {
+            sheet.setStandingOrder(StandingOrder.orNone(order));
         }
     }
 

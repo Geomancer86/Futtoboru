@@ -38,6 +38,7 @@ import com.rndmodgames.futtoboru.NewGameFixture;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubStyle;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.StandingOrder;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
@@ -279,6 +280,20 @@ class MatchHubFlowTest {
             ((VisSelectBox<TeamShape>) root.findActor(MatchPreviewScreenTable.ORDERS_SHAPE_NAME)).setSelected(had);
             frame(screen);
             assertEquals(had, club.getTeamSheet().getShape());
+
+            // MATCH-02: the standing order for the change of ends, kept on the sheet, the captain answers it
+            ((VisSelectBox<StandingOrder>) root.findActor(MatchPreviewScreenTable.ORDERS_STANDING_NAME))
+                    .setSelected(StandingOrder.AHEAD_TIGHT);
+            frame(screen);
+            assertEquals(StandingOrder.AHEAD_TIGHT, club.getTeamSheet().getStandingOrder(), "kept on the sheet");
+            assertEquals(LanguageModLoader.getValue(CaptainOrders.standingAnswerKey(StandingOrder.AHEAD_TIGHT)),
+                    ((VisLabel) root.findActor(MatchPreviewScreenTable.ORDERS_ANSWER_NAME + "standing")).getText()
+                            .toString(), "the captain answers the standing order");
+            assertFalse(CaptainOrders.changedSince(club.getTeamSheet(), match), "a separate instruction");
+            ((VisSelectBox<StandingOrder>) root.findActor(MatchPreviewScreenTable.ORDERS_STANDING_NAME))
+                    .setSelected(StandingOrder.NONE);
+            frame(screen);
+            assertEquals(StandingOrder.NONE, club.getTeamSheet().getStandingOrder());
 
             // no captain: the warning on the step
             club.getTeamSheet().setCaptainId(null);

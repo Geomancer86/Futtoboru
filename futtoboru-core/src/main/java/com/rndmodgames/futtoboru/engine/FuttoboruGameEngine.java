@@ -555,6 +555,7 @@ public class FuttoboruGameEngine {
      * The same steps as {@link MatchResultRecorder#play}, so the result is the same split or not.
      */
     public PlayerMatch startMatchResult() {
+        settleInterval(); // MATCH-02: never two matches between the halves
         Match nextMatch = nextPlayerMatch();
         if (nextMatch == null) {
             return null;
@@ -571,6 +572,73 @@ public class FuttoboruGameEngine {
     /** PT1-13: applies and records the player's match (table, cup, lists, message, draw blocker), render thread. */
     public void finishMatchResult(PlayerMatch match, com.rndmodgames.futtoboru.engine.simulation.MatchOutcome outcome) {
         match.simulator.apply(match.prepared, outcome);
+        resultRecorder().record(match.prepared.match());
+        if (mainMenuManager != null) {
+            mainMenuManager.updateDynamicComponents();
+        }
+    }
+
+    // ------------------------------------------------------------------ MATCH-02: the interval of the player's match
+
+    /** MATCH-02: the player's match stopped at the change of ends, waiting for his word; null when none. */
+    private PlayerMatch atInterval;
+
+    /**
+     * MATCH-02: plays the player's match up to the change of ends to be followed minute by minute: the outcome on his
+     * standing order is written on the match (so the ticker can tell the first half) but not recorded until
+     * {@link #giveIntervalWord} or {@link #settleInterval}. On the ECS engine (no interval to stop at) the match is
+     * finished as before.
+     *
+     * @return true when the match waits at the interval, false when it was finished at once
+     */
+    public boolean playToInterval(PlayerMatch match) {
+        settleInterval();
+        if (match == null || !match.simulator.hasInterval()) {
+            if (match != null) {
+                finishMatchResult(match, match.compute());
+            }
+            return false;
+        }
+        match.simulator.apply(match.prepared, match.compute());
+        atInterval = match;
+        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Match " + match.prepared.match().getId()
+                + " waits at the interval");
+        return true;
+    }
+
+    /** MATCH-02: the player's match waiting at the change of ends, or null. */
+    public Match matchAtInterval() {
+        return atInterval != null ? atInterval.prepared.match() : null;
+    }
+
+    /** MATCH-02: true when the player's match is on the home side (the panel's own side). */
+    public boolean intervalHome() {
+        Club mine = gameInstance.getCurrentGame().getCurrentClub();
+        return atInterval != null && mine != null && mine.getId().equals(atInterval.prepared.match().getHomeClubId());
+    }
+
+    /**
+     * MATCH-02: the secretary's word at the interval: the second half is played again on it (the first half is the
+     * same draw for draw) and the match recorded. A null word leaves it to the standing order.
+     */
+    public void giveIntervalWord(com.rndmodgames.futtoboru.data.IntervalWord word) {
+        PlayerMatch match = atInterval;
+        if (match == null) {
+            return;
+        }
+        atInterval = null;
+        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Word at the interval: " + word);
+        finishMatchResult(match, match.simulator.computeWithWord(match.prepared, word));
+    }
+
+    /** MATCH-02: a match left at the interval is recorded as it stands (the standing order); nothing when none. */
+    public void settleInterval() {
+        PlayerMatch match = atInterval;
+        if (match == null) {
+            return;
+        }
+        atInterval = null;
+        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Interval left to the standing order");
         resultRecorder().record(match.prepared.match());
         if (mainMenuManager != null) {
             mainMenuManager.updateDynamicComponents();
@@ -629,6 +697,8 @@ public class FuttoboruGameEngine {
 
         //
         Log.debug(Log.ENGINE_GAME, "FuttoboruGameEngine", "ADVANCING THE SIMULATION");
+        // MATCH-02: a match left at the interval is recorded on its standing order before the day moves on
+        settleInterval();
         
         // Get Current Day
         LocalDateTime current = gameInstance.getCurrentGame().getGameDate();
