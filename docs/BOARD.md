@@ -9,8 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| HL-B3a headless layout/flow tests (D46) for B3 screens: Authorities, Personal details, Candidates (+opinions/compare/trial), Shortlist, Registrations, Signing proposal | BOOK3PRO | `b3/HL-B3a` | 2026-12-02 |
 | HL-B3b headless layout/flow tests (D46) for B3 screens: Annual meeting, Season page, Committee (motions, supporters), Training (trainer post), Schedule (gate book, open Saturdays), player page buttons | BOOK3PRO | `b3/HL-B3b` | 2026-12-02 |
+| D46-B3 words + 1-5 stars (PerceptionStars / StarRating, FiguresMode) on B3 rating surfaces: candidate/judge opinions, compare card, trial marks, watch reports, trainer applicants, spirits, supporters | BOOK3PRO | `b3/D46-B3` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |

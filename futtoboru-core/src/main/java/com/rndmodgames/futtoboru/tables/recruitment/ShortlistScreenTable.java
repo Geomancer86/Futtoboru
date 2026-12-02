@@ -247,7 +247,10 @@ public class ShortlistScreenTable extends VisTable {
             if (last != null) {
                 VisLabel st = new VisLabel(Signings.status(last));
                 st.setColor(UiTheme.color("text.secondary"));
-                offerCell.add(st).left();
+                // HL-B3a: the status sat in one line beside Withdraw and ran the row 150 px past a 1280x720 window:
+                // it wraps in a narrow column and the buttons go under it
+                st.setWrap(true);
+                offerCell.add(st).left().width(UiTheme.size("col.long")).row();
             }
             if (last == null || !last.isOpen()) {
                 VisTextButton offer = new VisTextButton(text("signing_offer"));
@@ -284,13 +287,14 @@ public class ShortlistScreenTable extends VisTable {
                 }
             });
             VisTable end = new VisTable(true);
+            // HL-B3a: the four actions stacked (side by side they made the row 300 px wide, and 1101 px with an open offer)
             end.add(remove).left();
-            end.add(watchControl(p, today)).left();
-            end.add(TrialControl.build(save, currentClub, p, today, this::updateDynamicComponents)).left();
             end.add(CompareCard.button(() -> {
                 comparing = e.getPlayer().equals(comparing) ? null : e.getPlayer();
                 updateDynamicComponents();
-            })).left();
+            })).left().row();
+            end.add(watchControl(p, today)).left().colspan(2).row();
+            end.add(TrialControl.build(save, currentClub, p, today, this::updateDynamicComponents)).left().colspan(2);
             rows.add(end).left();
             rows.row();
         }
