@@ -9240,5 +9240,658 @@
    "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
   ],
   "notes": "R-251: U.S. Open Cup 2002 final: Columbus Crew 1-0 Los Angeles Galaxy, at Columbus Crew Stadium, Columbus, Ohio, attendance 6,054. The list page prints no match date, scorers or line-ups (gaps); the date is a placeholder inside the year (date certainty year)."
+ },
+ {
+  "id": "press-1999-1204-j-league-1999-suntory-championship-first-leg-jubilo-iwata-shimizu-s-pulse",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-04",
+  "effective": "1999-12-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1204-j-league-1999-suntory-championship-first-leg-jubilo-iwata-shimizu-s-pulse",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_J.League_Division_1"
+  ],
+  "notes": "R-251: J.League 1999 Suntory Championship first leg, 4 Dec 1999, Yamaha Stadium, Iwata: Jubilo Iwata 2-1 Shimizu S-Pulse after extra time. Jubilo: Nakayama 30', 98'. Shimizu: Sawanobori 34'."
+ },
+ {
+  "id": "press-1999-1211-j-league-1999-suntory-championship-second-leg-shimizu-s-pulse-jubilo-iwata",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-11",
+  "effective": "1999-12-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1211-j-league-1999-suntory-championship-second-leg-shimizu-s-pulse-jubilo-iwata",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_J.League_Division_1"
+  ],
+  "notes": "R-251: J.League 1999 Suntory Championship second leg, 11 Dec 1999, Nihondaira Sports Stadium, Shizuoka: Shimizu S-Pulse 2-1 Jubilo Iwata after extra time (Shimizu: Sawanobori 37', Fabinho 99'; Jubilo: Hattori 34'). Jubilo Iwata won the penalty shoot-out 4-2 and the championship."
+ },
+ {
+  "id": "press-1999-1211-j-league-1999-stage-tables-and-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-11",
+  "effective": "1999-12-11",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1211-j-league-1999-stage-tables-and-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1999_J.League_Division_1"
+  ],
+  "notes": "R-251: J.League Division 1 1999 (16 clubs, two 15-game stages, 3 points a win, extra-time wins counted as a win with 2 points as printed in the OTW column): first stage won by Jubilo Iwata (34 pts; 10 W, 2 OTW, 0 D, 1 OTL, 2 L, GF 29, GA 15) from Verdy Kawasaki (32) and Shimizu S-Pulse (30); second stage won by Shimizu S-Pulse (35 pts; GF 28, GA 13) from Nagoya Grampus Eight (33) and Yokohama F. Marinos (30). Bellmare Hiratsuka last in both stages (9 and 4 pts). Overall table as printed: Shimizu S-Pulse 65 pts (30 played, GF 56, GA 36) and Jubilo Iwata 49 pts at the head (both printed as 1/2), then Kashiwa Reysol 58, Nagoya 54, Yokohama F. Marinos 53, Cerezo Osaka 53 (the page's overall ordering and points are internally inconsistent; full overall table not staged). Champion Jubilo Iwata, which won the Suntory Championship on penalties. Relegated: Bellmare Hiratsuka (the page's summary adds Urawa Red Diamonds). Date is the championship's last leg."
+ },
+ {
+  "id": "press-2000-1203-j-league-2000-suntory-championship-first-leg-yokohama-f-marinos-kashima-antlers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-03",
+  "effective": "2000-12-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1203-j-league-2000-suntory-championship-first-leg-yokohama-f-marinos-kashima-antlers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_J.League_Division_1"
+  ],
+  "notes": "R-251: J.League 2000 Suntory Championship first leg, 3 Dec 2000, International Stadium Yokohama: Yokohama F. Marinos 0-0 Kashima Antlers. Att. 41,595."
+ },
+ {
+  "id": "press-2000-1210-j-league-2000-suntory-championship-second-leg-kashima-antlers-yokohama-f-marinos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-10",
+  "effective": "2000-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1210-j-league-2000-suntory-championship-second-leg-kashima-antlers-yokohama-f-marinos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_J.League_Division_1"
+  ],
+  "notes": "R-251: J.League 2000 Suntory Championship second leg, 10 Dec 2000, National Stadium, Tokyo: Kashima Antlers 3-0 Yokohama F. Marinos (Suzuki 24', Narahashi 39', Nakata 44'). Att. 44,665. Kashima Antlers champions 3-0 on aggregate."
+ },
+ {
+  "id": "press-2000-1210-j-league-2000-stage-tables-and-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-10",
+  "effective": "2000-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1210-j-league-2000-stage-tables-and-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_J.League_Division_1"
+  ],
+  "notes": "R-251: J.League Division 1 2000 (16 clubs, two 15-game stages): first stage won by Yokohama F. Marinos (30 pts; GF 32, GA 21) from Cerezo Osaka (29) and Shimizu S-Pulse (28); second stage won by Kashima Antlers (33 pts; GF 28, GA 10) from Kashiwa Reysol (32) and Jubilo Iwata (30). Bottom of the first stage Kyoto Purple Sanga (7 pts), bottom of the second stage JEF United Ichihara (9 pts); Kawasaki Frontale last overall (21 pts printed). Overall table as printed heads: Kashima Antlers 55 (30 played, GF 48, GA 27), Yokohama F. Marinos 54, Kashiwa Reysol 58, Jubilo Iwata 55 (the page's overall points and order are inconsistent; full table not staged). Champion Kashima Antlers."
+ },
+ {
+  "id": "press-2001-1202-j-league-2001-suntory-championship-first-leg-jubilo-iwata-kashima-antlers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-02",
+  "effective": "2001-12-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1202-j-league-2001-suntory-championship-first-leg-jubilo-iwata-kashima-antlers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_J.League_Division_1"
+  ],
+  "notes": "R-251: J.League 2001 Suntory Championship first leg, 2 Dec 2001, Shizuoka Stadium, Fukuroi: Jubilo Iwata 2-2 Kashima Antlers. Att. 32,368."
+ },
+ {
+  "id": "press-2001-1209-j-league-2001-suntory-championship-second-leg-kashima-antlers-jubilo-iwata",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-09",
+  "effective": "2001-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1209-j-league-2001-suntory-championship-second-leg-kashima-antlers-jubilo-iwata",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_J.League_Division_1"
+  ],
+  "notes": "R-251: J.League 2001 Suntory Championship second leg, 9 Dec 2001, Kashima Soccer Stadium: Kashima Antlers 1-0 Jubilo Iwata after extra time (Ogasawara 100'). Att. 40,115. Kashima Antlers champions 3-2 on aggregate as printed."
+ },
+ {
+  "id": "press-2001-1209-j-league-2001-stage-tables-and-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-09",
+  "effective": "2001-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1209-j-league-2001-stage-tables-and-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2001_J.League_Division_1"
+  ],
+  "notes": "R-251: J.League Division 1 2001 (16 clubs, two 15-game stages): first stage won by Jubilo Iwata (36 pts; GF 32, GA 12) from JEF United Ichihara (27) and Nagoya Grampus Eight (27); second stage won by Kashima Antlers (36 pts; GF 36, GA 19) from Jubilo Iwata (35) and Sanfrecce Hiroshima (24). Cerezo Osaka bottom overall (23 pts printed). The page's overall table is internally inconsistent (Kashima 54 listed first, Jubilo 71 second) and is not staged. Champion Kashima Antlers (Suntory Championship v Jubilo Iwata)."
+ },
+ {
+  "id": "press-2002-1130-j-league-2002-stage-tables-and-champion",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-11-30",
+  "effective": "2002-11-30",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1130-j-league-2002-stage-tables-and-champion",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_J.League_Division_1"
+  ],
+  "notes": "R-251: J.League Division 1 2002 (16 clubs, two 15-game stages): Jubilo Iwata won both stages (first stage 36 pts, GF 39, GA 17; second stage 35 pts, GF 33, GA 13) and so the Suntory Championship was not held (as printed). First stage runners-up Yokohama F. Marinos (33) and Nagoya Grampus Eight (29); second stage Gamba Osaka (27) and Kashima Antlers (26). Overall table as printed: Jubilo Iwata 71 pts (30 played, 18 W, 8 OTW, 1 D, 3 L, GF 72, GA 30), Yokohama F. Marinos 55, Gamba Osaka 54, Kashima Antlers 53. Relegated: Sanfrecce Hiroshima and Consadole Sapporo (bottom: Consadole 15 pts). Date is a placeholder at the end of the season (date certainty year)."
+ },
+ {
+  "id": "press-1998-1201-k-league-1998-champions-suwon-samsung-bluewings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-01",
+  "effective": "1998-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1201-k-league-1998-champions-suwon-samsung-bluewings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K_League_1"
+  ],
+  "notes": "R-251: K League 1998: champions Suwon Samsung Bluewings, runners-up Ulsan Hyundai Horang-i. The list page prints only the champion and runner-up (no table, no playoff results; gaps)."
+ },
+ {
+  "id": "press-1999-1201-k-league-1999-champions-suwon-samsung-bluewings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-01",
+  "effective": "1999-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1201-k-league-1999-champions-suwon-samsung-bluewings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K_League_1"
+  ],
+  "notes": "R-251: K League 1999: champions Suwon Samsung Bluewings, runners-up Busan Daewoo Royals. The list page prints only the champion and runner-up (no table, no playoff results; gaps)."
+ },
+ {
+  "id": "press-2000-1201-k-league-2000-champions-anyang-lg-cheetahs",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-01",
+  "effective": "2000-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1201-k-league-2000-champions-anyang-lg-cheetahs",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K_League_1"
+  ],
+  "notes": "R-251: K League 2000: champions Anyang LG Cheetahs, runners-up Bucheon SK. The list page prints only the champion and runner-up (no table, no playoff results; gaps)."
+ },
+ {
+  "id": "press-2001-1201-k-league-2001-champions-seongnam-ilhwa-chunma",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-01",
+  "effective": "2001-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1201-k-league-2001-champions-seongnam-ilhwa-chunma",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K_League_1"
+  ],
+  "notes": "R-251: K League 2001: champions Seongnam Ilhwa Chunma, runners-up Anyang LG Cheetahs. The list page prints only the champion and runner-up (no table, no playoff results; gaps)."
+ },
+ {
+  "id": "press-2002-1201-k-league-2002-champions-seongnam-ilhwa-chunma",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-12-01",
+  "effective": "2002-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1201-k-league-2002-champions-seongnam-ilhwa-chunma",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/K_League_1"
+  ],
+  "notes": "R-251: K League 2002: champions Seongnam Ilhwa Chunma, runners-up Ulsan Hyundai Horang-i. The list page prints only the champion and runner-up (no table, no playoff results; gaps)."
+ },
+ {
+  "id": "press-1998-1201-caf-champions-league-1998-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-12-01",
+  "effective": "1998-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "zimbabwe"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-1201-caf-champions-league-1998-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_African_Cup_of_Champions_Clubs_and_CAF_Champions_League_finals"
+  ],
+  "notes": "R-251: ASEC Mimosas (Ivory Coast) won the CAF Champions League 4-2 on aggregate against Dynamos FC (Zimbabwe): first leg 0-0 at the National Sports Stadium, Harare (45,000); second leg 4-2 at Stade Felix Houphouet-Boigny, Abidjan (50,000). The page prints no match dates (date is a placeholder inside the year; date certainty year). The 1998 final is the one ASEC Mimosas won (R-237 staged the club)."
+ },
+ {
+  "id": "press-1999-1201-caf-champions-league-1999-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-12-01",
+  "effective": "1999-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "morocco",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-1201-caf-champions-league-1999-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_African_Cup_of_Champions_Clubs_and_CAF_Champions_League_finals"
+  ],
+  "notes": "R-251: Raja Casablanca (Morocco) won the CAF Champions League 4-3 on penalties after 0-0 on aggregate against ES Tunis (Tunisia): first leg 0-0 at Stade Pere-Jego, Casablanca (10,000); second leg 0-0 at Stade El Menzah, Tunis (50,000). The page prints no match dates (date is a placeholder inside the year; date certainty year). The 1998 final is the one ASEC Mimosas won (R-237 staged the club)."
+ },
+ {
+  "id": "press-2000-1201-caf-champions-league-2000-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-12-01",
+  "effective": "2000-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "ghana",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1201-caf-champions-league-2000-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_African_Cup_of_Champions_Clubs_and_CAF_Champions_League_finals"
+  ],
+  "notes": "R-251: Hearts of Oak (Ghana) won the CAF Champions League 5-2 on aggregate against ES Tunis (Tunisia): first leg 2-1 at Stade El Menzah, Tunis (30,000; the page lists the home side's score first); second leg 3-1 at Accra Sports Stadium (45,000). The page prints no match dates (date is a placeholder inside the year; date certainty year). The 1998 final is the one ASEC Mimosas won (R-237 staged the club)."
+ },
+ {
+  "id": "press-2001-1201-caf-champions-league-2001-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-12-01",
+  "effective": "2001-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "egypt",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-1201-caf-champions-league-2001-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_African_Cup_of_Champions_Clubs_and_CAF_Champions_League_finals"
+  ],
+  "notes": "R-251: Al Ahly (Egypt) won the CAF Champions League 4-1 on aggregate against Mamelodi Sundowns (South Africa): first leg 1-1 at Loftus Versfeld Stadium, Pretoria (5,000); second leg 3-0 at Cairo International Stadium (80,000). The page prints no match dates (date is a placeholder inside the year; date certainty year). The 1998 final is the one ASEC Mimosas won (R-237 staged the club)."
+ },
+ {
+  "id": "press-2002-1201-caf-champions-league-2002-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-12-01",
+  "effective": "2002-12-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "egypt",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-1201-caf-champions-league-2002-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_African_Cup_of_Champions_Clubs_and_CAF_Champions_League_finals"
+  ],
+  "notes": "R-251: Zamalek SC (Egypt) won the CAF Champions League 1-0 on aggregate against Raja Casablanca (Morocco): first leg 0-0 at Stade Mohamed V, Casablanca (60,000); second leg 1-0 at Cairo International Stadium (67,310). The page prints no match dates (date is a placeholder inside the year; date certainty year). The 1998 final is the one ASEC Mimosas won (R-237 staged the club)."
+ },
+ {
+  "id": "press-1999-0501-asian-club-championship-1998-99-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-01",
+  "effective": "1999-05-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "japan",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0501-asian-club-championship-1998-99-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Asian_Club_Championship_and_AFC_Champions_League_Elite_finals"
+  ],
+  "notes": "R-251: Asian Club Championship 1998-99 final (single match): Jubilo Iwata (Japan) 2-1 Esteghlal (Iran), single match at Azadi Stadium, Tehran (attendance 121,000 printed, flagged as unreliable on the page). The page prints no match dates (placeholder inside the year; date certainty year). Winners: Jubilo Iwata."
+ },
+ {
+  "id": "press-2000-0501-asian-club-championship-1999-2000-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-01",
+  "effective": "2000-05-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0501-asian-club-championship-1999-2000-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Asian_Club_Championship_and_AFC_Champions_League_Elite_finals"
+  ],
+  "notes": "R-251: Asian Club Championship 1999-2000 final (single match): Al-Hilal (Saudi Arabia) 3-2 after extra time against Jubilo Iwata (Japan), King Fahd Stadium, Riyadh (40,000). The page prints no match dates (placeholder inside the year; date certainty year). Winners: Al-Hilal."
+ },
+ {
+  "id": "press-2001-0501-asian-club-championship-2000-01-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-01",
+  "effective": "2001-05-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0501-asian-club-championship-2000-01-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Asian_Club_Championship_and_AFC_Champions_League_Elite_finals"
+  ],
+  "notes": "R-251: Asian Club Championship 2000-01 final (single match): Suwon Samsung Bluewings (South Korea) 1-0 Jubilo Iwata (Japan), Suwon World Cup Stadium, Suwon. The page prints no match dates (placeholder inside the year; date certainty year). Winners: Suwon Samsung Bluewings."
+ },
+ {
+  "id": "press-2002-0501-asian-club-championship-2001-02-final",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-01",
+  "effective": "2002-05-01",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0501-asian-club-championship-2001-02-final",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Asian_Club_Championship_and_AFC_Champions_League_Elite_finals"
+  ],
+  "notes": "R-251: Asian Club Championship 2001-02 final (single match): Suwon Samsung Bluewings (South Korea) 0-0 Anyang LG Cheetahs, decided on penalties (score not given), Azadi Stadium, Tehran. The page prints no match dates (placeholder inside the year; date certainty year). Winners: Suwon Samsung Bluewings."
+ },
+ {
+  "id": "press-1999-0515-israel-1998-99-champions-hapoel-haifa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1999-05-15",
+  "effective": "1999-05-15",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1999-0515-israel-1998-99-champions-hapoel-haifa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Israeli_football_champions"
+  ],
+  "notes": "R-251: Israeli top flight 1998-99: champions Hapoel Haifa, runners-up Maccabi Tel Aviv. The list page prints no points or margins; league tables of 1998-99 to 2001-02 were not read (the season page for 1998-99 returned 404): gap."
+ },
+ {
+  "id": "press-2000-0515-israel-1999-2000-champions-hapoel-tel-aviv",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-05-15",
+  "effective": "2000-05-15",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0515-israel-1999-2000-champions-hapoel-tel-aviv",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Israeli_football_champions"
+  ],
+  "notes": "R-251: Israeli top flight 1999-2000: champions Hapoel Tel Aviv, runners-up Maccabi Haifa. The list page prints no points or margins; league tables of 1998-99 to 2001-02 were not read (the season page for 1998-99 returned 404): gap."
+ },
+ {
+  "id": "press-2001-0515-israel-2000-01-champions-maccabi-haifa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2001-05-15",
+  "effective": "2001-05-15",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2001-0515-israel-2000-01-champions-maccabi-haifa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Israeli_football_champions"
+  ],
+  "notes": "R-251: Israeli top flight 2000-01: champions Maccabi Haifa, runners-up Hapoel Tel Aviv. The list page prints no points or margins; league tables of 1998-99 to 2001-02 were not read (the season page for 1998-99 returned 404): gap."
+ },
+ {
+  "id": "press-2002-0515-israel-2001-02-champions-maccabi-haifa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-05-15",
+  "effective": "2002-05-15",
+  "dateCertainty": "year",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0515-israel-2001-02-champions-maccabi-haifa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_Israeli_football_champions"
+  ],
+  "notes": "R-251: Israeli top flight 2001-02: champions Maccabi Haifa, runners-up Hapoel Tel Aviv. The list page prints no points or margins; league tables of 1998-99 to 2001-02 were not read (the season page for 1998-99 returned 404): gap."
  }
 ]
