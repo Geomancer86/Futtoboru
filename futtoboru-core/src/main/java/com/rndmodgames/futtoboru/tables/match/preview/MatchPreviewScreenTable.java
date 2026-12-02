@@ -208,6 +208,12 @@ public class MatchPreviewScreenTable extends VisTable {
             info.add(l).left();
             info.row();
         }
+        if (com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(save, match)) {
+            VisLabel derby = new VisLabel(LanguageModLoader.getValue("preview_derby"));
+            derby.setColor(UiTheme.color("state.warning"));
+            info.add(derby).left();
+            info.row();
+        }
         if (match.getMatchDateTime() != null) {
             info.add(new VisLabel(GameFormat.longDate(match.getMatchDateTime()) + "  "
                     + LanguageModLoader.format("preview_kickoff", GameFormat.time(match.getMatchDateTime())))).left();

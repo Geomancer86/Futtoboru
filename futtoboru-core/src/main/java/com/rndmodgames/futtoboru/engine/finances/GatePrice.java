@@ -30,6 +30,8 @@ public final class GatePrice {
     static final int MIN_PLAYED = 3;
     /** A Cup tie draws more than its two clubs' form says (placeholder). */
     static final double CUP_PULL = 0.25;
+    /** RIV-01: a derby (two clubs listing each other as rivals) sells this much more a day (placeholder, D30). */
+    public static final double DERBY_CROWD = 1.3;
 
     private GatePrice() {
     }
@@ -93,7 +95,8 @@ public final class GatePrice {
     public static double crowd(SaveGame game, Club home, Match match, ClubEconomy economy) {
         double pence = pence(home, economy, match.getMatchType());
         double pull = pull(game, home, match.getAwayClubId(), match.getMatchType());
-        return crowd(economy, match.getMatchType(), pull, pence);
+        double derby = com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(game, match) ? DERBY_CROWD : 1.0;
+        return derby * crowd(economy, match.getMatchType(), pull, pence);
     }
 
     /** The choosable steps in pence, ascending. */

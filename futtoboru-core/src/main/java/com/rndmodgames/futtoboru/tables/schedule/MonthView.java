@@ -179,6 +179,9 @@ final class MonthView {
             return FriendlyArranger.fill(text("calendar_deadline_reply"), entry.opponent() != null ? entry.opponent() : "");
         default:
             String line = FriendlyArranger.fill(text("calendar_chip"), side(entry), opponent(entry));
+            if (com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(entry.match())) {
+                line += " " + text("calendar_derby_mark");
+            }
             return entry.played() ? FriendlyArranger.fill(text("calendar_result"), line, entry.own(), entry.other())
                     : line;
         }

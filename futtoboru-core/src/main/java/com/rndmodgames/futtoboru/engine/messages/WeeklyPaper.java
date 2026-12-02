@@ -85,7 +85,7 @@ public final class WeeklyPaper {
                 "paper_scorers", "paper_scorer_minute", "paper_own_goal", "paper_table", "paper_table_row",
                 "paper_table_gap", "paper_leading", "paper_leading_row", "paper_talk", "paper_tp_disputed_stood",
                 "paper_tp_disputed_off", "paper_tp_sent_off", "paper_tp_lace", "paper_tp_heavy", "paper_tp_best",
-                "paper_tp_big_win", "paper_authority", "paper_authority_row", "msg_date"));
+                "paper_tp_big_win", "paper_tp_derby", "paper_authority", "paper_authority_row", "msg_date"));
         for (int d = 1; d <= 7; d++) {
             keys.add("report_weekday_" + d);
         }
@@ -326,6 +326,13 @@ public final class WeeklyPaper {
             }
         }
         List<String> points = new ArrayList<>();
+        for (int i = 0; i < week.size(); i++) {
+            if (com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(game, week.get(i))) {
+                MatchFacts f = facts.get(i);
+                points.add(t("paper_tp_derby", f.home(), f.away(), f.homeGoals(), f.awayGoals()));
+                break;
+            }
+        }
         for (List<String> kind : List.of(sentOff, disputed)) {
             if (!kind.isEmpty()) {
                 points.add(kind.get(0));
