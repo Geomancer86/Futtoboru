@@ -33,3 +33,14 @@ Dead or refused: worldfootball.net (HTTP 402, whole site dead); olympedia result
 1. Egypt Cup, Ghana FA Cup, Mexican Segunda and Campeon de Campeones 1962-66; clubs Real Republicans, Hakoah Ramat Gan, Tersana, Ismaily.
 2. Olympic squads of Hungary/Czechoslovakia (squads pages 19+17 men) and AFCON 1965 squads; Asian Cup 1964 India/Korea squads with births.
 3. 1966-67: Asian Games 1970 qualifiers? JSL 1967-68, Turkey 1966-67, Israel 1966-67, Mexico 1966-67.
+
+## Fold (R-181, 2026-12-02)
+- `incoming/R-181/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 152 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 38 new, 0 identical, 2 differing, 0 squads unioned
+- `text/en/history.json`: 44 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 44 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `gusztav-szepesi-1939` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ferenc-bene-1944` differs from the top-level record (top-level kept, sources/notes merged)
