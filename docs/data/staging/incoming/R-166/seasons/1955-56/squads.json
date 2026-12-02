@@ -1,0 +1,70 @@
+[
+  {
+    "club": "borussia-dortmund",
+    "players": [
+      "heinz-kwiatkowski-1926",
+      "wilhelm-burgsmuller-1932",
+      "herbert-sandmann-1928",
+      "elwin-schlebrowski-1925",
+      "max-michallek-1922",
+      "helmut-bracht-1929",
+      "wolfgang-peters-1929",
+      "alfred-preissler-1921",
+      "alfred-kelbassa-1925",
+      "alfred-niepieklo-1927",
+      "helmut-kapitulski-1934"
+    ],
+    "notes": "R-166: the XI of the German final 1956 only (marked: not the whole squad). Source: https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "karlsruher-sc",
+    "players": [
+      "rudi-fischer-1925",
+      "max-fischer-1927",
+      "walter-baureis-1930",
+      "heinz-ruppenstein-1930",
+      "siegfried-geesmann-1926",
+      "herbert-dannenmeier-1926",
+      "oswald-traub-1926",
+      "kurt-sommerlatt-1928",
+      "heinz-beck-1928",
+      "ernst-kunkel-1925",
+      "bernhard-termath-1928"
+    ],
+    "notes": "R-166: the XI of the German final 1956 only (marked: not the whole squad). Source: https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "cs-sedan-ardennes",
+    "players": [
+      "pierre-vincent-1932",
+      "daniel-carpentier-1927",
+      "albert-eloy-1927",
+      "maxime-fulgenzy-1865",
+      "marcel-pascal-1924",
+      "christian-oliver-1932",
+      "claude-breny-1932",
+      "michel-lefebvre-1929",
+      "pierre-tillon-1931",
+      "celestin-oliver-1930",
+      "diego-cuenca-1927"
+    ],
+    "notes": "R-166: the XI of the Coupe de France final 1956 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "as-troyes-savinienne",
+    "players": [
+      "pierre-landi-1865",
+      "jean-thuane-1925",
+      "jacques-diebold-1934",
+      "francois-czapski-1865",
+      "jean-thomas-1929",
+      "said-ferrad-1865",
+      "erik-kuld-jensen-1925",
+      "ake-hjalmarsson-1865",
+      "fernand-devlaminck-1932",
+      "bernard-delcampe-1932",
+      "pierre-flamion-1924"
+    ],
+    "notes": "R-166: the XI of the Coupe de France final 1956 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956 ; see the final event for scorers, referee and coaches."
+  }
+]
