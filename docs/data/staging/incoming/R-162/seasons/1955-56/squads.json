@@ -1,0 +1,38 @@
+[
+  {
+    "club": "ardwick",
+    "players": [
+      "bert-trautmann-1923",
+      "bill-leivers-1932",
+      "roy-little-1931",
+      "ken-barnes-1929",
+      "dave-ewing-1929",
+      "roy-paul-1920",
+      "bobby-johnstone-1929",
+      "joe-hayes-1936",
+      "don-revie-1927",
+      "jack-dyson-1934",
+      "roy-clarke-1925"
+    ],
+    "ground": "maine-road",
+    "notes": "R-162: the XI of the 1956 FA Cup final only (the page's XI; Les McDowall; Roy Paul captain). Winners Manchester City 3-1 Birmingham City. The headings of the page's XIs are swapped or missing where noted in the event `fa-1956-cup-final-manchester-city-birmingham-city`; assigned by scorers and managers."
+  },
+  {
+    "club": "small-heath",
+    "players": [
+      "gil-merrick-1922",
+      "jeff-hall-1929",
+      "ken-green-1924",
+      "johnny-newman-1933",
+      "trevor-smith-1936",
+      "len-boyd-1923",
+      "gordon-astall-1927",
+      "noel-kinsey-1925",
+      "eddy-brown-1926",
+      "peter-murphy-1922",
+      "alex-govan-1929"
+    ],
+    "ground": "st-andrews-birmingham",
+    "notes": "R-162: the XI of the 1956 FA Cup final only (the page's XI; Arthur Turner; Len Boyd captain). Winners Manchester City 3-1 Birmingham City. The headings of the page's XIs are swapped or missing where noted in the event `fa-1956-cup-final-manchester-city-birmingham-city`; assigned by scorers and managers."
+  }
+]

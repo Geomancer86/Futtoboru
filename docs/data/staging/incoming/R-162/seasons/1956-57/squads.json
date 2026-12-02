@@ -1,0 +1,38 @@
+[
+  {
+    "club": "aston-villa",
+    "players": [
+      "nigel-sims-1931",
+      "stan-lynn-1928",
+      "peter-aldis-1927",
+      "stan-crowther-1935",
+      "jimmy-dugdale-1932",
+      "pat-saward-1928",
+      "les-smith-1927",
+      "jackie-sewell-1927",
+      "bill-myerscough-1930",
+      "johnny-dixon-1923",
+      "peter-mcparland-1934"
+    ],
+    "ground": "villa-park",
+    "notes": "R-162: the XI of the 1957 FA Cup final only (the page's XI; Eric Houghton; Johnny Dixon captain). Winners Aston Villa 2-1 Manchester United. The headings of the page's XIs are swapped or missing where noted in the event `fa-1957-cup-final-aston-villa-manchester-united`; assigned by scorers and managers."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "ray-wood-1931",
+      "bill-foulkes-1932",
+      "roger-byrne-1929",
+      "eddie-colman-1936",
+      "jackie-blanchflower-1933",
+      "duncan-edwards-1936",
+      "johnny-berry-1926",
+      "billy-whelan-1935",
+      "tommy-taylor-1932",
+      "bobby-charlton-1937",
+      "david-pegg-1935"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-162: the XI of the 1957 FA Cup final only (the page's XI; Matt Busby; Roger Byrne captain). Winners Aston Villa 2-1 Manchester United. The headings of the page's XIs are swapped or missing where noted in the event `fa-1957-cup-final-aston-villa-manchester-united`; assigned by scorers and managers."
+  }
+]
