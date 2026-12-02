@@ -1,0 +1,835 @@
+[
+ {
+  "id": "press-2000-0913-olympics-2000-men-group-a-nigeria-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-13",
+  "effective": "2000-09-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0913-olympics-2000-men-group-a-nigeria-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group A, 2000-09-13: Nigeria 3-3 Honduras at Hindmarsh Stadium, Adelaide. Att. 13,386. Ref. Lubos Michel (Slovakia). Goals: Nigeria: Igbinadolor 50', Agali 78', Yakubu 90+1'. Honduras: Suazo 36', 76', Leon 60'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0913-olympics-2000-men-group-a-australia-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-13",
+  "effective": "2000-09-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0913-olympics-2000-men-group-a-australia-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group A, 2000-09-13: Australia 0-1 Italy at Melbourne Cricket Ground, Melbourne. Att. 93,252. Ref. Peter Prendergast (Jamaica). Goals: Italy: Pirlo 81'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0916-olympics-2000-men-group-a-italy-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-16",
+  "effective": "2000-09-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0916-olympics-2000-men-group-a-italy-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group A, 2000-09-16: Italy 3-1 Honduras at Hindmarsh Stadium, Adelaide. Att. 18,301. Ref. Lu Jun (China). Goals: Italy: Comandini 12', 22', Ambrosini 18'. Honduras: Comandini own goal 29' (as printed under Honduras). Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0916-olympics-2000-men-group-a-australia-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-16",
+  "effective": "2000-09-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0916-olympics-2000-men-group-a-australia-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group A, 2000-09-16: Australia 2-3 Nigeria at Sydney Football Stadium, Sydney. Att. 38,080. Ref. Carlos Simon (Brazil). Goals: Australia: Foxe 41', Wehrman 44'. Nigeria: Ikedia 16', Aghahowa 22', Agali 64'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0919-olympics-2000-men-group-a-italy-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-19",
+  "effective": "2000-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0919-olympics-2000-men-group-a-italy-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group A, 2000-09-19: Italy 1-1 Nigeria at Hindmarsh Stadium, Adelaide. Att. 18,340. Ref. Felipe Ramos (Mexico). Goals: Italy: Okunowo own goal 65' (as printed under Italy). Nigeria: Lawal 40'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0919-olympics-2000-men-group-a-australia-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-19",
+  "effective": "2000-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0919-olympics-2000-men-group-a-australia-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group A, 2000-09-19: Australia 1-2 Honduras at Sydney Football Stadium, Sydney. Att. 37,788. Ref. Mourad Daami (Tunisia). Goals: Australia: Rosales own goal 51' (as printed under Australia). Honduras: Suazo 3', 60'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0914-olympics-2000-men-group-b-south-korea-spain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-14",
+  "effective": "2000-09-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0914-olympics-2000-men-group-b-south-korea-spain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group B, 2000-09-14: South Korea 0-3 Spain at Hindmarsh Stadium, Adelaide. Att. 14,060. Ref. Felipe Ramos (Mexico). Goals: Spain: Velamazan 10', Jose Mari 26', Xavi 37'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0914-olympics-2000-men-group-b-morocco-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-14",
+  "effective": "2000-09-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0914-olympics-2000-men-group-b-morocco-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group B, 2000-09-14: Morocco 1-4 Chile at Melbourne Cricket Ground, Melbourne. Att. 22,654. Ref. Saad Mane (Kuwait). Goals: Morocco: Ouchla 79'. Chile: Zamorano 36', 45+1' (pen.), 55'; Navia 72' (pen.). Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0917-olympics-2000-men-group-b-south-korea-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-17",
+  "effective": "2000-09-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0917-olympics-2000-men-group-b-south-korea-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group B, 2000-09-17: South Korea 1-0 Morocco at Hindmarsh Stadium, Adelaide. Att. 12,753. Ref. Herbert Fandel (Germany). Goals: South Korea: Lee Chun-soo 53'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0917-olympics-2000-men-group-b-spain-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-17",
+  "effective": "2000-09-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0917-olympics-2000-men-group-b-spain-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group B, 2000-09-17: Spain 1-3 Chile at Melbourne Cricket Ground, Melbourne. Att. 58,061. Ref. Felix Tangawarima (Zimbabwe). Goals: Spain: Lacruz 54'. Chile: Olarra 24', Navia 41', 90' (the page does not mark Olarra's goal as an own goal). Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0920-olympics-2000-men-group-b-south-korea-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-20",
+  "effective": "2000-09-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0920-olympics-2000-men-group-b-south-korea-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group B, 2000-09-20: South Korea 1-0 Chile at Hindmarsh Stadium, Adelaide. Att. 16,309. Ref. Lubos Michel (Slovakia). Goals: South Korea: Lee Dong-gook 28'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0920-olympics-2000-men-group-b-spain-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-20",
+  "effective": "2000-09-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0920-olympics-2000-men-group-b-spain-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group B, 2000-09-20: Spain 2-0 Morocco at Melbourne Cricket Ground, Melbourne. Att. 24,623. Ref. Lu Jun (China). Goals: Spain: Jose Mari 33', Gabri 90'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0913-olympics-2000-men-group-c-cameroon-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-13",
+  "effective": "2000-09-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0913-olympics-2000-men-group-c-cameroon-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group C, 2000-09-13: Cameroon 3-2 Kuwait at Brisbane Cricket Ground, Brisbane. Att. 26,730. Ref. Bruce Grimshaw (New Zealand). Goals: Cameroon: Alnoudji 37', M'Boma 76', Lauren 86'. Kuwait: Mutairi 63', Mubarak 88'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0913-olympics-2000-men-group-c-united-states-czech-republic",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-13",
+  "effective": "2000-09-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "czech-republic"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0913-olympics-2000-men-group-c-united-states-czech-republic",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group C, 2000-09-13: United States 2-2 Czech Republic at Bruce Stadium, Canberra. Att. 24,800. Ref. Carlos Simon (Brazil). Goals: United States: Albright 21', Wolff 44'. Czech Republic: Jankulovski 28', Dosek 52' (pen.). Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0916-olympics-2000-men-group-c-czech-republic-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-16",
+  "effective": "2000-09-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0916-olympics-2000-men-group-c-czech-republic-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group C, 2000-09-16: Czech Republic 2-3 Kuwait at Brisbane Cricket Ground, Brisbane. Att. 22,182. Ref. Mourad Daami (Tunisia). Goals: Czech Republic: Heinz 2', Lengyel 90+1'. Kuwait: Mutairi 56', Saeed 64', 73'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0916-olympics-2000-men-group-c-united-states-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-16",
+  "effective": "2000-09-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0916-olympics-2000-men-group-c-united-states-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group C, 2000-09-16: United States 1-1 Cameroon at Bruce Stadium, Canberra. Att. 22,379. Ref. Mario Sanchez Yanten (Chile). Goals: United States: Vagenas 64'. Cameroon: M'Boma 16'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0919-olympics-2000-men-group-c-czech-republic-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-19",
+  "effective": "2000-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "czech-republic",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0919-olympics-2000-men-group-c-czech-republic-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group C, 2000-09-19: Czech Republic 1-1 Cameroon at Brisbane Cricket Ground, Brisbane. Att. 23,442. Ref. Simon Micallef (Australia). Goals: Czech Republic: Dosek 74'. Cameroon: Lauren 24'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0919-olympics-2000-men-group-c-united-states-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-19",
+  "effective": "2000-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0919-olympics-2000-men-group-c-united-states-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group C, 2000-09-19: United States 3-1 Kuwait at Melbourne Cricket Ground, Melbourne. Att. 19,684. Ref. Herbert Fandel (Germany). Goals: United States: Califf 40', Albright 63', Donovan 88'. Kuwait: Najem 83'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0914-olympics-2000-men-group-d-brazil-slovakia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-14",
+  "effective": "2000-09-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0914-olympics-2000-men-group-d-brazil-slovakia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group D, 2000-09-14: Brazil 3-1 Slovakia at Brisbane Cricket Ground, Brisbane. Att. 24,616. Ref. Simon Micallef (Australia). Goals: Brazil: Edu 30', Alex 90+1'; Cisovsky own goal 68'. Slovakia: Porazik 26'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0914-olympics-2000-men-group-d-south-africa-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-14",
+  "effective": "2000-09-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0914-olympics-2000-men-group-d-south-africa-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group D, 2000-09-14: South Africa 1-2 Japan at Bruce Stadium, Canberra. Att. 17,500. Ref. Stephane Bre (France). Goals: South Africa: Nomvethe 31'. Japan: Takahara 45+1', 79'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0917-olympics-2000-men-group-d-brazil-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-17",
+  "effective": "2000-09-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0917-olympics-2000-men-group-d-brazil-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group D, 2000-09-17: Brazil 1-3 South Africa at Brisbane Cricket Ground, Brisbane. Att. 36,326. Ref. Bruce Grimshaw (New Zealand). Goals: Brazil: Edu 11'. South Africa: Fortune 10', Nomvethe 74', Lekoelea 90'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0917-olympics-2000-men-group-d-slovakia-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-17",
+  "effective": "2000-09-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "slovakia",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0917-olympics-2000-men-group-d-slovakia-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group D, 2000-09-17: Slovakia 1-2 Japan at Bruce Stadium, Canberra. Att. 15,289. Ref. Falla N'Doye (Senegal). Goals: Slovakia: Porazik 83'. Japan: Nakata 67', Inamoto 74'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0920-olympics-2000-men-group-d-brazil-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-20",
+  "effective": "2000-09-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0920-olympics-2000-men-group-d-brazil-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group D, 2000-09-20: Brazil 1-0 Japan at Brisbane Cricket Ground, Brisbane. Att. 36,608. Ref. Stephane Bre (France). Goals: Brazil: Alex 5'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0920-olympics-2000-men-group-d-slovakia-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-20",
+  "effective": "2000-09-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "slovakia",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0920-olympics-2000-men-group-d-slovakia-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Group D, 2000-09-20: Slovakia 2-1 South Africa at Bruce Stadium, Canberra. Att. 14,562. Ref. Mario Sanchez Yanten (Chile). Goals: Slovakia: Czinege 64', Slahor 72'. South Africa: McCarthy 75'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0923-olympics-2000-men-quarter-final-united-states-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-23",
+  "effective": "2000-09-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0923-olympics-2000-men-quarter-final-united-states-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Quarter-final, 2000-09-23: United States 2-2 Japan at Hindmarsh Stadium, Adelaide. Att. 18,345. Ref. Felix Tangawarima (Zimbabwe). Goals: United States: Wolff 68', Vagenas 90' (pen.). Japan: Yanagisawa 30', Takahara 72'. After extra time; United States won 5-4 on penalties (USA scored all five: Vagenas, Agoos, Donovan, Wolff, Victorine; Japan scored four: Nakamura, Inamoto, Morioka, Myojin; Nakata missed). Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0923-olympics-2000-men-quarter-final-brazil-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-23",
+  "effective": "2000-09-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0923-olympics-2000-men-quarter-final-brazil-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Quarter-final, 2000-09-23: Brazil 1-2 Cameroon at Brisbane Cricket Ground, Brisbane. Att. 37,332. Ref. Herbert Fandel (Germany). Goals: Brazil: Ronaldinho 90+4'. Cameroon: M'Boma 17', M'Bami 113'. After extra time (golden goal as printed). Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0923-olympics-2000-men-quarter-final-italy-spain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-23",
+  "effective": "2000-09-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0923-olympics-2000-men-quarter-final-italy-spain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Quarter-final, 2000-09-23: Italy 0-1 Spain at Sydney Football Stadium, Sydney. Att. 38,134. Ref. Carlos Simon (Brazil). Goals: Spain: Gabri 86'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0923-olympics-2000-men-quarter-final-chile-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-23",
+  "effective": "2000-09-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0923-olympics-2000-men-quarter-final-chile-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Quarter-final, 2000-09-23: Chile 4-1 Nigeria at Melbourne Cricket Ground, Melbourne. Att. 44,425. Ref. Saad Mane (Kuwait). Goals: Chile: Contreras 17', Zamorano 18', Navia 42', Tello 65'. Nigeria: Agali 76'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0926-olympics-2000-men-semi-final-spain-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-26",
+  "effective": "2000-09-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0926-olympics-2000-men-semi-final-spain-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Semi-final, 2000-09-26: Spain 3-1 United States at Sydney Football Stadium, Sydney. Att. 39,800. Ref. Mourad Daami (Tunisia). Goals: Spain: Tamudo 16', Angulo 25', Jose Mari 87'. United States: Vagenas 42' (pen.). Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0926-olympics-2000-men-semi-final-chile-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-26",
+  "effective": "2000-09-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "chile",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0926-olympics-2000-men-semi-final-chile-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Semi-final, 2000-09-26: Chile 1-2 Cameroon at Melbourne Cricket Ground, Melbourne. Att. 64,338. Ref. Stephane Bre (France). Goals: Chile: Abanda 78' (own goal, as printed under Chile). Cameroon: M'Boma 84', Lauren 89' (pen.). Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0929-olympics-2000-men-bronze-medal-match-united-states-chile",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-29",
+  "effective": "2000-09-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "chile"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0929-olympics-2000-men-bronze-medal-match-united-states-chile",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football tournament (13-30 September 2000), Bronze medal match, 2000-09-29: United States 0-2 Chile at Sydney Football Stadium, Sydney. Att. 26,381. Ref. Simon Micallef (Australia). Goals: Chile: Zamorano 69' (pen.), 84'. Read through the fetch tool (a model's read of the page); all names as printed, accents dropped."
+ },
+ {
+  "id": "press-2000-0920-olympics-2000-men-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-20",
+  "effective": "2000-09-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "italy",
+    "nigeria",
+    "honduras",
+    "spain",
+    "chile",
+    "south-korea",
+    "morocco",
+    "united-states",
+    "cameroon",
+    "kuwait",
+    "czech-republic",
+    "brazil",
+    "japan",
+    "south-africa",
+    "slovakia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0920-olympics-2000-men-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football final group tables as printed (P W D L GF GA Pts). Group A: Italy 3 2 1 0 5 2 7; Nigeria 3 1 2 0 7 6 5; Honduras 3 1 1 1 6 7 4; Australia 3 0 0 3 3 6 0. Group B: Chile 3 2 0 1 7 3 6; Spain 3 2 0 1 6 3 6; South Korea 3 2 0 1 2 3 6; Morocco 3 0 0 3 1 7 0. Group C: United States 3 1 2 0 6 4 5; Cameroon 3 1 2 0 5 4 5; Kuwait 3 1 0 2 6 8 3; Czech Republic 3 0 2 1 5 6 2. Group D: Brazil 3 2 0 1 5 4 6; Japan 3 2 0 1 4 3 6; South Africa 3 1 0 2 5 5 3; Slovakia 3 1 0 2 4 6 3. The group tables were checked against the matches staged above."
+ },
+ {
+  "id": "press-2000-0930-olympics-2000-men-gold-medal-match-spain-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-30",
+  "effective": "2000-09-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0930-olympics-2000-men-gold-medal-match-spain-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football gold medal match, 30 Sep 2000, 12:00, Stadium Australia (Olympic Stadium), Sydney: Spain 2-2 Cameroon after extra time, Cameroon won 5-3 on penalties. Att. 104,098 (an Olympic football record). Ref. Felipe Ramos (Mexico). Goals: Spain: Xavi 2', Gabri 45+2'. Cameroon: Amaya 53' (own goal, as printed under Cameroon), Eto'o 58'. Shoot-out: Cameroon scored five (M'Boma, Eto'o, Geremi, Lauren, Wome); Spain scored three (Xavi, Capdevila, Albelda); Amaya missed. Spain (manager Inaki Saez): GK 1 Daniel Aranzubia (booked 90+1'); CB 12 Carles Puyol; CB 14 Ivan Amaya; CB 4 Carlos Marchena; RM 16 Toni Velamazan (off 26'); CM 6 David Albelda (booked 19'); CM 8 Xavi; LM 2 Jesus Lacruz; AM 7 Miguel Angel Angulo (off 75'); CF 17 Raul Tamudo (off 49'); CF 9 Jose Mari (booked 55', sent off 90+1' after a second booking). Substitutes used: 10 Gabri (on 26', sent off 70'), 11 Jordi Ferron (on 49'), 3 Joan Capdevila (on 75'). Cameroon (manager Jean-Paul Akono): GK 18 Carlos Kameni; SW 13 Aaron Nguimbat (off 46'); CB 5 Patrice Abanda (booked 25'); CB 4 Serge Mimpo; RWB 12 Lauren; LWB 17 Serge Branco (off 91'); DM 7 Nicolas Alnoudji (off 111'); RM 8 Geremi; LM 3 Pierre Wome; AM 10 Patrick M'Boma; CF 9 Samuel Eto'o. Substitutes used: 11 Daniel Kome (on 46'), 15 Joel Epalle (on 91'), 2 Albert Meyong (on 111'). Person ids Spain: daniel-aranzubia-1979, carles-puyol-1978, ivan-amaya-1978, carlos-marchena-1979, toni-velamazan-1977, david-albelda-1977, xavi-1980, jesus-lacruz-1978, miguel-angel-angulo-1977, raul-tamudo-1977, jose-mari-1978, gabri-1979, jordi-ferron-1978, joan-capdevila-1978; Cameroon: carlos-kameni-1984, aaron-nguimbat-1978, patrice-abanda-1978, serge-mimpo-1974, lauren-1977, serge-branco-1980, nicolas-alnoudji-1979, geremi-1978, pierre-wome-1979, patrick-mboma-1970, samuel-eto-o-1981, daniel-kome-1980, joel-epalle-1978, albert-meyong-1980. Clubs and births from the squads page; XIs from the match section of the tournament page, read through the fetch tool (a model's read; the squads page read shows no. 14 Amaya's name cut off)."
+ },
+ {
+  "id": "press-2000-0930-olympics-2000-men-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-09-30",
+  "effective": "2000-09-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "spain",
+    "chile",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0930-olympics-2000-men-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Sydney Olympic men's football final standings: gold Cameroon (its first Olympic title), silver Spain, bronze Chile, fourth United States. Final attendance 104,098 at Stadium Australia (an Olympic football record)."
+ }
+]

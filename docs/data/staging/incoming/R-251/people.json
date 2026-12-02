@@ -1,0 +1,444 @@
+[
+ {
+  "id": "daniel-aranzubia-1979",
+  "firstName": "Daniel",
+  "lastName": "Aranzubia",
+  "born": "1979-09-18",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 1, GK, club Athletic Bilbao as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "jesus-lacruz-1978",
+  "firstName": "Jesus",
+  "lastName": "Lacruz",
+  "born": "1978-04-25",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 2, DF, club Athletic Bilbao as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "joan-capdevila-1978",
+  "firstName": "Joan",
+  "lastName": "Capdevila",
+  "born": "1978-02-03",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 3, DF, club Deportivo La Coruna as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "carlos-marchena-1979",
+  "firstName": "Carlos",
+  "lastName": "Marchena",
+  "born": "1979-07-21",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 4, DF, club Sevilla as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "unai-vergara-1977",
+  "firstName": "Unai",
+  "lastName": "Vergara",
+  "born": "1977-01-20",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 5, DF, club Villarreal as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "xavi-1980",
+  "firstName": "",
+  "lastName": "Xavi",
+  "born": "1980-01-25",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 8, MF, club Barcelona as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "jose-mari-1978",
+  "firstName": "Jose",
+  "lastName": "Mari",
+  "born": "1978-12-10",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 9, FW, club Milan as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "gabri-1979",
+  "firstName": "",
+  "lastName": "Gabri",
+  "born": "1979-02-10",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 10, MF, club Barcelona as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "jordi-ferron-1978",
+  "firstName": "Jordi",
+  "lastName": "Ferron",
+  "born": "1978-08-19",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 11, MF, club Zaragoza as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "carles-puyol-1978",
+  "firstName": "Carles",
+  "lastName": "Puyol",
+  "born": "1978-04-13",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 12, DF, club Barcelona as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "albert-luque-1978",
+  "firstName": "Albert",
+  "lastName": "Luque",
+  "born": "1978-03-11",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 13, FW, club Mallorca as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "ivan-amaya-1978",
+  "firstName": "Ivan",
+  "lastName": "Amaya",
+  "born": "1978-09-03",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 14, DF, club Atletico Madrid as printed; birth date as printed on the squads page. The club is the one printed against shirt 14 on the squads page (name and date from the match page read: Amaya, 3 Sep 1978); the squads page text for that row was cut off in the read. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "ismael-1977",
+  "firstName": "",
+  "lastName": "Ismael",
+  "born": "1977-02-07",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 15, MF, club Racing Santander as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "toni-velamazan-1977",
+  "firstName": "Toni",
+  "lastName": "Velamazan",
+  "born": "1977-01-22",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 16, MF, club Espanyol as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "raul-tamudo-1977",
+  "firstName": "Raul",
+  "lastName": "Tamudo",
+  "born": "1977-10-19",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 17, FW, club Espanyol as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "felip-ortiz-1977",
+  "firstName": "Felip",
+  "lastName": "Ortiz",
+  "born": "1977-04-27",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 18, GK, club Extremadura as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "javier-dorado-1977",
+  "firstName": "Javier",
+  "lastName": "Dorado",
+  "born": "1977-12-17",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 19, DF, club Real Madrid as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "ivan-ania-1977",
+  "firstName": "Ivan",
+  "lastName": "Ania",
+  "born": "1977-10-24",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 20, MF, club Real Oviedo as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "jesuli-1978",
+  "firstName": "",
+  "lastName": "Jesuli",
+  "born": "1978-01-24",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 21, MF, club Celta Vigo as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "cesar-lainez-1977",
+  "firstName": "Cesar",
+  "lastName": "Lainez",
+  "born": "1977-04-10",
+  "country": "spain",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 22, GK, club Real Zaragoza as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+ },
+ {
+  "id": "daniel-bekono-1978",
+  "firstName": "Daniel",
+  "lastName": "Bekono",
+  "born": "1978-05-31",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 1, GK, club Canon Yaounde as printed; birth date as printed on the squads page."
+ },
+ {
+  "id": "albert-meyong-1980",
+  "firstName": "Albert",
+  "lastName": "Meyong",
+  "born": "1980-10-19",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 2, FW, club Vitoria de Setubal as printed; birth date as printed on the squads page."
+ },
+ {
+  "id": "serge-mimpo-1974",
+  "firstName": "Serge",
+  "lastName": "Mimpo",
+  "born": "1974-02-06",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 4, DF, club Panachaiki as printed; birth date as printed on the squads page."
+ },
+ {
+  "id": "clement-beaud-1980",
+  "firstName": "Clement",
+  "lastName": "Beaud",
+  "born": "1980-12-07",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 6, MF, club Tonnerre Yaounde as printed; birth date as printed on the squads page."
+ },
+ {
+  "id": "nicolas-alnoudji-1979",
+  "firstName": "Nicolas",
+  "lastName": "Alnoudji",
+  "born": "1979-12-09",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 7, MF, club Tonnerre Yaounde as printed; birth date as printed on the squads page."
+ },
+ {
+  "id": "geremi-1978",
+  "firstName": "",
+  "lastName": "Geremi",
+  "born": "1978-12-20",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 8, DF, club Real Madrid as printed; birth date as printed on the squads page."
+ },
+ {
+  "id": "daniel-kome-1980",
+  "firstName": "Daniel",
+  "lastName": "Kome",
+  "born": "1980-05-19",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 11, MF, club Levante as printed; birth date as printed on the squads page."
+ },
+ {
+  "id": "aaron-nguimbat-1978",
+  "firstName": "Aaron",
+  "lastName": "Nguimbat",
+  "born": "1978-03-13",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 13, DF, club Canon Yaounde as printed; birth date as printed on the squads page."
+ },
+ {
+  "id": "patrick-suffo-1978",
+  "firstName": "Patrick",
+  "lastName": "Suffo",
+  "born": "1978-01-17",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 14, FW, club Sheffield United as printed; birth date as printed on the squads page."
+ },
+ {
+  "id": "joel-epalle-1978",
+  "firstName": "Joel",
+  "lastName": "Epalle",
+  "born": "1978-02-20",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 15, MF, club Ethnikos Piraeus as printed; birth date as printed on the squads page."
+ },
+ {
+  "id": "modeste-mbami-1982",
+  "firstName": "Modeste",
+  "lastName": "M'bami",
+  "born": "1982-10-09",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 16, MF, club Sedan as printed; birth date as printed on the squads page."
+ },
+ {
+  "id": "serge-branco-1980",
+  "firstName": "Serge",
+  "lastName": "Branco",
+  "born": "1980-10-11",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 17, DF, club Eintracht Braunschweig as printed; birth date as printed on the squads page."
+ },
+ {
+  "id": "carlos-kameni-1984",
+  "firstName": "Carlos",
+  "lastName": "Kameni",
+  "born": "1984-02-18",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 18, GK, club Le Havre as printed; birth date as printed on the squads page."
+ },
+ {
+  "id": "georges-mbida-messi-1980",
+  "firstName": "Georges",
+  "lastName": "Mbida Messi",
+  "born": "1980-12-08",
+  "country": "cameroon",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-251: 2000 Olympic squad of Cameroon (gold); no. 20, MF, club Canon Yaounde as printed; birth date as printed on the squads page. Stand-by player."
+ }
+]
