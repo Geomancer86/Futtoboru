@@ -904,12 +904,14 @@ public class DatabaseLoader {
         player.setId(person.getId());
         player.setPerson(person);
 
-        // Note: the attribute generator uses the person's birth date + 20 years as the reference date
-        LocalDateTime estimatedDate = person.getBirthDate().plusYears(20);
-        new PlayerAttributeGenerator().generatePlayerAttributes(player, person, estimatedDate, playerRng.fork("attributes"));
+        // FIX-AGES: the man's age on the season's start date (was birth date + 20 years, so every man was "20" and
+        // took the same age adjustment); a season without a date falls back to that old estimate
+        LocalDateTime seasonStartDate = season.getStartDate() != null ? season.getStartDate()
+                : person.getBirthDate().plusYears(20);
+        new PlayerAttributeGenerator().generatePlayerAttributes(player, person, seasonStartDate,
+                playerRng.fork("attributes"));
 
         // The season's engagement (ids from the data range: they are made at load)
-        LocalDateTime seasonStartDate = season.getStartDate() != null ? season.getStartDate() : estimatedDate;
         PlayerContract contract = PlayerContractGenerator.generateSeasonContract(player, club, seasonStartDate,
                 startYear, band, dataIds, playerRng.fork("contract"));
         if (contract != null) {
