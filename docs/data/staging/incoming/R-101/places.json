@@ -1,0 +1,34 @@
+[
+  {
+    "id": "prague",
+    "name": "Prague",
+    "kind": "city",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prague",
+      "https://en.wikipedia.org/wiki/SK_Slavia_Prague"
+    ],
+    "notes": "Capital of Bohemia; Slavia (Vinohrady, 1892), Sparta (Vinohrady, 1893), the Bohemian Football Union (19 Oct 1901). Coordinates from the Wikipedia header; the 1890/1900 census figures were not read.",
+    "lat": 50.0875,
+    "lon": 14.42139
+  },
+  {
+    "id": "roubaix",
+    "name": "Roubaix",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roubaix",
+      "https://rsssf.org/tablesx/xporoobeke1911.html"
+    ],
+    "notes": "Textile city in the Nord; the Racing Club de Roubaix's Stade de l'Exposition hosted the 1911 Grand Tournoi Européen (25-29 May 1911). 1901 census 124,365 (Wikipedia).",
+    "lat": 50.6901,
+    "lon": 3.18167,
+    "population": {
+      "count": 124365,
+      "year": 1901
+    }
+  }
+]

@@ -1,0 +1,280 @@
+[
+  {
+    "id": "sk-rapid-wien",
+    "name": "Rapid",
+    "fullName": "Sportklub Rapid Wien",
+    "country": "austria",
+    "founded": 1899,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SK_Rapid_Wien",
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Austrian_football_championship",
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Founded 1897 as Erster Wiener Arbeiter-Fußball-Club (a workers' club); renamed Sportklub Rapid on 8 Jan 1899 after Berlin's Rapide (the page credits Wilhelm Goldschmidt). Colours red-blue, green-white from 1904. Austrian champions 1911-12 (31 points, one ahead of Wiener Sportclub; first season of the national league) and 1912-13 (33 points from 18, unbeaten), second in 1913-14 level on 27 points with Wiener AF (Wiener AF won on wins). Strikers Richard Kuthan and Edi Bauer joined in 1911. Lost 0-11 to Cricketer in the 1899-1900 Challenge Cup first round and 0-5 in 1904-05. Founders and early grounds are not on the page."
+  },
+  {
+    "id": "wiener-ac",
+    "name": "Wiener AC",
+    "fullName": "Wiener Athletiksport Club",
+    "country": "austria",
+    "founded": 1897,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wiener_AC",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "Football section founded 14 Oct 1897 (the page gives 1900 for the club itself). Three Challenge Cup wins (1900-01, 1902-03, 1903-04) and three Wiener Tagblatt-Pokal wins by 1904; its ground, the WAC-Platz near the present Ernst-Happel-Stadion in the Prater, hosted Austria v Hungary on 12 Oct 1902. Most of the first team left in Sep 1910 to found Wiener AF. Fourth in 1911-12, fifth in 1912-13, third in 1913-14 (the page lists the 1914-15 Austrian title)."
+  },
+  {
+    "id": "wiener-sport-club",
+    "name": "Wiener Sport-Club",
+    "fullName": "Wiener Sport-Club",
+    "country": "austria",
+    "founded": 1883,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wiener_Sport-Club",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "Multi-sport club founded 24 Feb 1883 in Vienna; football team dated 1907 on the Wikipedia page (which still lists the 1904-05 Challenge Cup under its name; RSSSF names the winner \"Wiener SV\"). Ground: the Sport-Club-Platz in Dornbach (1904, the oldest football field in Austria still in use). Challenge Cup winners 1904-05 and 1910-11 (beat Ferencváros 3-0 on 24 Sep 1911); 1909 final lost 1-2 to Ferencváros. Runners-up in 1911-12 (30 points, one behind Rapid), third in 1912-13, fourth in 1913-14."
+  },
+  {
+    "id": "fk-austria-wien",
+    "name": "Wiener Amateur-SV",
+    "fullName": "Wiener Amateur-Sportverein",
+    "country": "austria",
+    "founded": 1911,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Austria_Wien",
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Austrian_football_championship"
+    ],
+    "notes": "Infobox founding 15 Mar 1911; traces to Wiener Cricketer (20 Oct 1910, Vienna), renamed Wiener Amateur-SV in Dec 1910; took the name Fußballklub Austria Wien on 28 Nov 1926. Played as SV Amateure in the first national league: eighth in 1911-12, fourth in 1912-13 (19 points), fifth in 1913-14. Founders and pre-1914 grounds not on the page."
+  },
+  {
+    "id": "hakoah-vienna",
+    "name": "Hakoah",
+    "fullName": "Hakoah Wien",
+    "country": "austria",
+    "founded": 1909,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hakoah_Vienna"
+    ],
+    "notes": "Jewish sports club founded in Vienna in 1909 by the Zionists Fritz Löhner(-Beda) and Ignaz Herman Körner; Arthur Baar is credited with the football club. Hebrew name for \"the strength\" (Muscular Judaism). First-year sports: fencing, football, hockey, athletics, wrestling, swimming. Not in the 1911-14 top league; the page gives no early football grounds (it leased a Prater ground from 1922)."
+  },
+  {
+    "id": "wiener-af",
+    "name": "Wiener AF",
+    "fullName": "Wiener Associations-Fußball-Club",
+    "country": "austria",
+    "founded": 1910,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Austrian_football_championship",
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Austrian_football_championship",
+      "https://en.wikipedia.org/wiki/Wiener_AC"
+    ],
+    "notes": "Founded in Sep 1910 when most of the Wiener AC first team left (Wiener AC page; the club's own page was not found). Third in 1911-12 (29 points), second in 1912-13 (26), Austrian champions 1913-14 (27 points, level with Rapid, more wins)."
+  },
+  {
+    "id": "ac-viktoria-wien",
+    "name": "Viktoria Wien",
+    "fullName": "Athletik-Club Viktoria Wien",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)",
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Minimal record. Runners-up of the 1898-99 Challenge Cup (1-4 to First Vienna, 5 Mar 1899, Jesuitenwiese); beat FC 98 3-1 in the semi-final. Founding year not read."
+  },
+  {
+    "id": "simmeringer-sc",
+    "name": "1. Simmeringer SC",
+    "fullName": "1. Simmeringer Sport-Club",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Austrian_football_championship",
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Minimal record (Vienna-Simmering): fifth in the first national league 1911-12 (21 points), sixth in 1912-13 and 1913-14; runners-up in the 1910-11 Austrian Challenge Cup final (1-3 to Wiener Sport-Club, 29 Jun 1911). Founding year not read."
+  },
+  {
+    "id": "floridsdorfer-ac",
+    "name": "Floridsdorfer AC",
+    "fullName": "Floridsdorfer Athletiksport-Club",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Austrian_football_championship"
+    ],
+    "notes": "Minimal record (Vienna-Floridsdorf): seventh in 1911-12 (19 points), ninth in 1912-13, eighth in 1913-14. Founding year not read."
+  },
+  {
+    "id": "asv-hertha-wien",
+    "name": "ASV Hertha",
+    "fullName": "Allgemeiner Sportverein Hertha Wien",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Austrian_football_championship"
+    ],
+    "notes": "Minimal record: ninth in 1911-12 (14 points; its match v First Vienna ended 3-4 but was awarded 4-3 for an ineligible First Vienna player), tenth in 1912-13, ninth in 1913-14. Founding year not read."
+  },
+  {
+    "id": "sc-rudolfshuegel",
+    "name": "Rudolfshügel",
+    "fullName": "Sport-Club Rudolfshügel",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Austrian_football_championship"
+    ],
+    "notes": "Minimal record (Vienna-Favoriten): tenth in 1911-12, seventh in 1912-13 and 1913-14. Founding year not read."
+  },
+  {
+    "id": "slavia-prague",
+    "name": "Slavia Prague",
+    "fullName": "Sportovní klub Slavia Praha",
+    "country": "czech-republic",
+    "founded": 1892,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SK_Slavia_Prague",
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Founded 2 Nov 1892 by medical students in Vinohrady as a literary and cycling club (a fan-group study points to 14 Nov); refounded 1895 around cycling; football from 1896 (first match 25 Mar 1896, 5-0 v AC Prague, captain Karel Freja; 0-0 with Sparta four days later). Runners-up of the 1900-01 Challenge Cup (0-1 to Wiener AC); walked off in the 1901-02 semi-final at 3-3 v Cricketer. Scottish coach John (Johnny) Madden from 1905 (also Bohemia coach at Roubaix 1911). The Czech FA does not count the 1897-1901 \"Bohemian championships\"; Bohemian Football Union champions 1913. Nine of the Bohemia XI in the 1911 Roubaix tournament were Slavia men."
+  },
+  {
+    "id": "sparta-prague",
+    "name": "Sparta Prague",
+    "fullName": "Athletic Club Sparta Praha",
+    "country": "czech-republic",
+    "founded": 1893,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AC_Sparta_Prague",
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Founded 16 Nov 1893 as Athletic Club Královské Vinohrady by young men round the Rudl brothers Václav, Bohumil and Rudolf (AC Sparta from 1894; the page gives no year for football). President Dr Petřík brought red shirts from Woolwich Arsenal in 1906. Won the 1903-04 Bohemian Challenge Cup tournament (CAFC 4-4, then 4-0 replay, 24 Apr 1904) but the final tournament was never played; withdrew before the 1904-05 semi-final. Josef Bělka (4 Bohemia caps) was a Sparta man in 1911."
+  },
+  {
+    "id": "magyar-ac",
+    "name": "MAC",
+    "fullName": "Magyar Atlétikai Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Magyar_AC",
+      "https://en.wikipedia.org/wiki/1903_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Budapest club (infobox 1875, the categories 1898: unresolved); ground the Margitszigeti Atlétikai Centrum on Margaret Island. In the league from 1903 (seventh), runners-up of the 1904-05 Challenge Cup (1-2 to Wiener SV, 12 Jun 1905, after a 3-0 Hungarian final v Magyar UE), second in 1906-07 (22 points, level with MTK, better goal ratio) and third in 1907-08 (83 goals scored)."
+  },
+  {
+    "id": "ujpest-fc",
+    "name": "Újpest",
+    "fullName": "Újpesti Torna Egylet",
+    "country": "hungary",
+    "founded": 1885,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%9Ajpest_FC",
+      "https://en.wikipedia.org/wiki/1905_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Founded 16 Jun 1885 as Újpesti TE; Újpest was not part of Budapest then. Won NB II in 1904, first NB I season 1905 (fourth), relegated after 1910-11 (tenth, 8 points), NB II champions again 1911-12 and back in NB I in 1912-13 (eighth) and 1913-14. Home the Népsziget 1903-1921 (the Megyeri út stadium came 1922). Founders not on the page."
+  },
+  {
+    "id": "33-fc",
+    "name": "33 FC",
+    "fullName": "33 Football Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Minimal record (Budapest): in NB I 1902 to 1913-14 per the season pages (third in 1902, 9 points; 2 points deducted in 1910-11). Lost the 1902-03 Hungarian Challenge Cup final 0-1 to Ferencváros (16 Nov 1902). Founding year not read."
+  },
+  {
+    "id": "budapesti-ak",
+    "name": "BAK",
+    "fullName": "Budapesti Atlétikai Klub",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Minimal record (Budapest): in NB I from 1906-07 (fourth), third in 1911-12. Founding year not read."
+  },
+  {
+    "id": "toerekves-se",
+    "name": "Törekvés",
+    "fullName": "Törekvés Sport Egylet",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Minimal record (Budapest): last in the 1903 eight-club league (2 points, 6-68), third in 1910-11 and third in 1913-14. Founding year not read."
+  },
+  {
+    "id": "terezvarosi-tc",
+    "name": "Terézvárosi TC",
+    "fullName": "Terézvárosi Torna Club (Fővárosi TC)",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Minimal record (Budapest): listed as Fővárosi TC in 1904-1907-08 and Terézvárosi TC from 1909-10 (the 1908-09 page has both); last in 1904 (4 points) and 1912-13 (4 points). Founding year not read."
+  },
+  {
+    "id": "nemzeti-sc",
+    "name": "Nemzeti SC",
+    "fullName": "Nemzeti Sport Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Minimal record (Budapest): third in 1909-10 (18 points); lost 1-3 to Ferencváros in the 1911 Hungarian Challenge Cup final (unconfirmed as a Challenge Cup match). Founding year not read."
+  },
+  {
+    "id": "budapesti-postas-se",
+    "name": "Postás",
+    "fullName": "Budapesti Postás Sport Egylet",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/1903_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Minimal record (Budapest): fourth in 1903, fifth in 1904, unbeaten on 26 points in 1905 (11-4-0 from 15 matches) but its championship title was withdrawn about half a year after the last match in a bribery scandal; Ferencváros are listed as champions. Founding year not read."
+  },
+  {
+    "id": "typographia-sc",
+    "name": "Typographia",
+    "fullName": "Typographia Sport Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Minimal record (Budapest): fifth in 1906-07, last in 1907-08 (11-82) and 1908-09 (0-2-14, 13-59). Founding year not read."
+  },
+  {
+    "id": "iii-keruleti-tue",
+    "name": "III. Kerületi TUE",
+    "fullName": "III. Kerületi Torna és Úszó Egylet",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Minimal record (Budapest-Óbuda): last of ten in 1911-12 (12 points). Founding year not read."
+  }
+]

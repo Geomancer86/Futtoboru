@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "club",
+    "id": "vienna-cricket-and-football-club",
+    "field": "founded",
+    "old": null,
+    "new": 1894,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vienna_Cricket_and_Football-Club"
+    ],
+    "notes": "R-101: founded 23 Aug 1894 in Döbling; ground the Cricketer-Platz on Vorgartenstraße (1904)."
+  }
+]
