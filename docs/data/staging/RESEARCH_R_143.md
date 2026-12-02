@@ -30,3 +30,26 @@ de.wikipedia: Deutsche Fußballmeisterschaft 1933/34 to 1943/44 and 1947/48 to 1
 1. Quarter- and semi-final XIs of the German championship 1934-44 and the 1945-50 zone championships (the Oberliga Süd, Nord, West, Südwest and Berlin tables with grounds).
 2. The 22 placeholders and the eight missing international XIs (DFB Datencenter or another page that fetches); venues, referees, attendances for 1933-42 internationals.
 3. Germany 1950-54 (West Germany internationals, the 1954 World Cup XIs, 1. FC Nürnberg and Kaiserslautern 1951-54 finals), the Saar national team 1950-56, and the East German zone football (SG Planitz, DS-Oberliga 1949-50).
+
+## Fold (R-143, 2026-12-02)
+- `incoming/R-143/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 120 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 271 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1933-34/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1934-35/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1935-36/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1936-37/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1937-38/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1938-39/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1939-40/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1940-41/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1941-42/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1942-43/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1943-44/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1947-48/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1948-49/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1949-50/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

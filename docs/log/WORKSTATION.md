@@ -469,3 +469,4 @@
 - 2026-12-02 · MERGE · R-141 @ f02d03fe, folded; Heleno duplicate merged · Colombia + smaller nations; validate 0 errors. CLAIM R-144 births sweep (Scotland, ~3,260 placeholders).
 - 2026-12-02 · MERGE · R-142 @ fe009e39, folded · 1950 World Cup; merged 2 Bolivian clubs duplicated with parallel R-141; validate 0 errors. CLAIM R-145 births sweep (England).
 - 2026-12-02 · MERGE · R-144 @ f891e883, folded · Scotland births sweep 11/855 (Wikidata ceiling reached); validate 0 errors. CLAIM R-146 Western Europe 1935-50.
+- 2026-12-02 · MERGE · R-143 @ 2c00c1b1, folded · Germany 1933-50; validate 0 errors. CLAIM R-147 Spain 1940-50.

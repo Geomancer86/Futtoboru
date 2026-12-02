@@ -142,5 +142,59 @@
       "fritz-herdin-1865"
     ],
     "notes": "R-132: the champions of the Austrian championship 1936/37 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Viktor Hierländer. Table top 3: 1 Admira 35 pts; 2 Austria Wien 35 pts; 3 First Vienna 30 pts. Top scorer Franz Binder (Rapid, 29); Admira's best Wilhelm Hahnemann (19). Kaulich is printed with a surname only. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1936/37"
+  },
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "hans-klodt-1914",
+      "hans-bornemann-1913",
+      "otto-schweisfurth-1916",
+      "rudolf-gellesch-1914",
+      "otto-tibulski-1912",
+      "walter-berg-1916",
+      "ernst-kalwitzki-1909",
+      "fritz-szepan-1907",
+      "ernst-poertgen-1912",
+      "ernst-kuzorra-1905",
+      "adolf-urban-1914",
+      "hermann-mellage-1906",
+      "hermann-nattkamper-1911",
+      "ernst-sontow-1918"
+    ],
+    "notes": "R-143: XI of the German championship final of 1937-06-20 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1936/37) and XI of the Tschammerpokal final of 1937-01-03 (https://de.wikipedia.org/wiki/Tschammerpokal_1936). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "1-fc-nuernberg",
+    "players": [
+      "georg-kohl-1910",
+      "willi-billmann-1911",
+      "andreas-munkert-1908",
+      "hans-uebelein-1914",
+      "heinz-carolin-1911",
+      "richard-oehm-1909",
+      "karl-gussner-1908",
+      "max-eiberger-1908",
+      "georg-friedel-1913",
+      "josef-schmitt-1908",
+      "julius-uebelein-1916"
+    ],
+    "notes": "R-143: XI of the German championship final of 1937-06-20 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1936/37). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "vfb-leipzig",
+    "players": [
+      "bruno-wollner-1908",
+      "erich-dobermann-1910",
+      "rudolf-grosse-1907",
+      "gerhard-richter-1865",
+      "erich-thiele-1906",
+      "walter-jahnig-1865",
+      "hans-breidenbach-1910",
+      "martin-schon-1909",
+      "jakob-may-1865",
+      "georg-reichmann-1910",
+      "herbert-gabriel-1865"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1937-01-03 (https://de.wikipedia.org/wiki/Tschammerpokal_1936). Eleven men of the final(s) only, not a full season squad."
   }
 ]

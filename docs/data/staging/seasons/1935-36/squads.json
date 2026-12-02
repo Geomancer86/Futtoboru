@@ -122,5 +122,57 @@
       "karl-durspekt-1913"
     ],
     "notes": "R-132: the champions of the Austrian championship 1935/36 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Viktor Hierländer. Table top 3: 1 Admira 22 games 37 pts; 2 First Vienna 32 pts; 3 Rapid 26 pts. Top scorer Wilhelm Hahnemann (23). Rößler and Schmöllerl are printed with surnames only. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1935/36"
+  },
+  {
+    "club": "1-fc-nuernberg",
+    "players": [
+      "georg-kohl-1910",
+      "willi-billmann-1911",
+      "andreas-munkert-1908",
+      "hans-uebelein-1914",
+      "heinz-carolin-1911",
+      "richard-oehm-1909",
+      "karl-gussner-1908",
+      "max-eiberger-1908",
+      "georg-friedel-1913",
+      "josef-schmitt-1908",
+      "richard-schwab-1917",
+      "willi-spiess-1915"
+    ],
+    "notes": "R-143: XI of the German championship final of 1936-06-21 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1935/36) and XI of the Tschammerpokal final of 1935-12-08 (https://de.wikipedia.org/wiki/Tschammerpokal_1935). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "fortuna-duesseldorf",
+    "players": [
+      "willi-pesch-1907",
+      "paul-janes-1912",
+      "paul-bornefeld-1865",
+      "paul-mehl-1912",
+      "jakob-bender-1910",
+      "edmund-czaika-1909",
+      "ernst-albrecht-1907",
+      "willi-wigold-1909",
+      "josef-nachtigall-1904",
+      "felix-zwolanowski-1912",
+      "stanislaus-kobierski-1910"
+    ],
+    "notes": "R-143: XI of the German championship final of 1936-06-21 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1935/36). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "hermann-mellage-1906",
+      "hans-bornemann-1913",
+      "otto-schweisfurth-1916",
+      "otto-tibulski-1912",
+      "hermann-nattkamper-1911",
+      "rudolf-gellesch-1914",
+      "ernst-kalwitzki-1909",
+      "fritz-szepan-1907",
+      "ernst-poertgen-1912",
+      "ernst-kuzorra-1905",
+      "adolf-urban-1914"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1935-12-08 (https://de.wikipedia.org/wiki/Tschammerpokal_1935). Eleven men of the final(s) only, not a full season squad."
   }
 ]

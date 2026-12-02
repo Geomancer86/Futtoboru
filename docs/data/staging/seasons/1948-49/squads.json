@@ -112,5 +112,39 @@
       "frank-joyner-1918"
     ],
     "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish League Cup final 1949 (runners-up) (manager Bert Herdman; captain Willie McNaught). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "vfr-mannheim",
+    "players": [
+      "hermann-jockel-1920",
+      "eugen-rossling-1917",
+      "philipp-henninger-1917",
+      "jakob-muller-1917",
+      "kurt-keuerleber-1924",
+      "rudi-maier-1922",
+      "fritz-bolleyer-1923",
+      "ernst-langlotz-1920",
+      "ernst-lottke-1919",
+      "kurt-stiefvater-1923",
+      "rudolf-de-la-vigne-1920"
+    ],
+    "notes": "R-143: XI of the German championship final of 1949-07-10 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1948/49). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "borussia-dortmund",
+    "players": [
+      "gunther-rau-1930",
+      "heinrich-ruhmhofer-1921",
+      "erwin-halfen-1925",
+      "wilhelm-buddenberg-1925",
+      "paul-koschmieder-1922",
+      "erich-schanko-1919",
+      "herbert-erdmann-1920",
+      "max-michallek-1922",
+      "edmund-kasperski-1865",
+      "alfred-preissler-1921",
+      "friedrich-ibel-1920"
+    ],
+    "notes": "R-143: XI of the German championship final of 1949-07-10 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1948/49). Eleven men of the final(s) only, not a full season squad."
   }
 ]
