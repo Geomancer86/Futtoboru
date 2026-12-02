@@ -27,3 +27,23 @@ Sources: English Wikipedia (German football championship; the twelve season page
 1. German club squads and births 1903-14: second-tier finalists (Britannia Berlin, DFC Prag, Victoria Hamburg, Eintracht Braunschweig) and the German 1908-14 international XIs via kicker/DFB or de.wikipedia match pages (English sources list scorers only).
 2. German regional championships: Berlin (VBB) and Central German (Verband Mitteldeutscher Ballspiel-Vereine) champions 1898-1914, the DFB 1900 founding meeting (Leipzig, 86 clubs, delegates, founder clubs' ground), 1914 war-time halts; DFB statutes and referee rules.
 3. Germany 1914-1925 (1914 war suspension, 1920 Nürnberg, DFB membership by year).
+
+## Fold (R-95, 2026-12-02)
+- `incoming/R-95/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 60 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 140 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1905-06/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1906-07/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1907-08/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1908-09/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1909-10/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910-11/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1911-12/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1912-13/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1913-14/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
