@@ -8590,9 +8590,10 @@
       "https://www.rsssf.org/tabless/scot-intres1890.html",
       "https://www.rsssf.org/tabless/scot-intres1900.html",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=42",
-      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://londonhearts.com/scores/games/190008151.html"
     ],
-    "notes": "Born Edinburgh; birth date from his own Wikipedia page. Seen in: heart-of-midlothian 1890-91, heart-of-midlothian 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (3): 29 Mar 1890 v Ireland (4-1, Belfast); 4 Apr 1891 v England (1-2, Blackburn); 26 Mar 1892 v Wales (6-1, Edinburgh). Debut for Scotland on 29 Mar 1890. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 7 Apr 1894 v England (Celtic Park) for Heart of Midlothian."
+    "notes": "Born Edinburgh; birth date from his own Wikipedia page. Seen in: heart-of-midlothian 1890-91, heart-of-midlothian 1891-92. | R-11: Scotland caps in the 1888-92 Home Championship (3): 29 Mar 1890 v Ireland (4-1, Belfast); 4 Apr 1891 v England (1-2, Blackburn); 26 Mar 1892 v Wales (6-1, Edinburgh). Debut for Scotland on 29 Mar 1890. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 7 Apr 1894 v England (Celtic Park) for Heart of Midlothian. Merged duplicate isaac-begbie-1865. R-50: named in the printed line-up of the London Hearts match page(s) cited (leith-athletic, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: isaac-begbie-1868."
   },
   {
     "id": "jack-taggart-1872",
@@ -11427,26 +11428,6 @@
       "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
     ],
     "notes": "Born 23 March 1863, died 5 June 1937. Corinthian and Wellingborough Grammar School master (archive: \"staff\"); four Wales caps 1887-90, v England 15 March 1890. | R-11: Wales caps in the 1888-92 Home Championship (1): 15 Mar 1890 v England (1-3, Wrexham). First Wales cap of the 1888-92 matches read here: 15 Mar 1890 (earlier caps not checked). englandfootballonline gives his birth as 1863-03-26 (record: 1863-03-23)."
-  },
-  {
-    "id": "smart-arridge-1872",
-    "firstName": "Smart",
-    "lastName": "Arridge",
-    "born": "1872-06-21",
-    "country": "wales",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Smart_Arridge",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
-      "https://playupliverpool.com/1892/02/27/wales-v-ireland-1-1-international-february-27-1892/",
-      "https://www.londonhearts.com/scotland/games/18920326.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
-    ],
-    "notes": "Born 21 June 1872, died 19 October 1947. Bootle (then Everton, New Brighton Tower, Stockport); Wales 1892. | R-11: Wales caps in the 1888-92 Home Championship (2): 27 Feb 1892 v Ireland (1-1, Bangor); 26 Mar 1892 v Scotland (1-6, Edinburgh). First Wales cap of the 1888-92 matches read here: 27 Feb 1892 (earlier caps not checked)."
   },
   {
     "id": "william-pryce-jones-1867",
@@ -21758,9 +21739,16 @@
     "sources": [
       "https://londonhearts.com/scores/games/189202271.html",
       "https://londonhearts.com/scores/games/189503091.html",
-      "https://en.wikipedia.org/wiki/Alex_Christie_(footballer,_born_1873)"
+      "https://en.wikipedia.org/wiki/Alex_Christie_(footballer,_born_1873)",
+      "https://londonhearts.com/scores/games/190002171.html",
+      "https://londonhearts.com/scores/games/190003101.html",
+      "https://londonhearts.com/scores/games/190004281.html",
+      "https://londonhearts.com/scores/games/190009221.html",
+      "https://londonhearts.com/scores/games/190102091.html",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
     ],
-    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
+    "notes": "R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone). Merged duplicate alexander-jack-christie-1865-2. R-50: named in the printed line-up of the London Hearts match page(s) cited (queens-park, 1899-1900, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: alexander-jack-christie-1865. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (3): 19 Mar 1898 v Wales (Fir Park) for Queen's Park; 25 Mar 1899 v Ireland (Celtic Park) for Queen's Park; 8 Apr 1899 v England (Villa Park) for Queen's Park."
   },
   {
     "id": "george-anderson-1865-3",
@@ -26187,9 +26175,17 @@
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
       "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://playupliverpool.com/1892/02/27/wales-v-ireland-1-1-international-february-27-1892/",
+      "https://www.londonhearts.com/scotland/games/18920326.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html"
     ],
-    "notes": "R-40: named in the printed line-up of a London Hearts match page (everton, 1895-96); full name as printed, no birth source found (1865 placeholder). | R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (6): 24 Feb 1894 v Ireland (St Helen's Rugby Ground) for Everton; 16 Mar 1895 v Ireland (Solitude) for Everton; 16 Mar 1896 v England (Arms Park) for Everton; 19 Feb 1898 v Ireland (The Oval (Council Field)) for New Brighton Tower; 28 Mar 1898 v England (Racecourse Ground) for New Brighton Tower; 20 Mar 1899 v England (Ashton Gate) for New Brighton Tower."
+    "notes": "R-40: named in the printed line-up of a London Hearts match page (everton, 1895-96); full name as printed, no birth source found (1865 placeholder). | R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (6): 24 Feb 1894 v Ireland (St Helen's Rugby Ground) for Everton; 16 Mar 1895 v Ireland (Solitude) for Everton; 16 Mar 1896 v England (Arms Park) for Everton; 19 Feb 1898 v Ireland (The Oval (Council Field)) for New Brighton Tower; 28 Mar 1898 v England (Racecourse Ground) for New Brighton Tower; 20 Mar 1899 v England (Ashton Gate) for New Brighton Tower. Merged duplicate smart-arridge-1872. Born 21 June 1872, died 19 October 1947. Bootle (then Everton, New Brighton Tower, Stockport); Wales 1892. | R-11: Wales caps in the 1888-92 Home Championship (2): 27 Feb 1892 v Ireland (1-1, Bangor); 26 Mar 1892 v Scotland (1-6, Edinburgh). First Wales cap of the 1888-92 matches read here: 27 Feb 1892 (earlier caps not checked)."
   },
   {
     "id": "hugh-goldie-1865-2",
@@ -28478,9 +28474,13 @@
       "https://londonhearts.com/scores/games/189711271.html",
       "https://en.wikipedia.org/wiki/Hugh_Morgan_(footballer,_born_1869)",
       "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
+      "https://londonhearts.com/scores/games/189904171.html",
+      "https://londonhearts.com/scores/games/190310171.html",
+      "https://londonhearts.com/scores/games/190404111.html",
+      "https://londonhearts.com/scores/games/190404181.html"
     ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (2): 19 Mar 1898 v Wales (Fir Park) for St Mirren; 8 Apr 1899 v England (Villa Park) for Liverpool."
+    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (2): 19 Mar 1898 v Wales (Fir Park) for St Mirren; 8 Apr 1899 v England (Villa Park) for Liverpool. Merged duplicate hugh-morgan-1865-2. R-50: named in the printed line-up of the London Hearts match page(s) cited (liverpool, 1898-99); full name as printed (the site's disambiguation numbers and single-letter initials dropped). Birth from his Wikipedia page (1869-09-20); identification by club and years, not by name alone. Kept apart from same-name men staged elsewhere, never merged by name alone: hugh-morgan-1865. Merged duplicate hugh-morgan-1865-3. R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: dundee 1903-04. Kept apart from same-name men at other clubs (not merged by name alone): hugh-morgan-1865, hugh-morgan-1865-2. R-59: birth from his Wikipedia page (1869-09-20); identification by name, club category and era, not by name alone."
   },
   {
     "id": "david-alexander-1865",
@@ -30507,9 +30507,45 @@
       "https://londonhearts.com/scores/games/189711201.html",
       "https://londonhearts.com/scores/games/189803121.html",
       "https://londonhearts.com/scores/games/189804021.html",
-      "https://en.wikipedia.org/wiki/Bob_Houston"
+      "https://en.wikipedia.org/wiki/Bob_Houston",
+      "https://londonhearts.com/scores/games/190011031.html",
+      "https://londonhearts.com/scores/games/190011101.html",
+      "https://londonhearts.com/scores/games/190011171.html",
+      "https://londonhearts.com/scores/games/190011241.html",
+      "https://londonhearts.com/scores/games/190012011.html",
+      "https://londonhearts.com/scores/games/190012081.html",
+      "https://londonhearts.com/scores/games/190012151.html",
+      "https://londonhearts.com/scores/games/190012221.html",
+      "https://londonhearts.com/scores/games/190101011.html",
+      "https://londonhearts.com/scores/games/190101021.html",
+      "https://londonhearts.com/scores/games/190101051.html",
+      "https://londonhearts.com/scores/games/190101121.html",
+      "https://londonhearts.com/scores/games/190102091.html",
+      "https://londonhearts.com/scores/games/190102161.html",
+      "https://londonhearts.com/scores/games/190102231.html",
+      "https://londonhearts.com/scores/games/190103021.html",
+      "https://londonhearts.com/scores/games/190103091.html",
+      "https://londonhearts.com/scores/games/190103161.html",
+      "https://londonhearts.com/scores/games/190103231.html",
+      "https://londonhearts.com/scores/games/190104061.html",
+      "https://londonhearts.com/scores/games/190104081.html",
+      "https://londonhearts.com/scores/games/190104131.html",
+      "https://londonhearts.com/scores/games/190104151.html",
+      "https://londonhearts.com/scores/games/190104201.html",
+      "https://londonhearts.com/scores/games/190104271.html",
+      "https://londonhearts.com/scores/games/190104301.html",
+      "https://londonhearts.com/scores/games/190105041.html",
+      "https://londonhearts.com/scores/games/190105061.html",
+      "https://londonhearts.com/scores/games/190105071.html",
+      "https://londonhearts.com/scores/games/190105131.html",
+      "https://londonhearts.com/scores/games/190105151.html",
+      "https://londonhearts.com/scores/games/190105181.html",
+      "https://londonhearts.com/scores/games/190105201.html",
+      "https://londonhearts.com/scores/games/190105251.html",
+      "https://londonhearts.com/scores/games/190105311.html",
+      "https://londonhearts.com/scores/games/190101191.html"
     ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
+    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Merged duplicate robert-houston-1865-2. R-50: named in the printed line-up of the London Hearts match page(s) cited (heart-of-midlothian, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: robert-houston-1865."
   },
   {
     "id": "james-tennant-1865",
@@ -32832,21 +32868,6 @@
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (st-bernards, 1898-99, 1899-1900); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
   },
   {
-    "id": "mark-dickson-bell-1865",
-    "firstName": "Mark Dickson",
-    "lastName": "Bell",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/189811051.html",
-      "https://londonhearts.com/scores/games/189910141.html",
-      "https://londonhearts.com/scores/games/190004251.html",
-      "https://londonhearts.com/scores/games/190004301.html"
-    ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (st-bernards, 1898-99, 1899-1900); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
-  },
-  {
     "id": "donald-scott-cameron-1865",
     "firstName": "Donald Scott",
     "lastName": "Cameron",
@@ -33699,19 +33720,6 @@
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (liverpool, 1898-99); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: george-allan-1865, george-allan-1865-2. Country is the club's (not sourced; many of these men were Scots)."
   },
   {
-    "id": "hugh-morgan-1865-2",
-    "firstName": "Hugh",
-    "lastName": "Morgan",
-    "born": "1869-09-20",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189904171.html",
-      "https://en.wikipedia.org/wiki/Hugh_Morgan_(footballer,_born_1869)"
-    ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (liverpool, 1898-99); full name as printed (the site's disambiguation numbers and single-letter initials dropped). Birth from his Wikipedia page (1869-09-20); identification by club and years, not by name alone. Kept apart from same-name men staged elsewhere, never merged by name alone: hugh-morgan-1865."
-  },
-  {
     "id": "thomas-robertson-1865-2",
     "firstName": "Thomas",
     "lastName": "Robertson",
@@ -34219,9 +34227,11 @@
     "sources": [
       "https://londonhearts.com/scores/games/189908261.html",
       "https://londonhearts.com/scores/games/189909091.html",
-      "https://en.wikipedia.org/wiki/Tommy_Atherton"
+      "https://en.wikipedia.org/wiki/Tommy_Atherton",
+      "https://londonhearts.com/scores/games/190010061.html",
+      "https://londonhearts.com/scores/games/190012151.html"
     ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (st-bernards, 1899-1900); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
+    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (st-bernards, 1899-1900); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Merged duplicate thomas-henry-atherton-1865-2. R-50: named in the printed line-up of the London Hearts match page(s) cited (partick-thistle, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
   },
   {
     "id": "john-mcallister-waddell-1865",
@@ -34934,18 +34944,6 @@
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (rangers, 1899-1900); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: jack-graham-1868, johnny-graham-1857."
   },
   {
-    "id": "walter-fairgrieve-1865",
-    "firstName": "Walter",
-    "lastName": "Fairgrieve",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://londonhearts.com/scores/games/190001271.html"
-    ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (hibernian, 1899-1900); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
-  },
-  {
     "id": "david-gourlay-1865",
     "firstName": "David",
     "lastName": "Gourlay",
@@ -34992,25 +34990,6 @@
       "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
     ],
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (queens-park, 1899-1900, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 3 Feb 1900 v Wales (Pittodrie) for Queen's Park."
-  },
-  {
-    "id": "alexander-jack-christie-1865-2",
-    "firstName": "Alexander Jack",
-    "lastName": "Christie",
-    "born": "1873-09-28",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/190002171.html",
-      "https://londonhearts.com/scores/games/190003101.html",
-      "https://londonhearts.com/scores/games/190004281.html",
-      "https://londonhearts.com/scores/games/190009221.html",
-      "https://londonhearts.com/scores/games/190102091.html",
-      "https://en.wikipedia.org/wiki/Alex_Christie_(footballer,_born_1873)",
-      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
-    ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (queens-park, 1899-1900, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: alexander-jack-christie-1865. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (3): 19 Mar 1898 v Wales (Fir Park) for Queen's Park; 25 Mar 1899 v Ireland (Celtic Park) for Queen's Park; 8 Apr 1899 v England (Villa Park) for Queen's Park."
   },
   {
     "id": "james-templeton-1865",
@@ -35638,19 +35617,6 @@
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (heart-of-midlothian, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
   },
   {
-    "id": "isaac-begbie-1865",
-    "firstName": "Isaac",
-    "lastName": "Begbie",
-    "born": "1868-06-04",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/190008151.html",
-      "https://en.wikipedia.org/wiki/Isaac_Begbie"
-    ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (leith-athletic, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: isaac-begbie-1868."
-  },
-  {
     "id": "andrew-easton-1865",
     "firstName": "Andrew",
     "lastName": "Easton",
@@ -36144,20 +36110,6 @@
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (partick-thistle, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
   },
   {
-    "id": "thomas-henry-atherton-1865-2",
-    "firstName": "Thomas Henry",
-    "lastName": "Atherton",
-    "born": "1879-01-08",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/190010061.html",
-      "https://londonhearts.com/scores/games/190012151.html",
-      "https://en.wikipedia.org/wiki/Tommy_Atherton"
-    ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (partick-thistle, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
-  },
-  {
     "id": "william-freebairn-1865",
     "firstName": "William",
     "lastName": "Freebairn",
@@ -36178,9 +36130,12 @@
     "confidence": "unverified",
     "sources": [
       "https://londonhearts.com/scores/games/190010061.html",
-      "https://en.wikipedia.org/wiki/Walter_Fairgrieve"
+      "https://en.wikipedia.org/wiki/Walter_Fairgrieve",
+      "https://londonhearts.com/scores/games/190011031.html",
+      "https://londonhearts.com/scores/games/190011101.html",
+      "https://londonhearts.com/scores/games/190001271.html"
     ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (partick-thistle, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
+    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (partick-thistle, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Merged duplicate walter-fairgrieve-1865-3. R-50: named in the printed line-up of the London Hearts match page(s) cited (heart-of-midlothian, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Merged duplicate walter-fairgrieve-1865. R-50: named in the printed line-up of the London Hearts match page(s) cited (hibernian, 1899-1900); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
   },
   {
     "id": "james-chalmers-1865",
@@ -36339,68 +36294,6 @@
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (heart-of-midlothian, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
   },
   {
-    "id": "walter-fairgrieve-1865-3",
-    "firstName": "Walter",
-    "lastName": "Fairgrieve",
-    "born": "1874-08-30",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/190011031.html",
-      "https://londonhearts.com/scores/games/190011101.html",
-      "https://en.wikipedia.org/wiki/Walter_Fairgrieve"
-    ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (heart-of-midlothian, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
-  },
-  {
-    "id": "robert-houston-1865-2",
-    "firstName": "Robert",
-    "lastName": "Houston",
-    "born": "1877-01-09",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/190011031.html",
-      "https://londonhearts.com/scores/games/190011101.html",
-      "https://londonhearts.com/scores/games/190011171.html",
-      "https://londonhearts.com/scores/games/190011241.html",
-      "https://londonhearts.com/scores/games/190012011.html",
-      "https://londonhearts.com/scores/games/190012081.html",
-      "https://londonhearts.com/scores/games/190012151.html",
-      "https://londonhearts.com/scores/games/190012221.html",
-      "https://londonhearts.com/scores/games/190101011.html",
-      "https://londonhearts.com/scores/games/190101021.html",
-      "https://londonhearts.com/scores/games/190101051.html",
-      "https://londonhearts.com/scores/games/190101121.html",
-      "https://londonhearts.com/scores/games/190102091.html",
-      "https://londonhearts.com/scores/games/190102161.html",
-      "https://londonhearts.com/scores/games/190102231.html",
-      "https://londonhearts.com/scores/games/190103021.html",
-      "https://londonhearts.com/scores/games/190103091.html",
-      "https://londonhearts.com/scores/games/190103161.html",
-      "https://londonhearts.com/scores/games/190103231.html",
-      "https://londonhearts.com/scores/games/190104061.html",
-      "https://londonhearts.com/scores/games/190104081.html",
-      "https://londonhearts.com/scores/games/190104131.html",
-      "https://londonhearts.com/scores/games/190104151.html",
-      "https://londonhearts.com/scores/games/190104201.html",
-      "https://londonhearts.com/scores/games/190104271.html",
-      "https://londonhearts.com/scores/games/190104301.html",
-      "https://londonhearts.com/scores/games/190105041.html",
-      "https://londonhearts.com/scores/games/190105061.html",
-      "https://londonhearts.com/scores/games/190105071.html",
-      "https://londonhearts.com/scores/games/190105131.html",
-      "https://londonhearts.com/scores/games/190105151.html",
-      "https://londonhearts.com/scores/games/190105181.html",
-      "https://londonhearts.com/scores/games/190105201.html",
-      "https://londonhearts.com/scores/games/190105251.html",
-      "https://londonhearts.com/scores/games/190105311.html",
-      "https://londonhearts.com/scores/games/190101191.html",
-      "https://en.wikipedia.org/wiki/Bob_Houston"
-    ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (heart-of-midlothian, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: robert-houston-1865."
-  },
-  {
     "id": "mark-bell-1865",
     "firstName": "Mark",
     "lastName": "Bell",
@@ -36440,9 +36333,13 @@
       "https://londonhearts.com/scores/games/190105131.html",
       "https://londonhearts.com/scores/games/190105151.html",
       "https://londonhearts.com/scores/games/190101191.html",
-      "https://en.wikipedia.org/wiki/Mark_Bell_(footballer)"
+      "https://en.wikipedia.org/wiki/Mark_Bell_(footballer)",
+      "https://londonhearts.com/scores/games/189811051.html",
+      "https://londonhearts.com/scores/games/189910141.html",
+      "https://londonhearts.com/scores/games/190004251.html",
+      "https://londonhearts.com/scores/games/190004301.html"
     ],
-    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (heart-of-midlothian, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
+    "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (heart-of-midlothian, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Merged duplicate mark-dickson-bell-1865. R-50: named in the printed line-up of the London Hearts match page(s) cited (st-bernards, 1898-99, 1899-1900); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
   },
   {
     "id": "william-moore-1865",
@@ -44830,21 +44727,6 @@
     "notes": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: kilmarnock 1903-04. R-59: birth from his Wikipedia page (1883-08-08); identification by name, club category and era, not by name alone."
   },
   {
-    "id": "hugh-morgan-1865-3",
-    "firstName": "Hugh",
-    "lastName": "Morgan",
-    "born": "1869-09-20",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/190310171.html",
-      "https://londonhearts.com/scores/games/190404111.html",
-      "https://londonhearts.com/scores/games/190404181.html",
-      "https://en.wikipedia.org/wiki/Hugh_Morgan_(footballer,_born_1869)"
-    ],
-    "notes": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: dundee 1903-04. Kept apart from same-name men at other clubs (not merged by name alone): hugh-morgan-1865, hugh-morgan-1865-2. R-59: birth from his Wikipedia page (1869-09-20); identification by name, club category and era, not by name alone."
-  },
-  {
     "id": "alex-bennett-1865",
     "firstName": "Alex",
     "lastName": "Bennett",
@@ -48952,5 +48834,378 @@
       "https://en.wikipedia.org/wiki/1898_FA_Cup_final"
     ],
     "notes": "R-65: name as printed on the 1898 FA Cup final page line-up; birth not given, placeholder 1865; nationality not given on the page, club country used. Unsure: same name staged at other clubs, not merged (alf-spouncer-1877)."
+  },
+  {
+    "id": "joseph-obrien-1865",
+    "firstName": "Joseph",
+    "lastName": "O'Brien",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190205051.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1901-02); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "james-mackie-1865",
+    "firstName": "James",
+    "lastName": "Mackie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190205051.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1901-02); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "john-thomson-1865",
+    "firstName": "John",
+    "lastName": "Thomson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190205051.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1901-02); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "william-bell-1865",
+    "firstName": "William",
+    "lastName": "Bell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190205051.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1901-02); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone. Not the Crewe Alexandra william-bell-1860."
+  },
+  {
+    "id": "charles-mackie-1865",
+    "firstName": "Charles",
+    "lastName": "Mackie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190205051.html",
+      "https://londonhearts.com/scores/games/190309281.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1901-02); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "george-philips-1865",
+    "firstName": "George",
+    "lastName": "Philips",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190201111.html",
+      "https://londonhearts.com/scores/games/190201181.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (cowdenbeath, 1901-02); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "alexander-mercer-1865",
+    "firstName": "Alexander",
+    "lastName": "Mercer",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190201111.html",
+      "https://londonhearts.com/scores/games/190201181.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (cowdenbeath, 1901-02); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "william-mercer-1865-2",
+    "firstName": "William",
+    "lastName": "Mercer",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190201111.html",
+      "https://londonhearts.com/scores/games/190201181.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (cowdenbeath, 1901-02); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "william-ritchie-1865-2",
+    "firstName": "William",
+    "lastName": "Ritchie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190309281.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "hamilton-mcgregor-1865",
+    "firstName": "Hamilton",
+    "lastName": "McGregor",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190309281.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "william-brebner-1865",
+    "firstName": "William",
+    "lastName": "Brebner",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190309281.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "john-sangster-1865",
+    "firstName": "John",
+    "lastName": "Sangster",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190309281.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "thomas-strang-1865",
+    "firstName": "Thomas",
+    "lastName": "Strang",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190309281.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "robert-ritchie-1865",
+    "firstName": "Robert",
+    "lastName": "Ritchie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190309281.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "william-mcaulay-1865-2",
+    "firstName": "William",
+    "lastName": "McAulay",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190309281.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "alex-shiach-1865",
+    "firstName": "Alex",
+    "lastName": "Shiach",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190309281.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "robert-skinner-1865",
+    "firstName": "Robert",
+    "lastName": "Skinner",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190309281.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (aberdeen, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "william-duncan-1865",
+    "firstName": "William",
+    "lastName": "Duncan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190312261.html",
+      "https://londonhearts.com/scores/games/190402271.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (airdrieonians, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "robert-mclaren-1865",
+    "firstName": "Robert",
+    "lastName": "McLaren",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190312261.html",
+      "https://londonhearts.com/scores/games/190402271.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (airdrieonians, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "david-rombach-1865",
+    "firstName": "David",
+    "lastName": "Rombach",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190312261.html",
+      "https://londonhearts.com/scores/games/190402271.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (airdrieonians, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "george-marshall-1865",
+    "firstName": "George",
+    "lastName": "Marshall",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190312261.html",
+      "https://londonhearts.com/scores/games/190402271.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (airdrieonians, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "guy-jarvie-1865",
+    "firstName": "Guy",
+    "lastName": "Jarvie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190312261.html",
+      "https://londonhearts.com/scores/games/190402271.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (airdrieonians, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "alexander-king-1865-2",
+    "firstName": "Alexander",
+    "lastName": "King",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190312261.html",
+      "https://londonhearts.com/scores/games/190402271.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (airdrieonians, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "thomas-collins-1865",
+    "firstName": "Thomas",
+    "lastName": "Collins",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190312261.html",
+      "https://londonhearts.com/scores/games/190402271.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (airdrieonians, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "john-edgar-1865",
+    "firstName": "John",
+    "lastName": "Edgar",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190312261.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (airdrieonians, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "francis-orourke-1865",
+    "firstName": "Francis",
+    "lastName": "O'Rourke",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190312261.html",
+      "https://londonhearts.com/scores/games/190402271.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (airdrieonians, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "edward-mackenzie-tarbat-1865-2",
+    "firstName": "Edward Mackenzie",
+    "lastName": "Tarbat",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190312261.html",
+      "https://londonhearts.com/scores/games/190402271.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (airdrieonians, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone. The Dundee man of the same name (edward-mackenzie-tarbat-1865, 1900-01) may be the same man; not merged."
+  },
+  {
+    "id": "david-tennant-1865",
+    "firstName": "David",
+    "lastName": "Tennant",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190312261.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (airdrieonians, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "david-sutherland-1865",
+    "firstName": "David",
+    "lastName": "Sutherland",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190402271.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (airdrieonians, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
+  },
+  {
+    "id": "bernard-fox-1865",
+    "firstName": "Bernard",
+    "lastName": "Fox",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://londonhearts.com/scores/games/190402271.html"
+    ],
+    "notes": "R-66: named in the printed line-up of the London Hearts match page(s) cited (airdrieonians, 1903-04); full name as printed. No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone."
   }
 ]

@@ -229,7 +229,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)"
     ],
-    "notes": "R-39: Henry James Hall Marshall (b. 24 Nov 1872) played for St Bernard's, then Hearts (1892), then Blackburn; one man at both clubs in 1891-92 / 1892-93.",
+    "notes": "R-39: Henry James Hall Marshall (b. 24 Nov 1872) played for St Bernard's, then Hearts (1892), then Blackburn; one man at both clubs in 1891-92 / 1892-93. R-66: Hearts 1892 and 1896-99, Celtic 1899-1903 on his page (b. 24 Nov 1872); the Celtic 1898-99 entry is a loan year.",
     "applied": true
   },
   {
@@ -628,5 +628,134 @@
     ],
     "notes": "R-53: same man (Ardwick)",
     "applied": true
+  },
+  {
+    "keep": "walter-fairgrieve-1865-2",
+    "drop": "walter-fairgrieve-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Fairgrieve"
+    ],
+    "notes": "R-66: one man (b. 30 Aug 1874, Partick Thistle 1900 and Hearts 1900 on his page).",
+    "applied": true
+  },
+  {
+    "keep": "walter-fairgrieve-1865-2",
+    "drop": "walter-fairgrieve-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Fairgrieve"
+    ],
+    "notes": "R-66: his page lists Hibernian 1900 as well as Partick Thistle and Hearts 1900; the Hibernian man is the 27 Jan 1900 page.",
+    "applied": true
+  },
+  {
+    "keep": "george-philip-1865-2",
+    "drop": "george-philip-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Philip_(goalkeeper)",
+      "https://londonhearts.com/scores/games/189803051.html"
+    ],
+    "notes": "R-66: b. 29 Jul 1878; his page has Hearts 1898-1906 and Dundee only from 1908, so the Dundee 1897-98 line-up of 5 Mar 1898 is not shown on a page (a different George Philip is possible)."
+  },
+  {
+    "keep": "william-blair-1865",
+    "drop": "william-blair-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Blair_(Scottish_footballer)"
+    ],
+    "notes": "R-66: his page gives Greenock Morton 1891-97, Third Lanark and a second Morton spell (b. 11 Mar 1872); the page does not date the second spell, so the Morton 1900-01 line-up is not shown directly."
+  },
+  {
+    "keep": "alexander-jack-christie-1865",
+    "drop": "alexander-jack-christie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Christie_(footballer,_born_1873)"
+    ],
+    "notes": "R-66: St Bernard's 1894-97 and Queen's Park 1897-1901 and 1902-03 on his page (b. 28 Sep 1873). The St Bernard's 1891-92 entry on the kept id predates his page (1894) and should be checked.",
+    "applied": true
+  },
+  {
+    "keep": "isaac-begbie-1868",
+    "drop": "isaac-begbie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isaac_Begbie"
+    ],
+    "notes": "R-66: Hearts 1888-1900 then Leith Athletic 1900-01 on his page (b. 4 Jun 1868).",
+    "applied": true
+  },
+  {
+    "keep": "hugh-morgan-1865",
+    "drop": "hugh-morgan-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Morgan_(footballer,_born_1869)"
+    ],
+    "notes": "R-66: St Mirren and Liverpool 1898-1900 on one page (b. 20 Sep 1869). The St Mirren 1896-97 and 1897-98 entries on the kept id predate the page's 1898 start.",
+    "applied": true
+  },
+  {
+    "keep": "hugh-morgan-1865",
+    "drop": "hugh-morgan-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Morgan_(footballer,_born_1869)"
+    ],
+    "notes": "R-66: the same page shows Dundee 1903-04 (18 apps).",
+    "applied": true
+  },
+  {
+    "keep": "mark-bell-1865",
+    "drop": "mark-dickson-bell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mark_Bell_(footballer)"
+    ],
+    "notes": "R-66: Mark Dickson Bell (b. 8 Feb 1881): St Bernard's about 1900 then Hearts 1900-02 and 1903-04.",
+    "applied": true
+  },
+  {
+    "keep": "thomas-henry-atherton-1865",
+    "drop": "thomas-henry-atherton-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Atherton"
+    ],
+    "notes": "R-66: St Bernard's 1899-1900, Partick Thistle 1900-01 and Dundee 1901-02 on one page (b. 8 Jan 1879).",
+    "applied": true
+  },
+  {
+    "keep": "smart-arridge-1865",
+    "drop": "smart-arridge-1872",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Smart_Arridge"
+    ],
+    "notes": "R-66: one Welshman, b. 21 Jun 1872: Bootle 1892-93, Everton 1893-96 (the id suffix 1872 is the birth year, the other the placeholder).",
+    "applied": true
+  },
+  {
+    "keep": "robert-houston-1865",
+    "drop": "robert-houston-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Houston"
+    ],
+    "notes": "R-66: Bob Houston (b. 9 Jan 1877): St Bernard's 1897-1900, Hearts 1900-02.",
+    "applied": true
+  },
+  {
+    "keep": "alexander-hood-1865",
+    "drop": "alex-robertson-hood-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://londonhearts.com/scores/games/190011031.html",
+      "https://londonhearts.com/scores/games/190004251.html"
+    ],
+    "notes": "R-66: no page found; Alexander R Hood (Hearts, Nov 1900) and Alex Robertson Hood (St Bernard's 1899-1902) share the name and the Edinburgh clubs."
   }
 ]

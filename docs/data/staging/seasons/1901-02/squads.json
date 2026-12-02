@@ -12,7 +12,7 @@
       "david-mclachlan-1865",
       "bobby-walker-1865",
       "tom-lorn-1865",
-      "robert-houston-1865-2",
+      "robert-houston-1865",
       "charlie-thomson-1865",
       "andrew-easton-1865",
       "bill-porteous-1865",
@@ -314,5 +314,27 @@
       "robert-graham-1865"
     ],
     "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1901-02 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190109071.html, https://londonhearts.com/scores/games/190111091.html, https://londonhearts.com/scores/games/190201251.html, https://londonhearts.com/scores/games/190204121.html, https://londonhearts.com/scores/games/190204261.html"
+  },
+  {
+    "club": "aberdeen",
+    "ground": "pittodrie",
+    "players": [
+      "joseph-obrien-1865",
+      "james-mackie-1865",
+      "john-thomson-1865",
+      "william-bell-1865",
+      "charles-mackie-1865"
+    ],
+    "notes": "R-66: the five full names printed for the old Aberdeen FC (1881) in the 5 May 1902 friendly at Pittodrie (Bisset, Dackers, Inglis, Brash, Ruddiman, Douglas skipped: surname only); not a squad. Source: https://londonhearts.com/scores/games/190205051.html"
+  },
+  {
+    "club": "cowdenbeath",
+    "ground": "north-end-park-cowdenbeath",
+    "players": [
+      "george-philips-1865",
+      "alexander-mercer-1865",
+      "william-mercer-1865-2"
+    ],
+    "notes": "R-66: the three full names printed in the Scottish Cup ties of 11 and 18 Jan 1902 (the rest surname or initial only); not a squad. Sources: https://londonhearts.com/scores/games/190201111.html https://londonhearts.com/scores/games/190201181.html"
   }
 ]

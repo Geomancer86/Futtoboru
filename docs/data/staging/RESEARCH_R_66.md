@@ -16,3 +16,16 @@ Certain: Fairgrieve (3 ids into -2), Christie, Begbie, Hugh Morgan (-2, -3 into 
 ## Next
 1. Boyd, Thomson and Campbell pairs need club player lists (Leith Athletic, Third Lanark).
 2. Births for the 30 new men; Aberdeen 1904-06 men via londonhearts.
+
+## Fold (R-66, 2026-12-01)
+- `incoming/R-66/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 30 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/dedupe.json`: 13 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/1901-02/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1903-04/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/dedupe.json: `('dedupe', 'harry-marshall-1865', 'harry-marshall-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)

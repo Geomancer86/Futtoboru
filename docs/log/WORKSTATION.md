@@ -302,3 +302,4 @@
 - 2026-12-01 · MERGE · R-63 @ 096c41a7, folded · Southern League 1894-1901; validate_staging 0 errors. CLAIM R-66 `ws/R-R-66` Scotland 3.
 - 2026-12-01 · MERGE · R-64 @ 786bc2a7, folded · Scottish League structure 1890-1900; validate_staging 0 errors. Told R-66 airdrieonians now exists. CLAIM R-67 `ws/R-R-67`.
 - 2026-12-01 · MERGE · R-65 @ fdd113d2, folded · season 1897-98 + 1898 expansion; validate_staging 0 errors. CLAIM R-68 `ws/R-R-68`.
+- 2026-12-01 · MERGE · R-66 @ 2bb79cf0, folded (10 merges) · Scotland 3; validate_staging 0 errors. CLAIM R-69 `ws/R-R-69` season 1898-99. Queued R-70, R-71.
