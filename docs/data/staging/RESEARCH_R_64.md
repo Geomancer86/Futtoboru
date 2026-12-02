@@ -71,3 +71,13 @@ heart-of-midlothian, hibernian, kilmarnock, leith-athletic, linthouse, motherwel
 1. Scottish Cup finals 1890-1900 and Charity Cup (champions, venues) from Wikipedia season pages; plus Scottish internationals 1893-1900.
 2. Scottish Football Alliance 1891-93 tables and members; Scottish Football Federation; Scottish Qualifying Cup.
 3. 1893-1900 Scottish squads (Celtic, Rangers, Hearts, Hibernian) from londonhearts.com match pages (the R-26 method).
+
+## Fold (R-64, 2026-12-01)
+- `incoming/R-64/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/officials.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

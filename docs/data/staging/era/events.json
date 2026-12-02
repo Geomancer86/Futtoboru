@@ -671,9 +671,9 @@
     "id": "press-1893-sfa-professionalism-legalised",
     "kind": "authority",
     "authority": "press",
-    "announced": "1893-01-01",
+    "announced": "1893-05-02",
     "effective": "1893-08-01",
-    "dateCertainty": "year",
+    "dateCertainty": "day",
     "effects": [],
     "message": {
       "key": "era.press-1893-sfa-professionalism-legalised",
@@ -681,7 +681,8 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/History_of_Scottish_football"
+      "https://en.wikipedia.org/wiki/History_of_Scottish_football",
+      "https://electricscotland.com/history/sport/football/chapter27.htm"
     ],
     "notes": "The SFA legalised professionalism in 1893 (the History of Scottish football page says 560 players were registered as professionals; the exact date is not stated, the month-level 1 Jan 1893 is a placeholder) after Scottish clubs had left the FA Cup in 1887 out of hostility to professionalism and England legalised it in 1885. News only for 1890-92 seasons."
   },
@@ -12727,5 +12728,356 @@
       "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
     ],
     "notes": "Bristol City left the Southern League for the Football League Second Division in 1901 after winning a ballot; their first League match was on 7 September 1901 (2-0 v Blackpool). Meeting day not found; 1 June is a placeholder, certainty year."
+  },
+  {
+    "id": "press-1890-queens-park-declines-scottish-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-03-28",
+    "effective": "1890-03-28",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-queens-park-declines-scottish-league",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "http://www.valeofleven.org.uk/football06.html",
+      "https://en.wikipedia.org/wiki/Scottish_Football_League"
+    ],
+    "notes": "Fourteen clubs were invited to the 28 March 1890 meeting at Hilton's Commercial Hotel, Glasgow (letters from Renton's secretary Peter Fairly). Twelve attended and all joined; Queen's Park did not attend and stayed out for many years, arguing the League would lead to professionalism and squeeze out smaller clubs; Clyde also did not attend but joined soon after. Day-level date is the meeting; the refusal itself is undated."
+  },
+  {
+    "id": "press-1892-sfa-rejects-professionalism",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1892-05-01",
+    "effective": "1892-05-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-sfa-rejects-professionalism",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://electricscotland.com/history/sport/football/chapter27.htm"
+    ],
+    "notes": "SFA votes against professionalism: a special general meeting in March 1892 carried 'no professionalism' 71-54 against the proposal that players be amateur or professional; at the May 1892 annual meeting Celtic's professionalism motion lost 104-78. Day not given (May placeholder)."
+  },
+  {
+    "id": "press-1893-scottish-league-second-division-formed",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-06-01",
+    "effective": "1893-06-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-scottish-league-second-division-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/Scottish_Football_Alliance",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Football_League"
+    ],
+    "notes": "The Scottish League added a second tier for 1893-94: the existing division became Division One and clubs of the Scottish Football Alliance (with some Scottish Football Federation clubs) formed Division Two. Promotion was decided by a ballot of the clubs until automatic promotion and relegation arrived in 1921-22. Exact meeting date not found (summer 1893 placeholder)."
+  },
+  {
+    "id": "press-1893-celtic-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-04-01",
+    "effective": "1893-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-celtic-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League"
+    ],
+    "notes": "Celtic won their first League title in 1892-93 with 29 points from 18 games (14 won, 1 drawn, 3 lost, 54-25), one point ahead of Rangers (28). Ten clubs. Title date not on the page (April placeholder)."
+  },
+  {
+    "id": "press-1893-scottish-league-abercorn-clyde-not-reelected",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-06-01",
+    "effective": "1893-06-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-scottish-league-abercorn-clyde-not-reelected",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Football_League"
+    ],
+    "notes": "Bottom two of 1892-93, Clyde (6 points) and Abercorn (11), were not re-elected to the top division; Abercorn joined the new Second Division in 1893-94 (Clyde finished 1893-94 in Division Two and was elected to Division One in 1894). Renton (8th) were re-elected. Meeting date not found."
+  },
+  {
+    "id": "press-1894-celtic-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-04-01",
+    "effective": "1894-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-celtic-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Football_League"
+    ],
+    "notes": "Celtic won the 1893-94 Division One with 29 points (14 won, 1 drawn, 3 lost, 53-32), three ahead of Hearts (26). Renton, bottom with 4 points, were relegated. Title date not on the page (April placeholder)."
+  },
+  {
+    "id": "press-1894-hibernian-division-two-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-04-01",
+    "effective": "1894-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-hibernian-division-two-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Football_League"
+    ],
+    "notes": "Hibernian won the first Second Division, 1893-94, with 29 points (13 won, 3 drawn, 2 lost, 83-29), two ahead of Cowlairs; Clyde (third) were elected to Division One, not Hibernian, since promotion was by ballot. Date not on the page."
+  },
+  {
+    "id": "press-1894-scottish-league-port-glasgow-docked",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-03-01",
+    "effective": "1894-03-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-scottish-league-port-glasgow-docked",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Football_League"
+    ],
+    "notes": "Port Glasgow Athletic were docked seven points in the 1893-94 Second Division for fielding an ineligible player (finished sixth on 13). Date of the ruling not found."
+  },
+  {
+    "id": "press-1894-scottish-league-airdrie-dundee-wanderers-elected",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1894-06-01",
+    "effective": "1894-06-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1894-scottish-league-airdrie-dundee-wanderers-elected",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(1878)",
+      "https://en.wikipedia.org/wiki/Dundee_Wanderers_F.C."
+    ],
+    "notes": "Airdrieonians (founded 1878, elected 1894) and Dundee Wanderers (formed 1894 by Johnstone Wanderers and Strathmore) replaced Northern (not re-elected) and Thistle (did not apply) in Division Two for 1894-95; Clyde were elected to Division One, Dundee and Leith Athletic re-elected, Morton re-elected in Division Two. Meeting date not found."
+  },
+  {
+    "id": "press-1895-hearts-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-01",
+    "effective": "1895-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-hearts-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Football_League"
+    ],
+    "notes": "Heart of Midlothian won their first League title in 1894-95 with 31 points (15 won, 1 drawn, 2 lost, 50-18), five ahead of Celtic (26). Leith Athletic, bottom on 7, were relegated. Title date not on the page (April placeholder)."
+  },
+  {
+    "id": "press-1895-hibernian-division-two-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-04-01",
+    "effective": "1895-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-hibernian-division-two-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/Renton_F.C."
+    ],
+    "notes": "Hibernian won Division Two again in 1894-95 with 30 points (14 won, 2 drawn, 2 lost, 92-28) and were promoted to Division One for 1895-96. Dundee Wanderers and Cowlairs resigned at season's end. Renton forfeited a match at Dundee Wanderers to play a friendly against Queen's Park, so the points went to the Wanderers."
+  },
+  {
+    "id": "press-1896-celtic-league-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-04-01",
+    "effective": "1896-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-celtic-league-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Scottish_Football_League"
+    ],
+    "notes": "Celtic won the 1895-96 Division One with 30 points (15 won, 0 drawn, 3 lost, 64-25), four ahead of Rangers (26). Dumbarton, bottom on 8, were relegated. Title date not on the page (April placeholder)."
+  },
+  {
+    "id": "press-1896-abercorn-division-two-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-04-01",
+    "effective": "1896-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-abercorn-division-two-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Scottish_Football_League"
+    ],
+    "notes": "Abercorn won Division Two in 1895-96 with 27 points (12 won, 3 drawn, 3 lost, 55-31) and were promoted to Division One for 1896-97, ahead of Leith Athletic (23). Kilmarnock first appear in the Division Two table this season."
+  },
+  {
+    "id": "press-1897-partick-thistle-division-two-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-04-01",
+    "effective": "1897-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-partick-thistle-division-two-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Scottish_Football_League"
+    ],
+    "notes": "Partick Thistle won Division Two in 1896-97 with 31 points (14 won, 3 drawn, 1 lost, 61-28) and were promoted; Abercorn, bottom of Division One on 3 points, went down; Dumbarton (bottom of Division Two) resigned at season's end. Linthouse had four points deducted (the page's overview also says Port Glasgow, not shown in the table)."
+  },
+  {
+    "id": "press-1898-scottish-league-renton-resign-hamilton",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-11-01",
+    "effective": "1897-11-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-scottish-league-renton-resign-hamilton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/Renton_F.C.",
+      "https://en.wikipedia.org/wiki/Hamilton_Academical_F.C."
+    ],
+    "notes": "Renton resigned from Division Two after four games of 1897-98 (the club could not meet its financial guarantees); Hamilton Academical, elected in November 1897, took over its place and remaining fixtures. Renton's record (0 points, 2-19) stays in the table."
+  },
+  {
+    "id": "press-1898-kilmarnock-division-two-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-04-01",
+    "effective": "1898-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-kilmarnock-division-two-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Scottish_Football_League"
+    ],
+    "notes": "Kilmarnock won Division Two in 1897-98 with 29 points (14 won, 1 drawn, 3 lost, 64-29) but were not promoted (promotion was by ballot of the clubs; in Division One Dundee beat Partick Thistle in a play-off for seventh place). Hamilton Academical finished ninth after taking Renton's fixtures."
+  },
+  {
+    "id": "press-1899-rangers-perfect-season",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-04-01",
+    "effective": "1899-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-rangers-perfect-season",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Football_League"
+    ],
+    "notes": "Rangers won all 18 League games of 1898-99 (79-18, 36 points), ten points ahead of Hearts (26) (a 100 per cent record). Partick Thistle (9th) were relegated. (The champion event press-1899-rangers-league-champions already exists.)"
+  },
+  {
+    "id": "press-1899-kilmarnock-elected-division-one",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-06-01",
+    "effective": "1899-06-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-kilmarnock-elected-division-one",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Football_League"
+    ],
+    "notes": "Kilmarnock, Division Two champions for the second year running in 1898-99 (32 points, 73-24), were elected to Division One for 1899-1900 (the first promotion of a Second Division champion by election since Abercorn 1896 and Partick Thistle 1897)."
+  },
+  {
+    "id": "press-1900-partick-thistle-division-two-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-04-01",
+    "effective": "1900-04-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-partick-thistle-division-two-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Football_League"
+    ],
+    "notes": "Partick Thistle won Division Two in 1899-1900 with 29 points (14 won, 1 drawn, 3 lost, 55-26), one ahead of Morton. St Bernard's and Clyde went down from Division One; Linthouse failed re-election and East Stirlingshire replaced them in Division Two."
   }
 ]

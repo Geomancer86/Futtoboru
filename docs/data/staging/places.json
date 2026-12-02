@@ -3453,5 +3453,29 @@
     "notes": "R-63: Essex until 1965. Thames Ironworks and West Ham United, Memorial Grounds. Coordinates are those of the Memorial Grounds (page gives none for the district). No 1891 figure found.",
     "lat": 51.5281,
     "lon": 0.0103
+  },
+  {
+    "id": "airdrie",
+    "name": "Airdrie",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(1878)"
+    ],
+    "notes": "R-64: North Lanarkshire town; home of Airdrieonians (Broomfield Park from 1892). No census figure or coordinates read."
+  },
+  {
+    "id": "hamilton-scotland",
+    "name": "Hamilton",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hamilton_Academical_F.C."
+    ],
+    "notes": "R-64: Lanarkshire town; home of Hamilton Academical (Douglas Park from 1888). No census figure or coordinates read."
   }
 ]
