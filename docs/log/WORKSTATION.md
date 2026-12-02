@@ -548,3 +548,4 @@
 - 2026-12-02 · MERGE · R-223 @ 2c754374, folded; duplicate club-puebla merged into puebla-fc · rest of the world 1986-90; validate 0 errors. CLAIM R-226 South America 1991-94.
 - 2026-12-02 · MERGE · R-224 @ e5d07254, folded · England 1990-94; validate 0 errors. CLAIM R-227 continental Europe 1990-94.
 - 2026-12-02 · MERGE · R-225 @ ed074c32, folded · Scotland/Wales/Ireland 1990-94; validate 0 errors. CLAIM R-228 rest of the world 1990-94.
+- 2026-12-02 · MERGE · R-226 @ e22ef7a0 (partial), folded · South America 1991-94; validate 0 errors. CLAIM R-229 South America 1991-94 follow-up.

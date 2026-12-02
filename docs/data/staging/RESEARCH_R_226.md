@@ -36,3 +36,13 @@ Skipped as briefed: every 1994 World Cup qualifier and match, every tie with a E
 1. Libertadores 1991-92 group matches from es pages; clubs and grounds with histories.
 2. Wikidata births for the finals and Intercontinental XIs; Copa América 1991 and 1993 line-ups.
 3. League tables of Chile, Colombia, Uruguay, Ecuador, Paraguay, Peru, Bolivia and Carioca 1991-94 from es/pt season pages.
+
+## Fold (R-226, 2026-12-02)
+- `incoming/R-226/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 121 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 78 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1991/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1992/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1993/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1994/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
