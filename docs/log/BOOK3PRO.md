@@ -199,3 +199,6 @@
 - 2026-12-01 · CLAIM · SCT-03 (parity plan, AI side). Next: FAN-01, TRN-01, SQD-02/03, MOR-04.
 - 2026-12-01 · MERGE · MOR-01b2 @ 30cbc67a · Spirits column on the team sheet (eleven + reserves) and the squad list (sortable; Out of sorts orange, Sulking red; figure with Show figures). PlayersListDataTest +1; 41 tests incl. GameplayMidTests green on the merged tree; no re-pins.
 - 2026-12-01 · CLAIM · FAN-01.
+- 2026-12-02 · MERGE · SCT-03 @ 0ca8cdd6 · engine/recruitment/ClubJudges: one club's view of a man from Perception (watch trips, matches seen by judges present, practice for own men; unseen = UNSEEN_ABILITY); used by Signings.aiOffers, WatchTrips.trainerWatches, committeeDecides (retained list), bestFreeAgent, Poaching.approach. No new draws; no re-pins; seed 1888: dismissals 4 → 3, balances -146..1084. PARITY_GAPS_PLAN §5 'AI picks by true ability' is now outdated.
+- 2026-12-02 · MERGE · FAN-01 @ cd563974 · Club.supportersMood (0-100 + last 6 causes; wins/defeats, derbies, big gates, table third; drift to 50; placeholders) moved in every club's weekly judgement; shown on the Committee screen, at the annual meeting (stored in the record) and in the paper's Committee Room. No effect on gates/committee (FAN-02). SupportersTests (8) + save test; 57 tests incl. GameplayMidTests green on the merged tree.
+- 2026-12-02 · CLAIM · TRN-01 (+TRN-02), SQD-02.
