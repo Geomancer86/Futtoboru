@@ -1,0 +1,70 @@
+{
+  "club": {
+    "river-plate-fc-montevideo": {
+      "hook": "Los darseneros del puerto de Montevideo, cuatro veces campeones uruguayos en siete años.",
+      "history": [
+        "El River Plate Football Club se fundo oficialmente en 1898 cerca del puerto de Montevideo, con estudiantes del Colegio Seminario y miembros de los equipos London, Jupiter y Cagancha. El nombre vino de la etiqueta 'The River Plate' de las mercaderias enviadas desde Inglaterra, y a sus socios se les llamo darseneros.",
+        "Admitido en la Liga en 1903, tuvo que ganar la Segunda tres anos seguidos (1903, 1905, 1906) para llegar a Primera en 1907, donde fue tercero. Fue campeon en 1908, 1910, 1913 y 1914; el ultimo titulo llego tras tres partidos de desempate contra Penarol, el definitivo ganado 1-0 el 1 de febrero de 1915. Su cancha, el Parque Lugano, se inauguro el 26 de junio de 1913. El club decayo desde 1915 y desaparecio hacia 1925."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/River_Plate_Football_Club",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1914"
+      ]
+    },
+    "dublin-montevideo": {
+      "hook": "Los 'Reds' de Punta Carretas, club de Primera entre 1908 y 1923.",
+      "history": [
+        "El Dublin Football Club, de camiseta roja y con base en Punta Carretas, ascendio en 1907 y jugo trece temporadas de Primera entre 1908 y 1923; fue cuarto en 1908 y 1911.",
+        "Abandono el campeonato de 1912 tras diez fechas con un punto. En 1917 y 1918 viajo a Brasil y, reforzado con jugadores de otros clubes, empato 0-0 y luego vencio 1-0 a la seleccion brasilena."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Dublin_Football_Club",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1912"
+      ]
+    },
+    "bristol-montevideo": {
+      "hook": "Un club rojinegro y estrictamente amateur cuya rivalidad con Nacional se llamo clasico.",
+      "history": [
+        "El Bristol Football Club, rojo y negro, entro en Primera en 1908 y fue quinto en su primera temporada. Defendia el amateurismo estricto y en 1911 recibio a los 'Nacional Old Boys', separados de Nacional, con los que gano la Copa Jose Pedro Varela.",
+        "Nacional gano los dos partidos de 1912 entre ambos; Bristol fue ultimo en 1913, descendio, volvio en 1915 y luego se disolvio."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Bristol_Football_Club",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913"
+      ]
+    },
+    "central-football-club-montevideo": {
+      "hook": "Fundado en Palermo en 1905, el actual Central Espanol.",
+      "history": [
+        "El Central Football Club se fundo el 5 de enero de 1905 por la fusion de los equipos Central y Solis, de Palermo; el nombre vino de una victoria de Central por 2-0. Manuel Fernandez y Jose Paladino figuran entre los fundadores y Eduardo Vazquez fue el primer capitan.",
+        "Aceptado por la Liga en 1908, gano la Segunda ese ano al vencer 3-1 al segundo equipo de Nacional y jugo su primera temporada de Primera en 1909. Sus primeras canchas, en Punta Carretas, Maronas y Parque Fraternidad, fueron prestadas o alquiladas."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Central_Espa%C3%B1ol_F%C3%BAtbol_Club",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909"
+      ]
+    },
+    "reformers-montevideo": {
+      "hook": "Blanco y verde, ascendido en 1913, recordado por el grito 'A la carga, Reformers'.",
+      "history": [
+        "El Reformers Football Club se fundo el 5 de marzo de 1909, vestia de blanco y verde y llego a Primera en 1913, con un sexto puesto en 1913 y 1914. Permanecio nueve temporadas en la categoria.",
+        "El grito de su hinchada, 'A la carga, Reformers', todavia significa un esfuerzo total contra todo pronostico."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Reformers_Football_Club",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1914"
+      ]
+    },
+    "libertad-montevideo": {
+      "hook": "Un efimero club montevideano de Primera en 1910 y 1911.",
+      "history": [
+        "Libertad ascendio de la Segunda para 1910, fue septimo de nueve y ultimo de ocho en 1911, cuando volvio a descender. Abdon Porte jugo alli en 1911 antes de pasar a Nacional."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1910",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1911"
+      ]
+    }
+  },
+  "person": {}
+}

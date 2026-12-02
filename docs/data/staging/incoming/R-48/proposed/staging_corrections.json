@@ -1,0 +1,25 @@
+[
+  {
+    "kind": "person",
+    "id": "jorge-pacheco-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1890-10-27",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Jorge_Pacheco",
+      "https://en.wikipedia.org/wiki/Jorge_Pacheco_(footballer)"
+    ],
+    "notes": "Jorge German Pacheco, born Montevideo 27 Oct 1890, died 1957 (pl); en gives the year 1889 only (conflict, pl day-level date used). Nacional (Uruguay debut 15 Aug 1910), Penarol (1916-17 captain)."
+  },
+  {
+    "kind": "club",
+    "id": "curcc",
+    "field": "notes",
+    "old": "Founded 28 Sept 1891 (a footnote gives 28 Dec) by employees of the English-owned Central Uruguay Railway Company, whose workshops had moved to Peñarol; first president Frank Henderson (to 1899); football from 1892 (first match 3-2 v a combined English High School side; 25 May 1892 lost 3-2 to Albion). Founder member of the league; champion 1900 with six wins from six (36-2, 12 points); 1900 league debut 10 June, 2-1 v Albion (Spanish article). Became Peñarol in 1914 (name change acknowledged by AUF president Abelardo Véscoli); not in nameHistory because the model has no open-ended 'to'. | R-21: champion 1900, 1901 (30-4), 1905 (8 wins in 8), runner-up 1902-03 (lost the 1903 playoff 2-3); lost the 1905 Tie Cup final 3-4 a.e.t. to Rosario A.C.; signed Nacional men in 1905.",
+    "new": "Founded 28 Sept 1891 (a footnote gives 28 Dec) by employees of the English-owned Central Uruguay Railway Company, whose workshops had moved to Peñarol; first president Frank Henderson (to 1899); football from 1892 (first match 3-2 v a combined English High School side; 25 May 1892 lost 3-2 to Albion). Founder member of the league; champion 1900 with six wins from six (36-2, 12 points); 1900 league debut 10 June, 2-1 v Albion (Spanish article). Became Peñarol in 1914 (name change acknowledged by AUF president Abelardo Véscoli); not in nameHistory because the model has no open-ended 'to'. | R-21: champion 1900, 1901 (30-4), 1905 (8 wins in 8), runner-up 1902-03 (lost the 1903 playoff 2-3); lost the 1905 Tie Cup final 3-4 a.e.t. to Rosario A.C.; signed Nacional men in 1905. | R-48: league record 1906-14: 2nd 1906 and 1909-10, champion 1907 and 1911, 2nd 1912, 4th/3rd 1913 (RSSSF and the es page differ), 1914 Penarol 22 points level with River Plate (lost the playoff 1 Feb 1915). Transition: football section separated from the railway company 13 Dec 1913 as 'CURCC Penarol', Club Atletico Penarol adopted 12 Mar 1914, Liga took note 14 or 17 Mar 1914, legal status 13 May 1914; the CURCC itself dissolved 22 Jan 1915. Nacional (1991 report) argues Penarol is a new club founded 13 Dec 1913; the club claims continuity from 1891 (see era event press-1913-curcc-football-section-separates). Withdrew from the 1908 league after its 10th match.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Pe%C3%B1arol"
+    ],
+    "notes": "Notes only (no nameHistory: the model has no open-ended 'to'). Penarol page and es 1913/1914 season pages."
+  }
+]

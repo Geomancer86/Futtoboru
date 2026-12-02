@@ -1,0 +1,83 @@
+[
+  {
+    "id": "river-plate-fc-montevideo",
+    "name": "River Plate FC",
+    "fullName": "River Plate Football Club (Montevideo)",
+    "founded": 1898,
+    "country": "uruguay",
+    "origin": "school",
+    "sources": [
+      "https://es.wikipedia.org/wiki/River_Plate_Football_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1910",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1914",
+      "https://rsssf.org/tablesu/uruhist.html"
+    ],
+    "notes": "Officially founded 1898 (infobox; the page's category says 1897) near the Montevideo port by students of the Colegio Seminario joined by members of the London, Jupiter and Cagancha teams; named for the 'The River Plate' goods label, members called 'darseneros'. Joined the Liga in 1903 in the Segunda (with Nacional, Triunfo and Wanderers reserves), won it in 1903, 1905 and 1906 and entered Primera in 1907 (third). Red and white (striped from 1905), celeste alternate shirt. Champion 1908, 1910, 1913 and 1914 (playoff v CURCC/Penarol), Copa de Honor Cusenier 1912. Punta Carretas then Parque Lugano (26 Jun 1913). Declined from 1915, joined the FUF in 1923, gone by 1925. Not the present Club Atletico River Plate (founded 1932 from Capurro and Olimpia). Origin 'school' from the Colegio Seminario students (assumed)."
+  },
+  {
+    "id": "dublin-montevideo",
+    "name": "Dublin",
+    "fullName": "Dublin Football Club",
+    "founded": 1906,
+    "country": "uruguay",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Dublin_Football_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1912"
+    ],
+    "notes": "Punta Carretas club, red shirts ('Reds'). Infobox dates '1906-1907' (no day or founders; 1906 used). Promoted in 1907, 13 Primera seasons 1908-1923; best finish fourth (1908, 1911, 1918), last in 1922-23. Left the 1912 league after the tenth round (1 point). Copa Sportsman 1908, Intermedia 1915; toured Brazil in 1917 and drew 0-0 with the Brazil team on 7 Jan 1917."
+  },
+  {
+    "id": "bristol-montevideo",
+    "name": "Bristol",
+    "fullName": "Bristol Football Club",
+    "country": "uruguay",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Bristol_Football_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1908",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913"
+    ],
+    "notes": "Montevideo club of the early 1900s (no founding year or founders on the page), red and black. Primera 1908-1913 and 1915 (seven seasons; best fifth in 1908 and 1912, last in 1913 and 1915); promoted in 1907, relegated after 1913, 1914 in the Intermedia, dissolved in 1915. Elitist, strictly amateur; in 1911 it took in the 'Nacional Old Boys' who had split from Nacional and won the Copa Jose Pedro Varela, with a clasico-like rivalry with Nacional. Players named on the page without years: Jorge Pacheco, Juan Pena, Luis Carbone, Alberto Cantury. Home Field de Maronas."
+  },
+  {
+    "id": "central-football-club-montevideo",
+    "name": "Central",
+    "fullName": "Central Football Club",
+    "founded": 1905,
+    "country": "uruguay",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Central_Espa%C3%B1ol_F%C3%BAtbol_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913"
+    ],
+    "notes": "Founded 5 Jan 1905 in Palermo by the merger of the Central and Solis teams near the Cementerio Central (name from a 2-0 win of Central over Solis); founders Manuel Fernandez and Jose Paladino, first captain Eduardo Vazquez. Admitted by the Liga in 1908, won the Segunda that year (3-1 v Nacional's second team) and played its first Primera season in 1909 (2-0 v Colon); sixth in 1909, fifth in 1910, 1912 sixth, third in 1913. Nomadic early grounds at Punta Carretas, Maronas, Parque Ricci and Parque Fraternidad (no dates). Present-day Central Espanol (the es page 'Central Football Club' redirect); that the 1909-1914 Primera 'Central' is this club is taken from the es page's 1908-09 history, not checked against a second source."
+  },
+  {
+    "id": "reformers-montevideo",
+    "name": "Reformers",
+    "fullName": "Reformers Football Club",
+    "founded": 1909,
+    "country": "uruguay",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Reformers_Football_Club",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1914"
+    ],
+    "notes": "Founded 5 March 1909, white and green; amateur-era club. Promoted from the Segunda for 1913 (sixth in 1913 and 1914), nine consecutive Primera seasons to 1921 (best sixth in 1913, 1914, 1918 and 1920; last in 1921, relegated), then the FUF (1923 tournament, 22nd). The cry 'A la carga, Reformers' comes from its fans. No founders, grounds or players on the page (a 1916 Copa America squad man, Jose Tognola, played for Reformers, pl Wikipedia)."
+  },
+  {
+    "id": "libertad-montevideo",
+    "name": "Libertad",
+    "fullName": "Libertad Football Club",
+    "country": "uruguay",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1910",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1911",
+      "https://es.wikipedia.org/wiki/Abd%C3%B3n_Porte"
+    ],
+    "notes": "Defunct Montevideo club (no article of its own on es or en Wikipedia). Promoted from the Segunda for 1910 (seventh of nine, 4-4-8, 17-23, 12 points), eighth and last of eight in 1911 (2-3-9, 12-33, 7 points) and relegated. Abdon Porte played for it in 1911 before joining Nacional (es Porte page: 'extinto club Libertad'). No founding date, ground or other players found."
+  }
+]
