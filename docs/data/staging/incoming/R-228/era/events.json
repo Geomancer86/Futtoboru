@@ -792,5 +792,723 @@
    "https://en.wikipedia.org/wiki/Football_at_the_1992_Summer_Olympics"
   ],
   "notes": "R-228: 1992 Barcelona Olympic football tournament (16 teams, 32 matches, 87 goals; top scorer Andrzej Juskowiak of Poland, 7). Final positions as printed: 1 Spain (gold), 2 Poland (silver), 3 Ghana (bronze), 4 Australia. Group tables recomputed in code from the staged scores (2 points a win, pos team P-W-D-L GF:GA Pts; order by points, then goal difference, then goals for) and agree with the printed standings (same points and goals): Group A: Poland 3-2-1-0 7:2 5 ; Italy 3-2-0-1 3:4 4 ; United States 3-1-1-1 6:5 3 ; Kuwait 3-0-0-3 1:6 0 | Group B: Spain 3-3-0-0 8:0 6 ; Qatar 3-1-1-1 2:3 3 ; Egypt 3-1-0-2 4:6 2 ; Colombia 3-0-1-2 4:9 1 | Group C: Sweden 3-1-2-0 5:1 4 ; Paraguay 3-1-2-0 3:1 4 ; South Korea 3-0-3-0 2:2 3 ; Morocco 3-0-1-2 2:8 1 | Group D: Ghana 3-1-2-0 4:2 4 ; Australia 3-1-1-1 5:4 3 ; Mexico 3-0-3-0 3:3 3 ; Denmark 3-0-2-1 1:4 2."
+ },
+ {
+  "id": "press-1991-japan-jsl-1990-91-division-1-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-03-15",
+  "effective": "1991-03-15",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-japan-jsl-1990-91-division-1-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1990%E2%80%9391_Japan_Soccer_League"
+  ],
+  "notes": "R-228: Japan Soccer League Division 1 1990-91 (pos team P-W-D-L GF:GA Pts, as printed; the page says both divisions used the 3-1-0 format): 1 Yomiuri SC 22-15-4-3 41:16 49 ; 2 Nissan Motors 22-11-9-2 27:10 42 ; 3 Honda 22-10-8-4 29:21 38 ; 4 Toshiba 22-8-8-6 26:24 32 ; 5 Toyota Motors 22-7-9-6 26:27 30 ; 6 Matsushita 22-7-9-6 24:26 30 ; 7 ANA Club 22-7-6-9 24:24 27 ; 8 Yamaha Motors 22-6-7-9 21:22 25 ; 9 Furukawa Electric 22-5-10-7 22:24 25 ; 10 Mitsubishi Motors 22-6-6-10 18:23 24 ; 11 Yanmar Diesel 22-5-5-12 13:31 20 ; 12 Nippon Kokan 22-2-5-15 16:39 11. Checked in code: every row W+D+L = P and 3 x W + D = Pts; total GF 287 and GA 287. Champions Yomiuri SC (4th JSL title as printed; qualified for the 1991-92 Asian Club Championship); Nissan Motors second (1991-92 Asian Cup Winners' Cup place); Yanmar Diesel and Nippon Kokan relegated. Top scorers with 10 goals each: Renato (Nissan Motors), Tetsuya Totsuka (Yomiuri Club), Tsuyoshi Kitazawa (Honda Motor). Division 2: Hitachi first with 82 points and promoted; the prose also says Mazda was promoted to the top flight after a third attempt. Exact date not printed."
+ },
+ {
+  "id": "press-1992-japan-jsl-1991-92-division-1-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-03-15",
+  "effective": "1992-03-15",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-japan-jsl-1991-92-division-1-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1991%E2%80%9392_Japan_Soccer_League"
+  ],
+  "notes": "R-228: Japan Soccer League Division 1 1991-92, the last JSL season before the J.League (pos team P-W-D-L GF:GA Pts, as printed; the page does not state the points system, the table agrees with 3 for a win and 1 for a draw): 1 Yomiuri SC 22-15-6-1 43:13 51 ; 2 Nissan Motors 22-12-7-3 25:14 43 ; 3 Yamaha Motors 22-11-3-8 30:31 36 ; 4 Toshiba 22-7-9-6 26:24 30 ; 5 Matsushita Electric 22-7-8-7 25:27 29 ; 6 Mazda 22-7-6-9 30:23 27 ; 7 JR Furukawa 22-8-3-11 30:38 27 ; 8 ANA Club 22-6-7-9 20:23 25 ; 9 Hitachi 22-6-7-9 22:30 25 ; 10 Honda 22-5-8-9 18:25 23 ; 11 Mitsubishi Motors 22-5-6-11 25:40 21 ; 12 Toyota Motors 22-4-8-10 24:30 20. Checked in code: every row W+D+L = P and 3 x W + D = Pts; total GF 318 and GA 318. Champions Yomiuri SC (5th title as printed); relegated Yamaha Motors, Toshiba, Hitachi and Honda as printed. Top scorer Toninho (Yomiuri Club, Brazil) 18 goals, then Masashi Nakayama (Yamaha Motor) 15 and Pedro Pedrucci (Toshiba) 12. Division 2 champions Fujita Engineering (first but not promoted); Sumitomo promoted to the new J.League. Exact date not printed."
+ },
+ {
+  "id": "press-1991-1101-j-league-founded",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-11-01",
+  "effective": "1991-11-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-1101-j-league-founded",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/J.League"
+  ],
+  "notes": "R-228: The J.League, Japan's professional football league, founded: the English J.League page's infobox gives 1 November 1991 as the founding date, while its text says the league 'was formed in 1992' and the timeline lists the ten original clubs (the page does not reconcile the two). Original ten clubs as printed: Gamba Osaka, JEF United Ichihara, Nagoya Grampus Eight, Sanfrecce Hiroshima, Urawa Red Diamonds, Verdy Kawasaki, Yokohama Flugels, Yokohama Marinos, Kashima Antlers, Shimizu S-Pulse. Background as printed: in 1989 the JFA formed a professional league assessment committee; in 1990 the committee set criteria and fifteen to twenty JSL clubs applied. Individual approval dates not printed."
+ },
+ {
+  "id": "press-1993-0515-j-league-1993-first-matchday",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-05-15",
+  "effective": "1993-05-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0515-j-league-1993-first-matchday",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1993_J.League"
+  ],
+  "notes": "R-228: The J.League's first season opened on 15 May 1993 at the Tokyo National Stadium with Verdy Kawasaki against Yokohama Marinos, att. 59,626 as the English page prints. The score is not staged: the fetch read of the English page gave 1-1 in a header and 1-2 in the match listing, so it is left open. The season: ten clubs, two stages (Suntory Series, NICOS Series), double round-robin of 18 matches per club per stage, golden-goal extra time then penalties, clubs ranked by wins (no draws), tie-breaks goal difference, goals scored, head-to-head. League fixtures ran 15 May to 15 December 1993."
+ },
+ {
+  "id": "press-1993-0714-j-league-1993-suntory-series-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-07-14",
+  "effective": "1993-07-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-0714-j-league-1993-suntory-series-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/1993%E5%B9%B4%E3%81%AEJ%E3%83%AA%E3%83%BC%E3%82%B0",
+   "https://en.wikipedia.org/wiki/1993_J.League"
+  ],
+  "notes": "R-228: J.League 1993 Suntory Series (first stage, 15 May to 14 July 1993; pos club P-W-L GF:GA, no draws, ranked by wins, as printed on the Japanese page): 1 Kashima Antlers 18-13-5 41:18 ; 2 Verdy Kawasaki 18-12-6 29:21 ; 3 Yokohama Marinos 18-11-7 29:24 ; 4 Shimizu S-Pulse 18-10-8 28:25 ; 5 JEF United Ichihara 18-9-9 26:23 ; 6 Sanfrecce Hiroshima 18-9-9 23:24 ; 7 Yokohama Flugels 18-8-10 24:21 ; 8 Gamba Osaka 18-8-10 27:31 ; 9 Nagoya Grampus Eight 18-7-11 21:38 ; 10 Urawa Red Diamonds 18-3-15 11:34. Checked in code: W + L = 18 for every club; total GF 259, GA 259. Kashima Antlers won the stage and qualified for the Suntory Championship."
+ },
+ {
+  "id": "press-1993-1215-j-league-1993-nicos-series-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-12-15",
+  "effective": "1993-12-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-1215-j-league-1993-nicos-series-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/1993%E5%B9%B4%E3%81%AEJ%E3%83%AA%E3%83%BC%E3%82%B0",
+   "https://en.wikipedia.org/wiki/1993_J.League"
+  ],
+  "notes": "R-228: J.League 1993 NICOS Series (second stage, 24 July to 15 December 1993; pos club P-W-L GF:GA, as printed on the Japanese page): 1 Verdy Kawasaki 18-16-2 43:10 ; 2 Shimizu S-Pulse 18-14-4 26:9 ; 3 Yokohama Marinos 18-10-8 31:24 ; 4 Kashima Antlers 18-10-8 31:25 ; 5 Sanfrecce Hiroshima 18-9-9 31:25 ; 6 Gamba Osaka 18-8-10 24:34 ; 7 Yokohama Flugels 18-8-10 20:30 ; 8 Nagoya Grampus Eight 18-5-13 27:28 ; 9 JEF United Ichihara 18-5-13 25:44 ; 10 Urawa Red Diamonds 18-5-13 15:44. Checked in code: W + L = 18 for every club; total GF 273, GA 273. Verdy Kawasaki won the stage and qualified for the Suntory Championship. Annual overall table (W-L GF:GA): Verdy Kawasaki 28-8 72:31; Kashima Antlers 23-13 72:43; Shimizu S-Pulse 24-12 54:34; Yokohama Marinos 21-15 60:48; Sanfrecce Hiroshima 18-18 54:49; Yokohama Flugels 16-20 44:51; Gamba Osaka 16-20 51:65; JEF United Ichihara 14-22 51:67; Nagoya Grampus Eight 12-24 48:66; Urawa Red Diamonds 8-28 26:78 (the stage wins add up). Top scorers: Ramon Diaz (Yokohama Marinos) 28, Alcindo (Kashima) 22, Miura (Verdy) 20, Takeda (Verdy) 17, Pavel Jehak (Ichihara) 16."
+ },
+ {
+  "id": "press-1994-0109-j-league-1993-suntory-championship-first-leg-kashima-verdy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-01-09",
+  "effective": "1994-01-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0109-j-league-1993-suntory-championship-first-leg-kashima-verdy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/1993%E5%B9%B4%E3%81%AEJ%E3%83%AA%E3%83%BC%E3%82%B0"
+  ],
+  "notes": "R-228: J.League 1993 Suntory Championship, first leg, 13:05, National Stadium, Tokyo: Kashima Antlers 0-2 Verdy Kawasaki. Goals: Miura 60, Bismarck 89 (Verdy). Att. 53,553. Ref. Kenji Tanaka."
+ },
+ {
+  "id": "press-1994-0116-j-league-1993-suntory-championship-second-leg-verdy-kashima",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-01-16",
+  "effective": "1994-01-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-0116-j-league-1993-suntory-championship-second-leg-verdy-kashima",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/1993%E5%B9%B4%E3%81%AEJ%E3%83%AA%E3%83%BC%E3%82%B0",
+   "https://en.wikipedia.org/wiki/1993_J.League",
+   "https://en.wikipedia.org/wiki/Suntory_Championship"
+  ],
+  "notes": "R-228: J.League 1993 Suntory Championship, second leg, 13:03, National Stadium, Tokyo: Verdy Kawasaki 1-1 Kashima Antlers. Goals: Miura 82 (Verdy); Alcindo 38 (Kashima). Att. 59,715. Ref. Shizuo Takada. Verdy Kawasaki won 3-1 on aggregate (the English Suntory Championship page prints 1-3 as the aggregate and 0-2 / 1-1 for the legs) and were crowned the 1993 champions, the first J.League title (their 6th Japanese title as printed); no extra time was played as the aggregate could not be overturned. Awards (Japanese page): MVP Kazuyoshi Miura (Verdy), top scorer Ramon Diaz (Yokohama Marinos, 28), rookie of the year Masaro Sawanobori (Shimizu), best coach Yasutaro Matsuki (Verdy), fair play Sanfrecce Hiroshima."
+ },
+ {
+  "id": "press-1991-emperors-cup-1990-final-matsushita-electric",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1991-01-01",
+  "effective": "1991-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1991-emperors-cup-1990-final-matsushita-electric",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%9A%87%E6%9D%AF%E5%85%A8%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E9%81%B8%E6%89%8B%E6%A8%A9%E5%A4%A7%E4%BC%9A",
+   "https://en.wikipedia.org/wiki/Emperor%27s_Cup"
+  ],
+  "notes": "R-228: Emperor's Cup, the 70th tournament (1990 season labelled 1990), final, played in the new year (the English page says the final was traditionally on New Year's Day; the exact date and venue are not printed for this edition): Matsushita Electric 0-0 after extra time, Matsushita won 4-3 on penalties against Nissan Motors. first final decided on penalties as the Japanese page says (the English 1990 page prints 'PK 3-4' with Nissan listed first)."
+ },
+ {
+  "id": "press-1992-emperors-cup-1991-final-nissan-motors",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-01-01",
+  "effective": "1992-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-emperors-cup-1991-final-nissan-motors",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%9A%87%E6%9D%AF%E5%85%A8%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E9%81%B8%E6%89%8B%E6%A8%A9%E5%A4%A7%E4%BC%9A",
+   "https://en.wikipedia.org/wiki/Emperor%27s_Cup"
+  ],
+  "notes": "R-228: Emperor's Cup, the 71th tournament (1990 season labelled 1991), final, played in the new year (the English page says the final was traditionally on New Year's Day; the exact date and venue are not printed for this edition): Nissan Motors 4-1 after extra time against Yomiuri Club."
+ },
+ {
+  "id": "press-1993-emperors-cup-1992-final-nissan-fc-yokohama-marinos",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1993-01-01",
+  "effective": "1993-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1993-emperors-cup-1992-final-nissan-fc-yokohama-marinos",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%9A%87%E6%9D%AF%E5%85%A8%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E9%81%B8%E6%89%8B%E6%A8%A9%E5%A4%A7%E4%BC%9A",
+   "https://en.wikipedia.org/wiki/Emperor%27s_Cup"
+  ],
+  "notes": "R-228: Emperor's Cup, the 72th tournament (1990 season labelled 1992), final, played in the new year (the English page says the final was traditionally on New Year's Day; the exact date and venue are not printed for this edition): Nissan FC Yokohama Marinos 2-1 after extra time against Yomiuri Verdy. first Emperor's Cup with J.League clubs."
+ },
+ {
+  "id": "press-1994-emperors-cup-1993-final-yokohama-flugels",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1994-01-01",
+  "effective": "1994-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1994-emperors-cup-1993-final-yokohama-flugels",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%9A%87%E6%9D%AF%E5%85%A8%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E9%81%B8%E6%89%8B%E6%A8%A9%E5%A4%A7%E4%BC%9A",
+   "https://en.wikipedia.org/wiki/Emperor%27s_Cup"
+  ],
+  "notes": "R-228: Emperor's Cup, the 73th tournament (1990 season labelled 1993), final, played in the new year (the English page says the final was traditionally on New Year's Day; the exact date and venue are not printed for this edition): Yokohama Flugels 6-2 after extra time against Kashima Antlers. att. 53,540."
+ },
+ {
+  "id": "press-1995-emperors-cup-1994-final-bellmare-hiratsuka",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-01-01",
+  "effective": "1995-01-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-emperors-cup-1994-final-bellmare-hiratsuka",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%9A%87%E6%9D%AF%E5%85%A8%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E9%81%B8%E6%89%8B%E6%A8%A9%E5%A4%A7%E4%BC%9A",
+   "https://en.wikipedia.org/wiki/Emperor%27s_Cup"
+  ],
+  "notes": "R-228: Emperor's Cup, the 74th tournament (1990 season labelled 1994), final, played in the new year (the English page says the final was traditionally on New Year's Day; the exact date and venue are not printed for this edition): Bellmare Hiratsuka 2-0 against Cerezo Osaka. att. 48,312."
+ },
+ {
+  "id": "press-1992-1030-asian-cup-1992-group-a-north-korea-iran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-10-30",
+  "effective": "1992-10-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "north-korea",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1030-asian-cup-1992-group-a-north-korea-iran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Group A, 1992-10-30: North Korea 0-2 Iran at Bingo Sports Park, Onomichi. Goals: Pious 30, Ghayeghran 80 (Iran). Att. 8,000. Ref. Omer Al-Mehannah (Saudi Arabia)."
+ },
+ {
+  "id": "press-1992-1030-asian-cup-1992-group-a-japan-uae",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-10-30",
+  "effective": "1992-10-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1030-asian-cup-1992-group-a-japan-uae",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Group A, 1992-10-30: Japan 0-0 UAE at Bingo Sports Park, Onomichi. Goals: no goals. Att. 9,000. Ref. Wei Jihong (China)."
+ },
+ {
+  "id": "press-1992-1101-asian-cup-1992-group-a-iran-uae",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-11-01",
+  "effective": "1992-11-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1101-asian-cup-1992-group-a-iran-uae",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Group A, 1992-11-01: Iran 0-0 UAE at Hiroshima Big Arch, Hiroshima. Goals: no goals. Att. 25,000. Ref. Jamal Al Sharif (Syria)."
+ },
+ {
+  "id": "press-1992-1101-asian-cup-1992-group-a-japan-north-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-11-01",
+  "effective": "1992-11-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "north-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1101-asian-cup-1992-group-a-japan-north-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Group A, 1992-11-01: Japan 1-1 North Korea at Hiroshima Big Arch, Hiroshima. Goals: Nakayama 80 (Japan); Kim Kwang-min 29 pen. (North Korea). Att. 32,000. Ref. Rasheed Al-Jassas (Kuwait)."
+ },
+ {
+  "id": "press-1992-1103-asian-cup-1992-group-a-uae-north-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-11-03",
+  "effective": "1992-11-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-arab-emirates",
+    "north-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1103-asian-cup-1992-group-a-uae-north-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Group A, 1992-11-03: UAE 2-1 North Korea at Hiroshima Big Arch, Hiroshima. Goals: K. Mubarak 81, Bakhit 85 (UAE); Kim Kwang-min 69 (North Korea). Att. 33,000. Ref. Neji Jouini (Tunisia)."
+ },
+ {
+  "id": "press-1992-1103-asian-cup-1992-group-a-japan-iran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-11-03",
+  "effective": "1992-11-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1103-asian-cup-1992-group-a-japan-iran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Group A, 1992-11-03: Japan 1-0 Iran at Hiroshima Big Arch, Hiroshima. Goals: Miura 87 (Japan). Att. 37,000. Ref. Jamal Al Sharif (Syria)."
+ },
+ {
+  "id": "press-1992-1029-asian-cup-1992-group-b-saudi-arabia-china",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-10-29",
+  "effective": "1992-10-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1029-asian-cup-1992-group-b-saudi-arabia-china",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Group B, 1992-10-29: Saudi Arabia 1-1 China at Hiroshima Big Arch, Hiroshima. Goals: Al-Thunayan 17 (Saudi Arabia); Li Bing 41 (China). Att. 15,000. Ref. Sinichoro Obata (Japan)."
+ },
+ {
+  "id": "press-1992-1029-asian-cup-1992-group-b-thailand-qatar",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-10-29",
+  "effective": "1992-10-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "thailand",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1029-asian-cup-1992-group-b-thailand-qatar",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Group B, 1992-10-29: Thailand 1-1 Qatar at Hiroshima Big Arch, Hiroshima. Goals: Thanis 42 (Thailand); Soufi 81 (Qatar). Att. 21,000. Ref. Hossein Khoshkhan (Iran)."
+ },
+ {
+  "id": "press-1992-1031-asian-cup-1992-group-b-saudi-arabia-qatar",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-10-31",
+  "effective": "1992-10-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1031-asian-cup-1992-group-b-saudi-arabia-qatar",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Group B, 1992-10-31: Saudi Arabia 1-1 Qatar at Hiroshima Stadium, Hiroshima. Goals: Al-Muwallid 86 (Saudi Arabia); Mustafa 74 (Qatar). Att. 4,000. Ref. Neji Jouini (Tunisia)."
+ },
+ {
+  "id": "press-1992-1031-asian-cup-1992-group-b-china-thailand",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-10-31",
+  "effective": "1992-10-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "thailand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1031-asian-cup-1992-group-b-china-thailand",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Group B, 1992-10-31: China 0-0 Thailand at Hiroshima Stadium, Hiroshima. Goals: no goals. Att. 5,000. Ref. Noh Byung-Il (South Korea)."
+ },
+ {
+  "id": "press-1992-1102-asian-cup-1992-group-b-saudi-arabia-thailand",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-11-02",
+  "effective": "1992-11-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "thailand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1102-asian-cup-1992-group-b-saudi-arabia-thailand",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Group B, 1992-11-02: Saudi Arabia 4-0 Thailand at Bingo Sports Park, Onomichi. Goals: Al-Owairan 4, Al-Bishi 19, 72, Al-Thunayan 64 (Saudi Arabia). Att. 4,000. Ref. Ali Bujsaim (UAE)."
+ },
+ {
+  "id": "press-1992-1102-asian-cup-1992-group-b-qatar-china",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-11-02",
+  "effective": "1992-11-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "qatar",
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1102-asian-cup-1992-group-b-qatar-china",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Group B, 1992-11-02: Qatar 1-2 China at Bingo Sports Park, Onomichi. Goals: Al-Sulaiti 20 (Qatar); Peng Weiguo 44, 58 (China). Att. 4,200. Ref. Badara Sene (Senegal)."
+ },
+ {
+  "id": "press-1992-1106-asian-cup-1992-semi-final-japan-china",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-11-06",
+  "effective": "1992-11-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1106-asian-cup-1992-semi-final-japan-china",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Semi-final, 1992-11-06: Japan 3-2 China at Hiroshima Stadium, Hiroshima. Goals: Fukuda 48, Kitazawa 57, Nakayama 84 (Japan); Xie Yuxin 1, Li Xiao 70 (China). Att. 15,000. Ref. Hossein Khoshkhan (Iran)."
+ },
+ {
+  "id": "press-1992-1106-asian-cup-1992-semi-final-saudi-arabia-uae",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-11-06",
+  "effective": "1992-11-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1106-asian-cup-1992-semi-final-saudi-arabia-uae",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Semi-final, 1992-11-06: Saudi Arabia 2-0 UAE at Hiroshima Stadium, Hiroshima. Goals: Al-Owairan 77, Al-Bishi 80 (Saudi Arabia). Att. 12,000. Ref. Rasheed Al-Jassas (Kuwait)."
+ },
+ {
+  "id": "press-1992-1108-asian-cup-1992-third-place-play-off-china-uae",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-11-08",
+  "effective": "1992-11-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1108-asian-cup-1992-third-place-play-off-china-uae",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Third-place play-off, 1992-11-08: China 1-1 UAE at Hiroshima Big Arch, Hiroshima. Goals: Hao Haidong 15 (China); Ismail 10 (UAE); after extra time, China won 4-3 on penalties. Att. 40,000. Ref. Neji Jouini (Tunisia)."
+ },
+ {
+  "id": "press-1992-1108-asian-cup-1992-final-japan-saudi-arabia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-11-08",
+  "effective": "1992-11-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1108-asian-cup-1992-final-japan-saudi-arabia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup (Japan, 29 October to 8 November 1992), Final, 1992-11-08: Japan 1-0 Saudi Arabia at Hiroshima Big Arch, Hiroshima. Goals: Takagi 36 (Japan). Att. 60,000. Ref. Jamal Al Sharif (Syria). Line-ups not printed on the page. Japan won their first Asian Cup."
+ },
+ {
+  "id": "press-1992-1108-asian-cup-1992-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1992-11-08",
+  "effective": "1992-11-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "saudi-arabia",
+    "china",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1992-1108-asian-cup-1992-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1992_AFC_Asian_Cup"
+  ],
+  "notes": "R-228: 1992 AFC Asian Cup final standings as printed: champions Japan (first title), runners-up Saudi Arabia, third China, fourth United Arab Emirates. Group tables recomputed in code from the staged scores (2 points a win; pos team P-W-D-L GF:GA Pts): Group A: Japan 3-1-2-0 2:1 4 ; UAE 3-1-2-0 2:1 4 ; Iran 3-1-1-1 2:1 3 ; North Korea 3-0-1-2 2:5 1 | Group B: Saudi Arabia 3-1-2-0 6:2 4 ; China 3-1-2-0 3:2 4 ; Qatar 3-0-2-1 3:4 2 ; Thailand 3-0-2-1 1:5 2. They agree with the printed points and goals (Group A: Japan and UAE 4, Iran 3, North Korea 1; Group B: Saudi Arabia and China 4, Qatar and Thailand 2). Top scorer Fahad Al-Bishi (Saudi Arabia) 3 goals; best player Kazuyoshi Miura (Japan) as listed in the infobox."
  }
 ]
