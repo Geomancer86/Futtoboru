@@ -1,0 +1,26 @@
+[
+  {
+    "club": "rangers",
+    "players": [
+      "matthew-dickie-1865",
+      "nicol-smith-1865",
+      "jock-drummond-1870",
+      "neilly-gibson-1865",
+      "bobby-neil-1865",
+      "david-mitchell-1866",
+      "jimmy-millar-1871",
+      "john-mcpherson-1865",
+      "robert-hamilton-1865-2",
+      "tommy-hyslop-1865",
+      "alec-smith-1865",
+      "andrew-mccreadie-1863",
+      "tommy-low-1865",
+      "robert-glen-1865-2",
+      "peter-turnbull-1865",
+      "david-crawford-1865",
+      "jimmy-oswald-1868",
+      "neil-kerr-1871"
+    ],
+    "notes": "R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1897%E2%80%9398_Rangers_F.C._season, https://en.wikipedia.org/wiki/1898_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+  }
+]

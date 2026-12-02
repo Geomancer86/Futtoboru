@@ -1,0 +1,45 @@
+[
+  {
+    "club": "celtic",
+    "players": [
+      "dan-mcarthur-1865",
+      "david-storrier-1865",
+      "barney-battles-1865-2",
+      "davie-russell-1871",
+      "harry-marshall-1865-2",
+      "willie-orr-1865-2",
+      "johnny-hodge-1865",
+      "john-campbell-1872",
+      "john-divers-1865",
+      "sandy-mcmahon-1870",
+      "jack-bell-1868"
+    ],
+    "notes": "R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1900_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "matthew-dickie-1865",
+      "neilly-gibson-1865",
+      "alec-smith-1865",
+      "robert-hamilton-1865-2",
+      "jacky-robertson-1865",
+      "jock-drummond-1870",
+      "bobby-neil-1865",
+      "james-graham-1865",
+      "john-mcpherson-1865",
+      "jack-wilkie-1865",
+      "nicol-smith-1865",
+      "david-crawford-1865",
+      "jimmy-millar-1871",
+      "john-campbell-1872",
+      "billy-dunlop-1865-3",
+      "tommy-hyslop-1865",
+      "andrew-sharp-1865-2",
+      "david-mitchell-1866",
+      "john-mckinlay-1865",
+      "billy-howden-1865"
+    ],
+    "notes": "R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1899%E2%80%931900_Rangers_F.C._season (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+  }
+]
