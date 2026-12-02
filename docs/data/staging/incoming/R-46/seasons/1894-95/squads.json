@@ -1,0 +1,42 @@
+[
+  {
+    "club": "everton",
+    "ground": "goodison-park",
+    "players": [
+      "bob-kelso-1863",
+      "alf-milward-1865",
+      "edgar-chadwick-1869",
+      "johnny-holt-1865",
+      "alex-latta-1867",
+      "charlie-parry-1869",
+      "fred-geary-1868",
+      "jack-bell-1868",
+      "dickie-boyle-1869",
+      "jack-southworth-1866",
+      "tom-mcinnes-1869",
+      "william-seymour-stewart-1865"
+    ],
+    "notes": "R-46: men a Wikipedia list row gives (full name) with a career span covering the season; not a full squad. Southworth (list 1893-1894) is printed in Everton XIs of Sep-Oct 1894 on bluecorrespondent.co.uk, so kept; tom-mcinnes-1869 = the staged thomas-mcinness-1865 of the R-34 squad (list 1894-1895). Sources: https://en.wikipedia.org/wiki/List_of_Everton_F.C._players, https://bluecorrespondent.co.uk/1894-95/october1894.html, https://bluecorrespondent.co.uk/1894-95/september1894.html"
+  },
+  {
+    "club": "bury",
+    "ground": "gigg-lane",
+    "players": [
+      "jack-plant-1871",
+      "billy-barbour-1865",
+      "harry-millar-1873",
+      "joe-clegg-1869",
+      "tommy-davidson-1873",
+      "george-ross-1865"
+    ],
+    "notes": "R-46: list rows starting 1894 (Division Two champions 1894-95); player pages checked. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+  },
+  {
+    "club": "burnley",
+    "ground": "turf-moor",
+    "players": [
+      "joe-taylor-1865"
+    ],
+    "notes": "R-46: list row 1893-1907. Sources: https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "club": "everton",
+    "ground": "goodison-park",
+    "players": [
+      "bob-kelso-1863",
+      "alf-milward-1865",
+      "edgar-chadwick-1869",
+      "johnny-holt-1865",
+      "david-jardine-1867",
+      "alex-latta-1867",
+      "charlie-parry-1869",
+      "fred-geary-1868",
+      "jack-bell-1868",
+      "dickie-boyle-1869",
+      "jack-southworth-1866",
+      "richard-williams-1865",
+      "william-seymour-stewart-1865"
+    ],
+    "notes": "R-46: men a Wikipedia list row gives (full name) with a career span covering the season; not a full squad. Southworth 1893-94 and Williams 1891-94 per list. Sources: https://en.wikipedia.org/wiki/List_of_Everton_F.C._players"
+  },
+  {
+    "club": "bury",
+    "ground": "gigg-lane",
+    "players": [
+      "jack-plant-1871"
+    ],
+    "notes": "R-46: Wikipedia list gives Bury 1890-98 (page: signed 1890); the list rows of the 1894 arrivals start 1894, so only Plant is staged for 1893-94. Sources: https://en.wikipedia.org/wiki/List_of_Bury_F.C._players, https://en.wikipedia.org/wiki/Jack_Plant"
+  },
+  {
+    "club": "notts-county",
+    "ground": "trent-bridge",
+    "players": [
+      "harry-daft-1866"
+    ],
+    "notes": "R-46: list row 1888-1894. Sources: https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players"
+  },
+  {
+    "club": "burnley",
+    "ground": "turf-moor",
+    "players": [
+      "joe-taylor-1865"
+    ],
+    "notes": "R-46: list row 1893-1907. Sources: https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+  },
+  {
+    "club": "sheffield-wednesday",
+    "ground": "olive-grove",
+    "players": [
+      "jack-earp-1865",
+      "jimmy-jamieson-1865-2"
+    ],
+    "notes": "R-46: list rows 1893-1900 and 1893-1898 (Wednesday list, second half). Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players"
+  }
+]

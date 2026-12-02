@@ -1,0 +1,74 @@
+[
+  {
+    "kind": "person",
+    "id": "billy-barbour-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1865-09-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Barbour"
+    ],
+    "notes": "William Barbour, b. Kilmarnock; Accrington 1888-90, Bury 1894-98 (same man as the Bury list row).",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "george-ross-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-11-29",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Ross_(footballer,_born_1869)"
+    ],
+    "notes": "George William Ross, Bury 1894-1906; assumed the Bury man of the 1892 Lancashire Cup XI.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "bob-petrie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-10-25",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Petrie"
+    ],
+    "notes": "Robert Petrie b. Dundee, Sheffield Wednesday 1894-97 (joined Apr 1894).",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "bob-ferrier-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-08-14",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Ferrier_(Scottish_footballer)"
+    ],
+    "notes": "Robert Ferrier b. Dumbarton, Dumbarton 1891-94, Wednesday 1894-1906.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "bob-ferrier-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Ferrier_(Scottish_footballer)"
+    ],
+    "notes": "Scottish.",
+    "applied": false
+  },
+  {
+    "kind": "person",
+    "id": "bob-petrie-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Petrie"
+    ],
+    "notes": "Scottish (Dundee).",
+    "applied": false
+  }
+]
