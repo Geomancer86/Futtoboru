@@ -1,0 +1,68 @@
+[
+ {
+  "kind": "club",
+  "id": "hvv-den-haag",
+  "field": "founded",
+  "old": null,
+  "new": 1883,
+  "sources": [
+   "https://en.wikipedia.org/wiki/HVV_Den_Haag"
+  ],
+  "notes": "R-96: HVV page: founded 1883 as an extension of The Hague Cricket Club (no day); full name Haagse Voetbal Vereniging; ten titles to 1913-14; De Diepput from 1898."
+ },
+ {
+  "kind": "club",
+  "id": "fc-liegeois",
+  "field": "founded",
+  "old": null,
+  "new": 1892,
+  "sources": [
+   "https://en.wikipedia.org/wiki/R.F.C._Li%C3%A8ge"
+  ],
+  "notes": "R-96: RFC Liège page: founded 14 Feb 1892 as Liège Football Club by members of the Liège Cyclist's Union; FC Liégeois in 1895; champion 1895-96, 1897-98, 1898-99 (unbeaten run of 23 official matches 28 Feb 1897 to 12 Nov 1899, ended 3-5 at Antwerp); Boverie park first ground; later relegated (a first for a former champion)."
+ },
+ {
+  "kind": "club",
+  "id": "fc-brugeois",
+  "field": "founded",
+  "old": null,
+  "new": 1891,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Club_Brugge_KV"
+  ],
+  "notes": "R-96: Club Brugge page: founded 13 Nov 1891 as Brugsche FC (a schoolboys' club of 1890 before); left the UBSSA in 1896 for money, breakaway members formed Football Club Brugeois, the two reunited in 1897 under that name; Rattenplein then De Klokke from 1911; 1914 Cup final lost 2-1 to Union SG. The staged id fc-brugeois is the Club Brugge of today."
+ },
+ {
+  "kind": "club",
+  "id": "racing-club-de-bruxelles",
+  "field": "founded",
+  "old": null,
+  "new": 1894,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Racing_Club_de_Bruxelles"
+  ],
+  "notes": "R-96: Racing page: lead says 1894 as Racing Football Club, the history section says an athletics club of 1891 added football in 1894 (conflict); matricule 6; champion 1896-97, 1899-1900 to 1902-03, 1907-08; Stade du Vivier d'Oie from 1902."
+ },
+ {
+  "kind": "person",
+  "id": "edouard-de-laveleye-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1854-10-22",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C3%89douard_de_Laveleye"
+  ],
+  "notes": "R-96: Wikidata via the Wikipedia article for Édouard de Laveleye: born 1854-10-22 (UBSSA chairman 1895-1924)."
+ },
+ {
+  "kind": "person",
+  "id": "edouard-de-laveleye-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/%C3%89douard_de_Laveleye"
+  ],
+  "notes": "R-96: sourced birth."
+ }
+]
