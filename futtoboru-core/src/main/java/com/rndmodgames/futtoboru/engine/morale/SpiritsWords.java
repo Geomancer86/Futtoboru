@@ -7,7 +7,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * MOR-01b: a man's spirits (0..100, {@link Spirits}) in period words. Pure data: the bands are placeholders (D30).
- * Read only; spirits never enter a match result.
+ * MOR-03: the eleven's mean spirits reach the instant result as a small factor ({@link Spirits#sideFactor}).
  */
 public final class SpiritsWords {
 

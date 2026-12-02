@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1151,
+  "next": 1154,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1079,7 +1079,10 @@
       "wage-met": 1093,
       "fine": 1094,
       "long-injury-days": 1095,
-      "long-injury": 1096
+      "long-injury": 1096,
+      "result-weight": 1151,
+      "why-low": 1152,
+      "why-high": 1153
     },
     "discipline-rule": {
       "man-week-rate": 1097,

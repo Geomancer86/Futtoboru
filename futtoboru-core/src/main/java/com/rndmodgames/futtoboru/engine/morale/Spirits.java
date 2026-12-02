@@ -34,8 +34,9 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * <li>an injury of {@code long-injury-days} or more ({@code long-injury});</li>
  * <li>then he drifts {@code drift} of the way back to {@code level}.</li>
  * </ul>
- * A fine is a one-off ({@link #fine}, for DIS-01). Spirits do not enter the match result (R-FUT-D24); MOR-01b shows
- * them in words. Numbers are placeholders ({@code gamedata/core/morale/rules.json}, D30).
+ * A fine is a one-off ({@link #fine}, for DIS-01). MOR-03 (R-FUT-D24): the eleven's mean spirits reach the instant
+ * result as a small side factor ({@link #sideFactor}, the same shape as condition, neutral at {@code level}, no draw);
+ * MOR-01b shows them in words. Numbers are placeholders ({@code gamedata/core/morale/rules.json}, D30).
  */
 public final class Spirits {
 
@@ -52,6 +53,12 @@ public final class Spirits {
     public static final String FINE = "fine";
     public static final String LONG_INJURY_DAYS = "long-injury-days";
     public static final String LONG_INJURY = "long-injury";
+    /** MOR-03: how hard the eleven's mean spirits move the instant result (x (1 + weight x (mean - level) / 100)). */
+    public static final String RESULT_WEIGHT = "result-weight";
+    /** MOR-03: the eleven's mean spirits below which "the men were low" is a why of the match. */
+    public static final String WHY_LOW = "why-low";
+    /** MOR-03: the eleven's mean spirits at or above which "the men were in good heart" is a why of the match. */
+    public static final String WHY_HIGH = "why-high";
 
     private static GameData cachedFor;
     private static Map<String, Double> cached;
@@ -75,6 +82,9 @@ public final class Spirits {
         m.put(FINE, -8.0);
         m.put(LONG_INJURY_DAYS, 21.0);
         m.put(LONG_INJURY, -1.5);
+        m.put(RESULT_WEIGHT, 0.1);
+        m.put(WHY_LOW, 35.0);
+        m.put(WHY_HIGH, 80.0);
         return m;
     }
 
@@ -105,6 +115,48 @@ public final class Spirits {
 
     static double of(Map<String, Double> rules, Player p) {
         return p != null && p.getSpirits() != null ? p.getSpirits() : rules.get(LEVEL);
+    }
+
+    /** MOR-03: the mean spirits of these men (level for none). */
+    public static double mean(List<Player> men) {
+        return mean(rules(), men);
+    }
+
+    static double mean(Map<String, Double> rules, List<Player> men) {
+        if (men == null || men.isEmpty()) {
+            return rules.get(LEVEL);
+        }
+        double sum = 0;
+        for (Player p : men) {
+            sum += of(rules, p);
+        }
+        return sum / men.size();
+    }
+
+    /**
+     * MOR-03: the instant result's side factor from the eleven's spirits, the same shape as condition
+     * ({@code Training.sideFactor}) but both ways: x (1 + {@code result-weight} x (mean - {@code level}) / 100).
+     * Exactly 1 when the mean is level (every man unsaved or at level) and with nobody on the field; no draw.
+     */
+    public static double sideFactor(List<Player> onField) {
+        return sideFactor(rules(), onField);
+    }
+
+    static double sideFactor(Map<String, Double> rules, List<Player> onField) {
+        if (onField == null || onField.isEmpty()) {
+            return 1.0;
+        }
+        return 1.0 + rules.get(RESULT_WEIGHT) * (mean(rules, onField) - rules.get(LEVEL)) / 100.0;
+    }
+
+    /** MOR-03: -1 when these men are low enough to be a why ({@code why-low}), +1 in good heart ({@code why-high}), else 0. */
+    public static int why(List<Player> men) {
+        if (men == null || men.isEmpty()) {
+            return 0;
+        }
+        Map<String, Double> rules = rules();
+        double m = mean(rules, men);
+        return m < rules.get(WHY_LOW) ? -1 : m >= rules.get(WHY_HIGH) ? 1 : 0;
     }
 
     /** A fine: one-off fall in his spirits. */
