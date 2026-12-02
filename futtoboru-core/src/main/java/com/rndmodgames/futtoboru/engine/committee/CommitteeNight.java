@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
@@ -26,7 +27,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * club's pick, D31). Numbers are placeholders ({@code gamedata/core/committee/rules.json}, D30).
  *
  * <p>The committee never acts: when it is confident (at or above the threshold), in the first month of a
- * secretary's post, or without a committee. Otherwise, the lower the confidence the likelier a change
+ * secretary's post, in the first month of the season (D37-5), or without a committee. Otherwise, the lower the confidence the likelier a change
  * ({@code rate-base + rate-per-point x points under the threshold}, at most {@code rate-max}), drawn from the
  * stream {@code committee-night:<club>:<match>}. The place changed is the one where a fit man off the sheet beats
  * the named man by the most, at least {@code min-gain} on the attribute scale; the captain's place is never changed.
@@ -40,6 +41,7 @@ public final class CommitteeNight {
     public static final String RATE_MAX = "rate-max";
     public static final String NEW_POST_DAYS = "new-post-days";
     public static final String MIN_GAIN = "min-gain";
+    public static final String NEW_SEASON_DAYS = "new-season-days";
 
     private static GameData cachedFor;
     private static Map<String, Double> cached;
@@ -56,6 +58,7 @@ public final class CommitteeNight {
         m.put(RATE_MAX, 0.5);
         m.put(NEW_POST_DAYS, 30.0);
         m.put(MIN_GAIN, 1.0);
+        m.put(NEW_SEASON_DAYS, 30.0);
         return m;
     }
 
@@ -107,6 +110,11 @@ public final class CommitteeNight {
         }
         LocalDateTime since = committee.getSecretarySince();
         if (since != null && day != null && day.isBefore(since.plusDays(rules.get(NEW_POST_DAYS).longValue()))) {
+            return null;
+        }
+        // D37-5: nor in the first month of the season
+        if (day != null && day.toLocalDate().isBefore(
+                SeasonCalendar.forDate(day).leagueOpening().plusDays(rules.get(NEW_SEASON_DAYS).longValue()))) {
             return null;
         }
         double rate = Math.min(rules.get(RATE_MAX),

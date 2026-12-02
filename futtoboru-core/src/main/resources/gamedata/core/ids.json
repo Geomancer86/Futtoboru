@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1083,
+  "next": 1084,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1063,7 +1063,8 @@
       "rate-per-point": 1079,
       "rate-max": 1080,
       "new-post-days": 1081,
-      "min-gain": 1082
+      "min-gain": 1082,
+      "new-season-days": 1083
     },
     "pool-region": {
       "lancashire": 1005,

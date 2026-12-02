@@ -389,16 +389,35 @@ public class MatchPreviewScreenTable extends VisTable {
                 column.row();
             }
         }
+        // D36-8b: the place the committee will change at kick-off (the player's club only), named before the match
+        com.rndmodgames.futtoboru.data.CommitteeChange night = club == save.getCurrentClub() && sheet != null
+                ? TeamSheets.committeeChangeFor(match, club, club.getId().equals(match.getHomeClubId()), save,
+                        game.random())
+                : null;
+        if (night != null) {
+            VisLabel note = new VisLabel(TeamSheets.committeeNightLine(night, club, sheet));
+            note.setColor(UiTheme.color("state.warning"));
+            note.setWrap(true);
+            column.add(note).left().colspan(4).width(UiTheme.size("col.xwide"));
+            column.row();
+        }
+        int place = 0;
         for (MatchPreviewData.Line line : eleven) {
+            boolean marked = night != null && place++ == night.getSlot();
             column.add(swatch(shirt)).size(UiTheme.size("preview.swatch")).left();
             String shown = line.player() != null ? name(line.player())
                     : LanguageModLoader.getValue("preview_empty_place");
             if (line.unavailable()) {
                 shown += " (" + LanguageModLoader.getValue("team_sheet_unavailable_mark") + ")";
             }
+            if (marked) {
+                shown += " (" + LanguageModLoader.getValue("committee_night_mark") + ")";
+            }
             VisLabel man = new VisLabel(shown);
             if (line.unavailable()) {
                 man.setColor(UiTheme.color("state.critical"));
+            } else if (marked) {
+                man.setColor(UiTheme.color("state.warning"));
             }
             column.add(man).left().width(UiTheme.size("preview.col.name"));
             VisLabel pos = new VisLabel(LanguageModLoader.getValue(line.slot().labelKey()));

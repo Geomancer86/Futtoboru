@@ -4,5 +4,6 @@
   {"id": "rate-per-point", "value": 0.01, "confidence": "placeholder", "sources": [], "notes": "D36-8a: added to the chance for every confidence point under the threshold."},
   {"id": "rate-max", "value": 0.5, "confidence": "placeholder", "sources": [], "notes": "D36-8a: the chance never goes above this."},
   {"id": "new-post-days", "value": 30, "confidence": "placeholder", "sources": [], "notes": "D36-8a (D37-5): no change in the first month of a secretary's post."},
-  {"id": "min-gain", "value": 1.0, "confidence": "placeholder", "sources": [], "notes": "D36-8a: a fit man off the sheet must beat the named man in that place by at least this much (attribute scale, TeamRatings.inSlot) for the committee to prefer him."}
+  {"id": "min-gain", "value": 1.0, "confidence": "placeholder", "sources": [], "notes": "D36-8a: a fit man off the sheet must beat the named man in that place by at least this much (attribute scale, TeamRatings.inSlot) for the committee to prefer him."},
+  {"id": "new-season-days", "value": 30, "confidence": "placeholder", "sources": [], "notes": "D36-8b (producer D37-5): no change in the first month of the season (days after the league opening)."}
 ]

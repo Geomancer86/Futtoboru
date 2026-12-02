@@ -13,6 +13,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
@@ -163,6 +164,51 @@ public final class TeamSheets {
         if (frozen != null) {
             return frozen;
         }
+        frozen = beforeCommittee(match, club, game, root, true);
+        // D36-8a: the committee ratifies the eleven; when uneasy it may change one place (every club, D31)
+        CommitteeChange change = committeeChange(match, club, frozen, game, root);
+        CommitteeNight.apply(frozen, change);
+        if (home) {
+            match.setHomeSheet(frozen);
+            match.setHomeCommitteeChange(change);
+        } else {
+            match.setAwaySheet(frozen);
+            match.setAwayCommitteeChange(change);
+        }
+        return frozen;
+    }
+
+    /** The change the committee makes to {@code frozen} for {@code match} (null for none), on its own stream. */
+    private static CommitteeChange committeeChange(Match match, Club club, TeamSheet frozen, SaveGame game,
+            RandomSource root) {
+        return CommitteeNight.evaluate(club, frozen,
+                match.getMatchDateTime() != null ? match.getMatchDateTime() : game != null ? game.getGameDate() : null,
+                root, matchKey(match));
+    }
+
+    /**
+     * D36-8b: the change the committee makes (or made) to {@code club}'s eleven for {@code match}: the stored one
+     * once the sheet is frozen, otherwise the one it would make at kick-off with the sheet as it stands now (the same
+     * stream, so the preview, the letter and the match agree). Nothing is stored. Null for none.
+     */
+    public static CommitteeChange committeeChangeFor(Match match, Club club, boolean home, SaveGame game,
+            RandomSource root) {
+        if (match == null || club == null) {
+            return null;
+        }
+        if ((home ? match.getHomeSheet() : match.getAwaySheet()) != null) {
+            return home ? match.getHomeCommitteeChange() : match.getAwayCommitteeChange();
+        }
+        TeamSheet pending = beforeCommittee(match, club, game, root, false);
+        return committeeChange(match, club, pending, game, root);
+    }
+
+    /**
+     * The eleven before the committee's night: the player's standing sheet completed from the fit men, or an AI
+     * club's pick. {@code store}: an AI club's pick becomes its standing sheet (kick-off only).
+     */
+    private static TeamSheet beforeCommittee(Match match, Club club, SaveGame game, RandomSource root, boolean store) {
+        TeamSheet frozen;
         if (isManaged(club, game)) {
             frozen = standing(club).copy();
             List<Player> fit = available(club);
@@ -179,21 +225,11 @@ public final class TeamSheets {
             TeamSelector.fillEmpty(frozen, fit, null);
         } else {
             frozen = aiPick(match, club, root);
-            club.setTeamSheet(frozen.copy());
+            if (store) {
+                club.setTeamSheet(frozen.copy());
+            }
         }
         frozen.setClubId(club.getId());
-        // D36-8a: the committee ratifies the eleven; when uneasy it may change one place (every club, D31)
-        CommitteeChange change = CommitteeNight.evaluate(club, frozen,
-                match.getMatchDateTime() != null ? match.getMatchDateTime() : game != null ? game.getGameDate() : null,
-                root, matchKey(match));
-        CommitteeNight.apply(frozen, change);
-        if (home) {
-            match.setHomeSheet(frozen);
-            match.setHomeCommitteeChange(change);
-        } else {
-            match.setAwaySheet(frozen);
-            match.setAwayCommitteeChange(change);
-        }
         return frozen;
     }
 
@@ -300,6 +336,54 @@ public final class TeamSheets {
         m.setTitle(LanguageModLoader.format("team_sheet_unavailable_letter_title",
                 opponent != null ? opponent.getName() : "", day != null ? GameFormat.mediumDate(day.toLocalDate()) : ""));
         m.setPlainTextMessage(text.toString().trim());
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        return m;
+    }
+
+    /** D36-8b: the letter type of the committee night letter. */
+    public static final String MSG_COMMITTEE_NIGHT = "COMMITTEE_NIGHT";
+
+    /**
+     * D36-8b: the sentence naming the change: "The committee prefer Ross at right back: Holmes was out of position."
+     * {@code sheet} is the eleven the change was made on (the place's name comes from its shape).
+     */
+    public static String committeeNightLine(CommitteeChange change, Club club, TeamSheet sheet) {
+        if (change == null || club == null) {
+            return "";
+        }
+        Map<Long, Player> squad = squadById(club);
+        Player out = squad.get(change.getOutPlayerId());
+        Player in = squad.get(change.getInPlayerId());
+        Position place = sheet != null ? sheet.position(change.getSlot()) : null;
+        String reasonKey = CommitteeChange.OUT_OF_POSITION.equals(change.getReason())
+                ? "committee_night_reason_out_of_position" : "committee_night_reason_weaker";
+        return LanguageModLoader.format("committee_night_line", in != null ? nameOf(in) : "",
+                place != null ? LanguageModLoader.getValue(place.labelKey()) : "",
+                LanguageModLoader.format(reasonKey, out != null ? nameOf(out) : ""));
+    }
+
+    /**
+     * D36-8b: the player's club's letter on the committee changing a place of its eleven at kick-off. Null when
+     * nothing was changed or {@code club} is not his (an AI club gets no letter, D31).
+     */
+    public static Message committeeNightLetter(SaveGame game, Match match, Club club) {
+        if (game == null || match == null || !isManaged(club, game)) {
+            return null;
+        }
+        boolean home = club.getId().equals(match.getHomeClubId());
+        CommitteeChange change = home ? match.getHomeCommitteeChange() : match.getAwayCommitteeChange();
+        if (change == null) {
+            return null;
+        }
+        Long opponentId = home ? match.getAwayClubId() : match.getHomeClubId();
+        Club opponent = game.getClubById(opponentId);
+        Message m = new Message();
+        m.setCategory(MessageCategory.MATCH);
+        m.setMessageType(MSG_COMMITTEE_NIGHT);
+        m.setPriority(MessagePriority.NORMAL);
+        m.setTitle(LanguageModLoader.format("committee_night_title", opponent != null ? opponent.getName() : ""));
+        m.setPlainTextMessage(committeeNightLine(change, club, home ? match.getHomeSheet() : match.getAwaySheet()));
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
