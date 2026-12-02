@@ -125,3 +125,9 @@ Jorge Luis Hirschi (born 7 Nov 1889 in La Plata, Estudiantes de La Plata, later 
 1. Boca grounds 1908-12 and Wilde dates from a Boca history site; Belgrano Athletic Virrey del Pino ground (club-history sites, CIHF bulletins).
 2. Stage Jorge Luis Hirschi and the Racing/Boca 1910s men with pages (Arduino, Croce, Ochoa, Olázar, Perinetti brothers, Reyes, Vivaldo, Zabaleta, Bellocq, Benincasa, Brichetto, Busso, Calomino, Colla, Elli, Garasini, Tesoriere) and their births.
 3. FAF 1912-14 es pages to give a second source for the three FAF tables.
+
+## Fold (R-51, 2026-12-01)
+- `incoming/R-51/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `grounds.json`: 16 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 18 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

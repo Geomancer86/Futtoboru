@@ -31452,13 +31452,15 @@
     "id": "guillermo-dannaher-1865",
     "firstName": "Guillermo",
     "lastName": "Dannaher",
-    "born": "1865",
+    "born": "1890",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://albicelestes.com/1912",
       "https://albicelestes.com/1913",
-      "https://albicelestes.com/1914"
+      "https://albicelestes.com/1914",
+      "https://es.wikipedia.org/wiki/Guillermo_Dannaher",
+      "https://en.wikipedia.org/wiki/Guillermo_Dannaher"
     ],
     "notes": "In the albicelestes Argentina XI (Argentino de Quilmes, Tiro Federal): 1912-08-15, 1913-04-27, 1913-08-31, 1914-08-30. Birth not found (es/en/pl Wikipedia page missing or undated); 1865 placeholder (Burnley precedent). Name as printed by albicelestes."
   },
