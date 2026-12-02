@@ -275,6 +275,7 @@ public class ShortlistScreenTable extends VisTable {
             VisTable end = new VisTable(true);
             end.add(remove).left();
             end.add(watchControl(p, today)).left();
+            end.add(TrialControl.build(save, currentClub, p, today, this::updateDynamicComponents)).left();
             end.add(CompareCard.button(() -> {
                 comparing = e.getPlayer().equals(comparing) ? null : e.getPlayer();
                 updateDynamicComponents();

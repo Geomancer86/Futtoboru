@@ -31,11 +31,17 @@ import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent;
 import com.badlogic.gdx.utils.GdxNativesLoader;
 import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.NewGameFixture;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubStyle;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.tables.match.preview.CaptainOrders;
 import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
@@ -52,8 +58,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * MD-01a (D46): the match hub on the real game screen, headless, on the v0.6.1 save moved to the morning of Preston's
  * next match. The preview shows the four steps; the team sheet opens from step 2 with a "Back to the match" bar,
  * which returns to the hub, any number of times; Back (the mouse's Back button) does the same; the steps still coming
- * are disabled with a tooltip and open nothing; with nothing touched, Play match is one press away. MD-01d: step 4
- * opens the word card in place, and a word chosen there marks the step done.
+ * are disabled with a tooltip and open nothing; MD-01d: step 4 opens the word card in place; with nothing touched, Play match is one press away.
  */
 @Tag("slow")
 class MatchHubFlowTest {
@@ -146,6 +151,29 @@ class MatchHubFlowTest {
             assertNotNull(buttonWithText(screen.stage().getRoot(), LanguageModLoader.getValue("preview_play_match")),
                     "Play match on the hub");
 
+            // MD-01b step 1: the other side opens in place and comes back, by its bar and by Back; read, it is done
+            assertEquals(LanguageModLoader.getValue("hub_state_to_do"), stateText(screen, MatchHub.Step.OTHER_SIDE),
+                    "step 1 is to do until its card is read");
+            for (int round = 1; round <= 2; round++) {
+                press(stepButton(screen, MatchHub.Step.OTHER_SIDE));
+                frame(screen);
+                assertEquals(GameScreenId.MATCH_PREVIEW, current(), "round " + round + ": the card is in place");
+                Actor card = screen.stage().getRoot().findActor(MatchPreviewScreenTable.OPPOSITION_NAME);
+                assertNotNull(card, "round " + round + ": the opposition card");
+                assertNull(stepButton(screen, MatchHub.Step.OTHER_SIDE), "the card replaces the hub");
+                assertTrue(countStars((Group) card) >= 11, "a word and stars for each of their eleven");
+                if (round == 1) {
+                    press((Button) screen.stage().getRoot().findActor(MatchPreviewScreenTable.OPPOSITION_BACK_NAME));
+                } else {
+                    assertTrue(menu.goBack(), "Back closes the card");
+                }
+                frame(screen);
+                assertHub(screen, "round " + round + " back from the other side");
+                assertNull(screen.stage().getRoot().findActor(MatchPreviewScreenTable.OPPOSITION_NAME));
+                assertEquals(LanguageModLoader.getValue("hub_state_done"),
+                        stateText(screen, MatchHub.Step.OTHER_SIDE), "read: step 1 is done");
+            }
+
             // the steps still coming: disabled with a tooltip, a press opens nothing
             for (MatchHub.Step step : MatchHub.Step.values()) {
                 if (!step.coming()) {
@@ -186,6 +214,165 @@ class MatchHubFlowTest {
         } finally {
             screen.dispose();
         }
+    }
+
+    /**
+     * MD-01c: step 3 opens the orders card in place; changing the style and shape there changes the club's team sheet
+     * itself, the captain answers each choice; no captain shows the warning on the step; Give the orders closes the
+     * card and the step is done.
+     */
+    @Test
+    @SuppressWarnings("unchecked")
+    void ordersToTheCaptain() {
+        Club club = game.getCurrentClub();
+        Match match = nextMatch(club);
+        assertNotNull(match, "Preston have a match to come");
+        game.setGameDate(match.getMatchDateTime().toLocalDate().atTime(8, 0));
+
+        MainGameScreen screen = new MainGameScreen(application);
+        try {
+            screen.resize(1280, 720);
+            frame(screen);
+            MainMenuManager menu = screen.menuManager;
+            menu.openMenuEntry(GameScreenId.HOME);
+            menu.showMatchPreview(match);
+            frame(screen);
+            Group root = screen.stage().getRoot();
+            Button step = stepButton(screen, MatchHub.Step.CAPTAIN_ORDERS);
+            assertFalse(step.isDisabled(), "step 3 is live");
+            assertNull(root.findActor(MatchPreviewScreenTable.ORDERS_CARD_NAME), "the card is folded at first");
+
+            press(step);
+            frame(screen);
+            assertEquals(GameScreenId.MATCH_PREVIEW, current(), "the card opens in place, on the hub");
+            assertNotNull(root.findActor(MatchPreviewScreenTable.ORDERS_CARD_NAME), "the orders card");
+
+            TeamSheet sheet = club.getTeamSheet();
+            assertNotNull(sheet, "the standing sheet");
+            Long captain = sheet.getCaptainId();
+            if (captain == null) { // name one so the answers are all there
+                captain = sheet.selectedIds().get(0);
+                sheet.setCaptainId(captain);
+                menu.showMatchPreview(match);
+                frame(screen);
+            }
+            ClubStyle other = sheet.getStyle() == ClubStyle.DRIBBLING ? ClubStyle.COMBINATION : ClubStyle.DRIBBLING;
+            ((VisSelectBox<ClubStyle>) root.findActor(MatchPreviewScreenTable.ORDERS_STYLE_NAME)).setSelected(other);
+            frame(screen);
+            assertEquals(other, club.getTeamSheet().getStyle(), "the card changes the team sheet itself");
+            assertEquals(LanguageModLoader.getValue(CaptainOrders.styleAnswerKey(other)),
+                    ((VisLabel) root.findActor(MatchPreviewScreenTable.ORDERS_ANSWER_NAME + 1)).getText().toString(),
+                    "the captain answers the style");
+
+            TeamShape had = sheet.getShape();
+            TeamShape shape = sheet.getShape() == TeamShape.TWO_TWO_SIX ? TeamShape.TWO_THREE_FIVE
+                    : TeamShape.TWO_TWO_SIX;
+            int men = sheet.selectedCount();
+            ((VisSelectBox<TeamShape>) root.findActor(MatchPreviewScreenTable.ORDERS_SHAPE_NAME)).setSelected(shape);
+            frame(screen);
+            assertEquals(shape, club.getTeamSheet().getShape(), "the shape on the sheet");
+            assertEquals(men, club.getTeamSheet().selectedCount(), "nobody dropped");
+            assertEquals(LanguageModLoader.getValue(CaptainOrders.shapeAnswerKey(shape)),
+                    ((VisLabel) root.findActor(MatchPreviewScreenTable.ORDERS_ANSWER_NAME + 0)).getText().toString(),
+                    "the captain answers the shape");
+            // and back to the shape it had
+            ((VisSelectBox<TeamShape>) root.findActor(MatchPreviewScreenTable.ORDERS_SHAPE_NAME)).setSelected(had);
+            frame(screen);
+            assertEquals(had, club.getTeamSheet().getShape());
+
+            // no captain: the warning on the step
+            club.getTeamSheet().setCaptainId(null);
+            menu.showMatchPreview(match);
+            frame(screen);
+            assertEquals(LanguageModLoader.getValue("hub_state_warning"),
+                    stateOf(screen, MatchHub.Step.CAPTAIN_ORDERS));
+            club.getTeamSheet().setCaptainId(captain);
+            // the committee's best eleven for the shape (everyone in position), so the step can be done
+            TeamSheets.accept(club, TeamSheets.bestSuggestion(club));
+            menu.showMatchPreview(match);
+            frame(screen);
+            TeamSheets.Check before = TeamSheets.check(club.getTeamSheet(), club);
+            assertEquals(LanguageModLoader.getValue("hub_state_to_do"), stateOf(screen, MatchHub.Step.CAPTAIN_ORDERS),
+                    "a sheet with nothing to look at: the orders are still to give " + before);
+
+            // give the orders: the card folds, the step is done (or warns for a man out of position)
+            if (root.findActor(MatchPreviewScreenTable.ORDERS_CARD_NAME) == null) {
+                press(stepButton(screen, MatchHub.Step.CAPTAIN_ORDERS));
+                frame(screen);
+            }
+            press((Button) root.findActor(MatchPreviewScreenTable.ORDERS_CONFIRM_NAME));
+            frame(screen);
+            assertNull(root.findActor(MatchPreviewScreenTable.ORDERS_CARD_NAME), "the card folds");
+            assertTrue(CaptainOrders.confirmed(club.getTeamSheet(), match), "the orders are given for this match");
+            assertEquals(LanguageModLoader.getValue("hub_state_done"), stateOf(screen, MatchHub.Step.CAPTAIN_ORDERS),
+                    "the orders are given: step 3 is done");
+
+            // a change in the team sheet editor undoes them: the step is to do again, with a line that says why
+            press(stepButton(screen, MatchHub.Step.TEAM_SHEET));
+            frame(screen);
+            assertEquals(GameScreenId.MAIN_SQUAD, current());
+            VisSelectBox<TeamShape> editorShape = null;
+            List<Actor> all = new ArrayList<>();
+            collect(root, all);
+            for (Actor a : all) {
+                if (a instanceof VisSelectBox && ((VisSelectBox<?>) a).getSelected() instanceof TeamShape) {
+                    editorShape = (VisSelectBox<TeamShape>) a;
+                }
+            }
+            assertNotNull(editorShape, "the editor's shape box");
+            TeamShape ordered = club.getTeamSheet().getShape();
+            editorShape.setSelected(ordered == TeamShape.ONE_TWO_SEVEN ? TeamShape.TWO_THREE_FIVE
+                    : TeamShape.ONE_TWO_SEVEN);
+            awaitPosted(); // the editor rebuilds on the app thread (postRunnable): let it finish first
+            frame(screen);
+            assertTrue(ordered != club.getTeamSheet().getShape(), "the editor changed the sheet");
+            press((Button) root.findActor(MainMenuManager.BACK_TO_MATCH_NAME));
+            frame(screen);
+            assertEquals(GameScreenId.MATCH_PREVIEW, current());
+            assertEquals(LanguageModLoader.getValue("hub_state_to_do"), stateOf(screen, MatchHub.Step.CAPTAIN_ORDERS),
+                    "the orders changed since: to do");
+            assertTrue(CaptainOrders.changedSince(club.getTeamSheet(), match));
+            String changedLine = LanguageModLoader.getValue("hub_orders_changed").split("\\{")[0];
+            assertNotNull(labelStartingWith(root, changedLine), "the step says the orders changed since");
+            club.getTeamSheet().reshape(ordered);
+        } finally {
+            screen.dispose();
+        }
+    }
+
+    /** waits until the runnables posted to the app thread so far have run */
+    private static void awaitPosted() {
+        java.util.concurrent.CountDownLatch done = new java.util.concurrent.CountDownLatch(1);
+        Gdx.app.postRunnable(done::countDown);
+        try {
+            assertTrue(done.await(10, java.util.concurrent.TimeUnit.SECONDS), "the app thread ran the posts");
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            throw new AssertionError(e);
+        }
+    }
+
+    private static VisLabel labelStartingWith(Group root, String start) {
+        List<Actor> all = new ArrayList<>();
+        collect(root, all);
+        for (Actor a : all) {
+            if (a instanceof VisLabel && ((VisLabel) a).getText().toString().startsWith(start)) {
+                return (VisLabel) a;
+            }
+        }
+        return null;
+    }
+
+    /** the state word on a step's card */
+    private static String stateOf(MainGameScreen screen, MatchHub.Step step) {
+        Group card = stepButton(screen, step).getParent();
+        assertNotNull(card);
+        for (Actor a : card.getChildren()) {
+            if (a instanceof VisLabel) {
+                return ((VisLabel) a).getText().toString();
+            }
+        }
+        return null;
     }
 
     /**
@@ -232,7 +419,7 @@ class MatchHubFlowTest {
             frame(screen);
             assertEquals(DressingRoomWord.STEADY, DressingRoomWord.wordOf(match, preston), "kept on the match");
             assertNull(screen.stage().getRoot().findActor(MatchPreviewScreenTable.WORD_CARD_NAME), "card closed");
-            assertNotNull(labelWithText(screen.stage().getRoot(), LanguageModLoader.getValue("hub_state_done")),
+            assertEquals(LanguageModLoader.getValue("hub_state_done"), stateOf(screen, MatchHub.Step.WORD_TO_MEN),
                     "step 4 done");
             assertNotNull(labelWithText(screen.stage().getRoot(), LanguageModLoader.format("hub_word_said",
                     LanguageModLoader.getValue("word_name_steady"))), "the word named on the hub");
@@ -267,17 +454,6 @@ class MatchHubFlowTest {
         return null;
     }
 
-    private static Actor labelStartingWith(Group root, String text) {
-        List<Actor> all = new ArrayList<>();
-        collect(root, all);
-        for (Actor a : all) {
-            if (a instanceof VisLabel && a.isVisible() && ((VisLabel) a).getText().toString().startsWith(text)) {
-                return a;
-            }
-        }
-        return null;
-    }
-
     private static void assertHub(MainGameScreen screen, String when) {
         assertEquals(GameScreenId.MATCH_PREVIEW, current(), when + ": the hub");
         for (MatchHub.Step step : MatchHub.Step.values()) {
@@ -293,6 +469,24 @@ class MatchHubFlowTest {
 
     private static Button stepButton(MainGameScreen screen, MatchHub.Step step) {
         return screen.stage().getRoot().findActor(MatchPreviewScreenTable.HUB_STEP_NAME + step.name());
+    }
+
+    private static String stateText(MainGameScreen screen, MatchHub.Step step) {
+        Actor a = screen.stage().getRoot().findActor(MatchPreviewScreenTable.HUB_STATE_NAME + step.name());
+        assertNotNull(a, "state of " + step);
+        return ((com.kotcrab.vis.ui.widget.VisLabel) a).getText().toString();
+    }
+
+    private static int countStars(Group group) {
+        List<Actor> all = new ArrayList<>();
+        collect(group, all);
+        int n = 0;
+        for (Actor a : all) {
+            if (a instanceof com.rndmodgames.futtoboru.tables.recruitment.StarRating) {
+                n++;
+            }
+        }
+        return n;
     }
 
     /** a press as the player makes it: a disabled button does nothing */

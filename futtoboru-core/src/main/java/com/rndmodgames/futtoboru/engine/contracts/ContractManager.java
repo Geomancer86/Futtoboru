@@ -243,6 +243,81 @@ public class ContractManager {
     }
 
     /**
+     * RET-02d "Offer what he asks": retained at his asking wage for next season and the summer pay he has now (what
+     * his answer weighs the offer against, so he wants nothing more), as a draft. An amateur is asked to stay on
+     * expenses. Nothing changes once he accepted or while the terms are with him.
+     *
+     * @return true when the draft changed
+     */
+    public boolean offerAsking(Club club, PlayerContract c) {
+        SaveGame g = game();
+        if (c == null || g == null || c.getAnswer() == PlayerContract.Answer.ACCEPTED || isSentAndWaiting(c)) {
+            return false;
+        }
+        c.setRetain(PlayerContract.Retain.RETAINED);
+        if (c.isAmateur()) {
+            c.setOfferedWage(c.getWeeklyWage());
+            c.setOfferedSummerWage(c.getSummerWage());
+        } else {
+            Player p = playerOf(club, c);
+            ContractBand band = bandOf(club, runningSeason(g) + 1);
+            BigDecimal asking = p != null && g.getGameDate() != null
+                    ? ContractTerms.askingWage(p, band, g.getGameDate().toLocalDate()) : c.getWeeklyWage();
+            c.setOfferedWage(asking);
+            c.setOfferedSummerWage(c.getSummerWage());
+        }
+        c.setAnswer(null);
+        c.setOfferSentDate(null);
+        return true;
+    }
+
+    /**
+     * RET-02d "Withdraw": the drafted terms are torn up and he is undecided again (the committee decides him on 1 May
+     * if nothing more is done). Not once he accepted or while the terms are with him.
+     */
+    public boolean withdraw(PlayerContract c) {
+        if (c == null || c.getAnswer() == PlayerContract.Answer.ACCEPTED || isSentAndWaiting(c)) {
+            return false;
+        }
+        c.setRetain(null);
+        c.setOfferedWage(null);
+        c.setOfferedSummerWage(null);
+        c.setAnswer(null);
+        c.setOfferSentDate(null);
+        c.setRefusalReason(null);
+        return true;
+    }
+
+    /**
+     * RET-02d "Meet his terms": a man who declined for money gets the shillings a week he said he wants more added
+     * to the wage offered, as a new draft. Nothing for a man who named no sum (terms elsewhere) or did not decline.
+     *
+     * @return the shillings added (0: nothing changed)
+     */
+    public int meetHisTerms(Club club, PlayerContract c) {
+        SaveGame g = game();
+        if (c == null || g == null || c.getAnswer() != PlayerContract.Answer.DECLINED || c.isAmateur()
+                || c.getRetain() != PlayerContract.Retain.RETAINED) {
+            return 0;
+        }
+        Player p = playerOf(club, c);
+        if (p == null || g.getGameDate() == null) {
+            return 0;
+        }
+        BigDecimal asking = ContractTerms.askingWage(p, bandOf(club, runningSeason(g) + 1),
+                g.getGameDate().toLocalDate());
+        int more = ContractTerms.wantsMore(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking);
+        if (more <= 0) {
+            return 0;
+        }
+        c.setOfferedWage(ContractBand.ofShillings(ContractBand.shillings(c.getOfferedWage()) + more));
+        c.setAnswer(null);
+        c.setOfferSentDate(null);
+        c.setRefusalReason(null);
+        return more;
+    }
+
+    /**
      * RET-02c: "Follow the trainer" / "Follow the committee" on the open list: every undecided man of the club gets
      * that voice's choice as a draft (nothing is sent). Nothing changes outside 16-30 April.
      *

@@ -125,6 +125,7 @@
     "col.label": 150,
     "col.wide": 200,
     "col.club": 250,
+    "col.candidate.trainer": 236,
     "col.xwide": 300,
     "col.score": 60,
     "panel.list": 560,

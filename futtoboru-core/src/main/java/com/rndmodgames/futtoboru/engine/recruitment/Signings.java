@@ -311,6 +311,11 @@ public final class Signings {
             offer.setSigningOnPence(0);
         } else {
             offer.setExpensesPence(0);
+            // FIX-RED: an offer sent before the committee's first day (a new game's day one) went to a vote of nobody,
+            // an automatic 0-1; the committee is made here as its first day would make it (same seeded members)
+            if (root != null && game.getGameDate() != null) {
+                com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensure(game, club, root);
+            }
             Committee.WageDecision vote = Committee.approveWage(game, club, Shortlists.pounds(offer.getWeeklyPence()));
             if (vote.voted() && Shortlists.isHuman(game, club)) {
                 post(game, club, now, MSG_VOTE, LanguageModLoader.format("signing_vote_title",
@@ -402,6 +407,7 @@ public final class Signings {
             return;
         }
         Registrations.daily(game, now, root);
+        Trials.daily(game, now); // SCT-02: a trial whose friendly was called off lapses
         answerDue(game, now, root);
         Poaching.daily(game, now, root);
         if (now.getDayOfWeek() == DayOfWeek.MONDAY) {
@@ -575,8 +581,9 @@ public final class Signings {
             if (best == null) {
                 continue;
             }
-            if (WatchTrips.trainerWatches(game, club, best, now, root, judges)) {
-                continue; // SCT-01 (D31): the trainer goes to see his first choice; the offer follows his report
+            if (Trials.aiTrial(game, club, best, now, root, judges)
+                    || WatchTrips.trainerWatches(game, club, best, now, root, judges)) {
+                continue; // SCT-02/SCT-01 (D31): a trial in a friendly, else the trainer goes; the offer follows
             }
             RandomSource rng = root.fork("recruit:ai-sign:" + club.getId() + ":" + day);
             Offer last = lastOffer(game, club.getId(), best.getId());
