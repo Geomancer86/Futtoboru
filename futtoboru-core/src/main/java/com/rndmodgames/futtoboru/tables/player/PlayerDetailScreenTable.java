@@ -124,16 +124,18 @@ public class PlayerDetailScreenTable extends VisTable {
         buildSeasonSection();
         contentTable.row();
 
-        // details: the facts on the left, the contract and languages stacked on the right
+        // details: the facts, then the contract and languages under them (TEST-01: side by side they ran 190 px
+        // past a 1280x720 window)
         VisTable details = new VisTable(true);
         target = details;
         buildInfoSection();
+        details.row();
         VisTable side = new VisTable(true);
         target = side;
         buildContractSection();
         side.row();
         buildLanguagesSection();
-        details.add(side).left().top();
+        details.add(side).left().top().growX();
         target = contentTable;
         contentTable.add(details).left().top();
         contentTable.row();
