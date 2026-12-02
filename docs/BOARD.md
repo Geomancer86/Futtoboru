@@ -9,8 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| GATE-02a AI clubs raise and lower gate prices; holiday and cup prices (no season tickets: D25 keeps them out) (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/GATE-02a` | 2026-12-02 |
-| MOR-02 the unhappy man asks for his release or goes home, with his reason; answer by letter (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/MOR-02` | 2026-12-02 |
+| FIX-LEDGER EconomySeasonTests red: balance change ≠ income − expenses by 0.75/1.25 (DIS-01 fine and/or other one-offs not in the test ledger); D31 | BOOK3PRO | `b3/FIX-LEDGER` | 2026-12-02 |
+| SCT-02 a trial in a practice match on the instant result (R-FUT-D27 = A) | BOOK3PRO | `b3/SCT-02` | 2026-12-02 |
 | WS lane: RET-02d every retained-list press visibly does something (terms panel, band bar, year cost, likely answer, Send count) — PT1-10 | WORKSTATION | `ws/RET-02d` | 2026-12-02 |
 | WS lane: MD-01a match hub: the preview's four steps, a way back from each (PT1-07) | WORKSTATION | `ws/MD-01a` | 2026-12-02 |
 | WS lane: MD-01f+g scoreboard on the minute ticker and result, reporter and crowd voices (default engine, PT1-12) | WORKSTATION | `ws/MD-01fg` | 2026-12-02 |
