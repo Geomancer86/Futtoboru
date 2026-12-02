@@ -1,0 +1,117 @@
+[
+ {
+  "id": "nueva-chicago",
+  "name": "Nueva Chicago",
+  "fullName": "Club Atlético Nueva Chicago",
+  "founded": 1911,
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Nueva_Chicago",
+   "https://en.wikipedia.org/wiki/1925_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-103: founded 1 Jul 1911 in Mataderos, Buenos Aires, by Benjamín Picazza, Carlos Rodríguez (goalkeeper and first president), Felipe Maglio, José Varela, Cristóbal Cambiazo, Sergio Varela, Antonio Carini and Gastón Lespy as Los Unidos de Nueva Chicago; green and black. Played at Piedrabuena y Campana from 1913. Joined the AFA in 1913 (debut 13 Apr, 0-2 v Argentino de Lomas B), promoted to the Segunda in 1915, to the Primera on 30 Nov 1919 (4-0 at Argentinos Juniors), Primera debut 1920. Fourth in 1921, runner-up of the Copa Competencia Jockey Club 1921 (lost to Sportivo Barracas). 1925: level with Huracán on 38 points; the playoff (en: 22 Aug 1925; es Wikipedia: 26 Aug 1926, a date conflict) at Sportivo Barracas ended 1-1 with Nueva Chicago leaving the field, the title was awarded to Huracán."
+ },
+ {
+  "id": "sportivo-barracas",
+  "name": "Sportivo Barracas",
+  "fullName": "Club Sportivo Barracas",
+  "founded": 1913,
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Sportivo_Barracas",
+   "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-103: founded 30 Oct 1913 in Barracas, Buenos Aires, led by Antonio Albelleyra, first as a rowing club; blue and white. Rented its first field from Club Riachuelo (Iriarte y Santa Elena); stadium inaugurated 11 Jun 1920 (capacity about 37,000, lost in 1942). Won its division in 1916 and was promoted to the Primera (5th in 1917 and 1918). Won the Copa Competencia Jockey Club 1921 (2-1 v Nueva Chicago). Hosted the whole 1921 Copa América and two matches in 1925; the 1923 Boca-Huracán deciding match was played there (Boca 2-0). Third in 1923 (40 points), sixth in 1924, ninth in 1925. In 1924 Argentina-Uruguay (Olympic champions) was postponed four days because the crowd exceeded the ground; Onzari scored the first valid corner-kick goal."
+ },
+ {
+  "id": "colon-santa-fe",
+  "name": "Colón (Santa Fe)",
+  "fullName": "Club Atlético Colón",
+  "founded": 1905,
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Col%C3%B3n"
+  ],
+  "notes": "R-103: founded 5 May 1905 in Santa Fe as Colón Foot-Ball Club by a group of boys aged 8-14 including Ernesto and Adolfo Celli, Atilio Badalini, Ricardo and Guillermo Cullen Funes, Geadá Montenegro and the Rebecchi brothers; red and black; first president the governor Rodolfo Freyre. Affiliated to the Liga Santafesina in 1912; league titles in 1913, 1914, 1916, 1918, 1922, 1923, 1924 and 1925; name Club Atlético Colón from 1920. First international friendlies in 1922 (beat Peñarol 2-1). Not the Colón of Montevideo (colon-montevideo)."
+ },
+ {
+  "id": "central-cordoba-rosario",
+  "name": "Central Córdoba (Rosario)",
+  "fullName": "Club Atlético Central Córdoba",
+  "founded": 1906,
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Rosario)"
+  ],
+  "notes": "R-103: founded 20 Oct 1906 in Rosario by railway workers as Ferrocarril Córdoba y Rosario (after The Cordoba and Rosario Railway); blue and red, adopted on 15 Oct 1914; renamed Club Atlético Ferrocarril Central Córdoba in 1914. Stadium at Virasoro y Juan Manuel de Rosas, named after Gabino Sosa since 1969. Sosa and Vicente Aguirre appear in the Argentina XIs of 1921-24 with this club."
+ },
+ {
+  "id": "argentinos-juniors",
+  "name": "Argentinos Juniors",
+  "fullName": "Asociación Atlética Argentinos Juniors",
+  "founded": 1904,
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Atl%C3%A9tica_Argentinos_Juniors",
+   "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-103: founded 15 Aug 1904 in La Paternal, Buenos Aires, by friends led by Leandro Ravera Bianchi (first president), as Argentinos Unidos de Villa Crespo, shortened to Argentinos Juniors; red and white (green and white before, as Mártires de Chicago). Won the first Liga Central championship in 1905, Segunda 1911, Intermedia 1912, promoted to the Primera by a reduced tournament in 1921. Sixth in 1922 (AFA), eighth in 1923, twelfth in 1924, 22nd in 1925. Settled in La Paternal in 1925 (new stadium for about 10,000). Iribarren and Vaccaro in the Argentina XIs of 1923-25."
+ },
+ {
+  "id": "talleres-cordoba",
+  "name": "Talleres (Córdoba)",
+  "fullName": "Club Atlético Talleres",
+  "founded": 1913,
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+  ],
+  "notes": "R-103: founded 12 Oct 1913 (first meeting 4 Oct) in Córdoba by workers of the Ferrocarril Central Córdoba workshops: Tomás Lawson (first president), Ángel Savatelli, the writer Juan Filloy and José María Sánchez; first Atlético Talleres Central Córdoba, merged with Olimpo Infantil in 1913, Talleres from 1918. Blue-and-white stripes copied from Blackburn Rovers. Liga Cordobesa champion 1915, 1916 (as Central Córdoba) and 1918. Barrio Jardín stadium opened in 1931. Manuel Dellavalle appears with the club in the Argentina XIs of 1921-22."
+ },
+ {
+  "id": "bella-vista-montevideo",
+  "name": "Bella Vista (Montevideo)",
+  "fullName": "Club Atlético Bella Vista",
+  "founded": 1920,
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Bella_Vista",
+   "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1923",
+   "https://es.wikipedia.org/wiki/Jos%C3%A9_Nasazzi"
+  ],
+  "notes": "R-103: founded 4 Oct 1920 in Montevideo (assembly called by Ramón Salgado, Vicente Zibechi and Félix Nario); yellow and white. First official match 17 Apr 1921 (3-1 v Racing), Divisional Extra champion 1921. Debuted in the Primera in 1923 (the 1923 league page: promoted from the Intermedia) and finished third (30 points); runner-up in 1924 (37 points, behind Nacional). The club page gives 1922 as the promotion year and Nasazzi's debut; José Nasazzi (1922-25) and José Leandro Andrade played for it."
+ },
+ {
+  "id": "rampla-juniors-montevideo",
+  "name": "Rampla Juniors",
+  "fullName": "Rampla Juniors Fútbol Club",
+  "founded": 1914,
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Rampla_Juniors",
+   "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1923"
+  ],
+  "notes": "R-103: founded 7 Jan 1914 in the Aduana area (Ciudad Vieja) of Montevideo; green and red; moved to Villa del Cerro in 1919. Intermedia champion 1921, Primera debut 1922 (third), runner-up 1923 (34 points), third 1924 (29). Estadio Olímpico Pedro Arispe inaugurated on 30 Dec 1923. Pedro Arispe captained the 1927 champions."
+ },
+ {
+  "id": "charley-montevideo",
+  "name": "Charley",
+  "fullName": "Charley Football Club",
+  "founded": 1914,
+  "country": "uruguay",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Charley_Football_Club",
+   "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1924"
+  ],
+  "notes": "R-103: founded 12 Feb 1914; white and sky blue. Won the Intermedia in 1916, played the Primera 1917-24 near the bottom (best 8th in 1917; 9th 1921, 11th 1922, 11th 1923, 12th and last 1924 with 1 point). Fielded a B team in the FUF during the split. Pedro Petrone played for Charley until the 1923-24 seasons (still in its colours at the 1923 Copa América; listed Charley in the May 1924 Olympic squad)."
+ }
+]
