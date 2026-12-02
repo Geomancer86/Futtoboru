@@ -32,7 +32,7 @@ public final class Trials {
 
     public static final String MSG_TRIAL = "RECRUIT_TRIAL_MARK";
     /** a trial must be in a friendly within this many days (placeholder, D30) */
-    public static final int WINDOW_DAYS = 14;
+    public static final int WINDOW_DAYS = 28; // PT-FIX-RECRUIT: 14 left the button grey almost always (friendlies are arranged later)
     /** mark = BASE + SPAN * ability, then +-NOISE, in marks out of ten (placeholder, D30) */
     static final double BASE = 3.5;
     static final double SPAN = 5.0;
@@ -91,6 +91,30 @@ public final class Trials {
             }
         }
         return best;
+    }
+
+    /**
+     * PT-FIX-RECRUIT: why the "Offer a trial" button is off for this man, as a bundle key, or null when it is on:
+     * {@code trial_own_man}, {@code trial_taken} (a friendly is near but already has a trialist) or {@code trial_none}.
+     */
+    public static String whyNot(SaveGame game, Club club, Player man, LocalDateTime now) {
+        if (man == null || club == null || owns(club, man)) {
+            return "trial_own_man";
+        }
+        if (nextFriendly(game, club, now) != null) {
+            return null;
+        }
+        if (club.getScheduledMatches() != null) {
+            for (Match m : club.getScheduledMatches()) {
+                if (m != null && m.getMatchType() != null && m.getMatchType() == Match.FRIENDLY_MATCH
+                        && !Boolean.TRUE.equals(m.getIsPlayed()) && m.getMatchDateTime() != null && m.getId() != null
+                        && m.getMatchDateTime().isAfter(now) && !m.getMatchDateTime().isAfter(now.plusDays(WINDOW_DAYS))
+                        && taken(game, club, m)) {
+                    return "trial_taken";
+                }
+            }
+        }
+        return "trial_none";
     }
 
     private static boolean taken(SaveGame game, Club club, Match m) {

@@ -53,12 +53,11 @@ public final class TrialControl {
         }
         Match friendly = Trials.nextFriendly(save, club, today);
         VisTextButton button = new VisTextButton(LanguageModLoader.getValue("trial_button"));
-        button.setDisabled(friendly == null || isOwnMan(save, man));
-        if (friendly == null) {
+        String why = Trials.whyNot(save, club, man, today);
+        button.setDisabled(why != null || friendly == null);
+        if (why != null) {
             // TEST-01 sweep: the reason on the disabled button's tooltip; as a label it widened every candidate row
-            com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, "trial_none");
-        } else if (isOwnMan(save, man)) {
-            com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, "trial_own_man");
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, why);
         }
         button.addListener(new ChangeListener() {
             @Override

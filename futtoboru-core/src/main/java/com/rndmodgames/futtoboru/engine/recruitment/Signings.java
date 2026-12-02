@@ -58,6 +58,8 @@ public final class Signings {
     // results of send()
     public static final String SENT = "sent";
     public static final String GONE = "gone";
+    /** a counter-offer the committee voted down, sent instead at the wage the secretary may agree alone */
+    public static final String SENT_BAND = "sent_band";
     public static final String TOO_YOUNG = "too_young";
     public static final String WAITING = "waiting";
     public static final String NO_PROFESSIONALS = "no_professionals";
