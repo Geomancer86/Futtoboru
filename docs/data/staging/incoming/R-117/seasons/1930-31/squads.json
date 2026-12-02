@@ -1,0 +1,36 @@
+[
+  {
+    "club": "celtic",
+    "players": [
+      "alec-thomson-1901",
+      "bertie-thomson-1907",
+      "billy-cook-1865-2",
+      "charlie-napier-1910",
+      "chic-geatons-1907",
+      "jimmy-mcgrory-1904",
+      "jimmy-mcstay-1893",
+      "john-thomson-1909",
+      "peter-mcgonagle-1865",
+      "peter-scarff-1908",
+      "peter-wilson-1905"
+    ],
+    "notes": "R-117: the 11 men of the 1931 Scottish Cup final and replay (XI unchanged); not a full squad. Source: https://en.wikipedia.org/wiki/1931_Scottish_Cup_final"
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "allan-craig-1865",
+      "allan-mcclory-1865",
+      "bob-ferrier-1899",
+      "george-stevenson-1905",
+      "hugh-wales-1910",
+      "john-johnman-1865",
+      "john-mcmenemy-1908",
+      "john-murdoch-1901",
+      "sandy-hunter-1865",
+      "willie-macfadyen-1904",
+      "willie-telfer-1909"
+    ],
+    "notes": "R-117: the 11 men of the 1931 Scottish Cup final and replay (XI unchanged); not a full squad. Source: https://en.wikipedia.org/wiki/1931_Scottish_Cup_final"
+  }
+]
