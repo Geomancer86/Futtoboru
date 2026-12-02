@@ -64,14 +64,13 @@ public class MatchResultScreenTable extends VisTable {
     public void setSelectedMatch(Match match) {
         this.selectedMatch = match;
         this.olderEngineNote = false;
-        this.ticker = null;
+        this.tickerFlow.select();
     }
 
     // ------------------------------------------------------------------ CMP-01: the minute ticker
 
-    /** Set by Play match: the next build tells the result minute by minute before the report. */
-    private boolean tickerNext;
-    private MinuteTicker ticker;
+    /** When a build shows the ticker (PT1-11: it survives the re-parent into the content scroll pane). */
+    private final TickerFlow tickerFlow = new TickerFlow();
     private VisLabel tickerScore;
     private VisLabel tickerMinute;
     private VisTable tickerLines;
@@ -79,19 +78,17 @@ public class MatchResultScreenTable extends VisTable {
 
     /** CMP-01: the next build (the match just played) starts with the minute ticker. */
     public void playTickerNext() {
-        this.tickerNext = true;
+        tickerFlow.playNext();
     }
 
     /** @return true while the ticker runs (tests and the top bar) */
     public boolean tickerRunning() {
-        return ticker != null && !ticker.finished();
+        return tickerFlow.running();
     }
 
     /** CMP-01: one press: the final score and the report. */
     public void skipTicker() {
-        if (ticker != null) {
-            ticker.skip();
-            ticker = null;
+        if (tickerFlow.skip()) {
             updateDynamicComponents();
         }
     }
@@ -141,6 +138,7 @@ public class MatchResultScreenTable extends VisTable {
     }
 
     private void refreshTicker() {
+        MinuteTicker ticker = tickerFlow.ticker();
         if (ticker == null || tickerScore == null) {
             return;
         }
@@ -163,22 +161,10 @@ public class MatchResultScreenTable extends VisTable {
     @Override
     public void act(float delta) {
         super.act(delta);
-        if (ticker != null) {
-            ticker.advance(delta);
-            if (ticker.finished()) {
-                ticker = null;
-                updateDynamicComponents(); // the final score is the report's header
-            } else {
-                refreshTicker();
-            }
-        }
-    }
-
-    @Override
-    protected void setStage(com.badlogic.gdx.scenes.scene2d.Stage stage) {
-        super.setStage(stage);
-        if (stage == null) {
-            ticker = null; // left the screen: the next visit shows the report
+        if (tickerFlow.advance(delta)) {
+            updateDynamicComponents(); // the final score is the report's header
+        } else if (tickerFlow.running()) {
+            refreshTicker();
         }
     }
 
@@ -232,15 +218,12 @@ public class MatchResultScreenTable extends VisTable {
         MatchReport report = MatchReport.of(game.getSession().getGame(), match);
 
         // CMP-01: right after Play match the score builds minute by minute first (stored goal minutes only)
-        if (tickerNext) {
-            tickerNext = false;
-            ticker = report.isMinutesKnown() ? new MinuteTicker(tickerGoals(report)) : null;
-        }
-        if (ticker != null && !ticker.finished()) {
+        // PT1-11: the ticker no longer ends when the screen is re-parented (the content scroll pane wraps it right
+        // after this build, which took the stage away and dropped the ticker: Skip and Space found nothing to skip)
+        if (tickerFlow.build(() -> report.isMinutesKnown() ? new MinuteTicker(tickerGoals(report)) : null)) {
             buildTicker(homeClub, awayClub);
             return;
         }
-        ticker = null;
 
         // Format date
         DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language, not the machine's

@@ -572,9 +572,15 @@ public class MainGameMenuTable extends VisTable {
         }
     }
 
-    /** Q-01: INBOX -> DRAW (the draw button, or Space while it shows): opens the mandatory draw. */
+    /** Q-01 / PT1-08: "Make the draw" (the bar's one main button, or Space): opens the draw, or makes it there. */
     private void openMandatoryDraw() {
         Log.info(Log.UI_MENU, "MainGameMenuTable: INBOX -> DRAW button clicked");
+
+        // PT1-08: one main button: on the draw screen it makes the whole draw; once the draw is shown the button is
+        // Continue again (the draw screens mark the letter done)
+        if (mainMenuManager != null && mainMenuManager.drawAllOnScreen()) {
+            return;
+        }
         
         if (mainMenuManager != null) {
             // Find the mandatory draw message and navigate to draw screen

@@ -1380,6 +1380,21 @@ public class MainMenuManager {
         setActiveMainScreen(GameScreenId.SCHEDULE);
     }
 
+    /**
+     * PT1-08: the bar's "Make the draw" pressed while the draw screen shows: the whole draw at once.
+     *
+     * @return true when a draw screen took the press
+     */
+    public boolean drawAllOnScreen() {
+        if (navigation.current() == GameScreenId.CUP_DRAW) {
+            return cupDrawScreenTable.drawAll();
+        }
+        if (navigation.current() == GameScreenId.LEAGUE_DRAW) {
+            return leagueDrawScreenTable.drawAll();
+        }
+        return false;
+    }
+
     /** KEYS: Space skips the result's minute ticker; @return true when a ticker was running */
     public boolean skipMatchTicker() {
         if (navigation.current() == GameScreenId.MATCH_RESULT && matchResultScreenTable.tickerRunning()) {

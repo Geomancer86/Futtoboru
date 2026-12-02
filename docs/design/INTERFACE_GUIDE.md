@@ -24,7 +24,7 @@ The in-game screen (`MainGameScreen`) has three parts:
 
 | Part | What is in it |
 |---|---|
-| Top bar (`MainGameMenuTable`) | Back (left, only when there is somewhere to go back to) · Options box · date and time · the one action button (Continue / Match Preview / Match Result / "Inbox: Make the Draw") with the busy bar under it |
+| Top bar (`MainGameMenuTable`) | Back (left, only when there is somewhere to go back to) · Options box · date and time · the one action button (Continue / Match Preview / Match Result / "Make the draw", which turns back into Continue once the draw is shown) with the busy bar under it |
 | Left menu (`MainMenuManager`, `MenuEntries`) | One toggle button per entry, grouped by separators; the entry of the screen shown is highlighted (orange), drill-downs keep their entry highlighted |
 | Content | One `*ScreenTable` at a time. It starts at the **top**, and when it has no scroll pane of its own `MainMenuManager.fitContent` puts it in a vertical scroll pane. Content that is too wide scrolls sideways (`UiScale.newWideOverflowScrollPane`) |
 
