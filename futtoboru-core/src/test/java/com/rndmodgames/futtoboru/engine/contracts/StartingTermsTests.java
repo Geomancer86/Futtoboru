@@ -133,4 +133,17 @@ class StartingTermsTests extends BaseTest {
         // was GBP 34.45 a week (32 paid men): 35 weeks of it took more than twice the club's gates
         assertTrue(bill.compareTo(means.add(new BigDecimal("2"))) <= 0, "Stoke's bill " + bill + ", means " + means);
     }
+
+    /** FIX-DEBT: a club outside the League (no ground means) is held to what its books carry; none without books */
+    @Test
+    void engagingMeansAreTheBooksWhenTheGroundSetsNone() {
+        Club c = club(12, 3000, 10);
+        java.time.LocalDate may = com.rndmodgames.futtoboru.engine.finances.ClubBooksTests.MAY_DAY;
+        assertEquals(null, StartingTerms.engagingMeans(null, c, 1889, may));
+        com.rndmodgames.futtoboru.engine.finances.ClubBooksTests.booked(c, 0, -60, 6, 0);
+        c.setClubBalance(new BigDecimal("-60"));
+        BigDecimal books = com.rndmodgames.futtoboru.engine.finances.ClubBooks.means(c, may);
+        assertEquals(0, books.compareTo(StartingTerms.engagingMeans(null, c, 1889, may)));
+        assertTrue(books.compareTo(new BigDecimal("6")) < 0, "a loss and a debt: less than last year's 6: " + books);
+    }
 }

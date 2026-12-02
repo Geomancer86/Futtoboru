@@ -216,7 +216,10 @@ Checked against the code on `b3/DOC-03-council-docs` (cut from develop 33db717f)
   champion's share of points (D36 review) as invariants in the same slice (done, placeholder bounds in `SoakTests`:
   at most half the clubs in debt at a rollover; champion 0.50-0.97 of the possible points). First finding: the
   share of clubs in debt grows every season on every seed (about 13/35 after 1888-89, 19-20/35 after 1889-90,
-  24-27/35 after 1892-93), so the bound fails from season 2 until the club economy is fixed (D31). **Checks:** one daily run on the
+  24-27/35 after 1892-93), so the bound failed from season 2 until the club economy was fixed (D31). FIX-DEBT (2026-12-02): the cause was that no
+  club ever matched its wage bill to its books (non-League clubs had no means at all, an AI club following its trainer
+  offered asking wages); now the retained list and the May signings fit the last year's books and the guarantors pay
+  in at the season's end: 4-14/35 in debt at every rollover of 8 seeds x 3 seasons, falling after season 1. **Checks:** one daily run on the
   current SHA is green; `green/develop` moves; the rule text is the same in CLAUDE.md, BUILD.md, CODE_GUIDE.md.
   **Size:** M (Jenkinsfile; not a code lane).
 

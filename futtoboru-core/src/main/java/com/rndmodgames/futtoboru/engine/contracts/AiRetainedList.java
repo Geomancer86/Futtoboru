@@ -102,7 +102,15 @@ public final class AiRetainedList {
                 out.add(new Choice(a, Followed.TRAINER, a.trainer()));
             }
         }
-        FollowAdvice.apply(advice, true, view.band(), day);
+        FollowAdvice.Result followed = FollowAdvice.apply(advice, true, view.band(), day);
+        // FIX-DEBT (D31): the committee still holds the purse: the trainer's offers fit the club's means
+        List<PlayerContract> offers = new ArrayList<>();
+        for (Advice a : advice) {
+            if (followed.kept().contains(a.player())) {
+                offers.add(a.contract());
+            }
+        }
+        CommitteeView.trimOffers(club, offers, view.means());
         return new Decision(Followed.TRAINER, out);
     }
 }

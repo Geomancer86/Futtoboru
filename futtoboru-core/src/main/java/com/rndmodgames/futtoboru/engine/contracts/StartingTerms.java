@@ -13,6 +13,7 @@ import com.rndmodgames.futtoboru.data.ContractType;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.engine.finances.ClubBooks;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
@@ -130,6 +131,21 @@ public final class StartingTerms {
         }
         int cut = Math.max(1, (int) Math.round(ContractBand.shillings(summer) * share));
         return ContractBand.ofShillings(Math.min(cut, ContractBand.shillings(cutWage) - 1)); // summer pay stays lower
+    }
+
+    /**
+     * FIX-DEBT (D31): what the committee may spend on its men a playing week in the season it engages them for, on
+     * {@code day} (its retained list, the rollover's signings): the ground's means ({@link #meansOf}) and what the
+     * last year's books carry ({@link ClubBooks#means}), the lower of the two; null when neither sets a limit. Any
+     * club, the player's and the AI's alike.
+     */
+    public static BigDecimal engagingMeans(SaveGame g, Club club, int season, java.time.LocalDate day) {
+        BigDecimal ground = meansOf(g, club, season);
+        BigDecimal books = ClubBooks.means(club, day);
+        if (ground == null) {
+            return books;
+        }
+        return books == null ? ground : ground.min(books);
     }
 
     /**
