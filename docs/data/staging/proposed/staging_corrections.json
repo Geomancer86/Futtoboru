@@ -88545,5 +88545,19 @@
     ],
     "notes": "R-247: the Central Español page (already a source of this record) prints Central Football Club 1905-1971, Central Español Fútbol Club from 1971; the 'Central Español' of the R-243 Uruguay 1999-2002 tables is this club. Ground Estadio Parque Palermo, opened 31 October 1937 (capacity 4,072 infobox, 6,500 text).",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "ricardinho-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1976-05-23",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2000_FIFA_Club_World_Championship_final",
+      "https://en.wikipedia.org/wiki/Ricardinho_(footballer,_born_May_1976)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-251: in the XI or bench of the 2000 FIFA Club World Championship final (Corinthians v Vasco da Gama, 14 Jan 2000). Birth date from Wikidata (SPARQL: exact English label, with a Corinthians / Vasco da Gama entry in the man's club list), article as cited; read through the fetch tool. Placeholder 1865 birth replaced by the Wikidata birth date (exact label + club in the man's club list).",
+    "applied": true
   }
 ]

@@ -28,3 +28,13 @@ Validated: `python tools/data/staging.py validate --incoming R-251` -> 0 errors.
 1. Club pages (en + es) for Corinthians, Vasco da Gama, Necaxa, Pachuca, Toluca, Santos Laguna, Morelia, Kashima, Shimizu, Suwon, Seongnam, Hearts of Oak, Raja and the MLS clubs not staged, then births for MLS Cup XIs via Wikidata.
 2. J.League and K League full tables, Emperor's Cup, Israeli tables.
 3. AFCON/Asian Cup squads pages for births of the finalists.
+
+## Fold (R-251, 2026-12-02)
+- `incoming/R-251/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 419 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 51 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
