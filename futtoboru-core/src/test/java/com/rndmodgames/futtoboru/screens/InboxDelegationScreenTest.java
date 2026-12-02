@@ -158,6 +158,44 @@ class InboxDelegationScreenTest {
         }
     }
 
+    @Test
+    void theResponsibilitiesCardLetsTheCommitteeBeChosen() {
+        // DELEG-02: committee men are not persons, but a category may still be handed to the committee as a role
+        Club mine = game.getCurrentClub();
+        Person trainer = StaffRoles.trainerOf(game, mine);
+        assertNotNull(trainer, "the club has a trainer page to manage responsibilities on");
+        Stage stage = stageOf(SIZES[0]);
+        try {
+            VisTable card = ResponsibilitiesCard.of(game, trainer, root, () -> {
+            });
+            assertNotNull(card, "the card builds");
+            stage.addActor(card);
+            stage.act(0f);
+            // friendly invitations may only go to the committee: the committee control is offered on the card
+            assertNotNull(deepFind(card, ResponsibilitiesCard.ASSIGN_COMMITTEE_NAME + "FRIENDLY_INVITATION"),
+                    "the committee can be handed the friendly invitations");
+            assertTrue(card.getPrefWidth() <= stage.getWidth() + 1, "the card fits the window");
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    private static com.badlogic.gdx.scenes.scene2d.Actor deepFind(com.badlogic.gdx.scenes.scene2d.Group g,
+            String name) {
+        for (com.badlogic.gdx.scenes.scene2d.Actor a : g.getChildren()) {
+            if (name.equals(a.getName())) {
+                return a;
+            }
+            if (a instanceof com.badlogic.gdx.scenes.scene2d.Group) {
+                com.badlogic.gdx.scenes.scene2d.Actor found = deepFind((com.badlogic.gdx.scenes.scene2d.Group) a, name);
+                if (found != null) {
+                    return found;
+                }
+            }
+        }
+        return null;
+    }
+
     private static boolean hasDelegateButton(VisTable picker) {
         return deepFindPrefix(picker, InboxDelegationActions.DELEGATE_NAME);
     }

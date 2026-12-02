@@ -226,7 +226,18 @@ public class FriendlyArranger {
      * @return {@link Reason#NONE} when the answer was taken, else why the friendly could not be fixed
      */
     public static Reason answerInvitation(SaveGame game, Long matchId, boolean accept) {
-        if (game == null || matchId == null || game.getAllClubs() == null) {
+        return answerInvitation(game, game != null ? game.getCurrentClub() : null, matchId, accept);
+    }
+
+    /**
+     * DELEG-02: the same, for a named invited club rather than always the player's. So a delegate's chooser can settle
+     * an invitation for the club it belongs to — the player's inbox or an AI club's desk alike (D31, one path). The
+     * proposer and match are found by id; {@code manager} is the invited club that is answering.
+     *
+     * @return {@link Reason#NONE} when the answer was taken, else why the friendly could not be fixed
+     */
+    public static Reason answerInvitation(SaveGame game, Club manager, Long matchId, boolean accept) {
+        if (game == null || manager == null || matchId == null || game.getAllClubs() == null) {
             return Reason.TOO_LATE;
         }
         Club proposer = null;
@@ -242,8 +253,7 @@ public class FriendlyArranger {
                 }
             }
         }
-        Club manager = game.getCurrentClub();
-        if (proposer == null || manager == null) {
+        if (proposer == null) {
             return Reason.TOO_LATE;
         }
         return settle(game, proposer, manager, match, accept);
