@@ -1290,5 +1290,717 @@
       "https://en.wikipedia.org/wiki/Recopa_Sudamericana"
     ],
     "notes": "R-265: LDU Quito won the 2010 Recopa Sudamericana over Estudiantes (LP), 2-1 (2-1, 0-0) on aggregate (legs as staged in the two leg events)."
+  },
+  {
+    "id": "press-20070626-copa-america-2007-group-a-uruguay-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-26",
+    "effective": "2007-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070626-copa-america-2007-group-a-uruguay-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group A: Uruguay 0-3 Peru at Estadio Metropolitano de Mérida, Mérida, 26 June 2007 (kick-off 18:05 local). Scorers: Villalta 27', Mariño 70', Guerrero 88' (89' on the es page). Referee Carlos Amarilla (Paraguay); attendance 23,000; es page: attendance 32,000."
+  },
+  {
+    "id": "press-20070626-copa-america-2007-group-a-venezuela-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-26",
+    "effective": "2007-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070626-copa-america-2007-group-a-venezuela-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group A: Venezuela 2-2 Bolivia at Estadio Polideportivo de Pueblo Nuevo, San Cristóbal, 26 June 2007 (kick-off 20:50 local). Scorers: Maldonado 20', Páez 55' (Venezuela); Moreno 38', Arce 84' (Bolivia). Referee Mauricio Reinoso (Ecuador); attendance 40,000; es page: attendance 42,000."
+  },
+  {
+    "id": "press-20070630-copa-america-2007-group-a-bolivia-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-30",
+    "effective": "2007-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070630-copa-america-2007-group-a-bolivia-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group A: Bolivia 0-1 Uruguay at Estadio Polideportivo de Pueblo Nuevo, San Cristóbal, 30 June 2007 (kick-off 16:05 local). Scorers: Sánchez 58' (Uruguay). Referee Baldomero Toledo (United States); attendance 40,000; es page: attendance 18,000."
+  },
+  {
+    "id": "press-20070630-copa-america-2007-group-a-venezuela-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-30",
+    "effective": "2007-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070630-copa-america-2007-group-a-venezuela-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group A: Venezuela 2-0 Peru at Estadio Polideportivo de Pueblo Nuevo, San Cristóbal, 30 June 2007 (kick-off 18:20 local). Scorers: Cichero 48', Arismendi 79' (Venezuela). Referee Benito Archundia (Mexico; the es page prints Armando Archundia); attendance 40,000."
+  },
+  {
+    "id": "press-20070703-copa-america-2007-group-a-peru-v-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-03",
+    "effective": "2007-07-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bolivia",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070703-copa-america-2007-group-a-peru-v-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group A: Peru 2-2 Bolivia at Estadio Metropolitano de Mérida, Mérida, 3 July 2007 (kick-off 18:35 local). Scorers: Pizarro 34', 85' (Peru); Moreno 24', Campos 45' (Bolivia). Referee Carlos Chandía (Chile); attendance 42,000; es page: attendance 31,650."
+  },
+  {
+    "id": "press-20070703-copa-america-2007-group-a-venezuela-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-03",
+    "effective": "2007-07-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070703-copa-america-2007-group-a-venezuela-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group A: Venezuela 0-0 Uruguay at Estadio Metropolitano de Mérida, Mérida, 3 July 2007 (kick-off 20:50 local). Scorers: none. Referee Carlos Simon (Brazil); attendance 42,000; es page: attendance 42,200."
+  },
+  {
+    "id": "press-20070627-copa-america-2007-group-b-ecuador-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-27",
+    "effective": "2007-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070627-copa-america-2007-group-b-ecuador-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group B: Ecuador 2-3 Chile at Polideportivo Cachamay, Ciudad Guayana, 27 June 2007 (kick-off 18:35 local). Scorers: Valencia 16', Benítez 23' (Ecuador); Suazo 20', 80', Villanueva 86' (Chile). Referee Óscar Ruiz (Colombia); attendance 35,000; pt page: attendance 45,000."
+  },
+  {
+    "id": "press-20070627-copa-america-2007-group-b-brazil-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-27",
+    "effective": "2007-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070627-copa-america-2007-group-b-brazil-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group B: Brazil 0-2 Mexico at Polideportivo Cachamay, Ciudad Guayana, 27 June 2007 (kick-off 20:50 local). Scorers: Castillo 23', Morales 28' (Mexico). Referee Sergio Pezzotta (Argentina); attendance 40,000; pt page: attendance 45,000."
+  },
+  {
+    "id": "press-20070701-copa-america-2007-group-b-brazil-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-01",
+    "effective": "2007-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070701-copa-america-2007-group-b-brazil-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group B: Brazil 3-0 Chile at Estadio Monumental de Maturín, Maturín, 1 July 2007 (kick-off 16:05 local). Scorers: Robinho 36' (penalty), 84', 87' (Brazil). Referee Carlos Torres (Paraguay); attendance 52,000; pt page: attendance 51,300."
+  },
+  {
+    "id": "press-20070701-copa-america-2007-group-b-mexico-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-01",
+    "effective": "2007-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ecuador",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070701-copa-america-2007-group-b-mexico-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group B: Mexico 2-1 Ecuador at Estadio Monumental de Maturín, Maturín, 1 July 2007 (kick-off 18:20 local). Scorers: Castillo 21', Bravo 79' (Mexico); Méndez 84' (Ecuador). Referee René Ortubé (Bolivia); attendance 52,000; pt page: attendance 51,300."
+  },
+  {
+    "id": "press-20070704-copa-america-2007-group-b-mexico-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-04",
+    "effective": "2007-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070704-copa-america-2007-group-b-mexico-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group B: Mexico 0-0 Chile at Estadio Olímpico Luis Ramos, Puerto la Cruz, 4 July 2007 (kick-off 18:35 local). Scorers: none. Referee Carlos Amarilla (Paraguay); attendance 38,000; pt page: attendance 40,000."
+  },
+  {
+    "id": "press-20070704-copa-america-2007-group-b-brazil-v-ecuador",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-04",
+    "effective": "2007-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070704-copa-america-2007-group-b-brazil-v-ecuador",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group B: Brazil 1-0 Ecuador at Estadio Olímpico Luis Ramos, Puerto la Cruz, 4 July 2007 (kick-off 20:50 local). Scorers: Robinho 56' (penalty) (Brazil). Referee Sergio Pezzotta (Argentina); attendance 38,000."
+  },
+  {
+    "id": "press-20070628-copa-america-2007-group-c-paraguay-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-28",
+    "effective": "2007-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070628-copa-america-2007-group-c-paraguay-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group C: Paraguay 5-0 Colombia at Estadio José Pachencho Romero, Maracaibo, 28 June 2007 (kick-off 18:35 local). Scorers: Santa Cruz 30', 46', 80', Cabañas 84', 88' (Paraguay). Referee Jorge Larrionda (Uruguay); attendance 34,500; pt page: attendance 40,000."
+  },
+  {
+    "id": "press-20070628-copa-america-2007-group-c-argentina-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-06-28",
+    "effective": "2007-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070628-copa-america-2007-group-c-argentina-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group C: Argentina 4-1 United States at Estadio José Pachencho Romero, Maracaibo, 28 June 2007 (kick-off 20:50 local). Scorers: Crespo 11', 60', Aimar 76', Tevez 84' (Argentina); Johnson 9' (penalty) (United States). Referee Carlos Chandía (Chile); attendance 34,500; pt page: attendance 45,080."
+  },
+  {
+    "id": "press-20070702-copa-america-2007-group-c-united-states-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-02",
+    "effective": "2007-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070702-copa-america-2007-group-c-united-states-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group C: United States 1-3 Paraguay at Estadio Agustín Tovar, Barinas, 2 July 2007 (kick-off 18:35 local). Scorers: Clark 35' (United States); Barreto 29', Cardozo 56', Cabañas 90+2' (Paraguay). Referee Víctor Rivera (Peru); attendance 28,200; pt page: attendance 28,500."
+  },
+  {
+    "id": "press-20070702-copa-america-2007-group-c-argentina-v-colombia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-02",
+    "effective": "2007-07-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070702-copa-america-2007-group-c-argentina-v-colombia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group C: Argentina 4-2 Colombia at Estadio José Pachencho Romero, Maracaibo, 2 July 2007 (kick-off 20:50 local). Scorers: Crespo 20' (penalty), Riquelme 34', 45', D. Milito 90+1' (Argentina); E. Perea 10', Castrillón 76' (Colombia). Referee Carlos Simon (Brazil); attendance 40,000; pt page: attendance 46,000."
+  },
+  {
+    "id": "press-20070705-copa-america-2007-group-c-colombia-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-05",
+    "effective": "2007-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "colombia",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070705-copa-america-2007-group-c-colombia-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group C: Colombia 1-0 United States at Estadio Metropolitano de Lara, Barquisimeto, 5 July 2007 (kick-off 18:35 local). Scorers: Castrillón 15' (Colombia). Referee Manuel Andarcia (Venezuela); attendance 37,500; pt page: Cabudare, attendance 40,300."
+  },
+  {
+    "id": "press-20070705-copa-america-2007-group-c-argentina-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-05",
+    "effective": "2007-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070705-copa-america-2007-group-c-argentina-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Group C: Argentina 1-0 Paraguay at Estadio Metropolitano de Lara, Barquisimeto, 5 July 2007 (kick-off 20:50 local). Scorers: Mascherano 79' (Argentina). Referee Jorge Larrionda (Uruguay); attendance 37,500; pt page: Cabudare, attendance 40,300."
+  },
+  {
+    "id": "press-20070707-copa-america-2007-quarter-final-venezuela-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-07",
+    "effective": "2007-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070707-copa-america-2007-quarter-final-venezuela-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Quarter-final: Venezuela 1-4 Uruguay at Estadio Polideportivo de Pueblo Nuevo, San Cristóbal, 7 July 2007 (kick-off 18:05 local). Scorers: Arango 41' (Venezuela); Forlán 38', 90+1', García 64', Rodríguez 86' (Uruguay). Referee Carlos Chandía (Chile); attendance 41,200."
+  },
+  {
+    "id": "press-20070707-copa-america-2007-quarter-final-chile-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-07",
+    "effective": "2007-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070707-copa-america-2007-quarter-final-chile-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Quarter-final: Chile 1-6 Brazil at Estadio Olímpico Luis Ramos, Puerto la Cruz, 7 July 2007 (kick-off 20:50 local). Scorers: Suazo 76' (Chile); Juan 16', Baptista 23', Robinho 27', 50', Josué 68', Vágner Love 85' (Brazil). Referee Jorge Larrionda (Uruguay); attendance 38,000."
+  },
+  {
+    "id": "press-20070708-copa-america-2007-quarter-final-mexico-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-08",
+    "effective": "2007-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070708-copa-america-2007-quarter-final-mexico-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Quarter-final: Mexico 6-0 Paraguay at Estadio Monumental de Maturín, Maturín, 8 July 2007 (kick-off 16:05 local). Scorers: Castillo 5' (penalty), 38', Torrado 27', Arce 79', Blanco 87' (penalty), Bravo 90+1' (Mexico). Referee Sergio Pezzotta (Argentina); attendance 52,000."
+  },
+  {
+    "id": "press-20070708-copa-america-2007-quarter-final-argentina-v-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-08",
+    "effective": "2007-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070708-copa-america-2007-quarter-final-argentina-v-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Quarter-final: Argentina 4-0 Peru at Estadio Metropolitano de Lara, Barquisimeto, 8 July 2007 (kick-off 18:50 local). Scorers: Riquelme 47', 85', Messi 61', Mascherano 75' (Argentina). Referee Carlos Simon (Brazil); attendance 38,800."
+  },
+  {
+    "id": "press-20070710-copa-america-2007-semi-final-uruguay-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-10",
+    "effective": "2007-07-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070710-copa-america-2007-semi-final-uruguay-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Semi-final: Uruguay 2-2 Brazil at Estadio José Pachencho Romero, Maracaibo, 10 July 2007 (kick-off 20:50 local). Scorers: Forlán 36' (41' on the es page), Abreu 69' (70') (Uruguay); Maicon 13' (12'), Baptista 41' (45') (Brazil). Brazil win 5-4 on penalties (the es and pt pages print the shoot-out as Uruguay 4, Brazil 5; the taker lists are garbled in the summary read and are not staged). Referee Óscar Ruiz (Colombia) on the es and pt pages (not stated on the en text read); attendance 46,000 (es and pt pages)."
+  },
+  {
+    "id": "press-20070711-copa-america-2007-semi-final-mexico-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-11",
+    "effective": "2007-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070711-copa-america-2007-semi-final-mexico-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Semi-final: Mexico 0-3 Argentina at Polideportivo Cachamay, Ciudad Guayana, 11 July 2007 (kick-off 20:50 local). Scorers: Heinze 45', Messi 61', Riquelme 65' (penalty) (Argentina). Referee Carlos Chandía (Chile); attendance 41,600."
+  },
+  {
+    "id": "press-20070714-copa-america-2007-third-place-uruguay-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-14",
+    "effective": "2007-07-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070714-copa-america-2007-third-place-uruguay-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Copa América 2007 (Venezuela), Third place: Uruguay 1-3 Mexico at Estadio Olímpico de la UCV, Caracas, 14 July 2007 (kick-off 17:05 local). Scorers: Abreu 22' (Uruguay); Blanco 36' (penalty), Bravo 68', Guardado 76' (Mexico). Referee Mauricio Reinoso (Ecuador); attendance 25,000."
+  },
+  {
+    "id": "press-20070715-brazil-champions-copa-america-2007",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-15",
+    "effective": "2007-07-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia",
+        "brazil",
+        "chile",
+        "colombia",
+        "ecuador",
+        "mexico",
+        "paraguay",
+        "peru",
+        "united-states",
+        "uruguay",
+        "venezuela"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070715-brazil-champions-copa-america-2007",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica",
+      "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_2007",
+      "https://pt.wikipedia.org/wiki/Copa_Am%C3%A9rica_de_2007"
+    ],
+    "notes": "R-265: Brazil won the 2007 Copa América (Venezuela, 26 June - 15 July 2007), 3-0 over Argentina in the final at Maracaibo; third place Mexico (3-1 over Uruguay at Caracas), fourth Uruguay. Top scorer and best player Robinho (6 goals), best young player Lionel Messi (as printed on the en page). Three groups of four (top two and the two best third-placed sides are not asserted; the eight quarter-finalists are as printed): Group A table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Venezuela 3 1-2-0 4:2 5; 2. Peru 3 1-1-1 5:4 4; 3. Uruguay 3 1-1-1 1:3 4; 4. Bolivia 3 0-2-1 4:5 2. Group B table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Mexico 3 2-1-0 4:1 7; 2. Brazil 3 2-0-1 4:2 6; 3. Chile 3 1-1-1 3:5 4; 4. Ecuador 3 0-0-3 3:6 0. Group C table (columns: team, played, W-D-L, GF:GA, points; recomputed from the match list - equal to the printed table): 1. Argentina 3 3-0-0 9:3 9; 2. Paraguay 3 2-0-1 8:2 6; 3. Colombia 3 1-0-2 3:9 3; 4. United States 3 0-0-3 2:8 0. Quarter-finals 7-8 July: Venezuela 1-4 Uruguay, Chile 1-6 Brazil, Mexico 6-0 Paraguay, Argentina 4-0 Peru; semi-finals 10-11 July: Uruguay 2-2 Brazil (Brazil 5-4 on penalties), Mexico 0-3 Argentina. Every match is a staged event with scorers, venue, referee and attendance (the en page is primary; the es and pt pages differ on several attendances and referees and the differences are in the match notes)."
+  },
+  {
+    "id": "press-20070715-copa-america-2007-final-brazil-v-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2007-07-15",
+    "effective": "2007-07-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20070715-copa-america-2007-final-brazil-v-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica_final",
+      "https://es.wikipedia.org/wiki/Final_de_la_Copa_Am%C3%A9rica_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Am%C3%A9rica"
+    ],
+    "notes": "R-265: Copa América 2007 final: Brazil 3-0 Argentina at Estadio José Pachencho Romero (José Encarnación Romero), Maracaibo, 15 July 2007 (17:05 UTC-4). Goals: Júlio Baptista 4', Roberto Ayala 40' (own goal; Argentina), Dani Alves 69' (Brazil). Referee Carlos Amarilla (Paraguay); assistants Wálter Rial (Uruguay) and Luis Sánchez (Venezuela), fourth official Manuel Andarcia (Venezuela) (es page); attendance 40,000 (en page), 42,000 (es page), 44,000 (es tournament page). Cards: Doni 51', Alex 37', Gilberto 54', Júlio Baptista 68', Josué 82' (yellow; Brazil); Mascherano 44', Tevez 75' (yellow; Argentina). Shirt numbers differ between the en and es pages for Doni (12 and 1); the XIs agree. Brazil XI (coach Dunga): Doni, Maicon, Alex, Juan (captain), Gilberto, Mineiro, Josué, Elano (off 34'), Júlio Baptista, Robinho (off 90'), Vágner Love (off 90'); substitutes: Dani Alves (on 34'), Fernando (on 90'), Diego (on 90'). Argentina XI (coach Alfio Basile): Roberto Abbondanzieri, Javier Zanetti, Roberto Ayala (captain), Gabriel Milito, Gabriel Heinze, Esteban Cambiasso (off 59'), Javier Mascherano, Juan Sebastián Verón (off 67'), Lionel Messi, Juan Román Riquelme, Carlos Tevez; substitutes: Pablo Aimar (on 59'), Lucho González (on 67'). "
   }
 ]
