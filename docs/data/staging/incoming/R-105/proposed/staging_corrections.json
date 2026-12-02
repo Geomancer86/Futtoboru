@@ -1,0 +1,35 @@
+[
+ {
+  "kind": "club",
+  "id": "merthyr-town",
+  "field": "country",
+  "old": "england",
+  "new": "wales",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merthyr_Town_F.C."
+  ],
+  "notes": "R-105: Merthyr Town is a Welsh club (Merthyr Tydfil / Aberdare) that played in the Southern League; R-76 staged it as england."
+ },
+ {
+  "kind": "club",
+  "id": "aberdare",
+  "field": "country",
+  "old": "england",
+  "new": "wales",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C."
+  ],
+  "notes": "R-105: Aberdare is a Welsh club (Merthyr Tydfil / Aberdare) that played in the Southern League; R-76 staged it as england."
+ },
+ {
+  "kind": "club",
+  "id": "merthyr-town",
+  "field": "notes",
+  "old": null,
+  "new": "R-76: table-only record. Division Two A 1909-10 (third, nine matches). | R-105: Founded 1908 (Southern League Division Two 1909); Division Two champions 1911-12 (the club page also says third and promoted: unsure); 12th in Division One 1912-13 (36 points); relegated 1913-14; Welsh League champions 1910-11; Football League Third Division from summer 1920 (8th in 1920-21), bottom in 1924-25, voted out in 1930 (replaced by Thames); closed 1934 (debts of 3,000 pounds). Penydarren Park.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Merthyr_Town_F.C.",
+   "https://en.wikipedia.org/wiki/1912–13_Southern_Football_League"
+  ]
+ }
+]
