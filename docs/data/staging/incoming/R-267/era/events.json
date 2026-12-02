@@ -1,0 +1,796 @@
+[
+ {
+  "id": "press-20080807-olympics-2008-men-group-a-australia-serbia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-07",
+  "effective": "2008-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080807-olympics-2008-men-group-a-australia-serbia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group A: Australia 1-1 Serbia (2008-08-07, Shanghai Stadium, Shanghai; kick-off 17:00 China Standard Time as printed). Goals: Australia: Zadkovich 69'; Serbia: Rajkovic 78'. Attendance 36,184. Referee Jerome Damon. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080807-olympics-2008-men-group-a-ivory-coast-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-07",
+  "effective": "2008-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080807-olympics-2008-men-group-a-ivory-coast-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group A: Ivory Coast 1-2 Argentina (2008-08-07, Shanghai Stadium, Shanghai; kick-off 19:45 China Standard Time as printed). Goals: Ivory Coast: Cisse 53'; Argentina: Messi 43', Acosta 86'. Attendance 43,266. Referee Wolfgang Stark. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080810-olympics-2008-men-group-a-argentina-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-10",
+  "effective": "2008-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080810-olympics-2008-men-group-a-argentina-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group A: Argentina 1-0 Australia (2008-08-10, Shanghai Stadium, Shanghai; kick-off 17:00 China Standard Time as printed). Goals: Argentina: Lavezzi 76'. Attendance 38,182. Referee Viktor Kassai. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080810-olympics-2008-men-group-a-serbia-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-10",
+  "effective": "2008-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "serbia",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080810-olympics-2008-men-group-a-serbia-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group A: Serbia 2-4 Ivory Coast (2008-08-10, Shanghai Stadium, Shanghai; kick-off 19:45 China Standard Time as printed). Goals: Serbia: Mrdakovic 16', Rakic 90'; Ivory Coast: Cisse 3', Rajkovic 24' (own goal), Kalou 70', Gervinho 90+3'. Attendance 38,320. Referee Roberto Moreno. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080813-olympics-2008-men-group-a-ivory-coast-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-13",
+  "effective": "2008-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080813-olympics-2008-men-group-a-ivory-coast-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group A: Ivory Coast 1-0 Australia (2008-08-13, Tianjin Olympic Center Stadium, Tianjin; kick-off 19:45 China Standard Time as printed). Goals: Ivory Coast: Kalou 81'. Attendance 50,437. Referee Jair Marrufo. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080813-olympics-2008-men-group-a-argentina-serbia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-13",
+  "effective": "2008-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "serbia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080813-olympics-2008-men-group-a-argentina-serbia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group A: Argentina 2-0 Serbia (2008-08-13, Beijing Workers' Stadium, Beijing; kick-off 19:45 China Standard Time as printed). Goals: Argentina: Lavezzi 13' (pen.), Buonanotte 84'. Attendance 53,668. Referee Abdullah Al Hilali. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080807-olympics-2008-men-group-b-japan-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-07",
+  "effective": "2008-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080807-olympics-2008-men-group-b-japan-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group B: Japan 0-1 United States (2008-08-07, Tianjin Olympic Center Stadium, Tianjin; kick-off 17:00 China Standard Time as printed). Goals: United States: Holden 47'. Attendance 57,102. Referee Badara Diatta. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080807-olympics-2008-men-group-b-netherlands-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-07",
+  "effective": "2008-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080807-olympics-2008-men-group-b-netherlands-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group B: Netherlands 0-0 Nigeria (2008-08-07, Tianjin Olympic Center Stadium, Tianjin; kick-off 19:45 China Standard Time as printed). Goals: no goals. Attendance 52,390. Referee Pablo Pozo. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080810-olympics-2008-men-group-b-nigeria-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-10",
+  "effective": "2008-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080810-olympics-2008-men-group-b-nigeria-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group B: Nigeria 2-1 Japan (2008-08-10, Tianjin Olympic Center Stadium, Tianjin; kick-off 17:00 China Standard Time as printed). Goals: Nigeria: Obinna 58', Anichebe 74'; Japan: Toyoda 79'. Attendance 42,592. Referee Masoud Moradi. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080810-olympics-2008-men-group-b-united-states-netherlands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-10",
+  "effective": "2008-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080810-olympics-2008-men-group-b-united-states-netherlands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group B: United States 2-2 Netherlands (2008-08-10, Tianjin Olympic Center Stadium, Tianjin; kick-off 19:45 China Standard Time as printed). Goals: United States: Kljestan 64', Altidore 72'; Netherlands: Babel 16', Sibon 90+3'. Attendance 45,016. Referee Michael Hester. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080813-olympics-2008-men-group-b-netherlands-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-13",
+  "effective": "2008-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080813-olympics-2008-men-group-b-netherlands-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group B: Netherlands 1-0 Japan (2008-08-13, Shenyang Olympic Stadium, Shenyang; kick-off 17:00 China Standard Time as printed). Goals: Netherlands: Sibon 73' (pen.). Attendance 38,790. Referee Hector Baldassi. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080813-olympics-2008-men-group-b-nigeria-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-13",
+  "effective": "2008-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080813-olympics-2008-men-group-b-nigeria-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group B: Nigeria 2-1 United States (2008-08-13, Beijing Workers' Stadium, Beijing; kick-off 17:00 China Standard Time as printed). Goals: Nigeria: Isaac 39', Obinna 79'; United States: Kljestan 88' (pen.). Attendance 48,096. Referee Wolfgang Stark. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080807-olympics-2008-men-group-c-brazil-belgium",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-07",
+  "effective": "2008-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080807-olympics-2008-men-group-c-brazil-belgium",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group C: Brazil 1-0 Belgium (2008-08-07, Shenyang Olympic Stadium, Shenyang; kick-off 17:00 China Standard Time as printed). Goals: Brazil: Hernanes 79'. Attendance 39,661. Referee Khalil Al Ghamdi. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080807-olympics-2008-men-group-c-china-new-zealand",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-07",
+  "effective": "2008-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "new-zealand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080807-olympics-2008-men-group-c-china-new-zealand",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group C: China 1-1 New Zealand (2008-08-07, Shenyang Olympic Stadium, Shenyang; kick-off 19:45 China Standard Time as printed). Goals: China: Dong Fangzhuo 88'; New Zealand: Brockie 53'. Attendance 41,407. Referee Martin Vazquez. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080810-olympics-2008-men-group-c-new-zealand-brazil",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-10",
+  "effective": "2008-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "new-zealand",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080810-olympics-2008-men-group-c-new-zealand-brazil",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group C: New Zealand 0-5 Brazil (2008-08-10, Shenyang Olympic Stadium, Shenyang; kick-off 17:00 China Standard Time as printed). Goals: Brazil: Anderson 3', Pato 33', Ronaldinho 55' and 61' (pen.), Sobis 90+3'. Attendance 44,951. Referee Stephane Lannoy. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080810-olympics-2008-men-group-c-belgium-china",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-10",
+  "effective": "2008-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080810-olympics-2008-men-group-c-belgium-china",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group C: Belgium 2-0 China (2008-08-10, Shenyang Olympic Stadium, Shenyang; kick-off 19:45 China Standard Time as printed). Goals: Belgium: Dembele 8', Mirallas 80'. Attendance 45,756. Referee Hector Baldassi. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080813-olympics-2008-men-group-c-china-brazil",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-13",
+  "effective": "2008-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080813-olympics-2008-men-group-c-china-brazil",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group C: China 0-3 Brazil (2008-08-13, Qinhuangdao Olympic Sports Center Stadium, Qinhuangdao; kick-off 19:45 China Standard Time as printed). Goals: Brazil: Diego 18', Thiago Neves 69' and 73'. Attendance 38,790. Referee Jerome Damon. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080813-olympics-2008-men-group-c-new-zealand-belgium",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-13",
+  "effective": "2008-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "new-zealand",
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080813-olympics-2008-men-group-c-new-zealand-belgium",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group C: New Zealand 0-1 Belgium (2008-08-13, Shanghai Stadium, Shanghai; kick-off 19:45 China Standard Time as printed). Goals: Belgium: Haroun 35'. Attendance 45,202. Referee Pablo Pozo. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080807-olympics-2008-men-group-d-honduras-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-07",
+  "effective": "2008-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "honduras",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080807-olympics-2008-men-group-d-honduras-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group D: Honduras 0-3 Italy (2008-08-07, Qinhuangdao Olympic Sports Center Stadium, Qinhuangdao; kick-off 17:00 China Standard Time as printed). Goals: Italy: Giovinco 41', Rossi 45' (pen.), Acquafresca 52' (pen.). Attendance 21,680. Referee Damir Skomina. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080807-olympics-2008-men-group-d-south-korea-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-07",
+  "effective": "2008-08-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080807-olympics-2008-men-group-d-south-korea-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group D: South Korea 1-1 Cameroon (2008-08-07, Qinhuangdao Olympic Sports Center Stadium, Qinhuangdao; kick-off 19:45 China Standard Time as printed). Goals: South Korea: Park Chu-young 68'; Cameroon: Mandjeck 81'. Attendance 21,943. Referee Jair Marrufo. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080810-olympics-2008-men-group-d-cameroon-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-10",
+  "effective": "2008-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080810-olympics-2008-men-group-d-cameroon-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group D: Cameroon 1-0 Honduras (2008-08-10, Qinhuangdao Olympic Sports Center Stadium, Qinhuangdao; kick-off 17:00 China Standard Time as printed). Goals: Cameroon: Mbia 74'. Attendance 28,657. Referee Abdullah Al Hilali. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080810-olympics-2008-men-group-d-italy-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-10",
+  "effective": "2008-08-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080810-olympics-2008-men-group-d-italy-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group D: Italy 3-0 South Korea (2008-08-10, Qinhuangdao Olympic Sports Center Stadium, Qinhuangdao; kick-off 19:45 China Standard Time as printed). Goals: Italy: Rossi 15', Rocchi 32', Montolivo 90'. Attendance 29,455. Referee Thomas Einwaller. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080813-olympics-2008-men-group-d-south-korea-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-13",
+  "effective": "2008-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080813-olympics-2008-men-group-d-south-korea-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group D: South Korea 1-0 Honduras (2008-08-13, Shanghai Stadium, Shanghai; kick-off 17:00 China Standard Time as printed). Goals: South Korea: Kim Dong-jin 23'. Attendance 34,160. Referee Michael Hester. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080813-olympics-2008-men-group-d-cameroon-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-13",
+  "effective": "2008-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080813-olympics-2008-men-group-d-cameroon-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Group D: Cameroon 0-0 Italy (2008-08-13, Tianjin Olympic Center Stadium, Tianjin; kick-off 19:45 China Standard Time as printed). Goals: no goals. Attendance 47,307. Referee Martin Vazquez. Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080816-olympics-2008-men-quarter-final-brazil-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-16",
+  "effective": "2008-08-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080816-olympics-2008-men-quarter-final-brazil-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Quarter-final: Brazil 2-0 Cameroon (2008-08-16, Shenyang Olympic Stadium, Shenyang; kick-off 18:00 China Standard Time as printed). Goals: Brazil: Sobis 101', Marcelo 105'; after extra time. Attendance 41,043. Referee Damir Skomina (Slovenia). Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080816-olympics-2008-men-quarter-final-italy-belgium",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-16",
+  "effective": "2008-08-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080816-olympics-2008-men-quarter-final-italy-belgium",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Quarter-final: Italy 2-3 Belgium (2008-08-16, Beijing Workers' Stadium, Beijing; kick-off 18:00 China Standard Time as printed). Goals: Italy: Rossi 18' (pen.), 74' (pen.); Belgium: Dembele 23', 79', Mirallas 45+2'. Attendance 50,802. Referee Hector Baldassi (Argentina). Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080816-olympics-2008-men-quarter-final-argentina-netherlands",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-16",
+  "effective": "2008-08-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080816-olympics-2008-men-quarter-final-argentina-netherlands",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Quarter-final: Argentina 2-1 Netherlands (2008-08-16, Shanghai Stadium, Shanghai; kick-off 21:00 China Standard Time as printed). Goals: Argentina: Messi 14', Di Maria 105'; Netherlands: Bakkal 36'; after extra time. Attendance 51,366. Referee Jair Marrufo (United States). Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080816-olympics-2008-men-quarter-final-nigeria-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-16",
+  "effective": "2008-08-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080816-olympics-2008-men-quarter-final-nigeria-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Quarter-final: Nigeria 2-0 Ivory Coast (2008-08-16, Qinhuangdao Olympic Sports Center Stadium, Qinhuangdao; kick-off 21:00 China Standard Time as printed). Goals: Nigeria: Odemwingie 44', Obinna 82' (pen.). Attendance 28,944. Referee Masoud Moradi (Iran). Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080819-olympics-2008-men-semi-final-nigeria-belgium",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-19",
+  "effective": "2008-08-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080819-olympics-2008-men-semi-final-nigeria-belgium",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Semi-final: Nigeria 4-1 Belgium (2008-08-19, Shanghai Stadium, Shanghai; kick-off 18:00 China Standard Time as printed). Goals: Nigeria: Adefemi 17', Obasi 59', 72', Okonkwo 78'; Belgium: Ciman 88'. Attendance 56,312. Referee Pablo Pozo (Chile). Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080819-olympics-2008-men-semi-final-argentina-brazil",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-19",
+  "effective": "2008-08-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080819-olympics-2008-men-semi-final-argentina-brazil",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Semi-final: Argentina 3-0 Brazil (2008-08-19, Beijing Workers' Stadium, Beijing; kick-off 21:00 China Standard Time as printed). Goals: Argentina: Aguero 52', 58', Riquelme 76' (pen.). Attendance 52,968. Referee Martin Vazquez (Uruguay). Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080822-olympics-2008-men-bronze-medal-match-belgium-brazil",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-22",
+  "effective": "2008-08-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080822-olympics-2008-men-bronze-medal-match-belgium-brazil",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Bronze medal match: Belgium 0-3 Brazil (2008-08-22, Shanghai Stadium, Shanghai; kick-off 19:00 China Standard Time as printed). Goals: Brazil: Diego 27', Jo 45', 90+2'. Attendance 50,705. Referee Thomas Einwaller (Austria). Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here."
+ },
+ {
+  "id": "press-20080823-olympics-2008-men-gold-medal-match-nigeria-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-23",
+  "effective": "2008-08-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080823-olympics-2008-men-gold-medal-match-nigeria-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football, Gold medal match: Nigeria 0-1 Argentina (2008-08-23, Beijing National Stadium, Beijing; kick-off 12:00 China Standard Time as printed). Goals: Argentina: Di Maria 58'. Attendance 89,102. Referee Viktor Kassai (Hungary). Line-ups, cards and coaches are not printed on the tournament page; surnames spelt without diacritics here. Argentina won gold (coach Sergio Batista), Nigeria silver (coach Samson Siasia), Brazil bronze. The final's XIs are not printed on the en.wikipedia tournament page or the es.wikipedia page (checked): the finalists' squads are staged as people instead."
+ },
+ {
+  "id": "press-20080813-olympics-2008-men-group-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2008-08-13",
+  "effective": "2008-08-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "nigeria",
+    "brazil",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20080813-olympics-2008-men-group-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_2008_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-267: Beijing 2008 Olympic men's football group tables as printed (after 13 Aug 2008). Group A: Argentina 9 pts (5-1), Ivory Coast 6 (6-4), Australia 1 (1-3), Serbia 1 (3-7). Group B: Nigeria 7 (4-2), Netherlands 5 (3-2), United States 4 (4-4), Japan 0 (1-4). Group C: Brazil 9 (9-0), Belgium 6 (3-1), China 1 (1-6), New Zealand 1 (1-7). Group D: Italy 7 (6-0), Cameroon 5 (2-1), South Korea 4 (2-4), Honduras 0 (0-5)."
+ }
+]
