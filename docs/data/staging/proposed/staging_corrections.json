@@ -88488,5 +88488,62 @@
     ],
     "applied": true,
     "notes": "R-239: placeholder 1865 birth replaced by the date printed on the 1998 FIFA World Cup squads page (Argentina, River Plate); the man is matched by exact name only (no club check) - unverified"
+  },
+  {
+    "kind": "club",
+    "id": "deportivo-tachira",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "San Cristóbal Fútbol Club",
+        "from": 1974,
+        "to": 1975,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_T%C3%A1chira_F%C3%BAtbol_Club"
+        ]
+      },
+      {
+        "name": "Deportivo San Cristóbal Fútbol Club",
+        "from": 1975,
+        "to": 1978,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_T%C3%A1chira_F%C3%BAtbol_Club"
+        ]
+      },
+      {
+        "name": "Unión Atlético Táchira",
+        "from": 1986,
+        "to": 1999,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_T%C3%A1chira_F%C3%BAtbol_Club"
+        ]
+      }
+    ],
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_T%C3%A1chira_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-247: the Táchira club page's 'Cambios de nombre' table lists San Cristóbal FC (1974), Deportivo San Cristóbal FC (1975), Deportivo Táchira FC (1978), Unión Atlético Táchira (1986) and Deportivo Táchira FC again (1999); the 1999 row settles that the 'Unión Atlético Táchira' of the R-243 Venezuela 1998-99 tables is deportivo-tachira (the history text dates the merger with Atlético San Cristóbal to the early 1980s, the table to 1986: the page contradicts itself, the table dates are used).",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "central-football-club-montevideo",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Central Español Fútbol Club",
+        "from": 1971,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Central_Espa%C3%B1ol_F%C3%BAtbol_Club"
+        ]
+      }
+    ],
+    "sources": [
+      "https://es.wikipedia.org/wiki/Central_Espa%C3%B1ol_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-247: the Central Español page (already a source of this record) prints Central Football Club 1905-1971, Central Español Fútbol Club from 1971; the 'Central Español' of the R-243 Uruguay 1999-2002 tables is this club. Ground Estadio Parque Palermo, opened 31 October 1937 (capacity 4,072 infobox, 6,500 text).",
+    "applied": true
   }
 ]

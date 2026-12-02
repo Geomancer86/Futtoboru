@@ -27,3 +27,8 @@ en.wikipedia season pages of each league and season named above (URLs in each ev
 1. Cup finals 1994-95 to 2001-02 with XIs (Portugal, Greece, Turkey, Switzerland, Austria, Denmark, Sweden, Norway, Russia, Ukraine, Poland, Czech Republic, Croatia, Romania, Yugoslavia, Hungary, Bulgaria).
 2. Club gap fill from these tables (champions, cup winners, runners-up first) with en + es histories and grounds.
 3. Re-read Bulgaria 1998-99 and the unstaged Hungary, Poland, Bulgaria final seasons.
+
+## Fold (R-246, 2026-12-02)
+- `incoming/R-246/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 141 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

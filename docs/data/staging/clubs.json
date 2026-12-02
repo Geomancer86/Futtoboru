@@ -3608,7 +3608,16 @@
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1909",
       "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1913"
     ],
-    "notes": "Founded 5 Jan 1905 in Palermo by the merger of the Central and Solis teams near the Cementerio Central (name from a 2-0 win of Central over Solis); founders Manuel Fernandez and Jose Paladino, first captain Eduardo Vazquez. Admitted by the Liga in 1908, won the Segunda that year (3-1 v Nacional's second team) and played its first Primera season in 1909 (2-0 v Colon); sixth in 1909, fifth in 1910, 1912 sixth, third in 1913. Nomadic early grounds at Punta Carretas, Maronas, Parque Ricci and Parque Fraternidad (no dates). Present-day Central Espanol (the es page 'Central Football Club' redirect); that the 1909-1914 Primera 'Central' is this club is taken from the es page's 1908-09 history, not checked against a second source."
+    "notes": "Founded 5 Jan 1905 in Palermo by the merger of the Central and Solis teams near the Cementerio Central (name from a 2-0 win of Central over Solis); founders Manuel Fernandez and Jose Paladino, first captain Eduardo Vazquez. Admitted by the Liga in 1908, won the Segunda that year (3-1 v Nacional's second team) and played its first Primera season in 1909 (2-0 v Colon); sixth in 1909, fifth in 1910, 1912 sixth, third in 1913. Nomadic early grounds at Punta Carretas, Maronas, Parque Ricci and Parque Fraternidad (no dates). Present-day Central Espanol (the es page 'Central Football Club' redirect); that the 1909-1914 Primera 'Central' is this club is taken from the es page's 1908-09 history, not checked against a second source.",
+    "nameHistory": [
+      {
+        "name": "Central Español Fútbol Club",
+        "from": 1971,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Central_Espa%C3%B1ol_F%C3%BAtbol_Club"
+        ]
+      }
+    ]
   },
   {
     "id": "reformers-montevideo",
@@ -13935,7 +13944,33 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Deportivo_T%C3%A1chira_F%C3%BAtbol_Club"
     ],
-    "notes": "R-229: founded 11 January 1974 as San Cristóbal Fútbol Club (later Deportivo San Cristóbal) on the initiative of Gaetano Greco with Fantino Cappocione, Lino Mulazzi, Andrea Carnevale, Mario Palaveccino, Francisco Méndez, Alfonso López, Rafael Galvis, Gregorio González Lovera, Luis Moret, Germán Pineda Romero, Orlando Maldonado, Enrique Dugarte, Aurelio Ontiveros and Luis Trejo; yellow and black; nicknames El Carrusel Aurinegro, Atigrados. Ground Polideportivo de Pueblo Nuevo, San Cristóbal, 42,000 (the infobox's opening date repeats the club's founding date, so none is staged). First league title 9 December 1979, then 1981 and 1984 (tricampeonato); 1991 Copa Libertadores: group 5 with América de Cali, Atlético Nacional and Sport Marítimo, third, out in the round of 16 by Flamengo. Only the first 100,000 of 266,724 characters read."
+    "notes": "R-229: founded 11 January 1974 as San Cristóbal Fútbol Club (later Deportivo San Cristóbal) on the initiative of Gaetano Greco with Fantino Cappocione, Lino Mulazzi, Andrea Carnevale, Mario Palaveccino, Francisco Méndez, Alfonso López, Rafael Galvis, Gregorio González Lovera, Luis Moret, Germán Pineda Romero, Orlando Maldonado, Enrique Dugarte, Aurelio Ontiveros and Luis Trejo; yellow and black; nicknames El Carrusel Aurinegro, Atigrados. Ground Polideportivo de Pueblo Nuevo, San Cristóbal, 42,000 (the infobox's opening date repeats the club's founding date, so none is staged). First league title 9 December 1979, then 1981 and 1984 (tricampeonato); 1991 Copa Libertadores: group 5 with América de Cali, Atlético Nacional and Sport Marítimo, third, out in the round of 16 by Flamengo. Only the first 100,000 of 266,724 characters read.",
+    "nameHistory": [
+      {
+        "name": "San Cristóbal Fútbol Club",
+        "from": 1974,
+        "to": 1975,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_T%C3%A1chira_F%C3%BAtbol_Club"
+        ]
+      },
+      {
+        "name": "Deportivo San Cristóbal Fútbol Club",
+        "from": 1975,
+        "to": 1978,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_T%C3%A1chira_F%C3%BAtbol_Club"
+        ]
+      },
+      {
+        "name": "Unión Atlético Táchira",
+        "from": 1986,
+        "to": 1999,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_T%C3%A1chira_F%C3%BAtbol_Club"
+        ]
+      }
+    ]
   },
   {
     "id": "universidad-de-los-andes-fc",
@@ -16533,10 +16568,21 @@
     "country": "colombia",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/Deportes_Tolima"
+      "https://en.wikipedia.org/wiki/Deportes_Tolima",
+      "https://es.wikipedia.org/wiki/Deportes_Tolima"
     ],
-    "notes": "R-245: Founded 18 December 1954 by Manuel Rubio Chávez, who paid for Argentine and Colombian players; first in the Colombian league in 1955; first title 2003-II, then 2018-I and 2021-I; Copa Colombia 2014; Superliga 2022; 1982 Copa Libertadores semi-finals. Ibagué, Tolima.",
-    "founded": 1954
+    "notes": "R-245: Founded 18 December 1954 by Manuel Rubio Chávez, who paid for Argentine and Colombian players; first in the Colombian league in 1955; first title 2003-II, then 2018-I and 2021-I; Copa Colombia 2014; Superliga 2022; 1982 Copa Libertadores semi-finals. Ibagué, Tolima. R-247: infobox founding 18 December 1954 in Ibagué; the history section traces it to 1 May 1947 as Club Deportivo Boca Juniors de Ibagué, renamed Deportes Tolima in 1954. Vinotinto and gold. Ground Estadio Manuel Murillo Toro, capacity 30,000, opened 18 December 1954. Professional debut 1955; runner-up 1957 and 1981; Copa Libertadores semi-final 1982 (home games in Bogotá after a 1981 stand collapse); relegated 1993, Primera B 1994, back in 1995; Primera A 2003 (Finalización), 2018 and 2021. First 100,000 of 345,711 characters read.",
+    "founded": 1954,
+    "nameHistory": [
+      {
+        "name": "Club Deportivo Boca Juniors de Ibagué",
+        "from": 1947,
+        "to": 1954,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportes_Tolima"
+        ]
+      }
+    ]
   },
   {
     "id": "ud-salamanca",
@@ -16714,5 +16760,710 @@
     ],
     "notes": "R-245: The page (title K. Beerschot AC) prints: began in 1920 as F.C. Germinal Ekeren in Ekeren, a northern suburb of Antwerp; merged in 1999 with Beerschot (then third division) as Germinal Beerschot at the Olympisch Stadion (12,771); Belgian Pro League 1999-2000 to 2012-13; Beerschot AC in 2011; bankrupt 21 May 2013. The 1998 ground in Ekeren is not printed.",
     "founded": 1920
+  },
+  {
+    "id": "cd-olmedo",
+    "name": "Olmedo",
+    "fullName": "Centro Deportivo Olmedo",
+    "founded": 1919,
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Olmedo"
+    ],
+    "notes": "R-247: founded 11 November 1919 in Riobamba, Chimborazo; the page prints no former names, no colours in words and no founder. Ground Estadio Olímpico de Riobamba, capacity 14,400, opening date not printed. Honours as printed: Serie A 2000 (the only national title, the first for a club from outside Quito and Guayaquil), Serie B 1994, 2003 and 2013 (the text says two, the list three), Segunda Categoría 1993; Copa Libertadores four times, round of 16 in 2002. Rival Macará (Clásico Interandino). In the R-243 Ecuador 2000 event Olmedo is champion and El Nacional runner-up. English page read; the es page title tried in R-243 was 404."
+  },
+  {
+    "id": "nacional-tachira",
+    "name": "Nacional Táchira",
+    "fullName": "Club Nacional Táchira",
+    "founded": 1996,
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Nacional_Táchira"
+    ],
+    "notes": "R-247: founded in 1996 (day not printed) by Sergio Omar 'El Cura' Calderón, taking over the first-division rights of Unión Deportiva Lara after businessmen of Táchira had tried since 1990 to revive the defunct Atlético San Cristóbal; bases San Cristóbal, then San Juan de Colón in 2001-02 (stadium Ing. Orlando Medina, capacity not printed). Ground Polideportivo de Pueblo Nuevo (38,755 as printed here; opened 11 January 1976 as printed here; the Deportivo Táchira page prints 42,000 and 11 January 1974 for the same ground). Colours: first white with yellow, blue and red trim, later the orange and white of Atlético San Cristóbal. No former names printed. Champion of Venezuela 2001-02 under Carlos Maldonado, beating Estudiantes de Mérida in the final (R-243 event); last in the 2002 Liguilla Pre-Libertadores (one win, five defeats); a financial crisis led to a sale at the end of 2002 and the club disappeared in 2003, the only Venezuelan champion that did not defend its title."
+  },
+  {
+    "id": "club-12-de-octubre-itaugua",
+    "name": "12 de Octubre",
+    "fullName": "Club 12 de Octubre de Itauguá",
+    "founded": 1914,
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_12_de_Octubre"
+    ],
+    "notes": "R-247: founded 14 August 1914 in Itauguá as 12 de Octubre Foot Ball Club by neighbours led by Félix Tanasio (name from Columbus's arrival); renamed Club 12 de Octubre de Itauguá in late 1997; blue and white vertical stripes. Ground Estadio Luis Alberto Salinas Tanasio ('Luis Salinas', named so since 2016), capacity 10,000, opened 1965. Dominated the Liga Itaugueña in the 1980s, turned professional with a 1994 experimental season, won the 1997 Intermedia and played the top flight until 2009; won the Clausura 2002, the first title of a club of the Unión del Fútbol del Interior; runner-up in the 2002 Paraguay event of R-243 (Libertad champion). Relegated 2009, 2014, 2015, 2023. First 100,000 of 156,744 characters read."
+  },
+  {
+    "id": "club-bamin-real-potosi",
+    "name": "Real Potosí",
+    "fullName": "Club BAMIN Real Potosí",
+    "founded": 1988,
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Real_Potosí"
+    ],
+    "notes": "R-247: founded 1 April 1988 in Potosí as Academia de Fútbol Real Potosí by Samuel Blanco and Gerardo Córdova; in 1994 Blanco bought Club Bamin (founded 20 October 1941, tied to the Banco Minero de Bolivia) and merged it into the club. Colours lilac and white. Ground Estadio Víctor Agustín Ugarte, capacity 32,105, inaugurated 1992 (earlier called San Clemente; renamed in 2000). Regional title 1997, first Copa Libertadores in 2001, Apertura 2007 national champion under Mauricio Soria, Copa Aerosur del Sur 2008, relegated to the Potosí association after 2021. Third in the 2001 Bolivian event of R-243. First 100,000 of 163,415 characters read."
+  },
+  {
+    "id": "delfin-sporting-club",
+    "name": "Delfín",
+    "fullName": "Delfín Sporting Club",
+    "founded": 1989,
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Delfín_Sporting_Club"
+    ],
+    "notes": "R-247: founded 1 March 1989 in Manta after taking over the franchise of Club Deportivo 9 de Octubre de Manta (no former name printed); promoted to the top flight the same year, first relegated in 1995. Blue and yellow; nicknames El Cetáceo, El Ídolo de Manta. Ground Estadio Jocay, capacity 22,000, opened 14 January 1962. Segunda Categoría 2013, Serie B 2015, national champion 2019 (the only title), runner-up 2017. In the R-243 Ecuador 2001 event Delfín is the Serie B runner-up promoted. First 100,000 of 306,002 characters read."
+  },
+  {
+    "id": "club-independiente-petrolero",
+    "name": "Independiente Petrolero",
+    "fullName": "Club Independiente Petrolero",
+    "founded": 1932,
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Independiente_Petrolero"
+    ],
+    "notes": "R-247: founded 4 April 1932 in Sucre as Independiente Sporting Club by players excluded from San Francisco de La Recoleta; Club Independiente Sociedad Deportiva 1943-1953; Club Independiente Petrolero from 1953 when the state oil company YPFB took it over. Colours red and white (first red and yellow, then lead-grey). Ground Olímpico Patria, capacity 32,700, inaugurated 14 December 1992. National top flight from 1972, in it 1990-2003 under president Germán Grock; lost the 1994 national final to Wilstermann; Primera División 2021. First 100,000 of 172,973 characters read.",
+    "nameHistory": [
+      {
+        "name": "Independiente Sporting Club",
+        "from": 1932,
+        "to": 1943,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Independiente_Petrolero"
+        ]
+      },
+      {
+        "name": "Club Independiente Sociedad Deportiva",
+        "from": 1943,
+        "to": 1953,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Independiente_Petrolero"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "club-real-santa-cruz",
+    "name": "Real Santa Cruz",
+    "fullName": "Club Real Santa Cruz",
+    "founded": 1962,
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Real_Santa_Cruz"
+    ],
+    "notes": "R-247: founded 3 May 1962 in Santa Cruz de la Sierra near Colegio Florida, named in homage to the department and to Real Madrid; no former names printed; white and red. Founding member of the professional league in 1977; relegated 1992, won the Copa Simón Bolívar in 1993 to return, Torneo Apertura 1996, relegated 2001. Ground Estadio Real Santa Cruz, capacity 15,000, inaugurated 1997 (day not printed). The page contradicts itself on the 1997 Copa Conmebol run (round of 16 in the lead, first phase against Lanús in the 1996 section)."
+  },
+  {
+    "id": "mogi-mirim-esporte-clube",
+    "name": "Mogi Mirim",
+    "fullName": "Mogi Mirim Esporte Clube",
+    "founded": 1932,
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Mogi_Mirim_Esporte_Clube"
+    ],
+    "notes": "R-247: founded 1 February 1932 in Mogi Mirim, São Paulo; no former names printed (nicknames Sapão, Carrossel Caipira); red and white. Under Wilson de Barros from the 1980s: Paulista A2 1985 and 1995; Copa Paulista 1992 under Vadão ('Carrossel Caipira'); Torneio Ricardo Teixeira 1993; Troféu do Interior 2012. Ground Estádio Vail Chaves, capacity 19,900 (infobox; 'about 19 thousand' in the text), opening date not printed; named Wilson Fernandes de Barros after an expansion in 1993, later Papa João Paulo II (2006), Romildo Vitor Gomes Ferreira (2010) and Vail Chaves again (2016). Top scorer Alex of Mogi Mirim, 12 goals, Paulista 1999 (R-243)."
+  },
+  {
+    "id": "volta-redonda-futebol-clube",
+    "name": "Volta Redonda",
+    "fullName": "Volta Redonda Futebol Clube",
+    "founded": 1976,
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Volta_Redonda_Futebol_Clube"
+    ],
+    "notes": "R-247: founded 9 February 1976 in Volta Redonda, Rio de Janeiro state; 'Clube Regatas Flamengo de Volta Redonda' was proposed as the name but the club took its present one; yellow, black and white. Copa Rio 1994, 1995, 1999, 2007, 2022; Carioca A2 1987, 1990, 2004, 2022; Taça Guanabara 2005; Série D 2016; Série C 2024; runner-up in Série C 1995. Ground Estádio Raulino de Oliveira, capacity 20,255, reinaugurated in 2004 on the site of an older ground of about 20,000 (original opening date not printed). First 100,000 of 106,907 characters read."
+  },
+  {
+    "id": "club-huracan-buceo",
+    "name": "Huracán Buceo",
+    "fullName": "Club Social y Deportivo Huracán Buceo",
+    "founded": 1937,
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Huracán_Buceo"
+    ],
+    "notes": "R-247: founded 15 March 1937 in the Buceo district of Montevideo by local boys as Huracán; Huracán Buceo from 1942; legal club status 1947; Edison Huracán Buceo from 1950. Black, white and red. Ground Parque Huracán, capacity 3,084 (infobox; about 3,000 in the text), opened 1985. Segunda División 1969 and 1995; 22 straight top-flight seasons to 1991; back in 1996; Copa Conmebol 1998 quarter-finals; excluded from AUF competitions from 2009-10, back in 2017.",
+    "nameHistory": [
+      {
+        "name": "Huracán",
+        "from": 1937,
+        "to": 1942,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Huracán_Buceo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "itaperuna-esporte-clube",
+    "name": "Itaperuna",
+    "fullName": "Itaperuna Esporte Clube",
+    "founded": 1989,
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Itaperuna_Esporte_Clube"
+    ],
+    "notes": "R-247: founded 21 July 1989 in Itaperuna, Rio de Janeiro state, by the merger of Porto Alegre Futebol Clube, Comércio e Indústria Atlético Clube and Unidos Atlético Clube, taking Porto Alegre's place in the state championship from 1990; red, white and black. Ground Estádio Jair Siqueira Bittencourt ('Jairzão'), capacity 10,000, construction begun 1963 (opening date not printed). Best state campaign 1996 (fifth); out of official competitions in 2002 and 2003; Série C 2017; disaffiliated from the FERJ in November 2023."
+  },
+  {
+    "id": "friburguense-atletico-clube",
+    "name": "Friburguense",
+    "fullName": "Friburguense Atlético Clube",
+    "founded": 1980,
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Friburguense_Atlético_Clube"
+    ],
+    "notes": "R-247: founded 14 March 1980 in Nova Friburgo, Rio de Janeiro state, by the merger of Fluminense Atlético Clube (1921) and Serrano Futebol Clube (1914, founded by textile workers, first called Friburguense Football Club); blue from the first and red from the second (colours not named in words). Carioca Série A2 1994, 1997, 2019; first division 1983-84. Ground Estádio Eduardo Guinle, capacity 5,500, opened 10 May 1954 with a friendly won 3-1 by Fluminense. Serrano of the R-243 Carioca tables is one of its two parents."
+  },
+  {
+    "id": "associacao-atletica-internacional-limeira",
+    "name": "Inter de Limeira",
+    "fullName": "Associação Atlética Internacional",
+    "founded": 1913,
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associação_Atlética_Internacional_(Limeira)"
+    ],
+    "notes": "R-247: founded 5 October 1913 in Limeira, São Paulo, by the merger of two local amateur teams; nicknames Leão da Paulista, Gigante de Limeira, Veterana (after a 1924 home defeat by Palestra Itália ended a long unbeaten run, as the page says); no former names or colours printed. Paulista 1986, Série B 1988, Torneio Paralelo 1986, Paulista A2 1978, 1996, 2004. Ground Estádio Major José Levy Sobrinho, capacity 18,000, opened 1977 against Corinthians (body text). Fell to the state fourth division by 2010, back in the top flight in 2019."
+  },
+  {
+    "id": "alianza-atletico-sullana",
+    "name": "Alianza Atlético",
+    "fullName": "Asociación Deportiva Club Alianza Atlético de Sullana",
+    "founded": 1920,
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alianza_Atlético"
+    ],
+    "notes": "R-247: founded 18 January 1920 in Sullana, Piura, as Club Sport Alianza (first president Fernando Herrera Agudo); merged with Club Atlético Sullana on 12 March 1920 into Club Alianza Atlético Sullana; registered as Asociación Deportiva Alianza Sullana in 1986. Blue and white. Ground Estadio Campeones del 36, capacity 12,000, opened 1938. Top flight for 24 straight seasons from 1988 to 2011; back 2015-17; Liga2 2020. Not Alianza Lima: the R-243 Peru tables print it as 'Alianza Atlético'. First 100,000 of 214,527 characters read.",
+    "nameHistory": [
+      {
+        "name": "Club Sport Alianza",
+        "from": 1920,
+        "to": 1920,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Alianza_Atlético"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "union-minas",
+    "name": "Unión Minas",
+    "fullName": "Club Deportivo Unión Minas Centromin",
+    "founded": 1974,
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Unión_Minas"
+    ],
+    "notes": "R-247: founded 23 April 1974 in Cerro de Pasco by miners and financed by the state company Centromin Perú (first president Heraclio Ríos Quinteros); Unión Minas Volcan in 2007; refounded in 2025 as Unión Minas Centromin. Yellow and blue. Ground Estadio Daniel Alcides Carrión, capacity 12,000, opened 5 June 1988. First division 1986 (Descentralizado 1987); best years 1992-98 (sixth in 1998), mining support ended in 1997, relegated 2001; Copa Perú 2025."
+  },
+  {
+    "id": "juan-aurich",
+    "name": "Juan Aurich",
+    "fullName": "Club Juan Aurich",
+    "founded": 1922,
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juan_Aurich"
+    ],
+    "notes": "R-247: founded 3 September 1922 as Deportivo Juan Aurich by workers of the Batangrande hacienda (Pitipo, Ferreñafe), named after the owner Juan Aurich Pastor; based in Chiclayo; Aurich-Cañaña after the 1993 merger with Deportivo Cañaña; Club Juan Aurich de Chiclayo 1996; Juan Aurich de La Victoria 2005; Juan Aurich S.A. from 2010. Red and white. Ground Estadio Carlos Samamé Cáceres, Ferreñafe, capacity 6,000, opening only 'siglo XX'. A bus carrying the squad hit a train in 1953 and 22 people died, eight of them players. Promoted via the Copa Perú 1967, Libertadores 1969, Copa Perú 1997 and 2007; Primera División 2011 on penalties against Alianza Lima. First 100,000 of 309,712 characters read.",
+    "nameHistory": [
+      {
+        "name": "Deportivo Juan Aurich",
+        "from": 1922,
+        "to": 1993,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Juan_Aurich"
+        ]
+      },
+      {
+        "name": "Aurich-Cañaña",
+        "from": 1993,
+        "to": 1996,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Juan_Aurich"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cd-ohiggins",
+    "name": "O'Higgins",
+    "fullName": "Club Deportivo O'Higgins",
+    "founded": 1955,
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_O'Higgins"
+    ],
+    "notes": "R-247: founded 7 April 1955 in Rancagua by the merger of América de Rancagua and O'Higgins Braden (the Braden Copper Company offered its name but the O'Higgins name was chosen); founding name Club de Deportes O'Higgins. Celeste, white, green and yellow. Ground Estadio El Teniente, capacity 14,087 (infobox; 12,476 in the text), opened 1 June 1945 as Estadio Braden Copper Co. Segunda División 1964; Liguilla Pre-Libertadores 1978 and 1979; Libertadores semi-final 1980; relegated 1985, 1996, 2001; sociedad anónima 2005; Apertura 2013 champion. First 100,000 of 340,640 characters read.",
+    "nameHistory": [
+      {
+        "name": "Club de Deportes O'Higgins",
+        "from": 1955,
+        "to": 1955,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Deportivo_O'Higgins"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "envigado-futbol-club",
+    "name": "Envigado",
+    "fullName": "Envigado Fútbol Club",
+    "founded": 1989,
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Envigado_Fútbol_Club"
+    ],
+    "notes": "R-247: founded 14 October 1989 in Envigado, Antioquia; first official match in 1991 in the second division as Envigado Arcolores (sponsor); promoted that season, first in Primera A in 1992; green and orange. Ground Estadio Polideportivo Sur, capacity 14,000 (infobox; 12,000 in the text); the page gives 1991 as an opening year without saying whether it is the ground. Fifteen straight seasons in the top flight to 2006; won both 2007 Primera B tournaments; Copa Sudamericana 2012. First 100,000 of 180,309 characters read.",
+    "nameHistory": [
+      {
+        "name": "Envigado Arcolores",
+        "from": 1991,
+        "to": 1992,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Envigado_Fútbol_Club"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "atletico-huila",
+    "name": "Atlético Huila",
+    "fullName": "Club Deportivo Atlético Huila",
+    "founded": 1990,
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Atlético_Huila"
+    ],
+    "notes": "R-247: founded 29 November 1990 in Neiva, Huila, with regional sports and political support; no former names printed (nicknames Los Opitas, Los Bambuqueros, El Barcino); yellow and green. Ground Estadio Guillermo Plazas Alcid, capacity 12,000, opened 28 November 1980. Promoted 1992, top flight 1993-96, Primera B 1997 back up; semi-final stage 2005 and 2006; runner-up 2007-I and 2009-II; Copa Sudamericana 2010; relegated 2019 and 2023; in December 2025 its registration was moved to Yumbo as Independiente Yumbo. First 100,000 of 309,381 characters read."
+  },
+  {
+    "id": "sportivo-san-lorenzo",
+    "name": "Sportivo San Lorenzo",
+    "fullName": "Club Sportivo San Lorenzo",
+    "founded": 1930,
+    "country": "paraguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Sportivo_San_Lorenzo"
+    ],
+    "notes": "R-247: the page dates the club to 17 April 1930 (Tacuary Sport) in San Lorenzo, Central; Sportivo Villa Cálcena from 25 November 1930; refounded as Sportivo San Lorenzo in 1936 after the Chaco War. Red and white stripes. Ground Estadio Gunther Vogel, capacity 6,200, opening date not printed (formerly Ciudad Universitaria until 2011). Joined the federation in 1949 and won the second division at once; Segunda División 1984, 1987, 1994, 2014; fell two tiers in 2003-04; back in the top flight for 2026. The R-243 Paraguay tables print it as 'San Lorenzo' and once 'Sportivo San Lorenzo'. First 100,000 of 111,080 characters read.",
+    "nameHistory": [
+      {
+        "name": "Tacuary Sport",
+        "from": 1930,
+        "to": 1930,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Sportivo_San_Lorenzo"
+        ]
+      },
+      {
+        "name": "Sportivo Villa Cálcena",
+        "from": 1930,
+        "to": 1936,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Sportivo_San_Lorenzo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "club-atletico-rentistas",
+    "name": "Rentistas",
+    "fullName": "Club Atlético Rentistas",
+    "founded": 1933,
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Rentistas"
+    ],
+    "notes": "R-247: founded 26 March 1933 in the Cerrito de la Victoria district of Montevideo by local youths; Emilio Pronzolino proposed the name; no former names printed; red. Joined the AUF in 1947; Segunda División 1971; top flight 1972-80 and 1989-92; Complejo Rentistas (capacity 10,600) opened 2 August 1998; runner-up of the 1998 Clausura and qualified for the Copa Conmebol, which it declined; Apertura 2020 champion. First 100,000 of 104,960 characters read."
+  },
+  {
+    "id": "llaneros-de-guanare",
+    "name": "Llaneros de Guanare",
+    "fullName": "Llaneros de Guanare Escuela de Fútbol",
+    "founded": 1985,
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Llaneros_de_Guanare_Fútbol_Club"
+    ],
+    "notes": "R-247: founded 5 August 1985 in Guanare, Portuguesa state; no former names printed (the R-243 tables print 'Llaneros de Guanare FC'); home kit white with yellow side stripes. Ground Estadio Rafael Calles Pinto, capacity 13,000 (infobox; 'at least about 7,000' in the text), opened 1984 (infobox). First top-flight season 1986-87 (relegated), back for 1992-93 after a play-off against Unión Deportivo Falcón; Segunda División 1995-96, 1998-99, 2010-11 and 2018; Segunda runner-up 1991-92; promoted for 2011-12; in 2019 a first international place, a 3-point FIFA deduction and a relegation over player debts; the infobox lists its disappearance in 2022 without detail."
+  },
+  {
+    "id": "carabobo-futbol-club",
+    "name": "Carabobo",
+    "fullName": "Carabobo Fútbol Club",
+    "founded": 1997,
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Carabobo_Fútbol_Club"
+    ],
+    "notes": "R-247: founded 26 February 1997 in Valencia, Carabobo, when an extraordinary assembly renamed the former top-flight side Valencia Fútbol Club (the page dates Valencia FC to 1964; the R-243 tables print 'Valencia FC' once) after financial trouble; it started in the second division in March 1997 under José 'Pepito' Hernández and was promoted in May. Maroon (vinotinto, granate) with white trim. Ground Polideportivo Misael Delgado, capacity 10,400, opened 1964 (the page links the year to the national games). Relegated 2000-01 and 2011-12, promoted 2002 and 2012-13; Copa Sudamericana 2004 and 2015; first Libertadores in 2017 (page: 2018 first win); Apertura 2024 champion, its first title. First 100,000 of 157,043 characters read. No separate record for Valencia FC (1964): the page presents Carabobo as its continuation.",
+    "nameHistory": [
+      {
+        "name": "Valencia Fútbol Club",
+        "from": 1964,
+        "to": 1997,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Carabobo_Fútbol_Club"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cortulua-futbol-club",
+    "name": "Cortuluá",
+    "fullName": "Cortuluá Fútbol Club",
+    "founded": 1967,
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Cortuluá"
+    ],
+    "notes": "R-247: the page dates the club to 12 November 1967 in Tuluá, Valle del Cauca, from an idea of enthusiasts led by the former Paraguayan player and coach Hernando Acosta; revived in 1991 as Corporación Club Deportivo Tuluá in the second tier; promoted in 1993 under Humberto Ortiz. Red, green and white. Ground Estadio 12 de Octubre, capacity 16,000, opened 1967. Won the 2001 Apertura (qualifying for the 2002 Libertadores, group stage) and the 2009 Primera B; relegated after 2022; in January 2024 it was renamed Internacional Fútbol Club de Palmira (a 2023 plan to call it Yumbo Industriales was not carried out). First 100,000 of 163,001 characters read.",
+    "nameHistory": [
+      {
+        "name": "Corporación Club Deportivo Tuluá",
+        "from": 1991,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Cortuluá"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cd-maldonado",
+    "name": "Deportivo Maldonado",
+    "fullName": "Club Deportivo Maldonado",
+    "founded": 1928,
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_Maldonado"
+    ],
+    "notes": "R-247: founded 25 August 1928 in Maldonado as Batacazo Football Club; Club Deportivo Maldonado from 1932; briefly Club Deportivo Maldonado Punta del Este in 2004. Green and red vertical stripes. Ground Estadio Domingo Burgueño Miguel ('El Campus de Maldonado'), capacity 30,152 (infobox; 23,000 in the text), opened 21 July 1994. Joined the AUF in 1994, professional in 1995 (second club from outside Montevideo), lost the 1998 play-off to Rampla Juniors on penalties but was promoted by an AUF tender, Primera in 1999, second in the 2003 Liguilla Pre-Libertadores, relegated 2004, back 2020, third in 2022 and in the 2023 Libertadores, relegated 2024, promoted 2025. No AUF national title. Not the Argentine staged maldonado-athletic-club. First 100,000 of 117,229 characters read.",
+    "nameHistory": [
+      {
+        "name": "Batacazo Football Club",
+        "from": 1928,
+        "to": 1932,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_Maldonado"
+        ]
+      },
+      {
+        "name": "Club Deportivo Maldonado Punta del Este",
+        "from": 2004,
+        "to": 2004,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_Maldonado"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cd-provincial-osorno",
+    "name": "Provincial Osorno",
+    "fullName": "Club Deportivo Provincial Osorno",
+    "founded": 1983,
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Provincial_Osorno"
+    ],
+    "notes": "R-247: founded 5 June 1983 in Osorno after the national body invited the city to enter the professional second division; blue and white. Ground Estadio Municipal Rubén Marcos Peralta, capacity 12,000, opening date not printed. Promoted 1990, second division again 1992, six straight top-flight seasons 1993-98 (best sixth in 1996); Copa Sudamericana 2003; sociedad anónima 2006-07; Primera B 2007; relegated 2008; expelled from professional football in 2012 over debts, and a new club founded that December (page names the provisional name Club Deportivo y de Desarrollo Provincial Osorno, and Club de Deportes Provincial Osorno and Provincial Osorno S.A.D.P. as later forms). First 100,000 of 134,291 characters read."
+  },
+  {
+    "id": "cd-puerto-montt",
+    "name": "Puerto Montt",
+    "fullName": "Club de Deportes Puerto Montt",
+    "founded": 1983,
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportes_Puerto_Montt"
+    ],
+    "notes": "R-247: founded 6 May 1983 in Puerto Montt after a commission studied professional football for the city; second division debut 1983; promoted 1996 as Primera B runner-up, relegated 2001, back in 2002 as Primera B champion, about five years in the top flight until 2007; Segunda División Profesional 2014-15 and 2025. Nicknames Albiverdes, Delfines, Hijos del Temporal; crest white, green and blue (shirt colours not described in words); no former names printed. Ground Estadio Regional de Chinquihue, capacity 10,000, opening date not printed. First 100,000 of 208,131 characters read."
+  },
+  {
+    "id": "cd-cobresal",
+    "name": "Cobresal",
+    "fullName": "Club de Deportes Cobresal",
+    "founded": 1979,
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_de_Deportes_Cobresal"
+    ],
+    "notes": "R-247: founded 5 May 1979 (committee formed April 1979) in the mining town of El Salvador, commune of Diego de Almagro, Atacama; first match 14 July 1979, 3-2 over Incabus; 1979 debut kit a green shirt with white shorts and socks (current colours not named); no former names printed. Ground Estadio El Cobre, capacity 12,000, opening date not printed. Professional from 1980, Segunda División 1983, Primera División 1984 (runner-up 1984 and 1988, and 2023), Copa Chile 1987, Primera B 1998, Clausura 2015 (first top-flight title, Libertadores 2016), relegated 2017, back 2018. First 100,000 of 157,574 characters read."
+  },
+  {
+    "id": "cd-wanka",
+    "name": "Deportivo Wanka",
+    "fullName": "Club Deportivo Wanka",
+    "founded": 1969,
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+    ],
+    "notes": "R-247: one club under several names, all printed in the R-243 Peru tables as 'Deportivo Sipesa', 'Deportivo Pesquero' and 'Deportivo Wanka': founded 26 October 1969 in the Miraflores district of Chimbote as Club Ovación Miraflores (the lead and infobox say Huancayo); Club Ovación SIPESA 1981-1992 after merging with the SIPESA fishing union; Club Deportivo SIPESA 1992-1995 (the text says 1996); Club Deportivo Pesquero 1996-2000 when the union withdrew; Club Deportivo Wanka 2000-2004 (table) in Huancayo, later in Cerro de Pasco, where a disputed relegation was annulled by a constitutional court in 2008 and the page lists 2008 as its disappearance. Green; ground Estadio Huancayo, capacity 20,000, opened 1962. Won the 1992 zonal stage and promotion for 1993; 1993 Copa Conmebol, out against Atlético Mineiro. Page title tried: Club_Deportivo_Pesquero. First 100,000 of 153,585 characters read.",
+    "nameHistory": [
+      {
+        "name": "Club Ovación Miraflores",
+        "from": 1969,
+        "to": 1981,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+        ]
+      },
+      {
+        "name": "Club Ovación SIPESA",
+        "from": 1981,
+        "to": 1992,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+        ]
+      },
+      {
+        "name": "Club Deportivo SIPESA",
+        "from": 1992,
+        "to": 1996,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+        ]
+      },
+      {
+        "name": "Club Deportivo Pesquero",
+        "from": 1996,
+        "to": 2000,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "monagas-sport-club",
+    "name": "Monagas",
+    "fullName": "Monagas Sport Club",
+    "founded": 1987,
+    "country": "venezuela",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Monagas_Sport_Club"
+    ],
+    "notes": "R-247: founded 23 September 1987 in Maturín, Monagas state; no former names printed (nicknames Guerreros del Guarapiche, Azulgrana Oriental; the R-243 tables print 'Monagas SC' and 'Atlético Monagas'); blue and maroon stripes. Ground Estadio Monumental de Maturín, capacity 51,796, opened 24 June 2007 (2-0 over Zamora FC); before that the club's earlier ground is not named on the part read. Second division 1988, runner-up 1989-90 and promoted for 1990-91 after Pepeganga Margarita FC disappeared; administratively relegated 1996-97, back in 2001; Copa Sudamericana 2002, 2003, 2012; relegated 2013, Segunda 2015, league champion 2017, Copa Venezuela runner-up 2019. First 100,000 of 218,096 characters read."
+  },
+  {
+    "id": "club-destroyers",
+    "name": "Destroyers",
+    "fullName": "Club Destroyers",
+    "founded": 1948,
+    "country": "bolivia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Destroyers"
+    ],
+    "notes": "R-247: founded 14 September 1948 in the Máquina Vieja district of Santa Cruz de la Sierra by young people of the old Cruceño neighbourhoods; the name comes from a film about a naval destroyer, first president Ricardo Kuramotto Medina; names considered at founding (Estrella Roja, Sirari, Splendid, Máquina Vieja) were not adopted. Yellow and black; nicknames Canario, Cuchuquis, El Decano del Fútbol Cruceño. Ground Estadio Ramón Tahuichi Aguilera, capacity 38,500 (infobox; 38,000 in the stadium section), opening given as 1939, 1940 and 1941 in different places; the stadium was called Estadio Departamental, then Willy Bendeck (1973) and has its present name since 1980. Won the first professional Cruceño titles in 1965 and 1966, reached the top flight in 1984 under Miguel Oliva, national semi-final in 1988, relegated 1999, Copa Simón Bolívar 2004, top flight again in late 2017. First 100,000 of 139,554 characters read."
+  },
+  {
+    "id": "cd-tecnico-universitario",
+    "name": "Técnico Universitario",
+    "fullName": "Club Deportivo Técnico Universitario",
+    "founded": 1971,
+    "country": "ecuador",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Técnico_Universitario"
+    ],
+    "notes": "R-247: founded 26 March 1971 in Ambato, from the student team of the Universidad Técnica de Ambato (first match against a Universidad Central side in 1970); the name was suggested by the university employee Juan Tapia; no former names printed. Red and white; nicknames Rodillo Rojo, Rojiblanco. Ground Estadio Bellavista, capacity 16,467, inaugurated 24 July 1945. Provincial champion 1974; Serie B 1975; promoted 1978 and national runner-up 1978 and 1980; Copa Libertadores 1979 and 1981; relegated 1993, back 1995; Copa Conmebol 1997; Serie B six times (the most of any club), promoted 2011 and 2017. First 100,000 of 294,527 characters read."
+  },
+  {
+    "id": "uniao-agricola-barbarense-futebol-clube",
+    "name": "União Barbarense",
+    "fullName": "União Agrícola Barbarense Futebol Clube",
+    "founded": 1914,
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+    ],
+    "notes": "R-247: founded 22 November 1914 in Santa Bárbara d'Oeste, São Paulo, as União Foot-Ball Club; Athlético Barbarense Foot-Ball Club 1918; Sport Club Athlético Barbarense 1919; Sport Club União Agrícola Barbarense after a merger in May 1920; União Agrícola Barbarense Futebol Clube from 4 July 1920. White and black stripes. Ground Estádio Antônio Lins Ribeiro Guimarães, capacity and opening not printed (a stadium on Rua 13 de Maio was inaugurated in 1921; the page does not say it is the same ground). Professional from 1964, Série A3 1967, Série A2 1998, top state division 1999-2005 as a surprise package, Série C 2004 after a 2003 foreign investment group deal; unpaid wages, debts and a seized stadium followed; Série A4 2025.",
+    "nameHistory": [
+      {
+        "name": "União Foot-Ball Club",
+        "from": 1914,
+        "to": 1918,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+        ]
+      },
+      {
+        "name": "Athlético Barbarense Foot-Ball Club",
+        "from": 1918,
+        "to": 1919,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+        ]
+      },
+      {
+        "name": "Sport Club Athlético Barbarense",
+        "from": 1919,
+        "to": 1920,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+        ]
+      },
+      {
+        "name": "Sport Club União Agrícola Barbarense",
+        "from": 1920,
+        "to": 1920,
+        "sources": [
+          "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tacuarembo-futbol-club",
+    "name": "Tacuarembó",
+    "fullName": "Tacuarembó Fútbol Club",
+    "founded": 1998,
+    "country": "uruguay",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Tacuarembó_Fútbol_Club"
+    ],
+    "notes": "R-247: founded 11 November 1998 in Tacuarembó from the merger of the city's clubs, after the AUF opened a tender for four interior clubs to enter the top division; adopted the colours of the local national-selection team (red and white); nicknames El Tacua, El Rojo del Norte; no former names printed. Ground Estadio Ingeniero Raúl Saturnino Goyenola, capacity 12,000 (infobox; 9,000 seated in the text), opened 18 May 1955. Top flight from 1999, Torneo Reclasificatorio 2004 (first interior club to win an official top-division title), 13 straight seasons, first relegated in 2011, Segunda División 2013-14."
+  },
+  {
+    "id": "cd-coronel-bolognesi",
+    "name": "Coronel Bolognesi",
+    "fullName": "Club Deportivo Coronel Bolognesi",
+    "founded": 1929,
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Coronel_Bolognesi"
+    ],
+    "notes": "R-247: founded 18 October 1929 in Tacna by Fausto Gallirgos, Manuel Chepote and a group of lawyers and merchants, shortly before Tacna returned to Peru; named for Francisco Bolognesi; red and white (the colours of the Peruvian flag). Ground Estadio Jorge Basadre, capacity 20,000 (infobox; 19,850 in the text), opened 1954 (infobox). Copa Perú 1976 (first Tacna club in professional football) and 2001; Clausura 2007 and national runner-up 2007; Copa Libertadores 2008; relegated 2009, back to the Copa Perú in 2012. Its youth divisions of 1998 were called Club Sport Bolito. First 100,000 of 103,174 characters read."
+  },
+  {
+    "id": "cd-iquique",
+    "name": "Deportes Iquique",
+    "fullName": "Club de Deportes Iquique",
+    "founded": 1978,
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportes_Iquique"
+    ],
+    "notes": "R-247: founded 21 May 1978 in Iquique on the application of the amateur side Estrella de Chile; promoted from the Segunda División in 1979; Copa Polla Gol (Copa Chile) 1980 over Colo-Colo; relegated to the third tier in 2002; Municipal Iquique 2003 to December 2010; Tercera División 2006; Copa Chile 2010 and 2014; Copa Libertadores group stage 2013. Sky blue (celeste) with black; Dragones Celestes. Ground Estadio Tierra de Campeones, capacity 13,171, in use since 5 December 1993 (friendly against Academia Tahuichi Aguilera); rebuilt and inaugurated 2 February 2020. First 100,000 of 174,992 characters read.",
+    "nameHistory": [
+      {
+        "name": "Municipal Iquique",
+        "from": 2003,
+        "to": 2010,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportes_Iquique"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cd-antofagasta",
+    "name": "Deportes Antofagasta",
+    "fullName": "Club de Deportes Antofagasta",
+    "founded": 1966,
+    "country": "chile",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportes_Antofagasta"
+    ],
+    "notes": "R-247: founded 14 May 1966 in Antofagasta as Club de Deportes Antofagasta Portuario (the merger of the amateur sides Unión Bellavista and Portuario Atacama, when the federation required one professional club for the city); Club Regional Antofagasta 1974-1979; Deportes Antofagasta from 1979. Celeste and white (from Britania FC). Ground Estadio Regional Calvo y Bascuñán, capacity 21,178 (infobox; 21,770 in the lead, 26,339 in the stadium section after 2007), opened 8 October 1964, re-inaugurated 23 March 2013. Segunda División 1968, Primera debut 1969; Apertura 1990; entered the top flight in 1991 by ANFP vote after Naval's withdrawal; Primera B 2011; fourth in 2018, Copa Sudamericana 2019, 2021, 2022; relegated 1977, 1984, 1997, 2008, 2022. First 100,000 of 203,985 characters read.",
+    "nameHistory": [
+      {
+        "name": "Club de Deportes Antofagasta Portuario",
+        "from": 1966,
+        "to": 1974,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportes_Antofagasta"
+        ]
+      },
+      {
+        "name": "Club Regional Antofagasta",
+        "from": 1974,
+        "to": 1979,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportes_Antofagasta"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "real-cartagena-futbol-club",
+    "name": "Real Cartagena",
+    "fullName": "Real Cartagena Fútbol Club",
+    "founded": 1971,
+    "country": "colombia",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Real_Cartagena"
+    ],
+    "notes": "R-247: infobox founding 21 March 1971 in Cartagena de Indias (Dimayor and the federation recognise 2 February 1992); created in 1971 when the city rented the Dimayor membership of Atlético Bucaramanga for one top-flight season (11th); Millonarios affiliation 1983-1989; Atlético Cartagena in 1990 after Conrado Villegas bought it; in 1992 investors bought the Sporting Barranquilla membership and restored the Real Cartagena name (relegated from the top flight that year); Primera B 1999 and 2008, promotions 1999, 2004, 2008, runner-up 2005-II; relegated 2012. Yellow, green and red. Ground Estadio Olímpico Jaime Morón León, capacity 17,000, opened 1958. First 100,000 of 235,984 characters read.",
+    "nameHistory": [
+      {
+        "name": "Atlético Cartagena",
+        "from": 1990,
+        "to": 1992,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Real_Cartagena"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "atletico-torino",
+    "name": "Atlético Torino",
+    "fullName": "Club Atlético Torino",
+    "founded": 1957,
+    "country": "peru",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Atlético_Torino"
+    ],
+    "notes": "R-247: infobox and lead founding 20 March 1957 in Talara, Piura (the history section says 1952: the page contradicts itself); founded by a group led by Cosme Maldonado Luna and named by vote after Torino of Turin; no former names printed. Garnet and white. Ground Estadio Campeonísimo, capacity 8,000, opened 1977. Copa Perú 1970, 1975, 1977, 1982 and 1994 (a record); first division 1970, relegated after 1973; national runner-up 1980 and 1981 Copa Libertadores (no win); relegated again after 1997; Segunda División 2009-2016. First 100,000 of 101,470 characters read."
   }
 ]

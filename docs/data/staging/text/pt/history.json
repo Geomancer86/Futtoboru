@@ -746,6 +746,66 @@
       "sources": [
         "https://pt.wikipedia.org/wiki/Ituano_Futebol_Clube"
       ]
+    },
+    "mogi-mirim-esporte-clube": {
+      "hook": "El Carrossel Caipira de Mogi Mirim.",
+      "history": [
+        "O Mogi Mirim Esporte Clube foi fundado em 1º de fevereiro de 1932, no interior de São Paulo, e ganhou destaque a partir dos anos 1980, na gestão de Wilson de Barros, com o título da Segunda Divisão Paulista de 1985.",
+        "Em 1992 o time do técnico Vadão, apelidado de Carrossel Caipira, conquistou a Copa Paulista; em 1993 venceu o Torneio Ricardo Teixeira. Joga de vermelho e branco no Estádio Vail Chaves."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Mogi_Mirim_Esporte_Clube"
+      ]
+    },
+    "volta-redonda-futebol-clube": {
+      "hook": "El clube da cidade do aço, primeiro título nacional em 2016.",
+      "history": [
+        "O Volta Redonda Futebol Clube foi fundado em 9 de fevereiro de 1976 na cidade siderúrgica de Volta Redonda, no estado do Rio de Janeiro; chegou-se a propor o nome Clube Regatas Flamengo de Volta Redonda, mas o clube adotou o atual. Joga de amarelo, preto e branco no Estádio Raulino de Oliveira.",
+        "Foi campeão da Copa Rio em 1994 e 1995, vice da Série C em 1995, campeão da Série A2 carioca em 2004 e da Taça Guanabara em 2005, e conquistou a Série D de 2016 invicto, seu primeiro título nacional."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Volta_Redonda_Futebol_Clube"
+      ]
+    },
+    "itaperuna-esporte-clube": {
+      "hook": "Nacido en 1989 de la fusión de tres clubes de Itaperuna.",
+      "history": [
+        "O Itaperuna Esporte Clube foi formado em 21 de julho de 1989 pela fusão de três clubes locais, Porto Alegre, Comércio e Indústria e Unidos, e assumiu a vaga do Porto Alegre no Campeonato Carioca a partir de 1990.",
+        "Sua melhor campanha estadual foi a de 1996, quando ficou em quinto. Ficou fora das competições em 2002 e 2003, disputou a Série C de 2017 e joga no Jairzão, o Estádio Jair Siqueira Bittencourt."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Itaperuna_Esporte_Clube"
+      ]
+    },
+    "friburguense-atletico-clube": {
+      "hook": "El club de Nova Friburgo, nacido de una fusión en 1980.",
+      "history": [
+        "O Friburguense Atlético Clube foi formado em 14 de março de 1980, em Nova Friburgo, pela fusão do Fluminense Atlético Clube, fundado em 1921, com o Serrano Futebol Clube, fundado em 1914 por operários têxteis. Tomou o azul do primeiro e o vermelho do segundo.",
+        "Chegou à primeira divisão carioca em 1983, venceu a Série A2 em 1994, 1997 e 2019 e joga no Estádio Eduardo Guinle, inaugurado em 1954."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Friburguense_Atlético_Clube"
+      ]
+    },
+    "associacao-atletica-internacional-limeira": {
+      "hook": "El Leão da Paulista de Limeira, campeón paulista de 1986.",
+      "history": [
+        "A Associação Atlética Internacional de Limeira foi fundada em 5 de outubro de 1913, a partir de dois times amadores locais. Depois da derrota de 1924 para o Palestra Itália, que encerrou uma longa invencibilidade em casa, a imprensa passou a chamá-la de Leão da Paulista.",
+        "Só teve estádio dentro do padrão da federação em 1977, com a abertura do Major José Levy Sobrinho contra o Corinthians. Os anos 1980 foram sua melhor década: o Paulista de 1986 e a Série B de 1988. Vieram depois rebaixamentos nos anos 1990 e 2000."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associação_Atlética_Internacional_(Limeira)"
+      ]
+    },
+    "uniao-agricola-barbarense-futebol-clube": {
+      "hook": "El club blanquinegro de Santa Bárbara d'Oeste, campeón de la Série C en 2004.",
+      "history": [
+        "A União Agrícola Barbarense foi fundada em 22 de novembro de 1914 em Santa Bárbara d'Oeste, como União Foot-Ball Club, e mudou de nome várias vezes até a fusão de 1920 lhe dar o nome atual. Profissionalizou-se em 1964 e ganhou a Série A3 em 1967.",
+        "Depois do título da Série A2 em 1998, passou sete anos na elite paulista a partir de 1999 e conquistou a Série C em 2004. Seguiram-se dívidas e salários atrasados, e o estádio foi penhorado; venceu a Série A4 em 2025."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+      ]
     }
   },
   "person": {

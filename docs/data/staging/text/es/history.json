@@ -9844,13 +9844,14 @@
       ]
     },
     "deportes-tolima": {
-      "hook": "El club de Ibagué de 1954 que llegó a semifinales de la Libertadores en 1982.",
+      "hook": "El vinotinto de Ibagué, semifinalista de la Libertadores de 1982.",
       "history": [
-        "El Deportes Tolima se fundó en Ibagué el 18 de diciembre de 1954 por Manuel Rubio Chávez, que financió la contratación de jugadores argentinos y colombianos, y jugó por primera vez en la liga colombiana en 1955.",
-        "Llegó a semifinales de la Copa Libertadores de 1982 y ganó su primer título de liga en 2003-II. Su estadio es el Manuel Murillo Toro (28.100)."
+        "El Deportes Tolima nació en 1947 como Boca Juniors de Ibagué y tomó su nombre actual en 1954, el año en que se inauguró su estadio. Entró a la liga profesional en 1955 con jugadores argentinos y fue subcampeón en 1957.",
+        "Su mejor época temprana fue 1981-82: subcampeón de liga y semifinalista de la Copa Libertadores. Descendió en 1993, ganó la Primera B en 1994 y volvió en 1995; su primer título de liga llegó en 2003."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Deportes_Tolima"
+        "https://en.wikipedia.org/wiki/Deportes_Tolima",
+        "https://es.wikipedia.org/wiki/Deportes_Tolima"
       ]
     },
     "ud-salamanca": {
@@ -10001,6 +10002,396 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/K.F.C._Germinal_Ekeren"
+      ]
+    },
+    "cd-olmedo": {
+      "hook": "El club de Riobamba campeón de Ecuador en 2000.",
+      "history": [
+        "El Centro Deportivo Olmedo se fundó en Riobamba el 11 de noviembre de 1919 y es uno de los clubes más antiguos de las dos primeras divisiones de Ecuador. Juega en el Estadio Olímpico de Riobamba y mantiene una larga rivalidad con Macará, el Clásico Interandino.",
+        "En 2000 Olmedo ganó la Serie A nacional, su único título y el primero para un club de fuera de Quito y Guayaquil, con El Nacional segundo. También ganó la Serie B en 1994 y 2003 y jugó cuatro veces la Copa Libertadores, con los octavos de final en 2002."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.D._Olmedo"
+      ]
+    },
+    "nacional-tachira": {
+      "hook": "Campeón de Venezuela en 2001-02, desaparecido un año después.",
+      "history": [
+        "El Nacional Táchira se fundó en 1996 por Sergio Calderón sobre la licencia de primera división de la Unión Deportiva Lara, para dar al estado Táchira un segundo club de primera tras el final del Atlético San Cristóbal. Jugó primero en el Polideportivo de Pueblo Nuevo de San Cristóbal y se mudó a San Juan de Colón en 2001-02.",
+        "Con Carlos Maldonado ganó el campeonato 2001-02, al vencer al Estudiantes de Mérida en la final. Siguió una crisis económica, el club se vendió a finales de 2002 y desapareció en 2003, el único campeón venezolano que nunca defendió su título."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Nacional_Táchira"
+      ]
+    },
+    "club-12-de-octubre-itaugua": {
+      "hook": "El club celeste y blanco de Itauguá, campeón del Clausura 2002.",
+      "history": [
+        "El 12 de Octubre se fundó en Itauguá el 14 de agosto de 1914 por vecinos encabezados por Félix Tanasio, que lo llamaron así por la llegada de Colón a América. Se dice que sus rayas celestes y blancas vienen de un arreglo floral que trajo una maestra del lugar. Dominó la liga de Itauguá en los años ochenta y se hizo profesional en 1994.",
+        "Tras ganar la Intermedia en 1997 jugó en primera hasta 2009 y se llevó el Clausura de 2002, el primer título de un club de la Unión del Fútbol del Interior. Juega en el estadio Luis Alberto Salinas, inaugurado en 1965."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_12_de_Octubre"
+      ]
+    },
+    "club-bamin-real-potosi": {
+      "hook": "El equipo lila de Potosí, tercero de Bolivia en 2001.",
+      "history": [
+        "El Real Potosí nació el 1 de abril de 1988 como una academia fundada por Samuel Blanco y Gerardo Córdova. En 1994 Blanco la fusionó con el Club Bamin, un club potosino de 1941 ligado al Banco Minero de Bolivia, y de ahí sale el Club BAMIN Real Potosí. Viste de lila y blanco.",
+        "El club ganó el campeonato de Potosí en 1997, jugó su primera Copa Libertadores en 2001 y ganó el Apertura 2007, su único título nacional. Su casa es el Estadio Víctor Agustín Ugarte, inaugurado en 1992."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Real_Potosí"
+      ]
+    },
+    "delfin-sporting-club": {
+      "hook": "El club azul y amarillo de Manta, campeón nacional en 2019.",
+      "history": [
+        "El Delfín se fundó en Manta el 1 de marzo de 1989 sobre la franquicia del Club Deportivo 9 de Octubre y subió de inmediato a primera. Descendió por primera vez en 1995 y cayó a la tercera categoría en 2007.",
+        "Ganó la Segunda Categoría en 2013 y la Serie B en 2015, perdió la final de 2017 ante Emelec y obtuvo su único título nacional en 2019, al vencer a Liga de Quito en los penales. Juega en el Estadio Jocay."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Delfín_Sporting_Club"
+      ]
+    },
+    "club-independiente-petrolero": {
+      "hook": "El club petrolero de Sucre.",
+      "history": [
+        "El Independiente se fundó en Sucre el 4 de abril de 1932 por jugadores excluidos del San Francisco de La Recoleta, y ganó invicto su primera segunda división local. En 1953 la petrolera estatal YPFB se hizo cargo y pasó a ser Independiente Petrolero, de rojo y blanco.",
+        "Llegó a la liga nacional en 1972 y jugó en ella de 1990 a 2003, con la final de 1994 perdida ante Wilstermann. Ganó la Primera División en 2021 en su primera temporada de regreso y juega en el Olímpico Patria."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Independiente_Petrolero"
+      ]
+    },
+    "club-real-santa-cruz": {
+      "hook": "El club blanco de Santa Cruz, ganador del Apertura 1996.",
+      "history": [
+        "El Real Santa Cruz se fundó el 3 de mayo de 1962 en Santa Cruz de la Sierra y tomó su nombre del departamento y del Real Madrid. Fue miembro fundador de la liga profesional boliviana en 1977.",
+        "Descendió en 1992, ganó la Copa Simón Bolívar en 1993 para volver y se llevó el Torneo Apertura de 1996. Volvió a bajar en 2001 y juega en su propio Estadio Real Santa Cruz, abierto en 1997."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Real_Santa_Cruz"
+      ]
+    },
+    "mogi-mirim-esporte-clube": {
+      "hook": "El Carrossel Caipira de Mogi Mirim.",
+      "history": [
+        "El Mogi Mirim Esporte Clube se fundó el 1 de febrero de 1932 en el interior del estado de São Paulo y creció bajo la dirección de Wilson de Barros desde los años ochenta, con la segunda división paulista de 1985.",
+        "En 1992 el equipo del técnico Vadão, apodado Carrossel Caipira, ganó la Copa Paulista y en 1993 el Torneio Ricardo Teixeira. Viste de rojo y blanco y juega en el Estádio Vail Chaves."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Mogi_Mirim_Esporte_Clube"
+      ]
+    },
+    "volta-redonda-futebol-clube": {
+      "hook": "El clube da cidade do aço, primeiro título nacional em 2016.",
+      "history": [
+        "El Volta Redonda Futebol Clube se fundó el 9 de febrero de 1976 en la ciudad siderúrgica de Volta Redonda, estado de Río de Janeiro; se propuso el nombre Flamengo de Volta Redonda, pero no se usó. Viste de amarillo, negro y blanco y juega en el Estádio Raulino de Oliveira.",
+        "Ganó la Copa Rio en 1994 y 1995, fue subcampeón de la Série C en 1995, ganó la segunda división carioca en 2004 y la Taça Guanabara en 2005, y se llevó la Série D de 2016 invicto, su primer título nacional."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Volta_Redonda_Futebol_Clube"
+      ]
+    },
+    "club-huracan-buceo": {
+      "hook": "El club del Buceo que llegó a cuartos de la Copa Conmebol.",
+      "history": [
+        "El Huracán Buceo se fundó el 15 de marzo de 1937 por muchachos del barrio Buceo de Montevideo, primero como Huracán. Tomó su nombre actual en 1942 y la personería en 1947, y viste de negro, blanco y rojo.",
+        "Ganó la segunda división en 1969 y pasó 22 temporadas seguidas en primera hasta 1991, volvió en 1996 y llegó a cuartos de final de la Copa Conmebol 1998. Las deudas lo dejaron fuera de las competencias de la AUF desde 2009-10 hasta 2017."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Huracán_Buceo"
+      ]
+    },
+    "itaperuna-esporte-clube": {
+      "hook": "Nacido en 1989 de la fusión de tres clubes de Itaperuna.",
+      "history": [
+        "El Itaperuna Esporte Clube se formó el 21 de julio de 1989 por la fusión de tres clubes locales, Porto Alegre, Comércio e Indústria y Unidos, y ocupó el lugar del Porto Alegre en el campeonato estatal de Río desde 1990.",
+        "Su mejor temporada estatal fue 1996, con un quinto puesto. No compitió en 2002 y 2003, jugó la Série C de 2017 y juega en el Jairzão, el Estádio Jair Siqueira Bittencourt."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Itaperuna_Esporte_Clube"
+      ]
+    },
+    "friburguense-atletico-clube": {
+      "hook": "El club de Nova Friburgo, nacido de una fusión en 1980.",
+      "history": [
+        "El Friburguense Atlético Clube se formó el 14 de marzo de 1980 en Nova Friburgo por la fusión del Fluminense Atlético Clube, fundado en 1921, y el Serrano Futebol Clube, fundado en 1914 por obreros textiles. Tomó el azul del primero y el rojo del segundo.",
+        "Llegó a la primera división estatal de Río en 1983, ganó la segunda en 1994, 1997 y 2019, y juega en el Estádio Eduardo Guinle, inaugurado en 1954."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Friburguense_Atlético_Clube"
+      ]
+    },
+    "associacao-atletica-internacional-limeira": {
+      "hook": "El Leão da Paulista de Limeira, campeón paulista de 1986.",
+      "history": [
+        "La Associação Atlética Internacional de Limeira se fundó el 5 de octubre de 1913 a partir de dos equipos aficionados locales. Tras una derrota de 1924 ante Palestra Itália que cortó una larga racha invicta en su cancha, la prensa lo llamó Leão da Paulista.",
+        "No tuvo estadio a la altura de la federación hasta que se abrió el Major José Levy Sobrinho en 1977 contra Corinthians. Los años ochenta fueron su mejor década: el Paulista de 1986 y la Série B de 1988. Siguieron descensos en los noventa y los dos mil."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associação_Atlética_Internacional_(Limeira)"
+      ]
+    },
+    "alianza-atletico-sullana": {
+      "hook": "El club azul y blanco de Sullana, 24 años seguidos en primera.",
+      "history": [
+        "El Alianza Atlético se fundó en Sullana el 18 de enero de 1920 como Club Sport Alianza y se fusionó en marzo con el Club Atlético Sullana. Viste de azul y blanco y juega en el Estadio Campeones del 36, abierto en 1938.",
+        "Jugó 24 temporadas seguidas en primera división de 1988 a 2011, volvió en 2015 por dos años y ganó la Liga2 en 2020."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Alianza_Atlético"
+      ]
+    },
+    "union-minas": {
+      "hook": "El club minero de Cerro de Pasco.",
+      "history": [
+        "El Unión Minas se fundó en Cerro de Pasco el 23 de abril de 1974 por mineros y con el apoyo de la empresa estatal Centromin Perú. Llegó a primera división en 1986 y juega en el Estadio Daniel Alcides Carrión, inaugurado en 1988.",
+        "Sus mejores años fueron de 1992 a 1998, con un sexto puesto en 1998. El apoyo de Centromin cesó en 1997 y el club descendió en 2001. Se refundó en 2025 como Unión Minas Centromin y ganó la Copa Perú."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_Minas"
+      ]
+    },
+    "juan-aurich": {
+      "hook": "El club rojiblanco de Chiclayo, campeón del Perú en 2011.",
+      "history": [
+        "El Juan Aurich se fundó el 3 de septiembre de 1922 por trabajadores de la hacienda Batangrande, y lleva el nombre del dueño, Juan Aurich Pastor. Se convirtió en el gran equipo aficionado de Chiclayo y ganó el campeonato local en 1939.",
+        "En 1953 un bus con su plantel fue arrollado por un tren y murieron 22 personas, ocho de ellas futbolistas. El club llegó a la liga nacional por la Copa Perú en 1967, se fusionó con el Cañaña como Aurich-Cañaña en 1993 y ganó el título peruano de 2011 en los penales contra Alianza Lima."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juan_Aurich"
+      ]
+    },
+    "cd-ohiggins": {
+      "hook": "El club de Rancagua, nacido de una fusión en 1955.",
+      "history": [
+        "O'Higgins se formó en Rancagua el 7 de abril de 1955 por la fusión de América de Rancagua y O'Higgins Braden, porque una ciudad pequeña no podía sostener dos equipos profesionales. La Braden Copper Company ofreció su nombre, pero el club eligió el del prócer.",
+        "Ganó la segunda división en 1964, se clasificó a la Copa Libertadores en 1978 y 1979 y llegó a semifinales en 1980. Descendió en 1985, 1996 y 2001, ganó su primer título de liga, el Apertura 2013, y juega en el Estadio El Teniente."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_O'Higgins"
+      ]
+    },
+    "envigado-futbol-club": {
+      "hook": "El club verdinaranja de Envigado, en primera desde 1992.",
+      "history": [
+        "El Envigado Fútbol Club se fundó el 14 de octubre de 1989 en Envigado, al sur de Medellín, y jugó su primera temporada oficial en 1991 como Envigado Arcolores, con ascenso inmediato.",
+        "Llegó a primera en 1992, se mantuvo quince temporadas hasta 2006, ganó los dos torneos de la Primera B de 2007 para volver directamente y jugó la Copa Sudamericana 2012. Viste de verde y naranja y juega en el Polideportivo Sur."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Envigado_Fútbol_Club"
+      ]
+    },
+    "atletico-huila": {
+      "hook": "El club amarillo y verde de Neiva, dos veces subcampeón.",
+      "history": [
+        "El Atlético Huila se fundó el 29 de noviembre de 1990 en Neiva para darle al departamento del Huila un equipo profesional. Ascendió en 1992, descendió tras 1996 y volvió en 1997 como campeón de la Primera B.",
+        "Llegó a las semifinales en 2005 y 2006, fue subcampeón en 2007-I y 2009-II y jugó la Copa Sudamericana 2010. Viste de amarillo y verde y juega en el Guillermo Plazas Alcid."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Atlético_Huila"
+      ]
+    },
+    "sportivo-san-lorenzo": {
+      "hook": "La Rayadita rojiblanca de San Lorenzo, Paraguay.",
+      "history": [
+        "El Sportivo San Lorenzo se remonta al 17 de abril de 1930, cuando se formó el Tacuary Sport en San Lorenzo; en noviembre pasó a llamarse Sportivo Villa Cálcena y tomó su nombre actual en 1936, tras la pausa de la guerra del Chaco.",
+        "Se afilió a la federación en 1949 y ganó la segunda división en su primera temporada; pasó años en primera sin títulos y cayó dos categorías en 2003-04. Viste rayas rojas y blancas y juega en el Estadio Gunther Vogel."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sportivo_San_Lorenzo"
+      ]
+    },
+    "club-atletico-rentistas": {
+      "hook": "El club rojo del Cerrito de la Victoria.",
+      "history": [
+        "El Rentistas se fundó el 26 de marzo de 1933 por jóvenes del barrio Cerrito de la Victoria de Montevideo; Emilio Pronzolino propuso el nombre. Se afilió a la asociación uruguaya en 1947 y fue subiendo de divisional.",
+        "Ganó la segunda división en 1971 y jugó en primera en 1972-80 y 1989-92. Inauguró su propio estadio en 1998, el año en que fue subcampeón del Clausura, y ganó el Apertura de 2020."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atlético_Rentistas"
+      ]
+    },
+    "llaneros-de-guanare": {
+      "hook": "Los llaneros de Guanare.",
+      "history": [
+        "Llaneros de Guanare se fundó en Guanare el 5 de agosto de 1985 y llegó a la primera venezolana en 1986-87, de la que descendió tras una temporada. Una victoria en la repesca ante Unión Deportivo Falcón lo devolvió a primera para 1992-93.",
+        "Pasó décadas entre las dos divisiones y ganó la Segunda División en 1995-96, 1998-99, 2010-11 y 2018. Juega en el Estadio Rafael Calles Pinto y la página recoge su desaparición en 2022."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Llaneros_de_Guanare_Fútbol_Club"
+      ]
+    },
+    "carabobo-futbol-club": {
+      "hook": "El club granate de Valencia, renacido del Valencia FC en 1997.",
+      "history": [
+        "El Carabobo Fútbol Club se creó el 26 de febrero de 1997 en Valencia, cuando el Valencia Fútbol Club, de 1964 y en dificultades, cambió de nombre con apoyo regional y privado para mantener el fútbol profesional en Carabobo. Empezó en segunda división y en mayo ya estaba de vuelta en primera.",
+        "Pasó dos décadas entre las divisiones, llegó a la Copa Libertadores en 2017 y ganó el Apertura 2024, su primer título oficial. Viste de granate y juega en el Polideportivo Misael Delgado."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carabobo_Fútbol_Club"
+      ]
+    },
+    "cortulua-futbol-club": {
+      "hook": "El club rojiverde de Tuluá, ganador del Apertura 2001.",
+      "history": [
+        "El Cortuluá nació como idea de aficionados de Tuluá encabezados por el ex jugador paraguayo Hernando Acosta, con fecha del 12 de noviembre de 1967. Se reactivó en 1991 como Corporación Club Deportivo Tuluá en la segunda categoría y subió en 1993 con Humberto Ortiz.",
+        "Ganó el Torneo Apertura 2001, que lo llevó a la Copa Libertadores 2002, y la Primera B en 2009. Tras el descenso de 2022 se mudó a Palmira y en enero de 2024 pasó a ser Internacional Fútbol Club de Palmira."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Cortuluá"
+      ]
+    },
+    "cd-maldonado": {
+      "hook": "Las rayas verdirrojas de Maldonado, en primera desde 1999.",
+      "history": [
+        "El Deportivo Maldonado se fundó el 25 de agosto de 1928 como Batacazo Football Club y pasó a ser Club Deportivo Maldonado en 1932, con las mismas rayas verdes y rojas. Ganó seis títulos departamentales y once de la Liga Capital de Maldonado antes de afiliarse a la AUF en 1994.",
+        "Se hizo profesional en 1995, ascendió en 1998 pese a perder la repesca en los penales ante Rampla Juniors, jugó en Primera desde 1999 y fue segundo de la Liguilla Pre-Libertadores 2003. Juega en el Estadio Domingo Burgueño Miguel, inaugurado en 1994."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportivo_Maldonado"
+      ]
+    },
+    "cd-provincial-osorno": {
+      "hook": "El club chileno más austral en una Copa Sudamericana.",
+      "history": [
+        "Provincial Osorno se fundó el 5 de junio de 1983, cuando la federación invitó a Osorno a entrar a la segunda división. Ascendió en 1990, ganó otra vez la segunda en 1992 y jugó seis temporadas seguidas en primera desde 1993, con un sexto puesto en 1996.",
+        "En 2003 jugó la Copa Sudamericana, un récord para un club chileno tan austral. Las deudas lo llevaron a la expulsión del fútbol profesional en 2012 y en diciembre se fundó un club nuevo."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Provincial_Osorno"
+      ]
+    },
+    "cd-puerto-montt": {
+      "hook": "Los albiverdes de Puerto Montt.",
+      "history": [
+        "Deportes Puerto Montt se fundó el 6 de mayo de 1983, después de que una comisión estudiara llevar el fútbol profesional a la ciudad. Pasó sus primeros años luchando contra el descenso en segunda división y llegó a primera en 1996 como subcampeón de la Primera B.",
+        "Descendió en 2001, volvió en 2002 como campeón de la Primera B y se quedó unos cinco años. Tras caer a tercera en 2012 ganó la Segunda División Profesional en 2014-15 y de nuevo en 2025."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportes_Puerto_Montt"
+      ]
+    },
+    "cd-cobresal": {
+      "hook": "El club minero de El Salvador, campeón de la Copa Chile en 1987.",
+      "history": [
+        "Cobresal se fundó el 5 de mayo de 1979 en el pueblo minero de El Salvador, en la región de Atacama, y jugó su primer partido el 14 de julio de 1979, con un 3-2 sobre Incabus. Se hizo profesional en 1980.",
+        "Ganó la segunda división en 1983, llegó a primera en 1984 y fue segundo ese año y en 1988, y ganó la Copa Chile de 1987. Su primer título de primera llegó en el Clausura 2015, que lo llevó a la Copa Libertadores 2016."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_de_Deportes_Cobresal"
+      ]
+    },
+    "cd-wanka": {
+      "hook": "El club pesquero de Chimbote que acabó como Wanka de Huancayo.",
+      "history": [
+        "El club nació el 26 de octubre de 1969 en Chimbote como Ovación Miraflores, se fusionó con el sindicato pesquero SIPESA en 1981 y ganó la etapa zonal de 1992, que lo llevó a primera para 1993. Llegó a la Copa Conmebol 1993, donde lo eliminó el Atlético Mineiro.",
+        "Pasó a ser Deportivo Pesquero en 1996, cuando el sindicato retiró su apoyo, se mudó a Huancayo en 2000 como Deportivo Wanka y luego a Cerro de Pasco, y la página lo da por desaparecido en 2008."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+      ]
+    },
+    "monagas-sport-club": {
+      "hook": "Los Guerreros del Guarapiche de Maturín, campeones en 2017.",
+      "history": [
+        "El Monagas Sport Club se fundó el 23 de septiembre de 1987 en Maturín y entró a la segunda división en 1988. Subcampeón en 1989-90, ascendió para 1990-91 cuando desapareció otro club.",
+        "Descendió administrativamente en 1996-97 y volvió en 2001, jugó la Copa Sudamericana en 2002, 2003 y 2012, bajó en 2013, ganó la segunda división en 2015 y la liga en 2017. Juega en el Estadio Monumental de Maturín, de 51.796 plazas, abierto en 2007."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Monagas_Sport_Club"
+      ]
+    },
+    "club-destroyers": {
+      "hook": "El Canario amarillo, decano del fútbol cruceño.",
+      "history": [
+        "Destroyers se fundó el 14 de septiembre de 1948 en el barrio Máquina Vieja de Santa Cruz de la Sierra y tomó su nombre de una película sobre un destructor naval; Ricardo Kuramotto Medina fue su primer presidente. Su camiseta amarilla le dio el apodo de Canario.",
+        "Ganó los primeros títulos profesionales cruceños en 1965 y 1966, llegó a la primera nacional en 1984 y a las semifinales nacionales en 1988, descendió en 1999, ganó la Copa Simón Bolívar en 2004 y volvió a primera en 2017."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Destroyers"
+      ]
+    },
+    "cd-tecnico-universitario": {
+      "hook": "El Rodillo Rojo de Ambato, subcampeón de Ecuador en 1978 y 1980.",
+      "history": [
+        "El Técnico Universitario nació del equipo estudiantil de la Universidad Técnica de Ambato y se fundó el 26 de marzo de 1971. Ganó el título de Tungurahua en 1974, llegó a la Serie B en 1975 y subió a la Serie A en 1978.",
+        "Fue subcampeón en 1978 y 1980 y jugó la Copa Libertadores en 1979 y 1981. Tras el descenso de 1993 y el regreso de 1995 jugó la Copa Conmebol 1997. Ha ganado la Serie B seis veces, más que ningún otro club, y juega de rojo y blanco en el Estadio Bellavista."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Técnico_Universitario"
+      ]
+    },
+    "uniao-agricola-barbarense-futebol-clube": {
+      "hook": "El club blanquinegro de Santa Bárbara d'Oeste, campeón de la Série C en 2004.",
+      "history": [
+        "La União Agrícola Barbarense se fundó el 22 de noviembre de 1914 en Santa Bárbara d'Oeste como União Foot-Ball Club y cambió de nombre varias veces hasta que la fusión de 1920 le dio el actual. Se hizo profesional en 1964 y ganó la Série A3 en 1967.",
+        "Tras ganar la Série A2 en 1998 jugó siete años en la primera división paulista desde 1999, y ganó la Série C en 2004. Siguieron las deudas y los sueldos impagos y le embargaron el estadio; ganó la Série A4 en 2025."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+      ]
+    },
+    "tacuarembo-futbol-club": {
+      "hook": "El club del interior nacido en 1998 de los viejos clubes de Tacuarembó.",
+      "history": [
+        "El Tacuarembó Fútbol Club se fundó el 11 de noviembre de 1998, cuando la AUF reformó la primera división y pidió propuestas a cuatro clubes del interior. La candidatura de Tacuarembó fusionó los clubes de la ciudad en un solo equipo para todo el departamento, con el rojo y blanco de la selección local.",
+        "Debutó en primera en 1999 y en 2004 ganó el Torneo Reclasificatorio, el primer título oficial de primera para un club de fuera de Montevideo. Se mantuvo trece temporadas y descendió en 2011."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tacuarembó_Fútbol_Club"
+      ]
+    },
+    "cd-coronel-bolognesi": {
+      "hook": "El club rojo de Tacna, subcampeón del Perú en 2007.",
+      "history": [
+        "El Coronel Bolognesi se fundó en Tacna el 18 de octubre de 1929 por un grupo de abogados y comerciantes, con el nombre del héroe Francisco Bolognesi y los colores rojo y blanco de la bandera peruana. Ganó la Copa Perú en 1976 y fue el primer club tacneño en el fútbol profesional.",
+        "Ganó el Clausura de 2007 y fue subcampeón nacional, jugó la Copa Libertadores 2008, descendió en 2009 y volvió a la Copa Perú en 2012."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Coronel_Bolognesi"
+      ]
+    },
+    "cd-iquique": {
+      "hook": "Los Dragones Celestes de Iquique, campeones de la Copa Chile en 1980.",
+      "history": [
+        "Deportes Iquique se fundó el 21 de mayo de 1978 por solicitud del club aficionado Estrella de Chile y ascendió de la Segunda División en 1979. En 1980 venció a Colo-Colo en la final de la Copa Polla Gol, su primer título profesional.",
+        "Los problemas de dinero lo llevaron a tercera división en 2002 y jugó como Municipal Iquique de 2003 a 2010. Volvió a ganar la Copa Chile en 2010 y 2014 y jugó la Copa Libertadores 2013 en el Estadio Tierra de Campeones."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportes_Iquique"
+      ]
+    },
+    "cd-antofagasta": {
+      "hook": "El club portuario celeste y blanco de Antofagasta.",
+      "history": [
+        "Deportes Antofagasta se formó el 14 de mayo de 1966 como Antofagasta Portuario, a partir de dos equipos aficionados, cuando la federación pidió un solo club profesional para la ciudad. Ganó la segunda división en 1968 y debutó en primera en 1969.",
+        "Pasó a llamarse Club Regional Antofagasta en 1974 y tomó su nombre actual en 1979. Alternó entre divisiones varias veces, ganó la Primera B en 2011 y fue cuarto en 2018, lo que le dio la Copa Sudamericana de 2019, 2021 y 2022."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportes_Antofagasta"
+      ]
+    },
+    "real-cartagena-futbol-club": {
+      "hook": "El club de Cartagena, reconstruido en 1992 sobre la ficha de otro.",
+      "history": [
+        "El Real Cartagena nació en 1971, cuando la ciudad alquiló la ficha de Dimayor del Atlético Bucaramanga para una temporada en primera. Luego jugó fútbol aficionado y de reservas, con una filiación con Millonarios de 1983 a 1989, y en 1990 era Atlético Cartagena.",
+        "En 1992 unos inversionistas compraron la ficha del Sporting Barranquilla y recuperaron el nombre Real Cartagena. El club ascendió en 1999, 2004 y 2008, fue subcampeón en 2005-II y descendió en 2012. Juega en el Estadio Jaime Morón León, inaugurado en 1958."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Real_Cartagena"
+      ]
+    },
+    "atletico-torino": {
+      "hook": "El club granate de Talara, cinco veces campeón de la Copa Perú.",
+      "history": [
+        "El Atlético Torino se fundó en Talara por un grupo encabezado por Cosme Maldonado Luna, que eligió por votación el nombre del Torino de Turín. Ganó la Copa Perú en 1970 y jugó en primera ese año, de la que descendió tras 1973.",
+        "Volvió a ganar la Copa Perú en 1975, 1977, 1982 y 1994, un récord de cinco, fue subcampeón de la liga de 1980 y jugó la Copa Libertadores 1981 sin ganar un partido. Viste de granate y blanco y juega en el Estadio Campeonísimo."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Atlético_Torino"
       ]
     }
   },

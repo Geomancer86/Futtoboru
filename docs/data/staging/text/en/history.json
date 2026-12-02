@@ -10618,13 +10618,14 @@
       ]
     },
     "deportes-tolima": {
-      "hook": "The Ibagué club of 1954 that reached the Libertadores semi-finals in 1982.",
+      "hook": "Ibagué's vinotinto club, 1982 Libertadores semi-finalist.",
       "history": [
-        "Deportes Tolima was founded in Ibagué on 18 December 1954 by Manuel Rubio Chávez, who funded the hiring of Argentine and Colombian players, and it first played in the Colombian league in 1955.",
-        "It reached the semi-finals of the 1982 Copa Libertadores and won its first league title in 2003-II. Its ground is the Estadio Manuel Murillo Toro (28,100)."
+        "Deportes Tolima started in 1947 as Boca Juniors de Ibagué and took its present name in 1954, the year its stadium opened. It entered the professional league in 1955 with Argentine players and was runner-up in 1957.",
+        "Its best early period came in 1981-82: runner-up in the league and a Copa Libertadores semi-final. Relegated in 1993, it won the Primera B in 1994 and was back in 1995; its first league title came in 2003."
       ],
       "sources": [
-        "https://en.wikipedia.org/wiki/Deportes_Tolima"
+        "https://en.wikipedia.org/wiki/Deportes_Tolima",
+        "https://es.wikipedia.org/wiki/Deportes_Tolima"
       ]
     },
     "ud-salamanca": {
@@ -10775,6 +10776,396 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/K.F.C._Germinal_Ekeren"
+      ]
+    },
+    "cd-olmedo": {
+      "hook": "Riobamba's club that won the 2000 Ecuadorian title.",
+      "history": [
+        "Centro Deportivo Olmedo was founded in Riobamba on 11 November 1919 and is among the oldest clubs of Ecuador's top two divisions. It plays at the Estadio Olímpico de Riobamba and has a long rivalry with Macará, the Clásico Interandino.",
+        "In 2000 Olmedo won the national Serie A, its only title and the first for a club from outside Quito and Guayaquil, with El Nacional second. It also won the Serie B in 1994 and 2003 and played the Copa Libertadores four times, reaching the round of 16 in 2002."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.D._Olmedo"
+      ]
+    },
+    "nacional-tachira": {
+      "hook": "Champion of Venezuela in 2001-02, gone a year later.",
+      "history": [
+        "Nacional Táchira was founded in 1996 by Sergio Calderón on the first-division licence of Unión Deportiva Lara, to give the state of Táchira a second top-flight club after the end of Atlético San Cristóbal. It played at first at the Polideportivo de Pueblo Nuevo in San Cristóbal and moved to San Juan de Colón in 2001-02.",
+        "Under Carlos Maldonado it won the 2001-02 championship, beating Estudiantes de Mérida in the final. A financial crisis followed, the club was sold at the end of 2002 and it vanished in 2003, the only Venezuelan champion that never defended its title."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Nacional_Táchira"
+      ]
+    },
+    "club-12-de-octubre-itaugua": {
+      "hook": "Itauguá's blue-and-white club, Clausura 2002 champion.",
+      "history": [
+        "12 de Octubre was founded in Itauguá on 14 August 1914 by neighbours led by Félix Tanasio, who named it after Columbus's landing. Its blue and white stripes are said to come from a flower arrangement brought by a local teacher. It ruled Itauguá's league in the 1980s and turned professional in 1994.",
+        "After winning the Intermedia in 1997 it played in the top flight until 2009 and took the Clausura of 2002, the first title for a club of the Unión del Fútbol del Interior. It plays at the Estadio Luis Alberto Salinas, opened in 1965."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_12_de_Octubre"
+      ]
+    },
+    "club-bamin-real-potosi": {
+      "hook": "The lilac side of Potosí, third in Bolivia in 2001.",
+      "history": [
+        "Real Potosí began on 1 April 1988 as an academy founded by Samuel Blanco and Gerardo Córdova. In 1994 Blanco merged it with Club Bamin, a Potosí club of 1941 linked to the Banco Minero de Bolivia, and the result is the Club BAMIN Real Potosí. It plays in lilac and white.",
+        "The club won the Potosí championship in 1997, played its first Copa Libertadores in 2001 and won the Apertura 2007, its one national title. Its home is the Estadio Víctor Agustín Ugarte, inaugurated in 1992."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Real_Potosí"
+      ]
+    },
+    "delfin-sporting-club": {
+      "hook": "Manta's blue-and-yellow club, national champion in 2019.",
+      "history": [
+        "Delfín was founded in Manta on 1 March 1989 on the franchise of Club Deportivo 9 de Octubre and went straight into the top flight. It was first relegated in 1995 and fell to the third tier in 2007.",
+        "It won the Segunda Categoría in 2013 and the Serie B in 2015, lost the 2017 final to Emelec and won its only national title in 2019, beating Liga de Quito on penalties. It plays at the Estadio Jocay."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Delfín_Sporting_Club"
+      ]
+    },
+    "club-independiente-petrolero": {
+      "hook": "The oil company's club of Sucre.",
+      "history": [
+        "Independiente was founded in Sucre on 4 April 1932 by players excluded from San Francisco de La Recoleta, and won its first local second division unbeaten. In 1953 the state oil company YPFB took it over and it became Independiente Petrolero, in red and white.",
+        "It reached the national league in 1972 and played there from 1990 to 2003, reaching the 1994 final, lost to Wilstermann. It won the Primera División in 2021 in its first season back and plays at the Olímpico Patria."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Independiente_Petrolero"
+      ]
+    },
+    "club-real-santa-cruz": {
+      "hook": "White-shirted Santa Cruz club, Apertura 1996 winner.",
+      "history": [
+        "Real Santa Cruz was founded on 3 May 1962 in Santa Cruz de la Sierra and named for the department and for Real Madrid. It was a founding member of Bolivia's professional league in 1977.",
+        "Relegated in 1992, it won the Copa Simón Bolívar in 1993 to return and took the Torneo Apertura in 1996. It went down again in 2001 and plays at its own Estadio Real Santa Cruz, opened in 1997."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Real_Santa_Cruz"
+      ]
+    },
+    "mogi-mirim-esporte-clube": {
+      "hook": "The Carrossel Caipira of Mogi Mirim.",
+      "history": [
+        "Mogi Mirim Esporte Clube was founded on 1 February 1932 in the interior of São Paulo state and rose under the management of Wilson de Barros from the 1980s, winning the Paulista second division in 1985.",
+        "In 1992 coach Vadão's side, nicknamed the Carrossel Caipira, won the Copa Paulista; in 1993 it won the Torneo Ricardo Teixeira. It plays in red and white at the Estádio Vail Chaves."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Mogi_Mirim_Esporte_Clube"
+      ]
+    },
+    "volta-redonda-futebol-clube": {
+      "hook": "The steel city's club, first national title in 2016.",
+      "history": [
+        "Volta Redonda Futebol Clube was founded on 9 February 1976 in the steel town of Volta Redonda, Rio de Janeiro state; the name Flamengo de Volta Redonda was proposed but not used. It plays in yellow, black and white at the Estádio Raulino de Oliveira.",
+        "It won the Copa Rio in 1994 and 1995, was runner-up in the Série C in 1995, won the Carioca second division in 2004 and the Taça Guanabara in 2005, and took the Série D in 2016 unbeaten, its first national title."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Volta_Redonda_Futebol_Clube"
+      ]
+    },
+    "club-huracan-buceo": {
+      "hook": "The Buceo club that reached a Copa Conmebol quarter-final.",
+      "history": [
+        "Huracán Buceo was founded on 15 March 1937 by boys of the Buceo district of Montevideo, first as Huracán. It took its present name in 1942 and legal status in 1947, and plays in black, white and red.",
+        "It won the second division in 1969 and spent 22 consecutive seasons in the top flight until 1991, returned in 1996 and reached the quarter-finals of the 1998 Copa Conmebol. Debts kept it out of AUF competitions from 2009-10 until 2017."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Huracán_Buceo"
+      ]
+    },
+    "itaperuna-esporte-clube": {
+      "hook": "Born in 1989 from the merger of three Itaperuna clubs.",
+      "history": [
+        "Itaperuna Esporte Clube was formed on 21 July 1989 by the merger of three local clubs, Porto Alegre, Comércio e Indústria and Unidos, and took over Porto Alegre's place in the Rio state championship from 1990.",
+        "Its best state season was 1996, when it finished fifth. It stayed out of competition in 2002 and 2003, played the 2017 Série C and plays at the Jairzão, the Estádio Jair Siqueira Bittencourt."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Itaperuna_Esporte_Clube"
+      ]
+    },
+    "friburguense-atletico-clube": {
+      "hook": "Nova Friburgo's club, born of a 1980 merger.",
+      "history": [
+        "Friburguense Atlético Clube was formed on 14 March 1980 in Nova Friburgo from the merger of Fluminense Atlético Clube, founded in 1921, and Serrano Futebol Clube, founded in 1914 by textile workers. It took blue from the first and red from the second.",
+        "It reached the Rio state first division in 1983, won the second division in 1994, 1997 and 2019, and plays at the Estádio Eduardo Guinle, opened in 1954."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Friburguense_Atlético_Clube"
+      ]
+    },
+    "associacao-atletica-internacional-limeira": {
+      "hook": "The Leão da Paulista of Limeira, São Paulo champion of 1986.",
+      "history": [
+        "Associação Atlética Internacional of Limeira was founded on 5 October 1913 from two local amateur teams. After a 1924 defeat of its home ground's long unbeaten run by Palestra Itália, the press called it the Leão da Paulista.",
+        "It had no federation-standard stadium until the Major José Levy Sobrinho opened in 1977 against Corinthians. The 1980s were its best decade: the 1986 Paulista and the 1988 Série B. Relegations followed in the 1990s and 2000s."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associação_Atlética_Internacional_(Limeira)"
+      ]
+    },
+    "alianza-atletico-sullana": {
+      "hook": "Sullana's blue-and-white club, 24 straight top-flight years.",
+      "history": [
+        "Alianza Atlético was founded in Sullana on 18 January 1920 as Club Sport Alianza and merged that March with Club Atlético Sullana. It plays in blue and white at the Estadio Campeones del 36, opened in 1938.",
+        "It played 24 consecutive seasons in the Peruvian first division from 1988 to 2011, returned in 2015 for two years and won the Liga2 in 2020."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Alianza_Atlético"
+      ]
+    },
+    "union-minas": {
+      "hook": "The miners' club of Cerro de Pasco.",
+      "history": [
+        "Unión Minas was founded in Cerro de Pasco on 23 April 1974 by miners and financed by the state company Centromin Perú. It reached the first division in 1986 and played at the Estadio Daniel Alcides Carrión, opened in 1988.",
+        "Its best years were 1992 to 1998, ending sixth in 1998. Centromin's support stopped in 1997 and the club was relegated in 2001. It was refounded in 2025 as Unión Minas Centromin and won the Copa Perú."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Unión_Minas"
+      ]
+    },
+    "juan-aurich": {
+      "hook": "Chiclayo's red-and-white club, champion of Peru in 2011.",
+      "history": [
+        "Juan Aurich was founded on 3 September 1922 by workers of the Batangrande hacienda, named after the owner Juan Aurich Pastor. It grew into the strong amateur side of Chiclayo and won the local championship in 1939.",
+        "In 1953 a bus carrying its squad was hit by a train and 22 people died, eight of them players. The club reached the national league through the Copa Perú in 1967, merged with Cañaña as Aurich-Cañaña in 1993, and won the Peruvian title in 2011 on penalties against Alianza Lima."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Juan_Aurich"
+      ]
+    },
+    "cd-ohiggins": {
+      "hook": "Rancagua's club, born of a 1955 merger.",
+      "history": [
+        "O'Higgins was formed in Rancagua on 7 April 1955 by the merger of América de Rancagua and O'Higgins Braden, as a small city could not keep two professional teams. The Braden Copper Company offered its name, but the club chose that of the national hero.",
+        "It won the second division in 1964, qualified for the Copa Libertadores in 1978 and 1979 and reached the 1980 semi-final. Relegated in 1985, 1996 and 2001, it won its first league title, the Apertura 2013, and plays at the Estadio El Teniente."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_O'Higgins"
+      ]
+    },
+    "envigado-futbol-club": {
+      "hook": "The green-and-orange club of Envigado, in the top flight from 1992.",
+      "history": [
+        "Envigado Fútbol Club was founded on 14 October 1989 in Envigado, south of Medellín, and played its first official season in 1991 as Envigado Arcolores, winning promotion at once.",
+        "It reached the top flight in 1992, stayed fifteen seasons until 2006, won both Primera B tournaments in 2007 to return directly and played the 2012 Copa Sudamericana. It plays in green and orange at the Polideportivo Sur."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Envigado_Fútbol_Club"
+      ]
+    },
+    "atletico-huila": {
+      "hook": "Neiva's yellow-and-green club, twice runner-up.",
+      "history": [
+        "Atlético Huila was founded on 29 November 1990 in Neiva to give the department of Huila a professional team. It was promoted in 1992, relegated after 1996 and back in 1997 as Primera B champion.",
+        "It reached the semi-final stage in 2005 and 2006, was runner-up in 2007-I and 2009-II and played the 2010 Copa Sudamericana. It plays in yellow and green at the Guillermo Plazas Alcid."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Atlético_Huila"
+      ]
+    },
+    "sportivo-san-lorenzo": {
+      "hook": "The red-and-white Rayadita of San Lorenzo, Paraguay.",
+      "history": [
+        "Sportivo San Lorenzo dates from 17 April 1930, when Tacuary Sport was formed in San Lorenzo; it became Sportivo Villa Cálcena that November and took its present name in 1936 after football stopped during the Chaco War.",
+        "It joined the federation in 1949 and won the second division in its first season, then spent long years in the top flight without a title and fell two tiers in 2003-04. It plays in red and white stripes at the Estadio Gunther Vogel."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Sportivo_San_Lorenzo"
+      ]
+    },
+    "club-atletico-rentistas": {
+      "hook": "The red club of Cerrito de la Victoria.",
+      "history": [
+        "Rentistas was founded on 26 March 1933 by local youths of the Cerrito de la Victoria district of Montevideo; Emilio Pronzolino proposed the name. It joined the Uruguayan association in 1947 and climbed the divisions.",
+        "It won the second division in 1971 and played in the top flight in 1972-80 and 1989-92. It opened its own ground in 1998, the year it was Clausura runner-up, and won the Apertura of 2020."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atlético_Rentistas"
+      ]
+    },
+    "llaneros-de-guanare": {
+      "hook": "The plainsmen of Guanare.",
+      "history": [
+        "Llaneros de Guanare was founded in Guanare on 5 August 1985 and reached the Venezuelan top flight in 1986-87, going down after one season. A play-off win over Unión Deportivo Falcón took it back for 1992-93.",
+        "It moved between the divisions for decades, winning the Segunda División in 1995-96, 1998-99, 2010-11 and 2018. It plays at the Estadio Rafael Calles Pinto, and the page lists its disappearance in 2022."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Llaneros_de_Guanare_Fútbol_Club"
+      ]
+    },
+    "carabobo-futbol-club": {
+      "hook": "Valencia's maroon club, reborn from Valencia FC in 1997.",
+      "history": [
+        "Carabobo Fútbol Club was created on 26 February 1997 in Valencia when the failing Valencia Fútbol Club, dating from 1964, was renamed with regional and private backing to keep professional football in Carabobo. It began in the second division and was back in the top flight by May.",
+        "It moved between the divisions for two decades, reached the Copa Libertadores in 2017 and won the Apertura 2024, its first official title. It wears maroon and plays at the Polideportivo Misael Delgado."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Carabobo_Fútbol_Club"
+      ]
+    },
+    "cortulua-futbol-club": {
+      "hook": "Tuluá's red-green club, 2001 Apertura winner.",
+      "history": [
+        "Cortuluá began as an idea of football enthusiasts in Tuluá led by the former Paraguayan player Hernando Acosta, dated 12 November 1967. It was revived in 1991 as Corporación Club Deportivo Tuluá in the second tier and went up in 1993 under Humberto Ortiz.",
+        "It won the 2001 Torneo Apertura, which took it to the 2002 Copa Libertadores, and the Primera B in 2009. After relegation in 2022 it moved to Palmira and in January 2024 became Internacional Fútbol Club de Palmira."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Cortuluá"
+      ]
+    },
+    "cd-maldonado": {
+      "hook": "The green-and-red stripes of Maldonado, top flight from 1999.",
+      "history": [
+        "Deportivo Maldonado was founded on 25 August 1928 as Batacazo Football Club and became Club Deportivo Maldonado in 1932, keeping its green and red stripes. It won six departmental titles and eleven Maldonado capital league titles before joining the AUF in 1994.",
+        "It turned professional in 1995, was promoted in 1998 after losing a play-off on penalties to Rampla Juniors, played in the Primera División from 1999 and was second in the 2003 Liguilla Pre-Libertadores. It plays at the Estadio Domingo Burgueño Miguel, opened in 1994."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportivo_Maldonado"
+      ]
+    },
+    "cd-provincial-osorno": {
+      "hook": "The southernmost Chilean club in a Copa Sudamericana.",
+      "history": [
+        "Provincial Osorno was founded on 5 June 1983 when the national football body invited Osorno to enter the second division. It was promoted in 1990, won the second division again in 1992 and played six straight top-flight seasons from 1993, finishing sixth in 1996.",
+        "In 2003 it played the Copa Sudamericana, a record for so southern a Chilean club. Debts led to its expulsion from professional football in 2012 and a new club was founded that December."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Provincial_Osorno"
+      ]
+    },
+    "cd-puerto-montt": {
+      "hook": "The Albiverdes of Puerto Montt.",
+      "history": [
+        "Deportes Puerto Montt was founded on 6 May 1983 after a commission studied bringing professional football to the city. It spent its early years fighting relegation in the second division and reached the top flight in 1996 as Primera B runner-up.",
+        "It went down in 2001, came back in 2002 as Primera B champion and stayed about five years. After falling to the third tier in 2012 it won the Segunda División Profesional in 2014-15 and again in 2025."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportes_Puerto_Montt"
+      ]
+    },
+    "cd-cobresal": {
+      "hook": "The miners' club of El Salvador, Copa Chile winner in 1987.",
+      "history": [
+        "Cobresal was founded on 5 May 1979 in the mining town of El Salvador, in the Atacama region, and played its first match on 14 July 1979, a 3-2 win over Incabus. It turned professional in 1980.",
+        "It won the second division in 1983, reached the first in 1984, finishing second that year and in 1988, and won the 1987 Copa Chile. Its first top-flight title came in the Clausura 2015, which took it to the 2016 Copa Libertadores."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_de_Deportes_Cobresal"
+      ]
+    },
+    "cd-wanka": {
+      "hook": "The fishermen's club of Chimbote that became Wanka of Huancayo.",
+      "history": [
+        "The club began on 26 October 1969 in Chimbote as Ovación Miraflores, merged with the SIPESA fishing union in 1981 and won the 1992 zonal stage, which took it into the top flight for 1993. It reached the 1993 Copa Conmebol, where Atlético Mineiro knocked it out.",
+        "It became Deportivo Pesquero in 1996 when the union withdrew its money, moved to Huancayo in 2000 as Deportivo Wanka and later to Cerro de Pasco, and disappears from the page in 2008."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Pesquero"
+      ]
+    },
+    "monagas-sport-club": {
+      "hook": "The Guerreros del Guarapiche of Maturín, champions in 2017.",
+      "history": [
+        "Monagas Sport Club was founded on 23 September 1987 in Maturín and entered the second division in 1988. Runner-up in 1989-90, it went up for 1990-91 when another club disappeared.",
+        "It was relegated administratively in 1996-97 and came back in 2001, played the Copa Sudamericana in 2002, 2003 and 2012, went down in 2013, won the second division in 2015 and the league in 2017. It plays at the 51,796-seat Estadio Monumental de Maturín, opened in 2007."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Monagas_Sport_Club"
+      ]
+    },
+    "club-destroyers": {
+      "hook": "The yellow Canario, dean of Santa Cruz football.",
+      "history": [
+        "Destroyers was founded on 14 September 1948 in the Máquina Vieja district of Santa Cruz de la Sierra and named after a film about a naval destroyer; Ricardo Kuramotto Medina was its first president. Its yellow shirt gave it the nickname Canario.",
+        "It won the first professional Santa Cruz titles in 1965 and 1966, reached the national top flight in 1984 and the national semi-final in 1988, went down in 1999, won the Copa Simón Bolívar in 2004 and returned to the top flight in 2017."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Destroyers"
+      ]
+    },
+    "cd-tecnico-universitario": {
+      "hook": "The Rodillo Rojo of Ambato, Ecuadorian runner-up in 1978 and 1980.",
+      "history": [
+        "Técnico Universitario grew out of the student team of the Universidad Técnica de Ambato and was founded on 26 March 1971. It won the Tungurahua title in 1974, reached the Serie B in 1975 and rose to the Serie A in 1978.",
+        "It finished runner-up in 1978 and 1980 and played the Copa Libertadores in 1979 and 1981. After relegation in 1993 and a return in 1995 it played the 1997 Copa Conmebol. It has won the Serie B six times, more than any other club, and plays in red and white at the Estadio Bellavista."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Técnico_Universitario"
+      ]
+    },
+    "uniao-agricola-barbarense-futebol-clube": {
+      "hook": "Santa Bárbara d'Oeste's white-and-black club, Série C champion in 2004.",
+      "history": [
+        "União Agrícola Barbarense was founded on 22 November 1914 in Santa Bárbara d'Oeste as União Foot-Ball Club and changed its name several times before the merger of 1920 gave it its present one. It turned professional in 1964 and won the Série A3 in 1967.",
+        "After winning the Série A2 in 1998 it played seven years in the São Paulo top division from 1999, and won the Série C in 2004. Debts and unpaid wages followed and its stadium was seized; it won the Série A4 in 2025."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/União_Agrícola_Barbarense_Futebol_Clube"
+      ]
+    },
+    "tacuarembo-futbol-club": {
+      "hook": "The interior club made in 1998 from Tacuarembó's old clubs.",
+      "history": [
+        "Tacuarembó Fútbol Club was founded on 11 November 1998, when the AUF reformed the top division and asked for bids from four interior clubs. Tacuarembó's bid merged the city's clubs into one team for the whole department, in the red and white of the local national selection.",
+        "It debuted in the top flight in 1999 and in 2004 won the Torneo Reclasificatorio, the first official top-division title for a club from outside Montevideo. It stayed thirteen seasons and was relegated in 2011."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Tacuarembó_Fútbol_Club"
+      ]
+    },
+    "cd-coronel-bolognesi": {
+      "hook": "The red club of Tacna, runner-up of Peru in 2007.",
+      "history": [
+        "Coronel Bolognesi was founded in Tacna on 18 October 1929 by a group of lawyers and merchants, named after the hero Francisco Bolognesi and dressed in the red and white of the Peruvian flag. It won the Copa Perú in 1976 and became the first Tacna club in professional football.",
+        "It won the Clausura of 2007 and finished national runner-up, played the 2008 Copa Libertadores, was relegated in 2009 and dropped back to the Copa Perú in 2012."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Coronel_Bolognesi"
+      ]
+    },
+    "cd-iquique": {
+      "hook": "The Dragones Celestes of Iquique, Copa Chile winners in 1980.",
+      "history": [
+        "Deportes Iquique was founded on 21 May 1978 on the application of the amateur club Estrella de Chile and was promoted from the Segunda División in 1979. In 1980 it beat Colo-Colo in the Copa Polla Gol final, its first professional title.",
+        "Money troubles sent it to the third tier in 2002 and it played as Municipal Iquique from 2003 to 2010. It won the Copa Chile again in 2010 and 2014 and played the 2013 Copa Libertadores at the Estadio Tierra de Campeones."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportes_Iquique"
+      ]
+    },
+    "cd-antofagasta": {
+      "hook": "The celeste-and-white port club of Antofagasta.",
+      "history": [
+        "Deportes Antofagasta was formed on 14 May 1966 as Antofagasta Portuario, from two amateur sides, when the federation asked for a single professional club for the city. It won the second division in 1968 and made its top-flight debut in 1969.",
+        "It became Club Regional Antofagasta in 1974 and took its present name in 1979. It moved between divisions several times, won the Primera B in 2011 and finished fourth in 2018, which gave it the Copa Sudamericana of 2019, 2021 and 2022."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Deportes_Antofagasta"
+      ]
+    },
+    "real-cartagena-futbol-club": {
+      "hook": "Cartagena's club, rebuilt on another club's licence in 1992.",
+      "history": [
+        "Real Cartagena began in 1971 when the city rented the Dimayor licence of Atlético Bucaramanga for one top-flight season. It then played amateur and reserve football, with a Millonarios affiliation from 1983 to 1989, and was Atlético Cartagena in 1990.",
+        "In 1992 investors bought the licence of Sporting Barranquilla and brought back the Real Cartagena name. The club went up in 1999, 2004 and 2008, was runner-up in 2005-II and went down in 2012. It plays at the Estadio Jaime Morón León, opened in 1958."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Real_Cartagena"
+      ]
+    },
+    "atletico-torino": {
+      "hook": "Talara's garnet club, five times Copa Perú winner.",
+      "history": [
+        "Atlético Torino was founded in Talara by a group led by Cosme Maldonado Luna, who named it by vote after Torino of Turin. It won the Copa Perú in 1970 and played in the first division that year, going down after 1973.",
+        "It won the Copa Perú again in 1975, 1977, 1982 and 1994, a record of five, finished runner-up in the 1980 league and played the 1981 Copa Libertadores without a win. It plays in garnet and white at the Estadio Campeonísimo."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Atlético_Torino"
       ]
     }
   },

@@ -30,3 +30,16 @@ Argentina 4: Gimnasia y Esgrima (J), Unión, Deportivo Español, Gimnasia y Tiro
 1. The 68 above, Uruguay and Peru first (Sud América, Villa Española, Fénix, Plaza Colonia; José Gálvez, Sport Coopsol, La Loretana), Brazilian clubs by pt page under their full names (Esporte Clube Rio Branco, Associação Atlética Araçatuba...).
 2. Re-read Estudiantes de Mérida for the "Estudiantes FC" question.
 3. Grounds of the R-247 clubs: coordinates, none were read.
+
+## Fold (R-247, 2026-12-02)
+- `incoming/R-247/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 39 new, 0 identical, 1 differing, 0 squads unioned
+- `grounds.json`: 37 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 39 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 39 new, 0 identical, 1 differing, 0 squads unioned
+- `text/pt/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `deportes-tolima` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `deportes-tolima` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `deportes-tolima` differs (the longer text kept, sources unioned)
