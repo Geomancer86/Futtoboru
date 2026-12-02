@@ -516,3 +516,4 @@
 - 2026-12-02 · MERGE · R-189 @ 6e046eb3 (partial), folded · rest of the world 1966-70; validate 0 errors. CLAIM R-193 South America 1971-74.
 - 2026-12-02 · MERGE · R-192 @ 1f653038, folded · Scotland/Wales/Ireland 1970-74; validate 0 errors. CLAIM R-194 continental Europe 1970-74.
 - 2026-12-02 · MERGE · R-191 @ 154926b7, folded · England 1970-74; validate 0 errors. CLAIM R-195 1974 World Cup.
+- 2026-12-02 · MERGE · R-193 @ b32eb87f, folded · South America 1971-74; validate 0 errors. CLAIM R-196 rest of the world 1970-74.

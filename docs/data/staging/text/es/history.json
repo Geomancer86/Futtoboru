@@ -6889,6 +6889,49 @@
       "sources": [
         "https://en.wikipedia.org/wiki/List_of_U.S._Open_Cup_finals"
       ]
+    },
+    "panathinaikos": {
+      "hook": "Club ateniense que perdió la final de la Copa de Europa de 1971 ante el Ajax y luego jugó la Copa Intercontinental contra Nacional.",
+      "history": [
+        "El Panathinaikos se fundó en Atenas el 3 de febrero de 1908 como Podosferikos Omilos Athinon, de la mano de Giorgos Kalafatis, que tenía 17 años; tras una disputa en 1910 Kalafatis se marchó y formó otro club, y en 1924 el nombre pasó a ser Panathinaikos Athlitikos Omilos. Sus colores son el verde y el blanco y su emblema el trébol.",
+        "El club ganó el campeonato griego en 1969, 1970 y 1972, y en 1970-71, con Ferenc Puskás de entrenador, llegó a la final de la Copa de Europa, que perdió 2-0 ante el Ajax en Wembley. Como el Ajax renunció, el Panathinaikos disputó la Copa Intercontinental de 1971 contra el Nacional de Uruguay: empate 1-1 en El Pireo el 15 de diciembre y derrota 1-2 en Montevideo el 28 de diciembre."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Panathinaikos_F.C.",
+        "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
+      ]
+    },
+    "atletico-mineiro": {
+      "hook": "Club de Belo Horizonte, ganador del primer Campeonato Brasileño en 1971.",
+      "history": [
+        "El Atlético Mineiro se fundó el 25 de marzo de 1908 en Belo Horizonte por un grupo de estudiantes de clase media con el nombre de Athlético Mineiro Football Club. Sus colores son el blanco y el negro y su apodo es Galo, el gallo. Su primer estadio, el Antônio Carlos, se inauguró el 30 de mayo de 1929 y fue el primero de Minas Gerais con luz artificial.",
+        "Con Telê Santana de entrenador el club ganó el primer Campeonato Brasileño en 1971, por delante del São Paulo y del Botafogo, con Dario como goleador con 15 goles. En 1972 jugó la Copa Libertadores en un grupo con São Paulo, Olimpia y Cerro Porteño y acabó último con cuatro puntos."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro",
+        "https://en.wikipedia.org/wiki/1971_Campeonato_Brasileiro_S%C3%A9rie_A",
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1972"
+      ]
+    },
+    "union-san-felipe": {
+      "hook": "Club del valle de Aconcagua que ganó el campeonato chileno de 1971, su primer título.",
+      "history": [
+        "La Unión San Felipe se fundó el 16 de octubre de 1956 en San Felipe por la fusión de los clubes aficionados Internacional y Tarcisio, y de esa unión nace su nombre corto, Uní Uní. Juega en el Estadio Municipal Javier Muñoz Delgado, inaugurado en 1958 con capacidad para 10.000 personas.",
+        "Ascendió en 1961, descendió en 1968, ganó la Segunda División en 1970 y luego el campeonato de Primera División de 1971, dos puntos por delante de la Universidad de Chile, ambos con Luis Santibáñez en el banquillo. En la Copa Libertadores de 1972 acabó último de su grupo con cuatro puntos tras vencer 3-2 a la Universidad de Chile. Volvió a descender en 1974."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Uni%C3%B3n_San_Felipe"
+      ]
+    },
+    "oriente-petrolero": {
+      "hook": "Club cruceño de los petroleros, campeón boliviano de 1971.",
+      "history": [
+        "Oriente Petrolero se fundó el 5 de noviembre de 1955 en Santa Cruz de la Sierra por trabajadores de la petrolera estatal YPFB, con Elmer Saucedo como primer presidente. Tras dos años con camiseta amarilla, la asociación cruceña lo obligó a cambiar al verde y blanco porque el amarillo se parecía demasiado a la camiseta de Brasil.",
+        "El club fue campeón boliviano en 1971 y debutó en la Copa Libertadores en 1972, con una goleada 5-0 al Chaco Petrolero el 27 de febrero. Juega en el estadio de Santa Cruz que hoy lleva el nombre de Ramón Aguilera Costas."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Oriente_Petrolero"
+      ]
     }
   },
   "person": {

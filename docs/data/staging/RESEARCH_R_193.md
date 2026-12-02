@@ -29,3 +29,28 @@ Carioca 1974 (page 404), Libertadores group-match scorers/referees/attendances (
 1. Grounds with coordinates and capacities for the 1971-74 finals and Intercontinental venues, and Spanish/Portuguese histories for the unstaged first-round clubs.
 2. Peru, Paraguay and Bolivia 1971-74 season tables (RSSSF-style pages), Brazil 1971-74 second-phase matches, Carioca 1974.
 3. South America 1975-78 (Copa América 1975, Libertadores 1975-78, Brasileirão, Argentina Metropolitano/Nacional) or the missing Argentina Nacional 1973-74 final-tournament dates.
+
+## Fold (R-193, 2026-12-02)
+- `incoming/R-193/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 348 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 108 new, 0 identical, 5 differing, 0 squads unioned
+- `seasons/1971-72/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1971/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1972-73/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1972/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1973-74/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1973/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1974-75/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1974/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1975/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `luciano-spinosi-1950` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `francesco-morini-1944` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gianpietro-marchetti-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `franco-causio-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roberto-bettega-1950` differs from the top-level record (top-level kept, sources/notes merged)

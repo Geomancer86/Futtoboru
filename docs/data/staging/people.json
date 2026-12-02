@@ -213216,9 +213216,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q1337309",
-      "https://en.wikipedia.org/wiki/1971_Inter-Cities_Fairs_Cup_final"
+      "https://en.wikipedia.org/wiki/1971_Inter-Cities_Fairs_Cup_final",
+      "https://en.wikipedia.org/wiki/Luciano_Spinosi",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-191: birth 1950-05-09 from Wikidata Q1337309 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1970-71."
+    "notes": "R-191: birth 1950-05-09 from Wikidata Q1337309 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1970-71. R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Juventus). Country = italy (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1973."
   },
   {
     "id": "gianpietro-marchetti-1948",
@@ -213229,9 +213231,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q1150359",
-      "https://en.wikipedia.org/wiki/1971_Inter-Cities_Fairs_Cup_final"
+      "https://en.wikipedia.org/wiki/1971_Inter-Cities_Fairs_Cup_final",
+      "https://en.wikipedia.org/wiki/Gianpietro_Marchetti",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-191: birth 1948-10-22 from Wikidata Q1150359 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1970-71."
+    "notes": "R-191: birth 1948-10-22 from Wikidata Q1150359 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1970-71. R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Juventus). Country = italy (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1973."
   },
   {
     "id": "francesco-morini-1944",
@@ -213242,9 +213246,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q1387182",
-      "https://en.wikipedia.org/wiki/1971_Inter-Cities_Fairs_Cup_final"
+      "https://en.wikipedia.org/wiki/1971_Inter-Cities_Fairs_Cup_final",
+      "https://en.wikipedia.org/wiki/Francesco_Morini",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-191: birth 1944-08-12 from Wikidata Q1387182 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1970-71."
+    "notes": "R-191: birth 1944-08-12 from Wikidata Q1387182 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1970-71. R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Juventus). Country = italy (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1973."
   },
   {
     "id": "franco-causio-1949",
@@ -213255,9 +213261,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q355696",
-      "https://en.wikipedia.org/wiki/1971_Inter-Cities_Fairs_Cup_final"
+      "https://en.wikipedia.org/wiki/1971_Inter-Cities_Fairs_Cup_final",
+      "https://en.wikipedia.org/wiki/Franco_Causio",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-191: birth 1949-02-01 from Wikidata Q355696 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1970-71."
+    "notes": "R-191: birth 1949-02-01 from Wikidata Q355696 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1970-71. R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Juventus). Country = italy (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1973."
   },
   {
     "id": "fabio-capello-1946",
@@ -213294,9 +213302,11 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q67990",
-      "https://en.wikipedia.org/wiki/1971_Inter-Cities_Fairs_Cup_final"
+      "https://en.wikipedia.org/wiki/1971_Inter-Cities_Fairs_Cup_final",
+      "https://en.wikipedia.org/wiki/Roberto_Bettega",
+      "https://query.wikidata.org/sparql"
     ],
-    "notes": "R-191: birth 1950-12-27 from Wikidata Q67990 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1970-71."
+    "notes": "R-191: birth 1950-12-27 from Wikidata Q67990 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1970-71. R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Juventus). Country = italy (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1973."
   },
   {
     "id": "roberto-tancredi-1944",
@@ -213881,5 +213891,1396 @@
       "https://www.rsssf.org/tablese/eng-intres70.html"
     ],
     "notes": "R-191: birth 1948-11-23 from Wikidata Q2635516 (exact English label, footballer, a club of the match in his Wikidata club list: Leicester City). Country is the nation of his club or national side (nationality not read). Seen at: England 1974-05-15; England 1974-05-18; England 1974-05-22; England 1974-05-29; England 1974-06-01; England 1974-06-05."
+  },
+  {
+    "id": "carlos-leone-1865",
+    "firstName": "Carlos",
+    "lastName": "Leone",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1971 final, first leg; Copa Libertadores 1971 final, second leg (Estudiantes (LP)); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = argentina (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "pedro-verde-1949",
+    "firstName": "Pedro",
+    "lastName": "Verde",
+    "born": "1949-03-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pedro_Verde",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Estudiantes (LP)). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1971 final, first leg; Copa Libertadores 1971 final, second leg; Copa Libertadores 1971 final, play-off."
+  },
+  {
+    "id": "ruben-bedogni-1944",
+    "firstName": "Rubén",
+    "lastName": "Bedogni",
+    "born": "1944-12-30",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Estudiantes (LP)). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1971 final, first leg; Copa Libertadores 1971 final, second leg; Copa Libertadores 1971 final, play-off. No English Wikipedia article was returned for the label, so the SPARQL endpoint is the only source for the birth."
+  },
+  {
+    "id": "juan-carlos-blanco-1865",
+    "firstName": "Juan Carlos",
+    "lastName": "Blanco",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1971 final, first leg; Copa Libertadores 1971 final, second leg; Copa Libertadores 1971 final, play-off; Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg (Nacional); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = uruguay (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "juan-masnik-1865",
+    "firstName": "Juan",
+    "lastName": "Masnik",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1971 final, first leg; Copa Libertadores 1971 final, second leg; Copa Libertadores 1971 final, play-off; Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg (Nacional); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = uruguay (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "juan-carlos-mamelli-1948",
+    "firstName": "Juan Carlos",
+    "lastName": "Mamelli",
+    "born": "1948-03-05",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Carlos_Mamelli",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Nacional). Country = uruguay (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1971 final, first leg; Copa Libertadores 1971 final, play-off; Intercontinental Cup 1971, second leg."
+  },
+  {
+    "id": "humberto-ballesteros-1944",
+    "firstName": "Humberto",
+    "lastName": "Ballesteros",
+    "born": "1944-05-08",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Horacio_Ballesteros",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Universitario). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg. The 1972 final pages print 'Humberto Ballesteros'; the Wikidata label matches and its Wikipedia article is titled Horacio Ballesteros (same Universitario goalkeeper, club list checked)."
+  },
+  {
+    "id": "eleazar-soria-1948",
+    "firstName": "Eleazar",
+    "lastName": "Soria",
+    "born": "1948-01-11",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eleazar_Soria",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Universitario). Country = peru (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg."
+  },
+  {
+    "id": "fernando-cuellar-1945",
+    "firstName": "Fernando",
+    "lastName": "Cuéllar",
+    "born": "1945-08-27",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernando_Cu%C3%A9llar_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Universitario). Country = peru (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg."
+  },
+  {
+    "id": "julio-luna-portal-1865",
+    "firstName": "Julio",
+    "lastName": "Luna Portal",
+    "born": "1865-01-01",
+    "country": "peru",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1972"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg (Universitario); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = peru (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "ruben-techera-1946",
+    "firstName": "Rubén",
+    "lastName": "Techera",
+    "born": "1946-12-12",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rub%C3%A9n_Techera",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Universitario). Country = uruguay (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg."
+  },
+  {
+    "id": "carlos-carbonell-1951",
+    "firstName": "Carlos",
+    "lastName": "Carbonell",
+    "born": "1951-11-14",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Carbonell",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Universitario). Country = peru (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg."
+  },
+  {
+    "id": "hernan-castaneda-1945",
+    "firstName": "Hernán",
+    "lastName": "Castañeda",
+    "born": "1945-08-05",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hern%C3%A1n_Casta%C3%B1eda",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Universitario). Country = peru (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg."
+  },
+  {
+    "id": "percy-rojas-1949",
+    "firstName": "Percy",
+    "lastName": "Rojas",
+    "born": "1949-09-16",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Percy_Rojas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Universitario, Independiente). Country = peru (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg."
+  },
+  {
+    "id": "hector-bailetti-1947",
+    "firstName": "Héctor",
+    "lastName": "Bailetti",
+    "born": "1947-11-27",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/H%C3%A9ctor_Bailetti",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Universitario). Country = peru (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg."
+  },
+  {
+    "id": "angel-uribe-1937",
+    "firstName": "Ángel",
+    "lastName": "Uribe",
+    "born": "1937-11-25",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%81ngel_Uribe",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Universitario). Country = peru (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg."
+  },
+  {
+    "id": "eduardo-commisso-1948",
+    "firstName": "Eduardo",
+    "lastName": "Commisso",
+    "born": "1948-07-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eduardo_Commisso",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off; Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg; Intercontinental Cup 1973; Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg."
+  },
+  {
+    "id": "francisco-sa-1945",
+    "firstName": "Francisco",
+    "lastName": "Sá",
+    "born": "1945-10-25",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francisco_S%C3%A1",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off; Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg; Intercontinental Cup 1973; Intercontinental Cup 1974, first leg."
+  },
+  {
+    "id": "luis-garisto-1945",
+    "firstName": "Luis",
+    "lastName": "Garisto",
+    "born": "1945-12-03",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luis_Garisto",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Copa Libertadores 1973 final, first leg; Intercontinental Cup 1972, second leg."
+  },
+  {
+    "id": "jose-pastoriza-1942",
+    "firstName": "José",
+    "lastName": "Pastoriza",
+    "born": "1942-05-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Pastoriza",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg."
+  },
+  {
+    "id": "miguel-angel-raimondo-1943",
+    "firstName": "Miguel Ángel",
+    "lastName": "Raimondo",
+    "born": "1943-12-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_Raimondo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off; Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off; Intercontinental Cup 1972, first leg; Intercontinental Cup 1973."
+  },
+  {
+    "id": "alejandro-semenewicz-1949",
+    "firstName": "Alejandro",
+    "lastName": "Semenewicz",
+    "born": "1949-06-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alejandro_Semenewicz",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg; Intercontinental Cup 1973; Intercontinental Cup 1974, first leg."
+  },
+  {
+    "id": "agustin-balbuena-1945",
+    "firstName": "Agustín",
+    "lastName": "Balbuena",
+    "born": "1945-09-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Balbuena",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg; Intercontinental Cup 1973; Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg."
+  },
+  {
+    "id": "eduardo-maglioni-1946",
+    "firstName": "Eduardo",
+    "lastName": "Maglioni",
+    "born": "1946-04-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eduardo_Maglioni",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg; Intercontinental Cup 1973."
+  },
+  {
+    "id": "hugo-saggioratto-1865",
+    "firstName": "Hugo",
+    "lastName": "Saggioratto",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1972",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1974_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Intercontinental Cup 1974, second leg (Independiente); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = argentina (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "dante-mircoli-1947",
+    "firstName": "Dante",
+    "lastName": "Mircoli",
+    "born": "1947-03-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dante_Mircoli",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg."
+  },
+  {
+    "id": "carlos-bulla-1865",
+    "firstName": "Carlos",
+    "lastName": "Bulla",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1972",
+      "https://en.wikipedia.org/wiki/1972_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1972 final, second leg; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg (Independiente); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = argentina (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "juan-jose-munante-1948",
+    "firstName": "Juan José",
+    "lastName": "Muñante",
+    "born": "1948-06-12",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Jos%C3%A9_Mu%C3%B1ante",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Universitario). Country = peru (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, second leg."
+  },
+  {
+    "id": "fernando-alva-1947",
+    "firstName": "Fernando",
+    "lastName": "Alva",
+    "born": "1947-04-12",
+    "country": "peru",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernando_Alva",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Universitario). Country = peru (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, second leg."
+  },
+  {
+    "id": "hector-martinez-1865",
+    "firstName": "Héctor",
+    "lastName": "Martínez",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1973_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg (Independiente); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = argentina (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "miguel-angel-giachello-1865",
+    "firstName": "Miguel Ángel",
+    "lastName": "Giachello",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1973_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off (Independiente); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = argentina (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "mario-mendoza-1949",
+    "firstName": "Mario",
+    "lastName": "Mendoza",
+    "born": "1949-01-19",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off. No English Wikipedia article was returned for the label, so the SPARQL endpoint is the only source for the birth."
+  },
+  {
+    "id": "daniel-bertoni-1955",
+    "firstName": "Daniel",
+    "lastName": "Bertoni",
+    "born": "1955-03-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Bertoni",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off; Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off; Intercontinental Cup 1973; Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg."
+  },
+  {
+    "id": "adolfo-nef-1946",
+    "firstName": "Adolfo",
+    "lastName": "Nef",
+    "born": "1946-01-18",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adolfo_Nef",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Colo-Colo). Country = chile (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off."
+  },
+  {
+    "id": "mario-galindo-1951",
+    "firstName": "Mario",
+    "lastName": "Galindo",
+    "born": "1951-08-10",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Galindo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Colo-Colo). Country = chile (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off."
+  },
+  {
+    "id": "leonel-herrera-1865",
+    "firstName": "Leonel",
+    "lastName": "Herrera",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1973_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off (Colo-Colo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = chile (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "rafael-gonzalez-1950",
+    "firstName": "Rafael",
+    "lastName": "González",
+    "born": "1950-04-24",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rafael_Gonz%C3%A1lez_(Chilean_footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Colo-Colo). Country = chile (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off."
+  },
+  {
+    "id": "alejandro-silva-1865",
+    "firstName": "Alejandro",
+    "lastName": "Silva",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1973_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off (Colo-Colo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = chile (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "guillermo-paez-1945",
+    "firstName": "Guillermo",
+    "lastName": "Páez",
+    "born": "1945-04-18",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guillermo_P%C3%A1ez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Colo-Colo). Country = chile (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off."
+  },
+  {
+    "id": "fernando-osorio-1946",
+    "firstName": "Fernando",
+    "lastName": "Osorio",
+    "born": "1946-12-31",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Colo-Colo). Country = chile (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg. No English Wikipedia article was returned for the label, so the SPARQL endpoint is the only source for the birth."
+  },
+  {
+    "id": "sergio-messen-1949",
+    "firstName": "Sergio",
+    "lastName": "Messen",
+    "born": "1949-03-08",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sergio_Messen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Colo-Colo). Country = chile (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off."
+  },
+  {
+    "id": "sergio-ahumada-1948",
+    "firstName": "Sergio",
+    "lastName": "Ahumada",
+    "born": "1948-10-02",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sergio_Ahumada",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Colo-Colo). Country = chile (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, play-off."
+  },
+  {
+    "id": "leonardo-veliz-1945",
+    "firstName": "Leonardo",
+    "lastName": "Véliz",
+    "born": "1945-09-03",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leonardo_V%C3%A9liz",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Colo-Colo). Country = chile (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off."
+  },
+  {
+    "id": "carlos-caszely-1950",
+    "firstName": "Carlos",
+    "lastName": "Caszely",
+    "born": "1950-07-05",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Caszely",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Colo-Colo). Country = chile (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off."
+  },
+  {
+    "id": "alfonso-lara-1946",
+    "firstName": "Alfonso",
+    "lastName": "Lara",
+    "born": "1946-04-27",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfonso_Lara",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Colo-Colo). Country = chile (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, play-off."
+  },
+  {
+    "id": "miguel-angel-lopez-1942",
+    "firstName": "Miguel Ángel",
+    "lastName": "López",
+    "born": "1942-03-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_L%C3%B3pez_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, second leg; Copa Libertadores 1973 final, play-off; Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg; Intercontinental Cup 1973; Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg."
+  },
+  {
+    "id": "ruben-galvan-1952",
+    "firstName": "Rubén",
+    "lastName": "Galván",
+    "born": "1952-04-07",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rub%C3%A9n_Galv%C3%A1n",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, play-off; Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off; Intercontinental Cup 1973; Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg."
+  },
+  {
+    "id": "ricardo-bochini-1954",
+    "firstName": "Ricardo",
+    "lastName": "Bochini",
+    "born": "1954-01-25",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ricardo_Bochini",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1973 final, play-off; Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off; Intercontinental Cup 1973; Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg."
+  },
+  {
+    "id": "gerardo-castaneda-1865",
+    "firstName": "Gerardo",
+    "lastName": "Castañeda",
+    "born": "1865-01-01",
+    "country": "chile",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1973_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1973_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1973 final, play-off (Colo-Colo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = chile (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "waldir-peres-1951",
+    "firstName": "Waldir",
+    "lastName": "Peres",
+    "born": "1951-01-02",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Waldir_Peres",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, São Paulo). Country = brazil (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off."
+  },
+  {
+    "id": "nelson-1865",
+    "firstName": "",
+    "lastName": "Nelson",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off (São Paulo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = brazil (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "paranhos-1865",
+    "firstName": "",
+    "lastName": "Paranhos",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off (São Paulo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = brazil (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "arlindo-1865",
+    "firstName": "",
+    "lastName": "Arlindo",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off (São Paulo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = brazil (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "gilberto-sorriso-1865",
+    "firstName": "Gilberto",
+    "lastName": "Sorriso",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off (São Paulo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = brazil (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "ze-carlos-1865",
+    "firstName": "Zé",
+    "lastName": "Carlos",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, play-off (São Paulo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = brazil (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "terto-1946",
+    "firstName": "",
+    "lastName": "Terto",
+    "born": "1946-12-29",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Terto",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, São Paulo). Country = brazil (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg."
+  },
+  {
+    "id": "mirandinha-1865",
+    "firstName": "",
+    "lastName": "Mirandinha",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off (São Paulo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = brazil (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "piau-1865",
+    "firstName": "",
+    "lastName": "Piau",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off (São Paulo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = brazil (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "chicao-1865",
+    "firstName": "",
+    "lastName": "Chicão",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off (São Paulo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = brazil (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "carlos-gay-1865",
+    "firstName": "Carlos",
+    "lastName": "Gay",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off (Independiente); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = argentina (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "osvaldo-carrica-1865",
+    "firstName": "Osvaldo",
+    "lastName": "Carrica",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1974_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1974 final, play-off; Intercontinental Cup 1974, second leg (Independiente); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = argentina (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "luis-giribet-1865",
+    "firstName": "Luis",
+    "lastName": "Giribet",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1974_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1974 final, play-off; Intercontinental Cup 1974, first leg (Independiente); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = argentina (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "silva-1865",
+    "firstName": "",
+    "lastName": "Silva",
+    "born": "1865-01-01",
+    "country": "brazil",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1974_Copa_Libertadores"
+    ],
+    "notes": "R-193: printed in Copa Libertadores 1974 final, play-off (São Paulo); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = brazil (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "takis-ikonomopoulos-1943",
+    "firstName": "Takis",
+    "lastName": "Ikonomopoulos",
+    "born": "1943-10-19",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Takis_Ikonomopoulos",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Panathinaikos). Country = greece (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg."
+  },
+  {
+    "id": "yiannis-tomaras-1865",
+    "firstName": "Yiannis",
+    "lastName": "Tomaras",
+    "born": "1865-01-01",
+    "country": "greece",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1971, first leg (Panathinaikos); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = greece (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "anthimos-kapsis-1865",
+    "firstName": "Anthimos",
+    "lastName": "Kapsis",
+    "born": "1865-01-01",
+    "country": "greece",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg (Panathinaikos); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = greece (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "frangiskos-sourpis-1865",
+    "firstName": "Frangiskos",
+    "lastName": "Sourpis",
+    "born": "1865-01-01",
+    "country": "greece",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg (Panathinaikos); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = greece (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "kostas-athanassopoulos-1865",
+    "firstName": "Kostas",
+    "lastName": "Athanassopoulos",
+    "born": "1865-01-01",
+    "country": "greece",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg (Panathinaikos); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = greece (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "kostas-eleftherakis-1950",
+    "firstName": "Kostas",
+    "lastName": "Eleftherakis",
+    "born": "1950-07-18",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kostas_Eleftherakis",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Panathinaikos). Country = greece (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg."
+  },
+  {
+    "id": "totis-filakouris-1947",
+    "firstName": "Totis",
+    "lastName": "Filakouris",
+    "born": "1947-03-01",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Totis_Filakouris",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Panathinaikos). Country = greece (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg."
+  },
+  {
+    "id": "mitsos-dimitriou-1948",
+    "firstName": "Mitsos",
+    "lastName": "Dimitriou",
+    "born": "1948-01-20",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mitsos_Dimitriou",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Panathinaikos). Country = greece (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg."
+  },
+  {
+    "id": "antonis-antoniadis-1946",
+    "firstName": "Antonis",
+    "lastName": "Antoniadis",
+    "born": "1946-05-25",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antonis_Antoniadis",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Panathinaikos). Country = greece (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg."
+  },
+  {
+    "id": "mimis-domazos-1942",
+    "firstName": "Mimis",
+    "lastName": "Domazos",
+    "born": "1942-01-22",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mimis_Domazos",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Panathinaikos). Country = greece (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg."
+  },
+  {
+    "id": "sakis-kouvas-1946",
+    "firstName": "Sakis",
+    "lastName": "Kouvas",
+    "born": "1946-01-01",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sakis_Kouvas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Panathinaikos). Country = greece (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg."
+  },
+  {
+    "id": "giorgos-vlachos-1865",
+    "firstName": "Giorgos",
+    "lastName": "Vlachos",
+    "born": "1865-01-01",
+    "country": "greece",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1971, first leg (Panathinaikos); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = greece (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "angel-brunell-1945",
+    "firstName": "Ángel",
+    "lastName": "Brunell",
+    "born": "1945-02-02",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%81ngel_Brunell",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Nacional). Country = uruguay (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1971, first leg; Intercontinental Cup 1971, second leg."
+  },
+  {
+    "id": "juan-jose-duarte-1865",
+    "firstName": "Juan José",
+    "lastName": "Duarte",
+    "born": "1865-01-01",
+    "country": "uruguay",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1971, first leg (Nacional); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = uruguay (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "victor-mitropoulos-1865",
+    "firstName": "Victor",
+    "lastName": "Mitropoulos",
+    "born": "1865-01-01",
+    "country": "greece",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1971, second leg (Panathinaikos); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = greece (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "aristidis-kamaras-1939",
+    "firstName": "Aristidis",
+    "lastName": "Kamaras",
+    "born": "1939-03-02",
+    "country": "greece",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aristidis_Kamaras",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Panathinaikos). Country = greece (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1971, second leg."
+  },
+  {
+    "id": "heinz-stuy-1945",
+    "firstName": "Heinz",
+    "lastName": "Stuy",
+    "born": "1945-02-06",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heinz_Stuy",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Ajax). Country = netherlands (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg."
+  },
+  {
+    "id": "horst-blankenburg-1947",
+    "firstName": "Horst",
+    "lastName": "Blankenburg",
+    "born": "1947-07-10",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Horst_Blankenburg",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Ajax). Country = netherlands (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg."
+  },
+  {
+    "id": "ruud-krol-1949",
+    "firstName": "Ruud",
+    "lastName": "Krol",
+    "born": "1949-03-24",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruud_Krol",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Ajax). Country = netherlands (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg."
+  },
+  {
+    "id": "arie-haan-1948",
+    "firstName": "Arie",
+    "lastName": "Haan",
+    "born": "1948-11-16",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arie_Haan",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Ajax). Country = netherlands (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg."
+  },
+  {
+    "id": "johan-neeskens-1951",
+    "firstName": "Johan",
+    "lastName": "Neeskens",
+    "born": "1951-09-15",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johan_Neeskens",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Ajax). Country = netherlands (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg."
+  },
+  {
+    "id": "gerrie-muhren-1946",
+    "firstName": "Gerrie",
+    "lastName": "Mühren",
+    "born": "1946-02-02",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gerrie_M%C3%BChren",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Ajax). Country = netherlands (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg."
+  },
+  {
+    "id": "arnold-muhren-1951",
+    "firstName": "Arnold",
+    "lastName": "Mühren",
+    "born": "1951-06-02",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arnold_M%C3%BChren",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Ajax). Country = netherlands (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1972, first leg."
+  },
+  {
+    "id": "johnny-rep-1951",
+    "firstName": "Johnny",
+    "lastName": "Rep",
+    "born": "1951-11-25",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Rep",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Ajax). Country = netherlands (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1972, second leg."
+  },
+  {
+    "id": "manuel-magan-1865",
+    "firstName": "Manuel",
+    "lastName": "Magán",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1972, second leg (Independiente); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = argentina (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "antonello-cuccureddu-1949",
+    "firstName": "Antonello",
+    "lastName": "Cuccureddu",
+    "born": "1949-10-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antonello_Cuccureddu",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Juventus). Country = italy (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1973."
+  },
+  {
+    "id": "claudio-gentile-1953",
+    "firstName": "Claudio",
+    "lastName": "Gentile",
+    "born": "1953-09-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claudio_Gentile",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Juventus). Country = italy (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1973."
+  },
+  {
+    "id": "silvio-longobucco-1951",
+    "firstName": "Silvio",
+    "lastName": "Longobucco",
+    "born": "1951-06-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Silvio_Longobucco",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Juventus). Country = italy (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1973."
+  },
+  {
+    "id": "fernando-viola-1951",
+    "firstName": "Fernando",
+    "lastName": "Viola",
+    "born": "1951-03-14",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernando_Viola",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Juventus). Country = italy (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1973."
+  },
+  {
+    "id": "jose-perez-1865",
+    "firstName": "José",
+    "lastName": "Pérez",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg (Independiente); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = argentina (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "aldo-rodriguez-1865",
+    "firstName": "Aldo",
+    "lastName": "Rodríguez",
+    "born": "1865-01-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg (Independiente); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = argentina (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "francisco-melo-1865",
+    "firstName": "Francisco",
+    "lastName": "Melo",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg (Atlético Madrid); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = spain (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "ramon-heredia-1951",
+    "firstName": "Ramón",
+    "lastName": "Heredia",
+    "born": "1951-02-26",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ram%C3%B3n_Heredia",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Atlético Madrid). Country = spain (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg."
+  },
+  {
+    "id": "domingo-benegas-1946",
+    "firstName": "Domingo",
+    "lastName": "Benegas",
+    "born": "1946-08-04",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Domingo_Benegas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Atlético Madrid). Country = spain (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1974, first leg."
+  },
+  {
+    "id": "jose-luis-capon-1948",
+    "firstName": "José Luis",
+    "lastName": "Capón",
+    "born": "1948-02-06",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Luis_Cap%C3%B3n",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Atlético Madrid). Country = spain (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg."
+  },
+  {
+    "id": "eusebio-bejarano-1948",
+    "firstName": "Eusebio",
+    "lastName": "Bejarano",
+    "born": "1948-05-06",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eusebio_Bejarano",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Atlético Madrid). Country = spain (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg."
+  },
+  {
+    "id": "alberto-fernandez-1865",
+    "firstName": "Alberto",
+    "lastName": "Fernández",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg (Atlético Madrid); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = spain (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "adelardo-1865",
+    "firstName": "",
+    "lastName": "Adelardo",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg (Atlético Madrid); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = spain (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "javier-irureta-1948",
+    "firstName": "Javier",
+    "lastName": "Irureta",
+    "born": "1948-04-01",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Javier_Irureta",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Atlético Madrid). Country = spain (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg."
+  },
+  {
+    "id": "jose-eulogio-garate-1944",
+    "firstName": "José Eulogio",
+    "lastName": "Gárate",
+    "born": "1944-09-20",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Eulogio_G%C3%A1rate",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Atlético Madrid). Country = spain (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg."
+  },
+  {
+    "id": "ruben-ayala-1950",
+    "firstName": "Rubén",
+    "lastName": "Ayala",
+    "born": "1950-01-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rub%C3%A9n_Ayala",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Atlético Madrid). Country = spain (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg."
+  },
+  {
+    "id": "heraldo-bezerra-1946",
+    "firstName": "Heraldo",
+    "lastName": "Bezerra",
+    "born": "1946-04-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heraldo_Bezerra",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Atlético Madrid). Country = spain (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1974, first leg."
+  },
+  {
+    "id": "jose-pacheco-1865",
+    "firstName": "José",
+    "lastName": "Pacheco",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1974, second leg (Atlético Madrid); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = spain (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "francisco-aguilar-1865",
+    "firstName": "Francisco",
+    "lastName": "Aguilar",
+    "born": "1865-01-01",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_Intercontinental_Cup"
+    ],
+    "notes": "R-193: printed in Intercontinental Cup 1974, second leg (Atlético Madrid); no birth printed on the pages read and Wikidata gave no usable match (no exact label with a club the page places him at, or two men), so a placeholder. Country = spain (the club's country, or the nationality the page prints)."
+  },
+  {
+    "id": "ignacio-salcedo-1947",
+    "firstName": "Ignacio",
+    "lastName": "Salcedo",
+    "born": "1947-05-22",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ignacio_Salcedo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Atlético Madrid). Country = spain (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1974, second leg."
   }
 ]
