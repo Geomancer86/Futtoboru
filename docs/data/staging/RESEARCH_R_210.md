@@ -37,3 +37,8 @@ en.wikipedia season pages (leagues above), KNVB Cup and Belgian Cup season pages
 1. UEFA Cup 1975-76 to 1981-82 round by round (offsets), then the Cup Winners' Cup gaps above.
 2. Finland 1979-81 league tables; Belgian and Dutch cup final men with Wikidata births and squads (Anderlecht, Brugge, Standard, Waterschei, AZ 67 line-ups).
 3. National cup finals of other countries 1975-82 (Poland, Hungary, Czechoslovakia, Yugoslavia, Romania, Sweden) with scores.
+
+## Fold (R-210, 2026-12-02)
+- `incoming/R-210/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 176 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
