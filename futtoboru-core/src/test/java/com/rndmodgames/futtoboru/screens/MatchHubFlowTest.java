@@ -281,9 +281,61 @@ class MatchHubFlowTest {
             assertTrue(CaptainOrders.confirmed(club.getTeamSheet(), match), "the orders are given for this match");
             assertEquals(LanguageModLoader.getValue("hub_state_done"), stateOf(screen, MatchHub.Step.CAPTAIN_ORDERS),
                     "the orders are given: step 3 is done");
+
+            // a change in the team sheet editor undoes them: the step is to do again, with a line that says why
+            press(stepButton(screen, MatchHub.Step.TEAM_SHEET));
+            frame(screen);
+            assertEquals(GameScreenId.MAIN_SQUAD, current());
+            VisSelectBox<TeamShape> editorShape = null;
+            List<Actor> all = new ArrayList<>();
+            collect(root, all);
+            for (Actor a : all) {
+                if (a instanceof VisSelectBox && ((VisSelectBox<?>) a).getSelected() instanceof TeamShape) {
+                    editorShape = (VisSelectBox<TeamShape>) a;
+                }
+            }
+            assertNotNull(editorShape, "the editor's shape box");
+            TeamShape ordered = club.getTeamSheet().getShape();
+            editorShape.setSelected(ordered == TeamShape.ONE_TWO_SEVEN ? TeamShape.TWO_THREE_FIVE
+                    : TeamShape.ONE_TWO_SEVEN);
+            awaitPosted(); // the editor rebuilds on the app thread (postRunnable): let it finish first
+            frame(screen);
+            assertTrue(ordered != club.getTeamSheet().getShape(), "the editor changed the sheet");
+            press((Button) root.findActor(MainMenuManager.BACK_TO_MATCH_NAME));
+            frame(screen);
+            assertEquals(GameScreenId.MATCH_PREVIEW, current());
+            assertEquals(LanguageModLoader.getValue("hub_state_to_do"), stateOf(screen, MatchHub.Step.CAPTAIN_ORDERS),
+                    "the orders changed since: to do");
+            assertTrue(CaptainOrders.changedSince(club.getTeamSheet(), match));
+            String changedLine = LanguageModLoader.getValue("hub_orders_changed").split("\\{")[0];
+            assertNotNull(labelStartingWith(root, changedLine), "the step says the orders changed since");
+            club.getTeamSheet().reshape(ordered);
         } finally {
             screen.dispose();
         }
+    }
+
+    /** waits until the runnables posted to the app thread so far have run */
+    private static void awaitPosted() {
+        java.util.concurrent.CountDownLatch done = new java.util.concurrent.CountDownLatch(1);
+        Gdx.app.postRunnable(done::countDown);
+        try {
+            assertTrue(done.await(10, java.util.concurrent.TimeUnit.SECONDS), "the app thread ran the posts");
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            throw new AssertionError(e);
+        }
+    }
+
+    private static VisLabel labelStartingWith(Group root, String start) {
+        List<Actor> all = new ArrayList<>();
+        collect(root, all);
+        for (Actor a : all) {
+            if (a instanceof VisLabel && ((VisLabel) a).getText().toString().startsWith(start)) {
+                return (VisLabel) a;
+            }
+        }
+        return null;
     }
 
     /** the state word on a step's card */

@@ -30,7 +30,7 @@ class MatchHubTests {
 
     @Test
     void fourStepsInOrderAndTheTeamSheetAndOrdersOpenForNow() {
-        List<StepView> steps = MatchHub.steps(full(), false, "Ross", false, "2-3-5", "dribbling game");
+        List<StepView> steps = MatchHub.steps(full(), false, "Ross", false, false, "2-3-5", "dribbling game");
         assertEquals(List.of(Step.OTHER_SIDE, Step.TEAM_SHEET, Step.CAPTAIN_ORDERS, Step.WORD_TO_MEN),
                 steps.stream().map(StepView::step).toList());
         for (StepView v : steps) {
@@ -46,25 +46,31 @@ class MatchHubTests {
 
     @Test
     void ordersAreToDoUntilConfirmedThenDone() {
-        StepView todo = MatchHub.orders(full(), false, "Ross", "2-3-5", "dribbling game");
+        StepView todo = MatchHub.orders(full(), false, false, "Ross", "2-3-5", "dribbling game");
         assertEquals(State.TO_DO, todo.state());
         assertEquals("hub_orders_to_do", todo.lineKey());
         assertEquals(List.of("Ross", "2-3-5", "dribbling game"), todo.args());
-        StepView done = MatchHub.orders(full(), true, "Ross", "2-3-5", "dribbling game");
+        StepView done = MatchHub.orders(full(), true, false, "Ross", "2-3-5", "dribbling game");
         assertEquals(State.DONE, done.state());
         assertEquals("hub_orders_done", done.lineKey());
-        assertEquals(State.TO_DO, MatchHub.orders(null, true, null, null, null).state(), "nobody named");
+        assertEquals(State.TO_DO, MatchHub.orders(null, true, false, null, null, null).state(), "nobody named");
+        StepView changed = MatchHub.orders(full(), false, true, "Ross", "2-2-6", "dribbling game");
+        assertEquals(State.TO_DO, changed.state(), "the sheet changed since the orders were given");
+        assertEquals("hub_orders_changed", changed.lineKey());
+        assertEquals(List.of("Ross", "2-2-6", "dribbling game"), changed.args());
+        assertEquals("hub_orders_changed", MatchHub.orders(check(11, 16, List.of(4), false, List.of()), false, true,
+                "Ross", "1-2-7", "x").lineKey(), "any change since: to do, even with a man out of position");
     }
 
     @Test
     void ordersWarnForNoCaptainAShortSideOrAManOutOfPositionEvenWhenConfirmed() {
         assertEquals("hub_sheet_no_captain",
-                MatchHub.orders(check(11, 16, List.of(), true, List.of()), true, null, "2-3-5", "x").lineKey());
+                MatchHub.orders(check(11, 16, List.of(), true, List.of()), true, false, null, "", "x").lineKey());
         assertEquals("hub_sheet_short",
-                MatchHub.orders(check(10, 10, List.of(), false, List.of()), true, "R", "2-3-5", "x").lineKey());
+                MatchHub.orders(check(10, 10, List.of(), false, List.of()), true, false, "R", "", "x").lineKey());
         assertEquals("hub_sheet_empty",
-                MatchHub.orders(check(9, 16, List.of(), false, List.of()), true, "R", "2-3-5", "x").lineKey());
-        StepView out = MatchHub.orders(check(11, 16, List.of(4), false, List.of()), true, "R", "2-3-5", "x");
+                MatchHub.orders(check(9, 16, List.of(), false, List.of()), true, false, "R", "", "x").lineKey());
+        StepView out = MatchHub.orders(check(11, 16, List.of(4), false, List.of()), true, false, "R", "", "x");
         assertEquals(State.WARNING, out.state());
         assertEquals("hub_sheet_out_of_position", out.lineKey());
     }

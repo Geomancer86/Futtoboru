@@ -81,25 +81,34 @@ public final class MatchHub {
      * @param check           the player's sheet checked against his squad ({@link TeamSheets#check}); null: no sheet
      * @param committeeChange true when the committee will change a place at kick-off (D36-8b)
      * @param captainName     the captain's name, or null
-     * @param ordersConfirmed MD-01c: the player confirmed his orders to the captain for this match
+     * @param ordersConfirmed MD-01c: the orders given to the captain for this match still hold
+     * @param ordersChanged   MD-01c: orders were given but the sheet changed since (card or team sheet editor)
      * @param shapeLabel      the sheet's shape ("2-3-5")
      * @param styleName       the sheet's style in words ("dribbling game")
      */
     public static List<StepView> steps(TeamSheets.Check check, boolean committeeChange, String captainName,
-            boolean ordersConfirmed, String shapeLabel, String styleName) {
+            boolean ordersConfirmed, boolean ordersChanged, String shapeLabel, String styleName) {
         return List.of(coming(Step.OTHER_SIDE), teamSheet(check, committeeChange, captainName),
-                orders(check, ordersConfirmed, captainName, shapeLabel, styleName), coming(Step.WORD_TO_MEN));
+                orders(check, ordersConfirmed, ordersChanged, captainName, shapeLabel, styleName),
+                coming(Step.WORD_TO_MEN));
     }
 
     /**
-     * MD-01c, step 3: to do when nobody is named (the committee gives the orders) or the orders are not confirmed;
-     * a warning for no captain, a short side or men out of position (the sheet's check); done once confirmed.
+     * MD-01c, step 3: to do when nobody is named (the committee gives the orders), when the sheet changed since the
+     * orders were given (with a line that says so; the card shows the sheet's warnings), or when none were given;
+     * a warning for no captain, a short side or men out of position (the sheet's check); done while the orders given
+     * still hold.
      */
-    public static StepView orders(TeamSheets.Check check, boolean confirmed, String captainName, String shapeLabel,
-            String styleName) {
+    public static StepView orders(TeamSheets.Check check, boolean confirmed, boolean changed, String captainName,
+            String shapeLabel, String styleName) {
         Step step = Step.CAPTAIN_ORDERS;
         if (check == null || check.filled() == 0) {
             return new StepView(step, State.TO_DO, "hub_orders_none", List.of());
+        }
+        List<Object> args = List.of(captainName == null ? "" : captainName, shapeLabel == null ? "" : shapeLabel,
+                styleName == null ? "" : styleName);
+        if (changed) { // any change since the orders were given (card or editor): give them again; the card warns
+            return new StepView(step, State.TO_DO, "hub_orders_changed", args);
         }
         if (check.noCaptain()) {
             return new StepView(step, State.WARNING, "hub_sheet_no_captain", List.of());
@@ -114,8 +123,6 @@ public final class MatchHub {
             return new StepView(step, State.WARNING, "hub_sheet_out_of_position",
                     List.of(check.outOfPosition().size()));
         }
-        List<Object> args = List.of(captainName == null ? "" : captainName, shapeLabel == null ? "" : shapeLabel,
-                styleName == null ? "" : styleName);
         return confirmed ? new StepView(step, State.DONE, "hub_orders_done", args)
                 : new StepView(step, State.TO_DO, "hub_orders_to_do", args);
     }

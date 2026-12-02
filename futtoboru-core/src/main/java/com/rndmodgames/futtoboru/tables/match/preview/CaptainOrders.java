@@ -112,46 +112,52 @@ public final class CaptainOrders {
         return lines;
     }
 
-    /** @return true when the player confirmed his orders for {@code match} on this sheet */
-    public static boolean confirmed(TeamSheet sheet, Match match) {
+    /** @return true when orders were given for {@code match} on this sheet (whether or not they still hold) */
+    public static boolean given(TeamSheet sheet, Match match) {
         return sheet != null && match != null && match.getId() != null
                 && match.getId().equals(sheet.getOrdersMatchId());
     }
 
-    /** The player confirms his orders for {@code match}: the hub's step 3 is then done. */
+    /**
+     * @return true when the orders given for {@code match} still hold: the sheet's shape, style and captain are the
+     *         ones ordered (a change from the card or the team sheet editor undoes them)
+     */
+    public static boolean confirmed(TeamSheet sheet, Match match) {
+        return given(sheet, match) && sheet.getOrdersShape() == sheet.getShape()
+                && sheet.getOrdersStyle() == sheet.getStyle()
+                && java.util.Objects.equals(sheet.getOrdersCaptainId(), sheet.getCaptainId());
+    }
+
+    /** @return true when orders were given for {@code match} but the sheet has changed since */
+    public static boolean changedSince(TeamSheet sheet, Match match) {
+        return given(sheet, match) && !confirmed(sheet, match);
+    }
+
+    /** The player gives his orders for {@code match}: what the sheet orders now is recorded; the step is done. */
     public static void confirm(TeamSheet sheet, Match match) {
         if (sheet != null && match != null) {
-            sheet.setOrdersMatchId(match.getId());
+            sheet.recordOrders(match.getId());
         }
     }
 
-    /** Sets the sheet's shape from the card (the editor's reshape); the orders need confirming again. */
+    /** Sets the sheet's shape from the card (the editor's reshape); the orders given no longer hold. */
     public static void setShape(TeamSheet sheet, TeamShape shape) {
-        if (sheet != null && shape != null && shape != sheet.getShape()) {
+        if (sheet != null && shape != null) {
             sheet.reshape(shape);
-            sheet.setOrdersMatchId(null);
         }
     }
 
-    /** Sets the sheet's style from the card; the orders need confirming again. */
+    /** Sets the sheet's style from the card; the orders given no longer hold. */
     public static void setStyle(TeamSheet sheet, ClubStyle style) {
-        if (sheet != null && style != null && style != sheet.getStyle()) {
+        if (sheet != null && style != null) {
             sheet.setStyle(style);
-            sheet.setOrdersMatchId(null);
         }
     }
 
-    /** Names the captain from the card (one of the eleven, or null); the orders need confirming again. */
+    /** Names the captain from the card (one of the eleven, or null; anybody else is refused). */
     public static void setCaptain(TeamSheet sheet, Long captainId) {
-        if (sheet == null) {
-            return;
-        }
-        if (captainId != null && !sheet.isSelected(captainId)) {
-            return; // only one of the eleven
-        }
-        if (captainId == null ? sheet.getCaptainId() != null : !captainId.equals(sheet.getCaptainId())) {
+        if (sheet != null) {
             sheet.setCaptainId(captainId);
-            sheet.setOrdersMatchId(null);
         }
     }
 }

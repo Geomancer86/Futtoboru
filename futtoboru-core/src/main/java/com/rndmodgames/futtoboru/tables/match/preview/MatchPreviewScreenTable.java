@@ -300,7 +300,8 @@ public class MatchPreviewScreenTable extends VisTable {
         String shape = sheet != null ? sheet.getShape().label() : null;
         String style = sheet != null ? LanguageModLoader.getValue(ordersStyleKey(sheet.getStyle())) : null;
         VisTable strip = new VisTable(true);
-        for (MatchHub.StepView view : MatchHub.steps(check, night, captain, confirmed, shape, style)) {
+        boolean changed = CaptainOrders.changedSince(sheet, match);
+        for (MatchHub.StepView view : MatchHub.steps(check, night, captain, confirmed, changed, shape, style)) {
             strip.add(stepCard(view)).top().width(UiTheme.size("preview.hub.step")).pad(UiTheme.space("xs"));
         }
         this.row();

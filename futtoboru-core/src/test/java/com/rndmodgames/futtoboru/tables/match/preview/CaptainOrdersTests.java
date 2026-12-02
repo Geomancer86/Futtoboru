@@ -110,6 +110,10 @@ class CaptainOrdersTests {
         CaptainOrders.setStyle(sheet, ClubStyle.DRIBBLING);
         assertEquals(ClubStyle.DRIBBLING, sheet.getStyle());
         assertFalse(CaptainOrders.confirmed(sheet, match));
+        assertTrue(CaptainOrders.changedSince(sheet, match), "the orders changed since they were given");
+        CaptainOrders.setStyle(sheet, ClubStyle.COMBINATION);
+        assertTrue(CaptainOrders.confirmed(sheet, match), "back to what was ordered: the orders hold again");
+        assertFalse(CaptainOrders.changedSince(sheet, match(43)), "no orders given for another match");
 
         CaptainOrders.confirm(sheet, match);
         CaptainOrders.setShape(sheet, TeamShape.TWO_TWO_SIX);
@@ -126,5 +130,18 @@ class CaptainOrdersTests {
         assertFalse(CaptainOrders.confirmed(sheet, match));
         CaptainOrders.setCaptain(sheet, null);
         assertNull(sheet.getCaptainId());
+    }
+
+    @Test
+    void aChangeMadeInTheTeamSheetEditorUndoesTheOrders() {
+        TeamSheet sheet = sheet(TeamShape.TWO_THREE_FIVE, ClubStyle.COMBINATION);
+        Match match = match(42);
+        CaptainOrders.confirm(sheet, match);
+        sheet.reshape(TeamShape.ONE_TWO_SEVEN); // what the editor's shape box does
+        assertFalse(CaptainOrders.confirmed(sheet, match));
+        assertTrue(CaptainOrders.changedSince(sheet, match));
+        CaptainOrders.confirm(sheet, match);
+        sheet.setCaptainId(102L); // the editor's captain box
+        assertTrue(CaptainOrders.changedSince(sheet, match));
     }
 }
