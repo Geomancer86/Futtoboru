@@ -309,3 +309,4 @@
 - 2026-12-01 · MERGE · R-69 @ 8cce39b9, folded · season 1898-99; validate_staging 0 errors. CLAIM R-70 `ws/R-R-70` season 1899-1900.
 - 2026-12-01 · MERGE · R-72 @ 6528bab8, folded · FIFA 1904-14 + federation officers; validate_staging 0 errors. CLAIM R-71 births pass. Queued R-73.
 - 2026-12-01 · MERGE · R-70 @ 48bd50b1, folded · season 1899-1900; validate_staging 0 errors. CLAIM R-73 international tournaments 1900-14.
+- 2026-12-01 · MERGE · R-73 @ 7de98321, folded · international tournaments 1900-14; validate_staging 0 errors. CLAIM R-74 `ws/R-R-74` season 1900-01.

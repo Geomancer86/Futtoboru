@@ -2492,5 +2492,17 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Brazilian_Football_Confederation"
     ]
+  },
+  {
+    "id": "frederick-wall-1858-fa-secretary",
+    "person": "frederick-wall-1858",
+    "club": "fa",
+    "role": "secretary",
+    "from": "1895",
+    "until": "1934",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frederick_Wall"
+    ]
   }
 ]

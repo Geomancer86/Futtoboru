@@ -27,3 +27,11 @@ Football at the 1900/1904/1906/1908/1912 Olympics and their "Men's team squads" 
 1. FIFA congress decisions 1905-14 (federation pages, FA history) and IFAB/amateur-status rulings.
 2. Olympic earlier-round XIs and 1920 Antwerp; West Auckland 1909 XI (Miners' Triumph sources).
 3. Tom Charnley and the Football League secretaries 1902-14 from a reachable page.
+
+## Fold (R-73, 2026-12-01)
+- `incoming/R-73/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 71 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/officials.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
