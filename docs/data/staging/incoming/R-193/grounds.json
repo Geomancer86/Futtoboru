@@ -1,0 +1,14 @@
+[
+ {
+  "id": "karaiskakis-stadium",
+  "name": "Karaiskakis Stadium",
+  "opened": 1896,
+  "capacity": 35000,
+  "description": "Stadium in Piraeus, Greece (coordinates 37°56'46\"N 23°39'52\"E, decimal 37.94611, 23.66444), built in 1895 and opened in 1896 as the Neo Phaliron Velodrome, the cycling track of the 1896 Athens Olympics; renovated in the 1960s (infobox 1964; former name Neo Phaliron Velodrome 1895-1964). Home of Olympiacos 1925-1984 and of the Greek national team from 1971. The old stadium held about 35,000 (record 45,445, Olympiacos v AEK, 7 April 1965); rebuilt in 2004 (32,115 all-seater, 33,334 listed today). Panathinaikos played the first leg of the 1971 Intercontinental Cup against Nacional here on 15 December 1971 (the match page says their own ground was deemed unsuitable).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Karaiskakis_Stadium",
+   "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
+  ],
+  "notes": "R-193: capacity 35,000 is the page's 'about 35,000' for the old stadium; the page gives no seasonal capacity for 1971. The page lists the 1971 European Cup Winners' Cup final replay (1-1, 19 May 1971, Real Madrid v Chelsea) as held here. Only the first 100,000 characters of the page were read."
+ }
+]

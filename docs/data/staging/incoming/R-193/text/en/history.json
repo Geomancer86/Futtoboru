@@ -1,0 +1,47 @@
+{
+ "club": {
+  "panathinaikos": {
+   "hook": "Athens club that lost the 1971 European Cup final to Ajax and then met Nacional in the Intercontinental Cup.",
+   "history": [
+    "Panathinaikos was founded in Athens on 3 February 1908 as Podosferikos Omilos Athinon by the 17-year-old Giorgos Kalafatis; after a dispute in 1910 he left and formed a new club, and in 1924 the name became Panathinaikos Athlitikos Omilos. Its colours are green and white and its emblem the trifolium.",
+    "The club won the Greek championship in 1969 and 1970 and again in 1972, and in 1970-71 under Ferenc Puskás it reached the European Cup final, where Ajax beat it 2-0 at Wembley. Because Ajax declined, Panathinaikos played the 1971 Intercontinental Cup against Nacional of Uruguay: 1-1 at Piraeus on 15 December and 1-2 in Montevideo on 28 December."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Panathinaikos_F.C.",
+    "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
+   ]
+  },
+  "atletico-mineiro": {
+   "hook": "Belo Horizonte club, winners of the first Campeonato Brasileiro in 1971.",
+   "history": [
+    "Atlético Mineiro was founded on 25 March 1908 in Belo Horizonte by a group of middle-class students as Athlético Mineiro Football Club. Its colours are black and white and its nickname is Galo, the rooster. Its first stadium, the Antônio Carlos, opened on 30 May 1929 as the first in Minas Gerais with floodlights.",
+    "Under Telê Santana the club won the first Campeonato Brasileiro in 1971, finishing the final round ahead of São Paulo and Botafogo, with Dario scoring 15 goals. In 1972 it played the Copa Libertadores in a group with São Paulo, Olimpia and Cerro Porteño and finished last with four points."
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro",
+    "https://en.wikipedia.org/wiki/1971_Campeonato_Brasileiro_S%C3%A9rie_A",
+    "https://es.wikipedia.org/wiki/Copa_Libertadores_1972"
+   ]
+  },
+  "union-san-felipe": {
+   "hook": "Aconcagua club that won the 1971 Chilean championship in its first title.",
+   "history": [
+    "Unión San Felipe was founded on 16 October 1956 in San Felipe by the merger of the amateur clubs Internacional and Tarcisio, and its short name Uni Uni comes from that merger. It plays at the Estadio Municipal Javier Muñoz Delgado, opened in 1958 with room for 10,000.",
+    "Promoted in 1961, the club was relegated in 1968, won the Segunda Division in 1970 and then took the 1971 Primera Division two points ahead of Universidad de Chile, both under Luis Santibáñez. In the 1972 Copa Libertadores it finished last of its group with four points after beating Universidad de Chile 3-2. It went down again in 1974."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Uni%C3%B3n_San_Felipe"
+   ]
+  },
+  "oriente-petrolero": {
+   "hook": "Santa Cruz club of the oil workers, Bolivian champion in 1971.",
+   "history": [
+    "Oriente Petrolero was founded on 5 November 1955 in Santa Cruz de la Sierra by workers of the state oil company YPFB, with Elmer Saucedo as first president. After two years in a yellow shirt the Santa Cruz association made it change to green and white, because yellow looked too much like Brazil's kit.",
+    "The club became Bolivian champion in 1971 and made its Copa Libertadores debut in 1972, opening with a 5-0 win over Chaco Petrolero on 27 February. It plays at the stadium in Santa Cruz now named for Ramón Aguilera Costas."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Oriente_Petrolero"
+   ]
+  }
+ }
+}
