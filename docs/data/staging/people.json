@@ -112673,5 +112673,342 @@
       "https://www.wikidata.org/wiki/Q7819607"
     ],
     "notes": "R-116: birth 1906-04-03 from Wikidata (https://www.wikidata.org/wiki/Q7819607, matched by exact name and club in his club list); born Larkhall. Nationality scotland from his Wikidata birthplace / country for sport (Huddersfield pages print it for McLean)."
+  },
+  {
+    "id": "alberto-zozaya-1908",
+    "firstName": "Alberto",
+    "lastName": "Zozaya",
+    "born": "1908-04-13",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alberto_Zozaya",
+      "https://www.wikidata.org/wiki/Q671269"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Born in Urdinarrain, Entre Ríos. Estudiantes de La Plata 1929-39; top scorer of the 1931 Liga Argentina (33) and of 1936 (16)."
+  },
+  {
+    "id": "bernabe-ferreyra-1909",
+    "firstName": "Bernabé",
+    "lastName": "Ferreyra",
+    "born": "1909-02-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Bernabé_Ferreyra",
+      "https://www.wikidata.org/wiki/Q961874"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Born in Rufino, Santa Fe (es page: 12 Feb 1909; died Buenos Aires 22 May 1972). Tigre 1929-31, River Plate 1932-39; sold for 35,000 pesos in 1932; 1932 top scorer."
+  },
+  {
+    "id": "herminio-masantonio-1910",
+    "firstName": "Herminio",
+    "lastName": "Masantonio",
+    "born": "1910-08-05",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1935",
+      "https://albicelestes.com/1935/argentina-chile",
+      "https://www.wikidata.org/wiki/Q554390"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Huracán forward; top scorer of the 1935 South American Championship (4 goals, a hat-trick v Peru)."
+  },
+  {
+    "id": "antonio-sastre-1911",
+    "firstName": "Antonio",
+    "lastName": "Sastre",
+    "born": "1911-04-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1935/argentina-chile",
+      "https://www.wikidata.org/wiki/Q2708662"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Goalkeeper position not printed; Independiente, in all three Argentina matches of the 1935 South American Championship."
+  },
+  {
+    "id": "arturo-arrieta-1911",
+    "firstName": "Arturo",
+    "lastName": "Arrieta",
+    "born": "1911-07-12",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1935/argentina-chile",
+      "https://www.wikidata.org/wiki/Q9160828"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). San Lorenzo; scored v Chile 6 Jan 1935."
+  },
+  {
+    "id": "fernando-bello-1865",
+    "firstName": "Fernando",
+    "lastName": "Bello",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1935/argentina-chile",
+      "https://www.wikidata.org/wiki/Q9259127"
+    ],
+    "notes": "Independiente, Argentina XI at the 1935 South American Championship. Wikidata gives two birth dates (1911-01-01 and 1910-11-29): not trusted, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "rodolfo-de-jonge-1909",
+    "firstName": "Rodolfo",
+    "lastName": "De Jonge",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1935/argentina-chile",
+      "https://www.wikidata.org/wiki/Q9311539"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Independiente; Wikidata gives 1 Jan 1909 (year only stored)."
+  },
+  {
+    "id": "antonio-de-mare-1909",
+    "firstName": "Antonio",
+    "lastName": "De Mare",
+    "born": "1909-12-11",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1935/argentina-chile",
+      "https://www.wikidata.org/wiki/Q42792846"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Racing Club."
+  },
+  {
+    "id": "miguel-angel-lauri-1908",
+    "firstName": "Miguel Ángel",
+    "lastName": "Lauri",
+    "born": "1908-08-29",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1935/argentina-chile",
+      "https://www.wikidata.org/wiki/Q3107352"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Estudiantes (LP); scored v Chile 6 Jan 1935."
+  },
+  {
+    "id": "jose-maria-minella-1865",
+    "firstName": "José María",
+    "lastName": "Minella",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1935/argentina-chile"
+    ],
+    "notes": "Gimnasia y Esgrima (LP), Argentina XI at the 1935 South American Championship. No exact es Wikidata label hit: birth not found, 1865 placeholder."
+  },
+  {
+    "id": "jose-scarcella-1865",
+    "firstName": "José Arturo",
+    "lastName": "Scarcella",
+    "born": "1865",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://albicelestes.com/1935/argentina-chile"
+    ],
+    "notes": "Racing Club, Argentina XI at the 1935 South American Championship. No exact es Wikidata label hit: birth not found, 1865 placeholder."
+  },
+  {
+    "id": "carlos-wilson-1912",
+    "firstName": "Carlos",
+    "lastName": "Wilson",
+    "born": "1912-08-14",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1935/argentina-chile",
+      "https://www.wikidata.org/wiki/Q1043295"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Talleres de Remedios de Escalada, the club the albicelestes page prints."
+  },
+  {
+    "id": "vicente-zito-1912",
+    "firstName": "Vicente",
+    "lastName": "Zito",
+    "born": "1912-11-24",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1935/argentina-chile",
+      "https://www.wikidata.org/wiki/Q9368591"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Racing Club."
+  },
+  {
+    "id": "diego-garcia-1907",
+    "firstName": "Diego",
+    "lastName": "García",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1935/peru-argentina",
+      "https://www.wikidata.org/wiki/Q8470936"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). San Lorenzo; Wikidata gives two dates (23 and 25 Jan 1907): year only stored. Scored v Chile and Peru in January 1935."
+  },
+  {
+    "id": "sebastian-gualco-1912",
+    "firstName": "Sebastián",
+    "lastName": "Gualco",
+    "born": "1912-04-26",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1935/uruguay-argentina",
+      "https://www.wikidata.org/wiki/Q549833"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). San Lorenzo; substitute v Uruguay 27 Jan 1935."
+  },
+  {
+    "id": "roberto-sbarra-1912",
+    "firstName": "Roberto",
+    "lastName": "Sbarra",
+    "born": "1912-08-08",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1935/uruguay-argentina",
+      "https://www.wikidata.org/wiki/Q9311245"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Estudiantes (LP); substitute v Uruguay 27 Jan 1935."
+  },
+  {
+    "id": "anibal-ciocca-1915",
+    "firstName": "Aníbal",
+    "lastName": "Ciocca",
+    "born": "1915-07-23",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1935",
+      "https://www.wikidata.org/wiki/Q2857936"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Scored three goals at the 1935 South American Championship."
+  },
+  {
+    "id": "alberto-taboada-1900",
+    "firstName": "Alberto",
+    "lastName": "Taboada",
+    "born": "1900",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1935",
+      "https://www.wikidata.org/wiki/Q9144428"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Wikidata gives 1 Jan 1900 (year only stored). Scored v Argentina 27 Jan 1935."
+  },
+  {
+    "id": "braulio-castro-1913",
+    "firstName": "Braulio",
+    "lastName": "Castro",
+    "born": "1913-03-20",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1935/uruguay-argentina",
+      "https://www.wikidata.org/wiki/Q9179096"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). In Uruguay's XI v Argentina, 27 Jan 1935."
+  },
+  {
+    "id": "erebo-zunino-1900",
+    "firstName": "Erebo",
+    "lastName": "Zunino",
+    "born": "1900",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1935/uruguay-argentina",
+      "https://www.wikidata.org/wiki/Q9254499"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Wikidata gives 1 Jan 1900 (year only stored)."
+  },
+  {
+    "id": "jose-pedro-young-1910",
+    "firstName": "José Pedro",
+    "lastName": "Young",
+    "born": "1910-08-11",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_División_1933",
+      "https://www.wikidata.org/wiki/Q3187813"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Peñarol; top scorer of the 1933 Uruguayan championship (33)."
+  },
+  {
+    "id": "evaristo-barrera-1911",
+    "firstName": "Evaristo",
+    "lastName": "Barrera",
+    "born": "1911-12-30",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1934_(Argentina)",
+      "https://www.wikidata.org/wiki/Q596882"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Racing Club; top scorer of the 1934 tournament (34)."
+  },
+  {
+    "id": "agustin-cosso-1909",
+    "firstName": "Agustín",
+    "lastName": "Cosso",
+    "born": "1909-09-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1935_(Argentina)",
+      "https://www.wikidata.org/wiki/Q9142688"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Vélez Sarsfield; top scorer of the 1935 tournament (33)."
+  },
+  {
+    "id": "arturo-carmona-1909",
+    "firstName": "Arturo",
+    "lastName": "Carmona",
+    "born": "1909-09-28",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://albicelestes.com/1935/argentina-chile",
+      "https://www.wikidata.org/wiki/Q107331130"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Scored for Chile v Argentina 6 Jan 1935 (club not printed)."
+  },
+  {
+    "id": "romeu-pellicciari-1911",
+    "firstName": "Romeu",
+    "lastName": "Pellicciari",
+    "born": "1911-03-26",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1932",
+      "https://www.wikidata.org/wiki/Q2714436"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Palestra Itália; Paulista top scorer 1932 (18) and 1934 (13)."
+  },
+  {
+    "id": "waldemar-de-brito-1913",
+    "firstName": "Waldemar",
+    "lastName": "de Brito",
+    "born": "1913-05-17",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1933_(APEA)",
+      "https://www.wikidata.org/wiki/Q555601"
+    ],
+    "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). São Paulo; 31 goals in the 1933 APEA Paulista."
   }
 ]
