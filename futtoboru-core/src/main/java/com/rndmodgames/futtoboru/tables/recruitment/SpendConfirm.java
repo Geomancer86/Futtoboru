@@ -91,6 +91,15 @@ public final class SpendConfirm {
                 action);
     }
 
+    /** COM-01: "Put a motion to the committee: ...? It asks for 12s." then {@code action} on Yes. */
+    public static void motion(Stage stage, String kind, int pence, Runnable action) {
+        String what = LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.committee.Motions.kindKey(kind));
+        ask(stage, LanguageModLoader.getValue("motion_title"),
+                pence > 0 ? LanguageModLoader.format("motion_text_money", what, Money.format(Shortlists.pounds(pence)))
+                        : LanguageModLoader.format("motion_text", what),
+                LanguageModLoader.getValue("motion_yes"), action);
+    }
+
     /** "Withdraw the offer to X?" then {@code action} on Yes (R-07w). */
     public static void withdraw(Stage stage, String man, Runnable action) {
         ask(stage, LanguageModLoader.getValue("offer_withdraw_title"),

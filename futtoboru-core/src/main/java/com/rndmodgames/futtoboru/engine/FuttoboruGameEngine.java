@@ -678,6 +678,9 @@ public class FuttoboruGameEngine {
         // MOR-04: promises of a place are settled; on Mondays the AI secretaries have a word with their lowest man
         com.rndmodgames.futtoboru.engine.morale.Words.daily(gameInstance.getCurrentGame(), newDate, messageManager);
         com.rndmodgames.futtoboru.engine.morale.Words.aiWeekly(gameInstance.getCurrentGame(), newDate);
+        // COM-01: on the 8th the AI secretaries may put a motion to their committee
+        com.rndmodgames.futtoboru.engine.committee.Motions.aiMonthly(gameInstance.getCurrentGame(), newDate,
+                Futtoboru.randomOf(gameInstance));
         // DIS-01: Wednesdays, a man may have offended; suspensions end; unanswered letters lapse (AI clubs answer at once)
         com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.daily(gameInstance.getCurrentGame(), newDate,
                 Futtoboru.randomOf(gameInstance), messageManager);

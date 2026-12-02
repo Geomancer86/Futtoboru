@@ -1,0 +1,289 @@
+package com.rndmodgames.futtoboru.engine.committee;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubCommittee;
+import com.rndmodgames.futtoboru.data.CommitteeMember;
+import com.rndmodgames.futtoboru.data.CommitteeMotion;
+import com.rndmodgames.futtoboru.data.CommitteeMotion.MemberVote;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.recruitment.Advert;
+import com.rndmodgames.futtoboru.data.recruitment.Newspaper;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
+import com.rndmodgames.futtoboru.engine.team.TeamSheets;
+import com.rndmodgames.futtoboru.engine.training.Training;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * COM-01: a motion put to the committee, one a month. The secretary asks for a wider wage band, money for an advert
+ * in the papers, or money for a week away before a cup tie; the committee votes man by man and the vote is kept by
+ * name in the minute book ({@link ClubCommittee#getMotions()}). A carried motion works through the systems that
+ * already exist: the band ({@link ClubCommittee#setWageBandPence}), {@link CandidateSources#placeAdvert},
+ * {@link Training#bookSpecialWeek}. Weights are placeholders (D30).
+ *
+ * <p>The vote draws nothing, like {@link Committee#approveWage}: each man's seeded generosity, the confidence in the
+ * secretary, the purse and his office decide it, so the player can read it beforehand ({@link #forecast}). The only
+ * draws are the AI secretaries' ({@link #aiMonthly}, the stream {@code committee-motion:<club>:<year-month>}), who
+ * put motions through the same {@link #put} (D31). A ground work waits for GRD-01.
+ */
+public final class Motions {
+
+    public static final List<String> KINDS = List.of(CommitteeMotion.WAGE_BAND, CommitteeMotion.ADVERT,
+            CommitteeMotion.WEEK_AWAY);
+
+    /** A man votes yes at this score. */
+    static final double YES_AT = 0.5;
+    /** The band widens by this share of itself. */
+    static final double BAND_WIDEN = 0.25;
+    /** The band may be widened this many times a season. */
+    static final int BANDS_A_SEASON = 2;
+    /** A year of the cost in hand makes a purse "full" (times the cost). */
+    static final int FULL_PURSE_TIMES = 4;
+    /** What a kind costs in the members' eyes (permanent: harder; placeholders). */
+    static final double HARD_BAND = 0.1;
+    static final double HARD_ADVERT = 0.0;
+    static final double HARD_WEEK = 0.05;
+    /** AI secretaries put a motion on this day of the month, with this chance. */
+    static final int AI_DAY = 8;
+    static final double AI_CHANCE = 0.35;
+
+    private Motions() {
+    }
+
+    /** @return the bundle key naming a kind of motion */
+    public static String kindKey(String kind) {
+        return CommitteeMotion.ADVERT.equals(kind) ? "motion_kind_advert"
+                : CommitteeMotion.WEEK_AWAY.equals(kind) ? "motion_kind_week_away" : "motion_kind_wage_band";
+    }
+
+    /** @return the money in pence the motion asks the club to pay once (0 for the band) */
+    public static int costOf(SaveGame game, Club club, String kind, LocalDateTime now) {
+        if (CommitteeMotion.ADVERT.equals(kind)) {
+            Newspaper paper = cheapestPaper(game, club, now);
+            return paper != null ? paper.costPence() : 0;
+        }
+        if (CommitteeMotion.WEEK_AWAY.equals(kind)) {
+            TrainingRules.Week week = cheapestWeek();
+            return week != null ? week.costPence() : 0;
+        }
+        return 0;
+    }
+
+    /** @return the bundle key of why this motion cannot be put now, or null when it can */
+    public static String whyNot(SaveGame game, Club club, String kind, LocalDateTime now) {
+        ClubCommittee c = club != null ? club.getCommittee() : null;
+        if (c == null || c.getMembers().isEmpty() || now == null) {
+            return "motion_no_committee";
+        }
+        for (CommitteeMotion m : c.getMotions()) {
+            if (m.getPutOn() != null && m.getPutOn().getYear() == now.getYear()
+                    && m.getPutOn().getMonthValue() == now.getMonthValue()) {
+                return "motion_this_month";
+            }
+        }
+        if (CommitteeMotion.WAGE_BAND.equals(kind)) {
+            int carried = 0;
+            for (CommitteeMotion m : c.getMotions()) {
+                if (CommitteeMotion.WAGE_BAND.equals(m.getKind()) && m.isPassed()
+                        && java.util.Objects.equals(m.getSeasonYear(), CommitteeManager.footballYear(now))) {
+                    carried++;
+                }
+            }
+            return carried >= BANDS_A_SEASON ? "motion_band_enough" : null;
+        }
+        if (CommitteeMotion.ADVERT.equals(kind)) {
+            Newspaper paper = cheapestPaper(game, club, now);
+            if (paper == null) {
+                return "motion_no_paper";
+            }
+            return CandidateSources.canAfford(club, paper.costPence()) ? null : "motion_no_money";
+        }
+        if (CommitteeMotion.WEEK_AWAY.equals(kind)) {
+            TrainingRules.Week week = cheapestWeek();
+            Match tie = Training.bookableTie(club, now.toLocalDate());
+            if (week == null || tie == null) {
+                return "motion_no_tie";
+            }
+            if (Training.bookedFor(club, tie) != null) {
+                return "motion_week_booked";
+            }
+            BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+            return balance.compareTo(Shortlists.pounds(week.costPence())) >= 0 ? null : "motion_no_money";
+        }
+        return "motion_no_committee";
+    }
+
+    /** The cheapest paper the club may advertise in today (founded, no advert of its own still running there). */
+    static Newspaper cheapestPaper(SaveGame game, Club club, LocalDateTime now) {
+        Newspaper best = null;
+        for (Newspaper p : CandidateSources.newspapers(now)) {
+            if (club != null && club.getId() != null && game != null
+                    && CandidateSources.running(game, club, p.dataId(), now) == null
+                    && (best == null || p.costPence() < best.costPence())) {
+                best = p;
+            }
+        }
+        return best;
+    }
+
+    private static TrainingRules.Week cheapestWeek() {
+        TrainingRules.Week best = null;
+        for (TrainingRules.Week w : TrainingRules.current().weeks()) {
+            if (best == null || w.costPence() < best.costPence()) {
+                best = w;
+            }
+        }
+        return best;
+    }
+
+    /**
+     * Every member's vote on a motion now (nothing is changed): his seeded generosity, the confidence in the
+     * secretary, the purse after the cost, his office and what the kind of motion binds the club to; he votes yes at
+     * {@link #YES_AT}, and the reason he gives is the factor that weighed most with him.
+     */
+    public static List<MemberVote> tally(Club club, String kind, int costPence) {
+        List<MemberVote> votes = new ArrayList<>();
+        ClubCommittee c = club != null ? club.getCommittee() : null;
+        if (c == null) {
+            return votes;
+        }
+        BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
+        BigDecimal cost = Shortlists.pounds(costPence);
+        double mood = (c.getConfidence() - 50) / 100.0;
+        double money;
+        if (costPence <= 0) {
+            money = balance.signum() < 0 ? -0.25 : 0;
+        } else if (balance.subtract(cost).signum() < 0) {
+            money = -0.25;
+        } else {
+            money = balance.compareTo(cost.multiply(BigDecimal.valueOf(FULL_PURSE_TIMES))) >= 0 ? 0.1 : -0.05;
+        }
+        double hard = CommitteeMotion.WAGE_BAND.equals(kind) ? HARD_BAND
+                : CommitteeMotion.WEEK_AWAY.equals(kind) ? HARD_WEEK : HARD_ADVERT;
+        for (CommitteeMember m : c.getMembers()) {
+            double gen = m.getGenerosity() - 0.5;
+            double office = (CommitteeMember.TREASURER.equals(m.getRole()) ? -0.1
+                    : CommitteeMember.PRESIDENT.equals(m.getRole()) ? 0.05 : 0) - hard;
+            double score = 0.5 + gen + mood + money + office;
+            boolean yes = score >= YES_AT;
+            double[] parts = { gen, mood, money, office };
+            int at = 0;
+            for (int i = 1; i < parts.length; i++) {
+                if (yes ? parts[i] > parts[at] : parts[i] < parts[at]) {
+                    at = i;
+                }
+            }
+            votes.add(new MemberVote(m.getFullName(), m.getRole(), yes, reason(at, yes)));
+        }
+        return votes;
+    }
+
+    private static String reason(int factor, boolean yes) {
+        switch (factor) {
+        case 0:
+            return yes ? "motion_reason_open_handed" : "motion_reason_close_fisted";
+        case 1:
+            return yes ? "motion_reason_trusts" : "motion_reason_uneasy";
+        case 2:
+            return yes ? "motion_reason_purse_full" : "motion_reason_purse_thin";
+        default:
+            return yes ? "motion_reason_for_the_club" : "motion_reason_the_ledger";
+        }
+    }
+
+    /** @return the bundle key of how the committee leans on this motion today, in words (the same tally as the vote) */
+    public static String forecast(SaveGame game, Club club, String kind, LocalDateTime now) {
+        int margin = 0;
+        for (MemberVote v : tally(club, kind, costOf(game, club, kind, now))) {
+            margin += v.isYes() ? 1 : -1;
+        }
+        return margin >= 2 ? "motion_forecast_likely" : margin == 1 ? "motion_forecast_narrow_yes"
+                : margin >= -1 ? "motion_forecast_narrow_no" : "motion_forecast_unlikely";
+    }
+
+    /**
+     * Puts a motion: the committee votes, the minute is kept, and a carried motion takes effect.
+     *
+     * @return the motion with its votes, or null when it cannot be put ({@link #whyNot})
+     */
+    public static CommitteeMotion put(SaveGame game, Club club, String kind, LocalDateTime now, RandomSource root) {
+        if (game == null || whyNot(game, club, kind, now) != null) {
+            return null;
+        }
+        ClubCommittee c = club.getCommittee();
+        CommitteeMotion motion = new CommitteeMotion();
+        motion.setKind(kind);
+        motion.setPutOn(now);
+        motion.setSeasonYear(CommitteeManager.footballYear(now));
+        motion.setCostPence(costOf(game, club, kind, now));
+        motion.getVotes().addAll(tally(club, kind, motion.getCostPence()));
+        int yes = 0;
+        for (MemberVote v : motion.getVotes()) {
+            yes += v.isYes() ? 1 : 0;
+        }
+        motion.setPassed(yes > motion.getVotes().size() - yes);
+        if (motion.isPassed() && !carryOut(game, club, c, motion, now, root)) {
+            motion.setPassed(false); // it could not be done after all: the minute says it fell
+        }
+        c.addMotion(motion);
+        return motion;
+    }
+
+    private static boolean carryOut(SaveGame game, Club club, ClubCommittee c, CommitteeMotion motion,
+            LocalDateTime now, RandomSource root) {
+        String kind = motion.getKind();
+        if (CommitteeMotion.WAGE_BAND.equals(kind)) {
+            int band = c.getWageBandPence() != null ? c.getWageBandPence() : Committee.DEFAULT_BAND_PENCE;
+            c.setWageBandPence(band + Math.max(1, (int) Math.round(band * BAND_WIDEN)));
+            return true;
+        }
+        if (CommitteeMotion.ADVERT.equals(kind)) {
+            Newspaper paper = cheapestPaper(game, club, now);
+            return paper != null && root != null
+                    && CandidateSources.placeAdvert(game, club, paper.dataId(), Advert.ANY, now, root) != null;
+        }
+        TrainingRules.Week week = cheapestWeek();
+        return week != null && Training.bookSpecialWeek(game, club, week.id(), now) == Training.Booking.BOOKED;
+    }
+
+    /**
+     * D31: on the {@link #AI_DAY}th of each month every AI secretary may put a motion (chance {@link #AI_CHANCE}, the
+     * kind drawn from those he may put), on the stream {@code committee-motion:<club>:<year-month>}.
+     *
+     * @return the motions put
+     */
+    public static int aiMonthly(SaveGame game, LocalDateTime now, RandomSource root) {
+        if (game == null || now == null || root == null || now.getDayOfMonth() != AI_DAY) {
+            return 0;
+        }
+        int put = 0;
+        for (Club club : ContractManager.uniqueClubs(game)) {
+            if (club.getCommittee() == null || TeamSheets.isManaged(club, game)) {
+                continue;
+            }
+            RandomSource rng = root.fork("committee-motion:" + CommitteeManager.key(club) + ":" + now.getYear() + "-"
+                    + now.getMonthValue());
+            if (rng.nextDouble() >= AI_CHANCE) {
+                continue;
+            }
+            List<String> may = new ArrayList<>();
+            for (String kind : KINDS) {
+                if (whyNot(game, club, kind, now) == null) {
+                    may.add(kind);
+                }
+            }
+            if (!may.isEmpty() && put(game, club, may.get(rng.nextInt(may.size())), now, root) != null) {
+                put++;
+            }
+        }
+        return put;
+    }
+}
