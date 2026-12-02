@@ -1,0 +1,2550 @@
+[
+  {
+    "id": "adriano-1865",
+    "firstName": "",
+    "lastName": "Adriano",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adriano"
+    ],
+    "notes": "R-253: no birth staged: printed with one name only; the Wikidata rows for the exact label hold no club a page places him at. 1865 placeholder as in core. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "aitor-ocio-1976",
+    "firstName": "Aitor",
+    "lastName": "Ocio",
+    "born": "1976-11-28",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aitor_Ocio",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1976-11-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "alan-dunne-1982",
+    "firstName": "Alan",
+    "lastName": "Dunne",
+    "born": "1982-08-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Dunne",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-08-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "alan-smith-1980",
+    "firstName": "Alan",
+    "lastName": "Smith",
+    "born": "1980-10-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Smith",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-10-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0521-fa-cup-final-arsenal-mancheste; England 2002-09-07; England 2002-10-12; England 2002-10-16."
+  },
+  {
+    "id": "albert-jorquera-1979",
+    "firstName": "Albert",
+    "lastName": "Jorquera",
+    "born": "1979-03-03",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Jorquera",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-03-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "aleksei-berezutski-1982",
+    "firstName": "Aleksei",
+    "lastName": "Berezutski",
+    "born": "1982-06-20",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aleksei_Berezutski",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-06-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "alexander-hleb-1865",
+    "firstName": "Alexander",
+    "lastName": "Hleb",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_Hleb"
+    ],
+    "notes": "R-253: no birth staged: no usable Wikidata row with a club a page places him at 1865 placeholder as in core. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "anders-svensson-1976",
+    "firstName": "Anders",
+    "lastName": "Svensson",
+    "born": "1976-07-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anders_Svensson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1976-07-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds southampton, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
+  },
+  {
+    "id": "andrea-pirlo-1979",
+    "firstName": "Andrea",
+    "lastName": "Pirlo",
+    "born": "1979-05-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrea_Pirlo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-05-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l."
+  },
+  {
+    "id": "andreas-johansson-1978",
+    "firstName": "Andreas",
+    "lastName": "Johansson",
+    "born": "1978-07-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andreas_Johansson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-07-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "andres-iniesta-1984",
+    "firstName": "Andrés",
+    "lastName": "Iniesta",
+    "born": "1984-05-11",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrés_Iniesta",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-05-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "andres-palop-1973",
+    "firstName": "Andrés",
+    "lastName": "Palop",
+    "born": "1973-10-22",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrés_Palop",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1973-10-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "andriy-shevchenko-1976",
+    "firstName": "Andriy",
+    "lastName": "Shevchenko",
+    "born": "1976-09-29",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andriy_Shevchenko",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1976-09-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l."
+  },
+  {
+    "id": "andy-marshall-1975",
+    "firstName": "Andy",
+    "lastName": "Marshall",
+    "born": "1975-04-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Marshall",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1975-04-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "anthony-barness-1973",
+    "firstName": "Anthony",
+    "lastName": "Barness",
+    "born": "1973-02-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anthony_Barness",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1973-02-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds bolton-wanderers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander."
+  },
+  {
+    "id": "anton-ferdinand-1985",
+    "firstName": "Anton",
+    "lastName": "Ferdinand",
+    "born": "1985-02-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anton_Ferdinand",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1985-02-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds west-ham-united, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "antonio-notario-1972",
+    "firstName": "Antonio",
+    "lastName": "Notario",
+    "born": "1972-11-19",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antonio_Notario",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1972-11-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "antonio-nunez-1979",
+    "firstName": "Antonio",
+    "lastName": "Núñez",
+    "born": "1979-01-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antonio_Núñez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-01-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che; 2004-05 2005-0525-champions-league-final-milan-l."
+  },
+  {
+    "id": "antonio-puerta-1984",
+    "firstName": "Antonio",
+    "lastName": "Puerta",
+    "born": "1984",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antonio_Puerta",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth year 1984 only: Wikidata gave two conflicting full dates, year staged from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "antti-niemi-1972",
+    "firstName": "Antti",
+    "lastName": "Niemi",
+    "born": "1972-05-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antti_Niemi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1972-05-31 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds southampton, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
+  },
+  {
+    "id": "arjan-de-zeeuw-1970",
+    "firstName": "Arjan",
+    "lastName": "de Zeeuw",
+    "born": "1970-04-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arjan_de_Zeeuw",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1970-04-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "barry-cogan-1984",
+    "firstName": "Barry",
+    "lastName": "Cogan",
+    "born": "1984-11-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barry_Cogan",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-11-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "bobby-zamora-1981",
+    "firstName": "Bobby",
+    "lastName": "Zamora",
+    "born": "1981-01-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Zamora",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-01-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds west-ham-united, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "brad-jones-1982",
+    "firstName": "Brad",
+    "lastName": "Jones",
+    "born": "1982-03-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brad_Jones",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-03-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds middlesbrough, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander; 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "brett-ormerod-1976",
+    "firstName": "Brett",
+    "lastName": "Ormerod",
+    "born": "1976-10-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brett_Ormerod",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1976-10-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds southampton, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
+  },
+  {
+    "id": "carl-fletcher-1980",
+    "firstName": "Carl",
+    "lastName": "Fletcher",
+    "born": "1980-04-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carl_Fletcher",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-04-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds west-ham-united, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "cesc-fabregas-1987",
+    "firstName": "Cesc",
+    "lastName": "Fàbregas",
+    "born": "1987-05-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cesc_Fàbregas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1987-05-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds royal-arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0521-fa-cup-final-arsenal-mancheste; 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "chidi-odiah-1983",
+    "firstName": "Chidi",
+    "lastName": "Odiah",
+    "born": "1983-12-17",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chidi_Odiah",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1983-12-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "chris-baird-1982",
+    "firstName": "Chris",
+    "lastName": "Baird",
+    "born": "1982-02-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chris_Baird",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-02-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds southampton, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
+  },
+  {
+    "id": "chris-marsden-1969",
+    "firstName": "Chris",
+    "lastName": "Marsden",
+    "born": "1969-01-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chris_Marsden",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1969-01-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds southampton, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
+  },
+  {
+    "id": "chris-riggott-1980",
+    "firstName": "Chris",
+    "lastName": "Riggott",
+    "born": "1980-09-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chris_Riggott",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-09-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds middlesbrough, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander; 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "christian-abbiati-1977",
+    "firstName": "Christian",
+    "lastName": "Abbiati",
+    "born": "1977-07-08",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christian_Abbiati",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-07-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l."
+  },
+  {
+    "id": "claus-lundekvam-1973",
+    "firstName": "Claus",
+    "lastName": "Lundekvam",
+    "born": "1973-02-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claus_Lundekvam",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1973-02-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds southampton, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
+  },
+  {
+    "id": "cristiano-ronaldo-1865",
+    "firstName": "Cristiano",
+    "lastName": "Ronaldo",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+    ],
+    "notes": "R-253: no birth staged: Wikidata has one row for the exact label (1985-02-05) but its club list returned no club a page places him at, so not staged. 1865 placeholder as in core. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united; 2004-05 2005-0521-fa-cup-final-arsenal-mancheste; 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "curtis-weston-1987",
+    "firstName": "Curtis",
+    "lastName": "Weston",
+    "born": "1987-01-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Curtis_Weston",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1987-01-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "dani-alves-1865",
+    "firstName": "Dani",
+    "lastName": "Alves",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dani_Alves"
+    ],
+    "notes": "R-253: no birth staged: no usable Wikidata row with a club a page places him at 1865 placeholder as in core. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "daniel-carvalho-1983",
+    "firstName": "Daniel",
+    "lastName": "Carvalho",
+    "born": "1983-03-01",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Carvalho",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1983-03-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "danny-gabbidon-1979",
+    "firstName": "Danny",
+    "lastName": "Gabbidon",
+    "born": "1979-08-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_Gabbidon",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-08-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds west-ham-united, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "darren-bent-1984",
+    "firstName": "Darren",
+    "lastName": "Bent",
+    "born": "1984-02-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darren_Bent",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-02-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: England 2006-03-01."
+  },
+  {
+    "id": "darren-fletcher-1984",
+    "firstName": "Darren",
+    "lastName": "Fletcher",
+    "born": "1984-02-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darren_Fletcher",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-02-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds newton-heath, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united; 2004-05 2005-0521-fa-cup-final-arsenal-mancheste."
+  },
+  {
+    "id": "darren-ward-1978",
+    "firstName": "Darren",
+    "lastName": "Ward",
+    "born": "1978-09-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darren_Ward",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-09-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "david-castedo-1974",
+    "firstName": "David",
+    "lastName": "Castedo",
+    "born": "1974",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Castedo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth year 1974 only: Wikidata gave two conflicting full dates, year staged from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "david-livermore-1980",
+    "firstName": "David",
+    "lastName": "Livermore",
+    "born": "1980-05-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Livermore",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-05-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "dean-ashton-1983",
+    "firstName": "Dean",
+    "lastName": "Ashton",
+    "born": "1983-11-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dean_Ashton",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1983-11-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds west-ham-united, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "deco-1977",
+    "firstName": "",
+    "lastName": "Deco",
+    "born": "1977-08-27",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deco",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-08-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "deividas-semberas-1978",
+    "firstName": "Deividas",
+    "lastName": "Šemberas",
+    "born": "1978-08-02",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deividas_Šemberas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-08-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "didier-drogba-1978",
+    "firstName": "Didier",
+    "lastName": "Drogba",
+    "born": "1978-03-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Didier_Drogba",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-03-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che."
+  },
+  {
+    "id": "djibril-cisse-1981",
+    "firstName": "Djibril",
+    "lastName": "Cissé",
+    "born": "1981-08-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Djibril_Cissé",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-08-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l; 2005-06 2005-0826-uefa-super-cup-liverpool-cska-; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "djimi-traore-1980",
+    "firstName": "Djimi",
+    "lastName": "Traoré",
+    "born": "1980-03-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Djimi_Traoré",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-03-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0302-league-cup-final-liverpool-man; 2004-05 2005-0227-league-cup-final-liverpool-che; 2004-05 2005-0525-champions-league-final-milan-l; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "dudu-cearense-1983",
+    "firstName": "Dudu",
+    "lastName": "Cearense",
+    "born": "1983-04-15",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dudu_Cearense",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1983-04-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "edmilson-1976",
+    "firstName": "",
+    "lastName": "Edmílson",
+    "born": "1976-07-10",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edmílson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1976-07-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "el-hadji-diouf-1981",
+    "firstName": "El Hadji",
+    "lastName": "Diouf",
+    "born": "1981-01-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Hadji_Diouf",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-01-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0302-league-cup-final-liverpool-man."
+  },
+  {
+    "id": "elvir-rahimic-1976",
+    "firstName": "Elvir",
+    "lastName": "Rahimić",
+    "born": "1976-04-04",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elvir_Rahimić",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1976-04-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "emerson-thome-1972",
+    "firstName": "Emerson",
+    "lastName": "Thome",
+    "born": "1972-03-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emerson_Thome",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1972-03-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds bolton-wanderers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander."
+  },
+  {
+    "id": "emmanuel-eboue-1983",
+    "firstName": "Emmanuel",
+    "lastName": "Eboué",
+    "born": "1983-06-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emmanuel_Eboué",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1983-06-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds royal-arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "enzo-maresca-1865",
+    "firstName": "Enzo",
+    "lastName": "Maresca",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enzo_Maresca"
+    ],
+    "notes": "R-253: no birth staged: Wikidata gave two conflicting birth years (1980 and 1981) for the exact label with Sevilla FC; none staged. 1865 placeholder as in core. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "eric-djemba-djemba-1865",
+    "firstName": "Eric",
+    "lastName": "Djemba-Djemba",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eric_Djemba-Djemba"
+    ],
+    "notes": "R-253: no birth staged: no usable Wikidata row with a club a page places him at 1865 placeholder as in core. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "evgeni-aldonin-1980",
+    "firstName": "Evgeni",
+    "lastName": "Aldonin",
+    "born": "1980-01-22",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Evgeni_Aldonin",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-01-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "fabio-rochemback-1981",
+    "firstName": "Fábio",
+    "lastName": "Rochemback",
+    "born": "1981-12-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fábio_Rochemback",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-12-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds middlesbrough, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "fabrice-fernandes-1979",
+    "firstName": "Fabrice",
+    "lastName": "Fernandes",
+    "born": "1979-10-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fabrice_Fernandes",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-10-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds southampton, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
+  },
+  {
+    "id": "fernando-sales-1977",
+    "firstName": "Fernando",
+    "lastName": "Sales",
+    "born": "1977-09-12",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernando_Sales",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-09-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "florent-sinama-pongolle-1984",
+    "firstName": "Florent Sinama",
+    "lastName": "Pongolle",
+    "born": "1984-10-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Florent_Sinama_Pongolle",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-10-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "francis-jeffers-1981",
+    "firstName": "Francis",
+    "lastName": "Jeffers",
+    "born": "1981-01-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francis_Jeffers",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-01-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: England 2003-02-12."
+  },
+  {
+    "id": "franck-queudrue-1978",
+    "firstName": "Franck",
+    "lastName": "Queudrue",
+    "born": "1978-08-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Franck_Queudrue",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-08-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds middlesbrough, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander; 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "frank-lampard-1978",
+    "firstName": "Frank",
+    "lastName": "Lampard",
+    "born": "1978-06-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Lampard",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-06-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che; England 2003-02-12; England 2003-05-22; England 2003-06-03."
+  },
+  {
+    "id": "frederic-kanoute-1977",
+    "firstName": "Frédéric",
+    "lastName": "Kanouté",
+    "born": "1977-09-02",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frédéric_Kanouté",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-09-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "gael-clichy-1985",
+    "firstName": "Gaël",
+    "lastName": "Clichy",
+    "born": "1985-07-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gaël_Clichy",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1985-07-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds royal-arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "gary-teale-1978",
+    "firstName": "Gary",
+    "lastName": "Teale",
+    "born": "1978-07-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gary_Teale",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-07-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "gennaro-gattuso-1978",
+    "firstName": "Gennaro",
+    "lastName": "Gattuso",
+    "born": "1978-01-09",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gennaro_Gattuso",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-01-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l."
+  },
+  {
+    "id": "gilberto-silva-1976",
+    "firstName": "Gilberto",
+    "lastName": "Silva",
+    "born": "1976-10-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gilberto_Silva",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1976-10-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds royal-arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt; 2004-05 2005-0521-fa-cup-final-arsenal-mancheste; 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "glen-johnson-1984",
+    "firstName": "Glen",
+    "lastName": "Johnson",
+    "born": "1984-08-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glen_Johnson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-08-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che; England 2003-11-16; England 2004-08-18; England 2005-05-28."
+  },
+  {
+    "id": "graham-kavanagh-1973",
+    "firstName": "Graham",
+    "lastName": "Kavanagh",
+    "born": "1973-12-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Graham_Kavanagh",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1973-12-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "harry-kewell-1978",
+    "firstName": "Harry",
+    "lastName": "Kewell",
+    "born": "1978-09-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Kewell",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-09-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che; 2004-05 2005-0525-champions-league-final-milan-l; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "henri-camara-1977",
+    "firstName": "Henri",
+    "lastName": "Camara",
+    "born": "1977-05-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henri_Camara",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-05-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "henrik-pedersen-1975",
+    "firstName": "Henrik",
+    "lastName": "Pedersen",
+    "born": "1975-06-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henrik_Pedersen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1975-06-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds bolton-wanderers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander."
+  },
+  {
+    "id": "igor-akinfeev-1986",
+    "firstName": "Igor",
+    "lastName": "Akinfeev",
+    "born": "1986-04-08",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Igor_Akinfeev",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1986-04-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "james-beattie-1978",
+    "firstName": "James",
+    "lastName": "Beattie",
+    "born": "1978-02-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Beattie",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-02-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds southampton, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt; England 2003-02-12; England 2003-06-03; England 2003-08-20."
+  },
+  {
+    "id": "james-collins-1983",
+    "firstName": "James",
+    "lastName": "Collins",
+    "born": "1983-08-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Collins",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1983-08-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds west-ham-united, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "james-morrison-1986",
+    "firstName": "James",
+    "lastName": "Morrison",
+    "born": "1986-05-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Morrison",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1986-05-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds middlesbrough, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "jan-kromkamp-1980",
+    "firstName": "Jan",
+    "lastName": "Kromkamp",
+    "born": "1980-08-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jan_Kromkamp",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-08-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "jason-roberts-1978",
+    "firstName": "Jason",
+    "lastName": "Roberts",
+    "born": "1978-01-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jason_Roberts",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-01-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "javi-moreno-1974",
+    "firstName": "Javi",
+    "lastName": "Moreno",
+    "born": "1974-09-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Javi_Moreno",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1974-09-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds bolton-wanderers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander."
+  },
+  {
+    "id": "javi-navarro-1974",
+    "firstName": "Javi",
+    "lastName": "Navarro",
+    "born": "1974-02-06",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Javi_Navarro",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1974-02-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "javier-saviola-1981",
+    "firstName": "Javier",
+    "lastName": "Saviola",
+    "born": "1981-12-11",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Javier_Saviola",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-12-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "jermain-defoe-1982",
+    "firstName": "Jermain",
+    "lastName": "Defoe",
+    "born": "1982-10-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jermain_Defoe",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-10-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: England 2004-03-31; England 2004-06-05; England 2004-08-18; England 2004-11-17."
+  },
+  {
+    "id": "jermaine-jenas-1983",
+    "firstName": "Jermaine",
+    "lastName": "Jenas",
+    "born": "1983-02-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jermaine_Jenas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1983-02-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: England 2003-02-12; England 2003-05-22; England 2003-06-03; England 2003-11-16."
+  },
+  {
+    "id": "jerzy-dudek-1973",
+    "firstName": "Jerzy",
+    "lastName": "Dudek",
+    "born": "1973-03-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jerzy_Dudek",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1973-03-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0302-league-cup-final-liverpool-man; 2004-05 2005-0227-league-cup-final-liverpool-che; 2004-05 2005-0525-champions-league-final-milan-l; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "jesus-navas-1985",
+    "firstName": "Jesús",
+    "lastName": "Navas",
+    "born": "1985-11-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jesús_Navas",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1985-11-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "jimmy-bullard-1978",
+    "firstName": "Jimmy",
+    "lastName": "Bullard",
+    "born": "1978-10-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Bullard",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-10-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "jimmy-walker-1973",
+    "firstName": "Jimmy",
+    "lastName": "Walker",
+    "born": "1973-07-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Walker",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1973-07-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds west-ham-united, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "jiri-jarosik-1977",
+    "firstName": "Jiří",
+    "lastName": "Jarošík",
+    "born": "1977-10-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jiří_Jarošík",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-10-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che."
+  },
+  {
+    "id": "jo-tessem-1972",
+    "firstName": "Jo",
+    "lastName": "Tessem",
+    "born": "1972-02-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo_Tessem",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1972-02-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds southampton, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
+  },
+  {
+    "id": "john-filan-1970",
+    "firstName": "John",
+    "lastName": "Filan",
+    "born": "1970-02-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Filan",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1970-02-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "john-o-shea-1981",
+    "firstName": "John",
+    "lastName": "O'Shea",
+    "born": "1981-04-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_O'Shea",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-04-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds newton-heath, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0302-league-cup-final-liverpool-man; 2003-04 2004-0522-fa-cup-final-manchester-united; 2004-05 2005-0521-fa-cup-final-arsenal-mancheste; 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "jose-antonio-reyes-1983",
+    "firstName": "José Antonio",
+    "lastName": "Reyes",
+    "born": "1983-09-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/José_Antonio_Reyes",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1983-09-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds royal-arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0521-fa-cup-final-arsenal-mancheste; 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "jose-luis-marti-1975",
+    "firstName": "José Luis",
+    "lastName": "Martí",
+    "born": "1975",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/José_Luis_Martí",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth year 1975 only: Wikidata gave two conflicting full dates, year staged from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "josemi-1979",
+    "firstName": "",
+    "lastName": "Josemi",
+    "born": "1979-11-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Josemi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-11-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l; 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "juliano-belletti-1976",
+    "firstName": "Juliano",
+    "lastName": "Belletti",
+    "born": "1976-06-20",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juliano_Belletti",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1976-06-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "julien-escude-1979",
+    "firstName": "Julien",
+    "lastName": "Escudé",
+    "born": "1979-08-17",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Julien_Escudé",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-08-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "jussi-jaaskelainen-1975",
+    "firstName": "Jussi",
+    "lastName": "Jääskeläinen",
+    "born": "1975-04-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jussi_Jääskeläinen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1975-04-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds bolton-wanderers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander."
+  },
+  {
+    "id": "kaka-1982",
+    "firstName": "",
+    "lastName": "Kaká",
+    "born": "1982-04-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kaká",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-04-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l."
+  },
+  {
+    "id": "kakha-kaladze-1978",
+    "firstName": "Kakha",
+    "lastName": "Kaladze",
+    "born": "1978-02-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kakha_Kaladze",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-02-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l."
+  },
+  {
+    "id": "kepa-1865",
+    "firstName": "",
+    "lastName": "Kepa",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kepa"
+    ],
+    "notes": "R-253: no birth staged: printed with one name only (not inferred). 1865 placeholder as in core. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "kevin-davies-1977",
+    "firstName": "Kevin",
+    "lastName": "Davies",
+    "born": "1977-03-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kevin_Davies",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-03-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds bolton-wanderers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander."
+  },
+  {
+    "id": "kevin-nolan-1982",
+    "firstName": "Kevin",
+    "lastName": "Nolan",
+    "born": "1982-06-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kevin_Nolan",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-06-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds bolton-wanderers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander."
+  },
+  {
+    "id": "kieran-richardson-1984",
+    "firstName": "Kieran",
+    "lastName": "Richardson",
+    "born": "1984-10-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kieran_Richardson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-10-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds newton-heath, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un; England 2005-05-28; England 2005-05-31."
+  },
+  {
+    "id": "kolo-toure-1981",
+    "firstName": "Kolo",
+    "lastName": "Touré",
+    "born": "1981-03-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kolo_Touré",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-03-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds royal-arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt; 2004-05 2005-0521-fa-cup-final-arsenal-mancheste; 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "lee-bowyer-1977",
+    "firstName": "Lee",
+    "lastName": "Bowyer",
+    "born": "1977-01-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lee_Bowyer",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-01-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: England 2002-09-07."
+  },
+  {
+    "id": "lee-cattermole-1988",
+    "firstName": "Lee",
+    "lastName": "Cattermole",
+    "born": "1988-03-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lee_Cattermole",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1988-03-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds middlesbrough, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "lee-mcculloch-1978",
+    "firstName": "Lee",
+    "lastName": "McCulloch",
+    "born": "1978-05-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lee_McCulloch",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-05-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "leighton-baines-1984",
+    "firstName": "Leighton",
+    "lastName": "Baines",
+    "born": "1984-12-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leighton_Baines",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-12-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "lenny-pidgeley-1984",
+    "firstName": "Lenny",
+    "lastName": "Pidgeley",
+    "born": "1984-02-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lenny_Pidgeley",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-02-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che."
+  },
+  {
+    "id": "lionel-scaloni-1978",
+    "firstName": "Lionel",
+    "lastName": "Scaloni",
+    "born": "1978-05-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lionel_Scaloni",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-05-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds west-ham-united, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "louis-saha-1978",
+    "firstName": "Louis",
+    "lastName": "Saha",
+    "born": "1978-08-08",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Saha",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-08-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds newton-heath, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "ludovic-giuly-1976",
+    "firstName": "Ludovic",
+    "lastName": "Giuly",
+    "born": "1976-07-10",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ludovic_Giuly",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1976-07-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "luis-fabiano-1980",
+    "firstName": "Luís",
+    "lastName": "Fabiano",
+    "born": "1980-11-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luís_Fabiano",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-11-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds sevilla-fc, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "luis-garcia-1978",
+    "firstName": "Luis",
+    "lastName": "García",
+    "born": "1978-06-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luis_García",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-06-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che; 2004-05 2005-0525-champions-league-final-milan-l; 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "manuel-almunia-1977",
+    "firstName": "Manuel",
+    "lastName": "Almunia",
+    "born": "1977-05-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manuel_Almunia",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-05-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds royal-arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0521-fa-cup-final-arsenal-mancheste; 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "mark-mccammon-1978",
+    "firstName": "Mark",
+    "lastName": "McCammon",
+    "born": "1978-08-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mark_McCammon",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-08-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "mark-viduka-1975",
+    "firstName": "Mark",
+    "lastName": "Viduka",
+    "born": "1975-10-09",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mark_Viduka",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1975-10-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds middlesbrough, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "mark-van-bommel-1977",
+    "firstName": "Mark",
+    "lastName": "van Bommel",
+    "born": "1977-04-22",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mark_van_Bommel",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-04-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "marlon-harewood-1979",
+    "firstName": "Marlon",
+    "lastName": "Harewood",
+    "born": "1979-08-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marlon_Harewood",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-08-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds west-ham-united, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "marvin-elliott-1984",
+    "firstName": "Marvin",
+    "lastName": "Elliott",
+    "born": "1984-09-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marvin_Elliott",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-09-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "massimo-maccarone-1979",
+    "firstName": "Massimo",
+    "lastName": "Maccarone",
+    "born": "1979-09-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Massimo_Maccarone",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-09-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds middlesbrough, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander; 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "mateja-kezman-1979",
+    "firstName": "Mateja",
+    "lastName": "Kežman",
+    "born": "1979-04-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mateja_Kežman",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-04-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che."
+  },
+  {
+    "id": "mathieu-flamini-1984",
+    "firstName": "Mathieu",
+    "lastName": "Flamini",
+    "born": "1984-03-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mathieu_Flamini",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-03-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds royal-arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "matt-lawrence-1865",
+    "firstName": "Matt",
+    "lastName": "Lawrence",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_Lawrence"
+    ],
+    "notes": "R-253: no birth staged: no usable Wikidata row with a club a page places him at 1865 placeholder as in core. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "matthew-bates-1986",
+    "firstName": "Matthew",
+    "lastName": "Bates",
+    "born": "1986-12-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matthew_Bates",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1986-12-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds middlesbrough, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "matthew-etherington-1981",
+    "firstName": "Matthew",
+    "lastName": "Etherington",
+    "born": "1981-08-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matthew_Etherington",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-08-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds west-ham-united, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "matthew-oakley-1865",
+    "firstName": "Matthew",
+    "lastName": "Oakley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matthew_Oakley"
+    ],
+    "notes": "R-253: no birth staged: the page prints \"Matthew Oakley\"; Wikidata has the label \"Matt Oakley\" (b. 1977-08-17, Southampton F.C.), not the printed label, so not staged under the exact-label rule. 1865 placeholder as in core. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
+  },
+  {
+    "id": "matthew-upson-1979",
+    "firstName": "Matthew",
+    "lastName": "Upson",
+    "born": "1979-04-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matthew_Upson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-04-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: England 2003-05-22; England 2003-06-03; England 2003-06-11; England 2003-08-20."
+  },
+  {
+    "id": "michael-svensson-1975",
+    "firstName": "Michael",
+    "lastName": "Svensson",
+    "born": "1975-11-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Svensson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1975-11-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds southampton, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
+  },
+  {
+    "id": "mike-pollitt-1972",
+    "firstName": "Mike",
+    "lastName": "Pollitt",
+    "born": "1972-02-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mike_Pollitt",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1972-02-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "milan-baros-1981",
+    "firstName": "Milan",
+    "lastName": "Baroš",
+    "born": "1981-10-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milan_Baroš",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-10-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0302-league-cup-final-liverpool-man; 2004-05 2005-0227-league-cup-final-liverpool-che; 2004-05 2005-0525-champions-league-final-milan-l."
+  },
+  {
+    "id": "milos-krasic-1984",
+    "firstName": "Miloš",
+    "lastName": "Krasić",
+    "born": "1984-11-01",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miloš_Krasić",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-11-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "mohamed-sissoko-1985",
+    "firstName": "Mohamed",
+    "lastName": "Sissoko",
+    "born": "1985-01-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohamed_Sissoko",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1985-01-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "neil-harris-1977",
+    "firstName": "Neil",
+    "lastName": "Harris",
+    "born": "1977-07-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neil_Harris",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-07-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "nemanja-vidic-1981",
+    "firstName": "Nemanja",
+    "lastName": "Vidić",
+    "born": "1981-10-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nemanja_Vidić",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-10-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds newton-heath, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "nicky-hunt-1983",
+    "firstName": "Nicky",
+    "lastName": "Hunt",
+    "born": "1983-09-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicky_Hunt",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1983-09-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds bolton-wanderers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander."
+  },
+  {
+    "id": "nigel-reo-coker-1984",
+    "firstName": "Nigel",
+    "lastName": "Reo-Coker",
+    "born": "1984-05-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nigel_Reo-Coker",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-05-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds west-ham-united, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "oleguer-1865",
+    "firstName": "",
+    "lastName": "Oleguer",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oleguer"
+    ],
+    "notes": "R-253: no birth staged: printed with one name only (not inferred). 1865 placeholder as in core. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "park-ji-sung-1865",
+    "firstName": "Park",
+    "lastName": "Ji-sung",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Park_Ji-sung"
+    ],
+    "notes": "R-253: no birth staged: no usable Wikidata row with a club a page places him at 1865 placeholder as in core. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "pascal-chimbonda-1979",
+    "firstName": "Pascal",
+    "lastName": "Chimbonda",
+    "born": "1979-02-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pascal_Chimbonda",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-02-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "patrice-evra-1981",
+    "firstName": "Patrice",
+    "lastName": "Evra",
+    "born": "1981-05-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Patrice_Evra",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-05-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds newton-heath, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "paul-ifill-1979",
+    "firstName": "Paul",
+    "lastName": "Ifill",
+    "born": "1979-10-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_Ifill",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-10-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "paul-jones-1967",
+    "firstName": "Paul",
+    "lastName": "Jones",
+    "born": "1967-04-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_Jones",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1967-04-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds southampton, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
+  },
+  {
+    "id": "paul-konchesky-1981",
+    "firstName": "Paul",
+    "lastName": "Konchesky",
+    "born": "1981-05-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_Konchesky",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-05-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds west-ham-united, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha; England 2003-02-12; England 2005-11-12."
+  },
+  {
+    "id": "paul-robinson-1979",
+    "firstName": "Paul",
+    "lastName": "Robinson",
+    "born": "1979-10-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_Robinson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-10-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: England 2003-02-12; England 2003-05-22; England 2003-08-20; England 2003-11-16."
+  },
+  {
+    "id": "paul-scharner-1980",
+    "firstName": "Paul",
+    "lastName": "Scharner",
+    "born": "1980-03-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_Scharner",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-03-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "paul-williams-1971",
+    "firstName": "Paul",
+    "lastName": "Williams",
+    "born": "1971-03-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_Williams",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1971-03-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds southampton, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
+  },
+  {
+    "id": "paulo-ferreira-1979",
+    "firstName": "Paulo",
+    "lastName": "Ferreira",
+    "born": "1979-01-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paulo_Ferreira",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-01-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che."
+  },
+  {
+    "id": "pepe-reina-1982",
+    "firstName": "Pepe",
+    "lastName": "Reina",
+    "born": "1982-08-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pepe_Reina",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-08-31 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "peter-crouch-1981",
+    "firstName": "Peter",
+    "lastName": "Crouch",
+    "born": "1981-01-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Crouch",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-01-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha; England 2005-05-31; England 2005-11-12; England 2006-03-01."
+  },
+  {
+    "id": "peter-sweeney-1984",
+    "firstName": "Peter",
+    "lastName": "Sweeney",
+    "born": "1984",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Sweeney",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth year 1984 only: Wikidata gave two conflicting full dates, year staged from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "petr-cech-1982",
+    "firstName": "Petr",
+    "lastName": "Čech",
+    "born": "1982-05-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Petr_Čech",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-05-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che."
+  },
+  {
+    "id": "philippe-senderos-1985",
+    "firstName": "Philippe",
+    "lastName": "Senderos",
+    "born": "1985-02-14",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Philippe_Senderos",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1985-02-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds royal-arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0521-fa-cup-final-arsenal-mancheste; 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "rafael-marquez-1979",
+    "firstName": "Rafael",
+    "lastName": "Márquez",
+    "born": "1979-02-13",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rafael_Márquez",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-02-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "renato-1865",
+    "firstName": "",
+    "lastName": "Renato",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renato"
+    ],
+    "notes": "R-253: no birth staged: printed with one name only; the Wikidata rows for the exact label hold no club a page places him at. 1865 placeholder as in core. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "reto-ziegler-1986",
+    "firstName": "Reto",
+    "lastName": "Ziegler",
+    "born": "1986-01-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reto_Ziegler",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1986-01-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "ricardo-carvalho-1978",
+    "firstName": "Ricardo",
+    "lastName": "Carvalho",
+    "born": "1978-05-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ricardo_Carvalho",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1978-05-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che."
+  },
+  {
+    "id": "robbie-ryan-1977",
+    "firstName": "Robbie",
+    "lastName": "Ryan",
+    "born": "1977-05-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robbie_Ryan",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-05-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "robert-green-1980",
+    "firstName": "Robert",
+    "lastName": "Green",
+    "born": "1980-01-18",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Green",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-01-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: England 2005-05-31."
+  },
+  {
+    "id": "rolan-gusev-1977",
+    "firstName": "Rolan",
+    "lastName": "Gusev",
+    "born": "1977-09-17",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rolan_Gusev",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-09-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "ronaldinho-1980",
+    "firstName": "",
+    "lastName": "Ronaldinho",
+    "born": "1980-03-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ronaldinho",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-03-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "roy-carroll-1977",
+    "firstName": "Roy",
+    "lastName": "Carroll",
+    "born": "1977-09-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roy_Carroll",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1977-09-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds newton-heath, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0302-league-cup-final-liverpool-man; 2003-04 2004-0522-fa-cup-final-manchester-united; 2004-05 2005-0521-fa-cup-final-arsenal-mancheste."
+  },
+  {
+    "id": "rui-costa-1972",
+    "firstName": "Rui",
+    "lastName": "Costa",
+    "born": "1972-03-29",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rui_Costa",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1972-03-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l."
+  },
+  {
+    "id": "ruud-van-nistelrooy-1976",
+    "firstName": "Ruud",
+    "lastName": "van Nistelrooy",
+    "born": "1976-07-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruud_van_Nistelrooy",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1976-07-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds newton-heath, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0302-league-cup-final-liverpool-man; 2003-04 2004-0522-fa-cup-final-manchester-united; 2004-05 2005-0521-fa-cup-final-arsenal-mancheste; 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "scott-carson-1985",
+    "firstName": "Scott",
+    "lastName": "Carson",
+    "born": "1985-09-03",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scott_Carson",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1985-09-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che; 2004-05 2005-0525-champions-league-final-milan-l; 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "scott-parker-1980",
+    "firstName": "Scott",
+    "lastName": "Parker",
+    "born": "1980-10-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scott_Parker",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-10-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: England 2003-11-16; England 2004-03-31."
+  },
+  {
+    "id": "sergei-ignashevich-1979",
+    "firstName": "Sergei",
+    "lastName": "Ignashevich",
+    "born": "1979-07-14",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sergei_Ignashevich",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-07-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "sergey-samodin-1985",
+    "firstName": "Sergey",
+    "lastName": "Samodin",
+    "born": "1985-02-14",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sergey_Samodin",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1985-02-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "serginho-1971",
+    "firstName": "",
+    "lastName": "Serginho",
+    "born": "1971-06-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Serginho",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1971-06-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l."
+  },
+  {
+    "id": "shaun-wright-phillips-1981",
+    "firstName": "Shaun",
+    "lastName": "Wright-Phillips",
+    "born": "1981-10-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shaun_Wright-Phillips",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-10-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: England 2004-08-18; England 2004-11-17; England 2005-02-09; England 2006-03-01."
+  },
+  {
+    "id": "simon-charlton-1971",
+    "firstName": "Simon",
+    "lastName": "Charlton",
+    "born": "1971-10-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Simon_Charlton",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1971-10-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds bolton-wanderers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander."
+  },
+  {
+    "id": "stelios-giannakopoulos-1974",
+    "firstName": "Stelios",
+    "lastName": "Giannakopoulos",
+    "born": "1974-07-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stelios_Giannakopoulos",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1974-07-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds bolton-wanderers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander."
+  },
+  {
+    "id": "stephen-warnock-1981",
+    "firstName": "Stephen",
+    "lastName": "Warnock",
+    "born": "1981-12-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stephen_Warnock",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-12-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "steve-finnan-1976",
+    "firstName": "Steve",
+    "lastName": "Finnan",
+    "born": "1976-04-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Steve_Finnan",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1976-04-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che; 2004-05 2005-0525-champions-league-final-milan-l; 2005-06 2005-0826-uefa-super-cup-liverpool-cska-; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "stewart-downing-1984",
+    "firstName": "Stewart",
+    "lastName": "Downing",
+    "born": "1984-07-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stewart_Downing",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-07-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds middlesbrough, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0229-league-cup-final-bolton-wander; 2005-06 2006-0510-uefa-cup-final-middlesbrough-s; England 2005-02-09."
+  },
+  {
+    "id": "stuart-parnaby-1982",
+    "firstName": "Stuart",
+    "lastName": "Parnaby",
+    "born": "1982-07-19",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stuart_Parnaby",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-07-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds middlesbrough, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "stuart-taylor-1980",
+    "firstName": "Stuart",
+    "lastName": "Taylor",
+    "born": "1980-11-28",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stuart_Taylor",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-11-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds royal-arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2002-03 2003-0517-fa-cup-final-arsenal-southampt."
+  },
+  {
+    "id": "theo-walcott-1989",
+    "firstName": "Theo",
+    "lastName": "Walcott",
+    "born": "1989-03-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theo_Walcott",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1989-03-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: England 2006-05-31."
+  },
+  {
+    "id": "thiago-motta-1982",
+    "firstName": "Thiago",
+    "lastName": "Motta",
+    "born": "1982-08-28",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thiago_Motta",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-08-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "tiago-1865",
+    "firstName": "",
+    "lastName": "Tiago",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tiago"
+    ],
+    "notes": "R-253: no birth staged: printed with one name only; the Wikidata rows for the exact label hold no club a page places him at. 1865 placeholder as in core. Seen at: 2004-05 2005-0227-league-cup-final-liverpool-che."
+  },
+  {
+    "id": "tim-cahill-1979",
+    "firstName": "Tim",
+    "lastName": "Cahill",
+    "born": "1979-12-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tim_Cahill",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-12-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "tim-howard-1979",
+    "firstName": "Tim",
+    "lastName": "Howard",
+    "born": "1979-03-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tim_Howard",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1979-03-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds newton-heath, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united; 2004-05 2005-0521-fa-cup-final-arsenal-mancheste; 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "vagner-love-1984",
+    "firstName": "Vágner",
+    "lastName": "Love",
+    "born": "1984-06-11",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vágner_Love",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1984-06-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "vasili-berezutski-1982",
+    "firstName": "Vasili",
+    "lastName": "Berezutski",
+    "born": "1982-06-20",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vasili_Berezutski",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-06-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "veniamin-mandrykin-1981",
+    "firstName": "Veniamin",
+    "lastName": "Mandrykin",
+    "born": "1981-08-30",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Veniamin_Mandrykin",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-08-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "victor-valdes-1982",
+    "firstName": "Víctor",
+    "lastName": "Valdés",
+    "born": "1982-01-14",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Víctor_Valdés",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-01-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds fc-barcelona, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0517-champions-league-final-barcelo."
+  },
+  {
+    "id": "vikash-dhorasoo-1973",
+    "firstName": "Vikash",
+    "lastName": "Dhorasoo",
+    "born": "1973-10-10",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vikash_Dhorasoo",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1973-10-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds ac-milan, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l."
+  },
+  {
+    "id": "wayne-rooney-1985",
+    "firstName": "Wayne",
+    "lastName": "Rooney",
+    "born": "1985-10-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wayne_Rooney",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1985-10-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0521-fa-cup-final-arsenal-mancheste; 2005-06 2006-0226-league-cup-final-manchester-un; England 2003-02-12; England 2003-03-29."
+  },
+  {
+    "id": "willy-gueret-1973",
+    "firstName": "Willy",
+    "lastName": "Guéret",
+    "born": "1973-08-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willy_Guéret",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1973-08-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds millwall-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2003-04 2004-0522-fa-cup-final-manchester-united."
+  },
+  {
+    "id": "xabi-alonso-1981",
+    "firstName": "Xabi",
+    "lastName": "Alonso",
+    "born": "1981-11-25",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xabi_Alonso",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1981-11-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2004-05 2005-0525-champions-league-final-milan-l; 2005-06 2005-0826-uefa-super-cup-liverpool-cska-; 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "yakubu-1982",
+    "firstName": "",
+    "lastName": "Yakubu",
+    "born": "1982-11-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yakubu",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1982-11-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds middlesbrough, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0510-uefa-cup-final-middlesbrough-s."
+  },
+  {
+    "id": "yossi-benayoun-1980",
+    "firstName": "Yossi",
+    "lastName": "Benayoun",
+    "born": "1980-05-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yossi_Benayoun",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-05-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds west-ham-united, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0513-fa-cup-final-liverpool-west-ha."
+  },
+  {
+    "id": "yuri-zhirkov-1983",
+    "firstName": "Yuri",
+    "lastName": "Zhirkov",
+    "born": "1983-08-20",
+    "country": "russia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yuri_Zhirkov",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1983-08-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds cska-moscow, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2005-0826-uefa-super-cup-liverpool-cska-."
+  },
+  {
+    "id": "zat-knight-1980",
+    "firstName": "Zat",
+    "lastName": "Knight",
+    "born": "1980-05-02",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zat_Knight",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-253: birth 1980-05-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds england, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: England 2005-05-28; England 2005-05-31."
+  }
+]

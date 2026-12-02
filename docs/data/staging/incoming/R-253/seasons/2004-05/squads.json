@@ -1,0 +1,123 @@
+[
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "jens-lehmann-1969",
+      "lauren-1977",
+      "kolo-toure-1981",
+      "philippe-senderos-1985",
+      "ashley-cole-1980",
+      "cesc-fabregas-1987",
+      "patrick-vieira-1976",
+      "gilberto-silva-1976",
+      "robert-pires-1973",
+      "jose-antonio-reyes-1983",
+      "dennis-bergkamp-1969",
+      "freddie-ljungberg-1977",
+      "robin-van-persie-1983",
+      "edu-1978",
+      "manuel-almunia-1977",
+      "sol-campbell-1974"
+    ],
+    "ground": "highbury",
+    "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2004-05 as printed on https://en.wikipedia.org/wiki/2005_FA_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "roy-carroll-1977",
+      "john-o-shea-1981",
+      "rio-ferdinand-1978",
+      "wes-brown-1979",
+      "mikael-silvestre-1977",
+      "darren-fletcher-1984",
+      "roy-keane-1971",
+      "paul-scholes-1974",
+      "cristiano-ronaldo-1865",
+      "wayne-rooney-1985",
+      "ruud-van-nistelrooy-1976",
+      "quinton-fortune-1977",
+      "ryan-giggs-1973",
+      "tim-howard-1979",
+      "gary-neville-1975",
+      "alan-smith-1980"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2004-05 as printed on https://en.wikipedia.org/wiki/2005_FA_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "jerzy-dudek-1973",
+      "steve-finnan-1976",
+      "jamie-carragher-1978",
+      "sami-hyypia-1973",
+      "djimi-traore-1980",
+      "luis-garcia-1978",
+      "steven-gerrard-1980",
+      "dietmar-hamann-1973",
+      "john-arne-riise-1980",
+      "harry-kewell-1978",
+      "fernando-morientes-1865",
+      "antonio-nunez-1979",
+      "igor-biscan-1978",
+      "milan-baros-1981",
+      "scott-carson-1985",
+      "mauricio-pellegrino-1865",
+      "xabi-alonso-1981",
+      "vladimir-smicer-1973",
+      "djibril-cisse-1981",
+      "josemi-1979"
+    ],
+    "ground": "anfield",
+    "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2004-05 as printed on https://en.wikipedia.org/wiki/2005_Football_League_Cup_final, https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "petr-cech-1982",
+      "paulo-ferreira-1979",
+      "ricardo-carvalho-1978",
+      "john-terry-1980",
+      "william-gallas-1977",
+      "claude-makelele-1865",
+      "jiri-jarosik-1977",
+      "frank-lampard-1978",
+      "joe-cole-1981",
+      "damien-duff-1979",
+      "didier-drogba-1978",
+      "eidur-gudjohnsen-1978",
+      "mateja-kezman-1979",
+      "glen-johnson-1984",
+      "lenny-pidgeley-1984",
+      "tiago-1865"
+    ],
+    "ground": "stamford-bridge",
+    "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2004-05 as printed on https://en.wikipedia.org/wiki/2005_Football_League_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "dida-1865",
+      "cafu-1970",
+      "jaap-stam-1972",
+      "alessandro-nesta-1976",
+      "paolo-maldini-1968",
+      "andrea-pirlo-1979",
+      "gennaro-gattuso-1978",
+      "clarence-seedorf-1865",
+      "kaka-1982",
+      "andriy-shevchenko-1976",
+      "hernan-crespo-1975",
+      "rui-costa-1972",
+      "serginho-1971",
+      "jon-dahl-tomasson-1976",
+      "christian-abbiati-1977",
+      "kakha-kaladze-1978",
+      "alessandro-costacurta-1966",
+      "vikash-dhorasoo-1973"
+    ],
+    "ground": "stadio-san-siro-milan",
+    "notes": "R-253: the XI, substitutes used and named unused substitutes of the final(s) of 2004-05 as printed on https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final. Players listed once even if in several finals."
+  }
+]
