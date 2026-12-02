@@ -1,0 +1,75 @@
+[
+ {
+  "club": "dinamo-tbilisi",
+  "players": [
+   "otar-gabelia-1953",
+   "tamaz-kostava-1956",
+   "aleksandre-chivadze-1955",
+   "nodar-khizanishvili-1953",
+   "giorgi-tavadze-1865",
+   "vitaly-daraselia-1957",
+   "zaur-svanadze-1958",
+   "tengiz-sulakvelidze-1956",
+   "vladimir-gutsaev-1952",
+   "david-kipiani-1951",
+   "ramaz-shengelia-1957",
+   "nugzar-kakilashvili-1960"
+  ],
+  "notes": "R-207: XI of the 1981 Cup Winners' Cup final (2-1 v Carl Zeiss Jena; manager Nodar Akhalkatsi, captain Aleksandre Chivadze); Nugzar Kakilashvili on for Zaur Svanadze 67'."
+ },
+ {
+  "club": "carl-zeiss-jena",
+  "players": [
+   "hans-ulrich-grapenthin-1943",
+   "gert-brauer-1955",
+   "gerhard-hoppe-1865",
+   "wolfgang-schilling-1957",
+   "lothar-kurbjuweit-1950",
+   "rudiger-schnuphase-1954",
+   "andreas-krause-1957",
+   "lutz-lindemann-1949",
+   "andreas-bielau-1958",
+   "jurgen-raab-1958",
+   "eberhard-vogel-1943",
+   "thomas-topfer-1958",
+   "ulrich-oevermann-1956"
+  ],
+  "notes": "R-207: XI of the 1981 Cup Winners' Cup final (1-2 v Dinamo Tbilisi; manager Hans Meyer, captain Lothar Kurbjuweit); Thomas Toepfer on 76' for Andreas Bielau, Ulrich Oevermann on 88' for Gerhard Hoppe."
+ },
+ {
+  "club": "fc-barcelona",
+  "players": [
+   "pedro-artola-1865",
+   "pepito-ramos-1865",
+   "jose-ramon-alexanko-1956",
+   "antonio-olmo-1954",
+   "rafael-zuviria-1951",
+   "juan-jose-estella-1956",
+   "paco-martinez-1865",
+   "bernd-schuster-1959",
+   "esteban-barcelona-1865",
+   "allan-simonsen-1952",
+   "quini-1949",
+   "tente-sanchez-1865"
+  ],
+  "notes": "R-207: XI of the 1981 Copa del Rey final (3-1 v Sporting Gijon; manager Helenio Herrera, captain Antonio Olmo); Tente Sanchez on 65'. Page placed the lineup under the other team heading; matched by scorers and manager."
+ },
+ {
+  "club": "sporting-gijon",
+  "players": [
+   "jose-aurelio-rivero-1865",
+   "jose-antonio-redondo-1865",
+   "manuel-jimenez-1865",
+   "antonio-maceda-1957",
+   "cundi-sporting-gijon-1865",
+   "francisco-uria-1865",
+   "ciriaco-cano-1865",
+   "manuel-mesa-1952",
+   "joaquin-sporting-gijon-1865",
+   "abel-sporting-gijon-1865",
+   "enzo-ferrero-1953",
+   "pedro-sporting-gijon-1865"
+  ],
+  "notes": "R-207: XI of the 1981 Copa del Rey final (1-3 v Barcelona; manager Vicente Miera, captain Ciriaco Cano); Pedro on 46' for Cundi."
+ }
+]
