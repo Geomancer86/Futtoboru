@@ -1,0 +1,25 @@
+{
+  "person": {
+    "valentino-mazzola-1919": {
+      "bio": "Valentino Mazzola was born on 26 January 1919 at Cassano d'Adda. After Alfa Romeo and Venezia (the 1941 Coppa Italia, with Ezio Loik) he joined Torino in 1942 and led them to five titles, playing 195 matches and scoring 118 goals. He captained Italy from 1947, won 12 caps with 4 goals, and was top scorer of the 1946-47 Serie A with 29. He died at Superga on 4 May 1949, aged 30.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Valentino_Mazzola",
+        "https://en.wikipedia.org/wiki/Grande_Torino"
+      ]
+    },
+    "ferruccio-novo-1897": {
+      "bio": "Ferruccio Novo, born in Turin on 22 March 1897, played his whole career for Torino and became its president in 1939. He rebuilt the club on English lines, signed Mazzola and Loik in 1942 and built the Grande Torino. After the Superga disaster of 1949 he chaired the technical commission that took Italy to the 1950 World Cup. He died in 1974.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ferruccio_Novo",
+        "https://en.wikipedia.org/wiki/Grande_Torino"
+      ]
+    },
+    "erno-egri-erbstein-1898": {
+      "bio": "Ernő Egri Erbstein was born at Nagyvárad on 13 May 1898. A player with Budapesti AK, Olympia Fiume and Vicenza, he managed Torino in 1938-39 and returned as technical director from 1946, working with Novo and Lievesley. He died at Superga on 4 May 1949.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ern%C5%91_Egri_Erbstein",
+        "https://en.wikipedia.org/wiki/Superga_air_disaster"
+      ]
+    }
+  }
+}
