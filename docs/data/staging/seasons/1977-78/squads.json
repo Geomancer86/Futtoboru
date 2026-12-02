@@ -71,10 +71,15 @@
       "steve-heighway-1947",
       "terry-mcdermott-1951",
       "ian-callaghan-1942",
-      "david-fairclough-1957"
+      "david-fairclough-1957",
+      "alan-hansen-1955",
+      "graeme-souness-1953",
+      "steve-ogrizovic-1957",
+      "joey-jones-1955",
+      "colin-irwin-1957"
     ],
     "ground": "anfield",
-    "notes": "R-198: the XI and named substitutes of the League Cup final 1978 (Liverpool) as printed on https://en.wikipedia.org/wiki/1978_Football_League_Cup_final."
+    "notes": "R-198: the XI and named substitutes of the League Cup final 1978 (Liverpool) as printed on https://en.wikipedia.org/wiki/1978_Football_League_Cup_final. R-204: the XI, substitutes and named unused substitutes of the final(s) of 1977-78 as printed on https://en.wikipedia.org/wiki/1978_European_Cup_final."
   },
   {
     "club": "borussia-monchengladbach",
@@ -169,5 +174,27 @@
       "jean-marie-de-zerbi-1959"
     ],
     "notes": "R-201: Pierre Cahuzac; men of the two 1978 UEFA Cup final XIs and substitutes (lost 0-3 on aggregate; Orlanducci captain). Event press-1978-0509-uefa-cup-final-1977-78-psv-eindhoven-v-bastia."
+  },
+  {
+    "club": "club-brugge",
+    "players": [
+      "birger-jensen-1951",
+      "fons-bastijns-1947",
+      "eddie-krieger-1865",
+      "georges-leekens-1949",
+      "gino-maes-1957",
+      "julien-cools-1947",
+      "rene-vandereycken-1953",
+      "daniel-de-cubber-1865",
+      "jan-simoen-1953",
+      "lajos-ku-1948",
+      "jan-sorensen-1955",
+      "dirk-sanders-1955",
+      "jos-volders-1949",
+      "leen-barth-1952",
+      "raoul-lambert-1944",
+      "bernard-verheecke-1865"
+    ],
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1977-78 as printed on https://en.wikipedia.org/wiki/1978_European_Cup_final."
   }
 ]

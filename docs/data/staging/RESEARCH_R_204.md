@@ -28,3 +28,26 @@ All 16 tables: W+D+L = 42 (46 for the Thirds and Fourths), points = 2W+D (3W+D i
 1. England 1982-83 to 1985-86 (the 1982 World Cup is a later lane): Liverpool, Everton, Heysel (1985 European Cup final).
 2. Real Madrid 1980-81 and the Spanish squad of Euro 1980 (surname-only men above need Spanish sources).
 3. Clubs and grounds: Jan Breydel, Loftus Road, AZ's Alkmaarderhout.
+
+## Fold (R-204, 2026-12-02)
+- `incoming/R-204/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 66 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 152 new, 0 identical, 10 differing, 0 squads unioned
+- `seasons/1977-78/squads.json`: 1 new, 0 identical, 1 differing, 1 squads unioned
+- `seasons/1978-79/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1979-80/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1980-81/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1981-82/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `ricardo-villa-1952` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `osvaldo-ardiles-1952` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jan-moller-1953` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roland-andersson-1950` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ingemar-erlandsson-1957` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `magnus-andersson-1958` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `juanito-1954` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `santillana-1952` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `isidoro-san-jose-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hugo-hovenkamp-1950` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1977-78/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
