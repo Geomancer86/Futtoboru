@@ -1,0 +1,896 @@
+[
+ {
+  "id": "press-1996-0720-olympics-1996-men-group-a-portugal-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-20",
+  "effective": "1996-07-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0720-olympics-1996-men-group-a-portugal-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group A, 1996-07-20: Portugal 2-0 Tunisia at Robert F. Kennedy Stadium, Washington, D.C.. Att. 34,796. Goals: Martins 13', 68'. Ref. Pereira (BRA). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0720-olympics-1996-men-group-a-united-states-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-20",
+  "effective": "1996-07-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0720-olympics-1996-men-group-a-united-states-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group A, 1996-07-20: United States 1-3 Argentina at Legion Field, Birmingham, AL. Att. 83,183. Goals: Reyna 1' (USA); G. Lopez 26', Crespo 55', Simeone 90' (ARG). Ref. Bouchardeau (NIG). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0722-olympics-1996-men-group-a-argentina-portugal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-22",
+  "effective": "1996-07-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0722-olympics-1996-men-group-a-argentina-portugal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group A, 1996-07-22: Argentina 1-1 Portugal at Robert F. Kennedy Stadium, Washington, D.C.. Att. 25,811. Goals: Ortega 45' (ARG); Nuno Gomes 70' (POR). Ref. Al Mehannah (KSA). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0722-olympics-1996-men-group-a-united-states-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-22",
+  "effective": "1996-07-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0722-olympics-1996-men-group-a-united-states-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group A, 1996-07-22: United States 2-0 Tunisia at Legion Field, Birmingham, AL. Att. 45,687. Goals: Kirovski 38', Maisonneuve 90'. Ref. Dallas (GBR). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0724-olympics-1996-men-group-a-argentina-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-24",
+  "effective": "1996-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0724-olympics-1996-men-group-a-argentina-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group A, 1996-07-24: Argentina 1-1 Tunisia at Legion Field, Birmingham, AL. Att. 16,826. Goals: Ortega 5' (ARG); Mkacher 74' (TUN). Ref. Un-Prasert (THA). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0724-olympics-1996-men-group-a-united-states-portugal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-24",
+  "effective": "1996-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0724-olympics-1996-men-group-a-united-states-portugal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group A, 1996-07-24: United States 1-1 Portugal at Robert F. Kennedy Stadium, Washington, D.C.. Att. 58,012. Goals: Maisonneuve 75' (USA); Paulo Alves 33' (POR). Ref. Lennie (AUS). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0720-olympics-1996-men-group-b-spain-saudi-arabia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-20",
+  "effective": "1996-07-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0720-olympics-1996-men-group-b-spain-saudi-arabia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group B, 1996-07-20: Spain 1-0 Saudi Arabia at Citrus Bowl, Orlando, FL. Att. 28,774. Goals: Oscar 80'. Ref. Collina (ITA). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0720-olympics-1996-men-group-b-france-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-20",
+  "effective": "1996-07-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0720-olympics-1996-men-group-b-france-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group B, 1996-07-20: France 2-0 Australia at Orange Bowl, Miami, FL. Att. 14,322. Goals: Pires 11', Maurice 74'. Ref. Ruscio (ARG). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0722-olympics-1996-men-group-b-france-spain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-22",
+  "effective": "1996-07-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0722-olympics-1996-men-group-b-france-spain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group B, 1996-07-22: France 1-1 Spain at Citrus Bowl, Orlando, FL. Att. 16,773. Goals: Legwinski 38' (FRA); Oscar 85' (ESP). Ref. Un-Prasert (THA). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0722-olympics-1996-men-group-b-australia-saudi-arabia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-22",
+  "effective": "1996-07-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "australia",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0722-olympics-1996-men-group-b-australia-saudi-arabia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group B, 1996-07-22: Australia 2-1 Saudi Arabia at Orange Bowl, Miami, FL. Att. 5,997. Goals: Tsekenis 11', Viduka 63' (AUS); Al-Khilaiwi 37' (KSA). Ref. Baharmast (USA). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0724-olympics-1996-men-group-b-spain-australia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-24",
+  "effective": "1996-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain",
+    "australia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0724-olympics-1996-men-group-b-spain-australia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group B, 1996-07-24: Spain 3-2 Australia at Citrus Bowl, Orlando, FL. Att. 12,050. Goals: Raul 40', 90', Santi 86' (ESP); Vidmar 3', 12' (AUS). Ref. Dallas (GBR). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0724-olympics-1996-men-group-b-france-saudi-arabia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-24",
+  "effective": "1996-07-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0724-olympics-1996-men-group-b-france-saudi-arabia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group B, 1996-07-24: France 2-1 Saudi Arabia at Orange Bowl, Miami, FL. Att. 4,615. Goals: Maurice 20' pen., Sibierski 49' (FRA); Anwar 26' (KSA). Ref. Archundia (MEX). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0721-olympics-1996-men-group-c-south-korea-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-21",
+  "effective": "1996-07-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0721-olympics-1996-men-group-c-south-korea-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group C, 1996-07-21: South Korea 1-0 Ghana at Robert F. Kennedy Stadium, Washington, D.C.. Att. 45,946. Goals: Yoon Jong-hwan 41' pen.. Ref. Lennie (AUS). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0721-olympics-1996-men-group-c-mexico-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-21",
+  "effective": "1996-07-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0721-olympics-1996-men-group-c-mexico-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group C, 1996-07-21: Mexico 1-0 Italy at Legion Field, Birmingham, AL. Att. 44,211. Goals: Palencia 83'. Ref. Dallas (GBR). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0723-olympics-1996-men-group-c-mexico-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-23",
+  "effective": "1996-07-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0723-olympics-1996-men-group-c-mexico-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group C, 1996-07-23: Mexico 0-0 South Korea at Legion Field, Birmingham, AL. Att. 26,111. Goals: none. Ref. Bouchardeau (NIG). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0723-olympics-1996-men-group-c-ghana-italy",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-23",
+  "effective": "1996-07-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0723-olympics-1996-men-group-c-ghana-italy",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group C, 1996-07-23: Ghana 3-2 Italy at Robert F. Kennedy Stadium, Washington, D.C.. Att. 27,849. Goals: Saba 15', 74', Ahinful 63' pen. (GHA); Branca 8', 44' pen. (ITA). Ref. Garcia-Aranda (ESP). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0725-olympics-1996-men-group-c-mexico-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-25",
+  "effective": "1996-07-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0725-olympics-1996-men-group-c-mexico-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group C, 1996-07-25: Mexico 1-1 Ghana at Robert F. Kennedy Stadium, Washington, D.C.. Att. 30,237. Goals: Abundis 65' (MEX); Ebenezer 44' (GHA). Ref. Pereira (BRA). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0725-olympics-1996-men-group-c-italy-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-25",
+  "effective": "1996-07-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0725-olympics-1996-men-group-c-italy-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group C, 1996-07-25: Italy 2-1 South Korea at Legion Field, Birmingham, AL. Att. 28,319. Goals: Branca 24', 82' (ITA); Lee Ki-hyung 62' (KOR). Ref. Ruscio (ARG). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0721-olympics-1996-men-group-d-japan-brazil",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-21",
+  "effective": "1996-07-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0721-olympics-1996-men-group-d-japan-brazil",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group D, 1996-07-21: Japan 1-0 Brazil at Orange Bowl, Miami, FL. Att. 46,713. Goals: Ito 72'. Ref. Archundia (MEX). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0721-olympics-1996-men-group-d-nigeria-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-21",
+  "effective": "1996-07-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0721-olympics-1996-men-group-d-nigeria-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group D, 1996-07-21: Nigeria 1-0 Hungary at Citrus Bowl, Orlando, FL. Att. 25,303. Goals: Kanu 77'. Ref. Un-Prasert (THA). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0723-olympics-1996-men-group-d-brazil-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-23",
+  "effective": "1996-07-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0723-olympics-1996-men-group-d-brazil-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group D, 1996-07-23: Brazil 3-1 Hungary at Orange Bowl, Miami, FL. Att. 34,871. Goals: Ronaldo 35', Juninho 61', Bebeto 84' (BRA); Madar 58' (HUN). Ref. Al-Ghandour (EGY). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0723-olympics-1996-men-group-d-nigeria-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-23",
+  "effective": "1996-07-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0723-olympics-1996-men-group-d-nigeria-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group D, 1996-07-23: Nigeria 2-0 Japan at Citrus Bowl, Orlando, FL. Att. 22,734. Goals: Akiba 83' own goal, Okocha 90' pen.. Ref. Collina (ITA). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0725-olympics-1996-men-group-d-brazil-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-25",
+  "effective": "1996-07-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0725-olympics-1996-men-group-d-brazil-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group D, 1996-07-25: Brazil 1-0 Nigeria at Orange Bowl, Miami, FL. Att. 55,650. Goals: Ronaldo 30'. Ref. Baharmast (USA). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0725-olympics-1996-men-group-d-japan-hungary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-25",
+  "effective": "1996-07-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "hungary"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0725-olympics-1996-men-group-d-japan-hungary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament (20 July to 3 August 1996), Group D, 1996-07-25: Japan 3-2 Hungary at Citrus Bowl, Orlando, FL. Att. 20,834. Goals: Maezono 39' pen., 90+1', Uemura 90' (JPN); Sandor 2', Madar 48' (HUN). Ref. Bouchardeau (NIG). Scorers as printed (the second name list of a match is the away side; '(XXX)' marks the side when the page did). Group stage 3 points a win."
+ },
+ {
+  "id": "press-1996-0727-olympics-1996-men-quarter-final-portugal-france",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-27",
+  "effective": "1996-07-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal",
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0727-olympics-1996-men-quarter-final-portugal-france",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament, Quarter-final, 1996-07-27: Portugal 2-1 France at Orange Bowl, Miami, FL. Att. 22,339. Goals: Capucho 7', Calado 105' pen. (POR); Maurice 49' pen. (FRA). Ref. Collina (ITA). after extra time, golden goal rule as printed (a.e.t./g.g.)."
+ },
+ {
+  "id": "press-1996-0727-olympics-1996-men-quarter-final-argentina-spain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-27",
+  "effective": "1996-07-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "argentina",
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0727-olympics-1996-men-quarter-final-argentina-spain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament, Quarter-final, 1996-07-27: Argentina 4-0 Spain at Legion Field, Birmingham, AL. Att. 43,507. Goals: Crespo 47', 88' pen., Aranzabal 52' own goal, C. Lopez 66'. Ref. Al-Ghandour (EGY)."
+ },
+ {
+  "id": "press-1996-0728-olympics-1996-men-quarter-final-mexico-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-28",
+  "effective": "1996-07-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0728-olympics-1996-men-quarter-final-mexico-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament, Quarter-final, 1996-07-28: Mexico 0-2 Nigeria at Legion Field, Birmingham, AL. Att. 44,788. Goals: Okocha 20', C. Babayaro 84' (NGA). Ref. Al Mehannah (KSA). kick-off 16:00; score 0-2 as printed in the match table, the second read gave the Nigeria scorers and no Mexico scorers."
+ },
+ {
+  "id": "press-1996-0728-olympics-1996-men-quarter-final-brazil-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-28",
+  "effective": "1996-07-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0728-olympics-1996-men-quarter-final-brazil-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament, Quarter-final, 1996-07-28: Brazil 4-2 Ghana at Orange Bowl, Miami, FL. Att. 45,257. Goals: Dodoo 18' own goal, Ronaldo 56', 62', Bebeto 72' (BRA); Akonnor 23', Aboagye 53' (GHA). Ref. Un-Prasert (THA)."
+ },
+ {
+  "id": "press-1996-0730-olympics-1996-men-semi-final-portugal-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-30",
+  "effective": "1996-07-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0730-olympics-1996-men-semi-final-portugal-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament, Semi-final, 1996-07-30: Portugal 0-2 Argentina at Sanford Stadium, Athens, Georgia. Att. 78,212. Goals: Crespo 55', 61' (ARG). Ref. Baharmast (USA). Athens, Georgia."
+ },
+ {
+  "id": "press-1996-0731-olympics-1996-men-semi-final-nigeria-brazil",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-31",
+  "effective": "1996-07-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0731-olympics-1996-men-semi-final-nigeria-brazil",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament, Semi-final, 1996-07-31: Nigeria 4-3 Brazil at Sanford Stadium, Athens, Georgia. Att. 78,587. Goals: Roberto Carlos 20' own goal, Ikpeba 78', Kanu 90', 94' (NGA); Flavio Conceicao 1', 38', Bebeto 28' (BRA). Ref. Garcia-Aranda (ESP). after extra time, golden goal (Kanu 94')."
+ },
+ {
+  "id": "press-1996-0802-olympics-1996-men-bronze-medal-match-brazil-portugal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-08-02",
+  "effective": "1996-08-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0802-olympics-1996-men-bronze-medal-match-brazil-portugal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament, Bronze medal match, 1996-08-02: Brazil 5-0 Portugal at Sanford Stadium, Athens, Georgia. Att. 68,173. Goals: Ronaldo 5', Flavio Conceicao 11', Bebeto 47', 54', 75'. Ref. Al-Ghandour (EGY)."
+ },
+ {
+  "id": "press-1996-0803-olympics-1996-men-gold-medal-match-nigeria-argentina",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-08-03",
+  "effective": "1996-08-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "argentina"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0803-olympics-1996-men-gold-medal-match-nigeria-argentina",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football tournament, Gold medal match, 1996-08-03: Nigeria 3-2 Argentina at Sanford Stadium, Athens, Georgia. Att. 86,117. Goals: C. Babayaro 28', Amokachi 74', Amunike 90' (NGA); C. Lopez 3', Crespo 50' pen. (ARG). Ref. Collina (ITA). kick-off 15:45. Line-ups as printed. Nigeria (manager Jo Bonfrere): GK 18 Joseph Dosu (yellow 90'); RB 17 Mobi Oparaku (off 61'); CB 5 Uche Okechukwu; CB 3 Taribo West; LB 2 Celestine Babayaro; DM 15 Sunday Oliseh (yellow 22'); RM 7 Tijani Babangida; LM 11 Victor Ikpeba (off 74'); AM 10 Jay-Jay Okocha (off 59'); CF 14 Daniel Amokachi; CF 4 Nwankwo Kanu (captain). Substitutes: 13 Garba Lawal (on 59'); 8 Wilson Oruma (on 61', yellow 70'); 6 Emmanuel Amunike (on 74'). Argentina (manager Daniel Passarella): GK 12 Pablo Cavallero; RB 4 Javier Zanetti; CB 2 Roberto Ayala; CB 6 Roberto Sensini (yellow 12'); LB 3 Jose Chamot; DM 5 Matias Almeyda; RM 10 Ariel Ortega; CM 15 Christian Bassedas (captain); LM 11 Hugo Morales (off 58'); CF 7 Claudio Lopez; CF 9 Hernan Crespo. Substitute: 8 Diego Simeone (on 58'). No other substitutes printed."
+ },
+ {
+  "id": "press-1996-0803-olympics-1996-men-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-08-03",
+  "effective": "1996-08-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "argentina",
+    "brazil",
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0803-olympics-1996-men-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic men's football (16 teams, 32 matches): 1 Nigeria (gold), 2 Argentina (silver), 3 Brazil (bronze), 4 Portugal. Top scorers as printed: 6 goals Hernan Crespo (ARG) and Bebeto (BRA); 5 Ronaldo (BRA); 4 Marco Branca (ITA). Group tables recomputed in code from the staged scores (3 points a win; pos team P-W-D-L GF:GA Pts; order points, goal difference, goals for): Group A: Argentina 3-1-2-0 5:3 5 ; Portugal 3-1-2-0 4:2 5 ; United States 3-1-1-1 4:4 4 ; Tunisia 3-0-1-2 1:5 1 | Group B: France 3-2-1-0 5:2 7 ; Spain 3-2-1-0 5:3 7 ; Australia 3-1-0-2 4:6 3 ; Saudi Arabia 3-0-0-3 2:5 0 | Group C: Mexico 3-1-2-0 2:1 5 ; Ghana 3-1-1-1 4:4 4 ; South Korea 3-1-1-1 2:2 4 ; Italy 3-1-0-2 4:5 3 | Group D: Brazil 3-2-0-1 4:2 6 ; Nigeria 3-2-0-1 3:1 6 ; Japan 3-2-0-1 4:4 6 ; Hungary 3-0-0-3 3:7 0. Printed group tables: Group A Argentina 5, Portugal 5, United States 4, Tunisia 1; Group B France 7, Spain 7, Australia 3, Saudi Arabia 0; Group C Mexico 5, Ghana 4, South Korea 4, Italy 3; Group D Brazil, Nigeria, Japan 6 each, Hungary 0 (the recomputed tables agree with the printed ones in points and goals, same order). The page's printed overall ranking table for places 1-4 shows Nigeria 15 pts and Brazil 12, which does not follow 3-points-a-win for the medal order; only the medal order is staged."
+ },
+ {
+  "id": "press-1996-0801-olympics-1996-women-gold-medal-match-china-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-08-01",
+  "effective": "1996-08-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0801-olympics-1996-women-gold-medal-match-china-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Women%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic women's football tournament (first at the Olympics: 8 teams, 16 matches, 53 goals, 21 July to 1 August 1996), Gold medal match, 1996-08-01: China 1-2 United States at Sanford Stadium, Athens, Georgia. Att. 76,489. Goals: Shannon MacMillan 19', Tiffeny Milbrett 68' (USA); Sun Wen 32' (China)."
+ },
+ {
+  "id": "press-1996-0801-olympics-1996-women-bronze-medal-match-brazil-norway",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-08-01",
+  "effective": "1996-08-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "brazil",
+    "norway"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0801-olympics-1996-women-bronze-medal-match-brazil-norway",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Women%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic women's football, Bronze medal match, 1996-08-01: Brazil 0-2 Norway at Sanford Stadium, Athens. Att. 76,489 (as printed for both matches). Goals: Ann Kristin Aaronaes 21', 25'."
+ },
+ {
+  "id": "press-1996-0728-olympics-1996-women-semi-finals",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-07-28",
+  "effective": "1996-07-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "brazil",
+    "norway",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0728-olympics-1996-women-semi-finals",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Women%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic women's football semi-finals, 1996-07-28 at Sanford Stadium, Athens (att. 64,196 as printed): China 3-2 Brazil (Sun Qingmei 5', Wei Haiying 83', 90' for China; Roseli 67', Pretinha 72' for Brazil); Norway 1-2 United States after extra time, golden goal (Linda Medalen 18' for Norway; Michelle Akers 76' pen., Shannon MacMillan 100' for the USA)."
+ },
+ {
+  "id": "press-1996-0801-olympics-1996-women-final-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-08-01",
+  "effective": "1996-08-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "china",
+    "norway",
+    "brazil"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0801-olympics-1996-women-final-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Women%27s_tournament"
+  ],
+  "notes": "R-237: 1996 Atlanta Olympic women's football, the first women's Olympic tournament, as one entry: gold United States, silver China, bronze Norway, fourth Brazil. Group winners: Group E China, Group F Norway. Top scorers (4 goals each): Pretinha (BRA), Ann Kristin Aaronaes (NOR), Linda Medalen (NOR). Group-stage matches were not read (gap)."
+ }
+]
