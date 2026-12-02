@@ -1,0 +1,38 @@
+[
+  {
+    "club": "spvgg-fuerth",
+    "players": [
+      "hans-neger-1902",
+      "hans-hagen-1894",
+      "hans-krauss-1903",
+      "paul-roschke-1908",
+      "ludwig-leinberger-1903",
+      "konrad-krauss-1904",
+      "heinrich-auer-1909",
+      "karl-rupprecht-1907",
+      "andreas-franz-1897",
+      "georg-frank-1907",
+      "georg-kiessling-1903"
+    ],
+    "notes": "R-115: XI of the 1929 final (1929-07-28; https://en.wikipedia.org/wiki/1929_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1928/29). Eleven men of the final only, not a full season squad.",
+    "ground": "sportpark-ronhof-fuerth"
+  },
+  {
+    "club": "hertha-bsc",
+    "players": [
+      "paul-gehlhaar-1905",
+      "emil-domscheidt-1899",
+      "hermann-schulz-1896",
+      "otto-leuschner-1901",
+      "ernst-muller-1901",
+      "willi-volker-1906",
+      "hans-ruch-1898",
+      "johannes-sobek-1900",
+      "otto-fritze-1865",
+      "bruno-lehmann-1896",
+      "willi-kirsei-1902"
+    ],
+    "notes": "R-115: XI of the 1929 final (1929-07-28; https://en.wikipedia.org/wiki/1929_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1928/29). Eleven men of the final only, not a full season squad.",
+    "ground": "stadion-am-gesundbrunnen-berlin"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "club": "hertha-bsc",
+    "players": [
+      "paul-gehlhaar-1905",
+      "willi-volker-1906",
+      "rudolf-wilhelm-1905",
+      "otto-leuschner-1901",
+      "ernst-muller-1901",
+      "herbert-radecke-1865",
+      "hans-ruch-1898",
+      "johannes-sobek-1900",
+      "bruno-lehmann-1896",
+      "willi-kirsei-1902",
+      "hermann-hahn-1865"
+    ],
+    "notes": "R-115: XI of the 1930 final (1930-06-22; https://en.wikipedia.org/wiki/1930_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1929/30). Eleven men of the final only, not a full season squad.",
+    "ground": "stadion-am-gesundbrunnen-berlin"
+  },
+  {
+    "club": "holstein-kiel",
+    "players": [
+      "alfred-kramer-1904",
+      "theodor-lagerquist-1865",
+      "josef-zimmermann-1865",
+      "christian-baasch-1865",
+      "oskar-ohm-1865",
+      "waldemar-lubke-1865",
+      "kurt-voss-1900",
+      "oskar-ritter-1901",
+      "johannes-ludwig-1903",
+      "werner-widmayer-1909",
+      "franz-esser-1900"
+    ],
+    "notes": "R-115: XI of the 1930 final (1930-06-22; https://en.wikipedia.org/wiki/1930_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1929/30). Eleven men of the final only, not a full season squad."
+  }
+]
