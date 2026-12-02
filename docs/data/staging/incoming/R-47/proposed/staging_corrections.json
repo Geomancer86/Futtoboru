@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "person",
+    "id": "carlos-izaguirre-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1895-05-20",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Carlos_Izaguirre"
+    ],
+    "notes": "R-47: Carlos Fernando Izaguirre, born 20 May 1895, died 8 May 1975 (pl Wikipedia)."
+  },
+  {
+    "kind": "person",
+    "id": "carlos-izaguirre-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Carlos_Izaguirre"
+    ],
+    "notes": ""
+  },
+  {
+    "kind": "person",
+    "id": "robert-buck-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1884-11-27",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Robert_Sidney_Buck"
+    ],
+    "notes": "R-47: Robert Sidney Buck, English footballer who played for Uruguay and Argentina (pl Wikipedia), born 27 Nov 1884, died 15 May 1960; albicelestes names him for Argentina (Quilmes) on 25 Aug 1912. Same man as the staged Uruguay forward of 1909-10."
+  },
+  {
+    "kind": "person",
+    "id": "robert-buck-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Robert_Sidney_Buck"
+    ],
+    "notes": ""
+  }
+]
