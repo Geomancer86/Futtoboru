@@ -1,15 +1,19 @@
 // Futtoboru CI on the local Jenkins (same pattern as DarkBlade: labelled agent, parameters, mvn + junit).
-// Mirrors .github/workflows/ci.yml so a ws/ or b3/ branch can be checked here before it is merged into develop.
 // Jenkins setup (once): a Pipeline job "Futtoboru DEV" with "Pipeline script from SCM" -> this repo, script path "Jenkinsfile".
-// T-01 test tiers (D27, docs/BUILD.md "Test tiers"): TEST_TIER=auto runs
-//   a develop commit (pollSCM)  -> fast tier only (producer 2026-11-28: no full suites per change); green -> archive playable-latest, move green/develop
-//   the nightly (cron, develop) -> full + smoke + coverage (-Pfull,smoke,coverage); red -> bisect the day's merges
-//   main                        -> full + smoke
-//   any other branch            -> fast tier (ask for TEST_TIER=full to verify a branch before merging it)
+// T-01 test tiers (D27, docs/BUILD.md "The gate" and "Test tiers"): TEST_TIER=auto runs
+//   a develop commit (pollSCM)     -> fast tier only (D40: no full suites per change); moves nothing
+//   the daily verdict (cron, 03:xx) -> GATE-01 / INF-03: full + smoke (DesktopSmokeIT, PlaythroughIT under xvfb) + coverage,
+//                                     game data, the soak (instant: SoakTests + GameplayLongTests) and the ECS soak
+//                                     (SoakTests, every match on the ECS engine). Green on develop -> moves green/develop
+//                                     and archives playable-latest; red moves nothing and bisects the day's merges.
+//                                     TEST_TIER=daily by hand runs the same thing (it publishes only for develop in this job).
+//   main                           -> full + smoke
+//   any other branch               -> fast tier (ask for TEST_TIER=full to verify a branch before merging it)
+// `python tools/dev/verdict.py` prints the one status line of the latest daily run.
 // INF-01 (D33): no disableConcurrentBuilds, so branches build side by side on the shared executors. The "Futtoboru DEV"
 // job builds develop (and main / a chosen branch by hand); the multibranch job "Futtoboru Branches" builds ws/* and b3/*
-// with this same file (BRANCH_NAME set; one job per branch = one build per branch at a time, a newer push aborts the
-// older build of that branch through milestone). The triggers below are for the DEV job only.
+// with this same file only when started by hand (INF-03: branch pushes no longer trigger it, docs/BUILD.md "CI").
+// The triggers below are for the DEV job only.
 pipeline {
 
     agent {
@@ -24,13 +28,17 @@ pipeline {
         )
         choice(
             name: 'TEST_TIER',
-            choices: ['auto', 'fast', 'slow', 'full', 'smoke'],
-            description: 'auto: full+smoke for develop commits and main, full+smoke+coverage at night, fast for other branches. smoke = full + the desktop smoke test'
+            choices: ['auto', 'fast', 'slow', 'full', 'smoke', 'daily'],
+            description: 'auto: fast per develop commit, the daily verdict from the cron, full+smoke for main, fast for other branches. smoke = full + the desktop smoke/playthrough. daily = the GATE-01 verdict by hand'
         )
+        string(name: 'SOAK_SEEDS', defaultValue: '8', description: 'Daily: instant-engine soak seeds (SoakTests)')
+        string(name: 'SOAK_SEASONS', defaultValue: '3', description: 'Daily: seasons per instant soak seed')
+        string(name: 'ECS_SOAK_SEEDS', defaultValue: '2', description: 'Daily: ECS-engine soak seeds (about 2.5 s per match)')
+        string(name: 'ECS_SOAK_SEASONS', defaultValue: '2', description: 'Daily: seasons per ECS soak seed')
         booleanParam(
             name: 'BISECT_ON_RED',
             defaultValue: true,
-            description: 'Nightly only: when the full tier fails, git bisect (first parent) between the last green nightly and HEAD'
+            description: 'Daily only: when the run fails, git bisect (first parent) between the last green daily run and HEAD'
         )
         booleanParam(
             name: 'RUN_DATA_CHECKS',
@@ -46,12 +54,14 @@ pipeline {
     // GitHub webhooks can't reach the LAN Jenkins: poll develop instead (cheap, no build when nothing changed)
     triggers {
         pollSCM(env.BRANCH_NAME ? '' : 'H/15 * * * *')
-        // no nightly: producer 2026-11-28 — full/smoke/season tests only before a 0.x.0 release (TEST_TIER=smoke by hand or main)
+        // GATE-01 / INF-03: the daily verdict on develop, early morning (TimerTrigger cause -> tier daily)
+        cron(env.BRANCH_NAME ? '' : 'H 3 * * *')
     }
 
     options {
-        buildDiscarder(logRotator(numToKeepStr: '30', artifactNumToKeepStr: '10'))
-        timeout(time: 45, unit: 'MINUTES')
+        buildDiscarder(logRotator(numToKeepStr: '40', artifactNumToKeepStr: '10'))
+        // the per-commit fast tier has its own 45-minute limit on its Maven stage; this bounds the daily run
+        timeout(time: 300, unit: 'MINUTES')
         timestamps()
     }
 
@@ -91,7 +101,7 @@ pipeline {
                     def tier = params.TEST_TIER ?: 'auto'
                     if (tier == 'auto') {
                         if (env.NIGHTLY == 'true') {
-                            tier = 'nightly'
+                            tier = 'daily'
                         } else if (env.BRANCH == 'main') {
                             tier = 'smoke'
                         } else {
@@ -101,7 +111,8 @@ pipeline {
                     env.TIER = tier
                     // T-02: coverage (JaCoCo) only in the long Jenkins runs, never in the fast tier
                     env.MVN_PROFILES = [fast: '', slow: '-Pslow,coverage', full: '-Pfull,coverage', smoke: '-Pfull,smoke',
-                                        nightly: '-Pfull,smoke,coverage'][tier]
+                                        daily: '-Pfull,smoke,coverage'][tier]
+                    // verdict.py finds the daily runs by the tier word at the end of the display name
                     currentBuild.displayName = "#${env.BUILD_NUMBER} ${env.BRANCH} @ ${env.GIT_COMMIT_SHORT} ${tier}"
                 }
             }
@@ -109,21 +120,23 @@ pipeline {
 
         stage('Maven verify') {
             steps {
-                script {
-                    if (isUnix()) {
-                        // libGDX tests need a display on Linux agents: xvfb-run (installed on EXECUTOR_BACKUP)
-                        sh '''
-                            chmod +x mvnw
-                            if command -v xvfb-run >/dev/null 2>&1; then
-                                # Q-01: a 1080p 24-bit screen (the default 640x480x8 cannot hold the 1280x720 playthrough window)
-                                xvfb-run -a -s "-screen 0 1920x1080x24" ./mvnw -B -ntp clean verify $MVN_PROFILES
-                            else
-                                ./mvnw -B -ntp clean verify $MVN_PROFILES
-                            fi
-                            python3 tools/test_tiers.py || echo "WARNING: an untagged test class over 5 s (tools/test_tiers.py)"
-                        '''
-                    } else {
-                        bat "mvnw.cmd -B -ntp clean verify ${env.MVN_PROFILES}"
+                timeout(time: env.TIER == 'daily' ? 120 : 45, unit: 'MINUTES') {
+                    script {
+                        if (isUnix()) {
+                            // libGDX tests need a display on Linux agents: xvfb-run (installed on EXECUTOR_BACKUP)
+                            sh '''
+                                chmod +x mvnw
+                                if command -v xvfb-run >/dev/null 2>&1; then
+                                    # Q-01: a 1080p 24-bit screen (the default 640x480x8 cannot hold the 1280x720 playthrough window)
+                                    xvfb-run -a -s "-screen 0 1920x1080x24" ./mvnw -B -ntp clean verify $MVN_PROFILES
+                                else
+                                    ./mvnw -B -ntp clean verify $MVN_PROFILES
+                                fi
+                                python3 tools/test_tiers.py || echo "WARNING: an untagged test class over 5 s (tools/test_tiers.py)"
+                            '''
+                        } else {
+                            bat "mvnw.cmd -B -ntp clean verify ${env.MVN_PROFILES}"
+                        }
                     }
                 }
             }
@@ -161,22 +174,64 @@ pipeline {
             }
         }
 
-        // D33 G4: a green develop build is "always playable": the fat jar as playable-latest, the tag green/develop moved
+        // GATE-01: the soaks of the daily verdict. Both always run; either red makes the run red (and moves nothing).
+        stage('Soak') {
+            when { expression { env.TIER == 'daily' } }
+            steps {
+                timeout(time: 170, unit: 'MINUTES') {
+                    // instant engine: SoakTests (league/cup/save invariants, solvency, champion's share) + GameplayLongTests (PlayerBot)
+                    catchError(buildResult: 'FAILURE', stageResult: 'FAILURE') {
+                        sh '''
+                            ARGS="-B -ntp test -Psoak -pl futtoboru-core -Dsoak.seeds=$SOAK_SEEDS -Dsoak.seasons=$SOAK_SEASONS"
+                            if command -v xvfb-run >/dev/null 2>&1; then xvfb-run -a ./mvnw $ARGS; else ./mvnw $ARGS; fi
+                        '''
+                    }
+                    junit testResults: 'futtoboru-core/target/surefire-reports/TEST-*SoakTests.xml, futtoboru-core/target/surefire-reports/TEST-*GameplayLongTests.xml', allowEmptyResults: true
+                    // ECS engine for every match (AI clubs included), different seeds from the instant soak
+                    catchError(buildResult: 'FAILURE', stageResult: 'FAILURE') {
+                        sh '''
+                            ARGS="-B -ntp test -pl futtoboru-core -Dtest=SoakTests -Dsurefire.failIfNoSpecifiedTests=false -Dsoak.engine=ecs -Dsoak.seeds=$ECS_SOAK_SEEDS -Dsoak.seasons=$ECS_SOAK_SEASONS -Dsoak.firstSeed=101"
+                            if command -v xvfb-run >/dev/null 2>&1; then xvfb-run -a ./mvnw $ARGS; else ./mvnw $ARGS; fi
+                        '''
+                    }
+                    junit testResults: 'futtoboru-core/target/surefire-reports/TEST-*SoakTests.xml', allowEmptyResults: true
+                }
+            }
+            post {
+                always {
+                    archiveArtifacts artifacts: 'futtoboru-core/target/soak-report*.txt, futtoboru-core/target/autotest/*.md', allowEmptyArchive: true
+                    script {
+                        def lines = []
+                        ['futtoboru-core/target/soak-report.txt', 'futtoboru-core/target/soak-report-ecs.txt'].each { f ->
+                            if (fileExists(f)) {
+                                lines << readFile(f).readLines()[0]
+                            }
+                        }
+                        if (lines) {
+                            currentBuild.description = lines.join('; ')
+                        }
+                    }
+                }
+            }
+        }
+
+        // D33 G4 / GATE-01: only a green daily run on develop is "playable": the fat jar as playable-latest, green/develop moved
         stage('Publish green develop') {
             when {
                 allOf {
                     expression { env.BRANCH == 'develop' && !env.BRANCH_NAME }
-                    expression { env.TIER in ['smoke', 'nightly'] }
+                    expression { env.TIER == 'daily' }
+                    expression { currentBuild.currentResult == 'SUCCESS' }
                 }
             }
             steps {
                 sh '''
                     mkdir -p playable-latest
                     cp futtoboru-desktop/target/*-jar-with-dependencies.jar playable-latest/futtoboru-playable-latest.jar
-                    echo "develop @ $GIT_COMMIT_FULL, Jenkins build $BUILD_NUMBER" > playable-latest/BUILD.txt
+                    echo "develop @ $GIT_COMMIT_FULL, Jenkins build $BUILD_NUMBER (daily verdict green)" > playable-latest/BUILD.txt
                 '''
                 archiveArtifacts artifacts: 'playable-latest/*', fingerprint: true
-                // the tag is lightweight and moves with each green develop build; an older build that finishes late never moves it back
+                // the tag is lightweight and moves with each green daily run; an older build that finishes late never moves it back
                 catchError(buildResult: 'SUCCESS', stageResult: 'UNSTABLE', message: 'could not move green/develop (credential rights?)') {
                     withCredentials([usernamePassword(credentialsId: 'GITHUB_GEOMANCER86', usernameVariable: 'GH_USER', passwordVariable: 'GH_PASS')]) {
                         sh '''
@@ -203,18 +258,28 @@ pipeline {
         }
         failure {
             script {
-                // T-01: a red nightly bisects the merges since the last green nightly (first parent: one step per merge)
-                def good = currentBuild.previousSuccessfulBuild?.buildVariables?.GIT_COMMIT_FULL
-                if (env.NIGHTLY == 'true' && params.BISECT_ON_RED && good && isUnix()) {
-                    sh """
-                        git bisect start --first-parent ${env.GIT_COMMIT_FULL} ${good}
-                        git bisect run sh -c 'xvfb-run -a ./mvnw -B -ntp -q -o test -Pfull' || true
-                        git bisect log | tee bisect.log
-                        git bisect reset
-                    """
+                // T-01 / GATE-01: a red daily run on develop bisects the merges since the last green daily run (first parent)
+                def good = null
+                def b = currentBuild.previousBuild
+                while (b != null && good == null) {
+                    def vars = b.buildVariables
+                    if (b.result == 'SUCCESS' && vars?.TIER == 'daily' && vars?.BRANCH == 'develop') {
+                        good = vars.GIT_COMMIT_FULL
+                    }
+                    b = b.previousBuild
+                }
+                if (env.TIER == 'daily' && env.BRANCH == 'develop' && !env.BRANCH_NAME && params.BISECT_ON_RED && good && isUnix()) {
+                    timeout(time: 90, unit: 'MINUTES') {
+                        sh """
+                            git bisect start --first-parent ${env.GIT_COMMIT_FULL} ${good}
+                            git bisect run sh -c 'xvfb-run -a ./mvnw -B -ntp -q -o test -Pfull' || true
+                            git bisect log | tee bisect.log
+                            git bisect reset
+                        """
+                    }
                     archiveArtifacts artifacts: 'bisect.log', allowEmptyArchive: true
                 } else {
-                    echo "no bisect (nightly=${env.NIGHTLY}, last green=${good ?: 'unknown'})"
+                    echo "no bisect (tier=${env.TIER}, last green daily=${good ?: 'unknown'})"
                 }
             }
         }

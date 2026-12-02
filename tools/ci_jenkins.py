@@ -20,7 +20,7 @@ import urllib.parse
 import urllib.request
 
 JOB = "Futtoboru DEV"
-TIERS = ("auto", "fast", "slow", "full", "smoke")
+TIERS = ("auto", "fast", "slow", "full", "smoke", "daily")
 
 
 def properties(path):
