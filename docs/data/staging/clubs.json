@@ -5268,9 +5268,10 @@
     "country": "wales",
     "sources": [
       "https://en.wikipedia.org/wiki/1909%E2%80%9310_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C."
+      "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/Welsh_Football_League_Division_One"
     ],
-    "notes": "R-76: table-only record. Division Two A 1909-10 (last, seven matches); left at the season's end."
+    "notes": "R-76: table-only record. Division Two A 1909-10 (last, seven matches); left at the season's end. | R-110: same club as aberdare-athletic (the Southern League 1909-10 page and the Welsh League list page both link the row to Aberdare_Athletic_F.C.); proposed merge into aberdare-athletic, see RESEARCH_R_110.md. SAME CLUB as `aberdare-athletic` (R-110: the 1909-10 Southern League and Welsh League rows link to Aberdare Athletic F.C.); merge into aberdare-athletic at promotion."
   },
   {
     "id": "peterborough-city",
@@ -7903,9 +7904,10 @@
       "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
       "https://en.wikipedia.org/wiki/1912–13_Southern_Football_League",
       "https://en.wikipedia.org/wiki/1920–21_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/Welsh_Football_League_Division_One"
+      "https://en.wikipedia.org/wiki/Welsh_Football_League_Division_One",
+      "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C."
     ],
-    "notes": "R-105: Welsh Cup finalist 1913-14 (0-0 at the Vetch Field, lost the replay 3-0 to Wrexham). Elected to the Southern League Division Two in 1912 as Llanelly (6th in 1912-13, 24 points); Welsh League champions 1913-14; Welsh Section 9th in 1920-21 (16 points) and resigned from the Southern League that summer. Spelling 'Llanelly' in the Southern League pages. Table-only record."
+    "notes": "R-105: Welsh Cup finalist 1913-14 (0-0 at the Vetch Field, lost the replay 3-0 to Wrexham). Elected to the Southern League Division Two in 1912 as Llanelly (6th in 1912-13, 24 points); Welsh League champions 1913-14; Welsh Section 9th in 1920-21 (16 points) and resigned from the Southern League that summer. Spelling 'Llanelly' in the Southern League pages. Table-only record. | R-110 spelling: the id and name stay Llanelli. The club article (Llanelli_Town_A.F.C.) and the Welsh League and Welsh Cup list pages print Llanelli; only the Southern League season pages print the period spelling Llanelly, which is the same club."
   },
   {
     "id": "mid-rhondda",

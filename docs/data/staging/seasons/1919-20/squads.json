@@ -60,5 +60,32 @@
       "dante-silvestri-1900"
     ],
     "notes": "R-107: the rosa printed on the Italian season page of the 1920 champions (coaches Francesco Mauro and Nino Resegotti); the page gives no final line-up (scorers Agradi 2, Aebi)."
+  },
+  {
+    "club": "cardiff-city",
+    "ground": "ninian-park",
+    "players": [
+      "charlie-hewitt-1865",
+      "herbert-kneeshaw-1883",
+      "albert-barnett-1865",
+      "charlie-brittain-1887",
+      "patrick-cassidy-1887",
+      "henry-harvey-1865-2",
+      "fred-keenor-1894",
+      "edward-layton-1865",
+      "bert-smith-1890",
+      "billy-hardy-1865",
+      "george-beare-1885",
+      "arthur-cashmore-1893",
+      "joe-clark-1890",
+      "billy-cox-1865",
+      "len-davies-1899",
+      "billy-devlin-1865",
+      "jack-h-evans-1865",
+      "billy-grimshaw-1892",
+      "len-hopkins-1865",
+      "george-west-1889"
+    ],
+    "notes": "R-110: the 20 men of the first-team squad table of the Wikipedia season page (no appearances printed; the page was read through the fetch tool's summary, first 100,000 characters). Source: https://en.wikipedia.org/wiki/1919%E2%80%9320_Cardiff_City_F.C._season"
   }
 ]
