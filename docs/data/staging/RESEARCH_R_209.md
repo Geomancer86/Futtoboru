@@ -36,3 +36,31 @@ Grep of era/events.json by date (1980-82) for World Cup, qualifier and 1982 fina
 1. Club records (en + es) for the unstaged 1982 squad clubs listed under Gaps (Algerian, Kuwaiti, Honduran, Salvadoran, New Zealand and Belgian/Hungarian/Polish clubs first).
 2. 1982-83 English First Division and the 1982-83 European club season.
 3. 1986 World Cup qualifiers and finals in the same model (Scotland, England, Northern Ireland).
+
+## Fold (R-209, 2026-12-02)
+- `incoming/R-209/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 90 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 317 new, 0 identical, 17 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1982/squads.json`: 128 new, 0 identical, 2 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `thomas-allofs-1959` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `walter-meeuws-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gerard-plessers-1959` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `guy-vandersmissen-1957` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `stanislav-seman-1952` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ladislav-vizek-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jan-berger-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `libor-radimec-1950` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frantisek-stambachr-1953` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `antonio-maceda-1957` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `zlatko-krmpotic-1958` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `nikola-jovanovic-1952` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `milos-sestic-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tengiz-sulakvelidze-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `aleksandre-chivadze-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `vitaly-daraselia-1957` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ramaz-shengelia-1957` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1982/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1982/squads.json: `cobreloa` differs from the top-level record (top-level kept, sources/notes merged)
