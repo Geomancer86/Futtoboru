@@ -1,0 +1,116 @@
+[
+  {
+    "id": "vancouver-whitecaps-nasl",
+    "name": "Vancouver Whitecaps",
+    "founded": 1973,
+    "country": "canada",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vancouver_Whitecaps_(1974%E2%80%931984)"
+    ],
+    "notes": "R-208: awarded an NASL expansion franchise on 11 December 1973 to a seven-man group led by Herb Capozzi; joined the NASL in 1974 with Seattle, Los Angeles and San Jose; Empire Stadium 1974-83 (30,000 as printed), BC Place 1983-84 (60,000); a two-tone blue kit from 1978; coaches Jim Easton, Eckhard Krautzun, Holger Osieck, Tony Waiters (1977-79, 1980), Bob McNab, Johnny Giles (1981-83), Alan Hinton; Soccer Bowl '79 winners (2-1 v Tampa Bay Rowdies, 8 September 1979) with Alan Ball, Trevor Whymark; dissolved 1984."
+  },
+  {
+    "id": "chicago-sting-nasl",
+    "name": "Chicago Sting",
+    "founded": 1974,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chicago_Sting"
+    ],
+    "notes": "R-208: founded in 1974 by Lee Stern of Chicago, who owned it until 1988; NASL outdoor from 1975 (also indoors from 1976, the MISL in 1982-83 and 1984-88); outdoor games at Soldier Field, Wrigley Field and Comiskey Park (capacities not printed); coaches Bill Foulkes (1975-77), Willy Roy (1977-86), Malcolm Musgrove (1978); Soccer Bowl '81 winners (shoot-out v the Cosmos, 26 September 1981) and Soccer Bowl '84; players on the page include Karl-Heinz Granitza, Pato Margetic, Gordon Hill, Willie Morgan; dissolved 1988."
+  },
+  {
+    "id": "houston-hurricane",
+    "name": "Houston Hurricane",
+    "founded": 1978,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Houston_Hurricane"
+    ],
+    "notes": "R-208: founded in 1978 by a Denver-based group (chairman Hans Von Mende); NASL; the Astrodome (45,000 as printed); orange, white and red; coaches Timo Liekoski and Eckhard Krautzun; 1978 10-20, 1979 22-8 and first in the American Conference Central Division (lost to Philadelphia in the first round), 1980 14-18 (lost to Edmonton); folded late in 1980."
+  },
+  {
+    "id": "san-diego-sockers",
+    "name": "San Diego Sockers",
+    "founded": 1978,
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Diego_Sockers_(1978%E2%80%931996)"
+    ],
+    "notes": "R-208: founded in 1978 (earlier incarnations of the franchise: Baltimore Comets, San Diego Jaws, Las Vegas Quicksilvers); co-owners Charles T. Koval and Bob Bell (1978-81); Jack Murphy Stadium (48,460 as printed) and the Sports Arena indoors (12,920); coaches Hubert Vogelsinger (1978-80), Ron Newman (1980-94); NASL: 1979 lost the American Conference final to Tampa Bay, 1980 lost the conference final to Fort Lauderdale, 1981 first in the West (21-11) and lost the semi-final to Chicago, 1982 lost the semi-final to the Cosmos; moved to indoor soccer; folded 1996."
+  },
+  {
+    "id": "montreal-manic",
+    "name": "Montreal Manic",
+    "founded": 1981,
+    "country": "canada",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montreal_Manic"
+    ],
+    "notes": "R-208: founded in 1981 and owned by Molson Brewery (chairman Roger Samson); NASL; Olympic Stadium (66,308 as printed) and the Montreal Forum indoors; coaches Eddie Firmani (1981-82), Pierre Mindru (interim 1982), Andy Lynch (1983); 1981 15-17, second in the Eastern Division, beat Los Angeles then lost to Chicago; 1982 19-13, lost to Fort Lauderdale; players on the page include Gordon Hill, Carmine Marcantonio, Alan Willey, Bobby Smith; dissolved 1983."
+  },
+  {
+    "id": "union-douala",
+    "name": "Union Douala",
+    "founded": 1958,
+    "country": "cameroon",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Union_Douala"
+    ],
+    "notes": "R-208: founded in 1958 in Douala; Stade de la Reunification (39,000 as printed); colours not named in the text; African Cup of Champions Clubs 1979 (shoot-out 5-3 v Hearts of Oak after 1-1 on aggregate) and Cup Winners' Cup 1981 (2-1 on aggregate v Stationery Stores); African Super Cup runners-up 1982; Cameroon champions 1969, 1976, 1978; Cameroon Cup 1980 among others."
+  },
+  {
+    "id": "js-kabylie",
+    "name": "JS Kabylie",
+    "fullName": "Jeunesse Sportive de Kabylie",
+    "founded": 1946,
+    "country": "algeria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/JS_Kabylie",
+      "https://en.wikipedia.org/wiki/1981_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "R-208: founded on 2 August 1946 as Jeunesse Sportive de Kabylie in Tizi Ouzou; names Jamiat Sari' Kawkabi (1974-77), Jeunesse Electronique de Tizi-Ouzou (JET, 1977-87); played at the 1 November 1954 Stadium (1978-2024); yellow and green; promoted to the first division in 1969; league titles in the page's list include 1973, 1974, 1977, 1980, 1982, 1983; African Cup of Champions Clubs 1981 as JE Tizi Ouzou (5-0 on aggregate v AS Vita Club, final legs 27 November and 13 December 1981); unofficial African Super Cup 1982."
+  },
+  {
+    "id": "fujita-industries-sc",
+    "name": "Fujita Industries SC",
+    "fullName": "Fujita Kogyo Soccer Club",
+    "founded": 1968,
+    "country": "japan",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shonan_Bellmare"
+    ],
+    "notes": "R-208: founded in 1968 as Towa Real Estate SC in Nasu, Tochigi; Fujita Kogyo SC from 1975, later Bellmare Hiratsuka (1993-99) and Shonan Bellmare; Japan Soccer League Division 1 champions 1977, 1979 and 1981 (the 1979 table: 12 wins and one shoot-out win in 18, 53 points; 1981: 11-5-2, 27 points); the page's text and tables call the club Fujita Engineering, Fujita Industries or Fujita SC."
+  },
+  {
+    "id": "yomiuri-fc",
+    "name": "Yomiuri FC",
+    "fullName": "Yomiuri Football Club",
+    "founded": 1969,
+    "country": "japan",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tokyo_Verdy"
+    ],
+    "notes": "R-208: founded on 1 October 1969 as Yomiuri Football Club, backed by the Yomiuri Group and NTV; green; the club later based in Kawasaki and, from 2001, Chofu (Tokyo Verdy); the page's earliest named major title is the 1979 Japan Soccer League Cup; Japan Soccer League Division 1 runners-up in 1979 (10-0-4-4 in the shoot-out table, 44 points) and 1981; Ruy Ramos (Brazil) was the 1979 JSL top scorer with 14 goals."
+  },
+  {
+    "id": "hapoel-kfar-saba",
+    "name": "Hapoel Kfar Saba",
+    "founded": 1928,
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hapoel_Kfar_Saba_F.C."
+    ],
+    "notes": "R-208: founded in 1928 in Kfar Saba, nicknamed 'The Greens from the Sharon' (colours not named in the text); Levita Stadium (5,800 as printed); Israeli champions once, 1981-82 (17-8-5, 42 points, one ahead of Maccabi Netanya); State Cup 1974-75 (1-0 v Beitar Jerusalem), 1979-80 (4-1 v Maccabi Ramat Amidar) and 1989-90; Super Cup 1982."
+  }
+]
