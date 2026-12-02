@@ -147,5 +147,40 @@
       "hans-sutor-1895"
     ],
     "notes": "R-109: XI of the 1922 final (1922-06-18; the English Wikipedia season page https://en.wikipedia.org/wiki/1922_German_football_championship). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "st-jamess-gate",
+    "players": [
+      "carey-1865-sjg",
+      "carter-1865-sjg",
+      "coleman-1865-sjg",
+      "dowdall-1865-sjg",
+      "duncan-1865-sjg",
+      "gargan-1865-sjg",
+      "heaney-1865-sjg",
+      "kavanagh-1865-sjg",
+      "kelly-1865-sjg",
+      "mckay-1865-sjg",
+      "murphy-1865-sjg",
+      "o-shea-1865-sjg"
+    ],
+    "notes": "R-117: the 12 men of the 1922 FAI Cup final and replay (O'Shea for Carter in the replay); surnames only on the page; not a full squad. Source: https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+  },
+  {
+    "club": "shamrock-rovers",
+    "players": [
+      "birthistle-1865-shr",
+      "byrne-1865-shr",
+      "campbell-1865-shr",
+      "cowzer-1865-shr",
+      "doyle-1865-shr",
+      "flood-1865-shr",
+      "fullam-1865-shr",
+      "glen-1865-shr",
+      "kelly-1865-shr",
+      "nagle-1865-shr",
+      "warren-1865-shr"
+    ],
+    "notes": "R-117: the 11 men of the 1922 FAI Cup final and replay (unchanged); surnames only on the page; not a full squad. Source: https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
   }
 ]

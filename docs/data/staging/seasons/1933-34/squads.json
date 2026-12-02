@@ -34,5 +34,39 @@
     ],
     "ground": "fratton-park",
     "notes": "R-119: the XI of the 1934 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1934_FA_Cup_final ; manager Jack Tinn; Allen captain; 10th in the First Division."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "bob-mcphail-1905",
+      "bobby-main-1865",
+      "davie-meiklejohn-1900",
+      "dougie-gray-1905",
+      "george-brown-1907",
+      "james-marshall-1908",
+      "jimmy-simpson-1908",
+      "jimmy-smith-1911",
+      "tom-hamilton-1906",
+      "whitey-mcdonald-1902",
+      "willie-nicholson-1865"
+    ],
+    "notes": "R-117: the 11 men of the 1934 Scottish Cup final; not a full squad. Source: https://en.wikipedia.org/wiki/1934_Scottish_Cup_final"
+  },
+  {
+    "club": "st-mirren",
+    "players": [
+      "allan-gebbie-1865",
+      "bobby-ancell-1911",
+      "fulton-wilson-1865",
+      "james-mccabe-1865",
+      "james-mccloy-1865",
+      "jimmy-knox-1865",
+      "jimmy-mcgregor-1865",
+      "john-latimer-1865",
+      "john-miller-1903",
+      "john-phillips-1865",
+      "walter-hay-1865"
+    ],
+    "notes": "R-117: the 11 men of the 1934 Scottish Cup final; not a full squad. Source: https://en.wikipedia.org/wiki/1934_Scottish_Cup_final"
   }
 ]

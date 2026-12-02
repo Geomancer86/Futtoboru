@@ -102,5 +102,40 @@
       "august-mobs-1908"
     ],
     "notes": "R-115: XI of the 1932 final (1932-06-12; https://en.wikipedia.org/wiki/1932_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1931/32). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "alan-morton-1893",
+      "bob-mcauley-1904",
+      "bob-mcphail-1905",
+      "davie-meiklejohn-1900",
+      "dougie-gray-1905",
+      "george-brown-1907",
+      "james-marshall-1908",
+      "jimmy-fleming-1901",
+      "jimmy-simpson-1908",
+      "sam-english-1908",
+      "sandy-archibald-1897",
+      "tom-hamilton-1906"
+    ],
+    "notes": "R-117: the 12 men of the 1932 Scottish Cup final and replay (Jimmy Fleming for Alan Morton in the replay); not a full squad. Source: https://en.wikipedia.org/wiki/1932_Scottish_Cup_final"
+  },
+  {
+    "club": "kilmarnock",
+    "players": [
+      "bud-maxwell-1913",
+      "hugh-morton-1902",
+      "james-duncan-1865",
+      "james-leslie-1865-2",
+      "jim-muir-1865",
+      "jock-aitken-1897",
+      "jock-mcewan-1865",
+      "joe-nibloe-1903",
+      "tom-smith-1865-2",
+      "william-bell-1865-2",
+      "willie-connell-1865"
+    ],
+    "notes": "R-117: the 11 men of the 1932 Scottish Cup final and replay (unchanged); not a full squad. Source: https://en.wikipedia.org/wiki/1932_Scottish_Cup_final"
   }
 ]
