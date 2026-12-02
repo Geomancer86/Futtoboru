@@ -1,0 +1,70 @@
+[
+ {
+  "club": "clyde",
+  "players": [
+   "tommy-mcculloch-1934",
+   "albert-murphy-1865",
+   "harry-haddock-1925",
+   "joe-walters-1935",
+   "willie-finlay-1926",
+   "mike-clinton-1865",
+   "george-herd-1936",
+   "dan-currie-1865",
+   "john-coyle-1932",
+   "archie-robertson-1865",
+   "tommy-ring-1930"
+  ],
+  "notes": "R-163: the XI of the 1958 Scottish Cup final only (assigned to Clyde by the scorer and manager); winners 1-0; manager Johnny Haddow; Harry Haddock captain. A final-only list, not a squad."
+ },
+ {
+  "club": "hibernian",
+  "players": [
+   "lawrie-leslie-1935",
+   "john-grant-1931",
+   "joe-mcclelland-1935",
+   "eddie-turnbull-1923",
+   "jackie-plenderleith-1937",
+   "john-baxter-1936",
+   "john-fraser-1865-2",
+   "andy-aitken-1865-2",
+   "joe-baker-1865-2",
+   "tommy-preston-1932",
+   "willie-ormond-1927"
+  ],
+  "notes": "R-163: the XI of the 1958 Scottish Cup final only (assigned by names); runners-up; manager Hugh Shaw; Eddie Turnbull captain. A final-only list, not a squad."
+ },
+ {
+  "club": "celtic",
+  "players": [
+   "dick-beattie-1936",
+   "john-donnelly-1937",
+   "sean-fallon-1922",
+   "willie-fernie-1928",
+   "bobby-evans-1927",
+   "bertie-peacock-1928",
+   "charlie-tully-1924",
+   "bobby-collins-1931",
+   "billy-mcphail-1928",
+   "sammy-wilson-1931",
+   "neil-mochan-1927"
+  ],
+  "notes": "R-163: the XI of the 1957 League Cup final only (7-1 winners); manager Jimmy McGrory; Bertie Peacock captain. A final-only list, not a squad."
+ },
+ {
+  "club": "rangers",
+  "players": [
+   "george-niven-1929",
+   "bobby-shearer-1931",
+   "eric-caldow-1934",
+   "ian-mccoll-1927",
+   "john-valentine-1865",
+   "harold-davis-1933",
+   "alex-scott-1936",
+   "billy-simpson-1929",
+   "max-murray-1935",
+   "sammy-baird-1930",
+   "johnny-hubbard-1930"
+  ],
+  "notes": "R-163: the XI of the 1957 League Cup final only (runners-up); manager Scot Symon; Bobby Shearer captain. A final-only list, not a squad."
+ }
+]
