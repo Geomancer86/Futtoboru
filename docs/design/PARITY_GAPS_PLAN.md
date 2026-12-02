@@ -97,7 +97,7 @@ click breaks the pace target: with no standing order set, "Play match and contin
 | Long | VH-1 to VH-7 (existing design), DIS-03 | Drink, the pledge and the club's rule book: a posted scale of fines, repeat offenders, the committee's vote | L | B3 | VH-1 research | VH-1 sources | every club's policy | 1.0 |
 
 **Risks.** A value nobody can read is one more hidden number: MOR-01a without MOR-01b is not done. If spirits moved
-the result before a calibration pass, every seeded band would shift: December keeps it off the match (MOR-03 waits).
+the result before a calibration pass, every seeded band would shift: December kept it off the match until D45/D47; MOR-03 merged 2026-12-02 as a small placeholder factor (weight 0.1), inside the CAL-00 bands with no seeded re-pins.
 Three movers that all follow results would make spirits a copy of the table: selection and wage must weigh as much.
 
 ## 4. Gap 3: the committee cannot be asked for anything

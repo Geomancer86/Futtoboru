@@ -219,7 +219,7 @@ public final class MatchVoices {
         // MD-01h: the change of ends, the captain and the trainer
         VARIANTS.put("ends", 2);
         for (String t : new String[] { "short", "short_one", "out_of_position", "jaded", "stronger", "weaker",
-                "regular_missing", "bold_shape", "ahead", "level", "behind" }) {
+                "regular_missing", "bold_shape", "low_spirits", "good_heart", "ahead", "level", "behind" }) {
             VARIANTS.put("cap_half_" + t, 2);
         }
         for (String t : new String[] { "kept", "changed", "none" }) {
@@ -229,7 +229,7 @@ public final class MatchVoices {
             VARIANTS.put("cap_full_" + t, 2);
         }
         for (String t : new String[] { "short", "short_one", "out_of_position", "jaded", "stronger", "weaker",
-                "regular_missing", "bold_shape" }) {
+                "regular_missing", "bold_shape", "low_spirits", "good_heart" }) {
             VARIANTS.put("cap_why_" + t, 1);
         }
         for (String t : new String[] { DressingRoomWord.STEADY, DressingRoomWord.MORE, DressingRoomWord.TOWN }) {
@@ -727,6 +727,8 @@ public final class MatchVoices {
                         }
                         break;
                     case MatchWhy.JADED:
+                    case MatchWhy.LOW_SPIRITS:
+                    case MatchWhy.GOOD_HEART:
                     case MatchWhy.STRONGER:
                     case MatchWhy.WEAKER:
                     case MatchWhy.BOLD_SHAPE:
