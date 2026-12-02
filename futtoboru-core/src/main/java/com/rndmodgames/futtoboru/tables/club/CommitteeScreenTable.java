@@ -95,6 +95,14 @@ public class CommitteeScreenTable extends VisTable {
         }
         add(why).colspan(2).top().left().growX().pad(gap).row();
 
+        // FAN-01: the supporters' mood in words, with its causes (read only)
+        VisTable supporters = Cards.card();
+        Cards.section(supporters, LanguageModLoader.getValue("supporters_heading"), 1);
+        supporters.add(Cards.prose(com.rndmodgames.futtoboru.engine.fans.Supporters.line(
+                club.getSupporters() != null ? club.getSupporters() : new com.rndmodgames.futtoboru.data.SupportersMood(),
+                3), "text.primary")).left().width(UiTheme.size("text.wrap")).row();
+        add(supporters).colspan(2).top().left().growX().pad(gap).row();
+
         // members: a table of their own (header, bands)
         add(Cards.heading(LanguageModLoader.getValue("committee_members"), "subheading")).colspan(2).left()
                 .padLeft(gap).padTop(gap).row();

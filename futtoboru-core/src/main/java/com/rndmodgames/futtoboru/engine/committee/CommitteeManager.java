@@ -163,6 +163,7 @@ public final class CommitteeManager {
         }
         LocalDateTime from = c.getLastReview();
         c.setLastReview(today);
+        com.rndmodgames.futtoboru.engine.fans.Supporters.weekly(game, club, league, from, today, tables); // FAN-01
         if (holder == null) {
             return; // nobody to judge
         }

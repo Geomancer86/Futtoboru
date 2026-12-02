@@ -137,6 +137,11 @@ public class AnnualMeetingScreenTable extends VisTable {
         vote.setWrap(true);
         vote.setColor(UiTheme.color(AnnualMeetingRecord.VOTE_OUT.equals(page.vote) ? "state.negative" : "text.primary"));
         body.add(vote).left().width(UiTheme.size("text.wrap")).row();
+        if (page.supporters != null) { // FAN-01: the supporters are heard
+            VisLabel heard = new VisLabel(LanguageModLoader.format("agm_screen_supporters", page.supporters));
+            heard.setWrap(true);
+            body.add(heard).left().width(UiTheme.size("text.wrap")).padTop(UiTheme.space("xs")).row();
+        }
     }
 
     private void addQuestions(VisTable body, AnnualMeetingPage page) {
