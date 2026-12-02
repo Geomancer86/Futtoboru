@@ -1,0 +1,245 @@
+[
+ {
+  "kind": "club",
+  "id": "ayr",
+  "field": "notes",
+  "old": "R-38: Ayr FC, founded 1879 by the merger of Ayr Thistle and Ayr Academicals; Springvale Park 1879-84, Beresford Park 1884-88, Somerset Park from 1888 (merged with Ayr Parkhouse into Ayr United in 1910). First Scottish Cup entry 1879-80. James Logan, capped v Wales 21 Mar 1891, was an Ayr man (name as printed in the cap source).",
+  "new": "R-38: Ayr FC, founded 1879 by the merger of Ayr Thistle and Ayr Academicals; Springvale Park 1879-84, Beresford Park 1884-88, Somerset Park from 1888 (merged with Ayr Parkhouse into Ayr United in 1910). First Scottish Cup entry 1879-80. James Logan, capped v Wales 21 Mar 1891, was an Ayr man (name as printed in the cap source). | R-77: ended in 1910 when it merged with Ayr Parkhouse into ayr-united (Somerset Park, Division Two 1897-1910).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ayr_United_F.C."
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "port-glasgow-athletic",
+  "field": "notes",
+  "old": "R-40: founded 1878 as Broadfield and renamed Port Glasgow Athletic in 1881. Grounds Bardrainney (1878-79), Dubbs Farm (1879-80), Devol Farm (1880-83), Clune Park (1883-1912). One season in the Scottish Football Alliance 1891-92, back in 1893-94 as it became Division Two of the Scottish League; Division Two champions 1901-02 and eight years in Division One; relegated 1909-10; did not seek re-election in 1911 and dissolved January 1912. No Hearts match page names them 1888-96 (only a league-table line in 1893-94), so no men are staged.",
+  "new": "R-40: founded 1878 as Broadfield and renamed Port Glasgow Athletic in 1881. Grounds Bardrainney (1878-79), Dubbs Farm (1879-80), Devol Farm (1880-83), Clune Park (1883-1912). One season in the Scottish Football Alliance 1891-92, back in 1893-94 as it became Division Two of the Scottish League; Division Two champions 1901-02 and eight years in Division One; relegated 1909-10; did not seek re-election in 1911 and dissolved January 1912. No Hearts match page names them 1888-96 (only a league-table line in 1893-94), so no men are staged. | R-77: last Division One season 1909-10 (finished bottom on 11 points, relegated); did not apply for re-election to Division Two after 1910-11 and St Johnstone (st-johnstone) took the place for 1911-12.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Scottish_Division_One",
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Division_Two"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "aberdeen",
+  "field": "notes",
+  "old": "R-66: formed 14 April 1903 by the merger of Aberdeen (1881), Victoria United and Orion. Pittodrie (first used by the old Aberdeen in 1899; first match of the new club 15 Aug 1903, 1-1 v Stenhousemuir, about 8,000), rented until bought in 1920. First season 1903-04: Aberdeenshire Cup, third in the Northern League; elected to Division Two for 1904, then to the enlarged First Division. 1903-04 white shirts; black and gold stripes from 1904-05 (The Wasps, The Black and Golds; The Dons by 1913). The 5 May 1902 match staged under this id is the old Aberdeen FC (1881), the club the merger continued.",
+  "new": "R-66: formed 14 April 1903 by the merger of Aberdeen (1881), Victoria United and Orion. Pittodrie (first used by the old Aberdeen in 1899; first match of the new club 15 Aug 1903, 1-1 v Stenhousemuir, about 8,000), rented until bought in 1920. First season 1903-04: Aberdeenshire Cup, third in the Northern League; elected to Division Two for 1904, then to the enlarged First Division. 1903-04 white shirts; black and gold stripes from 1904-05 (The Wasps, The Black and Golds; The Dons by 1913). The 5 May 1902 match staged under this id is the old Aberdeen FC (1881), the club the merger continued. | R-77: Pittodrie first opened 2 September 1899 (7-1 v Dumbarton, per the Pittodrie page); the merger date differs: the Pittodrie page says 18 April 1903, the staged 14 April stays. Elected to Division Two in 1904 in place of Ayr Parkhouse (ayr-parkhouse); promoted for 1905-06; second in Division One 1910-11 (48 points, four behind Rangers). Ground pittodrie.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pittodrie_Stadium",
+   "https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Division_One"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "hibernian",
+  "field": "notes",
+  "old": "R-26 minimal record: founded 6 August 1875 in Edinburgh (Wikipedia). Needed as the opponent in Hearts matches of 1888-89 and later; ground, history and origins not researched here.",
+  "new": "R-26 minimal record: founded 6 August 1875 in Edinburgh (Wikipedia). Needed as the opponent in Hearts matches of 1888-89 and later; ground, history and origins not researched here. | R-77: Easter Road (easter-road) first used 4 Feb 1893; Division One champions 1902-03 (first league title, 37 points, 16-5-1); in 1902 considered moving to Aberdeen; 1913-14 Scottish Cup finalists (lost 4-1 to Celtic in the replay).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Easter_Road",
+   "https://en.wikipedia.org/wiki/1914_Scottish_Cup_final"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "partick-thistle",
+  "field": "notes",
+  "old": "Formed 1876 in the then independent burgh of Partick, first recorded match a February win over Valencia at Overnewton Park. Moved 'from home to home' (Kelvingrove, Jordanvale, Muirpark, Inchview; no dates read), so no ground is staged for 1888-92. Joined the Scottish Football Alliance in 1891 (not the Scottish League of 1890); first honour the Second Division 1897. Blue with red and white trimmings until 1900. Nicknames The Jags, The Maryhill Magyars. Capped men: William Paul (1889, 1890), John McCorkindale (1891). Origin 'other' is an interpretation.",
+  "new": "Formed 1876 in the then independent burgh of Partick, first recorded match a February win over Valencia at Overnewton Park. Moved 'from home to home' (Kelvingrove, Jordanvale, Muirpark, Inchview; no dates read), so no ground is staged for 1888-92. Joined the Scottish Football Alliance in 1891 (not the Scottish League of 1890); first honour the Second Division 1897. Blue with red and white trimmings until 1900. Nicknames The Jags, The Maryhill Magyars. Capped men: William Paul (1889, 1890), John McCorkindale (1891). Origin 'other' is an interpretation. | R-77: Meadowside (meadowside-partick) 1891-1908, then Firhill (firhill) from September 1909; relegated from Division One 1900-01, promoted 1901-02, 18th and last in 1908-09 (8 points, 2-4-28).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Firhill_Stadium",
+   "https://en.wikipedia.org/wiki/1908%E2%80%9309_Scottish_Division_One"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "queens-park",
+  "field": "notes",
+  "old": "R-26 minimal record: founded 9 July 1867 in Glasgow, Scotland's oldest club and strictly amateur. Needed as the opponent in the Scottish Cup quarter-final against Hearts, February 1893 (1-1, then 5-2 to Queen's Park). R-29 may deepen it (club, ground, place, history). R-29: first played at the Queen's Park recreation ground, Crosshill (1867); first enclosed Hampden Park 1873, lost to the Cathcart Circle railway in 1883 (a year at Clydesdale's Titwood), second Hampden Park opened October 1884 (hampden-park-1884). Strictly amateur: motto 'Ludere causa ludendi', declined to join the Scottish League formed in 1890 (joined 1900), so no league in 1890-92. Scottish Cup winners 1874-76, 1880-82, 1884, 1886, 1890, 1893 (runners-up 1892); Glasgow Cup 1889 and 1890; Glasgow Merchants Charity Cup 1891; FA Cup finalists 1884 and 1885. 13 men capped in the 1888-92 Home Championship XIs. Colours black and white hoops from 1873 (David Wotherspoon), nickname 'the Spiders'.",
+  "new": "R-26 minimal record: founded 9 July 1867 in Glasgow, Scotland's oldest club and strictly amateur. Needed as the opponent in the Scottish Cup quarter-final against Hearts, February 1893 (1-1, then 5-2 to Queen's Park). R-29 may deepen it (club, ground, place, history). R-29: first played at the Queen's Park recreation ground, Crosshill (1867); first enclosed Hampden Park 1873, lost to the Cathcart Circle railway in 1883 (a year at Clydesdale's Titwood), second Hampden Park opened October 1884 (hampden-park-1884). Strictly amateur: motto 'Ludere causa ludendi', declined to join the Scottish League formed in 1890 (joined 1900), so no league in 1890-92. Scottish Cup winners 1874-76, 1880-82, 1884, 1886, 1890, 1893 (runners-up 1892); Glasgow Cup 1889 and 1890; Glasgow Merchants Charity Cup 1891; FA Cup finalists 1884 and 1885. 13 men capped in the 1888-92 Home Championship XIs. Colours black and white hoops from 1873 (David Wotherspoon), nickname 'the Spiders'. | R-77: Third Hampden (hampden-park-1903) opened 31 October 1903 (1-0 v Celtic); last in Division One in 1905-06 (14 points), 1910-11 (14) and 1912-13 (13), 17th in 1911-12 (25 points); received 500 pounds from the SFA after the 1909 Cup final riot (press-1909-hampden-riot-cup-withheld).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hampden_Park",
+   "https://en.wikipedia.org/wiki/1909_Scottish_Cup_final"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "third-lanark",
+  "field": "notes",
+  "old": "Football club of the 3rd Lanarkshire Rifle Volunteers (military, which no club_origin value covers, so none staged), formally founded 12 December 1872 at the Regimental Orderly Room, Howard Street, Glasgow. Listed '3rd LRV' in the League; Third Lanark AC from 1903. Scottish Cup winners 1889; docked 4 points in 1890-91 for ineligible players; played at the original Cathkin Park (not staged: opening year not sourced).",
+  "new": "Football club of the 3rd Lanarkshire Rifle Volunteers (military, which no club_origin value covers, so none staged), formally founded 12 December 1872 at the Regimental Orderly Room, Howard Street, Glasgow. Listed '3rd LRV' in the League; Third Lanark AC from 1903. Scottish Cup winners 1889; docked 4 points in 1890-91 for ineligible players; played at the original Cathkin Park (not staged: opening year not sourced). | R-77: took over Queen's Park's second Hampden in 1903 as New Cathkin Park (hampden-park-1884); champions 1903-04 and Scottish Cup winners 1905 (replay 3-1 v Rangers); 1906 finalists (0-1 v Hearts).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1905_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1906_Scottish_Cup_final"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "falkirk",
+  "field": "notes",
+  "old": "R-38: founded 1876 (some sources 1877; the club uses 1876), joined the SFA in 1878. Grounds: Hope Street (first, later the Brockville site), Randyford Park from 1878, Blinkbonny Park 1881-83, Brockville Park from 1884 (the page also says 1885). First strip thin blue and white hoops, navy and white from 1882. Won the first Stirlingshire Cup (1883). Nickname The Bairns. Jock Drummond, capped v Ireland 19 Mar 1892, was a Falkirk man.",
+  "new": "R-38: founded 1876 (some sources 1877; the club uses 1876), joined the SFA in 1878. Grounds: Hope Street (first, later the Brockville site), Randyford Park from 1878, Blinkbonny Park 1881-83, Brockville Park from 1884 (the page also says 1885). First strip thin blue and white hoops, navy and white from 1882. Won the first Stirlingshire Cup (1883). Nickname The Bairns. Jock Drummond, capped v Ireland 19 Mar 1892, was a Falkirk man. | R-77: Division Two runners-up 1904-05 and promoted; second in Division One 1907-08 (51 points, 103 goals) and 1909-10 (52); Scottish Cup winners 1913 (2-0 v Raith Rovers at Celtic Park). Ground brockville-park.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1913_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1909%E2%80%9310_Scottish_Division_One"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "raith-rovers",
+  "field": "notes",
+  "old": "R-34 minimal record: Modern Raith Rovers founded 1883 in Kirkcaldy (Wikipedia). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched.",
+  "new": "R-34 minimal record: Modern Raith Rovers founded 1883 in Kirkcaldy (Wikipedia). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched. | R-77: elected to the League for 1902-03; Division Two champions 1907-08 and joint champions 1909-10 (promoted); 1913 Scottish Cup finalists. Ground starks-park (since 1891). History text added in R-77.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raith_Rovers_F.C."
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "motherwell",
+  "field": "notes",
+  "old": "R-34 minimal record: Formed 17 May 1886 by the merger of the works teams Glencairn and Alpha at Baillie's pub, Merry Street (Wikipedia). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched.",
+  "new": "R-34 minimal record: Formed 17 May 1886 by the merger of the works teams Glencairn and Alpha at Baillie's pub, Merry Street (Wikipedia). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched. | R-77: Fir Park (fir-park) from 1895/96; Division Two runners-up 1902-03 and promoted for 1903-04; 17th of 18 in Division One 1910-11 (20 points); claret and amber from 1913. History text added in R-77.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Motherwell_F.C.",
+   "https://en.wikipedia.org/wiki/Fir_Park"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "hamilton-academical",
+  "field": "notes",
+  "old": "R-64: Formed in late 1874 by the rector and pupils of Hamilton Academy (the only professional club in Britain to originate from a school team); Douglas Park from 1888 (opened 30 May 1888 v Glasgow University); joined the Scottish League in November 1897 in Renton's place, taking over its fixtures (Division Two 1897-98: 14 games, 12 points).",
+  "new": "R-64: Formed in late 1874 by the rector and pupils of Hamilton Academy (the only professional club in Britain to originate from a school team); Douglas Park from 1888 (opened 30 May 1888 v Glasgow University); joined the Scottish League in November 1897 in Renton's place, taking over its fixtures (Division Two 1897-98: 14 games, 12 points). | R-77: Douglas Park (douglas-park-hamilton) from 30 May 1888; Division Two champions 1903-04, promoted by 1906-07; Scottish Cup finalists 1911. History text added in R-77.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hamilton_Academical_F.C."
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "dundee",
+  "field": "notes",
+  "old": "R-34 minimal record: Founded 1893 by the merger of East End and Our Boys to seek election to the Scottish Football League (first League game 12 Aug 1893). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched.",
+  "new": "R-34 minimal record: Founded 1893 by the merger of East End and Our Boys to seek election to the Scottish Football League (first League game 12 Aug 1893). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched. | R-77: Dens Park (dens-park) from 1899; Division One runners-up 1902-03, 1906-07, 1908-09; Scottish Cup winners 1910 (2-1 in the second replay v Clyde). History text added in R-77.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dundee_F.C.",
+   "https://en.wikipedia.org/wiki/1910_Scottish_Cup_final"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "celtic",
+  "field": "notes",
+  "old": "Formally constituted 6 November 1887 at St Mary's church hall, East Rose Street, Calton, Glasgow, by Brother Walfrid (Marist) to raise funds for the Poor Children's Dinner Table in the East End; origin 'other' (a charity club, not a church side proper). Third in 1890-91 after a 4-point deduction (ineligible players), second in 1891-92. Left the first Celtic Park in 1892.",
+  "new": "Formally constituted 6 November 1887 at St Mary's church hall, East Rose Street, Calton, Glasgow, by Brother Walfrid (Marist) to raise funds for the Poor Children's Dinner Table in the East End; origin 'other' (a charity club, not a church side proper). Third in 1890-91 after a 4-point deduction (ineligible players), second in 1891-92. Left the first Celtic Park in 1892. | R-77: Scottish League champions 1904-05 to 1909-10 (six in a row), 1913-14; Scottish Cup winners 1907, 1908, 1911, 1912, 1914; the 1909 Cup final was drawn twice with Rangers and withheld.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1904%E2%80%9305_Scottish_Division_One",
+   "https://en.wikipedia.org/wiki/1909_Scottish_Cup_final"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "rangers",
+  "field": "notes",
+  "old": "Founded March 1872 by Moses and Peter McNeil, Peter Campbell and William McBeath. League founder member; joint champions 1890-91 (29 points, 2-2 play-off with Dumbarton), 5th in 1891-92. First League match 16 August 1890, a 5-2 win over Hearts. Origin not stated.",
+  "new": "Founded March 1872 by Moses and Peter McNeil, Peter Campbell and William McBeath. League founder member; joint champions 1890-91 (29 points, 2-2 play-off with Dumbarton), 5th in 1891-92. First League match 16 August 1890, a 5-2 win over Hearts. Origin not stated. | R-77: Scottish League champions 1910-11, 1911-12 and 1912-13; Scottish Cup finalists 1905 (0-0, 1-3 v Third Lanark) and 1909 (2-2, 1-1 v Celtic, cup withheld); second Ibrox (ibrox-park-1899) opened 30 Dec 1899.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+   "https://en.wikipedia.org/wiki/1909_Scottish_Cup_final"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "heart-of-midlothian",
+  "field": "notes",
+  "old": "Founded 1874 in Edinburgh (exact date never recorded; a founder claimed 1873) by friends from the Heart of Midlothian Quadrille Assembly Club; written 'Heart of Mid-Lothian' in 1874. Suspended two years after 1884-85 over professionalism. Scottish Cup winners 1891; 6th in 1890-91, 3rd in 1891-92 (34 points).",
+  "new": "Founded 1874 in Edinburgh (exact date never recorded; a founder claimed 1873) by friends from the Heart of Midlothian Quadrille Assembly Club; written 'Heart of Mid-Lothian' in 1874. Suspended two years after 1884-85 over professionalism. Scottish Cup winners 1891; 6th in 1890-91, 3rd in 1891-92 (34 points). | R-77: Scottish Cup winners 1906 (1-0 v Third Lanark at Ibrox), finalists 1907 (0-3 v Celtic); 2nd in Division One 1905-06 (43 points). Tynecastle: tynecastle-park.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1906_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1907_Scottish_Cup_final"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "st-mirren",
+  "field": "notes",
+  "old": "Founded 1877 in Paisley; began as a gentlemen's club playing cricket and rugby before choosing association football in 1877; named after St Mirin. League founder member: 8th in 1890-91 (re-elected), 10th in 1891-92 (re-elected). West March ground 1883-94.",
+  "new": "Founded 1877 in Paisley; began as a gentlemen's club playing cricket and rugby before choosing association football in 1877; named after St Mirin. League founder member: 8th in 1890-91 (re-elected), 10th in 1891-92 (re-elected). West March ground 1883-94. | R-77: 1908 Scottish Cup finalists (1-5 v Celtic); last in Division One 1911-12 (24 points) and 20th in 1913-14 (22).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1908_Scottish_Cup_final"
+  ]
+ },
+ {
+  "kind": "club",
+  "id": "clyde",
+  "field": "notes",
+  "old": "Founded 1877 at Barrowfield on the Clyde, Glasgow as a private members' club with rowing and other sports. Declined the 1890 league invitation; joined for 1891-92 (8th, 20 points; first match 15 August 1891, 10-3 v Vale of Leven).",
+  "new": "Founded 1877 at Barrowfield on the Clyde, Glasgow as a private members' club with rowing and other sports. Declined the 1890 league invitation; joined for 1891-92 (8th, 20 points; first match 15 August 1891, 10-3 v Vale of Leven). | R-77: Division Two champions 1904-05, runners-up 1905-06, promoted 1906; Scottish Cup finalists 1910 (lost the second replay 1-2 to Dundee) and 1912 (0-2 v Celtic); third in Division One 1908-09 and 1911-12.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1910_Scottish_Cup_final",
+   "https://en.wikipedia.org/wiki/1912_Scottish_Cup_final"
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "pittodrie",
+  "field": "notes",
+  "old": "R-66: opening date and capacity not given on the page.",
+  "new": "R-66: opening date and capacity not given on the page. | R-77: first match 2 September 1899, a 7-1 win over Dumbarton, on land leased from Mr Knight Erskine of Pittodrie (a former police-horse dung hill, cleared); the merged Aberdeen's first game there 15 August 1903 (about 8,000); bought outright with the final payment on 1 December 1920. Opened 1899.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "ibrox-park-1887",
+  "field": "notes",
+  "old": "R-07: opening match 20 August 1887, an 8-1 defeat v Preston North End, a crowd of over 15,000 and the game abandoned after 70 minutes by a pitch invasion; three Scotland internationals and the 1890 Scottish Cup final were played there; last match 9 December 1899. Capacity and rent not given. R-23: Rangers came from Kinning Park (Clydesdale Cricket Club's ground), left February 1887 when the landlords planned to develop the site, and shared Cathkin Park with Third Lanark for the rest of 1886-87. Wikipedia names no owner, rent or capacity for the first Ibrox.",
+  "new": "R-07: opening match 20 August 1887, an 8-1 defeat v Preston North End, a crowd of over 15,000 and the game abandoned after 70 minutes by a pitch invasion; three Scotland internationals and the 1890 Scottish Cup final were played there; last match 9 December 1899. Capacity and rent not given. R-23: Rangers came from Kinning Park (Clydesdale Cricket Club's ground), left February 1887 when the landlords planned to develop the site, and shared Cathkin Park with Third Lanark for the rest of 1886-87. Wikipedia names no owner, rent or capacity for the first Ibrox. | R-77: last match 9 December 1899; the second Ibrox (ibrox-park-1899) opened on 30 December 1899.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "hampden-park-1884",
+  "field": "notes",
+  "old": "R-23: landlord and rent not named; the club's landlords refused more land in the late 1890s. Capacity not staged: Wikipedia's 50,000 and record 51,518 (undated) belong to the ground's later life. Distinct from cathkin-park-old (Third Lanark's ground 500 yards north).",
+  "new": "R-23: landlord and rent not named; the club's landlords refused more land in the late 1890s. Capacity not staged: Wikipedia's 50,000 and record 51,518 (undated) belong to the ground's later life. Distinct from cathkin-park-old (Third Lanark's ground 500 yards north). | R-77: replaced by the third Hampden (hampden-park-1903), opened 31 October 1903.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hampden_Park"
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "somerset-park",
+  "field": "notes",
+  "old": "R-38: 1888 from the page's ground list. Earlier Springvale Park 1879-84 and Beresford Park 1884-88. No capacity or rent.",
+  "new": "R-38: 1888 from the page's ground list. Earlier Springvale Park 1879-84 and Beresford Park 1884-88. No capacity or rent. | R-77: home of Ayr United (ayr-united) from the 1910 merger; the Wikipedia page says the first match was a 3-0 win over Aston Villa (by Ayr FC, no date), capacity now 10,185.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ayr_United_F.C."
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "brockville-park",
+  "field": "notes",
+  "old": "R-38: the page says both 1884 (moved) and 1885 (start of the spell at the ground); 1884 used. Earlier grounds Hope Street, Randyford Park (from 1878), Blinkbonny Park (1881-83). No rent or capacity.",
+  "new": "R-38: the page says both 1884 (moved) and 1885 (start of the spell at the ground); 1884 used. Earlier grounds Hope Street, Randyford Park (from 1878), Blinkbonny Park (1881-83). No rent or capacity. | R-77: hosted no final; Falkirk's 1913 Scottish Cup win was at Celtic Park (see press-1913-scottish-cup-final-falkirk-raith-rovers).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1913_Scottish_Cup_final"
+  ]
+ },
+ {
+  "kind": "ground",
+  "id": "pittodrie",
+  "field": "opened",
+  "old": null,
+  "new": 1899,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+  ]
+ }
+]

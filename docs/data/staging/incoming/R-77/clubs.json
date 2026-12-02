@@ -1,0 +1,76 @@
+[
+ {
+  "id": "ayr-united",
+  "name": "Ayr United",
+  "fullName": "Ayr United Football Club",
+  "country": "scotland",
+  "founded": 1910,
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ayr_United_F.C.",
+   "https://en.wikipedia.org/wiki/Ayr_Parkhouse_F.C."
+  ],
+  "notes": "R-77: formed in 1910 (no day on the page) by merging Ayr FC (ayr, founded 1879) and Ayr Parkhouse (ayr-parkhouse, 1886) at the end of 1909-10; the only Scottish League club formed by merging two League clubs. Somerset Park (somerset-park). Nickname The Honest Men (from Burns's Tam o' Shanter). Original jerseys red and gold from Ayr FC with navy shorts and socks; black and white hoops from 1914. Second in Division Two 1910-11, Division Two champions 1911-12 and 1912-13, promoted 1913. Origin 'other' is an interpretation."
+ },
+ {
+  "id": "ayr-parkhouse",
+  "name": "Ayr Parkhouse",
+  "fullName": "Ayr Parkhouse Football Club",
+  "country": "scotland",
+  "founded": 1886,
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ayr_Parkhouse_F.C."
+  ],
+  "notes": "R-77: founded 1886, named after the Parkhouse farmhouse where the players trained; Ballantyne Drive, then the Ayr Racecourse ground (1886-88), then Beresford Park from 1888 to the end. Elected to the League's Second Division in 1903, finished last, did not apply for re-election (Aberdeen took the place); two seasons in the Scottish Football Combination, back in Division Two 1906-10; merged with Ayr in 1910 to form ayr-united."
+ },
+ {
+  "id": "st-johnstone",
+  "name": "St Johnstone",
+  "fullName": "St Johnstone Football Club",
+  "country": "scotland",
+  "founded": 1884,
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/St_Johnstone_F.C."
+  ],
+  "notes": "R-77: formed by members of a local cricket club kicking a ball about on the South Inch in autumn 1884 (widely dated 1884), formalised at an early-1885 meeting led by John Colborn; first match February 1885. Home the Recreation Grounds beside the South Inch until the move to Muirton Park in 1924 (neither staged). Scottish Cup debut 1886-87 (3-3 then a 7-1 replay loss to Erin Rovers). Elected to Division Two for 1911-12 in place of Port Glasgow Athletic, fifth in the first season (10 wins, 8 defeats); Scottish Consolation Cup winners 1910-11 and 1913-14. Nickname The Saints."
+ },
+ {
+  "id": "dundee-hibernian",
+  "name": "Dundee Hibernian",
+  "fullName": "Dundee Hibernian Football Club",
+  "country": "scotland",
+  "founded": 1909,
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dundee_United_F.C.",
+   "https://en.wikipedia.org/wiki/Tannadice_Park"
+  ],
+  "notes": "R-77: formed 24 May 1909 for Dundee's Irish community, green shirts and white shorts; Tannadice Park from the start (first match 18 Aug 1909 v Hibernian, about 7,000). Voted into the Scottish League in 1910 to fill the Division Two place the Ayr merger left; renamed Dundee United in October 1923 (not staged as a separate club). Lost the 1913-14 Scottish Qualifying Cup final 0-3 to Albion Rovers at Tynecastle (per the Albion Rovers page)."
+ },
+ {
+  "id": "albion-rovers",
+  "name": "Albion Rovers",
+  "fullName": "Albion Rovers Football Club",
+  "country": "scotland",
+  "founded": 1882,
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+  ],
+  "notes": "R-77: formed in October 1882 (no day) by merging the Coatbridge sides Albion FC and Rovers FC; Meadow Park from 1882, Cliftonhill only from 25 Dec 1919 (a match with St Mirren). Nickname The Wee Rovers; original colours blue. After losing six local cup finals in nine years won the Larkhall and Airdrie Charity Cups. Joined the Scottish League Second Division in 1903; Scottish Qualifying Cup winners 1913-14 (3-0 v Dundee Hibernian at Tynecastle)."
+ },
+ {
+  "id": "arthurlie",
+  "name": "Arthurlie",
+  "fullName": "Arthurlie Football Club",
+  "country": "scotland",
+  "founded": 1874,
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arthurlie_F.C."
+  ],
+  "notes": "R-77: Barrhead club founded 1874; Dunterlie Park (capacity 3,000 now). Founder member of the Scottish Football Federation in 1891, joined the Scottish Football Alliance in 1893, quarter-finalist in the Scottish Cup in three seasons from 1880-81. Scottish League member 1901-1915 and 1923-29 (resigned in 1928-29 over money); Division Two best finish second-equal in 1906-07. Nickname The 'Lie."
+ }
+]
