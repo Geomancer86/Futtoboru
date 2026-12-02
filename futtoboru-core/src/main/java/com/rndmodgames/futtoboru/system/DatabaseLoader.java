@@ -746,6 +746,13 @@ public class DatabaseLoader {
             if (r.has("friendlyGateShare")) {
                 e.setFriendlyGateShare(r.decimal("friendlyGateShare").doubleValue());
             }
+            if (r.has("admissionSteps")) {
+                java.util.List<Double> steps = new ArrayList<>();
+                for (com.badlogic.gdx.utils.JsonValue x = r.raw("admissionSteps").child; x != null; x = x.next) {
+                    steps.add(x.asDouble());
+                }
+                e.setAdmissionSteps(steps.stream().mapToDouble(Double::doubleValue).toArray());
+            }
             e.setConfidence(r.str("confidence"));
             out.add(e);
         }

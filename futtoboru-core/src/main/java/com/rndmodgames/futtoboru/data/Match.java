@@ -144,6 +144,9 @@ public class Match implements Serializable {
     /** FC-01c: the gate book's forecast, fixed when the fixture was agreed; null for older saves and other matches. */
     private ExpectedGate expectedGate;
 
+    /** GATE-01: the admission charged on the last day of sale, in pounds; null before a ticket was sold and for older saves. */
+    private java.math.BigDecimal admissionCharged;
+
     // Match Type Constants
     public static final int FRIENDLY_MATCH = 1;
     public static final int LEAGUE_MATCH = 2;
@@ -459,6 +462,14 @@ public class Match implements Serializable {
 
     public void setFriendlyTerms(FriendlyTerms friendlyTerms) {
         this.friendlyTerms = friendlyTerms;
+    }
+
+    public java.math.BigDecimal getAdmissionCharged() {
+        return admissionCharged;
+    }
+
+    public void setAdmissionCharged(java.math.BigDecimal admissionCharged) {
+        this.admissionCharged = admissionCharged;
     }
 
     public ExpectedGate getExpectedGate() {

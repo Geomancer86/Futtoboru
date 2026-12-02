@@ -242,6 +242,7 @@ SPECS = {
                 "friendlyCrowdMax": ("int", True),
                 "subscriptions": ("num", True), "overheads": ("num", True), "friendlyChance": ("num", True),
                 "friendlyGuarantee": ("num", False), "friendlyGateShare": ("num", False),
+                "admissionSteps": ("nums", False),
                 "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): registration rules by date, wages, origin backstories and
     # clubs. Money in pence (240 to the pound).
@@ -1035,6 +1036,11 @@ def check_economies(data: list, where: str, rep: Report):
             v = e.get(f)
             if isinstance(v, (int, float)) and not isinstance(v, bool) and not 0 <= v <= 1:
                 rep.error(rw, f"`{f}` {v} is outside 0-1")
+        steps = e.get("admissionSteps")
+        if isinstance(steps, list):
+            for v in steps:
+                if isinstance(v, (int, float)) and not isinstance(v, bool) and v <= 0:
+                    rep.error(rw, f"`admissionSteps` has {v}, not above 0")
     for standing, n in seen.items():
         if n > 1:
             rep.error(where, f"standing `{standing}` has {n} economies")
