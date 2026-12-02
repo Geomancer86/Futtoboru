@@ -2803,5 +2803,169 @@
       "https://en.wikipedia.org/wiki/Huddersfield_Town_A.F.C."
     ],
     "notes": "R-92 minimal record: opening, Leitch plans and record from the two pages; the ground page gives no capacity; the club page names 34,000 as the planned capacity. Rent and value not researched."
+  },
+  {
+    "id": "exerzierweide-altona",
+    "name": "Exerzierweide (Bahrenfeld, Altona)",
+    "description": "Drill ground in Bahrenfeld, Altona (then a Prussian town beside Hamburg), the first ground of Altonaer FC 93; staged the first German championship final, VfB Leipzig 7-2 DFC Prag, on 31 May 1903 (2,000 spectators, referee Franz Behr of Altona).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_German_football_championship",
+      "https://en.wikipedia.org/wiki/Altonaer_FC_93"
+    ],
+    "notes": "Called Exerzierplatz Altona on the VfB Leipzig page. The club moved to the AFC-Kampfbahn in 1909."
+  },
+  {
+    "id": "afc-kampfbahn-altona",
+    "name": "AFC-Kampfbahn (Altona)",
+    "description": "Altona 93 ground since 1909, renamed Adolf-Jäger-Kampfbahn in 1944.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Altonaer_FC_93"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read.",
+    "opened": 1909
+  },
+  {
+    "id": "weidenpescher-park-cologne",
+    "name": "Weidenpescher Park (Cologne-Weidenpesch)",
+    "description": "Cologne racecourse used for football; staged the German championship finals of 11 June 1905 (Union 92 Berlin 2-0 Karlsruher FV, 3,500) and 15 May 1910 (Karlsruher FV 1-0 a.e.t. Holstein Kiel, 5,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_German_football_championship",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_German_football_championship"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read."
+  },
+  {
+    "id": "platz-an-der-ziegelgasse-nuremberg",
+    "name": "Platz an der Ziegelgasse (Nuremberg)",
+    "description": "Nuremberg sports ground; staged the 1906 final, VfB Leipzig 2-1 1. FC Pforzheim, 27 May 1906 (1,100).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_German_football_championship"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read."
+  },
+  {
+    "id": "mfg-1896-sportplatz-mannheim",
+    "name": "MFG 1896-Sportplatz (Mannheim)",
+    "description": "Ground of Mannheimer FG 1896; staged the 1907 final, Freiburger FC 3-1 Viktoria 89 Berlin, 19 May 1907 (3,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_German_football_championship"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read."
+  },
+  {
+    "id": "germania-sportplatz-tempelhof",
+    "name": "Germania-Sportplatz (Tempelhof, Berlin)",
+    "description": "Ground of BFC Germania 1888 in Tempelhof; staged the 1908 final, Viktoria 89 Berlin 3-1 Stuttgarter Kickers, 7 June 1908 (4,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_German_football_championship",
+      "https://en.wikipedia.org/wiki/BFC_Germania_1888"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read."
+  },
+  {
+    "id": "schlesien-sportplatz-breslau",
+    "name": "Schlesien-Sportplatz (Breslau)",
+    "description": "Ground of Schlesien Breslau; staged the 1909 final, Phönix Karlsruhe 4-2 Viktoria 89 Berlin, 30 May 1909 (1,500).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_German_football_championship"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read."
+  },
+  {
+    "id": "sportplatz-hygieneausstellung-dresden",
+    "name": "Sportplatz an der Hygieneausstellung (Dresden)",
+    "description": "Dresden ground (now the Rudolf-Harbig-Stadion); staged the 1911 final, Viktoria 89 Berlin 3-1 VfB Leipzig, 4 June 1911 (12,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_German_football_championship"
+    ],
+    "notes": "The page says \"now the Rudolf-Harbig-Stadion\"; the Güntzwiesen is the Dresden ground of the 1911 international v Austria per the results page, not necessarily the same."
+  },
+  {
+    "id": "victoria-sportplatz-hamburg-hoheluft",
+    "name": "Victoria-Sportplatz / Stadion Hoheluft (Hamburg)",
+    "description": "Hamburg ground of SC Victoria on the Hoheluft; staged the 1912 final, Holstein Kiel 1-0 Karlsruher FV, 26 May 1912 (9,000), and internationals v Sweden (29 Oct 1911) and v Denmark (26 Oct 1913).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_German_football_championship",
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read."
+  },
+  {
+    "id": "mtv-1879-platz-munich",
+    "name": "MTV 1879-Platz (Munich)",
+    "description": "Ground of Männer-Turn-Verein München 1879; staged the 1913 final, VfB Leipzig 3-1 Duisburger SV, 11 May 1913 (5,000), and Germany v Hungary on 17 Dec 1911.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_German_football_championship",
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read."
+  },
+  {
+    "id": "viktoria-platz-magdeburg",
+    "name": "Viktoria-Platz (Magdeburg)",
+    "description": "Ground of Viktoria 96 Magdeburg; staged the 1914 final, SpVgg Fürth 3-2 a.e.t. VfB Leipzig, 31 May 1914 (6,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_German_football_championship"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read."
+  },
+  {
+    "id": "sportpark-ronhof-fuerth",
+    "name": "Sportpark Ronhof (Fürth)",
+    "description": "Ground built by SpVgg Fürth in 1910, then the biggest stadium in Germany.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SpVgg_Greuther_F%C3%BCrth"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read.",
+    "opened": 1910
+  },
+  {
+    "id": "ffc-platz-schwarzwaldstrasse-freiburg",
+    "name": "FFC-Platz (Schwarzwaldstraße, Freiburg)",
+    "description": "Freiburger FC ground on the Schwarzwaldstraße, eastern edge of Freiburg, used from 1898; staged Germany v Switzerland on 18 May 1913 (1-2, 10,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Freiburger_FC",
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read.",
+    "opened": 1898
+  },
+  {
+    "id": "viktoria-platz-mariendorf-berlin",
+    "name": "Viktoria-Platz (Mariendorf, Berlin)",
+    "description": "Viktoria 89 Berlin field in Berlin-Mariendorf; staged Germany v England Amateurs on 20 Apr 1908 (1-5, 6,000) and 21 Mar 1913 (0-3, 17,000). Union 92 also used a Mariendorf ground (Germany 2-2 England Amateurs, 14 Apr 1911, 10,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read."
+  },
+  {
+    "id": "telegrafenkaserne-karlsruhe",
+    "name": "KFV ground at the Telegrafenkaserne (Karlsruhe)",
+    "description": "Karlsruher FV ground; staged Germany 1-0 Switzerland on 4 Apr 1909 (Kipp 38, 7,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)",
+      "https://en.wikipedia.org/wiki/Karlsruher_FV"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read."
+  },
+  {
+    "id": "kickers-stadion-degerloch-stuttgart",
+    "name": "Kickers-Stadion Degerloch (Stuttgart)",
+    "description": "Stuttgarter Kickers ground; staged Germany 6-2 Switzerland on 26 Mar 1911 (8,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Germany_national_football_team_results_(1908%E2%80%931929)"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read."
+  },
+  {
+    "id": "schebera-sportplatz-berlin",
+    "name": "Schebera-Sportplatz (Gesundbrunnen, Berlin)",
+    "description": "Hertha 92 ground in Gesundbrunnen after leaving the Exer on Schönhauser Allee in 1904.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hertha_BSC"
+    ],
+    "notes": "Capacity, coordinates and exact opening not on the pages read.",
+    "opened": 1904
   }
 ]

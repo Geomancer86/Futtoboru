@@ -4019,5 +4019,256 @@
       "https://en.wikipedia.org/wiki/U.C._Sampdoria"
     ],
     "notes": "Genoese district; Sampierdarenese (football from 1899) lost 7-0 to Genoa in 1900. Coordinates not read."
+  },
+  {
+    "id": "karlsruhe",
+    "name": "Karlsruhe",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1040",
+      "https://en.wikipedia.org/wiki/Karlsruher_FV"
+    ],
+    "notes": "Home of Karlsruher FV (1891), Phönix (1894) and the International Football Club (1889); 1910 German champion. Population not read.",
+    "lat": 49.01667,
+    "lon": 8.4
+  },
+  {
+    "id": "freiburg-im-breisgau",
+    "name": "Freiburg im Breisgau",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2833",
+      "https://en.wikipedia.org/wiki/Freiburger_FC"
+    ],
+    "notes": "Freiburger FC, 1907 German champion. Population not read.",
+    "lat": 47.995,
+    "lon": 7.85
+  },
+  {
+    "id": "leipzig",
+    "name": "Leipzig",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2079",
+      "https://en.wikipedia.org/wiki/VfB_Leipzig"
+    ],
+    "notes": "DFB founded here 28 January 1900; VfB Leipzig, champion 1903, 1906, 1913. Population not read.",
+    "lat": 51.34063,
+    "lon": 12.37473
+  },
+  {
+    "id": "kiel",
+    "name": "Kiel",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1707",
+      "https://en.wikipedia.org/wiki/Holstein_Kiel"
+    ],
+    "notes": "Holstein Kiel, 1912 German champion. Population not read.",
+    "lat": 54.32333,
+    "lon": 10.13944
+  },
+  {
+    "id": "fuerth",
+    "name": "Fürth",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3075",
+      "https://en.wikipedia.org/wiki/SpVgg_Greuther_F%C3%BCrth"
+    ],
+    "notes": "SpVgg Fürth, 1914 German champion. Population not read.",
+    "lat": 49.47833,
+    "lon": 10.99028
+  },
+  {
+    "id": "nuremberg",
+    "name": "Nuremberg",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2090",
+      "https://en.wikipedia.org/wiki/1._FC_N%C3%BCrnberg"
+    ],
+    "notes": "1. FC Nürnberg (1900); 1906 final venue. Population not read.",
+    "lat": 49.45389,
+    "lon": 11.0775
+  },
+  {
+    "id": "hamburg",
+    "name": "Hamburg",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1055"
+    ],
+    "notes": "Hamburg-Altona; SC Germania 1887, Hamburger SC 1888, Victoria; 1912 final venue. 1910 census population 931035 (Wikidata).",
+    "lat": 53.55,
+    "lon": 10.0,
+    "population": {
+      "count": 705738,
+      "year": 1900
+    }
+  },
+  {
+    "id": "altona",
+    "name": "Altona",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Altona,_Hamburg"
+    ],
+    "notes": "Prussian town beside Hamburg (Schleswig-Holstein province from 1867), independent borough until 1937-38; Altonaer FC 93; 1903 final venue. Population around 1900 not on the page.",
+    "lat": 53.55,
+    "lon": 9.933
+  },
+  {
+    "id": "cologne",
+    "name": "Cologne",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q365"
+    ],
+    "notes": "Weidenpescher Park finals 1905 and 1910. Population not read.",
+    "lat": 50.94222,
+    "lon": 6.95778
+  },
+  {
+    "id": "mannheim",
+    "name": "Mannheim",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2119"
+    ],
+    "notes": "1907 final venue. Population not read.",
+    "lat": 49.48778,
+    "lon": 8.46611
+  },
+  {
+    "id": "breslau",
+    "name": "Breslau",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1799"
+    ],
+    "notes": "Silesian capital (Wroclaw today); Schlesien Breslau, VfR Breslau; 1909 final venue. Population not read.",
+    "lat": 51.11,
+    "lon": 17.0325
+  },
+  {
+    "id": "dresden",
+    "name": "Dresden",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1731"
+    ],
+    "notes": "Dresden English Football Club (1874, first modern club in Germany); 1911 final and 1911 FIFA Congress. 1910 population 548308 (Wikidata).",
+    "lat": 51.04933,
+    "lon": 13.73814,
+    "population": {
+      "count": 396146,
+      "year": 1900
+    }
+  },
+  {
+    "id": "magdeburg",
+    "name": "Magdeburg",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1733"
+    ],
+    "notes": "Viktoria 96 Magdeburg; 1914 final venue. Population not read.",
+    "lat": 52.13159,
+    "lon": 11.63996
+  },
+  {
+    "id": "munich",
+    "name": "Munich",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1726"
+    ],
+    "notes": "1913 final venue. Population not read.",
+    "lat": 48.1375,
+    "lon": 11.575
+  },
+  {
+    "id": "pforzheim",
+    "name": "Pforzheim",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3046",
+      "https://en.wikipedia.org/wiki/1._FC_Pforzheim"
+    ],
+    "notes": "1. FC Pforzheim, 1906 finalist. Population not read.",
+    "lat": 48.89088,
+    "lon": 8.70295
+  },
+  {
+    "id": "stuttgart",
+    "name": "Stuttgart",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1022",
+      "https://en.wikipedia.org/wiki/Stuttgarter_Kickers"
+    ],
+    "notes": "Stuttgarter Kickers, 1908 finalist. Population not read.",
+    "lat": 48.7775,
+    "lon": 9.18
+  },
+  {
+    "id": "duisburg",
+    "name": "Duisburg",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2100",
+      "https://en.wikipedia.org/wiki/MSV_Duisburg"
+    ],
+    "notes": "Duisburger SV, 1913 finalist. Population not read.",
+    "lat": 51.43222,
+    "lon": 6.76111
+  },
+  {
+    "id": "kassel",
+    "name": "Kassel",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2865"
+    ],
+    "notes": "Casseler FV; the cancelled 1904 final was set for Kassel. Population not read.",
+    "lat": 51.31578,
+    "lon": 9.49792
   }
 ]
