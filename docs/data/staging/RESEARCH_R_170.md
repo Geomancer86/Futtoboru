@@ -27,3 +27,14 @@ Every league table with W/D/L printed was checked (W+D+L = P, points by the 2-1-
 1. Paraguay 1962 (and a Paraguay 1959 table), the Taça Brasil zone rounds, the 1960 Taça second leg; RSSSF for the Paraguay tables and Libertadores 1960-61 line-ups beyond the finals.
 2. Club records and es/pt histories for Bahia, Jorge Wilstermann, Sud América, Sport Recife, Náutico, Santa Cruz, Universidad Católica 1961-62, Emelec, Barcelona, Millonarios 1960-62 plus births of the Brazilian mononyms through the pt Wikipedia pages.
 3. The Copa Libertadores 1962 group matches' scorers and referees, the 1963 start (Santos 1963, Boca Juniors 1963 final), Copa América 1963 (Bolivia) and Argentina's 1962-63 internationals.
+
+## Fold (R-170, 2026-12-02)
+- `incoming/R-170/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 133 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 222 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1959/squads.json`: 58 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1960/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1961/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1962/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

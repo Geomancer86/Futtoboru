@@ -5440,5 +5440,16 @@
     ],
     "notes": "R-167: 1958 World Cup venue in Västerås; capacity 10,000 as the 1958 FIFA World Cup page prints it for the tournament (not a club figure); no coordinates read unless stated.",
     "capacity": 10000
+  },
+  {
+    "id": "estadio-modelo-alberto-spencer-guayaquil",
+    "name": "Estadio Modelo Alberto Spencer",
+    "description": "Guayaquil stadium, venue of the extra 1959 South American Championship (5-25 December 1959, Uruguay champions).",
+    "ownedByClub": false,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1959_(Ecuador)"
+    ],
+    "notes": "R-170: capacity 42,000 as the es.wikipedia page prints it for the 1959 tournament (not a club figure); no coordinates or opening date read.",
+    "capacity": 42000
   }
 ]
