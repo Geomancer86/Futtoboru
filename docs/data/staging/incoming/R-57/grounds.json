@@ -1,0 +1,38 @@
+[
+  {
+    "id": "estadio-general-severiano-rio",
+    "name": "Estádio General Severiano",
+    "opened": 1913,
+    "ownedByClub": true,
+    "description": "Botafogo's ground in the Botafogo district of Rio de Janeiro, next to the club's seat in Rua General Severiano. The field was built in 1912 and opened on 13 May 1913 with Botafogo 1-0 Flamengo in the Carioca (3,000 present, first goal by Mimi Sodré). Rebuilt in concrete in 1938. Flamengo clinched its first Carioca title there on 15 Nov 1914 (2-1 v Fluminense).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Est%C3%A1dio_General_Severiano",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1914"
+    ],
+    "notes": "R-57: capacity 20,000 (record, 1948) is a later figure, not staged for 1913. Owned by the club per the page; no rent."
+  },
+  {
+    "id": "chacara-da-floresta-ponte-grande-sao-paulo",
+    "name": "Chácara da Floresta (Ponte Grande)",
+    "opened": 1914,
+    "ownedByClub": false,
+    "description": "Field in the Chácara da Floresta near Ponte Grande, São Paulo, the home listed for Associação Atlética São Bento (founded 1914, Estádio da Ponte Grande) and, after Avenida Angélica, for Athletica das Palmeiras. Corinthians leased land at Ponte Grande in 1916 (stadium inaugurated 17 Mar 1918).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_S%C3%A3o_Bento_(S%C3%A3o_Paulo)",
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_das_Palmeiras",
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_Sport_Club_Corinthians_Paulista"
+    ],
+    "notes": "R-57: opening year 1914 is a placeholder (first use by São Bento); the Palmeiras article gives no date for its move there. Capacity and rent not found."
+  },
+  {
+    "id": "campo-do-lenheiro-sao-paulo",
+    "name": "Campo do Lenheiro",
+    "opened": 1910,
+    "ownedByClub": false,
+    "description": "Várzea field in São Paulo where Corinthians won its first home match, 2-0 v Estrela Polar on 14 Sep 1910 (first goal by Luiz Fabbi).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_Sport_Club_Corinthians_Paulista"
+    ],
+    "notes": "R-57: location within the city not given by the page; opening year is the first recorded Corinthians use."
+  }
+]

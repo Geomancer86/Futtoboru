@@ -1,0 +1,39 @@
+[
+  {
+    "club": "sao-paulo-athletic-club",
+    "players": [
+      "herbert-boyes-1865"
+    ],
+    "notes": "R-57: Herbert Boyes, joint top scorer of the 1910 Paulista (10 goals)."
+  },
+  {
+    "club": "athletica-das-palmeiras-sao-paulo",
+    "players": [
+      "eurico-palmeiras-1865"
+    ],
+    "notes": "R-57: Eurico, joint top scorer (10) of the 1910 Paulista (champion)."
+  },
+  {
+    "club": "clube-athletico-paulistano",
+    "players": [
+      "rubens-salles-1891"
+    ],
+    "notes": "R-57: Rubens Sales, joint top scorer (10) of the 1910 Paulista."
+  },
+  {
+    "club": "club-athletico-ypiranga-sao-paulo",
+    "players": [
+      "arthur-friedenreich-1892"
+    ],
+    "notes": "R-57: Friedenreich on loan to Ypiranga in 1910."
+  },
+  {
+    "club": "botafogo-football-club",
+    "players": [
+      "abelardo-de-lamare-1892",
+      "decio-viccari-1865",
+      "mimi-sodre-1892"
+    ],
+    "notes": "R-57: Botafogo scorers named in the 25 Sep 1910 decider (6-1 v Fluminense): Abelardo de Lamare (22 goals, league top scorer), Décio Viccari, Mimi Sodré."
+  }
+]

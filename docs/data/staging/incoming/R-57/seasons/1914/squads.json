@@ -1,0 +1,67 @@
+[
+  {
+    "club": "fluminense-football-club",
+    "players": [
+      "marcos-carneiro-de-mendonca-1894",
+      "oswaldo-gomes-1865",
+      "henry-welfare-1888",
+      "barto-fluminense-1865",
+      "pernambuco-fluminense-1865"
+    ],
+    "notes": "R-57: clubs as printed on the match pages: Marcos and Oswaldo Gomes in the 21 Jul 1914 Brazil XI; Bartô and Pernambuco in the 27 Sep Copa Roca XI; Welfare top scorer of the 1914 Carioca (14). Not a full squad."
+  },
+  {
+    "club": "clube-de-regatas-do-flamengo",
+    "players": [
+      "pindaro-de-carvalho-rodrigues-1892",
+      "emmanuel-augusto-nery-1892"
+    ],
+    "notes": "R-57: Píndaro and Nery, both printed as Flamengo men in the 21 Jul 1914 XI and the Copa Roca XI."
+  },
+  {
+    "club": "botafogo-football-club",
+    "players": [
+      "rolando-de-lamare-1888",
+      "abelardo-de-lamare-1892"
+    ],
+    "notes": "R-57: Rolando and Abelardo de Lamare, Botafogo men in the 21 Jul 1914 XI."
+  },
+  {
+    "club": "america-football-club-rio",
+    "players": [
+      "osman-medeiros-1865"
+    ],
+    "notes": "R-57: Osman (America FC), scorer in the 21 Jul 1914 match."
+  },
+  {
+    "club": "associacao-atletica-sao-bento-sao-paulo",
+    "players": [
+      "sylvio-lagreca-1895"
+    ],
+    "notes": "R-57: Lagreca (AA São Bento) in the 21 Jul and 27 Sep 1914 XIs."
+  },
+  {
+    "club": "clube-athletico-paulistano",
+    "players": [
+      "rubens-salles-1891",
+      "adolpho-millon-junior-1895",
+      "arnaldo-silveyra-paulistano-1865"
+    ],
+    "notes": "R-57: Rubens Salles (21 Jul and 27 Sep 1914), Millon and Arnaldo (27 Sep Copa Roca XI) as printed Paulistano on the Copa Roca page; Millon is a Santos FC founder elsewhere (conflict)."
+  },
+  {
+    "club": "club-athletico-ypiranga-sao-paulo",
+    "players": [
+      "arthur-friedenreich-1892",
+      "xavier-camargo-1895"
+    ],
+    "notes": "R-57: Friedenreich (APEA top scorer 12) and Formiga (Xavier Camargo) printed as Ypiranga in the 21 Jul 1914 XI."
+  },
+  {
+    "club": "sport-club-corinthians-paulista",
+    "players": [
+      "neco-corinthians-1865"
+    ],
+    "notes": "R-57: Neco, top scorer of the 1914 LPF (12 goals)."
+  }
+]
