@@ -36,3 +36,18 @@ Not found (404): English "Viareggio Charter", "Coppa Federale", "1915-16 Coppa F
 1. Italian-language line-ups and squads for the finals 1920-26 (Pro Vercelli 1921, Bologna 1925, Juventus 1926) and Italy XIs 1920-26 (RSSSF, if reachable).
 2. Italy 1926-1935: Divisione Nazionale clubs, foreign players (Hirzer, Schiavio era), Serie A 1929-30 creation, Italy's 1934 World Cup squad.
 3. Wartime football 1915-19 (Coppa Federale, Coppa Mauro, Torneo Benefico) and clubs' war dead (Gnecco, Casanova).
+
+## Fold (R-107, 2026-12-02)
+- `incoming/R-107/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 62 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 128 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1914-15/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1915-16/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919-20/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1920-21/squads.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1921-22/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1923-24/squads.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

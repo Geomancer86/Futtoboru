@@ -100776,5 +100776,1744 @@
       "https://en.wikipedia.org/wiki/Herbert_Chapman"
     ],
     "notes": "R-106: non-player (manager), born Kiveton Park near Rotherham 19 January 1878, died Hendon 6 January 1934 (pneumonia). Played for Kiveton Park, Ashton North End, Stalybridge Rovers, Rochdale, Grimsby, Swindon, Sheppey United, Worksop, Northampton Town, Sheffield United, Notts County, Tottenham Hotspur. Manager: Northampton Town 1907-12 (Southern League 1908-09), Leeds City 1912-18 (left Dec 1918; the club was expelled over illegal payments; his ban was overturned on appeal), Huddersfield Town 1921-25 (FA Cup 1922, First Division 1923-24 and 1924-25), Arsenal June 1925-1934 (First Division 1930-31 and 1932-33, FA Cup 1930, Charity Shields 1930, 1931, 1933). Joined Arsenal in June 1925 after the club advertised for a manager, for 2,000 pounds a year, double his Huddersfield pay. He is NOT the manager of Huddersfield's 1925-26 title (Cecil Potter)."
+  },
+  {
+    "id": "adevildo-de-marchi-1894",
+    "firstName": "Adevildo",
+    "lastName": "De Marchi",
+    "born": "1894-03-16",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adevildo_De_Marchi",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "adolfo-baloncieri-1897",
+    "firstName": "Adolfo",
+    "lastName": "Baloncieri",
+    "born": "1897-07-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adolfo_Baloncieri",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: Wikidata holds both 27 April and 27 July 1897; 27 July from the 1920 and 1924 Olympic squad pages. Alessandria 1920 and 1924, scored v Egypt (1920) and v Luxembourg (1924); later Torino."
+  },
+  {
+    "id": "adolfo-gnecco-1891",
+    "firstName": "Adolfo",
+    "lastName": "Gnecco",
+    "born": "1891-04-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "agostino-fossati-1865",
+    "firstName": "Agostino",
+    "lastName": "Fossati",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "alessandro-beltrame-1902",
+    "firstName": "Alessandro",
+    "lastName": "Beltrame",
+    "born": "1902-08-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "alessandro-magni-1894",
+    "firstName": "Alessandro",
+    "lastName": "Magni",
+    "born": "1894",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article. Year only: Wikidata gives a 1 January or a conflicting date."
+  },
+  {
+    "id": "alessandro-milesi-1897",
+    "firstName": "Alessandro",
+    "lastName": "Milesi",
+    "born": "1897-02-09",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "alessandro-scarioni-1889",
+    "firstName": "Alessandro",
+    "lastName": "Scarioni",
+    "born": "1889-03-08",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alessandro_Scarioni",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "amedeo-guarnieri-1890",
+    "firstName": "Amedeo",
+    "lastName": "Guarnieri",
+    "born": "1890-12-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "amilcare-pizzi-1891",
+    "firstName": "Amilcare",
+    "lastName": "Pizzi",
+    "born": "1891-01-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amilcare_Pizzi",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "amleto-balloni-1865",
+    "firstName": "Amleto",
+    "lastName": "Balloni",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "angelo-fabbri-1898",
+    "firstName": "Angelo",
+    "lastName": "Fabbri",
+    "born": "1898-03-30",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "angelo-schiavio-1905",
+    "firstName": "Angelo",
+    "lastName": "Schiavio",
+    "born": "1905-10-15",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Angelo_Schiavio"
+    ],
+    "notes": "R-107: Bologna forward; scored 2 v Yugoslavia (1925) and v Switzerland (1926) for Italy, 28 goals in 1925-26 (second behind Hirzer), 16 in 1924-25."
+  },
+  {
+    "id": "anselmo-greppi-1865",
+    "firstName": "Anselmo",
+    "lastName": "Greppi",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "antonio-bruna-1895",
+    "firstName": "Antonio",
+    "lastName": "Bruna",
+    "born": "1895-02-14",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antonio_Bruna",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "antonio-fayenz-1899",
+    "firstName": "Antonio",
+    "lastName": "Fayenz",
+    "born": "1899-11-02",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antonio_Fayenz",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "antonio-janni-1904",
+    "firstName": "Antonio",
+    "lastName": "Janni",
+    "born": "1904-09-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antonio_Janni",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "aristodemo-santamaria-1892",
+    "firstName": "Aristodemo",
+    "lastName": "Santamaria",
+    "born": "1892-02-09",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aristodemo_Santamaria",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "armando-gambuti-1896",
+    "firstName": "Armando",
+    "lastName": "Gambuti",
+    "born": "1896-09-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "arrigo-gandolfi-1865",
+    "firstName": "Arrigo",
+    "lastName": "Gandolfi",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "attilio-colombo-1887",
+    "firstName": "Attilio",
+    "lastName": "Colombo",
+    "born": "1887-04-17",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "augusto-bergamino-1898",
+    "firstName": "Augusto",
+    "lastName": "Bergamino",
+    "born": "1898-07-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Augusto_Bergamino",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "augusto-gaetano-avanzini-1865",
+    "firstName": "Augusto Gaetano",
+    "lastName": "Avanzini",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "benedetto-santamaria-1865",
+    "firstName": "Benedetto",
+    "lastName": "Santamaria",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "carletto-gambarotta-1901",
+    "firstName": "Carletto",
+    "lastName": "Gambarotta",
+    "born": "1901-10-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "carlo-bozzi-1896",
+    "firstName": "Carlo",
+    "lastName": "Bozzi",
+    "born": "1896-04-14",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "carlo-cevenini-1865",
+    "firstName": "Carlo",
+    "lastName": "Cevenini",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "carlo-ferrari-1865",
+    "firstName": "Carlo",
+    "lastName": "Ferrari",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "cesare-cevenini-1899",
+    "firstName": "Cesare",
+    "lastName": "Cevenini",
+    "born": "1899-07-18",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "cesare-lovati-1891",
+    "firstName": "Cesare",
+    "lastName": "Lovati",
+    "born": "1891-12-25",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cesare_Lovati",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-107: Wikidata says 25 December 1891; the 1920 Olympic squad page prints 25 December 1894 (conflict, Wikidata used). Milan midfielder (and goalkeeper later), 3 caps by 1920."
+  },
+  {
+    "id": "cesare-martin-1901",
+    "firstName": "Cesare",
+    "lastName": "Martin",
+    "born": "1901-05-14",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cesare_Martin",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "claudio-casanova-1895",
+    "firstName": "Claudio",
+    "lastName": "Casanova",
+    "born": "1895-10-21",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claudio_Casanova",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "daniele-moruzzi-1900",
+    "firstName": "Daniele",
+    "lastName": "Moruzzi",
+    "born": "1900-03-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "dante-raineri-1899",
+    "firstName": "Dante",
+    "lastName": "Raineri",
+    "born": "1899-06-01",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "dante-silvestri-1900",
+    "firstName": "Dante",
+    "lastName": "Silvestri",
+    "born": "1900",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article. Year only: Wikidata gives a 1 January or a conflicting date."
+  },
+  {
+    "id": "delfo-bellini-1900",
+    "firstName": "Delfo",
+    "lastName": "Bellini",
+    "born": "1900-01-13",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Delfo_Bellini",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "domenico-alice-1865",
+    "firstName": "Domenico",
+    "lastName": "Alice",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "domenico-sedino-1897",
+    "firstName": "Domenico",
+    "lastName": "Sedino",
+    "born": "1897-12-16",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "edoardo-catto-1900",
+    "firstName": "Edoardo",
+    "lastName": "Catto",
+    "born": "1900-09-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edoardo_Catto",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "edoardo-mariani-1893",
+    "firstName": "Edoardo",
+    "lastName": "Mariani",
+    "born": "1893-03-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edoardo_Mariani",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "egidio-bertazzoni-1865",
+    "firstName": "Egidio",
+    "lastName": "Bertazzoni",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "egidio-rovelli-1894",
+    "firstName": "Egidio",
+    "lastName": "Rovelli",
+    "born": "1894-05-11",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "emilio-agradi-1895",
+    "firstName": "Emilio",
+    "lastName": "Agradi",
+    "born": "1895-07-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emilio_Agradi",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "emilio-badini-1897",
+    "firstName": "Emilio",
+    "lastName": "Badini",
+    "born": "1897-08-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emilio_Badini",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "emilio-bonato-1897",
+    "firstName": "Emilio",
+    "lastName": "Bonato",
+    "born": "1897",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article. Year only: Wikidata gives a 1 January or a conflicting date."
+  },
+  {
+    "id": "emilio-cazzaniga-1865",
+    "firstName": "Emilio",
+    "lastName": "Cazzaniga",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "emilio-savino-1899",
+    "firstName": "Emilio",
+    "lastName": "Savino",
+    "born": "1899-03-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "enio-moroni-1865",
+    "firstName": "Enio",
+    "lastName": "Moroni",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "enrico-sardi-1891",
+    "firstName": "Enrico",
+    "lastName": "Sardi",
+    "born": "1891-04-01",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enrico_Sardi",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "ermanno-aebi-1892",
+    "firstName": "Ermanno",
+    "lastName": "Aebi",
+    "born": "1892",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ermanno_Aebi",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: Wikidata holds 13 January and 22 November 1892; year only used. Inter forward, scored for Inter in the 1920 final and three goals in Italy's 9-4 v France (1920)."
+  },
+  {
+    "id": "erminio-brevedan-1893",
+    "firstName": "Erminio",
+    "lastName": "Brevedan",
+    "born": "1893-11-28",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "ernesto-morandi-1893",
+    "firstName": "Ernesto",
+    "lastName": "Morandi",
+    "born": "1893-12-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "ettore-leale-1896",
+    "firstName": "Ettore",
+    "lastName": "Leale",
+    "born": "1896-02-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ettore_Leale",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "ettore-neri-1896",
+    "firstName": "Ettore",
+    "lastName": "Neri",
+    "born": "1896-08-15",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "ettore-reynaudi-1895",
+    "firstName": "Ettore",
+    "lastName": "Reynaudi",
+    "born": "1895-11-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ettore_Reynaudi",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "felice-berardo-1888",
+    "firstName": "Felice",
+    "lastName": "Berardo",
+    "born": "1888-07-06",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Felice_Berardo",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "feliciano-monti-1902",
+    "firstName": "Feliciano",
+    "lastName": "Monti",
+    "born": "1902-12-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Feliciano_Monti",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "ferdinando-seriolo-1902",
+    "firstName": "Ferdinando",
+    "lastName": "Seriolo",
+    "born": "1902-03-30",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "francesco-costa-1888",
+    "firstName": "Francesco",
+    "lastName": "Costa",
+    "born": "1888-03-09",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "francesco-soldera-1892",
+    "firstName": "Francesco",
+    "lastName": "Soldera",
+    "born": "1892-12-28",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francesco_Soldera",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "franco-bontadini-1893",
+    "firstName": "Franco",
+    "lastName": "Bontadini",
+    "born": "1893-01-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Franco_Bontadini",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "fulvio-bernardini-1905",
+    "firstName": "Fulvio",
+    "lastName": "Bernardini",
+    "born": "1905-12-28",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fulvio_Bernardini"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "gaetano-grippi-1865",
+    "firstName": "Gaetano",
+    "lastName": "Grippi",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "gastone-baldi-1901",
+    "firstName": "Gastone",
+    "lastName": "Baldi",
+    "born": "1901-05-14",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gastone_Baldi",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "giacomo-rolla-1888",
+    "firstName": "Giacomo",
+    "lastName": "Rolla",
+    "born": "1888-01-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "giampiero-combi-1902",
+    "firstName": "Giampiero",
+    "lastName": "Combi",
+    "born": "1902-12-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: Wikidata label is 'Gianpiero Combi'; 20 December 1902 from the 1924 Olympic squad page; Juventus goalkeeper in the 1924 squad."
+  },
+  {
+    "id": "gino-mosca-1865",
+    "firstName": "Gino",
+    "lastName": "Mosca",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "giovanni-battista-bagnasco-1896",
+    "firstName": "Giovanni Battista",
+    "lastName": "Bagnasco",
+    "born": "1896",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article. Year only: Wikidata gives a 1 January or a conflicting date."
+  },
+  {
+    "id": "giovanni-battista-traverso-1892",
+    "firstName": "Giovanni Battista",
+    "lastName": "Traverso",
+    "born": "1892-06-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "giovanni-de-pra-1900",
+    "firstName": "Giovanni",
+    "lastName": "De Prà",
+    "born": "1900-06-28",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giovanni_De_Pr%C3%A0",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "giovanni-mazzoni-1865",
+    "firstName": "Giovanni",
+    "lastName": "Mazzoni",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "giuseppe-aliberti-1901",
+    "firstName": "Giuseppe",
+    "lastName": "Aliberti",
+    "born": "1901-03-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giuseppe_Aliberti",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "giuseppe-asti-1891",
+    "firstName": "Giuseppe",
+    "lastName": "Asti",
+    "born": "1891-07-31",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giuseppe_Asti",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "giuseppe-calvi-1901",
+    "firstName": "Giuseppe",
+    "lastName": "Calvi",
+    "born": "1901-05-21",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "giuseppe-della-valle-1899",
+    "firstName": "Giuseppe",
+    "lastName": "Della Valle",
+    "born": "1899-11-25",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giuseppe_Della_Valle",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: Wikidata holds 25 February and 25 November 1899; 25 November from the 1924 squad page. Bologna forward."
+  },
+  {
+    "id": "giuseppe-forlivesi-1894",
+    "firstName": "Giuseppe",
+    "lastName": "Forlivesi",
+    "born": "1894-03-28",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giuseppe_Forlivesi",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "giuseppe-fossati-1894",
+    "firstName": "Giuseppe",
+    "lastName": "Fossati",
+    "born": "1894-09-09",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "giuseppe-giaccone-1900",
+    "firstName": "Giuseppe",
+    "lastName": "Giaccone",
+    "born": "1900-09-09",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-107: Birth 9 September 1900 from the 1920 Olympic squad page (Juventus, 2 caps)."
+  },
+  {
+    "id": "giustiniano-marucco-1899",
+    "firstName": "Giustiniano",
+    "lastName": "Marucco",
+    "born": "1899-08-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giustiniano_Marucco",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "guglielmo-brezzi-1898",
+    "firstName": "Guglielmo",
+    "lastName": "Brezzi",
+    "born": "1898-12-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guglielmo_Brezzi",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "guido-aycard-1903",
+    "firstName": "Guido",
+    "lastName": "Aycard",
+    "born": "1903-10-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "guido-olivares-1900",
+    "firstName": "Guido",
+    "lastName": "Olivares",
+    "born": "1900-02-02",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "gustavo-francesconi-1900",
+    "firstName": "Gustavo",
+    "lastName": "Francesconi",
+    "born": "1900-10-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "gustavo-zacchi-1899",
+    "firstName": "Gustavo",
+    "lastName": "Zacchi",
+    "born": "1899-10-15",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "konrad-walter-herrmann-1886",
+    "firstName": "Konrad Walter",
+    "lastName": "Herrmann",
+    "born": "1886-11-25",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "leonida-bertucci-1865",
+    "firstName": "Leonida",
+    "lastName": "Bertucci",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "leopoldo-conti-1901",
+    "firstName": "Leopoldo",
+    "lastName": "Conti",
+    "born": "1901-04-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leopoldo_Conti",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "lorenzo-gaslini-1890",
+    "firstName": "Lorenzo",
+    "lastName": "Gaslini",
+    "born": "1890-03-02",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "louis-van-hege-1889",
+    "firstName": "Louis",
+    "lastName": "Van Hege",
+    "born": "1889-05-08",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Van_Hege",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "luigi-barbieri-1887",
+    "firstName": "Luigi",
+    "lastName": "Barbieri",
+    "born": "1887-02-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "luigi-benvenuto-1865",
+    "firstName": "Luigi",
+    "lastName": "Benvenuto",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "luigi-burlando-1899",
+    "firstName": "Luigi",
+    "lastName": "Burlando",
+    "born": "1899-01-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luigi_Burlando",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "luigi-crema-1865",
+    "firstName": "Luigi",
+    "lastName": "Crema",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "luigi-cusano-1904",
+    "firstName": "Luigi",
+    "lastName": "Cusano",
+    "born": "1904-05-06",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "luigi-magnano-1865",
+    "firstName": "Luigi",
+    "lastName": "Magnano",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "luigi-pettinelli-1865",
+    "firstName": "Luigi",
+    "lastName": "Pettinelli",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "luigi-vercelli-1865",
+    "firstName": "Luigi",
+    "lastName": "Vercelli",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "luigi-viterbo-1865",
+    "firstName": "Luigi",
+    "lastName": "Viterbo",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "marco-sala-1886",
+    "firstName": "Marco",
+    "lastName": "Sala",
+    "born": "1886-08-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marco_Sala_(footballer,_born_1886)",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "mario-ardissone-1900",
+    "firstName": "Mario",
+    "lastName": "Ardissone",
+    "born": "1900-10-09",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Ardissone",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "mario-barabino-1865",
+    "firstName": "Mario",
+    "lastName": "Barabino",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "mario-cevenini-1891",
+    "firstName": "Mario",
+    "lastName": "Cevenini",
+    "born": "1891-12-14",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "mario-costella-1893",
+    "firstName": "Mario",
+    "lastName": "Costella",
+    "born": "1893-05-14",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "mario-crespi-1865",
+    "firstName": "Mario",
+    "lastName": "Crespi",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "mario-magnozzi-1902",
+    "firstName": "Mario",
+    "lastName": "Magnozzi",
+    "born": "1902-03-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Magnozzi",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: Wikidata holds 10 and 20 March 1902; 20 March from the 1924 squad page. Livorno forward, top scorer of 1924-25 with 19."
+  },
+  {
+    "id": "mario-meneghetti-1893",
+    "firstName": "Mario",
+    "lastName": "Meneghetti",
+    "born": "1893-02-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Meneghetti",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "mario-parodi-1865",
+    "firstName": "Mario",
+    "lastName": "Parodi",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "mario-toselli-1865",
+    "firstName": "Mario",
+    "lastName": "Toselli",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "oreste-perfetti-1897",
+    "firstName": "Oreste",
+    "lastName": "Perfetti",
+    "born": "1897-12-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "oreste-vigano-1891",
+    "firstName": "Oreste",
+    "lastName": "Viganò",
+    "born": "1891-07-31",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "ottavio-barbieri-1899",
+    "firstName": "Ottavio",
+    "lastName": "Barbieri",
+    "born": "1899-04-10",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ottavio_Barbieri",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1923-1924",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "paolo-barboro-1865",
+    "firstName": "Paolo",
+    "lastName": "Barboro",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "paolo-scheidler-1891",
+    "firstName": "Paolo",
+    "lastName": "Scheidler",
+    "born": "1891-02-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paolo_Scheidler",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "pasquale-lissone-1865",
+    "firstName": "Pasquale",
+    "lastName": "Lissone",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "percy-walsingham-1888",
+    "firstName": "Percy",
+    "lastName": "Walsingham",
+    "born": "1888",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Percy_Walsingham",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited. Year only: Wikidata gives a 1 January or a conflicting date."
+  },
+  {
+    "id": "piero-campelli-1893",
+    "firstName": "Piero",
+    "lastName": "Campelli",
+    "born": "1893-12-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Piero_Campelli",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "pietro-pella-1894",
+    "firstName": "Pietro",
+    "lastName": "Pella",
+    "born": "1894",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article. Year only: Wikidata gives a 1 January or a conflicting date."
+  },
+  {
+    "id": "pio-ferraris-1899",
+    "firstName": "Pio",
+    "lastName": "Ferraris",
+    "born": "1899-05-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pio_Ferraris",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "rinaldo-olivazzo-1904",
+    "firstName": "Rinaldo",
+    "lastName": "Olivazzo",
+    "born": "1904-03-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "romolo-ferrario-1893",
+    "firstName": "Romolo",
+    "lastName": "Ferrario",
+    "born": "1893-01-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Milan_FBCC_season",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "ruggero-maineri-1892",
+    "firstName": "Ruggero",
+    "lastName": "Maineri",
+    "born": "1892-02-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "severino-rosso-1898",
+    "firstName": "Severino",
+    "lastName": "Rosso",
+    "born": "1898-12-13",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Severino_Rosso",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "silvio-dal-corso-1898",
+    "firstName": "Silvio",
+    "lastName": "Dal Corso",
+    "born": "1898-06-30",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Football_Club_Internazionale_1919-1920"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "silvio-stritzel-1893",
+    "firstName": "Silvio",
+    "lastName": "Stritzel",
+    "born": "1893-12-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); no English Wikipedia article."
+  },
+  {
+    "id": "tito-davanzelli-1865",
+    "firstName": "Tito",
+    "lastName": "Davanzelli",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://query.wikidata.org/",
+      "https://it.wikipedia.org/wiki/Genoa_Cricket_and_Football_Club_1914-1915"
+    ],
+    "notes": "R-107: named on the season pages cited; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality assumed Italian."
+  },
+  {
+    "id": "umberto-caligaris-1901",
+    "firstName": "Umberto",
+    "lastName": "Caligaris",
+    "born": "1901-07-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Umberto_Caligaris",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: birth from Wikidata (SPARQL, exact name + club in his team list); Wikipedia article cited."
+  },
+  {
+    "id": "virginio-rosetta-1902",
+    "firstName": "Virginio",
+    "lastName": "Rosetta",
+    "born": "1902-02-25",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Virginio_Rosetta",
+      "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1920_Summer_Olympics",
+      "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://en.wikipedia.org/wiki/Italy_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-107: Wikidata holds 24 and 25 February 1902; 25 February from the squad pages. Pro Vercelli in the 1920 squad (aged 18, uncapped), Juventus by 1924."
+  },
+  {
+    "id": "vittorio-pozzo-1886",
+    "firstName": "Vittorio",
+    "lastName": "Pozzo",
+    "born": "1886-03-02",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vittorio_Pozzo"
+    ],
+    "notes": "R-107: Head coach of the 1924 Olympic squad. Wikidata holds 2 and 12 March 1886; 2 March used."
   }
 ]

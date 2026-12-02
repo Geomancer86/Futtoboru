@@ -3419,6 +3419,133 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C."
       ]
+    },
+    "novese": {
+      "hook": "El club de Novi Ligure que ganó el título de la FIGC en 1921-22, el único año con dos campeonatos italianos.",
+      "history": [
+        "El US Novese se fundó en 1919 en Novi Ligure, en el Piamonte, y viste de blanco y celeste. Ganó la Promozione en 1920-21.",
+        "En 1921-22 los clubes más grandes dejaron la FIGC por la nueva Confederazione Calcistica Italiana, y la FIGC organizó su propio campeonato con el resto. El Novese ganó el Piamonte con 14 puntos y después su grupo de semifinales con 7. La final contra la Sampierdarenese fueron dos empates a cero, el 7 de mayo en Villa Scassi y el 14 de mayo en la Piazza d'Armi de Novi, y un desempate en Cremona que el Novese ganó 2-1 tras la prórroga (el 28 de mayo según la página del club, el 21 de mayo según la página inglesa de la temporada).",
+        "Fue el único título del club. Tras el compromiso Colombo jugó en la Liga Norte reunificada y terminó último de su grupo en 1923-24 con 14 puntos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/U.S.D._Novese",
+        "https://it.wikipedia.org/wiki/Unione_Sportiva_Novese_1921-1922",
+        "https://en.wikipedia.org/wiki/1921%E2%80%9322_Prima_Categoria"
+      ]
+    },
+    "us-livorno": {
+      "hook": "El club toscano que llegó a la final nacional de 1920 y la perdió contra el Inter.",
+      "history": [
+        "El Livorno se fundó el 15 de febrero de 1915. En 1919-20 ganó el grupo del Sur, venciendo 3-2 al Fortitudo Roma en Bolonia el 13 de junio de 1920, y después perdió la final nacional contra el Internazionale por 3-2 el 20 de junio, también en Bolonia (Magnozzi marcó para el Livorno).",
+        "En 1921 perdió la final del Sur ante su rival, el Pisa, por 1-0 el 3 de julio en Bolonia. En 1921-22 las páginas de la FIGC llaman al equipo Pro Livorno; ganó la Toscana con 15 puntos. En 1923-24 el Livorno compartió el tercer puesto del Grupo A con 27 puntos y en 1924-25 Mario Magnozzi fue máximo goleador de la liga con 19 goles."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/U.S._Livorno_1915",
+        "https://en.wikipedia.org/wiki/1919%E2%80%9320_Prima_Categoria",
+        "https://en.wikipedia.org/wiki/1920%E2%80%9321_Prima_Categoria",
+        "https://en.wikipedia.org/wiki/1924%E2%80%9325_Prima_Divisione"
+      ]
+    },
+    "calcio-padova": {
+      "hook": "Un club del Véneto que ganó su grupo del Norte en 1923 y fue tercero en la fase final.",
+      "history": [
+        "El Padova se fundó el 29 de enero de 1910 como ACP. Participó en los campeonatos de primera desde 1914-15 y logró su mejor puesto, el tercero, en 1922-23.",
+        "Ese año ganó el Grupo C con los mismos puntos que el Alessandria y se llevó el desempate por 2-1 tras la prórroga el 3 de junio de 1923 en Milán; en la fase final de cuatro equipos sumó dos puntos, detrás del Genoa y el Pro Vercelli. En 1923-24 fue segundo del Grupo A con 29 puntos; Fayenz y Monti pasaron del Padova a la selección olímpica de 1924."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Calcio_Padova",
+        "https://en.wikipedia.org/wiki/1922%E2%80%9323_Prima_Divisione",
+        "https://en.wikipedia.org/wiki/1923%E2%80%9324_Prima_Divisione",
+        "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+      ]
+    },
+    "us-alessandria": {
+      "hook": "Las camisetas grises del Alessandria, la casa de Baloncieri, fusionado en 1920.",
+      "history": [
+        "El Alessandria Foot-Ball Club se formó el 18 de febrero de 1912 por Enrico Bado, Amilcare Savojardo y Alfredo Ratti, con Ratti como primer presidente; ascendió de la Promozione de inmediato. El jugador y entrenador inglés George Arthur Smith, que llegó en 1913, formó a Adolfo Baloncieri y Carlo Carcano. En noviembre de 1920 se fusionó con el US Alessandria (fundado en 1915) y conservó la camiseta gris.",
+        "Tras perder la semifinal de 1919-20 contra el Genoa, el Alessandria ganó 4-0 al Modena un desempate el 3 de julio de 1921 en Milán, pero una semana después perdió 0-4 contra el Pro Vercelli. Baloncieri fue olímpico con el Alessandria en 1920 y 1924. En 1923-24 el club quedó quinto compartido del Grupo A con 26 puntos, y en 1925-26 ganó la ronda de clasificación para la División Nacional frente al Pisa, el Legnano, el Novara y el Mantova."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/U.S._Alessandria_Calcio_1912",
+        "https://en.wikipedia.org/wiki/1920%E2%80%9321_Prima_Categoria",
+        "https://en.wikipedia.org/wiki/1925%E2%80%9326_Prima_Divisione",
+        "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+      ]
+    },
+    "pisa-sc": {
+      "hook": "El Pisa, campeón del Sur en 1921 y derrotado por el Pro Vercelli en la final nacional.",
+      "history": [
+        "El Pisa Sporting Club se fundó en 1909. En 1920-21 venció 1-0 a su rival, el Livorno, en la final del Sur el 3 de julio de 1921 en Bolonia y llegó a la final nacional el 24 de julio en Turín, donde ganó el Pro Vercelli por 2-1.",
+        "En 1923-24 el Pisa terminó quinto del Grupo B con 22 puntos. Estuvo en el Grupo A de 1925-26 y descendió ese año."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pisa_S.C.",
+        "https://en.wikipedia.org/wiki/1920%E2%80%9321_Prima_Categoria",
+        "https://en.wikipedia.org/wiki/1923%E2%80%9324_Prima_Divisione",
+        "https://en.wikipedia.org/wiki/1925%E2%80%9326_Prima_Divisione"
+      ]
+    },
+    "modena-fc": {
+      "hook": "El amarillo y azul de Emilia, nacido en 1912 de una fusión y parte de la escisión de la CCI en 1921.",
+      "history": [
+        "El Modena se formó el 5 de abril de 1912 por la fusión del Audax Modena y la Associazione Studentesca del Calcio Modena, con camiseta amarilla y azul; su primer partido fue un amistoso contra el Venezia el 3 de noviembre de 1912 en la Piazza d'Armi.",
+        "En la Coppa Federale de guerra de 1915-16 el Modena quedó entre los primeros: la página del Milan sitúa al Milan primero y después al Juventus, el Modena y el Genoa, mientras que la página del Modena reclama la copa. En 1921 perdió 0-4 contra el Alessandria un desempate del Grupo B y en verano se puso del lado de la CCI contra la FIGC. En 1924-25 fue segundo del Grupo A."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Modena_F.C.",
+        "https://en.wikipedia.org/wiki/1915%E2%80%9316_Milan_FBCC_season",
+        "https://en.wikipedia.org/wiki/1920%E2%80%9321_Prima_Categoria",
+        "https://en.wikipedia.org/wiki/1924%E2%80%9325_Prima_Divisione"
+      ]
+    },
+    "spezia-calcio": {
+      "hook": "Un club ligur fundado por un banquero suizo, de primera en 1923 y campeón de la segunda categoría en 1926.",
+      "history": [
+        "El Spezia se fundó el 10 de octubre de 1906 por el banquero suizo Hermann Hurni, que había jugado en Londres con el equipo aficionado del Crystal Palace; las primeras camisetas fueron una equipación usada del Crystal Palace. El Stadio Alberto Picco es su casa desde 1919.",
+        "En 1923-24 el Spezia ganó con 10 puntos el desempate de clasificación y se salvó; en 1924-25 fue último del Grupo A y descendió, y en 1925-26 ganó la Seconda Divisione."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Spezia_Calcio",
+        "https://en.wikipedia.org/wiki/1923%E2%80%9324_Prima_Divisione",
+        "https://en.wikipedia.org/wiki/1924%E2%80%9325_Prima_Divisione"
+      ]
+    },
+    "ac-legnano": {
+      "hook": "El club lombardo que quedó fuera del campeonato de 1921 tras un desempate con el Torino.",
+      "history": [
+        "El Legnano se fundó en 1913 como Football Club Legnano; los presidentes Aldo Visconti y Eugenio Tosi lo dirigieron hasta 1916 y Antonio Bernocchi de 1917 a 1924. El Stadio Giovanni Mari es su campo desde 1921.",
+        "En 1920-21 el Legnano y el Torino terminaron igualados con 8 puntos en el Grupo C de semifinales; su desempate en Vercelli el 26 de junio de 1921 acabó 1-1 tras la prórroga y los dos clubes se retiraron y dimitieron de la FIGC. El portero Angelo Cameroni fue el primer internacional del Legnano, en 1920, y Luigi Allemandi jugó cuatro temporadas aquí desde 1921 antes de pasar al Juventus. El Legnano fue segundo del Grupo B en 1922-23, detrás del Genoa."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/A.C._Legnano",
+        "https://en.wikipedia.org/wiki/1920%E2%80%9321_Prima_Categoria",
+        "https://en.wikipedia.org/wiki/1922%E2%80%9323_Prima_Divisione"
+      ]
+    },
+    "novara-calcio": {
+      "hook": "Un club piamontés que envió a tres hombres a los Juegos Olímpicos de 1920.",
+      "history": [
+        "El Novara fecha su historia en diciembre de 1908, cuando ocho alumnos del Liceo Carlo Alberto formaron la Football Association Studenti; después los mejores hombres de varios clubes pequeños de Novara se unieron como Novara Calcio, que debutó en la liga el 3 de noviembre de 1912 con una derrota por 2-1 en Turín.",
+        "El Novara llegó a las semifinales del campeonato de 1914-15 en el Grupo B. Giustiniano Marucco, Mario Meneghetti y Ettore Reynaudi, tres de los convocados de Italia a los Juegos de Amberes 1920, jugaban entonces en el Novara, y en 1925-26 el club descendió de la máxima categoría."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Novara_F.C.",
+        "https://en.wikipedia.org/wiki/1914%E2%80%9315_Prima_Categoria",
+        "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+        "https://en.wikipedia.org/wiki/1925%E2%80%9326_Prima_Divisione"
+      ]
+    },
+    "fortitudo-roma": {
+      "hook": "El club romano que ganó la liga del Sur de la CCI en 1921-22 y perdió la final nacional por 2-8.",
+      "history": [
+        "El Fortitudo se fundó en 1908 en el barrio romano de Borgo, con sección de fútbol desde el principio. En 1919-20 perdió la final del Sur contra el Livorno por 3-2 en Bolonia (13 de junio de 1920).",
+        "En 1921-22 el Fortitudo ganó la liga del Sur del campeonato de la CCI y perdió la final nacional contra el Pro Vercelli por 2-8 en el global (0-3 el 11 de junio y 2-5 el 18 de junio de 1922). En 1926 se fusionó con el Pro Roma y el 7 de junio de 1927 el club se disolvió como uno de los tres clubes romanos que se fundieron en la AS Roma."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fortitudo-Pro_Roma_SGS",
+        "https://en.wikipedia.org/wiki/1921%E2%80%9322_Prima_Divisione",
+        "https://en.wikipedia.org/wiki/1919%E2%80%9320_Prima_Categoria"
+      ]
     }
   },
   "person": {
@@ -3563,6 +3690,41 @@
       "bio": "Gottfried Fuchs, nacido en Karlsruhe el 3 de mayo de 1889, fue un delantero centro del Karlsruher FV que ganó el título alemán de 1910. El 1 de julio de 1912 marcó diez goles en la victoria de Alemania por 16-0 sobre Rusia en los Juegos Olímpicos de Estocolmo, una marca que duró hasta 2001. Judío alemán, fue borrado de los registros de la DFB entre 1933 y 1945, salió de Alemania en 1937 y murió en Westmount, Quebec, el 25 de febrero de 1972.",
       "sources": [
         "https://en.wikipedia.org/wiki/Gottfried_Fuchs"
+      ]
+    },
+    "adolfo-baloncieri-1897": {
+      "bio": "Delantero del Alessandria y más tarde del Torino, nacido el 27 de julio de 1897. Marcó contra Egipto en los Juegos de Amberes 1920 y contra Luxemburgo en los de París 1924, y fue cuarto en la clasificación de goleadores de 1923-24 con 15 goles.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adolfo_Baloncieri",
+        "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics",
+        "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics",
+        "https://en.wikipedia.org/wiki/1923%E2%80%9324_Prima_Divisione"
+      ]
+    },
+    "virginio-rosetta-1902": {
+      "bio": "Defensa nacido el 25 de febrero de 1902. Estuvo en la selección olímpica italiana de 1920 como jugador del Pro Vercelli a los 18 años, sin ser internacional, y en la de 1924 como jugador del Juventus, que fue campeón en 1926.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Virginio_Rosetta",
+        "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+        "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+        "https://en.wikipedia.org/wiki/1925%E2%80%9326_Prima_Divisione"
+      ]
+    },
+    "angelo-schiavio-1905": {
+      "bio": "Delantero del Bologna nacido el 15 de octubre de 1905. Marcó 16 goles de liga en la temporada del título de 1925 y 28 en 1925-26, segundo tras Hirzer, y marcó dos veces con Italia contra Yugoslavia en noviembre de 1925 y una contra Suiza en mayo de 1926.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Angelo_Schiavio",
+        "https://en.wikipedia.org/wiki/1924%E2%80%9325_Prima_Divisione",
+        "https://en.wikipedia.org/wiki/1925%E2%80%9326_Prima_Divisione",
+        "https://en.wikipedia.org/wiki/Italy_national_football_team_results_(1910%E2%80%931929)"
+      ]
+    },
+    "vittorio-pozzo-1886": {
+      "bio": "Nacido el 2 de marzo de 1886, antiguo jugador del Torino. Redactó en 1921 el plan de reforma que los clubes pequeños rechazaron y que llevó a la escisión de la CCI, y dirigió a Italia en los Juegos de París 1924 (derrota en cuartos contra Suiza).",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vittorio_Pozzo",
+        "https://en.wikipedia.org/wiki/1921%E2%80%9322_Prima_Categoria",
+        "https://en.wikipedia.org/wiki/Football_at_the_1924_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
       ]
     }
   }
