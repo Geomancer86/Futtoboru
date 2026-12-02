@@ -198,14 +198,23 @@ public final class CommitteeManager {
     /**
      * FIX-RED2: every club's committee, made at the new game's setup and on loading a save without one, so no vote
      * ever falls on a club with no committee. The same seeded forks as {@link #ensure}: the members are those the
-     * club's first day would make.
+     * club's first day would make. A committee with no members is seated again (FIX-RED3), with a warning.
      */
     public static void ensureAll(SaveGame game, RandomSource root) {
         if (game == null || game.getGameDate() == null || game.getAllClubs() == null || root == null) {
             return;
         }
         for (Club club : game.getAllClubs()) {
-            if (club != null) {
+            if (club == null) {
+                continue;
+            }
+            ClubCommittee c = club.getCommittee();
+            if (c != null && c.getMembers().isEmpty()) {
+                // FIX-RED3: a committee with nobody on it (a damaged or older save) would vote nothing: seated again
+                Log.warn(Log.ENGINE_GAME, "CommitteeManager", "the committee of " + club.getName()
+                        + " had no members: seated from its seed");
+                seatMembers(game, club, c, root);
+            } else {
                 ensure(game, club, root);
             }
         }
@@ -217,6 +226,15 @@ public final class CommitteeManager {
             return club.getCommittee();
         }
         ClubCommittee c = new ClubCommittee();
+        seatMembers(game, club, c, root);
+        c.setConfidence(START_CONFIDENCE);
+        c.setWarnings(0);
+        club.setCommittee(c);
+        return c;
+    }
+
+    /** The club's seeded members (president, treasurer, 2-4 committee men) added to {@code c}. */
+    private static void seatMembers(SaveGame game, Club club, ClubCommittee c, RandomSource root) {
         RandomSource rng = root.fork("committee:" + key(club));
         Country country = club.getCountry();
         if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
@@ -237,10 +255,6 @@ public final class CommitteeManager {
             m.setGenerosity(round2(rng.nextDouble()));
             c.getMembers().add(m);
         }
-        c.setConfidence(START_CONFIDENCE);
-        c.setWarnings(0);
-        club.setCommittee(c);
-        return c;
     }
 
     /** The season a day belongs to, as the calendar has it (April turns it): 1888 = the 1888-89 season. */

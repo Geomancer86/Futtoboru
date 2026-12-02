@@ -53,6 +53,11 @@ class LoadedCommitteeTests extends BaseTest {
         assertNotNull(original, "the autumn save has the committees its first day made");
         ai.setCommittee(null); // an older save: no committee at this club
         mine.setCommittee(null); // nor at the player's
+        Club emptied = game.getAllClubs().stream().filter(c -> c != null && c != mine && c != ai).findFirst()
+                .orElseThrow();
+        ClubCommittee kept = emptied.getCommittee();
+        int confidence = kept.getConfidence();
+        kept.getMembers().clear(); // a committee with nobody on it
 
         application.startLoadedGame(game);
 
@@ -66,7 +71,11 @@ class LoadedCommitteeTests extends BaseTest {
             assertEquals(original.getMembers().get(i).getGenerosity(), remade.getMembers().get(i).getGenerosity());
         }
 
-        for (Club club : new Club[] { ai, mine }) {
+        // FIX-RED3: the empty committee is seated again (the same object, its confidence kept)
+        assertTrue(kept == emptied.getCommittee(), "the same committee, seated again");
+        assertEquals(confidence, kept.getConfidence());
+
+        for (Club club : new Club[] { ai, mine, emptied }) {
             int members = club.getCommittee().getMembers().size();
             assertTrue(members >= 4, club.getName() + ": " + members + " members");
             BigDecimal threeBands = Committee.bandWeekly(club).multiply(BigDecimal.valueOf(3));
