@@ -31,3 +31,17 @@
 1. England 1932-33 to 1934-35: Arsenal's three-in-a-row (Chapman's death January 1934), Cup finals 1933 (Everton) to 1935 (Sheffield Wednesday), Aldershot and Newport back in, the Third South/North champions.
 2. Squads for the 1929-32 champions from other sources: Sheffield Wednesday 1930, Arsenal 1931, Everton 1932 (club heritage sites, Wikidata per club).
 3. The Charity Shield 1927-32 and the Wembley internationals 1929-32 (England v Scotland, the 1930 Charity Shield at Stamford Bridge).
+
+## Fold (R-116, 2026-12-02)
+- `incoming/R-116/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 82 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 25 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1929-30/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1930-31/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1931-32/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

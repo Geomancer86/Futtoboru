@@ -5147,5 +5147,17 @@
       "https://en.wikipedia.org/wiki/Brunton_Park"
     ],
     "notes": "R-111: Cumbrian city, Carlisle United and Brunton Park. No census figure or coordinates read."
+  },
+  {
+    "id": "mansfield",
+    "name": "Mansfield",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
+    ],
+    "notes": "R-116: Nottinghamshire town, Mansfield Town and Field Mill. No census figure or coordinates read."
   }
 ]

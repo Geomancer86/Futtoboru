@@ -3818,5 +3818,32 @@
       "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1929"
     ],
     "notes": "Capacity from the tournament page; opening year not read."
+  },
+  {
+    "id": "west-ham-stadium",
+    "name": "West Ham Stadium (Custom House)",
+    "description": "Greyhound and speedway stadium at Custom House, London, home of Thames AFC 1930-32; the page gives its capacity as 120,000, the largest ground to host League football regularly in England.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thames_A.F.C."
+    ],
+    "notes": "R-116: opening date and 1930s rent not on the page read; lowest known Saturday League attendance there 469 (Thames v Luton Town, 6 December 1930); best Thames crowd about 8,000 (v Exeter City, August 1931). No coordinates read."
+  },
+  {
+    "id": "field-mill-mansfield",
+    "name": "Field Mill",
+    "description": "Mansfield Town's ground since 1919 (now the One Call Stadium, renamed in 2012; capacity 10,022 today).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
+    ],
+    "notes": "R-116: opening date and the 1930s capacity are not on the page read; no rent or coordinates read."
+  },
+  {
+    "id": "sealand-road",
+    "name": "Sealand Road",
+    "description": "Chester's ground from 1906 to 1991, known as 'The Stadium'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chester_City_F.C."
+    ],
+    "notes": "R-116: the page gives no opening date, capacity or rent for Sealand Road (the 6,500 capacity on the page is the later Deva Stadium); no coordinates read."
   }
 ]
