@@ -23,6 +23,9 @@ public final class WorldOptions {
     /** the match engine id the career began with ({@code instant} or {@code ecs}) */
     public static final String MATCH_ENGINE = "matchEngine";
 
+    /** the money and inflation mode ({@link Inflation}: off, reduced or historical) */
+    public static final String INFLATION = "inflation";
+
     /** the default start season (1888-89, the first season of the game) */
     public static final int DEFAULT_START_YEAR = 1888;
 
@@ -38,6 +41,7 @@ public final class WorldOptions {
             game.getWorld().put(START_SEASON, Integer.toString(season.getStartDate().getYear()));
         }
         game.getWorld().put(MATCH_ENGINE, MatchEngine.ECS.equals(engineId) ? MatchEngine.ECS : MatchEngine.INSTANT);
+        game.getWorld().put(INFLATION, Inflation.selectedId());
     }
 
     /** True when the season is not the default one. */
@@ -62,6 +66,10 @@ public final class WorldOptions {
         }
         if (nonDefaultEngine(game.getWorld().get(MATCH_ENGINE))) {
             out.put(MATCH_ENGINE, MatchEngine.ECS);
+        }
+        String inflation = game.getWorld().get(INFLATION);
+        if (inflation != null && Inflation.nonDefault(inflation)) {
+            out.put(INFLATION, Inflation.parse(inflation));
         }
         return out;
     }

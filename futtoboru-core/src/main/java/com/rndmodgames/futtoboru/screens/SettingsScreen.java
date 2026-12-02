@@ -31,6 +31,7 @@ import com.rndmodgames.PreferencesManager;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
@@ -500,7 +501,10 @@ public class SettingsScreen implements Screen {
         if (current.getSeed() != null) {
             worldRow(pane, text("settings_world_seed"), Long.toString(current.getSeed()), help);
         }
-        // TODO(post-1.0): divergence, world source, economy / inflation, institution backing (one worldRow each)
+        String inflation = world.get(WorldOptions.INFLATION);
+        worldRow(pane, text("inflation"), inflation == null ? text("settings_world_unknown")
+                : text(Inflation.labelKey(inflation)), help);
+        // TODO(post-1.0): divergence, world source, institution backing (one worldRow each)
     }
 
     /** CRAM-WORLD: one static row of the World tab: label, value, "set when the career began" line */
