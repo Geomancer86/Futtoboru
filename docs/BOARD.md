@@ -28,6 +28,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DELEG-01 (producer HIGH): build the INBOX_DELEGATION December slice — Recruitment + Friendly categories, InboxDelegate.choose chooser (word+stars), on-letter "Hand to…" + standing policy, answered-thread stamp, Responsibilities card on person page; additive, no save bump; player path only | WORKSTATION | `ws/DELEG-01` | 2026-12-02 |
 | E-19b-a ECS ContactSystem broad phase (231 pair tests/tick → grid); goldens bit-identical (D45, ENG-PROF hotspot 5) | BOOK3PRO | `b3/E-19b-a` | 2026-12-02 |
 | E-19b-b ECS DecisionSystem.ranking: share arrival times per think round; goldens bit-identical (D45, ENG-PROF hotspot 1) | BOOK3PRO | `b3/E-19b-b` | 2026-12-02 |
+| QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
+| QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |
