@@ -1,0 +1,86 @@
+[
+ {
+  "kind": "ground",
+  "id": "stade-velodrome-marseille",
+  "field": "notes",
+  "old": "R-130: owner the city of Marseille; tenant Olympique de Marseille from 1937. Coordinates on the page 43.26972 N, 5.39583 E. Capacity in 1938 not stated; 1938 World Cup matches Italy 2-1 Norway (5 June) and the Italy 2-1 Brazil semi-final (16 June).",
+  "new": "R-130: owner the city of Marseille; tenant Olympique de Marseille from 1937. Coordinates on the page 43.26972 N, 5.39583 E. Capacity in 1938 not stated; 1938 World Cup matches Italy 2-1 Norway (5 June) and the Italy 2-1 Brazil semi-final (16 June). R-239: venue of 7 matches of the 1998 World Cup (the tournament page prints a capacity of 60,000 for it): 1998-06-12 France 3-0 South Africa (Group C, 55,000); 1998-06-15 England 2-0 Tunisia (Group G, 55,000); 1998-06-20 Netherlands 5-0 South Korea (Group E, 55,000); 1998-06-23 Brazil 1-2 Norway (Group A, 55,000); 1998-06-27 Italy 1-0 Norway (Round of 16, 55,000); 1998-07-04 Netherlands 2-1 Argentina (Quarter-final, 55,000); 1998-07-07 Brazil 1-1 Netherlands (Semi-final, 54,000).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_Group_A"
+  ],
+  "applied": false
+ },
+ {
+  "kind": "ground",
+  "id": "stade-felix-bollaert-lens",
+  "field": "notes",
+  "old": "R-146: the 38,223 capacity is the infobox figure for the present Bollaert-Delelis; the page gives no 1930s-40s capacity.",
+  "new": "R-146: the 38,223 capacity is the infobox figure for the present Bollaert-Delelis; the page gives no 1930s-40s capacity. R-239: venue of 6 matches of the 1998 World Cup (the tournament page prints a capacity of 41,300 for it): 1998-06-12 Saudi Arabia 0-1 Denmark (Group C, 38,100); 1998-06-14 Jamaica 1-3 Croatia (Group H, 38,100); 1998-06-21 Germany 2-2 FR Yugoslavia (Group F, 38,100); 1998-06-24 Spain 6-1 Bulgaria (Group D, 38,100); 1998-06-26 Colombia 0-2 England (Group G, 38,100); 1998-06-28 France 1-0 Paraguay (Round of 16, 31,800).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_Group_A"
+  ],
+  "applied": false
+ },
+ {
+  "kind": "ground",
+  "id": "parc-des-princes",
+  "field": "notes",
+  "old": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default.",
+  "new": "R-233: name and capacity from the club page, read through the fetch tool (a small model summarised the page). Ownership not printed; ownedByClub is false as a default. R-239: venue of 6 matches of the 1998 World Cup (the tournament page prints a capacity of 48,875 for it): 1998-06-15 Germany 2-0 United States (Group F, 45,500); 1998-06-19 Nigeria 1-0 Bulgaria (Group D, 45,500); 1998-06-21 Argentina 5-0 Jamaica (Group H, 45,500); 1998-06-25 Belgium 1-1 South Korea (Group E, 45,500); 1998-06-27 Brazil 4-1 Chile (Round of 16, 45,500); 1998-07-11 Netherlands 1-2 Croatia (Third place, 45,500).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_Group_A"
+  ],
+  "applied": false
+ },
+ {
+  "kind": "ground",
+  "id": "stade-chaban-delmas-bordeaux",
+  "field": "notes",
+  "old": "R-146: capacity 34,462 and the record 40,211 (24 April 1985, Girondins-Juventus) are the page's late figures, not 1938 ones; coordinates 44 49 45 N, 0 35 52 W (not staged).",
+  "new": "R-146: capacity 34,462 and the record 40,211 (24 April 1985, Girondins-Juventus) are the page's late figures, not 1938 ones; coordinates 44 49 45 N, 0 35 52 W (not staged). R-239: venue of 6 matches of the 1998 World Cup (the tournament page prints a capacity of 35,200 for it): 1998-06-11 Italy 2-2 Chile (Group B, 31,800); 1998-06-16 Scotland 1-1 Norway (Group A, 31,800); 1998-06-20 Belgium 2-2 Mexico (Group E, 31,800); 1998-06-24 South Africa 2-2 Saudi Arabia (Group C, 31,800); 1998-06-26 Argentina 1-0 Croatia (Group H, 31,800); 1998-06-30 Romania 0-1 Croatia (Round of 16, 31,800).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_Group_A"
+  ],
+  "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "rodrigo-barrera-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1970-03-30",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+  ],
+  "applied": false,
+  "notes": "R-239: placeholder 1865 birth replaced by the date printed on the 1998 FIFA World Cup squads page (Chile, Universidad de Chile); the man is matched by exact name only (no club check) - unverified"
+ },
+ {
+  "kind": "person",
+  "id": "taribo-west-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1974-03-26",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+  ],
+  "applied": false,
+  "notes": "R-239: placeholder 1865 birth replaced by the date printed on the 1998 FIFA World Cup squads page (Nigeria, Inter Milan); the man is matched by exact name only (no club check) - unverified"
+ },
+ {
+  "kind": "person",
+  "id": "sergio-berti-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1969-09-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+  ],
+  "applied": false,
+  "notes": "R-239: placeholder 1865 birth replaced by the date printed on the 1998 FIFA World Cup squads page (Argentina, River Plate); the man is matched by exact name only (no club check) - unverified"
+ }
+]
