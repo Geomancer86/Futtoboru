@@ -1,0 +1,13 @@
+[
+  {
+    "id": "saltergate",
+    "name": "Saltergate",
+    "opened": 1871,
+    "description": "Chesterfield's ground, opened in 1871 as the New Recreation Ground and shared with the cricket club until 1894, when the football club paid the full rent.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate",
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+    ],
+    "notes": "R-69: the club owned the ground per the page; 8,504 is the late capacity and not an 1899 figure (record 30,561 v Tottenham, Feb 1938); the pitch sloped from north to south and the club removed a hill in the north-west corner and enlarged the grandstand (about 800) around the move into the League."
+  }
+]
