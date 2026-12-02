@@ -1,0 +1,82 @@
+[
+ {
+  "club": "coventry-city",
+  "players": [
+   "steve-ogrizovic-1957",
+   "david-phillips-1963",
+   "greg-downs-1958",
+   "lloyd-mcgrath-1965",
+   "brian-kilcline-1962",
+   "trevor-peake-1865",
+   "dave-bennett-1959",
+   "micky-gynn-1961",
+   "cyrille-regis-1958",
+   "keith-houchen-1960",
+   "nick-pickering-1963",
+   "graham-rodger-1967",
+   "steve-sedgley-1968"
+  ],
+  "ground": "highfield-road-coventry",
+  "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1986-87 as printed on https://en.wikipedia.org/wiki/1987_FA_Cup_final."
+ },
+ {
+  "club": "tottenham-hotspur",
+  "players": [
+   "ray-clemence-1948",
+   "chris-hughton-1958",
+   "mitchell-thomas-1964",
+   "steve-hodge-1962",
+   "richard-gough-1962",
+   "gary-mabbutt-1961",
+   "clive-allen-1961",
+   "paul-allen-1962",
+   "chris-waddle-1960",
+   "glenn-hoddle-1957",
+   "osvaldo-ardiles-1952",
+   "gary-stevens-1962",
+   "nico-claesen-1962"
+  ],
+  "ground": "white-hart-lane",
+  "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1986-87 as printed on https://en.wikipedia.org/wiki/1987_FA_Cup_final."
+ },
+ {
+  "club": "royal-arsenal",
+  "players": [
+   "john-lukic-1960",
+   "viv-anderson-1956",
+   "kenny-sansom-1958",
+   "steve-williams-1958",
+   "david-oleary-1958",
+   "tony-adams-1966",
+   "david-rocastle-1967",
+   "paul-davis-1961",
+   "niall-quinn-1966",
+   "charlie-nicholas-1961",
+   "martin-hayes-1966",
+   "perry-groves-1965",
+   "michael-thomas-1967"
+  ],
+  "ground": "highbury",
+  "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1986-87 as printed on https://en.wikipedia.org/wiki/1987_Football_League_Cup_final."
+ },
+ {
+  "club": "liverpool",
+  "players": [
+   "bruce-grobbelaar-1957",
+   "gary-gillespie-1960",
+   "barry-venison-1964",
+   "nigel-spackman-1960",
+   "ronnie-whelan-1961",
+   "alan-hansen-1955",
+   "paul-walsh-1962",
+   "craig-johnston-1960",
+   "ian-rush-1961",
+   "jan-molby-1963",
+   "steve-mcmahon-1961",
+   "kenny-dalglish-1951",
+   "john-wark-1957"
+  ],
+  "ground": "anfield",
+  "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1986-87 as printed on https://en.wikipedia.org/wiki/1987_Football_League_Cup_final."
+ }
+]
