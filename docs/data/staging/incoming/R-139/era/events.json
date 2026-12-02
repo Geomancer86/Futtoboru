@@ -1,0 +1,2994 @@
+[
+  {
+    "id": "press-1946-1019-wales-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-10-19",
+    "effective": "1946-10-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-1019-wales-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19461019.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=171",
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_British_Home_Championship"
+    ],
+    "notes": "R-139: Wales 3-1 Scotland, 1946-10-19, The Racecourse, Wrexham, attendance 29,568 (Wikipedia, londonhearts) v 30,000 (Welsh archive); half-time 0-0; referee W. H. Evans (England). British Home Championship 1946-47. Goals: Scotland: Willie Waddell 49' (pen.); Wales: Brynmor Jones 52', Trevor Ford 79', Jimmy Stephen 88' (own goal). Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain Jimmy Stephen): Willie Miller (Celtic); Jimmy Stephen (c) (Bradford Park Avenue); David Shaw (Hibernian); Hugh Brown (Partick Thistle); Frank Brennan (Newcastle United); Jackie Husband (Partick Thistle); Willie Waddell (Rangers); Neil Dougall (Birmingham City); William Thornton (Rangers); James Blair (Blackpool); Billy Liddell (Liverpool). Wales XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain Billy Hughes): Cyril Sidlow (Liverpool); Ray Lambert (Liverpool); Billy Hughes (c) (Birmingham City); Doug Witcomb (West Bromwich Albion); Tommy Jones (Everton); Ron Burgess (Tottenham Hotspur); Ernie Jones (Swansea Town); Aubrey Powell (Leeds United); Trevor Ford (Swansea Town); Bryn Jones (Arsenal); George Edwards (Birmingham City). Sources: the pages named; where two figures differ both are printed above."
+  },
+  {
+    "id": "press-1946-1127-scotland-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-11-27",
+    "effective": "1946-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-1127-scotland-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19461127.html",
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_British_Home_Championship"
+    ],
+    "notes": "R-139: Scotland 0-0 Northern Ireland, 1946-11-27, Hampden Park, Glasgow, attendance 97,326 (londonhearts) v 98,776 (Wikipedia); half-time 0-0; referee George Reader (England). British Home Championship 1946-47. Goals: none. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain David Shaw): Bobby Brown (Rangers); George Young (Rangers); David Shaw (c) (Hibernian); Billy Campbell (Greenock Morton); Frank Brennan (Newcastle United); Hugh Long (Clyde); Gordon Smith (Hibernian); George Hamilton (Aberdeen); William Thornton (Rangers); Jimmy Duncanson (Rangers); Billy Liddell (Liverpool). Northern Ireland XI (as printed; GK, backs, half-backs, forwards; clubs at the match): Edward Hinton (Fulham); William Gorman (Brentford); James Feeney (Swansea Town); Con Martin (Leeds United); Jack Vernon (West Bromwich Albion); Peter Farrell (Everton); David Cochrane (Leeds United); Johnny Carey (Manchester United); Davy Walsh (West Bromwich Albion); Alex Stevenson (Everton); Tommy Eglington (Everton). Sources: the pages named; where two figures differ both are printed above."
+  },
+  {
+    "id": "press-1947-0416-northern-ireland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-04-16",
+    "effective": "1947-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0416-northern-ireland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=173",
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_British_Home_Championship"
+    ],
+    "notes": "R-139: Northern Ireland 2-1 Wales, 1947-04-16, Windsor Park, Belfast, attendance 41,000 (Welsh archive); half-time 1-1; referee George Reader (England). British Home Championship 1946-47. Goals: Northern Ireland: Stevenson, Doherty (no minutes); Wales: Ford (no minute). DATE CONFLICT: the Welsh archive heads the match 16 April 1947; the Wikipedia 1946-47 Home Championship page lists it as 9 March 1947 (the fifth match, before England v Scotland on 12 April). The archive date is staged. The archive prints the Wales inside-right as 'Griffiths (club not listed)' at outside-right. Wales XI (as printed; GK, backs, half-backs, forwards; clubs at the match): Bill Shortt (Plymouth Argyle); Alf Sherwood (Cardiff City); Billy Hughes (Birmingham City); Doug Witcomb (West Bromwich Albion); John Humphreys (Everton); Ron Burgess (Tottenham Hotspur); Griffiths (club not listed); Billy Morris (Burnley); Trevor Ford (Aston Villa); Bryn Jones (Arsenal); George Edwards (Birmingham City). Sources: the pages named; where two figures differ both are printed above."
+  },
+  {
+    "id": "press-1947-0518-belgium-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-05-18",
+    "effective": "1947-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0518-belgium-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19470518.html",
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_in_Scottish_football"
+    ],
+    "notes": "R-139: Belgium 2-1 Scotland, 1947-05-18, Heysel Stadium, Brussels, attendance 51,161; half-time 1-0; referee Valdemar Laursen (Denmark). Friendly (Scotland FA match 194). Goals: Belgium: Pol Anoul 28', 75'; Scotland: Billy Steel 63'. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain Jock Shaw): Willie Miller (Celtic); George Young (Rangers); Jock Shaw (c) (Rangers); Hugh Brown (Partick Thistle); Willie Woodburn (Rangers); Alec Forbes (Sheffield United); Bobby Campbell (Chelsea); Andy McLaren (Preston North End); Bobby Flavell (Airdrieonians); Billy Steel (Greenock Morton); Tommy Pearson (Newcastle United). Belgium XI (as printed, not staged as men; captain Bert De Cleyn): Francois Daenen (Royal Tilleur); Leon Aernaudts (Royal Berchem Sport); Jules Henriet (Royal Tilleur); Joseph Pannaye (SC Eendracht); Alfons De Buck (Charleroi); Fernand Massay (Standard Liege); Victor Lemberechts (KRC Mechelen); Henri Coppens (KRC Mechelen); Bert De Cleyn (c) (KRC Mechelen); Pol Anoul (RFC Liege); Rene Thirifays (Charleroi). A friendly: no cap-count source was read for it."
+  },
+  {
+    "id": "press-1947-0524-luxembourg-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-05-24",
+    "effective": "1947-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "luxembourg",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0524-luxembourg-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19470524.html",
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_in_Scottish_football"
+    ],
+    "notes": "R-139: Luxembourg 0-6 Scotland, 1947-05-24, Stade Municipal, Luxembourg, attendance 4,000; half-time 0-2; referee Wouters (Belgium). Friendly (Scotland FA match 195). Goals: Scotland: Bobby Flavell 6' and 69', Billy Steel 13' and 48', Andy McLaren 60' and 86'. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain Jock Shaw): Willie Miller (Celtic); George Young (Rangers); Jock Shaw (c) (Rangers); Hugh Brown (Partick Thistle); Willie Woodburn (Rangers); Alec Forbes (Sheffield United); Willie MacFarlane (Heart of Midlothian); Andy McLaren (Preston North End); Bobby Flavell (Airdrieonians); Billy Steel (Greenock Morton); Bobby Campbell (Chelsea). Luxembourg XI (as printed, not staged as men; captain Camille Libar): Bernard Michaux (Stade Dudelange); Rene Marchetti (Chiers Rodange); Francois Dumont (Union Sportive Luxembourg); Alphonse Feyder (Progres Niederkorn); Arnold Kieffer (Petange); Raymond Wagner (Stade Dudelange); Paul Feller (Stade Dudelange); Camille Libar (c) (Stade Dudelange); Nicolas Kettel (Stade Dudelange); Marcel Rewenig (Spora Luxembourg); Leon Letsch (Spora Luxembourg (substitute Fernand Guth, Union Sportive Luxembourg)). A friendly: no cap-count source was read for it."
+  },
+  {
+    "id": "press-1947-1004-northern-ireland-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-10-04",
+    "effective": "1947-10-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-1004-northern-ireland-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19471004.html",
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_British_Home_Championship"
+    ],
+    "notes": "R-139: Northern Ireland 2-0 Scotland, 1947-10-04, Windsor Park, Belfast, attendance 52,000; half-time 0-1; referee Thomas Smith (England). British Home Championship 1947-48. Goals: Northern Ireland: Samuel Smyth 35', 52'. (The londonhearts half-time reads 0-1 against the two Smyth goals; as printed.). Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain Jock Shaw): Willie Miller (Celtic); George Young (Rangers); Jock Shaw (c) (Rangers); Archie Macaulay (Arsenal); Willie Woodburn (Rangers); Alec Forbes (Sheffield United); Jimmy Delaney (Manchester United); Jimmy Watson (Motherwell); William Thornton (Rangers); Billy Steel (Derby County); Billy Liddell (Liverpool). Northern Ireland XI (as printed; GK, backs, half-backs, forwards; clubs at the match): Edward Hinton (Fulham); Con Martin (Leeds United); Tom Aherne (Belfast Celtic); William Walsh (Manchester City); Jack Vernon (West Bromwich Albion); Peter Farrell (Everton); David Cochrane (Leeds United); Sammy Smyth (Wolverhampton Wanderers); Davy Walsh (West Bromwich Albion); Alex Stevenson (Everton); Tommy Eglington (Everton). Sources: the pages named; where two figures differ both are printed above."
+  },
+  {
+    "id": "press-1947-1112-scotland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-11-12",
+    "effective": "1947-11-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-1112-scotland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19471112.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=175",
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_British_Home_Championship"
+    ],
+    "notes": "R-139: Scotland 1-2 Wales, 1947-11-12, Hampden Park, Glasgow, attendance 86,582 (londonhearts) v 88,000 (Wikipedia, Welsh archive); half-time 1-2; referee Arthur Ellis (England). British Home Championship 1947-48. Goals: Scotland: Andy McLaren 10'; Wales: Trevor Ford 35', George Lowrie 42'. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain Willie Woodburn): Willie Miller (Celtic); Jock Govan (Hibernian); Jimmy Stephen (Arsenal); Archie Macaulay (Arsenal); Willie Woodburn (c) (Rangers); Alec Forbes (Sheffield United); Gordon Smith (Hibernian); Andy McLaren (Preston North End); Jimmy Delaney (Manchester United); Billy Steel (Derby County); Billy Liddell (Liverpool). Wales XI (as printed; GK, backs, half-backs, forwards; clubs at the match): Cyril Sidlow (Liverpool); Alf Sherwood (Cardiff City); Walley Barnes (Arsenal); Ivor Powell (Queens Park Rangers); Tommy Jones (Everton); Ron Burgess (Tottenham Hotspur); Sid Thomas (Fulham); Aubrey Powell (Leeds United); Trevor Ford (Aston Villa); George Lowrie (Newcastle United); George Edwards (Birmingham City). Sources: the pages named; where two figures differ both are printed above."
+  },
+  {
+    "id": "press-1948-0310-wales-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-03-10",
+    "effective": "1948-03-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0310-wales-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=176",
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_British_Home_Championship"
+    ],
+    "notes": "R-139: Wales 2-0 Northern Ireland, 1948-03-10, The Racecourse, Wrexham, attendance 33,160 (Welsh archive); half-time 1-0; referee T. Smith (England). British Home Championship 1947-48. Goals: Wales: George Lowrie, George Edwards (no minutes). Wales XI (as printed; GK, backs, half-backs, forwards; clubs at the match): Cyril Sidlow (Liverpool); Alf Sherwood (Cardiff City); Walley Barnes (Arsenal); Ivor Powell (Queens Park Rangers); Tommy Jones (Everton); Billy Baker (Cardiff City); Sid Thomas (Fulham); Aubrey Powell (Leeds United); Trevor Ford (Aston Villa); George Lowrie (Coventry City); George Edwards (Birmingham City). Sources: the pages named; where two figures differ both are printed above."
+  },
+  {
+    "id": "press-1948-0428-scotland-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-04-28",
+    "effective": "1948-04-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0428-scotland-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19480428.html",
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_in_Scottish_football"
+    ],
+    "notes": "R-139: Scotland 2-0 Belgium, 1948-04-28, Hampden Park, Glasgow, attendance 67,447; half-time 1-0; referee William Ling (England). Friendly (Scotland FA match 199). Goals: Scotland: Bobby Combe 26', David Duncan 59'. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain George Young): Jimmy Cowan (Greenock Morton); Jock Govan (Hibernian); David Shaw (Hibernian); Billy Campbell (Greenock Morton); George Young (c) (Rangers); Archie Macaulay (Arsenal); Gordon Smith (Hibernian); Bobby Combe (Hibernian); Leslie Johnston (Clyde); Eddie Turnbull (Hibernian); Davie Duncan (East Fife). Belgium XI (as printed, not staged as men; captain Jules Henriet): Francois Daenen (Royal Tilleur); Leon Aernaudts (Royal Berchem Sport); Victor Erroelen (Anderlecht); Pol Anoul (RFC Liege); Alfons De Buck (Anderlecht); Jules Henriet (c) (Charleroi); Victor Lemberechts (Royal FC Malinois); Henri Govard (RFC Liege); Joseph Mermans (Anderlecht); August Van Steelant (Sint-Niklaassche); Bert De Cleyn (Royal FC Malinois). A friendly: no cap-count source was read for it."
+  },
+  {
+    "id": "press-1948-0517-switzerland-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-05-17",
+    "effective": "1948-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0517-switzerland-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19480517.html",
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_in_Scottish_football"
+    ],
+    "notes": "R-139: Switzerland 2-1 Scotland, 1948-05-17, Wankdorf Stadium, Bern, attendance 30,000; half-time 1-1; referee Alois Beranek (Austria). Friendly. Goals: Scotland: Leslie Johnston 16'; Switzerland: Rene Maillard 45' (the page text says 47', first-half injury time), Jacques Fatton 78'. A Gordon Smith goal was disallowed in the first half. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain George Young): Jimmy Cowan (Greenock Morton); Jock Govan (Hibernian); David Shaw (Hibernian); Billy Campbell (Greenock Morton); George Young (c) (Rangers); Archie Macaulay (Arsenal); Gordon Smith (Hibernian); Bobby Combe (Hibernian); Leslie Johnston (Clyde); Eddie Turnbull (Hibernian); Davie Duncan (East Fife). Switzerland XI (as printed, not staged as men; captain Lauro Amado): Eugenio Corrodi (FC Lugano); Andre Belli (Servette Geneve); Willy Steffen (Cantonal Neuchatel); Gerhard Lusenti (Young Fellows Zurich); Olivier Eggimann (Servette Geneve); Roger Bocquet (Lausanne Sport); Alfred Bickel (Grasshopper Zurich); Hans-Peter Friedlander (Lausanne Sport); Lauro Amado (c) (Grasshopper Zurich); Rene Maillard (Lausanne Sport); Jacques Fatton (Servette Geneve (substitute Jean Tamini, Servette Geneve, on in first-half injury time)). A friendly: no cap-count source was read for it."
+  },
+  {
+    "id": "press-1948-0523-france-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-05-23",
+    "effective": "1948-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0523-france-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19480523.html",
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_in_Scottish_football"
+    ],
+    "notes": "R-139: France 3-0 Scotland, 1948-05-23, Stade Olympique, Colombes, attendance 46,032; half-time 0-0; referee Karel van der Meer (Netherlands). Friendly. Goals: France: Emile Bongiorni 56', Pierre Flamion 60', Jean Baratte 72'. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain George Young): Jimmy Cowan (Greenock Morton); Jock Govan (Hibernian); David Shaw (Hibernian); Eddie Turnbull (Hibernian); George Young (c) (Rangers); Archie Macaulay (Arsenal); Eddie Rutherford (Rangers); Billy Steel (Derby County); Gordon Smith (Hibernian); Sammy Cox (Rangers); Davie Duncan (East Fife). France XI (as printed, not staged as men; captain Julien Darui): Julien Darui (c) (CO Roubaix-Tourcoing); Guy Huguet (AS Saint-Etienne); Roger Marche (Stade de Reims); Antoine Cuissard (AS Saint-Etienne); Jean Gregoire (Stade Francais); Jean Prouff (Stade de Reims); Georges Sesia (Nancy); Jean Baratte (Lille OSC); Emile Bongiorni (Racing Club de Paris); Larbi Ben Barek (Atletico Madrid); Pierre Flamion (Stade de Reims). A friendly: no cap-count source was read for it."
+  },
+  {
+    "id": "press-1948-1023-wales-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-10-23",
+    "effective": "1948-10-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-1023-wales-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19481023.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=177",
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_British_Home_Championship"
+    ],
+    "notes": "R-139: Wales 1-3 Scotland, 1948-10-23, Ninian Park, Cardiff, attendance 59,911; half-time 1-3; referee David Maxwell (Ireland) (Welsh archive prints 'Mr Maxwell (N Ireland)'). British Home Championship 1948-49. Goals: Scotland: Hugh Howie 15', Willie Waddell 20' and 30'; Wales: Brynmor Jones 22'. (londonhearts flags its own half-time 3-1 as inconsistent with the timeline.). Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain George Young): Jimmy Cowan (Greenock Morton); Hugh Howie (Hibernian); David Shaw (Hibernian); Bobby Evans (Celtic); George Young (c) (Rangers); Willie Redpath (Motherwell); Willie Waddell (Rangers); Jimmy Mason (Third Lanark); Lawrie Reilly (Hibernian); Billy Steel (Derby County); John Kelly (Barnsley). Wales XI (as printed; GK, backs, half-backs, forwards; clubs at the match): Cyril Sidlow (Liverpool); Alf Sherwood (Cardiff City); Walley Barnes (Arsenal); Roy Paul (Swansea Town); Fred Stansfield (Cardiff City); Ron Burgess (Tottenham Hotspur); Sid Thomas (Fulham); Billy Lucas (Swansea Town); Trevor Ford (Aston Villa); Bryn Jones (Arsenal); Ernie Jones (Tottenham Hotspur). Sources: the pages named; where two figures differ both are printed above."
+  },
+  {
+    "id": "press-1948-1117-scotland-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-11-17",
+    "effective": "1948-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-1117-scotland-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19481117.html",
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_British_Home_Championship"
+    ],
+    "notes": "R-139: Scotland 3-2 Northern Ireland, 1948-11-17, Hampden Park, Glasgow, attendance 91,547 (londonhearts) v 93,000 (Wikipedia); half-time 1-2; referee William H. Evans (England). British Home Championship 1948-49. Goals: Scotland: Billy Houliston 29' and 89', Jimmy Mason 73'; Northern Ireland: Davy Walsh 1' and 5'. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain George Young): Bobby Brown (Rangers); Jock Govan (Hibernian); David Shaw (Hibernian); Bobby Evans (Celtic); George Young (c) (Rangers); Willie Redpath (Motherwell); Willie Waddell (Rangers); Jimmy Mason (Third Lanark); Billy Houliston (Queen of the South); Billy Steel (Derby County); John Kelly (Barnsley). Northern Ireland XI (as printed; GK, backs, half-backs, forwards; clubs at the match): William Smyth (Lisburn Distillery); Johnny Carey (Manchester United); Tommy Keane (Swansea Town); Jimmy McCabe (Leeds United); Jack Vernon (West Bromwich Albion); William Walsh (Manchester City); David Cochrane (Leeds United); Sammy Smyth (Wolverhampton Wanderers); Davy Walsh (West Bromwich Albion); Peter Doherty (Huddersfield Town); Johnny O'Driscoll (Swansea Town). Sources: the pages named; where two figures differ both are printed above."
+  },
+  {
+    "id": "press-1949-0309-northern-ireland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-03-09",
+    "effective": "1949-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0309-northern-ireland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=179",
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_British_Home_Championship"
+    ],
+    "notes": "R-139: Northern Ireland 0-2 Wales, 1949-03-09, Windsor Park, Belfast, attendance 22,880 (Welsh archive); half-time 0-1; referee R. J. Leafe (Nottingham). British Home Championship 1948-49. Goals: Wales: George Edwards, Trevor Ford (no minutes). CONFLICT: the Welsh archive page as read printed the heading 'Northern Ireland 2-0 Wales' with a Wales half-time lead; Wikipedia prints Ireland 0-2 Wales. The Wales win (0-2) is staged. Wales XI (as printed; GK, backs, half-backs, forwards; clubs at the match): Bill Hughes (club not printed); Walley Barnes (club not printed); Alf Sherwood (Cardiff City); Roy Paul (Swansea Town); Tommy Jones (club not printed); Ron Burgess (Tottenham Hotspur); Harold Williams (Newport County); Billy Rees (Tottenham Hotspur); Trevor Ford (Aston Villa); Billy Lucas (Swansea Town); George Edwards (Cardiff City). Sources: the pages named; where two figures differ both are printed above."
+  },
+  {
+    "id": "press-1949-0427-scotland-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-04-27",
+    "effective": "1949-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0427-scotland-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19490427.html",
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_in_Scottish_football"
+    ],
+    "notes": "R-139: Scotland 2-0 France, 1949-04-27, Hampden Park, Glasgow, attendance 123,970; half-time 1-0; referee William Ling (England). Friendly (Scotland FA match 205). Goals: Scotland: Billy Steel 37' and 80'. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain George Young): Jimmy Cowan (Greenock Morton); George Young (c) (Rangers); Sammy Cox (Rangers); Bobby Evans (Celtic); Willie Woodburn (Rangers); George Aitken (East Fife); Willie Waddell (Rangers); William Thornton (Rangers); Billy Houliston (Queen of the South); Billy Steel (Derby County); Lawrie Reilly (Hibernian). France XI (as printed, not staged as men; captain Albert Batteux): Rene Vignal (Racing Club de Paris); Marcel Salva (Racing Club de Paris); Roger Marche (Stade de Reims); Robert Jonquet (Stade de Reims); Roger Mindonnet (OGC Nice); Louis Hon (Stade Francais); Roger Gabet (Racing Club de Paris); Antoine Cuissard (AS Saint-Etienne); Jean Baratte (Lille OSC); Albert Batteux (c) (Stade de Reims); Pierre Flamion (Stade de Reims). A friendly: no cap-count source was read for it."
+  },
+  {
+    "id": "press-1949-0515-portugal-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-05-15",
+    "effective": "1949-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0515-portugal-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=180"
+    ],
+    "notes": "R-139: Portugal 3-2 Wales, 1949-05-15, Estadio Nacional, Jamor (Oeiras), attendance 50,000; half-time 1-2; referee Dattilo (Italy). Friendly. Goals: not named on the page. Wales XI (as printed; GK, backs, half-backs, forwards; clubs at the match): Bill Hughes (Blackburn Rovers); Alf Sherwood (Cardiff City); Ray Lambert (Liverpool); Roy Paul (Swansea Town); Tommy Jones (Everton); Ron Burgess (Tottenham Hotspur); Mal Griffiths (Leicester City); Billy Lucas (Swansea Town); Trevor Ford (Aston Villa); George Lowrie (Newcastle United); George Edwards (Cardiff City). A friendly: no cap-count source was read for it."
+  },
+  {
+    "id": "press-1949-0523-belgium-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-05-23",
+    "effective": "1949-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0523-belgium-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=181"
+    ],
+    "notes": "R-139: Belgium 3-1 Wales, 1949-05-23, Stade Maurice Dufrasne, Liege, attendance 19,079; half-time 3-0; referee M. Boes (France). Friendly. Goals: not named on the page. Wales XI (as printed; GK, backs, half-backs, forwards; clubs at the match): Bill Hughes (Blackburn Rovers); Roberts (Bolton Wanderers); Ray Lambert (Liverpool); Ivor Powell (Aston Villa); Tommy Jones (Everton); Ron Burgess (Tottenham Hotspur); Mal Griffiths (Leicester City); Billy Rees (Cardiff City); Trevor Ford (Aston Villa); Billy Lucas (Swansea Town); George Edwards (Cardiff City). A friendly: no cap-count source was read for it."
+  },
+  {
+    "id": "press-1949-0526-switzerland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-05-26",
+    "effective": "1949-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0526-switzerland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=182"
+    ],
+    "notes": "R-139: Switzerland 4-0 Wales, 1949-05-26, Wankdorf Stadium, Bern, attendance 20,000; half-time 1-0; referee A. Branex (Austria). Friendly. Goals: not named on the page. Wales XI (as printed; GK, backs, half-backs, forwards; clubs at the match): Bill Hughes (club not printed); Alf Sherwood (Cardiff City); Ray Lambert (Liverpool); Roy Paul (Swansea Town); Tommy Jones (Everton); Ron Burgess (Tottenham Hotspur); Harold Williams (Newport County); Billy Rees (Cardiff City); Trevor Ford (Aston Villa); Billy Lucas (Swansea Town); George Edwards (Cardiff City). A friendly: no cap-count source was read for it."
+  },
+  {
+    "id": "press-1949-1001-northern-ireland-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-10-01",
+    "effective": "1949-10-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1001-northern-ireland-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19491001.html",
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_British_Home_Championship"
+    ],
+    "notes": "R-139: Northern Ireland 2-8 Scotland, 1949-10-01, Windsor Park, Belfast, attendance 50,000; half-time 0-5; referee R. E. Mortimer (England). British Home Championship 1949-50 (1950 World Cup qualifier). Goals: Scotland: Henry Morris 2', 70' and 88', Willie Waddell 5' and 31' (pen.), Billy Steel 23', Lawrie Reilly 24', Jimmy Mason 80'; Northern Ireland: Sammy Smyth 50' and 60'. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain George Young): Jimmy Cowan (Greenock Morton); George Young (c) (Rangers); Sammy Cox (Rangers); Bobby Evans (Celtic); Willie Woodburn (Rangers); George Aitken (East Fife); Willie Waddell (Rangers); Jimmy Mason (Third Lanark); Henry Morris (East Fife); Billy Steel (Derby County); Lawrie Reilly (Hibernian). Northern Ireland XI (as printed; GK, backs, half-backs, forwards; clubs at the match): Patrick Kelly (Barnsley); Gerry Bowler (Hull City); Alf McMichael (Newcastle United); Danny Blanchflower (Barnsley); Jack Vernon (West Bromwich Albion); Ray Ferris (Birmingham City); David Cochrane (Leeds United); Sammy Smyth (Wolverhampton Wanderers); Bobby Brennan (Birmingham City); Eddie Crossan (Blackburn Rovers); John McKenna (Huddersfield Town). Sources: the pages named; where two figures differ both are printed above."
+  },
+  {
+    "id": "press-1949-1109-scotland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-11-09",
+    "effective": "1949-11-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1109-scotland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19491109.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=184",
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_British_Home_Championship"
+    ],
+    "notes": "R-139: Scotland 2-0 Wales, 1949-11-09, Hampden Park, Glasgow, attendance 72,381 (londonhearts) v 73,781 (Wikipedia, Welsh archive 73,781); half-time 1-0; referee S. E. Law (England). British Home Championship 1949-50 (1950 World Cup qualifier). Goals: Scotland: John McPhail 25', Alec Linwood 78'. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain George Young): Jimmy Cowan (Greenock Morton); George Young (c) (Rangers); Sammy Cox (Rangers); Bobby Evans (Celtic); Willie Woodburn (Rangers); George Aitken (East Fife); Billy Liddell (Liverpool); John McPhail (Celtic); Alec Linwood (Clyde); Billy Steel (Derby County); Lawrie Reilly (Hibernian). Wales XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain Ron Burgess): Keith Jones (Aston Villa); Walley Barnes (Arsenal); Alf Sherwood (Cardiff City); Ivor Powell (Aston Villa); Tommy Jones (Everton); Ron Burgess (c) (Tottenham Hotspur); Mal Griffiths (Leicester City); Roy Paul (Swansea Town); Trevor Ford (Aston Villa); Roy Clarke (Manchester City); George Edwards (Cardiff City). Sources: the pages named; where two figures differ both are printed above."
+  },
+  {
+    "id": "press-1949-1123-wales-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-11-23",
+    "effective": "1949-11-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1123-wales-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=185"
+    ],
+    "notes": "R-139: Wales 5-1 Belgium, 1949-11-23, Ninian Park, Cardiff, attendance 27,998; half-time 4-0; referee H. Pearce (England). Friendly. Goals: not named on the page. Wales XI (as printed; GK, backs, half-backs, forwards; clubs at the match): Bill Shortt (Plymouth Argyle); Walley Barnes (Arsenal); Alf Sherwood (Cardiff City); Ivor Powell (Queens Park Rangers); Tommy Jones (Everton); Ron Burgess (Tottenham Hotspur); Mal Griffiths (Leicester City); Roy Paul (Swansea Town); Trevor Ford (Aston Villa); Aubrey Powell (Everton); Roy Clarke (Manchester City). A friendly: no cap-count source was read for it."
+  },
+  {
+    "id": "press-1950-0308-wales-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-03-08",
+    "effective": "1950-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0308-wales-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=186",
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_British_Home_Championship"
+    ],
+    "notes": "R-139: Wales 0-0 Northern Ireland, 1950-03-08, The Racecourse, Wrexham, attendance 30,000 (Welsh archive) v 60,000 (Wikipedia); half-time 0-0; referee A. Ellis (England). British Home Championship 1949-50 (1950 World Cup qualifier). Goals: none. The IFA side fielded four Irish Free State-born men who had played for the FAI in its own qualifiers (see the eligibility event). Wales XI (as printed; GK, backs, half-backs, forwards; clubs at the match): Bill Shortt (Plymouth Argyle); Walley Barnes (Arsenal); Alf Sherwood (Cardiff City); Roy Paul (Swansea Town); John Charles (Leeds United); Ron Burgess (club not printed); Harold Williams (Leeds United); Billy Rees (club not printed); Trevor Ford (Aston Villa); Frank Scrine (club not printed); Roy Clarke (Manchester City). Sources: the pages named; where two figures differ both are printed above."
+  },
+  {
+    "id": "press-1950-0426-scotland-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-04-26",
+    "effective": "1950-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0426-scotland-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19500426.html",
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_in_Scottish_football"
+    ],
+    "notes": "R-139: Scotland 3-1 Switzerland, 1950-04-26, Hampden Park, Glasgow, attendance 122,351; half-time 3-1; referee George Reader (England). Friendly (Scotland FA match 209). Goals: Scotland: Willie Bauld 10', Bobby Campbell 38', Allan Brown 44'; Switzerland: Charles Antenen 21'. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain George Young): Jimmy Cowan (Greenock Morton); George Young (c) (Rangers); Sammy Cox (Rangers); Bobby Evans (Celtic); Bobby Dougan (Heart of Midlothian); George Aitken (East Fife); Bobby Campbell (Chelsea); Allan Brown (East Fife); Willie Bauld (Heart of Midlothian); Billy Steel (Derby County); Lawrie Reilly (Hibernian). Switzerland XI (as printed, not staged as men; captain Charles Antenen): Georges Stuber (Lausanne Sport); Rudolf Gyger (Cantonal Neuchatel); Willy Steffen (Cantonal Neuchatel); Andre Neury (FC Locarno); Olivier Eggimann (Servette Geneve); Roger Bocquet (Lausanne Sport); Alfred Bickel (Grasshopper Zurich); Charles Antenen (c) (FC La Chaux-de-Fonds); Jean Tamini (Servette Geneve); Rene Bader (FC Basel); Jacques Fatton (Servette Geneve). A friendly: no cap-count source was read for it."
+  },
+  {
+    "id": "press-1950-0521-portugal-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-05-21",
+    "effective": "1950-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0521-portugal-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19500521.html",
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_in_Scottish_football"
+    ],
+    "notes": "R-139: Portugal 2-2 Scotland, 1950-05-21, Estadio Nacional, Lisbon, attendance 68,000; half-time 2-2; referee A. Anzano (Spain). Friendly. Goals: Portugal: Jose Travacos 9', Albano 29'; Scotland: Willie Bauld 20', Allan Brown 23'. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain George Young): Jimmy Cowan (Greenock Morton); George Young (c) (Rangers); Sammy Cox (Rangers); Bobby Evans (Celtic); Willie Woodburn (Rangers); Alec Forbes (Arsenal); Bobby Campbell (Chelsea); Allan Brown (East Fife); Willie Bauld (Heart of Midlothian); Billy Steel (Derby County); Billy Liddell (Liverpool). Portugal XI (as printed, not staged as men; captain Octavio Barrosa): Ernesto Nogueira de Oliveira (Atletico Clube de Portugal); Octavio Barrosa (c) (Sporting Lisbon); Angelo Carvalho (Porto); Carlos Canario (Sporting Lisbon); Felix Antunes (Benfica); Serafim Baptista (Boavista); Mario Nobre (Academica de Coimbra); Manuel Vasques (Sporting Lisbon); Henrique Ben David (Atletico Clube de Portugal); Jose Travacos (Sporting Lisbon); Albano Pereira (Sporting Lisbon). A friendly: no cap-count source was read for it."
+  },
+  {
+    "id": "press-1950-0527-france-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-05-27",
+    "effective": "1950-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0527-france-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19500527.html",
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_in_Scottish_football"
+    ],
+    "notes": "R-139: France 0-1 Scotland, 1950-05-27, Stade Olympique, Colombes, attendance 35,568; half-time 0-0; referee Julian Argue (Spain). Friendly. Goals: Scotland: Allan Brown 69'. Scotland XI (as printed; GK, backs, half-backs, forwards; clubs at the match; captain George Young): Jimmy Cowan (Greenock Morton); George Young (c) (Rangers); Sammy Cox (Rangers); Ian McColl (Rangers); Willie Woodburn (Rangers); Alec Forbes (Arsenal); Bobby Campbell (Chelsea); Allan Brown (East Fife); Lawrie Reilly (Hibernian); Billy Steel (Derby County); Billy Liddell (Liverpool). France XI (as printed, not staged as men; captain Jean Baratte): Abderrahman Ibrir (Toulouse); Guy Huguet (AS Saint-Etienne); Roger Marche (Stade de Reims); Jean Gregoire (Stade Francais - Red Star); Roger Lamy (Racing Club de Paris); Antoine Cuissard (AS Saint-Etienne); Henri Baillot (Bordeaux); Andre Strappe (Lille OSC); Jean Baratte (c) (Lille OSC); Jean Grumellon (Stade Rennais); Georges Dard (Olympique Marseille). A friendly: no cap-count source was read for it."
+  },
+  {
+    "id": "press-1947-rangers-scottish-division-a-champions-1946-47",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-04-30",
+    "effective": "1947-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-rangers-scottish-division-a-champions-1946-47",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Scottish_Division_A",
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_in_Scottish_football"
+    ],
+    "notes": "R-139: Rangers won the 1946-47 Scottish Division A: 21-4-5, 76-26, 46 points, two ahead of Hibernian (44). The first season of competitive league football in Scotland after the war (the page); 16 clubs, 30 matches each; relegated Kilmarnock (15th) and Hamilton Academical (16th, 11 points) to the 1947-48 Division B; Dundee and Airdrieonians came up. Top scorer not on the page; the table is credited to RSSSF and the results grid is tagged citation needed. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 16 rows; goals scored 891: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Rangers 21-4-5 76-26 46; 2 Hibernian 19-6-5 69-33 44; 3 Aberdeen 16-7-7 58-41 39; 4 Hearts 16-6-8 52-43 38; 5 Partick Thistle 16-3-11 74-59 35; 6 Morton 12-10-8 58-45 34; 7 Celtic 13-6-11 53-55 32; 8 Motherwell 12-5-13 58-54 29; 9 Third Lanark 11-6-13 56-64 28; 10 Clyde 9-9-12 55-65 27; 11 Falkirk 8-10-12 62-61 26; 12 Queen of the South 9-8-13 44-69 26; 13 Queen's Park 8-6-16 47-60 22; 14 St Mirren 9-4-17 47-65 22; 15 Kilmarnock 6-9-15 44-66 21; 16 Hamilton Academical 2-7-21 38-85 11. "
+  },
+  {
+    "id": "press-1948-hibernian-scottish-division-a-champions-1947-48",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-04-30",
+    "effective": "1948-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-hibernian-scottish-division-a-champions-1947-48",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_Scottish_Division_A",
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_in_Scottish_football"
+    ],
+    "notes": "R-139: Hibernian won the 1947-48 Scottish Division A: 22-4-4, 85-26, 48 points, two ahead of Rangers (46). Relegated Airdrieonians (15th) and Queen's Park (16th) to the 1948-49 Division B; East Fife and Albion Rovers came up. Source: the page credits the SPFL. Conflicts: the \"1947-48 in Scottish football\" page says \"Division A Champions: celtic\" in one section although its own table has Hibernian first and Celtic 12th (an error there); the Division A table does not balance: goals for total 871 and goals against 835 because Morton are printed 9-6-15 with 47-43 (a goal difference of +4 that cannot go with 15 defeats); every row is staged as printed. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 16 rows; goals scored 871; CODE CHECK FLAGS: [('goals', 871, 835)]: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Hibernian 22-4-4 85-26 48; 2 Rangers 21-4-5 92-20 46; 3 Partick Thistle 16-4-10 61-42 36; 4 Dundee 15-3-12 67-51 33; 5 St Mirren 13-5-12 54-58 31; 6 Clyde 12-7-11 52-57 31; 7 Falkirk 10-10-10 55-48 30; 8 Motherwell 13-3-14 45-47 29; 9 Heart of Midlothian 10-8-12 37-42 28; 10 Aberdeen 10-7-13 45-45 27; 11 Third Lanark 10-6-14 56-73 26; 12 Celtic 10-5-15 41-56 25; 13 Queen of the South 10-5-15 49-74 25; 14 Morton 9-6-15 47-43 24; 15 Airdrieonians 7-7-16 40-78 21; 16 Queen's Park 9-2-19 45-75 20. "
+  },
+  {
+    "id": "press-1949-rangers-scottish-division-a-champions-1948-49",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-04-30",
+    "effective": "1949-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-rangers-scottish-division-a-champions-1948-49",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Scottish_Division_A",
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_in_Scottish_football"
+    ],
+    "notes": "R-139: Rangers won the 1948-49 Scottish Division A: 20-6-4, 63-32, 46 points, one ahead of Dundee (45), on the last day of the season (the page). Dundee would have won the title with a win at Falkirk but lost 4-1. Rangers also won the Scottish Cup and the Scottish League Cup: the first club to take the national treble (the page). Relegated Morton (15th) and Albion Rovers (16th, 8 points: 3-2-25, 30-105) to the 1949-50 Division B. Top scorer not on the page. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 16 rows; goals scored 861: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Rangers 20-6-4 63-32 46; 2 Dundee 20-5-5 71-48 45; 3 Hibernian 17-5-8 75-52 39; 4 East Fife 16-3-11 64-46 35; 5 Falkirk 12-8-10 70-54 32; 6 Celtic 12-7-11 48-40 31; 7 Third Lanark 13-5-12 56-52 31; 8 Heart of Midlothian 12-6-12 64-54 30; 9 St Mirren 13-4-13 51-47 30; 10 Queen of the South 11-8-11 47-53 30; 11 Partick Thistle 9-9-12 50-63 27; 12 Motherwell 10-5-15 44-49 25; 13 Aberdeen 7-11-12 39-48 25; 14 Clyde 9-6-15 50-67 24; 15 Morton 7-8-15 39-51 22; 16 Albion Rovers 3-2-25 30-105 8. "
+  },
+  {
+    "id": "press-1950-rangers-scottish-division-a-champions-1949-50",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-04-29",
+    "effective": "1950-04-29",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-rangers-scottish-division-a-champions-1949-50",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_Scottish_Division_A",
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_in_Scottish_football"
+    ],
+    "notes": "R-139: Rangers won the 1949-50 Scottish Division A: 22-6-2, 58-26, 50 points, one ahead of Hibernian (49). Rangers clinched the title with a 2-2 draw away to Third Lanark in their last match, leading 2-0 before Third Lanark equalised; a further Third Lanark goal would have given the title to Hibernian. A few days earlier Rangers had drawn 0-0 with Hibernian at Ibrox before 101,000, \"the largest crowd to watch a League match in Britain since the war\" (the page). Relegated Queen of the South (15th) and Stirling Albion (16th) to the 1950-51 Division B. The page links its table to a dead RSSSF link. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 16 rows; goals scored 848: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Rangers 22-6-2 58-26 50; 2 Hibernian 22-5-3 86-34 49; 3 Hearts 20-3-7 86-40 43; 4 East Fife 15-7-8 58-43 37; 5 Celtic 14-7-9 51-50 35; 6 Dundee 12-7-11 49-46 31; 7 Partick Thistle 13-3-14 55-45 29; 8 Aberdeen 11-4-15 48-56 26; 9 Raith Rovers 9-8-13 45-54 26; 10 Motherwell 10-5-15 53-58 25; 11 St Mirren 8-9-13 42-49 25; 12 Third Lanark 11-3-16 44-62 25; 13 Clyde 10-4-16 56-73 24; 14 Falkirk 7-10-13 48-72 24; 15 Queen of the South 5-6-19 31-63 16; 16 Stirling Albion 6-3-21 38-77 15. "
+  },
+  {
+    "id": "press-1947-dundee-scottish-division-b-champions-1946-47",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-04-30",
+    "effective": "1947-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-dundee-scottish-division-b-champions-1946-47",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Scottish_Division_B"
+    ],
+    "notes": "R-139: Dundee won the 1946-47 Scottish Division B: 21-3-2, 113-30, 45 points; Airdrieonians second (42). Dundee and Airdrieonians promoted to Division A; 14 clubs, 26 matches each; Cowdenbeath last (18 points, level with Dumbarton). The page says Dundee had also won the previous season's equivalent division but were not promoted because that competition was still considered unofficial; Dundee scored 10-0 wins over Alloa Athletic (8 March) and Dunfermline Athletic (22 March). The table is tagged citation needed. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 14 rows; goals scored 769: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Dundee 21-3-2 113-30 45; 2 Airdrieonians 19-4-3 78-38 42; 3 East Fife 12-7-7 58-39 31; 4 Albion Rovers 10-7-9 50-54 27; 5 Alloa Athletic 11-5-10 51-57 27; 6 Raith Rovers 10-6-10 45-52 26; 7 Stenhousemuir 8-7-11 43-53 23; 8 Dunfermline Athletic 10-3-13 50-72 23; 9 St Johnstone 9-4-13 45-47 22; 10 Dundee United 9-4-13 53-60 22; 11 Ayr United 9-2-15 56-73 20; 12 Arbroath 7-6-13 42-63 20; 13 Dumbarton 7-4-15 41-54 18; 14 Cowdenbeath 6-6-14 44-77 18. "
+  },
+  {
+    "id": "press-1948-east-fife-scottish-division-b-champions-1947-48",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-04-30",
+    "effective": "1948-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-east-fife-scottish-division-b-champions-1947-48",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_Scottish_Division_B"
+    ],
+    "notes": "R-139: East Fife won the 1947-48 Scottish Division B: 25-3-2, 103-36, 53 points; Albion Rovers second (42). East Fife and Albion Rovers promoted to Division A; Leith Athletic (16th, 19 points) relegated to Division C (the page); 16 clubs, 30 matches each. Source: SPFL archive as cited. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 16 rows; goals scored 1045: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 East Fife 25-3-2 103-36 53; 2 Albion Rovers 19-4-7 58-49 42; 3 Hamilton Academical 17-6-7 75-45 40; 4 Raith Rovers 14-6-10 83-66 34; 5 Cowdenbeath 12-8-10 56-53 32; 6 Kilmarnock 13-4-13 72-62 30; 7 Dunfermline Athletic 13-3-14 72-71 29; 8 Stirling Albion 11-6-13 65-66 28; 9 St Johnstone 11-5-14 69-63 27; 10 Ayr United 9-9-12 59-61 27; 11 Alloa Athletic 10-6-14 56-77 26; 12 Dumbarton 9-7-14 66-79 25; 13 Arbroath 10-3-17 55-62 23; 14 Stenhousemuir 6-11-13 53-83 23; 15 Dundee United 10-2-18 58-88 22; 16 Leith Athletic 6-7-17 45-84 19. "
+  },
+  {
+    "id": "press-1949-raith-rovers-scottish-division-b-champions-1948-49",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-04-30",
+    "effective": "1949-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-raith-rovers-scottish-division-b-champions-1948-49",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Scottish_Division_B"
+    ],
+    "notes": "R-139: Raith Rovers won the 1948-49 Scottish Division B on goal average: 20-2-8, 80-44, 42 points, level with Stirling Albion (71-47, 42). Raith Rovers' goal average 80/44 = 1.818 against Stirling Albion's 71/47 = 1.511 (computed in code; the page prints no ratio). Raith Rovers and Stirling Albion promoted to Division A; Airdrieonians and Dunfermline Athletic level on 41 in third and fourth; East Stirlingshire bottom (18) and relegated to Division C (South East Section). Source: SPFL archive as cited. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 16 rows; goals scored 945: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Raith Rovers 20-2-8 80-44 42; 2 Stirling Albion 20-2-8 71-47 42; 3 Airdrieonians 16-9-5 76-42 41; 4 Dunfermline Athletic 16-9-5 80-58 41; 5 Queen's Park 14-7-9 66-49 35; 6 St Johnstone 14-4-12 58-51 32; 7 Arbroath 12-8-10 62-56 32; 8 Dundee United 10-7-13 60-67 27; 9 Ayr United 10-7-13 51-70 27; 10 Hamilton Academical 9-8-13 48-57 26; 11 Kilmarnock 9-7-14 58-61 25; 12 Stenhousemuir 8-8-14 50-54 24; 13 Cowdenbeath 9-5-16 53-58 23; 14 Alloa Athletic 10-3-17 42-85 23; 15 Dumbarton 8-6-16 52-79 22; 16 East Stirlingshire 6-6-18 38-67 18. "
+  },
+  {
+    "id": "press-1950-morton-scottish-division-b-champions-1949-50",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-04-29",
+    "effective": "1950-04-29",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-morton-scottish-division-b-champions-1949-50",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_Scottish_Division_B"
+    ],
+    "notes": "R-139: Morton won the 1949-50 Scottish Division B: 20-7-3, 77-33, 47 points; Airdrieonians second (44). Morton and Airdrieonians promoted to Division A (Morton had been relegated in 1949); Alloa Athletic last (13 points); 16 clubs. Source: SPFL archive as cited. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 16 rows; goals scored 940: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Morton 20-7-3 77-33 47; 2 Airdrieonians 19-6-5 79-40 44; 3 Dunfermline Athletic 16-4-10 71-57 36; 4 St Johnstone 15-6-9 64-56 36; 5 Cowdenbeath 16-3-11 63-56 35; 6 Hamilton Academical 14-6-10 57-44 34; 7 Dundee United 14-5-11 74-56 33; 8 Kilmarnock 14-5-11 50-43 33; 9 Queen's Park 12-7-11 63-59 31; 10 Forfar Athletic 11-8-11 53-56 30; 11 Albion Rovers 10-7-13 49-61 27; 12 Stenhousemuir 8-8-14 54-72 24; 13 Ayr United 8-6-16 53-80 22; 14 Arbroath 5-9-16 47-69 19; 15 Dumbarton 6-4-20 39-62 16; 16 Alloa Athletic 5-3-22 47-96 13. "
+  },
+  {
+    "id": "press-1941-rangers-southern-league-scotland-champions-1940-41",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-04-30",
+    "effective": "1941-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-rangers-southern-league-scotland-champions-1940-41",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940%E2%80%9341_Southern_Football_League_(Scotland)",
+      "https://en.wikipedia.org/wiki/1940%E2%80%9341_in_Scottish_football"
+    ],
+    "notes": "R-139: Rangers won the 1940-41 Scottish Southern Football League: 21-4-5, 79-33, 46 points; Clyde second (43). The first edition of the regional wartime league (the page); 16 clubs, 30 matches each; ranked by points, then goal difference, then goals scored. Rangers also won the Southern League Cup (replay 4-2 v Hearts) and Hibernian the Summer Cup (3-2 v Rangers). Source of the table: the Scottish Football History site as cited on the page. The Scottish Cup was not held. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 16 rows; goals scored 1039: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Rangers 21-4-5 79-33 46; 2 Clyde 18-7-5 99-61 43; 3 Hibernian 14-7-9 74-61 35; 4 Airdrieonians 13-8-9 75-62 34; 5 Celtic 14-6-10 48-40 34; 6 Falkirk 13-7-10 78-73 33; 7 St Mirren 12-8-10 55-57 32; 8 Motherwell 13-4-13 73-65 30; 9 Heart of Midlothian 12-5-13 64-71 29; 10 Morton 9-11-10 67-62 29; 11 Hamilton Academical 11-6-13 67-75 28; 12 Partick Thistle 9-8-13 55-62 26; 13 Third Lanark 9-7-14 56-80 25; 14 Dumbarton 10-4-16 58-78 24; 15 Albion Rovers 6-5-19 45-80 17; 16 Queen's Park 6-3-21 46-79 15. "
+  },
+  {
+    "id": "press-1942-rangers-southern-league-scotland-champions-1941-42",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-04-30",
+    "effective": "1942-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-rangers-southern-league-scotland-champions-1941-42",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941%E2%80%9342_Southern_Football_League_(Scotland)",
+      "https://en.wikipedia.org/wiki/1941%E2%80%9342_in_Scottish_football"
+    ],
+    "notes": "R-139: Rangers won the 1941-42 Southern Football League (Scotland): 22-4-4, 97-35, 48 points; Hibernian second (40). The second edition; 16 clubs, 30 matches each. Rangers also won the Southern League Cup (1-0 v Morton), the Summer Cup (0-0 v Hibernian, won on a coin toss after two corners each) and the Glasgow Cup (6-0 v Clyde). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 16 rows; goals scored 1127: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Rangers 22-4-4 97-35 48; 2 Hibernian 18-4-8 85-46 40; 3 Celtic 15-9-6 69-50 39; 4 Motherwell 16-3-11 76-62 35; 5 Clyde 13-6-11 79-75 32; 6 Heart of Midlothian 14-4-12 85-72 32; 7 Falkirk 13-4-13 60-72 30; 8 Third Lanark 14-2-14 79-90 30; 9 Morton 12-5-13 60-54 29; 10 Queen's Park 11-5-14 55-56 27; 11 St Mirren 10-7-13 60-82 27; 12 Dumbarton 11-4-15 73-90 26; 13 Partick Thistle 8-10-12 68-70 26; 14 Airdrieonians 10-4-16 57-76 24; 15 Albion Rovers 8-5-17 68-97 21; 16 Hamilton Academical 5-4-21 56-100 14. "
+  },
+  {
+    "id": "press-1943-rangers-southern-league-scotland-champions-1942-43",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-04-30",
+    "effective": "1943-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-rangers-southern-league-scotland-champions-1942-43",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942%E2%80%9343_Southern_Football_League_(Scotland)",
+      "https://en.wikipedia.org/wiki/1942%E2%80%9343_in_Scottish_football"
+    ],
+    "notes": "R-139: Rangers won the 1942-43 Southern Football League (Scotland): 22-6-2, 89-23, 50 points; Morton second (45). The third edition; 16 clubs. Rangers also won the Southern League Cup (1-1, 11-3 on corners v Falkirk) and the Glasgow Cup (5-2 v Third Lanark); St Mirren won the Summer Cup (1-0 v Rangers). The Scottish Cup was not held. Flag: goals for 1,060 against goals against 1,061 over the division (one goal; the page's own figures, kept as printed). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 16 rows; goals scored 1060; CODE CHECK FLAGS: [('goals', 1060, 1061)]: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Rangers 22-6-2 89-23 50; 2 Morton 20-5-5 81-48 45; 3 Hibernian 19-6-5 86-40 44; 4 Clyde 17-5-8 78-55 39; 5 Motherwell 15-4-11 60-54 34; 6 Hamilton Academical 14-5-11 60-67 33; 7 Heart of Midlothian 12-7-11 68-64 31; 8 Falkirk 12-6-12 68-58 30; 9 Celtic 10-8-12 61-76 28; 10 Dumbarton 11-6-13 76-76 28; 11 Partick Thistle 9-8-13 63-67 26; 12 St Mirren 8-5-17 49-78 21; 13 Third Lanark 8-4-18 58-83 20; 14 Queen's Park 7-4-19 55-76 18; 15 Airdrieonians 7-3-20 55-97 17; 16 Albion Rovers 6-4-20 53-99 16. "
+  },
+  {
+    "id": "press-1944-rangers-southern-league-scotland-champions-1943-44",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-04-30",
+    "effective": "1944-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-rangers-southern-league-scotland-champions-1943-44",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943%E2%80%9344_Southern_Football_League_(Scotland)",
+      "https://en.wikipedia.org/wiki/1943%E2%80%9344_in_Scottish_football"
+    ],
+    "notes": "R-139: Rangers won the 1943-44 Southern Football League (Scotland): 23-4-3, 90-27, 50 points; Celtic second (43). The fourth edition; 16 clubs; Hibernian won the Southern League Cup (0-0, 6-5 on corners v Rangers) and Motherwell the Summer Cup (1-0 v Clyde); Rangers the Glasgow Cup (2-0 v Clyde). Flag: the page prints Morton with 32 matches played (12-8-12, 32 points) at eighth, below Clyde on 31 points, which breaks the points ordering and leaves every other club on 30 matches; the row is staged as printed (the page carries no explanation and lacks citations). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 16 rows; goals scored 1048; CODE CHECK FLAGS: [('order',)]: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Rangers 23-4-3 90-27 50; 2 Celtic 18-7-5 71-43 43; 3 Hibernian 17-4-9 72-54 38; 4 Heart of Midlothian 14-7-9 67-50 35; 5 Dumbarton 13-6-11 54-58 32; 6 Motherwell 12-8-10 69-53 32; 7 Clyde 13-5-12 62-58 31; 8 Morton 12-8-12 63-61 32; 9 Hamilton Academical 13-3-14 80-88 29; 10 Partick Thistle 11-5-14 62-66 27; 11 Queen's Park 10-6-14 64-75 26; 12 Falkirk 10-5-15 79-80 25; 13 St Mirren 9-7-14 58-78 25; 14 Airdrieonians 9-5-16 54-72 23; 15 Albion Rovers 7-3-20 43-85 17; 16 Third Lanark 7-3-20 60-100 17. "
+  },
+  {
+    "id": "press-1945-rangers-southern-league-scotland-champions-1944-45",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-04-30",
+    "effective": "1945-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-rangers-southern-league-scotland-champions-1944-45",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944%E2%80%9345_Southern_Football_League_(Scotland)",
+      "https://en.wikipedia.org/wiki/1944%E2%80%9345_in_Scottish_football"
+    ],
+    "notes": "R-139: Rangers won the 1944-45 Southern Football League (Scotland): 23-3-4, 88-27, 49 points; Celtic second (42). The fifth edition; 16 clubs; the page marks Dumbarton, Albion Rovers and Airdrieonians (R, the bottom three). Rangers also won the Southern League Cup (2-1 v Motherwell) and the Glasgow Cup (3-2 v Celtic); Partick Thistle won the Summer Cup (2-0 v Hibernian). The page lacks citations (the table comes from The Celtic Wiki). Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 16 rows; goals scored 1031: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Rangers 23-3-4 88-27 49; 2 Celtic 20-2-8 70-42 42; 3 Motherwell 18-5-7 83-54 41; 4 Clyde 18-0-12 80-61 36; 5 Heart of Midlothian 14-7-9 75-60 35; 6 Hibernian 15-5-10 69-51 35; 7 Morton 16-1-13 71-60 33; 8 Falkirk 14-3-13 67-57 31; 9 Hamilton Academical 12-5-13 77-86 29; 10 Queen's Park 12-4-14 60-62 28; 11 Partick Thistle 12-1-17 55-74 25; 12 Third Lanark 11-3-16 55-65 25; 13 Dumbarton 9-3-18 51-84 21; 14 St Mirren 7-6-17 45-71 20; 15 Albion Rovers 7-2-21 42-104 16; 16 Airdrieonians 4-6-20 43-73 14. "
+  },
+  {
+    "id": "press-1946-rangers-southern-league-a-champions-1945-46",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-04-30",
+    "effective": "1946-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-rangers-southern-league-a-champions-1945-46",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945%E2%80%9346_Southern_Football_League_(Scotland)",
+      "https://en.wikipedia.org/wiki/1945%E2%80%9346_in_Scottish_football"
+    ],
+    "notes": "R-139: Rangers won the 1945-46 Southern Football League (Scotland) A Division: 22-4-4, 85-41, 48 points; Hibernian second (40), Aberdeen third (38). The sixth and last wartime regional tournament (the page): 16 clubs in the A Division (Aberdeen the only North Eastern League club in it), 14 in the B Division. Dundee won the B Division by a large margin (21-2-3, 92-28, 44 points) but were not promoted (no promotion: the next season's Division B was the first official one). Other 1945-46 winners (the Scottish football page): Southern League Cup Aberdeen (3-2 v Rangers, 11 May 1946, Hampden, 135,000); Victory Cup Rangers 3-1 v Hibernian; Glasgow Cup Queen's Park 2-0 v Clyde. Full table (pos club W-D-L GF-GA Pts; checked in code before writing: A Division 16 rows, goals scored 988; B Division 14 rows, goals scored 799; no flags: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): A Division: 1 Rangers 22-4-4 85-41 48; 2 Hibernian 17-6-7 67-37 40; 3 Aberdeen 16-6-8 73-41 38; 4 Celtic 12-11-7 55-44 35; 5 Clyde 11-9-10 64-54 31; 6 Motherwell 11-9-10 54-55 31; 7 Heart of Midlothian 11-8-11 63-57 30; 8 Queen's Park 11-8-11 60-60 30; 9 Third Lanark 14-2-14 63-68 30; 10 Morton 9-11-10 72-69 29; 11 Falkirk 11-5-14 62-70 27; 12 Partick Thistle 11-4-15 54-65 26; 13 Queen of the South 9-6-15 62-82 24; 14 St Mirren 9-5-16 54-70 23; 15 Kilmarnock 7-8-15 56-87 22; 16 Hamilton Academical 5-6-19 44-88 16. B Division: 1 Dundee 21-2-3 92-28 44; 2 Ayr United 15-4-7 69-43 34; 3 East Fife 15-4-7 64-34 34; 4 Airdrieonians 14-5-7 69-50 33; 5 Albion Rovers 14-2-10 45-41 30; 6 St Johnstone 12-6-8 66-60 30; 7 Alloa Athletic 12-4-10 59-53 28; 8 Dumbarton 11-4-11 59-54 26; 9 Dunfermline Athletic 10-4-12 63-47 24; 10 Cowdenbeath 8-5-13 43-62 21; 11 Stenhousemuir 6-5-15 36-89 17; 12 Dundee United 6-3-17 46-70 15; 13 Arbroath 6-2-18 40-88 14; 14 Raith Rovers 6-2-18 48-80 14."
+  },
+  {
+    "id": "press-1940-rangers-war-emergency-league-champions-1939-40",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-06-01",
+    "effective": "1940-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-rangers-war-emergency-league-champions-1939-40",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_Scottish_War_Emergency_League",
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_in_Scottish_football"
+    ],
+    "notes": "R-139: Rangers won the 1939-40 Scottish War Emergency League. The Scottish Football League suspended its competition on 13 September 1939 (after five Division One rounds and four Division Two rounds), regional leagues were approved on 26 September and began about a month later: two divisions of 16 clubs, West and East. Six former League clubs were excluded (Montrose, Brechin City, Forfar Athletic, Leith Athletic, Edinburgh City, East Stirlingshire); Cowdenbeath resigned halfway, having played every other Eastern club once, and their record was allowed to stand. Play-off between the division winners, 1 June 1940: Rangers 2-1 Falkirk (Alex Venters 25 and Adam Little 84; Charlie Napier 60 for Falkirk), referee P. Craigmyle, 15,000; the page's introduction says Hampden Park but the play-off section says Ibrox Park (Ibrox is staged, flag). Rangers also won the War Emergency Cup (1-0 v Dundee United, per the \"1939-40 in Scottish football\" page, which gives no more). The Scottish Cup was not held. Scotland lost 2-1 to England at Newcastle on 2 December 1939 (Dodds) and drew 1-1 at Hampden on 11 May 1940 (Dougal) in unofficial matches; the Scottish League XI beat the Irish League XI 3-2 in Belfast on 30 August 1939 (that page). Western Division (pos club W-D-L GF-GA Pts; 30 matches each, code-checked, goals scored 988): 1 Rangers 22-4-4 72-36 48; 2 Queen of the South 17-6-7 77-55 40; 3 Hamilton Academical 15-8-7 78-55 38; 4 Motherwell 15-8-7 64-56 38; 5 Morton 14-5-11 64-46 33; 6 Albion Rovers 15-2-13 62-60 32; 7 Clyde 11-9-10 68-51 31; 8 Kilmarnock 13-5-12 63-63 31; 9 Airdrieonians 14-2-14 63-61 30; 10 St Mirren 11-4-15 59-66 26; 11 Partick Thistle 10-6-14 57-74 26; 12 Third Lanark 10-5-15 53-78 25; 13 Celtic 9-6-15 55-61 24; 14 Queen's Park 7-7-16 55-82 21; 15 Ayr United 7-5-18 50-66 19; 16 Dumbarton 7-4-19 48-78 18. Eastern Division (29 matches each, Cowdenbeath 15; code-checked, goals scored 1125): 1 Falkirk 20-5-4 106-47 45; 2 Dunfermline Athletic 19-2-8 80-55 40; 3 Heart of Midlothian 18-4-7 104-66 40; 4 Aberdeen 16-4-9 86-50 36; 5 St Johnstone 13-8-8 84-69 34; 6 Alloa Athletic 13-4-12 56-60 30; 7 Dundee 11-8-10 70-62 30; 8 Hibernian 12-5-12 82-65 29; 9 Dundee United 12-2-15 68-77 26; 10 East Fife 11-3-15 80-91 25; 11 Raith Rovers 10-3-16 69-85 23; 12 King's Park 9-4-16 62-88 22; 13 St Bernard's 8-5-16 44-77 21; 14 Arbroath 6-5-18 44-91 17; 15 Stenhousemuir 7-3-19 52-98 17; 16 Cowdenbeath 7-1-7 38-44 15."
+  },
+  {
+    "id": "press-1941-scottish-southern-league-cup-final-1940-41",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-05-31",
+    "effective": "1941-05-31",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-scottish-southern-league-cup-final-1940-41",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_League_Cup_(Scotland)"
+    ],
+    "notes": "R-139: Scottish Southern League Cup final 1940-41 (a wartime regional competition for the Southern League clubs): Rangers 4-2 Heart of Midlothian (replay), Hampden Park. Source: the list of finals on the Wikipedia page; the page gives no dates or attendances for the other finals (staged at season or month level), and no line-ups or scorers. The Scottish Cup was not held in wartime."
+  },
+  {
+    "id": "press-1942-scottish-southern-league-cup-final-1941-42",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-04-30",
+    "effective": "1942-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-scottish-southern-league-cup-final-1941-42",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_League_Cup_(Scotland)"
+    ],
+    "notes": "R-139: Scottish Southern League Cup final 1941-42 (a wartime regional competition for the Southern League clubs): Rangers 1-0 Morton, Hampden Park. Source: the list of finals on the Wikipedia page; the page gives no dates or attendances for the other finals (staged at season or month level), and no line-ups or scorers. The Scottish Cup was not held in wartime."
+  },
+  {
+    "id": "press-1943-scottish-southern-league-cup-final-1942-43",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-04-30",
+    "effective": "1943-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-scottish-southern-league-cup-final-1942-43",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_League_Cup_(Scotland)"
+    ],
+    "notes": "R-139: Scottish Southern League Cup final 1942-43 (a wartime regional competition for the Southern League clubs): Rangers 1-1 Falkirk, Rangers won 11-3 on corners, Hampden Park. Source: the list of finals on the Wikipedia page; the page gives no dates or attendances for the other finals (staged at season or month level), and no line-ups or scorers. The Scottish Cup was not held in wartime."
+  },
+  {
+    "id": "press-1944-scottish-southern-league-cup-final-1943-44",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-04-30",
+    "effective": "1944-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-scottish-southern-league-cup-final-1943-44",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_League_Cup_(Scotland)"
+    ],
+    "notes": "R-139: Scottish Southern League Cup final 1943-44 (a wartime regional competition for the Southern League clubs): Hibernian 0-0 Rangers, Hibernian won 6-5 on corners, Hampden Park. Source: the list of finals on the Wikipedia page; the page gives no dates or attendances for the other finals (staged at season or month level), and no line-ups or scorers. The Scottish Cup was not held in wartime."
+  },
+  {
+    "id": "press-1945-scottish-southern-league-cup-final-1944-45",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-04-30",
+    "effective": "1945-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-scottish-southern-league-cup-final-1944-45",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_League_Cup_(Scotland)"
+    ],
+    "notes": "R-139: Scottish Southern League Cup final 1944-45 (a wartime regional competition for the Southern League clubs): Rangers 2-1 Motherwell, Hampden Park. Source: the list of finals on the Wikipedia page; the page gives no dates or attendances for the other finals (staged at season or month level), and no line-ups or scorers. The Scottish Cup was not held in wartime."
+  },
+  {
+    "id": "press-1946-scottish-southern-league-cup-final-1945-46",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-05-11",
+    "effective": "1946-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-scottish-southern-league-cup-final-1945-46",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_League_Cup_(Scotland)"
+    ],
+    "notes": "R-139: Scottish Southern League Cup final 1945-46 (a wartime regional competition for the Southern League clubs): Aberdeen 3-2 Rangers, Hampden Park, attendance 135,000 (article text); the unofficial predecessor of the League Cup. Source: the list of finals on the Wikipedia page; the page gives no dates or attendances for the other finals (staged at season or month level), and no line-ups or scorers. The Scottish Cup was not held in wartime."
+  },
+  {
+    "id": "press-1941-scottish-summer-cup-final-1940-41",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-06-30",
+    "effective": "1941-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-scottish-summer-cup-final-1940-41",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Summer_Cup_(Scotland)"
+    ],
+    "notes": "R-139: Scottish Summer Cup final 1940-41 (wartime, played after the Southern League season): Hibernian 3-2 Rangers, Hampden Park, 37,200. Source: the Wikipedia Summer Cup page (venue only listed for 1940-41; no dates, scorers or line-ups, so the date is year-level at the end of June by convention). The page also says Hibernian won the first final."
+  },
+  {
+    "id": "press-1942-scottish-summer-cup-final-1941-42",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-06-30",
+    "effective": "1942-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-scottish-summer-cup-final-1941-42",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Summer_Cup_(Scotland)"
+    ],
+    "notes": "R-139: Scottish Summer Cup final 1941-42 (wartime, played after the Southern League season): Rangers 0-0 Hibernian, Rangers won on a coin toss after two corners each, 60,000. Source: the Wikipedia Summer Cup page (venue only listed for 1940-41; no dates, scorers or line-ups, so the date is year-level at the end of June by convention). The page also says Hibernian won the first final."
+  },
+  {
+    "id": "press-1943-scottish-summer-cup-final-1942-43",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-06-30",
+    "effective": "1943-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-scottish-summer-cup-final-1942-43",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Summer_Cup_(Scotland)"
+    ],
+    "notes": "R-139: Scottish Summer Cup final 1942-43 (wartime, played after the Southern League season): St Mirren 1-0 Rangers, 45,000. Source: the Wikipedia Summer Cup page (venue only listed for 1940-41; no dates, scorers or line-ups, so the date is year-level at the end of June by convention). The page also says Hibernian won the first final."
+  },
+  {
+    "id": "press-1944-scottish-summer-cup-final-1943-44",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-06-30",
+    "effective": "1944-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-scottish-summer-cup-final-1943-44",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Summer_Cup_(Scotland)"
+    ],
+    "notes": "R-139: Scottish Summer Cup final 1943-44 (wartime, played after the Southern League season): Motherwell 1-0 Clyde, 40,000. Source: the Wikipedia Summer Cup page (venue only listed for 1940-41; no dates, scorers or line-ups, so the date is year-level at the end of June by convention). The page also says Hibernian won the first final."
+  },
+  {
+    "id": "press-1945-scottish-summer-cup-final-1944-45",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-06-30",
+    "effective": "1945-06-30",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-scottish-summer-cup-final-1944-45",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Summer_Cup_(Scotland)"
+    ],
+    "notes": "R-139: Scottish Summer Cup final 1944-45 (wartime, played after the Southern League season): Partick Thistle 2-0 Hibernian, 20,000. Source: the Wikipedia Summer Cup page (venue only listed for 1940-41; no dates, scorers or line-ups, so the date is year-level at the end of June by convention). The page also says Hibernian won the first final."
+  },
+  {
+    "id": "press-1939-scottish-cup-suspended",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1939-09-13",
+    "effective": "1939-09-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1939-scottish-cup-suspended",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_in_Scottish_football",
+      "https://en.wikipedia.org/wiki/1940%E2%80%9341_in_Scottish_football",
+      "https://en.wikipedia.org/wiki/1942%E2%80%9343_in_Scottish_football"
+    ],
+    "notes": "R-139: The Scottish Cup was not held in 1939-40, 1940-41 or 1942-43 (those season pages say so; the other wartime season pages were not asked); competitive league football resumed in 1946-47 and the Scottish Cup final of 19 April 1947 was Aberdeen 2-1 Hibernian. Wartime Scotland v England matches were unofficial and are staged by the England lane. The \"Victory Cup\" of 1945-46 went to Rangers (3-1 v Hibernian)."
+  },
+  {
+    "id": "press-1946-scottish-league-resumes-1946-47",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-08-01",
+    "effective": "1946-08-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-scottish-league-resumes-1946-47",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Scottish_Division_A",
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Scottish_Division_B",
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_in_Scottish_football"
+    ],
+    "notes": "R-139: The Scottish Football League resumed official competition in 1946-47 after the wartime regional leagues, with Division A (16 clubs, 30 matches each), Division B (14 clubs, 26 matches each) and a Division C (champions Stirling Albion; Division C \"A\" teams of Dundee, St Johnstone and Dundee United were not eligible for promotion, Dundee A left the league: the Scottish football page). The Scottish Cup came back (Aberdeen won) and the Scottish League Cup was founded. The first date of the season was not read, so the event is year-level; Division A champions Rangers, Division B Dundee (see their events)."
+  },
+  {
+    "id": "press-1946-scottish-league-cup-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-08-01",
+    "effective": "1946-08-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-scottish-league-cup-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Scottish_League_Cup"
+    ],
+    "notes": "R-139: The Scottish League Cup was founded in 1946-47, the first official edition (the page: \"second most prestigious\" Scottish knockout competition). It followed the unofficial 1945-46 Southern League Cup (Aberdeen v Rangers final at Hampden). Format: eight sections of four clubs (section 6 had three), each section winner advancing; two-legged quarter-finals; single-match semi-finals and final. Section winners Heart of Midlothian, Rangers, Hibernian, Aberdeen, East Fife, Dundee, Dundee United and Airdrieonians. Quarter-finals (aggregate): Aberdeen 4-2 Dundee, Rangers 3-2 Dundee United, Hearts 5-3 East Fife, Hibernian 5-4 Airdrieonians. Semi-finals 22 March 1947 at Hampden (123,830): Aberdeen 6-2 Hearts, Rangers 3-1 Hibernian. Final 5 April 1947, Rangers 4-0 Aberdeen (see the final event). Start date of the competition not read, so the event is year-level."
+  },
+  {
+    "id": "press-1947-0419-scottish-cup-final-aberdeen-hibernian",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-04-19",
+    "effective": "1947-04-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0419-scottish-cup-final-aberdeen-hibernian",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_Scottish_Cup_final"
+    ],
+    "notes": "R-139: Scottish Cup final 1946-47, Hampden Park, 19 April 1947 (15:00): Aberdeen 2-1 Hibernian; George Hamilton 36' and Stan Williams 42' (Aberdeen), Jock Cuthbertson 1' (Hibernian); attendance 82,140; referee Bobby Calder. The first Scottish Cup final after the war. No replay; no route on the page. Aberdeen (manager Dave Halliday, captain Frank Dunlop; GK, backs, half-backs, forwards): George Johnstone; Pat McKenna; George Taylor; Joe McLaughlin; Frank Dunlop; Willie Waddell; Tony Harris; George Hamilton; Stan Williams; Archie Baird; Willie McCall. Hibernian (manager Willie McCartney; no captain printed): Jimmy Kerr; Jock Govan; Davie Shaw; Hugh Howie; Peter Aird; Sammy Kean; Gordon Smith; Willie Finnigan; Jock Cuthbertson; Eddie Turnbull; Willie Ormond. Headings consistent. Source: https://en.wikipedia.org/wiki/1947_Scottish_Cup_final ."
+  },
+  {
+    "id": "press-1948-0417-scottish-cup-final-rangers-morton",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-04-17",
+    "effective": "1948-04-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0417-scottish-cup-final-rangers-morton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_Scottish_Cup_final"
+    ],
+    "notes": "R-139: Scottish Cup final 1947-48, Hampden Park, 17 April 1948: Rangers 1-1 Greenock Morton after extra time; Torrance Gillick (Rangers), Jimmy Whyte (Morton), no minutes on the page; attendance 129,176; referee not on the page. Replayed on 21 April (see the replay event). Rangers (manager Bill Struth): Bobby Brown; George Young; Jock Shaw; Ian McColl; Willie Woodburn; Sammy Cox; Eddie Rutherford; Torrance Gillick; Willie Thornton; Willie Findlay; Jimmy Duncanson. Morton (manager Jimmy Davies): Jimmy Cowan; Jimmy Mitchell; John Whigham; Billy Campbell; Alex Millar; Jimmy Whyte; John Hepburn; Eddie Murphy; Davie Cupples; Tommy Orr; Colin Liddell. No captains on the page. Source: https://en.wikipedia.org/wiki/1948_Scottish_Cup_final ."
+  },
+  {
+    "id": "press-1948-0421-scottish-cup-final-replay-rangers-morton",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-04-21",
+    "effective": "1948-04-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0421-scottish-cup-final-replay-rangers-morton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948_Scottish_Cup_final"
+    ],
+    "notes": "R-139: Scottish Cup final replay 1947-48, Hampden Park, 21 April 1948: Rangers 1-0 Greenock Morton after extra time; Billy Williamson (Rangers), no minute on the page; attendance 133,750; referee not on the page. Rangers' team was the same as in the first match except Billy Williamson at inside-left for Willie Findlay; Morton unchanged. Source: https://en.wikipedia.org/wiki/1948_Scottish_Cup_final ."
+  },
+  {
+    "id": "press-1949-0423-scottish-cup-final-rangers-clyde",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-04-23",
+    "effective": "1949-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0423-scottish-cup-final-rangers-clyde",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_Scottish_Cup_final"
+    ],
+    "notes": "R-139: Scottish Cup final 1948-49, Hampden Park, 23 April 1949: Rangers 4-1 Clyde; George Young (2 penalties, 39' and 55'), Billy Williamson 41', Jimmy Duncanson (minute not listed); Peter Galletly 49' (Clyde); attendance 108,435; referee R. G. Benzie. Part of the first national treble (League, Scottish Cup, League Cup). Rangers (manager Bill Struth; GK, backs, half-backs, forwards): Bobby Brown; George Young; Jock Shaw; Ian McColl; Willie Woodburn; Sammy Cox; Willie Waddell; Jimmy Duncanson; Willie Thornton; Billy Williamson; Eddie Rutherford. Clyde (manager Paddy Travers): Stan Gullan; Alex Gibson; Frank Mennie; Jim Campbell; Bob Milligan; Hugh Long; Roy Davies; Archie Wright; Alex Linwood; Peter Galletly; Charlie Bootland. No captains on the page. Source: https://en.wikipedia.org/wiki/1949_Scottish_Cup_final ."
+  },
+  {
+    "id": "press-1950-0422-scottish-cup-final-rangers-east-fife",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-04-22",
+    "effective": "1950-04-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0422-scottish-cup-final-rangers-east-fife",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_Scottish_Cup_final"
+    ],
+    "notes": "R-139: Scottish Cup final 1949-50, Hampden Park, 22 April 1950: Rangers 3-0 East Fife; the page names only two scorers, Willie Findlay 1' and Willie Thornton (no minute), for the three goals (flag: the third scorer is not printed); attendance 118,262; referee Jack Mowat. Rangers (manager Bill Struth): Bobby Brown; George Young; Jock Shaw; Ian McColl; Willie Woodburn; Sammy Cox; Eddie Rutherford; Willie Findlay; Willie Thornton; Jimmy Duncanson; Willie Rae. East Fife (manager Scot Symon): Gordon Easson; Willie Laird; Sammy Stewart; Jimmy Philp; Willie Finlay; George Aitken; Bobby Black; Charlie Fleming; Henry Morris; Allan Brown; Davie Duncan. Willie Findlay (Rangers) and Willie Finlay (East Fife) are different men. No captains on the page. Source: https://en.wikipedia.org/wiki/1950_Scottish_Cup_final ."
+  },
+  {
+    "id": "press-1947-0405-scottish-league-cup-final-rangers-aberdeen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-04-05",
+    "effective": "1947-04-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0405-scottish-league-cup-final-rangers-aberdeen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_Scottish_League_Cup_final_(April)",
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Scottish_League_Cup"
+    ],
+    "notes": "R-139: Scottish League Cup final 1946-47 (the first), Hampden Park, 5 April 1947: Rangers 4-0 Aberdeen; Jimmy Duncanson 2, Torrance Gillick, Billy Williamson (no minutes on the page); attendance 82,700; referee Bobby Calder. Rangers (manager Bill Struth, captain Jock Shaw; GK, backs, half-backs, forwards): Bobby Brown; George Young; Jock Shaw; Ian McColl; Willie Woodburn; Willie Rae; Eddie Rutherford; Torrance Gillick; Billy Williamson; Willie Thornton; Jimmy Duncanson. Aberdeen (manager Dave Halliday, captain Frank Dunlop): George Johnstone; Willie Cooper; Pat McKenna; Joe McLaughlin; Frank Dunlop; George Taylor; Tony Harris; George Hamilton; Stan Williams; Archie Baird; Willie McCall. Source: the page \"1947 Scottish League Cup final (April)\" and the 1946-47 League Cup page. Note: the Wikipedia page for the April 1947 final prints positions that make Williamson the centre-forward and Thornton an inside-forward; the XI is staged in the printed order."
+  },
+  {
+    "id": "press-1947-1025-scottish-league-cup-final-falkirk-east-fife",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-10-25",
+    "effective": "1947-10-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-1025-scottish-league-cup-final-falkirk-east-fife",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_Scottish_League_Cup_final_(October)",
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_Scottish_League_Cup"
+    ],
+    "notes": "R-139: Scottish League Cup final 1947-48, Hampden Park, 25 October 1947: Falkirk 0-0 East Fife; attendance 53,785 (a replay followed). East Fife (manager Scot Symon, captain Tommy Adams; GK, backs, half-backs, forwards): John Niven; Willie Laird; Sammy Stewart; Jimmy Philp; Willie Finlay; George Aitken; Tommy Adams; Doug Davidson; Henry Morris; Jack Davidson; Davie Duncan. Falkirk (manager Tully Craig, captain Bob Henderson): Jerry Dawson; Jock Whyte; Jim McPhie; Bobby Bolt; Bob Henderson; John Whitelaw; Jim Fiddes; Neil Fleck; Archie Aikman; Jackie Henderson; Ken Dawson; Jimmy Gallacher; Jimmy Alison (the 13 names include the two replay changes: Jimmy Gallacher for John Whitelaw at left-half and Jimmy Alison for Neil Fleck at inside-forward). Semi-finals (11 October 1947): Aberdeen 0-1 East Fife, Rangers 0-1 Falkirk. Source: the page \"1947 Scottish League Cup final (October)\" and the 1947-48 League Cup page. Two League Cup finals were played in 1947 (April and October) and two in 1949 (March and October)."
+  },
+  {
+    "id": "press-1947-1101-scottish-league-cup-final-replay-east-fife-falkirk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-11-01",
+    "effective": "1947-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-1101-scottish-league-cup-final-replay-east-fife-falkirk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_Scottish_League_Cup_final_(October)",
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_Scottish_League_Cup"
+    ],
+    "notes": "R-139: Scottish League Cup final replay 1947-48, Hampden Park, 1 November 1947: East Fife 4-1 Falkirk; Tommy Adams and Davie Duncan (three, a hat-trick) for East Fife, Archie Aikman for Falkirk (no minutes on the page); attendance 31,000; referee not on the page. East Fife unchanged; Falkirk changed Jimmy Gallacher for John Whitelaw and Jimmy Alison for Neil Fleck. Source: the pages named in the first-match event."
+  },
+  {
+    "id": "press-1949-0312-scottish-league-cup-final-rangers-raith-rovers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-03-12",
+    "effective": "1949-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0312-scottish-league-cup-final-rangers-raith-rovers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_Scottish_League_Cup_final_(March)",
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Scottish_League_Cup"
+    ],
+    "notes": "R-139: Scottish League Cup final 1948-49, Hampden Park, 12 March 1949: Rangers 2-0 Raith Rovers; Torrance Gillick and Willie Paton (no minutes on the page); attendance 57,450; referee not on the page. The second part of the first national treble. Rangers (manager Bill Struth, captain Jock Shaw; GK, backs, half-backs, forwards): Bobby Brown; George Young; Jock Shaw; Ian McColl; Willie Woodburn; Sammy Cox; Torrance Gillick; Willie Paton; Willie Thornton; Jimmy Duncanson; Eddie Rutherford. Raith Rovers (manager Bert Herdman, captain Willie McNaught): Doug Westland; Malcolm McLure; Willie McNaught; Andy Young; Harry Colville; Andy Leigh; Johnny Maule; Allan Collins; Tom Brady; Willie Penman; Frank Joyner. Semi-finals (20 November 1948): Raith Rovers 2-0 Hamilton Academical, Rangers 4-1 Dundee. Source: the page \"1949 Scottish League Cup final (March)\" and the 1948-49 League Cup page."
+  },
+  {
+    "id": "press-1949-1029-scottish-league-cup-final-east-fife-dunfermline",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-10-29",
+    "effective": "1949-10-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1029-scottish-league-cup-final-east-fife-dunfermline",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949_Scottish_League_Cup_final_(October)",
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_Scottish_League_Cup"
+    ],
+    "notes": "R-139: Scottish League Cup final 1949-50, Hampden Park, 29 October 1949: East Fife 3-0 Dunfermline Athletic (a Fife derby); Davie Duncan, Charlie Fleming, Henry Morris (no minutes on the page); attendance 39,744; referee not on the page. East Fife (manager Scot Symon, captain Willie Laird; GK, backs, half-backs, forwards): John McGarrity; Willie Laird; Sammy Stewart; Jimmy Philp; Willie Finlay; George Aitken; Bobby Black; Charlie Fleming; Allan Brown; Henry Morris; Davie Duncan. Dunfermline Athletic (manager Webber Lees, captain Jimmy Clarkson): George Johnstone; Bobby Kirk; Adam McLean; Jackie McCall; Jimmy Clarkson; Andy Whyte; Gerry Mays; Jim Cannon; George Henderson; Tom McGairy; Stirton Smith. Semi-finals (8 October 1949): Dunfermline Athletic 2-1 Hibernian, East Fife 2-1 Rangers after extra time. Source: the page \"1949 Scottish League Cup final (October)\" and the 1949-50 League Cup page."
+  },
+  {
+    "id": "press-1940-welsh-cup-final-wellington-town",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1940-04-30",
+    "effective": "1940-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1940-welsh-cup-final-wellington-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "R-139: Welsh Cup 1939-40 final: Wellington Town (an English club) beat Swansea Town 4-0 at Gay Meadow, Shrewsbury (6,000). The competition then stopped: the list page says \"no competition\" for 1940-41 to 1945-46 although its prose says it \"was not held between 1915-1919 and 1940-1945\" (1945-46 is not on the table either way). Source: the table of the Wikipedia list of Welsh Cup finals (read through the fetch tool's page summary; no dates, scorers or line-ups on it, so the date is season-level)."
+  },
+  {
+    "id": "press-1947-welsh-cup-final-chester-merthyr-tydfil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-04-30",
+    "effective": "1947-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-welsh-cup-final-chester-merthyr-tydfil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "R-139: Welsh Cup 1946-47 final: Chester (England) 0-0 Merthyr Tydfil at Ninian Park, Cardiff (27,000), then Chester 5-1 Merthyr Tydfil in the replay at the Racecourse Ground, Wrexham (11,190). The first Welsh Cup after the war. Source: the table of the Wikipedia list of Welsh Cup finals (read through the fetch tool's page summary; no dates, scorers or line-ups on it, so the date is season-level)."
+  },
+  {
+    "id": "press-1948-welsh-cup-final-lovells-athletic-shrewsbury-town",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-04-30",
+    "effective": "1948-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "wales",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-welsh-cup-final-lovells-athletic-shrewsbury-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "R-139: Welsh Cup 1947-48 final: Lovell's Athletic 3-0 Shrewsbury Town (England) at the Racecourse Ground, Wrexham (10,000); no replay. Source: the table of the Wikipedia list of Welsh Cup finals (read through the fetch tool's page summary; no dates, scorers or line-ups on it, so the date is season-level)."
+  },
+  {
+    "id": "press-1949-welsh-cup-final-merthyr-tydfil-swansea-town",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-04-30",
+    "effective": "1949-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-welsh-cup-final-merthyr-tydfil-swansea-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "R-139: Welsh Cup 1948-49 final: Merthyr Tydfil 2-0 Swansea Town at Ninian Park, Cardiff (35,000); no replay. Source: the table of the Wikipedia list of Welsh Cup finals (read through the fetch tool's page summary; no dates, scorers or line-ups on it, so the date is season-level)."
+  },
+  {
+    "id": "press-1950-welsh-cup-final-swansea-town-wrexham",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-04-30",
+    "effective": "1950-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-welsh-cup-final-swansea-town-wrexham",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals"
+    ],
+    "notes": "R-139: Welsh Cup 1949-50 final: Swansea Town 4-1 Wrexham at Ninian Park, Cardiff (12,000); no replay. Source: the table of the Wikipedia list of Welsh Cup finals (read through the fetch tool's page summary; no dates, scorers or line-ups on it, so the date is season-level)."
+  },
+  {
+    "id": "press-1941-cork-united-league-of-ireland-champions-1940-41",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-04-30",
+    "effective": "1941-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-cork-united-league-of-ireland-champions-1940-41",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940%E2%80%9341_League_of_Ireland"
+    ],
+    "notes": "R-139: League of Ireland 1940-41. Cork United won the 1940-41 League of Ireland: 13-4-3, 50-23, 30 points, level with Waterford (14-2-4, 62-31, 30). Their first title. A championship playoff was scheduled for 11 May 1941 at the Mardyke, Cork, but Waterford refused to play because the clubs could not agree terms, so Cork United were awarded the title. 11 clubs (Sligo Rovers resigned voluntarily, from 12); 110 matches, 461 goals. Top scorer Michael O'Flanagan (Bohemians) 19. Defending champions St James's Gate. Source of the table: RSSSF as cited. The title date is not on the page (month level). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 11 rows; goals scored 461: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Cork United 13-4-3 50-23 30; 2 Waterford 14-2-4 62-31 30; 3 Bohemians 9-5-6 52-44 23; 4 Shamrock Rovers 9-3-8 48-43 21; 5 St James's Gate 9-3-8 44-41 21; 6 Drumcondra 8-4-8 44-50 20; 7 Dundalk 9-1-10 43-42 19; 8 Brideville 7-2-11 39-57 16; 9 Limerick 6-4-10 27-44 16; 10 Shelbourne 3-9-8 23-31 15; 11 Bray Unknowns 3-3-14 29-55 9. "
+  },
+  {
+    "id": "press-1942-cork-united-league-of-ireland-champions-1941-42",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-04-30",
+    "effective": "1942-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-cork-united-league-of-ireland-champions-1941-42",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941%E2%80%9342_League_of_Ireland"
+    ],
+    "notes": "R-139: League of Ireland 1941-42. Cork United won the 1941-42 League of Ireland: 13-4-1, 54-20, 30 points; Shamrock Rovers second (28). Their second title, only the second team to defend a title (the page). 10 clubs (Waterford resigned from 11). Top scorer Thomas Byrne (Limerick) 20. Limerick fielded an ineligible player against St James's Gate: the original 3-1 Limerick win was annulled and the match awarded to St James's Gate; the table shows the points moved, so the printed Limerick and St James's Gate rows do not satisfy 2W+D = points (flag, kept as printed: the points follow the award, not the played results). The title date is not on the page (month level). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 10 rows; goals scored 366; CODE CHECK FLAGS: [(\"St James's Gate\", 'points', 17, 19), ('Limerick', 'points', 17, 15)]: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Cork United 13-4-1 54-20 30; 2 Shamrock Rovers 12-4-2 52-23 28; 3 Shelbourne 8-5-5 38-29 21; 4 Dundalk 8-3-7 45-36 19; 5 St James's Gate 6-5-7 41-35 19; 6 Brideville 5-7-6 29-44 17; 7 Limerick 7-3-8 32-33 15; 8 Bohemians 4-6-8 29-36 14; 9 Drumcondra 4-6-8 29-49 14; 10 Bray Unknowns 0-3-15 17-61 3. "
+  },
+  {
+    "id": "press-1943-cork-united-league-of-ireland-champions-1942-43",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-04-30",
+    "effective": "1943-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-cork-united-league-of-ireland-champions-1942-43",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942%E2%80%9343_League_of_Ireland"
+    ],
+    "notes": "R-139: League of Ireland 1942-43. Cork United won the 1942-43 League of Ireland: 12-3-3, 42-14, 27 points; Dundalk second (26). Their third title, the first team to win three in a row (the page). 10 clubs, 90 matches, 339 goals. Top scorer Sean McCarthy (Cork United) 16. Biggest win Limerick 7-0 Bray Unknowns; highest-scoring match Bray Unknowns 5-4 Brideville. The title date is not on the page (month level). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 10 rows; goals scored 339: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Cork United 12-3-3 42-14 27; 2 Dundalk 11-4-3 40-22 26; 3 Drumcondra 9-5-4 47-34 23; 4 Shamrock Rovers 8-4-6 36-28 20; 5 Shelbourne 7-5-6 35-28 19; 6 St James's Gate 7-4-7 31-30 18; 7 Limerick 8-1-9 41-38 17; 8 Bohemians 6-4-8 28-34 16; 9 Brideville 3-5-10 25-39 11; 10 Bray Unknowns 1-1-16 14-72 3. "
+  },
+  {
+    "id": "press-1944-shelbourne-league-of-ireland-champions-1943-44",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-04-30",
+    "effective": "1944-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-shelbourne-league-of-ireland-champions-1943-44",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943%E2%80%9344_League_of_Ireland"
+    ],
+    "notes": "R-139: League of Ireland 1943-44. Shelbourne won the 1943-44 League of Ireland: 9-3-2, 32-22, 21 points; Limerick second (20). Their fourth title. 8 clubs (Bray Unknowns and Brideville were not re-elected and nobody replaced them); 56 matches, 222 goals. Top scorer Sean McCarthy (Cork United) 16. Cork United, two-time defending champions, finished fifth. The title date is not on the page (month level). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 8 rows; goals scored 222: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Shelbourne 9-3-2 32-22 21; 2 Limerick 8-4-2 34-19 20; 3 Shamrock Rovers 5-5-4 38-27 15; 4 Dundalk 6-3-5 21-19 15; 5 Cork United 6-2-6 36-28 14; 6 Drumcondra 6-2-6 24-28 14; 7 Bohemians 4-2-8 25-32 10; 8 St James's Gate 1-1-12 12-47 3. "
+  },
+  {
+    "id": "press-1945-cork-united-league-of-ireland-champions-1944-45",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-04-30",
+    "effective": "1945-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-cork-united-league-of-ireland-champions-1944-45",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944%E2%80%9345_League_of_Ireland"
+    ],
+    "notes": "R-139: League of Ireland 1944-45. Cork United won the 1944-45 League of Ireland: 11-0-3, 59-24, 22 points; Limerick second (17). Their fourth title. 8 clubs (St James's Gate not re-elected, Brideville returned); 56 matches, 229 goals. Top scorer Sean McCarthy (Cork United) 26. Biggest win Brideville 0-9 Cork United; highest-scoring match Brideville 4-7 Drumcondra. The title date is not on the page (month level). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 8 rows; goals scored 229: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Cork United 11-0-3 59-24 22; 2 Limerick 7-3-4 38-25 17; 3 Shamrock Rovers 6-5-3 20-20 17; 4 Drumcondra 5-5-4 32-32 15; 5 Shelbourne 5-3-6 21-21 13; 6 Dundalk 4-3-7 22-33 11; 7 Brideville 2-5-7 20-44 9; 8 Bohemians 2-4-8 17-30 8. "
+  },
+  {
+    "id": "press-1946-cork-united-league-of-ireland-champions-1945-46",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-04-30",
+    "effective": "1946-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-cork-united-league-of-ireland-champions-1945-46",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945%E2%80%9346_League_of_Ireland"
+    ],
+    "notes": "R-139: League of Ireland 1945-46. Cork United won the 1945-46 League of Ireland: 9-3-2, 46-20, 21 points; Drumcondra second (19). Their fifth title (the page: they were also the defending champions). 8 clubs (Brideville not re-elected, Waterford returned after five years); 56 matches, 258 goals. Top scorer Patrick O'Leary (Cork United) 15. Cork United 9-1 Drumcondra and Limerick 4-6 Cork United among the biggest scores. The title date is not on the page (month level). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 8 rows; goals scored 258: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Cork United 9-3-2 46-20 21; 2 Drumcondra 8-3-3 37-34 19; 3 Waterford 7-2-5 29-28 16; 4 Shamrock Rovers 6-2-6 40-31 14; 5 Dundalk 4-5-5 36-37 13; 6 Limerick 5-1-8 25-28 11; 7 Bohemians 4-2-8 19-36 10; 8 Shelbourne 3-2-9 26-44 8. "
+  },
+  {
+    "id": "press-1947-shelbourne-league-of-ireland-champions-1946-47",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-04-30",
+    "effective": "1947-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-shelbourne-league-of-ireland-champions-1946-47",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_League_of_Ireland"
+    ],
+    "notes": "R-139: League of Ireland 1946-47. Shelbourne won the 1946-47 League of Ireland: 8-3-3, 34-24, 19 points; Drumcondra second (18). The page counts it their fifth title and \"their first in three years\". 8 clubs; 56 matches, 228 goals. Top scorers Paddy Coad (Shamrock Rovers) and Alf Hanson (Shelbourne) 11 each. Waterford and Limerick level on 9 at the bottom (goals 17-30 and 16-31). The title date is not on the page (month level). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 8 rows; goals scored 228: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Shelbourne 8-3-3 34-24 19; 2 Drumcondra 8-2-4 29-25 18; 3 Shamrock Rovers 7-3-4 34-21 17; 4 Cork United 7-2-5 40-27 16; 5 Bohemians 5-3-6 33-33 13; 6 Dundalk 4-3-7 25-37 11; 7 Waterford 3-3-8 17-30 9; 8 Limerick 2-5-7 16-31 9. "
+  },
+  {
+    "id": "press-1948-drumcondra-league-of-ireland-champions-1947-48",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-04-30",
+    "effective": "1948-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-drumcondra-league-of-ireland-champions-1947-48",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_League_of_Ireland"
+    ],
+    "notes": "R-139: League of Ireland 1947-48. Drumcondra won the 1947-48 League of Ireland: 7-4-3, 29-22, 18 points; Dundalk (17) and Shelbourne (17) next, separated by the table order as printed. Their first title. 8 clubs; 56 matches, 194 goals. Top scorer Sean McCarthy (Cork United) 13. Highest-scoring match Bohemians 3-6 Shelbourne. The title date is not on the page (month level). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 8 rows; goals scored 194: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Drumcondra 7-4-3 29-22 18; 2 Dundalk 6-5-3 21-14 17; 3 Shelbourne 7-3-4 30-24 17; 4 Shamrock Rovers 4-6-4 26-24 14; 5 Limerick 5-3-6 22-27 13; 6 Cork United 3-6-5 29-30 12; 7 Waterford 5-1-8 18-24 11; 8 Bohemians 4-2-8 19-29 10. "
+  },
+  {
+    "id": "press-1949-drumcondra-league-of-ireland-champions-1948-49",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-04-30",
+    "effective": "1949-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-drumcondra-league-of-ireland-champions-1948-49",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_League_of_Ireland"
+    ],
+    "notes": "R-139: League of Ireland 1948-49. Drumcondra won the 1948-49 League of Ireland: 12-5-1, 34-23, 29 points; Shelbourne and Dundalk level on 23. Their second title (they defended it). The league grew from 8 to 10: Sligo Rovers returned after eight years and Transport made their debut; Cork United resigned on 10 October 1948 and disbanded after the Dublin City Cup, and Cork Athletic were elected in their place. Six clubs from outside Dublin, a first. 90 matches, 332 goals. Top scorers Bernard Lester (Transport), Eugene Noonan (Waterford) and Patrick O'Leary (Cork Athletic) 12 each. The title date is not on the page (month level). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 10 rows; goals scored 332: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Drumcondra 12-5-1 34-23 29; 2 Shelbourne 9-5-4 39-23 23; 3 Dundalk 9-5-4 33-24 23; 4 Shamrock Rovers 6-8-4 33-25 20; 5 Transport 5-8-5 35-41 18; 6 Limerick 6-5-7 27-35 17; 7 Waterford 7-1-10 39-34 15; 8 Sligo Rovers 4-5-9 31-37 13; 9 Cork Athletic 6-1-11 33-41 13; 10 Bohemians 2-5-11 28-49 9. "
+  },
+  {
+    "id": "press-1950-cork-athletic-league-of-ireland-champions-1949-50",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-04-30",
+    "effective": "1950-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-cork-athletic-league-of-ireland-champions-1949-50",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_League_of_Ireland"
+    ],
+    "notes": "R-139: League of Ireland 1949-50. Cork Athletic won the 1949-50 League of Ireland: 10-5-3, 43-26, 25 points; Drumcondra second (24). Their first title, in their second season (the club replaced Cork United). 10 clubs; 90 matches, 316 goals. Top scorer David McCulloch (Waterford) 19. Highest-scoring match Cork Athletic 8-3 Limerick; Shamrock Rovers 7-2 Bohemians. The title date is not on the page (month level). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 10 rows; goals scored 316: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Cork Athletic 10-5-3 43-26 25; 2 Drumcondra 9-6-3 32-21 24; 3 Shelbourne 7-7-4 34-29 21; 4 Waterford 6-8-4 40-32 20; 5 Dundalk 7-5-6 35-31 19; 6 Sligo Rovers 7-5-6 28-30 19; 7 Shamrock Rovers 7-4-7 39-30 18; 8 Transport 4-6-8 23-29 14; 9 Limerick 2-8-8 26-42 12; 10 Bohemians 2-4-12 16-46 8. "
+  },
+  {
+    "id": "press-1941-belfast-celtic-northern-regional-league-champions-1940-41",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-04-30",
+    "effective": "1941-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-belfast-celtic-northern-regional-league-champions-1940-41",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940%E2%80%9341_Northern_Regional_League"
+    ],
+    "notes": "R-139: Northern Regional League 1940-41. Belfast Celtic won the 1940-41 Northern Regional League: 19-4-4, 104-32, 42 points; Portadown second (38). The Irish League was suspended for the war; an 8-club regional league was played instead (108 matches, 567 goals). Belfast Celtic v Portadown and Glenavon v Linfield were left unplayed (27 matches for those four, 28 for the rest). The Irish League 1939-40 title (Belfast Celtic) is staged by R-125. Table source: the Irish League Archive / RSSSF as cited on the page. Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 8 rows; goals scored 567: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Belfast Celtic 19-4-4 104-32 42; 2 Portadown 17-4-6 92-58 38; 3 Glentoran 16-5-7 99-57 37; 4 Linfield 14-4-9 67-51 32; 5 Distillery 13-5-10 77-57 31; 6 Derry City 8-3-17 48-100 19; 7 Glenavon 6-4-17 40-95 16; 8 Cliftonville 2-1-25 40-117 5. "
+  },
+  {
+    "id": "press-1942-belfast-celtic-northern-regional-league-champions-1941-42",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-04-30",
+    "effective": "1942-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-belfast-celtic-northern-regional-league-champions-1941-42",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941%E2%80%9342_Northern_Regional_League"
+    ],
+    "notes": "R-139: Northern Regional League 1941-42. Belfast Celtic won the 1941-42 Northern Regional League: 12-6-2, 57-23, 30 points; Linfield second (29). Six clubs, 60 matches, 273 goals; the Irish League was suspended. Table source: the Irish League Archive / RSSSF as cited on the page. Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 6 rows; goals scored 273: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Belfast Celtic 12-6-2 57-23 30; 2 Linfield 11-7-2 64-38 29; 3 Glentoran 11-3-6 59-37 25; 4 Distillery 6-6-8 41-38 18; 5 Derry City 3-5-12 23-73 11; 6 Cliftonville 2-3-15 29-64 7. "
+  },
+  {
+    "id": "press-1943-linfield-northern-regional-league-champions-1942-43",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-04-30",
+    "effective": "1943-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-linfield-northern-regional-league-champions-1942-43",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942%E2%80%9343_Northern_Regional_League"
+    ],
+    "notes": "R-139: Northern Regional League 1942-43. Linfield won the 1942-43 Northern Regional League: 14-2-4, 55-26, 30 points; Belfast Celtic second (29, better goal ratio 2.273 v 2.115, which the page shows but does not use: the table order is by points). Six clubs, 60 matches, 259 goals. Table source: the Irish League Archive / RSSSF as cited on the page. Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 6 rows; goals scored 259: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Linfield 14-2-4 55-26 30; 2 Belfast Celtic 13-3-4 50-22 29; 3 Distillery 10-2-8 42-34 22; 4 Glentoran 7-2-11 54-56 16; 5 Derry City 6-3-11 32-51 15; 6 Cliftonville 3-2-15 26-70 8. "
+  },
+  {
+    "id": "press-1944-belfast-celtic-northern-regional-league-champions-1943-44",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-04-30",
+    "effective": "1944-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-belfast-celtic-northern-regional-league-champions-1943-44",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1943%E2%80%9344_Northern_Regional_League"
+    ],
+    "notes": "R-139: Northern Regional League 1943-44. Belfast Celtic won the 1943-44 Northern Regional League: 12-5-2, 55-21, 29 points in 19 matches; Linfield second (25 in 18). Six clubs, 58 matches, 277 goals; Linfield v Belfast Celtic and Derry City v Linfield were not played \"due to disputes over scheduling\" (the page). Table source: the Irish League Archive / RSSSF as cited on the page. Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 6 rows; goals scored 277: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Belfast Celtic 12-5-2 55-21 29; 2 Linfield 11-3-4 57-38 25; 3 Distillery 10-3-7 52-47 23; 4 Glentoran 8-1-11 49-50 17; 5 Cliftonville 5-1-14 29-51 11; 6 Derry City 5-1-13 35-70 11. "
+  },
+  {
+    "id": "press-1945-linfield-northern-regional-league-champions-1944-45",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-04-30",
+    "effective": "1945-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-linfield-northern-regional-league-champions-1944-45",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1944%E2%80%9345_Northern_Regional_League"
+    ],
+    "notes": "R-139: Northern Regional League 1944-45. Linfield won the 1944-45 Northern Regional League: 15-4-1, 81-24, 34 points; Belfast Celtic second (31). Six clubs, 60 matches, 298 goals. Table source: the Irish League Archive / RSSSF as cited on the page. Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 6 rows; goals scored 298: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Linfield 15-4-1 81-24 34; 2 Belfast Celtic 13-5-2 54-27 31; 3 Derry City 8-3-9 41-53 19; 4 Distillery 8-1-11 44-58 17; 5 Glentoran 7-1-12 55-67 15; 6 Cliftonville 2-0-18 23-69 4. "
+  },
+  {
+    "id": "press-1946-linfield-northern-regional-league-champions-1945-46",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-04-30",
+    "effective": "1946-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-linfield-northern-regional-league-champions-1945-46",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945%E2%80%9346_Northern_Regional_League"
+    ],
+    "notes": "R-139: Northern Regional League 1945-46. Linfield won the 1945-46 Northern Regional League: 17-0-3, 79-27, 34 points; Belfast Celtic second (32, 14-4-2). Six clubs, 60 matches, 302 goals. Table source: the Irish League Archive / RSSSF as cited on the page. Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 6 rows; goals scored 302: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Linfield 17-0-3 79-27 34; 2 Belfast Celtic 14-4-2 58-20 32; 3 Distillery 7-5-8 47-52 19; 4 Glentoran 5-6-9 46-58 16; 5 Derry City 5-1-14 48-72 11; 6 Cliftonville 2-4-14 24-73 8. "
+  },
+  {
+    "id": "press-1947-belfast-celtic-northern-regional-league-champions-1946-47",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-04-30",
+    "effective": "1947-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-belfast-celtic-northern-regional-league-champions-1946-47",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Northern_Regional_League"
+    ],
+    "notes": "R-139: Northern Regional League 1946-47. Belfast Celtic won the 1946-47 Northern Regional League: 21-2-5, 95-40, 44 points; Glentoran second (42), Linfield third (41). Eight clubs (Coleraine and Ballymena United back), 112 matches, 545 goals; the last wartime-format season (the Irish League resumed in 1947-48). Table source: the Irish League Archive / RSSSF as cited on the page. Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 8 rows; goals scored 545: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Belfast Celtic 21-2-5 95-40 44; 2 Glentoran 20-2-6 93-46 42; 3 Linfield 20-1-7 93-45 41; 4 Coleraine 10-5-13 54-75 25; 5 Ballymena United 8-7-13 52-76 23; 6 Distillery 9-2-17 59-69 20; 7 Derry City 9-2-17 53-80 20; 8 Cliftonville 3-3-22 46-114 9. "
+  },
+  {
+    "id": "press-1948-belfast-celtic-irish-league-champions-1947-48",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-04-30",
+    "effective": "1948-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-belfast-celtic-irish-league-champions-1947-48",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947%E2%80%9348_Irish_League"
+    ],
+    "notes": "R-139: Irish League 1947-48. Belfast Celtic won the 1947-48 Irish League, the first official season again: 19-1-2, 84-26, 39 points; Linfield second (35). The page counts it Belfast Celtic's 14th Irish title; 12 clubs, 132 matches, 521 goals; top scorer Jimmy Jones 28. The 47th edition. Table source: the Irish League Archive / RSSSF as cited on the page. Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows; goals scored 521: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Belfast Celtic 19-1-2 84-26 39; 2 Linfield 15-5-2 55-19 35; 3 Ballymena United 10-7-5 52-38 27; 4 Distillery 12-2-8 35-32 26; 5 Glentoran 9-8-5 44-29 26; 6 Coleraine 8-6-8 48-46 22; 7 Glenavon 8-6-8 45-45 22; 8 Ards 7-4-11 37-54 18; 9 Cliftonville 7-4-11 36-47 18; 10 Bangor 6-4-12 36-55 16; 11 Portadown 3-3-16 31-60 9; 12 Derry City 2-2-18 18-70 6. "
+  },
+  {
+    "id": "press-1949-linfield-irish-league-champions-1948-49",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-04-30",
+    "effective": "1949-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-linfield-irish-league-champions-1948-49",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1948%E2%80%9349_Irish_League"
+    ],
+    "notes": "R-139: Irish League 1948-49. Linfield won the 1948-49 Irish League: 16-4-2, 58-21, 36 points (their 19th title, the page says). Belfast Celtic finished second (31) but the result column marks them \"Withdrew\" (the page does not say when; the 1950 entry says the club had withdrawn after this season). 12 clubs, 132 matches, 536 goals; top scorer Billy Simpson 19. Table source: the Irish League Archive / RSSSF as cited on the page. Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows; goals scored 536: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Linfield 16-4-2 58-21 36; 2 Belfast Celtic 14-3-5 69-32 31; 3 Glentoran 13-3-6 45-28 29; 4 Cliftonville 9-5-8 44-38 23; 5 Bangor 8-5-9 43-45 21; 6 Distillery 9-3-10 51-56 21; 7 Portadown 8-4-10 41-48 20; 8 Glenavon 6-8-8 35-43 20; 9 Derry City 8-3-11 40-52 19; 10 Ballymena United 6-7-9 39-58 19; 11 Ards 7-2-13 46-49 16; 12 Coleraine 4-1-17 25-66 9. "
+  },
+  {
+    "id": "press-1950-linfield-irish-league-champions-1949-50",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-05-10",
+    "effective": "1950-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-linfield-irish-league-champions-1949-50",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_Irish_League"
+    ],
+    "notes": "R-139: Irish League 1949-50. Linfield won the 1949-50 Irish League after a play-off: they finished level with Glentoran on 38 points (17-4-1, 64-27 against 18-2-2, 70-25) and beat Glentoran 2-0 on 10 May 1950 at Solitude, Belfast (the page; their 20th title). Crusaders, an intermediate club, entered in place of Belfast Celtic, who had withdrawn after the previous season. 12 clubs, 132 matches, 520 goals; top scorer Sammy Hughes 23. The 49th edition. Table source: the Irish League Archive / RSSSF as cited on the page. Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which).  Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows; goals scored 520: W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending): 1 Linfield 17-4-1 64-27 38; 2 Glentoran 18-2-2 70-25 38; 3 Distillery 13-3-6 48-31 29; 4 Derry City 12-5-5 44-29 29; 5 Glenavon 10-4-8 51-38 24; 6 Ards 7-6-9 34-38 20; 7 Bangor 8-3-11 38-36 19; 8 Ballymena United 5-5-12 29-49 15; 9 Portadown 3-9-10 33-52 15; 10 Coleraine 5-4-13 38-61 14; 11 Crusaders 4-5-13 37-69 13; 12 Cliftonville 3-4-15 34-65 10. "
+  },
+  {
+    "id": "press-1941-irish-cup-final-belfast-celtic-linfield",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-04-26",
+    "effective": "1941-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-irish-cup-final-belfast-celtic-linfield",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-139: Irish Cup final 1940-41 (Northern Ireland, the IFA's cup): Belfast Celtic 1-0 Linfield (12,000); venue not listed. No replay (the page says none of the finals of 1940-41 to 1950-51 needed one). The list page gives no scorers, referees or line-ups; wartime finals were played while the Irish League was suspended. Source: the finals table of the Wikipedia Irish Cup page (first 100,000 characters read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1942-irish-cup-final-linfield-glentoran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-04-18",
+    "effective": "1942-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-irish-cup-final-linfield-glentoran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-139: Irish Cup final 1941-42 (Northern Ireland, the IFA's cup): Linfield 3-1 Glentoran (Celtic Park, Belfast); attendance not listed. No replay (the page says none of the finals of 1940-41 to 1950-51 needed one). The list page gives no scorers, referees or line-ups; wartime finals were played while the Irish League was suspended. Source: the finals table of the Wikipedia Irish Cup page (first 100,000 characters read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1943-irish-cup-final-belfast-celtic-glentoran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-04-17",
+    "effective": "1943-04-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-irish-cup-final-belfast-celtic-glentoran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-139: Irish Cup final 1942-43 (Northern Ireland, the IFA's cup): Belfast Celtic 1-0 Glentoran (Windsor Park, Belfast); attendance not listed. No replay (the page says none of the finals of 1940-41 to 1950-51 needed one). The list page gives no scorers, referees or line-ups; wartime finals were played while the Irish League was suspended. Source: the finals table of the Wikipedia Irish Cup page (first 100,000 characters read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1944-irish-cup-final-belfast-celtic-linfield",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-04-17",
+    "effective": "1944-04-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-irish-cup-final-belfast-celtic-linfield",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-139: Irish Cup final 1943-44 (Northern Ireland, the IFA's cup): Belfast Celtic 3-1 Linfield (25,240); venue not listed. No replay (the page says none of the finals of 1940-41 to 1950-51 needed one). The list page gives no scorers, referees or line-ups; wartime finals were played while the Irish League was suspended. Source: the finals table of the Wikipedia Irish Cup page (first 100,000 characters read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1945-irish-cup-final-linfield-glentoran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-04-14",
+    "effective": "1945-04-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-irish-cup-final-linfield-glentoran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-139: Irish Cup final 1944-45 (Northern Ireland, the IFA's cup): Linfield 4-2 Glentoran (Celtic Park, Belfast; 20,000). No replay (the page says none of the finals of 1940-41 to 1950-51 needed one). The list page gives no scorers, referees or line-ups; wartime finals were played while the Irish League was suspended. Source: the finals table of the Wikipedia Irish Cup page (first 100,000 characters read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1946-irish-cup-final-linfield-distillery",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-04-13",
+    "effective": "1946-04-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-irish-cup-final-linfield-distillery",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-139: Irish Cup final 1945-46 (Northern Ireland, the IFA's cup): Linfield 3-0 Distillery (20,137); venue not listed. No replay (the page says none of the finals of 1940-41 to 1950-51 needed one). The list page gives no scorers, referees or line-ups; wartime finals were played while the Irish League was suspended. Source: the finals table of the Wikipedia Irish Cup page (first 100,000 characters read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1947-irish-cup-final-belfast-celtic-glentoran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-04-26",
+    "effective": "1947-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-irish-cup-final-belfast-celtic-glentoran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-139: Irish Cup final 1946-47 (Northern Ireland, the IFA's cup): Belfast Celtic 1-0 Glentoran (Windsor Park, Belfast; 25,000). No replay (the page says none of the finals of 1940-41 to 1950-51 needed one). The list page gives no scorers, referees or line-ups; wartime finals were played while the Irish League was suspended. Source: the finals table of the Wikipedia Irish Cup page (first 100,000 characters read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1948-irish-cup-final-linfield-coleraine",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-04-10",
+    "effective": "1948-04-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-irish-cup-final-linfield-coleraine",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-139: Irish Cup final 1947-48 (Northern Ireland, the IFA's cup): Linfield 3-0 Coleraine (Celtic Park, Belfast; 31,000), Linfield's league and cup double. No replay (the page says none of the finals of 1940-41 to 1950-51 needed one). The list page gives no scorers, referees or line-ups; wartime finals were played while the Irish League was suspended. Source: the finals table of the Wikipedia Irish Cup page (first 100,000 characters read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1949-irish-cup-final-derry-city-glentoran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-04-16",
+    "effective": "1949-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-irish-cup-final-derry-city-glentoran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-139: Irish Cup final 1948-49 (Northern Ireland, the IFA's cup): Derry City 3-1 Glentoran (Windsor Park, Belfast; 27,000), Derry City's first Irish Cup. No replay (the page says none of the finals of 1940-41 to 1950-51 needed one). The list page gives no scorers, referees or line-ups; wartime finals were played while the Irish League was suspended. Source: the finals table of the Wikipedia Irish Cup page (first 100,000 characters read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1950-irish-cup-final-linfield-distillery",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-04-22",
+    "effective": "1950-04-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-irish-cup-final-linfield-distillery",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-139: Irish Cup final 1949-50 (Northern Ireland, the IFA's cup): Linfield 2-1 Distillery (17,000), Linfield's double; venue not listed. No replay (the page says none of the finals of 1940-41 to 1950-51 needed one). The list page gives no scorers, referees or line-ups; wartime finals were played while the Irish League was suspended. Source: the finals table of the Wikipedia Irish Cup page (first 100,000 characters read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1941-fai-cup-final-cork-united-waterford",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1941-04-30",
+    "effective": "1941-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1941-fai-cup-final-cork-united-waterford",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-139: FAI Cup final 1940-41 (Irish Free State / Eire, the FAI's cup): Cork United 2-2 Waterford, replay Cork United 3-1 Waterford (Dalymount Park both; 30,132 and 13,057). Source: the finals list on the Wikipedia FAI Cup page (no dates on it, so the event is dated at the end of the season; no scorers, referees or line-ups; first 100,000 characters of the page read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1942-fai-cup-final-dundalk-cork-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1942-04-30",
+    "effective": "1942-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1942-fai-cup-final-dundalk-cork-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-139: FAI Cup final 1941-42 (Irish Free State / Eire, the FAI's cup): Dundalk 3-1 Cork United (Dalymount Park; 34,298). Source: the finals list on the Wikipedia FAI Cup page (no dates on it, so the event is dated at the end of the season; no scorers, referees or line-ups; first 100,000 characters of the page read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1943-fai-cup-final-drumcondra-cork-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1943-04-30",
+    "effective": "1943-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1943-fai-cup-final-drumcondra-cork-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-139: FAI Cup final 1942-43 (Irish Free State / Eire, the FAI's cup): Drumcondra 2-1 Cork United (Dalymount Park; 30,549). Source: the finals list on the Wikipedia FAI Cup page (no dates on it, so the event is dated at the end of the season; no scorers, referees or line-ups; first 100,000 characters of the page read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1944-fai-cup-final-shamrock-rovers-shelbourne",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1944-04-30",
+    "effective": "1944-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1944-fai-cup-final-shamrock-rovers-shelbourne",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-139: FAI Cup final 1943-44 (Irish Free State / Eire, the FAI's cup): Shamrock Rovers 3-2 Shelbourne (Dalymount Park; 34,000). Source: the finals list on the Wikipedia FAI Cup page (no dates on it, so the event is dated at the end of the season; no scorers, referees or line-ups; first 100,000 characters of the page read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1945-fai-cup-final-shamrock-rovers-bohemians",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1945-04-30",
+    "effective": "1945-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1945-fai-cup-final-shamrock-rovers-bohemians",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-139: FAI Cup final 1944-45 (Irish Free State / Eire, the FAI's cup): Shamrock Rovers 1-0 Bohemians (Dalymount Park; 41,238). Source: the finals list on the Wikipedia FAI Cup page (no dates on it, so the event is dated at the end of the season; no scorers, referees or line-ups; first 100,000 characters of the page read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1946-fai-cup-final-drumcondra-shamrock-rovers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-04-30",
+    "effective": "1946-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-fai-cup-final-drumcondra-shamrock-rovers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-139: FAI Cup final 1945-46 (Irish Free State / Eire, the FAI's cup): Drumcondra 2-1 Shamrock Rovers (Dalymount Park; 34,248). Source: the finals list on the Wikipedia FAI Cup page (no dates on it, so the event is dated at the end of the season; no scorers, referees or line-ups; first 100,000 characters of the page read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1947-fai-cup-final-cork-united-bohemians",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-04-30",
+    "effective": "1947-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-fai-cup-final-cork-united-bohemians",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-139: FAI Cup final 1946-47 (Irish Free State / Eire, the FAI's cup): Cork United 2-2 Bohemians, replay Cork United 2-1 Bohemians (Dalymount Park both; 20,198 and 5,519). Source: the finals list on the Wikipedia FAI Cup page (no dates on it, so the event is dated at the end of the season; no scorers, referees or line-ups; first 100,000 characters of the page read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1948-fai-cup-final-shamrock-rovers-drumcondra",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-04-30",
+    "effective": "1948-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-fai-cup-final-shamrock-rovers-drumcondra",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-139: FAI Cup final 1947-48 (Irish Free State / Eire, the FAI's cup): Shamrock Rovers 2-1 Drumcondra (Dalymount Park; 33,812). Source: the finals list on the Wikipedia FAI Cup page (no dates on it, so the event is dated at the end of the season; no scorers, referees or line-ups; first 100,000 characters of the page read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1949-fai-cup-final-dundalk-shelbourne",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-04-30",
+    "effective": "1949-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-fai-cup-final-dundalk-shelbourne",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-139: FAI Cup final 1948-49 (Irish Free State / Eire, the FAI's cup): Dundalk 3-0 Shelbourne (Dalymount Park; 28,539). Source: the finals list on the Wikipedia FAI Cup page (no dates on it, so the event is dated at the end of the season; no scorers, referees or line-ups; first 100,000 characters of the page read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1950-fai-cup-final-transport-cork-athletic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-04-30",
+    "effective": "1950-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-fai-cup-final-transport-cork-athletic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-139: FAI Cup final 1949-50 (Irish Free State / Eire, the FAI's cup): Transport 2-2 Cork Athletic, replay 2-2, second replay Transport 3-1 Cork Athletic (Dalymount Park all three; 28,807 and 21,123, third crowd not listed). Source: the finals list on the Wikipedia FAI Cup page (no dates on it, so the event is dated at the end of the season; no scorers, referees or line-ups; first 100,000 characters of the page read). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI, and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland` (the notes say which)."
+  },
+  {
+    "id": "press-1950-0308-ifa-fai-eligibility-dispute",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-03-08",
+    "effective": "1950-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "england",
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0308-ifa-fai-eligibility-dispute",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: The IFA/FAI player-eligibility dispute (1946-50). After partition (1920) and the FAI's split from the IFA (1921; FIFA recognised the FAI in 1923) both associations claimed the whole island and picked players from all of it: at least 38 men were chosen by both (the Republic of Ireland page). The IFA was outside FIFA from 1928 to 1946 and the two teams never met in the same competition; the FAI results page lists matches again from 1946 (Portugal 3-1 Ireland, 16 June 1946; Spain 0-1 Ireland, 23 June; England 0-1 Ireland, Dublin, 30 September 1946 (staged by R-136); Ireland 0-2 England at Goodison Park, 21 September 1949 (staged)). Both teams entered the 1950 World Cup qualification: the FAI lost to Sweden (3-1 away, 2 June 1949; 1-3 at home, 13 November 1949) and drew 1-1 with Finland away after beating them 3-0; the IFA team played its qualifiers inside the Home Championship (Wales 0-0 Ireland, Racecourse Ground, 8 March 1950). In that 8 March match the IFA fielded four men born in the Irish Free State who had already played for the FAI in its qualifiers (Tom Aherne, Reg Ryan, Davy Walsh and Con Martin: the Republic of Ireland page names them; the Northern Ireland page says four): they had represented two associations in the same World Cup tournament, all four having debuted for the FAI first. The FAI lobbied FIFA to stop the IFA picking Southern-born players and reportedly pressured players and clubs. FIFA intervened in 1950 and restricted eligibility by the political border, barring either team from using \"Ireland\" in competitions both could enter; in 1953 it ruled that the FAI team be the Republic of Ireland and the IFA team Northern Ireland, though the IFA team went on using \"Ireland\" until the 1970s (the page). Neither page quotes the text of the 1950 ruling, so the date of FIFA's decision is not staged more precisely than 1950; the event is anchored on the Wrexham match. Both are staged with country `ireland`."
+  },
+  {
+    "id": "press-1946-0616-portugal-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-06-16",
+    "effective": "1946-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0616-portugal-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Portugal 3-1 Ireland, 1946-06-16, Lisbon (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). Friendly. Goals: Portugal: Araujo 7', Rogerio 17', Peyroteo 20'; Ireland: O'Reilly (minute not listed). Attendance 60,000; referee von Wartburg (Switzerland). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1946-0623-spain-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-06-23",
+    "effective": "1946-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1946-0623-spain-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Spain 0-1 Ireland, 1946-06-23, Madrid (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). Friendly. Goals: Ireland: Sloan 37'. Attendance 45,000; referee von Wartburg (Switzerland). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1947-0302-ireland-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-03-02",
+    "effective": "1947-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0302-ireland-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Ireland 3-2 Spain, 1947-03-02, Dublin (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). Friendly. Goals: Ireland: Walsh 16' and 79', Coad 23'; Spain: Zarra 26' and 59'. Attendance 42,102; referee Barrick (England). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1947-0504-ireland-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-05-04",
+    "effective": "1947-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1947-0504-ireland-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Ireland 0-2 Portugal, 1947-05-04, Dublin (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). Friendly. Goals: Portugal: Correia, Araujo (minutes not listed). Attendance 31,618; referee Pearse (England). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1948-0523-portugal-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-05-23",
+    "effective": "1948-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0523-portugal-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Portugal 2-0 Ireland, 1948-05-23, Lisbon (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). Friendly. Goals: Portugal: Peyroteo 22', Albano 26'. Attendance 50,000; referee Dattilo (Italy). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1948-0530-spain-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-05-30",
+    "effective": "1948-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0530-spain-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Spain 2-1 Ireland, 1948-05-30, Barcelona (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). Friendly. Goals: Spain: Igoa 32' and 71'; Ireland: Moroney (minute not listed). Attendance not listed; referee Szel (France). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1948-0726-netherlands-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-07-26",
+    "effective": "1948-07-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-0726-netherlands-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Netherlands 3-1 Ireland, 1948-07-26, Portsmouth (England) (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). Olympic Games preliminary round. Goals: Netherlands: Wilkes 1' and 74', Roosenburg 11'; Ireland: O'Kelly 52'. Attendance 8,000; referee Reader (England). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1948-1205-ireland-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-12-05",
+    "effective": "1948-12-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1948-1205-ireland-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Ireland 0-1 Switzerland, 1948-12-05, Dublin (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). Friendly. Goals: Switzerland: Bickel 53'. Attendance 25,563; referee Reader (England). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1949-0424-ireland-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-04-24",
+    "effective": "1949-04-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0424-ireland-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Ireland 0-2 Belgium, 1949-04-24, Dublin (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). Friendly. Goals: Belgium: Lemberechts 54', Mermans 84'. Attendance 28,018; referee Sdez (France). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1949-0522-ireland-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-05-22",
+    "effective": "1949-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0522-ireland-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Ireland 1-0 Portugal, 1949-05-22, Dublin (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). Friendly. Goals: Ireland: Coad 35' (pen.). Attendance 28,108; referee Le Foll (France). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1949-0602-sweden-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-06-02",
+    "effective": "1949-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0602-sweden-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Sweden 3-1 Ireland, 1949-06-02, Stockholm (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). 1950 World Cup qualifier. Goals: Sweden: Anderson 17' (pen.), Jeppson 37', Liedholm 69'; Ireland: Walsh 9'. Attendance 38,000; referee Baert (Belgium). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1949-0612-ireland-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-06-12",
+    "effective": "1949-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0612-ireland-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Ireland 1-4 Spain, 1949-06-12, Dublin (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). Friendly. Goals: Ireland: Martin 14' (pen.); Spain: Zarra 30' and 36', Basora 35', Igoa 86'. Attendance 30,171; referee Ellis (England). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1949-0908-ireland-v-finland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-09-08",
+    "effective": "1949-09-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-0908-ireland-v-finland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Ireland 3-0 Finland, 1949-09-08, Dublin (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). 1950 World Cup qualifier. Goals: Ireland: Gavin 35', Martin 44' (pen.) and 68'. Attendance 22,479; referee Evans (England). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1949-1009-finland-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-10-09",
+    "effective": "1949-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "finland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1009-finland-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Finland 1-1 Ireland, 1949-10-09, Helsinki (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). 1950 World Cup qualifier. Goals: Finland: Vaihela 89'; Ireland: Farrell 65'. Attendance 13,000; referee Bronkhorst (Netherlands). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1949-1113-ireland-v-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-11-13",
+    "effective": "1949-11-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1949-1113-ireland-v-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Ireland 1-3 Sweden, 1949-11-13, Dublin (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). 1950 World Cup qualifier. Goals: Ireland: Martin 61' (pen.); Sweden: Palmer 4', 40' and 68'. Attendance 41,031; referee Ling (England). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  },
+  {
+    "id": "press-1950-0510-belgium-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-05-10",
+    "effective": "1950-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1950-0510-belgium-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_national_football_team_(FAI)_results"
+    ],
+    "notes": "R-139: Belgium 5-1 Ireland, 1950-05-10, Brussels (Ireland here is the FAI team: the Irish Free State, called Eire or Ireland, which became the Republic of Ireland). Friendly. Goals: Belgium: Mermans 3', 33' and 84', De Hert 19', Chaves 56'; Ireland: Duffy 72'. Attendance 25,000; referee Bronkhorst (Netherlands). No line-ups on the page. Source: the Wikipedia \"Ireland national football team (FAI) results\" page (first 100,000 characters read). The Northern Ireland (IFA) matches of the same years are staged separately and the eligibility dispute event explains why two Irelands played."
+  }
+]
