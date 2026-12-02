@@ -644,6 +644,352 @@
     "notes": "R-227: Belgian First Division 1993-94 final table (P W D L GF GA Pts), as printed: 1 RSC Anderlecht 34 24 7 3 79 31 55; 2 Club Brugge 34 20 13 1 54 19 53; 3 RFC Seraing 34 15 13 6 50 27 43; 4 Charleroi 34 18 5 11 61 49 41; 5 Royal Antwerp 34 14 13 7 44 38 41; 6 Standard Liège 34 13 12 9 43 22 38; 7 KV Oostende 34 10 16 8 45 41 36; 8 KV Mechelen 34 10 15 9 40 40 35; 9 KSK Beveren 34 11 11 12 42 40 33; 10 Germinal Beerschot 34 11 10 13 49 48 32; 11 KFC Lommel 34 10 10 14 42 50 30; 12 Cercle Brugge 34 9 11 14 52 63 29; 13 RFC Liégeois 34 9 11 14 40 59 29; 14 Lierse SK 34 7 14 13 30 42 28; 15 KAA Gent 34 7 13 14 43 57 27; 16 RWD Molenbeek 34 7 11 16 32 49 25; 17 KSV Waregem 34 6 7 21 32 62 19; 18 KRC Genk 34 4 10 20 38 79 18. Champions RSC Anderlecht (Champions League 1994-95); Club Brugge qualified for the Cup Winners' Cup, RFC Seraing for the UEFA Cup; KSV Waregem and KRC Genk relegated; top scorer Josip Weber (Cercle Brugge), 31 goals; the page prints no season end date. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
   },
   {
+    "id": "press-1991-0616-yugoslav-first-league-1990-91-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1991-06-16",
+    "effective": "1991-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1991-0616-yugoslav-first-league-1990-91-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990%E2%80%9391_Yugoslav_First_League"
+    ],
+    "notes": "R-227: Yugoslav First League 1990-91 final table (P W D L GF GA Pts), as printed: 1 Red Star Belgrade 36 25 4 2 5 88 35 54; 2 Dinamo Zagreb 36 20 6 4 6 72 36 46; 3 Partizan 36 18 5 3 10 62 36 41; 4 Proleter Zrenjanin 36 17 1 3 15 50 49 35; 5 Borac Banja Luka 36 14 7 4 11 42 38 35; 6 Hajduk Split 36 15 3 6 12 49 38 33; 7 Vojvodina 36 14 5 4 13 47 52 33; 8 Rad 36 14 4 3 15 42 34 32; 9 Osijek 36 14 4 2 16 52 57 32; 10 Radnički Niš 36 14 4 1 17 35 49 32; 11 Sarajevo 36 13 5 5 13 37 48 31; 12 Velež 36 12 6 4 14 54 55 30; 13 Zemun 36 12 6 4 14 40 53 30; 14 Olimpija 36 14 2 1 19 41 59 30; 15 Rijeka 36 13 3 7 13 33 25 29; 16 Željezničar 36 11 7 6 12 35 41 29; 17 Budućnost 36 13 2 4 17 43 48 28; 18 Sloboda Tuzla 36 11 1 6 18 36 56 23; 19 Spartak Subotica 36 1 2 8 25 25 74 4. Last championship of the old Yugoslav First League before the break-up. Columns as printed: P, W, PKW (draw won on a penalty shoot-out), PKL (draw lost on a shoot-out), L, GF, GA, Pts; a win was 2 points and the shoot-out winner took 1 point. Champions Red Star Belgrade (18th title); top scorer Darko Pancev (Red Star), 34 goals; the page names no relegation; season end 16 June 1991. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1991-1102-soviet-top-league-1991-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1991-11-02",
+    "effective": "1991-11-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1991-1102-soviet-top-league-1991-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991_Soviet_Top_League"
+    ],
+    "notes": "R-227: Soviet Top League 1991 final table (P W D L GF GA Pts), as printed: 1 CSKA Moscow 30 17 9 4 57 32 43; 2 Spartak Moscow 30 17 7 6 57 30 41; 3 Torpedo Moscow 30 13 10 7 36 20 36; 4 Chornomorets Odesa 30 10 16 4 39 24 36; 5 Dynamo Kyiv 30 13 9 8 43 34 35; 6 Dynamo Moscow 30 12 7 11 43 42 31; 7 Ararat 30 11 7 12 29 36 29; 8 Dinamo Minsk 30 9 11 10 29 31 29; 9 Dnipro Dnipropetrovsk 30 9 10 11 31 36 28; 10 Pamir Dushanbe 30 7 13 10 28 32 27; 11 Spartak Vladikavkaz 30 9 8 13 33 41 26; 12 Shakhtar Donetsk 30 6 14 10 33 41 26; 13 Metalurh Zaporizhzhia 30 9 7 14 27 38 25; 14 Pakhtakor Tashkent 30 9 7 14 37 45 25; 15 Metalist Kharkiv 30 8 9 13 32 43 25; 16 Lokomotiv Moscow 30 5 8 17 18 47 18. The last Soviet championship (the country slug is the successor Russia). Champions CSKA Moscow (7th title); no club relegated and seven clubs withdrew from the league (Chornomorets, Ararat, Dnipro, Shakhtar Donetsk and Metalist Kharkiv are marked as withdrawing, per the page's notes); Metalurh Zaporizhzhia ranked above Pakhtakor on head-to-head; top scorer Igor Kolyvanov (Dynamo Moscow), 18 goals; season end 2 November 1991. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1992-0601-russian-top-league-1992-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-06-01",
+    "effective": "1992-06-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0601-russian-top-league-1992-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_Russian_Top_League"
+    ],
+    "notes": "R-227: Russian Top League 1992 final table (P W D L GF GA Pts), as printed: 1 Spartak Moscow 14 10 4 0 36 12 24; 2 Spartak Vladikavkaz 14 7 3 4 26 20 17; 3 Dynamo Moscow 14 6 4 4 26 21 16; 4 Lokomotiv Moscow 14 5 5 4 14 15 15; 5 CSKA Moscow 14 5 4 5 25 19 14; 6 Lokomotiv Nizhny Novgorod 14 2 7 5 10 18 11; 7 Asmaral Moscow 14 3 3 8 17 36 9; 8 Rostselmash 14 1 4 9 3 16 6; 9 Uralmash Yekaterinburg 22 12 6 4 40 21 30; 10 Tekstilshchik Kamyshin 22 12 4 6 23 13 28; 11 Torpedo Moscow 22 12 4 6 27 17 28; 12 Rotor Volgograd 22 11 4 7 35 22 26; 13 Okean Nakhodka 22 10 5 7 26 26 25; 14 Krylia Sovetov Samara 22 9 7 6 22 16 25; 15 Dynamo Stavropol 22 10 4 8 27 23 24; 16 Zenit St. Petersburg 22 9 6 7 30 25 24; 17 Fakel Voronezh 22 9 4 9 17 17 22; 18 Kuban Krasnodar 22 4 6 12 16 35 14; 19 Shinnik Yaroslavl 22 3 5 14 19 34 11; 20 Dynamo-Gazovik Tyumen 22 3 1 18 16 49 7. First Russian championship. Two stage tables joined as printed: the championship round (places 1-8, 14 games each) and the relegation round (places 9-20, 22 games each), first-stage results carried into the final stage, so wins and losses do not balance across the combined list. Champions Spartak Moscow; Zenit St. Petersburg, Fakel Voronezh, Kuban Krasnodar, Shinnik Yaroslavl and Dynamo-Gazovik Tyumen relegated; top scorer in the table Yuri Matveyev (Uralmash), 20 goals, while the page says Gasimov was the official top scorer because Matveyev and Garin did not play in the championship round; the page prints no season end date. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); defects left as printed: Uralmash Yekaterinburg points out of order. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1993-1101-russian-top-league-1993-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1993-11-01",
+    "effective": "1993-11-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1993-1101-russian-top-league-1993-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_Russian_Top_League"
+    ],
+    "notes": "R-227: Russian Top League 1993 final table (P W D L GF GA Pts), as printed: 1 Spartak Moscow 34 21 11 2 81 18 53; 2 Rotor Volgograd 34 17 8 9 56 35 42; 3 Dynamo Moscow 34 16 10 8 65 38 42; 4 Tekstilshchik Kamyshin 34 14 11 9 45 34 39; 5 Lokomotiv Moscow 34 14 11 9 45 29 39; 6 Spartak Vladikavkaz 34 16 6 12 49 45 38; 7 Torpedo Moscow 34 15 8 11 35 40 38; 8 Uralmash Yekaterinburg 34 16 4 14 51 52 36; 9 KAMAZ Naberezhnye Chelny 34 12 6 16 45 53 30; 10 CSKA Moscow 34 12 6 16 43 45 30; 11 Lokomotiv Nizhny Novgorod 34 12 6 16 34 49 30; 12 Dynamo Stavropol 34 11 8 15 39 49 30; 13 Zhemchuzhina Sochi 34 10 10 14 52 62 30; 14 Krylia Sovetov Samara 34 9 12 13 37 47 30; 15 Luch Vladivostok 34 11 7 16 29 56 29; 16 Okean Nakhodka 34 10 8 16 28 40 28; 17 Rostselmash 34 8 12 14 35 52 28; 18 Asmaral Moscow 34 7 6 21 28 53 20. Champions Spartak Moscow; Rostselmash and Asmaral Moscow relegated directly, Luch Vladivostok and Okean Nakhodka relegated after the promotion tournament (Krylia Sovetov Samara also went to it); ranking by points, then goal difference, then goals scored; top scorer Victor Panchenko (KAMAZ), 21 goals as of 10 November 1993; the page prints no season end date. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1992-0621-ukrainian-premier-league-group-a-1992-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-06-21",
+    "effective": "1992-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0621-ukrainian-premier-league-group-a-1992-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_Ukrainian_Premier_League"
+    ],
+    "notes": "R-227: Ukrainian Premier League Group A 1992 final table (P W D L GF GA Pts), as printed: 1 Tavriya Simferopol 18 11 6 1 30 9 28; 2 Shakhtar Donetsk 18 10 6 2 31 10 26; 3 Chornomorets Odesa 18 9 7 2 30 12 25; 4 Torpedo Zaporizhzhia 18 6 7 5 21 16 19; 5 Metalurh Zaporizhzhia 18 6 6 6 20 19 18; 6 Karpaty Lviv 18 5 6 7 15 18 16; 7 Kremin Kremenchuk 18 4 8 6 17 23 16; 8 Nyva Vinnytsia 18 5 4 9 18 33 14; 9 Evis Mykolaiv 18 3 4 11 12 29 10; 10 Temp Shepetivka 18 2 4 12 9 34 8. First Ukrainian championship: two groups of ten, the winners meeting in a championship play-off on 21 June 1992 (the regular season ran 6 March to 17 June). This is Group A. Champions Tavriya Simferopol (first title), who beat Dynamo Kyiv 1-0 in the play-off; Nyva Vinnytsia, Evis Mykolaiv and Temp Shepetivka relegated from this group; top scorer Yuriy Hudymenko (Tavriya), 12 goals; ranking by points, then wins, then goal difference. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1992-0621-ukrainian-premier-league-group-b-1992-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-06-21",
+    "effective": "1992-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0621-ukrainian-premier-league-group-b-1992-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_Ukrainian_Premier_League"
+    ],
+    "notes": "R-227: Ukrainian Premier League Group B 1992 final table (P W D L GF GA Pts), as printed: 1 Dynamo Kyiv 18 13 4 1 31 13 30; 2 Dnipro Dnipropetrovsk 18 10 3 5 26 15 23; 3 Metalist Kharkiv 18 8 5 5 21 16 21; 4 Nyva Ternopil 18 8 5 5 16 12 21; 5 Volyn Lutsk 18 8 2 8 24 21 18; 6 Bukovyna Chernivtsi 18 7 4 7 17 16 18; 7 Zorya-MALS Luhansk 18 6 5 7 23 23 17; 8 Naftovyk Okhtyrka 18 5 3 10 12 28 13; 9 Prykarpattya Ivano-Frankivsk 18 3 6 9 9 18 12; 10 Odesa 18 3 1 14 15 32 7. Group B of the first Ukrainian championship (see Group A): Dynamo Kyiv won the group and lost the play-off 0-1 to Tavriya Simferopol; Naftovyk Okhtyrka, Prykarpattya Ivano-Frankivsk and Odesa relegated; Dnipro Dnipropetrovsk marked as play-off club. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1993-0620-vyshcha-liha-1992-93-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1993-06-20",
+    "effective": "1993-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1993-0620-vyshcha-liha-1992-93-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992%E2%80%9393_Ukrainian_Premier_League"
+    ],
+    "notes": "R-227: Vyshcha Liha 1992-93 final table (P W D L GF GA Pts), as printed: 1 Dynamo Kyiv 30 18 8 4 59 14 44; 2 Dnipro Dnipropetrovsk 30 18 8 4 51 20 44; 3 Chornomorets Odesa 30 17 4 9 43 31 38; 4 Shakhtar Donetsk 30 11 12 7 44 32 34; 5 Metalist Kharkiv 30 12 7 11 37 34 31; 6 Karpaty Lviv 30 10 10 10 37 38 30; 7 Metalurh Zaporizhzhia 30 10 9 11 38 35 29; 8 Kryvbas Kryvyi Rih 30 8 11 11 27 40 27; 9 Kremin Kremenchuk 30 8 11 11 23 40 27; 10 Tavriya Simferopol 30 11 4 15 30 39 26; 11 Volyn Lutsk 30 10 6 14 37 54 26; 12 Bukovyna Chernivtsi 30 9 8 13 27 32 26; 13 Torpedo Zaporizhzhia 30 9 7 14 32 40 25; 14 Nyva Ternopil 30 8 9 13 22 25 25; 15 Zorya-MALS Luhansk 30 10 4 16 26 46 24; 16 Veres Rivne 30 9 6 15 29 42 24. Champions Dynamo Kyiv (the page prints it as their first title; clinched 20 June 1993), level on 44 points with Dnipro and ahead on goal difference; Veres Rivne is marked as relegated in the table but the relegation was cancelled after the season, so no club went down; top scorer Serhiy Husiev (Chornomorets Odesa), 17 goals; season end 20 June 1993. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1994-0619-vyshcha-liha-1993-94-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1994-06-19",
+    "effective": "1994-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1994-0619-vyshcha-liha-1993-94-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_Ukrainian_Premier_League"
+    ],
+    "notes": "R-227: Vyshcha Liha 1993-94 final table (P W D L GF GA Pts), as printed: 1 Dynamo Kyiv 34 23 10 1 61 21 56; 2 Shakhtar Donetsk 34 20 9 5 64 32 49; 3 Chornomorets Odesa 34 20 8 6 52 23 48; 4 Dnipro Dnipropetrovsk 34 16 9 9 53 35 41; 5 Karpaty Lviv 34 16 8 10 37 30 40; 6 Kryvbas Kryvyi Rih 34 14 8 12 26 26 36; 7 Nyva Ternopil 34 13 10 11 44 26 36; 8 Tavriya Simferopol 34 12 10 12 41 34 34; 9 Temp Shepetivka 34 12 8 14 39 38 32; 10 Nyva Vinnytsia 34 12 8 14 37 45 32; 11 Volyn Lutsk 34 10 12 12 27 30 32; 12 Veres Rivne 34 10 12 12 32 36 32; 13 Torpedo Zaporizhzhia 34 9 10 15 27 39 28; 14 Zorya-MALS Luhansk 34 10 6 18 24 46 26; 15 Kremin Kremenchuk 34 9 8 17 26 39 26; 16 Metalurh Zaporizhzhia 34 9 6 19 26 49 24; 17 Bukovyna Chernivtsi 34 7 6 21 25 51 20; 18 Metalist Kharkiv 34 6 8 20 22 63 20. Champions Dynamo Kyiv; Bukovyna Chernivtsi and Metalist Kharkiv relegated; top scorer Timerlan Huseinov (Chornomorets Odesa), 18 goals; the last season on two points for a win; season end 19 June 1994. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1993-0611-czechoslovak-first-league-1992-93-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1993-06-11",
+    "effective": "1993-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1993-0611-czechoslovak-first-league-1992-93-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992%E2%80%9393_Czechoslovak_First_League"
+    ],
+    "notes": "R-227: Czechoslovak First League 1992-93 final table (P W D L GF GA Pts), as printed: 1 Sparta Prague 30 23 2 5 66 24 48; 2 Slavia Prague 30 18 7 5 70 28 43; 3 Slovan Bratislava 30 19 4 7 61 31 42; 4 DAC Dunajská Streda 30 16 5 9 46 36 37; 5 Sigma Olomouc 30 14 7 9 44 38 35; 6 Baník Ostrava 30 10 11 9 47 38 31; 7 Inter Bratislava 30 14 3 13 46 42 31; 8 Boby Brno 30 13 5 12 40 51 31; 9 Hradec Králové 30 10 7 13 32 36 27; 10 Vítkovice 30 9 9 12 30 44 27; 11 Tatran Prešov 30 9 8 13 42 40 26; 12 Nitra 30 6 13 11 27 38 25; 13 České Budějovice 30 9 5 16 36 39 23; 14 Dukla Prague 30 7 5 18 38 74 19; 15 Bohemians Prague 30 5 9 16 23 53 19; 16 Spartak Trnava 30 3 10 17 24 60 16. The last Czechoslovak championship. Champions Sparta Prague; no club relegated; teams level on points were separated by goal average; six Slovak clubs moved to the Slovak league after the season; Bohemians Prague went to a play-off and stayed up; top scorer Peter Dubovsky (Slovan Bratislava), 24 goals; season end 11 June 1993. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1994-0608-czech-first-league-1993-94-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1994-06-08",
+    "effective": "1994-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1994-0608-czech-first-league-1993-94-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_Czech_First_League"
+    ],
+    "notes": "R-227: Czech First League 1993-94 final table (P W D L GF GA Pts), as printed: 1 Sparta Prague 30 18 9 3 62 21 45; 2 Slavia Prague 30 16 7 7 55 28 39; 3 Baník Ostrava 30 14 8 8 52 25 36; 4 Union Cheb 30 13 10 7 31 29 36; 5 Viktoria Plzeň 30 12 11 7 35 23 35; 6 České Budějovice 30 11 13 6 33 31 35; 7 Sigma Olomouc 30 14 6 10 44 29 34; 8 Viktoria Žižkov 30 12 9 9 40 28 33; 9 Slovan Liberec 30 11 10 9 36 32 32; 10 Drnovice 30 13 6 11 38 36 32; 11 Svit Zlín 30 10 7 13 37 48 27; 12 Boby Brno 30 10 6 14 38 46 26; 13 Hradec Králové 30 9 6 15 29 40 24; 14 Bohemians Prague 30 8 7 15 29 54 23; 15 Vítkovice 30 3 7 20 22 64 13; 16 Dukla Prague 30 1 8 21 21 68 10. First Czech championship after the split of Czechoslovakia. Champions Sparta Prague; Vitkovice and Dukla Prague relegated; top scorer Horst Siegl (Sparta Prague), 20 goals; the last season on two points for a win; season end 8 June 1994. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1992-0613-croatian-first-league-1992-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-06-13",
+    "effective": "1992-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0613-croatian-first-league-1992-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_Croatian_First_Football_League"
+    ],
+    "notes": "R-227: Croatian First League 1992 final table (P W D L GF GA Pts), as printed: 1 Hajduk Split 22 16 4 2 44 14 36; 2 NK Zagreb 22 14 5 3 34 9 33; 3 Osijek 22 12 3 7 33 28 27; 4 Inker Zaprešić 22 10 6 6 37 19 26; 5 HAŠK Građanski 22 11 4 7 32 21 26; 6 Rijeka 22 10 5 7 26 22 25; 7 Istra Pula 22 8 5 9 22 27 21; 8 Varteks 22 7 6 9 32 25 20; 9 Cibalia 22 3 9 10 13 24 15; 10 Zadar 22 4 5 13 20 49 13; 11 Dubrovnik 22 2 7 13 4 36 11; 12 Šibenik 22 2 7 13 18 41 11. First Croatian championship. Champions Hajduk Split (first Croatian title); no club relegated; Inker Zapresic and HASK Gradjanski level on 26 points, Dubrovnik and Sibenik on 11, ranked by head-to-head; top scorer Ardian Kozniku (Hajduk Split), 12 goals; season end 13 June 1992. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1993-0612-croatian-first-league-1992-93-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1993-06-12",
+    "effective": "1993-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1993-0612-croatian-first-league-1992-93-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992%E2%80%9393_Croatian_First_Football_League"
+    ],
+    "notes": "R-227: Croatian First League 1992-93 final table (P W D L GF GA Pts), as printed: 1 Croatia Zagreb 30 21 7 2 84 27 49; 2 Hajduk Split 30 16 10 4 53 27 42; 3 NK Zagreb 30 15 10 5 50 27 40; 4 Rijeka 30 14 11 5 41 24 39; 5 Cibalia 30 11 9 10 31 30 31; 6 Osijek 30 11 7 12 40 42 29; 7 Varteks 30 10 9 11 38 47 29; 8 Istra Pula 30 12 4 14 32 35 28; 9 Inker Zaprešić 30 9 9 12 35 31 27; 10 Segesta 30 10 5 15 31 44 25; 11 Pazinka 30 7 11 12 20 28 25; 12 Zadar 30 9 7 14 30 48 25; 13 Radnik Velika Gorica 30 9 7 14 30 52 25; 14 Dubrovnik 30 9 7 14 24 37 25; 15 Belišće 30 8 9 13 34 50 25; 16 Šibenik 30 4 8 18 21 45 16. Champions Croatia Zagreb (the former HASK Gradjanski, renamed during the season, later Dinamo Zagreb); no club relegated, the league grew to 18 clubs for 1993-94; head-to-head points as tie-breaker; top scorer Goran Vlaovic (Croatia Zagreb), 23 goals (the page's introduction says 22); season end 12 June 1993. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1994-0601-croatian-first-league-1993-94-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1994-06-01",
+    "effective": "1994-06-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1994-0601-croatian-first-league-1993-94-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_Croatian_First_Football_League"
+    ],
+    "notes": "R-227: Croatian First League 1993-94 final table (P W D L GF GA Pts), as printed: 1 Hajduk Split 34 22 6 6 84 36 50; 2 NK Zagreb 34 20 9 5 58 30 49; 3 Croatia Zagreb 34 20 8 6 98 34 48; 4 Inker Zaprešić 34 17 8 9 48 34 42; 5 Varteks 34 16 9 9 51 31 41; 6 Rijeka 34 11 17 6 40 27 39; 7 Cibalia 34 11 13 10 37 27 35; 8 Osijek 34 12 11 11 56 58 35; 9 Segesta 34 12 10 12 48 44 34; 10 Istra Pula 34 13 8 13 40 36 34; 11 Zadar 34 8 17 9 24 36 33; 12 Belišće 34 12 8 14 55 51 32; 13 Šibenik 34 12 8 14 36 42 32; 14 Primorac 34 11 7 16 42 54 29; 15 Pazinka 34 8 9 17 51 67 25; 16 Dubrovnik 34 7 9 18 26 60 23; 17 Dubrava 34 7 9 18 28 63 23; 18 Radnik Velika Gorica 34 3 2 29 17 109 8. Champions Hajduk Split (second Croatian title); Pazinka, Dubrovnik, Dubrava and Radnik Velika Gorica relegated; ranking by points, then head-to-head points; top scorer Goran Vlaovic (Croatia Zagreb), 29 goals; the page prints no season end date. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1992-0621-slovenian-prvaliga-1991-92-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-06-21",
+    "effective": "1992-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovenia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0621-slovenian-prvaliga-1991-92-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991%E2%80%9392_Slovenian_PrvaLiga"
+    ],
+    "notes": "R-227: Slovenian PrvaLiga 1991-92 final table (P W D L GF GA Pts), as printed: 1 Olimpija 40 30 6 4 102 18 66; 2 Maribor 40 25 9 6 76 30 59; 3 Izola 40 22 12 6 62 26 56; 4 Gorica 40 15 16 9 63 40 46; 5 Ljubljana 40 17 12 11 59 41 46; 6 Naklo 40 14 18 8 49 39 46; 7 Mura 40 17 9 14 60 49 43; 8 Koper 40 15 13 12 38 33 43; 9 Celje 40 14 13 13 43 51 41; 10 Slovan 40 14 12 14 51 40 40; 11 Svoboda 40 14 12 14 51 55 40; 12 Rudar Velenje 40 13 12 15 59 65 38; 13 Beltinci 40 14 10 16 48 60 38; 14 Zagorje 40 13 10 17 47 44 36; 15 Nafta Lendava 40 13 10 17 52 63 36; 16 Steklar 40 12 12 16 57 75 36; 17 Primorje 40 12 11 17 44 60 35; 18 Rudar Trbovlje 40 12 9 19 47 60 33; 19 Domžale 40 5 14 21 26 59 24; 20 Medvode 40 9 5 26 26 84 23; 21 Jadran Dekani 40 4 7 29 23 91 15. First Slovenian championship. Champions Olimpija (first title); Primorje, Rudar Trbovlje, Domzale, Medvode and Jadran Dekani relegated; top scorer Zoran Ubavic (Olimpija), 29 goals; the points match two per win (a check in code, the page does not state the system); season end 21 June 1992. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1994-0615-slovak-first-league-1993-94-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1994-06-15",
+    "effective": "1994-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1994-0615-slovak-first-league-1993-94-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_Slovak_First_Football_League"
+    ],
+    "notes": "R-227: Slovak First League 1993-94 final table (P W D L GF GA Pts), as printed: 1 Slovan Bratislava 32 20 10 2 63 28 50; 2 Inter Bratislava 32 18 4 10 65 45 40; 3 DAC Dunajská Streda 32 13 10 9 62 47 36; 4 Tatran Prešov 32 10 14 8 47 43 34; 5 Žilina 32 11 11 10 50 42 33; 6 1. FC Košice 32 8 11 13 35 54 27; 7 Spartak Trnava 32 8 12 12 25 32 28; 8 Lokomotíva Košice 32 7 14 11 30 47 28; 9 Dukla Banská Bystrica 32 9 9 14 31 43 27; 10 Chemlon Humenné 32 7 13 12 31 43 27; 11 Baník Prievidza 32 9 9 14 34 42 27; 12 Nitra 32 12 3 17 39 46 27. Slovak league 1993-94, the first season after the split of Czechoslovakia as the page treats it. Two stage tables joined as printed: the championship group (places 1-6) and the relegation group (places 7-12), 32 games each with points carried over; the page does not say how, so wins and losses need not balance across the joined list. Champions Slovan Bratislava; Nitra relegated; top scorer Pavol Dina (DAC Dunajska Streda), 19 goals; season end 15 June 1994. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against); defects left as printed: Spartak Trnava points out of order. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
     "id": "press-1990-1003-european-cup-1990-91-first-round-apoel-bayern-munich",
     "kind": "authority",
     "authority": "press",
@@ -3531,5 +3877,650 @@
       "https://en.wikipedia.org/wiki/UEFA_Euro_1992_final"
     ],
     "notes": "R-227: Euro 1992 final: Denmark 2-0 Germany, 26 June 1992, Nya Ullevi, Gothenburg (37,800; referee Bruno Galler, Switzerland). John Jensen 18', Kim Vilfort 78'. Denmark won their first title as late entrants. Denmark (manager Richard Moller Nielsen): Peter Schmeichel, Lars Olsen (captain), Torben Piechnik, Kent Nielsen, John Sivebaek, Kim Christofte, John Jensen, Kim Vilfort, Henrik Larsen, Brian Laudrup, Flemming Povlsen; substitute used Claus Christiansen for Sivebaek 66'. Germany (manager Berti Vogts): Bodo Illgner, Guido Buchwald, Jurgen Kohler, Thomas Helmer, Stefan Reuter, Andreas Brehme (captain), Matthias Sammer, Stefan Effenberg, Thomas Hassler, Karl-Heinz Riedle, Jurgen Klinsmann; substitutes used Thomas Doll for Sammer 46', Andreas Thom for Effenberg 80'. The page lists no unused substitutes. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1991-0609-coppa-italia-1990-91-final-roma-sampdoria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1991-06-09",
+    "effective": "1991-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1991-0609-coppa-italia-1990-91-final-roma-sampdoria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990%E2%80%9391_Coppa_Italia"
+    ],
+    "notes": "R-227: 1990-91 Coppa Italia final (two legs): Roma beat Sampdoria 4-2 on aggregate. First leg 30 May 1991, Stadio Olimpico, Rome (55,067; referee Pierluigi Pairetto): Roma 3-1 Sampdoria, Pellegrini (own goal) 12', Berthold 35', Voller 40' (pen.) / Katanec 29'. Second leg 9 June 1991, Stadio Luigi Ferraris, Genoa (36,577; referee Arcangelo Pezzella): Sampdoria 1-1 Roma, Aldair (own goal) 79' / Voller 56' (pen.). The page prints no line-ups. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1992-0514-coppa-italia-1991-92-final-parma-juventus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-05-14",
+    "effective": "1992-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0514-coppa-italia-1991-92-final-parma-juventus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991%E2%80%9392_Coppa_Italia"
+    ],
+    "notes": "R-227: 1991-92 Coppa Italia final (two legs): Parma beat Juventus 2-1 on aggregate. First leg 7 May 1992, Stadio delle Alpi, Turin (47,872; referee Rosario Lo Bello): Juventus 1-0 Parma, Roberto Baggio 23' (pen.). Second leg 14 May 1992, Stadio Ennio Tardini, Parma (24,471; referee Fabio Baldas): Parma 2-0 Juventus, Alessandro Melli 45', Marco Osio 61'. The page prints no line-ups. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1993-0619-coppa-italia-1992-93-final-torino-roma",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1993-06-19",
+    "effective": "1993-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1993-0619-coppa-italia-1992-93-final-torino-roma",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992%E2%80%9393_Coppa_Italia"
+    ],
+    "notes": "R-227: 1992-93 Coppa Italia final (two legs): Torino and Roma level 5-5 on aggregate, Torino won on away goals. First leg 12 June 1993, Stadio delle Alpi, Turin (43,732; referee Angelo Amendolia): Torino 3-0 Roma, S. Benedetti (own goal) 17', Cois 53', D. Fortunato 78'. Second leg 19 June 1993, Stadio Olimpico, Rome (63,646; referee Carlo Sguizzato): Roma 5-2 Torino, Giannini 22', 49', 55' (pen.), Rizzitelli 47', Mihajlovic 65' / Silenzi 45', 53'. The page prints no line-ups. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1994-0420-coppa-italia-1993-94-final-sampdoria-ancona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1994-04-20",
+    "effective": "1994-04-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1994-0420-coppa-italia-1993-94-final-sampdoria-ancona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_Coppa_Italia"
+    ],
+    "notes": "R-227: 1993-94 Coppa Italia final (two legs): Sampdoria beat Ancona 6-1 on aggregate. First leg 6 April 1994, Stadio del Conero, Ancona (16,871; referee Alfredo Trentalange): Ancona 0-0 Sampdoria. Second leg 20 April 1994, Stadio Luigi Ferraris, Genoa (39,000; referee Luciano Luci): Sampdoria 6-1 Ancona, Vecchiola (own goal) 50', Lombardo 50', 75', Vierchowod 65', Bertarelli 80' (pen.), Evani 85' (pen.) / Lupo 72'. The page prints no line-ups. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1991-0629-copa-del-rey-1991-final-atletico-mallorca",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1991-06-29",
+    "effective": "1991-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1991-0629-copa-del-rey-1991-final-atletico-mallorca",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991_Copa_del_Rey_final"
+    ],
+    "notes": "R-227: 1991 Copa del Rey final: Atletico Madrid 1-0 Mallorca after extra time, 29 June 1991, Santiago Bernabeu, Madrid (60,000; referee Joaquin Ramos Marco). Alfredo 111'. Atletico Madrid (manager Iselin Santos Ovejero): Angel Mejias, Tomas Renones, Patxi Ferreira, Juanito, Roberto Solozabal, Toni, Bernd Schuster, Juan Vizcaino, Antonio Orejuela, Manolo, Paulo Futre (captain); substitutes used Alfredo for Orejuela 61', Juan Sabas for Futre 86'; unused Donato, Koldo, Carlos Aguilera. Mallorca (manager Lorenzo Serra Ferrer): Badou Ezzaki (captain), Angel Pedraza, Esteve Fradera, Pedro del Campo, Jose Serer, Pascual Parra, Miguel Angel Nadal, Paco Soler, Marcos, Armando, Hassan Nader; substitutes used Alvaro Cervera for Marcos 52', Claudio Barragan for Nader 79'; unused Antonio Calderon, Molondro, Roberto Marina. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1992-0627-copa-del-rey-1992-final-atletico-real-madrid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-06-27",
+    "effective": "1992-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0627-copa-del-rey-1992-final-atletico-real-madrid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_Copa_del_Rey_final"
+    ],
+    "notes": "R-227: 1992 Copa del Rey final: Atletico Madrid 2-0 Real Madrid, 27 June 1992, Santiago Bernabeu, Madrid (70,000; referee Manuel Diaz Vega). Bernd Schuster 7', Paulo Futre 29'. Atletico Madrid (manager Luis Aragones): Abel, Tomas, Juanma Lopez, Roberto Solozabal, Miquel Soler, Donato, Bernd Schuster, Juan Vizcaino, Gabriel Moya, Paulo Futre (captain), Manolo; substitutes used Alfredo Santaelena for Moya 59', Toni for Manolo 77'; unused Patxi Ferreira, Diego Diaz, Juan Sabas. Real Madrid (manager Leo Beenhakker): Francisco Buyo, Chendo (captain), Manolo Sanchis, Miguel Tendillo, Francisco Villarroya, Michel, Luis Milla, Fernando Hierro, Luis Enrique, Gheorghe Hagi, Emilio Butragueno; substitutes used Paco Llorente for Villarroya 46', Alfonso for Hagi 82'; unused Mikel Lasa, Pedro Jaro, Adolfo Aldana. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1993-0626-copa-del-rey-1993-final-real-madrid-zaragoza",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1993-06-26",
+    "effective": "1993-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1993-0626-copa-del-rey-1993-final-real-madrid-zaragoza",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_Copa_del_Rey_final"
+    ],
+    "notes": "R-227: 1993 Copa del Rey final: Real Madrid 2-0 Real Zaragoza, 26 June 1993, Estadio de Mestalla, Valencia (42,000; referee Joaquin Urio Velazquez). Butragueno 29', Lasa 78' (Real Madrid). The page's heading over the first line-up names Zaragoza; it is assigned to Real Madrid because it holds the two scorers and manager Benito Floro. Real Madrid: Francisco Buyo, Chendo, Nando, Manuel Sanchis (captain), Mikel Lasa, Michel, Fernando Hierro, Luis Milla, Francisco Villarroya, Emilio Butragueno, Alfonso; substitutes used Luis Miguel Ramis for Chendo 75', Juan Esnaider for Alfonso 64'; unused Pedro Luis Jaro, Robert Prosinecki, Rafael Martin Vazquez. Real Zaragoza (manager Victor Fernandez): Andoni Cedrun, Jesus Solana, Narcis Julia (captain), Xavier Aguado, Esteban, Alberto Belsue, Jose Aurelio Gay, Jesus Garcia Sanjuan, Gustavo Poyet, Moises, Francisco Higuera; substitutes used Inigo Lizarralde for Julia 62', Jesus Seba for Moises 72'; unused Javier Sanchez Broto, Miguel Pardeza, Manuel Pena. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1994-0420-copa-del-rey-1994-final-zaragoza-celta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1994-04-20",
+    "effective": "1994-04-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1994-0420-copa-del-rey-1994-final-zaragoza-celta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_Copa_del_Rey_final"
+    ],
+    "notes": "R-227: 1994 Copa del Rey final: Celta de Vigo 0-0 Real Zaragoza after extra time, Zaragoza won 5-4 on penalties, 20 April 1994, Vicente Calderon, Madrid (60,000; referee Antonio Jesus Lopez Nieto). Penalties: Celta scored Andrijasevic, Gudelj, Dadie, Losada, Alejo missed; Zaragoza scored Caceres, Nayim, Franco, Gay, Higuera. Aragon of Zaragoza was sent off 90'. Celta (manager Txetxu Rojo): Santiago Canizares, Luis Dadie, Alejo, Patxi Salinas, Jorge Otero, Salva, Stjepan Andrijasevic, Vicente Engonga, Vicente (captain), Milorad Ratkovic, Vladimir Gudelj; substitutes used Jose Gil for Ratkovic 59', Sebastian Losada for Salva 95'; unused Borja Agirretxu, Patxi Villanueva, Carlos. Real Zaragoza (manager Victor Fernandez): Andoni Cedrun, Alberto Belsue, Fernando Caceres, Xavier Aguado, Jesus Solana, Nayim, Jose Aurelio Gay, Santiago Aragon, Gustavo Poyet, Francisco Higuera, Miguel Pardeza (captain); substitutes used Dario Franco 90+1', Jesus Garcia Sanjuan 72' and Moises 72' (the page prints only Poyet going off at 72'); unused Inigo Lizarralde, Juanmi. The page's headings were out of order; the line-ups were assigned by the penalty takers and manager names. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1991-0622-dfb-pokal-1991-final-werder-bremen-koln",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1991-06-22",
+    "effective": "1991-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1991-0622-dfb-pokal-1991-final-werder-bremen-koln",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990%E2%80%9391_DFB-Pokal"
+    ],
+    "notes": "R-227: 1990-91 DFB-Pokal final: Werder Bremen 1-1 1. FC Koln after extra time, Bremen won 4-3 on penalties, 22 June 1991, Olympiastadion, Berlin (73,000; referee Aron Schmidhuber). Scorers Eilts 48' and Banach 62'; the page does not say which side each played for. No line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1992-0523-dfb-pokal-1992-final-hannover-monchengladbach",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-05-23",
+    "effective": "1992-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0523-dfb-pokal-1992-final-hannover-monchengladbach",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_DFB-Pokal_final"
+    ],
+    "notes": "R-227: 1991-92 DFB-Pokal final: Hannover 96 0-0 Borussia Monchengladbach after extra time, Hannover won 4-3 on penalties, 23 May 1992, Olympiastadion, Berlin (76,200; referee Bernd Heynemann). First penalty set (4 scored, 1 missed): Delmas, Wojcicki, Kretzschmar, Schjonberg scored, Freund missed; second set (3 scored, 2 missed): Kastenmaier, Criens, Neun scored, Pflipsen and Fach missed. The page does not label which set belongs to which club and heads the two line-up blocks oddly; the block with the men of the first (4-scored) set is taken as the winning Hannover XI by the 4-3 result. First block (manager Michael Lorkowski), taken as Hannover: Jorg Sievers, Roman Wojcicki, Jorg-Uwe Klutz, Axel Sundermann, Bernd Heemsoth, Jorg Kretzschmar, Karsten Surmann (captain), Oliver Freund, Michael Schjonberg, Michael Koch, Milos Delmas; substitutes Mathias Kuhlmey 119', Uwe Jursch 68'. Second block (manager Jurgen Gelsdorf), taken as Monchengladbach: Uwe Kamps, Holger Fach, Thomas Huschbeck, Michael Klinkert, Thomas Kastenmaier, Karlheinz Pflipsen, Christian Hochstatter, Martin Schneider, Jorg Neun, Martin Max, Hans-Jorg Criens (captain); substitutes Joachim Stadler 46', Martin Dahlin 76'. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1993-0612-dfb-pokal-1993-final-leverkusen-hertha-amateure",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1993-06-12",
+    "effective": "1993-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1993-0612-dfb-pokal-1993-final-leverkusen-hertha-amateure",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_DFB-Pokal_final"
+    ],
+    "notes": "R-227: 1992-93 DFB-Pokal final: Bayer Leverkusen 1-0 Hertha BSC Amateure, 12 June 1993, Olympiastadion, Berlin (76,391; referee Markus Merk). Ulf Kirsten 77'. The page's two line-up blocks carry swapped headings; the block holding Kirsten, with manager Dragoslav Stepanovic, is taken as Leverkusen. Leverkusen: Rudiger Vollborn, Franco Foda (captain), Martin Kree, Christian Worns, Andreas Fischer, Markus Happe, Ioan Lupescu, Heiko Scholz, Pavel Hapal, Andreas Thom, Ulf Kirsten. Hertha BSC Amateure (manager Jochem Ziegert): Christian Fiedler, Sven Meyer, Oliver Schmidt, Karsten Nied (captain), Gerald Klews, Wolfgang Kolczyk, Carsten Ramelow, Andreas Schmidt, Sven Kaiser, Oliver Holzbecher, Ayhan Gezen; substitute Sascha Hopfner for Oliver Schmidt 73'. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1994-0514-dfb-pokal-1994-final-werder-bremen-rot-weiss-essen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1994-05-14",
+    "effective": "1994-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1994-0514-dfb-pokal-1994-final-werder-bremen-rot-weiss-essen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_DFB-Pokal_final"
+    ],
+    "notes": "R-227: 1993-94 DFB-Pokal final: Werder Bremen 3-1 Rot-Weiss Essen, 14 May 1994, Olympiastadion, Berlin (76,391; referee Manfred Amerell). Beiersdorfer 17', Herzog 38', Rufer 88' (pen.) / Bangoura 50'. The page's line-up headings are swapped; assigned by scorers and managers. Werder Bremen (manager Otto Rehhagel): Reck, Wolter, Bratseth (captain), Beiersdorfer, Bode, Basler, Votava, Eilts, Hobsch, Herzog, Rufer; substitutes Wiedener 75' (for Basler), Borowka 84' (for Herzog); unused Gundelach, Legat, Neubarth. Rot-Weiss Essen (manager Wolfgang Frank): Kurth, Pickenacker (captain), Zedi, Jack, Kugler, Reichert, Margref, Spyrka, Bangoura, Lipinski, Dondera; substitutes Geschlecht 39', Grein 49'; unused Gramse, Wegmann, Djappa. Surnames only as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1991-0608-coupe-de-france-1991-final-monaco-marseille",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1991-06-08",
+    "effective": "1991-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "monaco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1991-0608-coupe-de-france-1991-final-monaco-marseille",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990%E2%80%9391_Coupe_de_France"
+    ],
+    "notes": "R-227: 1990-91 Coupe de France final: Monaco 1-0 Marseille, 8 June 1991, Parc des Princes, Paris (44,123; referee Joel Quiniou). Passi 90'. No line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1992-0505-coupe-de-france-1992-final-not-played-furiani",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-05-05",
+    "effective": "1992-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0505-coupe-de-france-1992-final-not-played-furiani",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991%E2%80%9392_Coupe_de_France"
+    ],
+    "notes": "R-227: 1991-92 Coupe de France: the final was not played and the trophy was not awarded. The page says 18 people died when a temporary stand collapsed at Bastia (Furiani) before or during the semi-final between SC Bastia and Marseille on 5 May 1992 (its own text says 'during' in the introduction and 'not played due to the disaster' in the semi-final entry; both as printed). Monaco had qualified for the 1992-93 Cup Winners' Cup as finalists, per the league page. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1993-0613-coupe-de-france-1993-final-psg-nantes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1993-06-13",
+    "effective": "1993-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1993-0613-coupe-de-france-1993-final-psg-nantes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992%E2%80%9393_Coupe_de_France"
+    ],
+    "notes": "R-227: 1992-93 Coupe de France final: Paris Saint-Germain 3-0 Nantes, 13 June 1993, Parc des Princes, Paris (48,789; referee Remi Harrel). Kombouare 50' (pen.), Ginola 55', Roche 60'. No line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1994-0514-coupe-de-france-1994-final-auxerre-montpellier",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1994-05-14",
+    "effective": "1994-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1994-0514-coupe-de-france-1994-final-auxerre-montpellier",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_Coupe_de_France"
+    ],
+    "notes": "R-227: 1993-94 Coupe de France final: Auxerre 3-0 Montpellier, 14 May 1994, Parc des Princes, Paris (45,189; referee Marc Batta). Moussa Saib 17', Gerald Baticle 48', Corentin Martins 86'. No line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1991-0602-knvb-cup-1991-final-feyenoord-bvv-den-bosch",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1991-06-02",
+    "effective": "1991-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1991-0602-knvb-cup-1991-final-feyenoord-bvv-den-bosch",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990%E2%80%9391_KNVB_Cup"
+    ],
+    "notes": "R-227: 1990-91 KNVB Cup final: Feyenoord 1-0 BVV Den Bosch, 2 June 1991, De Kuip, Rotterdam (52,000). Witschge 8'. No line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1992-0510-knvb-cup-1992-final-feyenoord-roda",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-05-10",
+    "effective": "1992-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0510-knvb-cup-1992-final-feyenoord-roda",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991%E2%80%9392_KNVB_Cup"
+    ],
+    "notes": "R-227: 1991-92 KNVB Cup final: Feyenoord 3-0 Roda JC, 10 May 1992, De Kuip, Rotterdam (48,000). De Wolf 28', Taument 43', Kiprich 53'. No line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1993-0520-knvb-cup-1993-final-ajax-heerenveen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1993-05-20",
+    "effective": "1993-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1993-0520-knvb-cup-1993-final-ajax-heerenveen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992%E2%80%9393_KNVB_Cup"
+    ],
+    "notes": "R-227: 1992-93 KNVB Cup final: Ajax 6-2 sc Heerenveen, 20 May 1993, De Kuip, Rotterdam (45,000). Davids 7', Overmars 45', 88', Pettersson 69', Bergkamp 82', Petersen 87' / Regtop 35', Camataru 90'. No line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1994-0512-knvb-cup-1994-final-feyenoord-nec",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1994-05-12",
+    "effective": "1994-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1994-0512-knvb-cup-1994-final-feyenoord-nec",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_KNVB_Cup"
+    ],
+    "notes": "R-227: 1993-94 KNVB Cup final: Feyenoord 2-1 NEC, 12 May 1994, De Kuip, Rotterdam (43,000). Heus 7' (pen.), van Loen 81' / Dekker 90'. No line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1991-0602-taca-de-portugal-1991-final-porto-beira-mar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1991-06-02",
+    "effective": "1991-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1991-0602-taca-de-portugal-1991-final-porto-beira-mar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990%E2%80%9391_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-227: 1990-91 Taca de Portugal final: Beira-Mar 1-3 Porto after extra time, 2 June 1991, Estadio Nacional, Oeiras. Abdelghani 30' (Beira-Mar); Domingos 5', Kostadinov 96', Magalhaes 100' (Porto). No line-ups printed; attendance not listed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1992-0524-taca-de-portugal-1992-final-boavista-porto",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-05-24",
+    "effective": "1992-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0524-taca-de-portugal-1992-final-boavista-porto",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991%E2%80%9392_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-227: 1991-92 Taca de Portugal final: Boavista 2-1 Porto, 24 May 1992, Estadio Nacional, Oeiras. Brandao 33', Ricky 55' / Magalhaes 52'. No line-ups printed; attendance not stated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1993-0610-taca-de-portugal-1993-final-benfica-boavista",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1993-06-10",
+    "effective": "1993-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1993-0610-taca-de-portugal-1993-final-benfica-boavista",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992%E2%80%9393_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-227: 1992-93 Taca de Portugal final: Benfica 5-2 Boavista, 10 June 1993, Estadio Nacional, Oeiras (referee Veiga Trigo). Paneira 32', Joao Pinto 35', Futre 48', 70', Aguas 88' / Brandao 44', Tavares 57'. No line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1994-0610-taca-de-portugal-1994-final-porto-sporting",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1994-06-10",
+    "effective": "1994-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1994-0610-taca-de-portugal-1994-final-porto-sporting",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-227: 1993-94 Taca de Portugal final: Porto and Sporting CP 0-0 after extra time on 5 June 1994 (referee Fortunato Azevedo), replayed on 10 June 1994, Estadio Nacional, Oeiras (referee Jose Pratas): Porto 2-1 Sporting after extra time, Rui Jorge 35', Aloisio 91' / Vujacic 55'. No line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1991-0615-belgian-cup-1991-final-club-brugge-mechelen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1991-06-15",
+    "effective": "1991-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1991-0615-belgian-cup-1991-final-club-brugge-mechelen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1990%E2%80%9391_Belgian_Cup"
+    ],
+    "notes": "R-227: 1990-91 Belgian Cup final: Club Brugge 3-1 KV Mechelen, 15 June 1991, Heysel Stadium, Brussels (25,000). Farina 28', Booy 75', Ceulemans 90' (pen.) / Versavel 80'. No line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1992-0607-belgian-cup-1992-final-antwerp-mechelen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1992-06-07",
+    "effective": "1992-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1992-0607-belgian-cup-1992-final-antwerp-mechelen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991%E2%80%9392_Belgian_Cup"
+    ],
+    "notes": "R-227: 1991-92 Belgian Cup final: Antwerp 2-2 KV Mechelen after extra time, Antwerp won the shoot-out 9-8, 7 June 1992, Olympiastadion, Bruges (20,000). Kiekens 72', Czerniatynski 117' / Arambasic 88', Eijkelkamp 95'. No line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1993-0606-belgian-cup-1993-final-standard-charleroi",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1993-06-06",
+    "effective": "1993-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1993-0606-belgian-cup-1993-final-standard-charleroi",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992%E2%80%9393_Belgian_Cup"
+    ],
+    "notes": "R-227: 1992-93 Belgian Cup final: Standard Liege 2-0 Charleroi, 6 June 1993, Constant Vanden Stock Stadium, Anderlecht. Henk Vos 55', Philippe Leonard 63'. No line-ups printed; attendance not listed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1994-0522-belgian-cup-1994-final-anderlecht-club-brugge",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1994-05-22",
+    "effective": "1994-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1994-0522-belgian-cup-1994-final-anderlecht-club-brugge",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993%E2%80%9394_Belgian_Cup"
+    ],
+    "notes": "R-227: 1993-94 Belgian Cup final: Anderlecht 2-0 Club Brugge, 22 May 1994, Stade Maurice Dufrasne, Liege (17,660). Versavel 36', Nilis 74'. No line-ups printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
   }
 ]
