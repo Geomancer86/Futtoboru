@@ -1,0 +1,39 @@
+[
+  {
+    "club": "ac-milan",
+    "players": [
+      "gunnar-nordahl-1921"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Nordahl 34 goals (top scorer of the league)); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1950%E2%80%9351_Serie_A, https://en.wikipedia.org/wiki/1950%E2%80%9351_La_Liga"
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "karl-aage-hansen-1921",
+      "giampiero-boniperti-1928",
+      "john-hansen-1924"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (K. A. Hansen 24, Boniperti 22, J. Hansen 20 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1950%E2%80%9351_Serie_A, https://en.wikipedia.org/wiki/1950%E2%80%9351_La_Liga"
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "benito-lorenzi-1925"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Lorenzi 21 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1950%E2%80%9351_Serie_A, https://en.wikipedia.org/wiki/1950%E2%80%9351_La_Liga"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "telmo-zarra-1921"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Zarra 38 goals (top scorer of La Liga; club printed Atlético Bilbao)); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1950%E2%80%9351_Serie_A, https://en.wikipedia.org/wiki/1950%E2%80%9351_La_Liga"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "cesar-rodriguez-alvarez-1920"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (César Rodríguez 29 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1950%E2%80%9351_Serie_A, https://en.wikipedia.org/wiki/1950%E2%80%9351_La_Liga"
+  }
+]
