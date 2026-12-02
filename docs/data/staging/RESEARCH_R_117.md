@@ -28,3 +28,19 @@
 1. Ireland 1930-40: League of Ireland and Irish League champions, FAI Cup finals 1931-39 with XIs, Free State internationals 1931-39 (the 1934 and 1938 World Cup qualifiers, Paddy Moore's four against Belgium), Bohemians/Shelbourne/Shamrock Rovers squads, Dalymount/Glenmalure/Tolka grounds with coordinates.
 2. Irish club depth 1921-30: Shelbourne, Bohemians, St James's Gate, Linfield, Glentoran, Belfast Celtic squads from Irish Cup finals and match pages (needs a source with line-ups other than Wikipedia), Joe Bambrick, Elisha Scott.
 3. Scotland 1935-40: Division One and Two champions with tables, Scottish Cup finals 1936-39 with XIs, Home Championship 1935-39.
+
+## Fold (R-117, 2026-12-02)
+- `incoming/R-117/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 28 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 86 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 107 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1921-22/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1930-31/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1931-32/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1932-33/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1933-34/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1934-35/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -69,5 +69,39 @@
     ],
     "ground": "maine-road",
     "notes": "R-119: the XI of the 1933 FA Cup final (10 of 11: the page's inside-left, printed Jimmy McMullan, is not linked, see RESEARCH_R_119.md) only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1933_FA_Cup_final ; Manchester City (staged as ardwick), manager Wilf Wild; Cowan captain; 16th in the First Division."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "alec-thomson-1901",
+      "bertie-thomson-1907",
+      "bobby-hogg-1914",
+      "charlie-napier-1910",
+      "chic-geatons-1907",
+      "hugh-odonnell-1913",
+      "jimmy-mcgrory-1904",
+      "jimmy-mcstay-1893",
+      "joe-kennaway-1905",
+      "peter-mcgonagle-1865",
+      "peter-wilson-1905"
+    ],
+    "notes": "R-117: the 11 men of the 1933 Scottish Cup final; not a full squad. Source: https://en.wikipedia.org/wiki/1933_Scottish_Cup_final"
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "allan-mcclory-1865",
+      "ben-ellis-1906",
+      "bob-ferrier-1899",
+      "george-stevenson-1905",
+      "hugh-wales-1910",
+      "jimmy-crapnell-1903",
+      "john-blair-1910",
+      "john-mcmenemy-1908",
+      "john-murdoch-1901",
+      "tommy-mckenzie-1906",
+      "willie-macfadyen-1904"
+    ],
+    "notes": "R-117: the 11 men of the 1933 Scottish Cup final; not a full squad. Source: https://en.wikipedia.org/wiki/1933_Scottish_Cup_final"
   }
 ]

@@ -34,5 +34,39 @@
     ],
     "ground": "the-hawthorns",
     "notes": "R-119: the XI of the 1935 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1935_FA_Cup_final ; secretary-manager Fred Everiss; Glidden captain; 9th in the First Division."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "alex-venters-1865",
+      "bob-mcphail-1905",
+      "bobby-main-1865",
+      "dougie-gray-1905",
+      "george-brown-1907",
+      "james-kennedy-1865",
+      "jerry-dawson-1909",
+      "jimmy-simpson-1908",
+      "jimmy-smith-1911",
+      "torry-gillick-1915",
+      "whitey-mcdonald-1902"
+    ],
+    "notes": "R-117: the 11 men of the 1935 Scottish Cup final; not a full squad. Source: https://en.wikipedia.org/wiki/1935_Scottish_Cup_final"
+  },
+  {
+    "club": "hamilton-academical",
+    "players": [
+      "bobby-reid-1911",
+      "bobby-wallace-1865",
+      "david-wilson-1908",
+      "jackie-cox-1911",
+      "james-king-1906",
+      "jamie-bulloch-1865",
+      "jimmy-mcstay-1865",
+      "jimmy-morgan-1865",
+      "joe-murray-1914",
+      "robert-harrison-1865",
+      "willie-mclaren-1865"
+    ],
+    "notes": "R-117: the 11 men of the 1935 Scottish Cup final; not a full squad. Source: https://en.wikipedia.org/wiki/1935_Scottish_Cup_final"
   }
 ]

@@ -428,3 +428,4 @@
 - 2026-12-02 · MERGE · R-115 @ 41e74aa1, folded · Germany 1926-33; validate 0 errors. CLAIM R-120 1934 World Cup + 1936 Olympics.
 - 2026-12-02 · MERGE · R-119 @ 865ca670, folded · England 1932-35 + Charity Shields; validate 0 errors. CLAIM R-121 England 1935-38. Queued R-122 Central Europe + Mitropa, R-123 Western Europe (after R-120 lands).
 - 2026-12-02 · MERGE · R-120 @ 3efc3420, folded · 1934 World Cup + 1936 Olympics; validate 0 errors. CLAIM R-122 Central Europe + Mitropa. Queued R-124.
+- 2026-12-02 · MERGE · R-117 @ 46fc1e96, folded · Scotland 1930-35 + Ireland 1921-30; Irish Cup events from a summarised page, recheck queued (R-125); validate 0 errors. CLAIM R-123 Western Europe 1914-35.

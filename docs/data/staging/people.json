@@ -119752,5 +119752,1355 @@
       "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
     ],
     "notes": "R-120: 1936 Olympic football squad of poland (club printed 'Ruch Chorzów'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "alex-venters-1865",
+    "firstName": "Alex",
+    "lastName": "Venters",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Rangers inside right 1935 final. Wikidata Alex Venters b. 1913-06-09 (Q2833049) lists Blackburn Rovers, Third Lanark, Raith Rovers, not Rangers: not taken."
+  },
+  {
+    "id": "allan-craig-1865",
+    "firstName": "Allan",
+    "lastName": "Craig",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Motherwell centre half 1931 final (own goal for Celtic in the 2-2 final). Wikidata Allan Craig b. 1904-02-07 (Q4730542) lists Chelsea only: not taken."
+  },
+  {
+    "id": "allan-mcclory-1865",
+    "firstName": "Allan",
+    "lastName": "McClory",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Motherwell goalkeeper 1931 and 1933 finals. Wikidata has an Allan McClory b. 1899-11-11 (Q4730832, club list Albion Rovers only): not taken, the club does not match."
+  },
+  {
+    "id": "ben-ellis-1906",
+    "firstName": "Ben",
+    "lastName": "Ellis",
+    "born": "1906-04-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q4885596"
+    ],
+    "notes": "R-117: birth 1906-04-11 from Wikidata (https://www.wikidata.org/wiki/Q4885596, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1933_Scottish_Cup_final."
+  },
+  {
+    "id": "bertie-kerr-1896",
+    "firstName": "Bertie",
+    "lastName": "Kerr",
+    "born": "1896-10-19",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics",
+      "https://www.wikidata.org/wiki/Q4895639"
+    ],
+    "notes": "R-117: birth 1896-10-19 from Wikidata (https://www.wikidata.org/wiki/Q4895639, exact name + Irish national side or club in his list); named in https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics. Bohemians; 1924 Olympic squad (Irish Free State)."
+  },
+  {
+    "id": "bertie-thomson-1907",
+    "firstName": "Bertie",
+    "lastName": "Thomson",
+    "born": "1907-07-12",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q17019145"
+    ],
+    "notes": "R-117: birth 1907-07-12 from Wikidata (https://www.wikidata.org/wiki/Q17019145, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1931_Scottish_Cup_final, https://en.wikipedia.org/wiki/1933_Scottish_Cup_final."
+  },
+  {
+    "id": "billy-cook-1865-2",
+    "firstName": "Billy",
+    "lastName": "Cook",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Celtic right back 1931 final and replay; staged `billy-cook-1865` / `billy-cook-1890` are England men, not matched."
+  },
+  {
+    "id": "birthistle-1865-shr",
+    "firstName": "",
+    "lastName": "Birthistle",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (Shamrock Rovers). Not matched to any other man of that surname."
+  },
+  {
+    "id": "bob-ferrier-1899",
+    "firstName": "Bob",
+    "lastName": "Ferrier",
+    "born": "1899",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q3641296"
+    ],
+    "notes": "R-117: birth year 1899 from Wikidata (https://www.wikidata.org/wiki/Q3641296, exact name + club in his club list) (month and day not given); named in https://en.wikipedia.org/wiki/1931_Scottish_Cup_final, https://en.wikipedia.org/wiki/1933_Scottish_Cup_final. Birth is 1 January 1899 in Wikidata: year only. Staged `robert-ferrier-1865` (b. 1872) is a different man."
+  },
+  {
+    "id": "bob-fullam-1895",
+    "firstName": "Bob",
+    "lastName": "Fullam",
+    "born": "1895-09-17",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_FAI_Cup",
+      "https://en.wikipedia.org/wiki/Irish_Free_State_national_football_team_results",
+      "https://www.wikidata.org/wiki/Q2907662"
+    ],
+    "notes": "R-117: birth 1895-09-17 from Wikidata (https://www.wikidata.org/wiki/Q2907662, exact name + Irish national side or club in his list); named in https://en.wikipedia.org/wiki/1924%E2%80%9325_FAI_Cup, https://en.wikipedia.org/wiki/Irish_Free_State_national_football_team_results. Shamrock Rovers forward; scored in the 1925 and 1929 finals and for Ireland v Italy B 1927."
+  },
+  {
+    "id": "bob-mcauley-1904",
+    "firstName": "Bob",
+    "lastName": "McAuley",
+    "born": "1904-08-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q4933306"
+    ],
+    "notes": "R-117: birth 1904-08-24 from Wikidata (https://www.wikidata.org/wiki/Q4933306, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1932_Scottish_Cup_final."
+  },
+  {
+    "id": "bobby-ancell-1911",
+    "firstName": "Bobby",
+    "lastName": "Ancell",
+    "born": "1911-06-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q4934718"
+    ],
+    "notes": "R-117: birth 1911-06-16 from Wikidata (https://www.wikidata.org/wiki/Q4934718, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1934_Scottish_Cup_final."
+  },
+  {
+    "id": "bobby-hogg-1914",
+    "firstName": "Bobby",
+    "lastName": "Hogg",
+    "born": "1914-05-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q4935125"
+    ],
+    "notes": "R-117: birth 1914-05-10 from Wikidata (https://www.wikidata.org/wiki/Q4935125, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1933_Scottish_Cup_final."
+  },
+  {
+    "id": "bobby-main-1865",
+    "firstName": "Bobby",
+    "lastName": "Main",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Rangers outside right 1934 and 1935 finals."
+  },
+  {
+    "id": "bobby-reid-1911",
+    "firstName": "Bobby",
+    "lastName": "Reid",
+    "born": "1911-02-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q4935497"
+    ],
+    "notes": "R-117: birth 1911-02-19 from Wikidata (https://www.wikidata.org/wiki/Q4935497, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1935_Scottish_Cup_final."
+  },
+  {
+    "id": "bobby-wallace-1865",
+    "firstName": "Bobby",
+    "lastName": "Wallace",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Hamilton Academical right back 1935 final."
+  },
+  {
+    "id": "bud-maxwell-1913",
+    "firstName": "Bud",
+    "lastName": "Maxwell",
+    "born": "1913-01-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q16012473"
+    ],
+    "notes": "R-117: birth 1913-01-15 from Wikidata (https://www.wikidata.org/wiki/Q16012473, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1932_Scottish_Cup_final."
+  },
+  {
+    "id": "byrne-1865-shr",
+    "firstName": "",
+    "lastName": "Byrne",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (Shamrock Rovers). Not matched to any other man of that surname."
+  },
+  {
+    "id": "campbell-1865-shr",
+    "firstName": "",
+    "lastName": "Campbell",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (Shamrock Rovers). Not matched to any other man of that surname."
+  },
+  {
+    "id": "carey-1865-sjg",
+    "firstName": "",
+    "lastName": "Carey",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (St James's Gate). Not matched to any other man of that surname."
+  },
+  {
+    "id": "carter-1865-sjg",
+    "firstName": "",
+    "lastName": "Carter",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (St James's Gate). Not matched to any other man of that surname."
+  },
+  {
+    "id": "charlie-dowdall-1898",
+    "firstName": "Charlie",
+    "lastName": "Dowdall",
+    "born": "1898-04-07",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics",
+      "https://www.wikidata.org/wiki/Q5084788"
+    ],
+    "notes": "R-117: birth 1898-04-07 from Wikidata (https://www.wikidata.org/wiki/Q5084788, exact name + Irish national side or club in his list); named in https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics. St James's Gate, Fordsons; 1924 Olympic squad."
+  },
+  {
+    "id": "charlie-napier-1910",
+    "firstName": "Charlie",
+    "lastName": "Napier",
+    "born": "1910-10-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q15991442"
+    ],
+    "notes": "R-117: birth 1910-10-08 from Wikidata (https://www.wikidata.org/wiki/Q15991442, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1931_Scottish_Cup_final, https://en.wikipedia.org/wiki/1933_Scottish_Cup_final."
+  },
+  {
+    "id": "chic-geatons-1907",
+    "firstName": "Chic",
+    "lastName": "Geatons",
+    "born": "1907-07-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q21003892"
+    ],
+    "notes": "R-117: birth 1907-07-16 from Wikidata (https://www.wikidata.org/wiki/Q21003892, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1931_Scottish_Cup_final, https://en.wikipedia.org/wiki/1933_Scottish_Cup_final."
+  },
+  {
+    "id": "christy-robinson-1902",
+    "firstName": "Christy",
+    "lastName": "Robinson",
+    "born": "1902",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics",
+      "https://www.wikidata.org/wiki/Q5113674"
+    ],
+    "notes": "R-117: birth year 1902 from Wikidata (https://www.wikidata.org/wiki/Q5113674, exact name + Irish national side or club in his list) (month and day not given); named in https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics. Birth is 1 January 1902 in Wikidata: year only. Bohemians; 1924 Olympic squad; scored v Estonia per the results page."
+  },
+  {
+    "id": "coleman-1865-sjg",
+    "firstName": "",
+    "lastName": "Coleman",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (St James's Gate). Not matched to any other man of that surname."
+  },
+  {
+    "id": "cowzer-1865-shr",
+    "firstName": "",
+    "lastName": "Cowzer",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (Shamrock Rovers). Not matched to any other man of that surname."
+  },
+  {
+    "id": "david-wilson-1908",
+    "firstName": "David",
+    "lastName": "Wilson",
+    "born": "1908",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q3019002"
+    ],
+    "notes": "R-117: birth year 1908 from Wikidata (https://www.wikidata.org/wiki/Q3019002, exact name + club in his club list) (month and day not given); named in https://en.wikipedia.org/wiki/1935_Scottish_Cup_final. Birth is 1 January 1908 in Wikidata: year only. Hamilton Academical; not the staged David Wilsons (b. 1884 etc.)."
+  },
+  {
+    "id": "dinny-hannon-1888",
+    "firstName": "Dinny",
+    "lastName": "Hannon",
+    "born": "1888-01-31",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics",
+      "https://www.wikidata.org/wiki/Q5278459"
+    ],
+    "notes": "R-117: birth 1888-01-31 from Wikidata (https://www.wikidata.org/wiki/Q5278459, exact name + Irish national side or club in his list); named in https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics. Athlone Town, Bohemians; scored the 1924 FAI Cup final winner for Athlone."
+  },
+  {
+    "id": "dowdall-1865-sjg",
+    "firstName": "",
+    "lastName": "Dowdall",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (St James's Gate). Not matched to any other man of that surname."
+  },
+  {
+    "id": "doyle-1865-shr",
+    "firstName": "",
+    "lastName": "Doyle",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (Shamrock Rovers). Not matched to any other man of that surname."
+  },
+  {
+    "id": "duncan-1865-sjg",
+    "firstName": "",
+    "lastName": "Duncan",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (St James's Gate). Not matched to any other man of that surname."
+  },
+  {
+    "id": "ed-brookes-1881",
+    "firstName": "Ed",
+    "lastName": "Brookes",
+    "born": "1881-08-14",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Free_State_national_football_team_results",
+      "https://www.wikidata.org/wiki/Q5334591"
+    ],
+    "notes": "R-117: birth 1881-08-14 from Wikidata (https://www.wikidata.org/wiki/Q5334591, exact name + Irish national side or club in his list); named in https://en.wikipedia.org/wiki/Irish_Free_State_national_football_team_results. Hat-trick v United States 12/14 June 1924 (printed \"Brooks\" on the results page)."
+  },
+  {
+    "id": "ernest-mckay-1865",
+    "firstName": "Ernest",
+    "lastName": "McKay",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). 1924 Olympic squad midfielder."
+  },
+  {
+    "id": "flood-1865-shr",
+    "firstName": "",
+    "lastName": "Flood",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (Shamrock Rovers). Not matched to any other man of that surname."
+  },
+  {
+    "id": "frank-ghent-1897",
+    "firstName": "Frank",
+    "lastName": "Ghent",
+    "born": "1897-10-13",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics",
+      "https://www.wikidata.org/wiki/Q56884121"
+    ],
+    "notes": "R-117: birth 1897-10-13 from Wikidata (https://www.wikidata.org/wiki/Q56884121, exact name + Irish national side or club in his list); named in https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics. Match on exact name and footballer occupation only (Wikidata lists no club). Athlone Town per the Athlone page (five Athlone players at the 1924 Olympics, Ghent not named there); scored v Netherlands 33 min."
+  },
+  {
+    "id": "frank-heaney-1865",
+    "firstName": "Frank",
+    "lastName": "Heaney",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). 1924 Olympic squad reserve. Wikidata Frank Heaney b. 1886-11-23 (Q29480682, club list Leeds United only) not taken; the St James's Gate \"Heaney\" of the 1922 final may be the same man."
+  },
+  {
+    "id": "fullam-1865-shr",
+    "firstName": "",
+    "lastName": "Fullam",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (Shamrock Rovers). Not matched to any other man of that surname."
+  },
+  {
+    "id": "fulton-wilson-1865",
+    "firstName": "Fulton",
+    "lastName": "Wilson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). St Mirren centre half 1934 final."
+  },
+  {
+    "id": "gargan-1865-sjg",
+    "firstName": "",
+    "lastName": "Gargan",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (St James's Gate). Not matched to any other man of that surname."
+  },
+  {
+    "id": "george-brown-1907",
+    "firstName": "George",
+    "lastName": "Brown",
+    "born": "1907-01-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1934_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q5537314"
+    ],
+    "notes": "R-117: birth 1907-01-07 from Wikidata (https://www.wikidata.org/wiki/Q5537314, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1932_Scottish_Cup_final, https://en.wikipedia.org/wiki/1934_Scottish_Cup_final, https://en.wikipedia.org/wiki/1935_Scottish_Cup_final. Rangers left half; not the English George Brown (b. 1903, staged as george-brown-1903)."
+  },
+  {
+    "id": "george-stevenson-1905",
+    "firstName": "George",
+    "lastName": "Stevenson",
+    "born": "1905-04-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q5544844"
+    ],
+    "notes": "R-117: birth 1905-04-04 from Wikidata (https://www.wikidata.org/wiki/Q5544844, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1931_Scottish_Cup_final, https://en.wikipedia.org/wiki/1933_Scottish_Cup_final."
+  },
+  {
+    "id": "glen-1865-shr",
+    "firstName": "",
+    "lastName": "Glen",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (Shamrock Rovers). Not matched to any other man of that surname."
+  },
+  {
+    "id": "heaney-1865-sjg",
+    "firstName": "",
+    "lastName": "Heaney",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (St James's Gate). Not matched to any other man of that surname."
+  },
+  {
+    "id": "hugh-odonnell-1913",
+    "firstName": "Hugh",
+    "lastName": "O'Donnell",
+    "born": "1913-02-15",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q5932136"
+    ],
+    "notes": "R-117: birth 1913-02-15 from Wikidata (https://www.wikidata.org/wiki/Q5932136, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1933_Scottish_Cup_final."
+  },
+  {
+    "id": "hugh-wales-1910",
+    "firstName": "Hugh",
+    "lastName": "Wales",
+    "born": "1910-05-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q20714035"
+    ],
+    "notes": "R-117: birth 1910-05-06 from Wikidata (https://www.wikidata.org/wiki/Q20714035, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1931_Scottish_Cup_final, https://en.wikipedia.org/wiki/1933_Scottish_Cup_final."
+  },
+  {
+    "id": "j-healy-1865",
+    "firstName": "",
+    "lastName": "Healy",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). 1924 Olympic squad reserve, \"J. Healy\"."
+  },
+  {
+    "id": "jack-mccarthy-1898",
+    "firstName": "Jack",
+    "lastName": "McCarthy",
+    "born": "1898-03-29",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics",
+      "https://www.wikidata.org/wiki/Q6113955"
+    ],
+    "notes": "R-117: birth 1898-03-29 from Wikidata (https://www.wikidata.org/wiki/Q6113955, exact name + Irish national side or club in his list); named in https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics. Bohemians, Olympia; 1924 Olympic squad."
+  },
+  {
+    "id": "jackie-cox-1911",
+    "firstName": "Jackie",
+    "lastName": "Cox",
+    "born": "1911",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q88492849"
+    ],
+    "notes": "R-117: birth year 1911 from Wikidata (https://www.wikidata.org/wiki/Q88492849, exact name + club in his club list) (month and day not given); named in https://en.wikipedia.org/wiki/1935_Scottish_Cup_final. Birth is 1 January 1911 in Wikidata: year only."
+  },
+  {
+    "id": "james-duncan-1865",
+    "firstName": "James",
+    "lastName": "Duncan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Kilmarnock inside left 1932 final."
+  },
+  {
+    "id": "james-kennedy-1865",
+    "firstName": "James",
+    "lastName": "Kennedy",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Rangers right half 1935 final."
+  },
+  {
+    "id": "james-king-1906",
+    "firstName": "James",
+    "lastName": "King",
+    "born": "1906-04-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6137351"
+    ],
+    "notes": "R-117: birth 1906-04-16 from Wikidata (https://www.wikidata.org/wiki/Q6137351, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1935_Scottish_Cup_final."
+  },
+  {
+    "id": "james-leslie-1865-2",
+    "firstName": "James",
+    "lastName": "Leslie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Kilmarnock right back 1932 final. Wikidata James Leslie b. 1908-07-12 (Q104693922, no club listed): not taken."
+  },
+  {
+    "id": "james-mccloy-1865",
+    "firstName": "James",
+    "lastName": "McCloy",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). St Mirren goalkeeper 1934 final; staged `philip-mccloy-1896` is another man."
+  },
+  {
+    "id": "jamie-bulloch-1865",
+    "firstName": "Jamie",
+    "lastName": "Bulloch",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Hamilton Academical left back 1935 final."
+  },
+  {
+    "id": "jerry-dawson-1909",
+    "firstName": "Jerry",
+    "lastName": "Dawson",
+    "born": "1909-10-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6183451"
+    ],
+    "notes": "R-117: birth 1909-10-30 from Wikidata (https://www.wikidata.org/wiki/Q6183451, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1935_Scottish_Cup_final. Rangers goalkeeper; not Jerry Dawson of Burnley (b. 1888, staged as jerry-dawson-1888)."
+  },
+  {
+    "id": "jim-muir-1865",
+    "firstName": "Jim",
+    "lastName": "Muir",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Kilmarnock inside right 1932 final."
+  },
+  {
+    "id": "jimmy-crapnell-1903",
+    "firstName": "Jimmy",
+    "lastName": "Crapnell",
+    "born": "1903-06-04",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6199897"
+    ],
+    "notes": "R-117: birth 1903-06-04 from Wikidata (https://www.wikidata.org/wiki/Q6199897, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1933_Scottish_Cup_final."
+  },
+  {
+    "id": "jimmy-dunne-1905",
+    "firstName": "Jimmy",
+    "lastName": "Dunne",
+    "born": "1905",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Free_State_national_football_team_results",
+      "https://www.wikidata.org/wiki/Q3179038"
+    ],
+    "notes": "R-117: birth year 1905 from Wikidata (https://www.wikidata.org/wiki/Q3179038, exact name + Irish national side or club in his list) (month and day not given); named in https://en.wikipedia.org/wiki/Irish_Free_State_national_football_team_results. Wikidata gives two birth dates (1905-09-03 and 1905-03-09): year only taken. Scored twice v Belgium 11 May 1930."
+  },
+  {
+    "id": "jimmy-knox-1865",
+    "firstName": "Jimmy",
+    "lastName": "Knox",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). St Mirren outside right 1934 final (scored the semi-final hat-trick v Motherwell)."
+  },
+  {
+    "id": "jimmy-mcgregor-1865",
+    "firstName": "Jimmy",
+    "lastName": "McGregor",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). St Mirren centre forward 1934 final."
+  },
+  {
+    "id": "jimmy-mcstay-1865",
+    "firstName": "Jimmy",
+    "lastName": "McStay",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Hamilton Academical centre half 1935 final; possibly the Celtic man `jimmy-mcstay-1893` (not shown by any source): left separate, dedupe to check."
+  },
+  {
+    "id": "jimmy-morgan-1865",
+    "firstName": "Jimmy",
+    "lastName": "Morgan",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Hamilton Academical goalkeeper 1935 final."
+  },
+  {
+    "id": "jimmy-simpson-1908",
+    "firstName": "Jimmy",
+    "lastName": "Simpson",
+    "born": "1908-10-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1934_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q10396779"
+    ],
+    "notes": "R-117: birth 1908-10-29 from Wikidata (https://www.wikidata.org/wiki/Q10396779, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1932_Scottish_Cup_final, https://en.wikipedia.org/wiki/1934_Scottish_Cup_final, https://en.wikipedia.org/wiki/1935_Scottish_Cup_final."
+  },
+  {
+    "id": "jimmy-smith-1911",
+    "firstName": "Jimmy",
+    "lastName": "Smith",
+    "born": "1911-09-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q3179127"
+    ],
+    "notes": "R-117: birth 1911-09-24 from Wikidata (https://www.wikidata.org/wiki/Q3179127, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1934_Scottish_Cup_final, https://en.wikipedia.org/wiki/1935_Scottish_Cup_final. Rangers inside left; not the other Wikidata Jimmy Smiths (b. 1902, 1901, 1889, 1896)."
+  },
+  {
+    "id": "joe-kendrick-1865",
+    "firstName": "Joe",
+    "lastName": "Kendrick",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). 1924 Olympic squad forward."
+  },
+  {
+    "id": "joe-kennaway-1905",
+    "firstName": "Joe",
+    "lastName": "Kennaway",
+    "born": "1905-01-25",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q658611"
+    ],
+    "notes": "R-117: birth 1905-01-25 from Wikidata (https://www.wikidata.org/wiki/Q658611, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1933_Scottish_Cup_final."
+  },
+  {
+    "id": "joe-murray-1914",
+    "firstName": "Joe",
+    "lastName": "Murray",
+    "born": "1914",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q18736926"
+    ],
+    "notes": "R-117: birth year 1914 from Wikidata (https://www.wikidata.org/wiki/Q18736926, exact name + club in his club list) (month and day not given); named in https://en.wikipedia.org/wiki/1935_Scottish_Cup_final. Birth is 1 January 1914 in Wikidata: year only."
+  },
+  {
+    "id": "john-blair-1910",
+    "firstName": "John",
+    "lastName": "Blair",
+    "born": "1910",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q6222131"
+    ],
+    "notes": "R-117: birth year 1910 from Wikidata (https://www.wikidata.org/wiki/Q6222131, exact name + club in his club list) (month and day not given); named in https://en.wikipedia.org/wiki/1933_Scottish_Cup_final. Birth is 1 January 1910 in Wikidata: year only. Motherwell; the staged John Blairs are other men."
+  },
+  {
+    "id": "john-joe-flood-1898",
+    "firstName": "John Joe",
+    "lastName": "Flood",
+    "born": "1898-08-02",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FAI_Cup",
+      "https://en.wikipedia.org/wiki/Irish_Free_State_national_football_team_results",
+      "https://www.wikidata.org/wiki/Q6241876"
+    ],
+    "notes": "R-117: birth 1898-08-02 from Wikidata (https://www.wikidata.org/wiki/Q6241876, exact name + Irish national side or club in his list); named in https://en.wikipedia.org/wiki/1928%E2%80%9329_FAI_Cup, https://en.wikipedia.org/wiki/Irish_Free_State_national_football_team_results. Shamrock Rovers forward; scored in the 1925 and 1929 FAI Cup finals and v Belgium 1929, 1930 for Ireland."
+  },
+  {
+    "id": "john-johnman-1865",
+    "firstName": "John",
+    "lastName": "Johnman",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Motherwell right back 1931 final. Wikidata has a John Johnman b. 1900-06-07 (Q102266990, no club listed): not taken."
+  },
+  {
+    "id": "john-latimer-1865",
+    "firstName": "John",
+    "lastName": "Latimer",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). St Mirren inside right 1934 final."
+  },
+  {
+    "id": "john-lea-1865",
+    "firstName": "John",
+    "lastName": "Lea",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). 1924 Olympic squad reserve."
+  },
+  {
+    "id": "john-miller-1903",
+    "firstName": "John",
+    "lastName": "Miller",
+    "born": "1903-11-08",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q16227635"
+    ],
+    "notes": "R-117: birth 1903-11-08 from Wikidata (https://www.wikidata.org/wiki/Q16227635, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1934_Scottish_Cup_final. St Mirren; the other staged and Wikidata John Millers are different men."
+  },
+  {
+    "id": "john-murdoch-1901",
+    "firstName": "John",
+    "lastName": "Murdoch",
+    "born": "1901-02-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q20007135"
+    ],
+    "notes": "R-117: birth 1901-02-06 from Wikidata (https://www.wikidata.org/wiki/Q20007135, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1931_Scottish_Cup_final, https://en.wikipedia.org/wiki/1933_Scottish_Cup_final."
+  },
+  {
+    "id": "john-phillips-1865",
+    "firstName": "John",
+    "lastName": "Phillips",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). St Mirren outside left 1934 final."
+  },
+  {
+    "id": "john-thomas-1896",
+    "firstName": "John",
+    "lastName": "Thomas",
+    "born": "1896-08-23",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics",
+      "https://www.wikidata.org/wiki/Q89039586"
+    ],
+    "notes": "R-117: birth 1896-08-23 from Wikidata (https://www.wikidata.org/wiki/Q89039586, exact name + Irish national side or club in his list); named in https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics. Bohemians; 1924 Olympic squad (midfielder)."
+  },
+  {
+    "id": "johnny-murray-1898",
+    "firstName": "Johnny",
+    "lastName": "Murray",
+    "born": "1898-02-25",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics",
+      "https://www.wikidata.org/wiki/Q6267357"
+    ],
+    "notes": "R-117: birth 1898-02-25 from Wikidata (https://www.wikidata.org/wiki/Q6267357, exact name + Irish national side or club in his list); named in https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics. Bohemians, Drumcondra; 1924 Olympic squad; the Murray who scored the 1927 FAI Cup final replay winner is not shown to be him."
+  },
+  {
+    "id": "kavanagh-1865-sjg",
+    "firstName": "",
+    "lastName": "Kavanagh",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (St James's Gate). Not matched to any other man of that surname."
+  },
+  {
+    "id": "kelly-1865-shr",
+    "firstName": "",
+    "lastName": "Kelly",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (Shamrock Rovers). Not matched to any other man of that surname."
+  },
+  {
+    "id": "kelly-1865-sjg",
+    "firstName": "",
+    "lastName": "Kelly",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (St James's Gate). Not matched to any other man of that surname."
+  },
+  {
+    "id": "mckay-1865-sjg",
+    "firstName": "",
+    "lastName": "McKay",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (St James's Gate). Not matched to any other man of that surname."
+  },
+  {
+    "id": "michael-farrell-1900",
+    "firstName": "Michael",
+    "lastName": "Farrell",
+    "born": "1900-02-07",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics",
+      "https://www.wikidata.org/wiki/Q59237783"
+    ],
+    "notes": "R-117: birth 1900-02-07 from Wikidata (https://www.wikidata.org/wiki/Q59237783, exact name + Irish national side or club in his list); named in https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics. 1924 Olympic squad; Wikidata lists only the national team."
+  },
+  {
+    "id": "murphy-1865-sjg",
+    "firstName": "",
+    "lastName": "Murphy",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (St James's Gate). Not matched to any other man of that surname."
+  },
+  {
+    "id": "nagle-1865-shr",
+    "firstName": "",
+    "lastName": "Nagle",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (Shamrock Rovers). Not matched to any other man of that surname."
+  },
+  {
+    "id": "o-shea-1865-sjg",
+    "firstName": "",
+    "lastName": "O'Shea",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (St James's Gate). Not matched to any other man of that surname."
+  },
+  {
+    "id": "paddy-andrews-1913",
+    "firstName": "Paddy",
+    "lastName": "Andrews",
+    "born": "1913-11-13",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FAI_Cup",
+      "https://www.wikidata.org/wiki/Q7123394"
+    ],
+    "notes": "R-117: birth 1913-11-13 from Wikidata (https://www.wikidata.org/wiki/Q7123394, exact name + Irish national side or club in his list); named in https://en.wikipedia.org/wiki/1928%E2%80%9329_FAI_Cup. Bohemians; scored in the 1929 FAI Cup semi-final v Drumcondra."
+  },
+  {
+    "id": "paddy-duncan-1894",
+    "firstName": "Paddy",
+    "lastName": "Duncan",
+    "born": "1894",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics",
+      "https://www.wikidata.org/wiki/Q2856130"
+    ],
+    "notes": "R-117: birth year 1894 from Wikidata (https://www.wikidata.org/wiki/Q2856130, exact name + Irish national side or club in his list) (month and day not given); named in https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics. Birth is 1 January 1894 in Wikidata: year only. Scored Ireland (Irish Free State) first goal, 75 min v Bulgaria, 28 May 1924. Wikidata club list: St James's Gate."
+  },
+  {
+    "id": "paddy-reilly-1865",
+    "firstName": "Paddy",
+    "lastName": "Reilly",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). 1924 Olympic squad goalkeeper (Irish Free State); Athlone Town per the Athlone page (given as \"Paddy O'Reilly\" there). No Wikidata match."
+  },
+  {
+    "id": "peter-mcgonagle-1865",
+    "firstName": "Peter",
+    "lastName": "McGonagle",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Celtic left back 1931 and 1933 finals."
+  },
+  {
+    "id": "peter-scarff-1908",
+    "firstName": "Peter",
+    "lastName": "Scarff",
+    "born": "1908-03-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q20712952"
+    ],
+    "notes": "R-117: birth 1908-03-29 from Wikidata (https://www.wikidata.org/wiki/Q20712952, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1931_Scottish_Cup_final."
+  },
+  {
+    "id": "robert-cowzer-1865",
+    "firstName": "Robert",
+    "lastName": "Cowzer",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). 1924 Olympic squad reserve; \"Cowzer\" also plays for Shamrock Rovers in the 1922 final (not shown to be the same)."
+  },
+  {
+    "id": "robert-harrison-1865",
+    "firstName": "Robert",
+    "lastName": "Harrison",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Hamilton Academical inside left 1935 final, scored their goal. Wikidata Robert Harrison b. 1911 (Q97356163, no club listed): not taken."
+  },
+  {
+    "id": "sam-english-1908",
+    "firstName": "Sam",
+    "lastName": "English",
+    "born": "1908-08-18",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q2216454"
+    ],
+    "notes": "R-117: birth 1908-08-18 from Wikidata (https://www.wikidata.org/wiki/Q2216454, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1932_Scottish_Cup_final."
+  },
+  {
+    "id": "sandy-hunter-1865",
+    "firstName": "Sandy",
+    "lastName": "Hunter",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Motherwell left back 1931 final. Wikidata has a Sandy Hunter b. 1898 (Q104839476, no club listed): not taken."
+  },
+  {
+    "id": "thomas-aungier-1865",
+    "firstName": "Thomas",
+    "lastName": "Aungier",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). 1924 Olympic squad reserve."
+  },
+  {
+    "id": "thomas-murphy-1865",
+    "firstName": "Thomas",
+    "lastName": "Murphy",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). 1924 Olympic squad defender; played v Estonia."
+  },
+  {
+    "id": "tom-smith-1865-2",
+    "firstName": "Tom",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Kilmarnock centre half 1932 final; staged `tom-smith-1865` (b. 1876) is an England man."
+  },
+  {
+    "id": "tommy-mckenzie-1906",
+    "firstName": "Tommy",
+    "lastName": "McKenzie",
+    "born": "1906",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q96048928"
+    ],
+    "notes": "R-117: birth year 1906 from Wikidata (https://www.wikidata.org/wiki/Q96048928, exact name + club in his club list) (month and day not given); named in https://en.wikipedia.org/wiki/1933_Scottish_Cup_final. Birth is 1 January 1906 in Wikidata: year only. Staged `tommy-mckenzie-1865` (b. 1883) is a different man."
+  },
+  {
+    "id": "tommy-muldoon-1897",
+    "firstName": "Tommy",
+    "lastName": "Muldoon",
+    "born": "1897-07-27",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics",
+      "https://www.wikidata.org/wiki/Q7819724"
+    ],
+    "notes": "R-117: birth 1897-07-27 from Wikidata (https://www.wikidata.org/wiki/Q7819724, exact name + Irish national side or club in his list); named in https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics. Athlone Town (Wikidata also Aston Villa, Tottenham, Walsall); 1924 Olympic squad."
+  },
+  {
+    "id": "torry-gillick-1915",
+    "firstName": "Torry",
+    "lastName": "Gillick",
+    "born": "1915-05-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q7826921"
+    ],
+    "notes": "R-117: birth 1915-05-19 from Wikidata (https://www.wikidata.org/wiki/Q7826921, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1935_Scottish_Cup_final. Wikidata lists Everton and Partick Thistle (Rangers not listed); he is the Rangers outside left of the 1935 final per the final page."
+  },
+  {
+    "id": "walter-hay-1865",
+    "firstName": "Walter",
+    "lastName": "Hay",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). St Mirren right back 1934 final."
+  },
+  {
+    "id": "warren-1865-shr",
+    "firstName": "",
+    "lastName": "Warren",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). First name not on the page: surname only in the 1922 FAI Cup final line-ups (Shamrock Rovers). Not matched to any other man of that surname."
+  },
+  {
+    "id": "william-bell-1865-2",
+    "firstName": "William",
+    "lastName": "Bell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Kilmarnock goalkeeper 1932 final."
+  },
+  {
+    "id": "willie-macfadyen-1904",
+    "firstName": "Willie",
+    "lastName": "MacFadyen",
+    "born": "1904-06-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1933_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q3569089"
+    ],
+    "notes": "R-117: birth 1904-06-23 from Wikidata (https://www.wikidata.org/wiki/Q3569089, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1931_Scottish_Cup_final, https://en.wikipedia.org/wiki/1933_Scottish_Cup_final. Printed \"McFadyen\" on the 1932-33 Home Championship page and \"MacFadyen\" on the Cup pages."
+  },
+  {
+    "id": "willie-mclaren-1865",
+    "firstName": "Willie",
+    "lastName": "McLaren",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935_Scottish_Cup_final"
+    ],
+    "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Hamilton Academical inside right 1935 final."
+  },
+  {
+    "id": "willie-telfer-1909",
+    "firstName": "Willie",
+    "lastName": "Telfer",
+    "born": "1909-03-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931_Scottish_Cup_final",
+      "https://www.wikidata.org/wiki/Q17018875"
+    ],
+    "notes": "R-117: birth 1909-03-23 from Wikidata (https://www.wikidata.org/wiki/Q17018875, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1931_Scottish_Cup_final."
   }
 ]
