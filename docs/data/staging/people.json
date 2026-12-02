@@ -260827,5 +260827,839 @@
       "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
     ],
     "notes": "R-226: named in the XI or substitutes of the staged events press-19941201-intercontinental-cup-1994-milan-v-velez-sarsfield. No birth read (no Wikidata row with the club, an ambiguous row, or not queried): 1865 placeholder (Burnley precedent). Country = the club's country (nationality not read on the pages)."
+  },
+  {
+    "id": "stevan-stojanovic-1964",
+    "firstName": "Stevan",
+    "lastName": "Stojanović",
+    "born": "1964-10-29",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stevan_Stojanović",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1964-10-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "ilija-najdoski-1964",
+    "firstName": "Ilija",
+    "lastName": "Najdoski",
+    "born": "1964-03-26",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ilija_Najdoski",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1964-03-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "sinisa-mihajlovic-1969",
+    "firstName": "Siniša",
+    "lastName": "Mihajlović",
+    "born": "1969-02-20",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Siniša_Mihajlović",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1969-02-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "slobodan-marovic-1964",
+    "firstName": "Slobodan",
+    "lastName": "Marović",
+    "born": "1964-07-13",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Slobodan_Marović",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1964-07-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "dragisa-binic-1961",
+    "firstName": "Dragiša",
+    "lastName": "Binić",
+    "born": "1961-10-20",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dragiša_Binić",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1961-10-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "vladimir-jugovic-1969",
+    "firstName": "Vladimir",
+    "lastName": "Jugović",
+    "born": "1969-08-30",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vladimir_Jugović",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1969-08-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "vlada-stosic-1965",
+    "firstName": "Vlada",
+    "lastName": "Stošić",
+    "born": "1965-01-31",
+    "country": "serbia",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vlada_Stošić",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1965-01-31 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FK Crvena zvezda, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "pascal-olmeta-1961",
+    "firstName": "Pascal",
+    "lastName": "Olmeta",
+    "born": "1961-04-07",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pascal_Olmeta",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1961-04-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "basile-boli-1967",
+    "firstName": "Basile",
+    "lastName": "Boli",
+    "born": "1967-01-02",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Basile_Boli",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1967-01-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "bernard-casoni-1961",
+    "firstName": "Bernard",
+    "lastName": "Casoni",
+    "born": "1961-09-04",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bernard_Casoni",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1961-09-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "laurent-fournier-1964",
+    "firstName": "Laurent",
+    "lastName": "Fournier",
+    "born": "1964-09-14",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laurent_Fournier",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1964-09-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "bruno-germain-1960",
+    "firstName": "Bruno",
+    "lastName": "Germain",
+    "born": "1960-04-28",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Germain",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1960-04-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "eric-di-meco-1963",
+    "firstName": "Éric",
+    "lastName": "Di Meco",
+    "born": "1963-09-07",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Éric_Di_Meco",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1963-09-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "abedi-pele-1964",
+    "firstName": "Abedi",
+    "lastName": "Pele",
+    "born": "1964-11-05",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abedi_Pele",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1991_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1964-11-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1991 European Cup final."
+  },
+  {
+    "id": "fabien-barthez-1971",
+    "firstName": "Fabien",
+    "lastName": "Barthez",
+    "born": "1971-06-28",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fabien_Barthez",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1971-06-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+  },
+  {
+    "id": "jocelyn-angloma-1965",
+    "firstName": "Jocelyn",
+    "lastName": "Angloma",
+    "born": "1965-08-07",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jocelyn_Angloma",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1965-08-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+  },
+  {
+    "id": "marcel-desailly-1968",
+    "firstName": "Marcel",
+    "lastName": "Desailly",
+    "born": "1968-09-07",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcel_Desailly",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1968-09-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+  },
+  {
+    "id": "franck-sauzee-1965",
+    "firstName": "Franck",
+    "lastName": "Sauzée",
+    "born": "1965-10-28",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Franck_Sauzée",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1965-10-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+  },
+  {
+    "id": "jean-jacques-eydelie-1966",
+    "firstName": "Jean-Jacques",
+    "lastName": "Eydelie",
+    "born": "1966-02-03",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jean-Jacques_Eydelie",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1966-02-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+  },
+  {
+    "id": "didier-deschamps-1968",
+    "firstName": "Didier",
+    "lastName": "Deschamps",
+    "born": "1968-10-15",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Didier_Deschamps",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1968-10-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+  },
+  {
+    "id": "jean-philippe-durand-1960",
+    "firstName": "Jean-Philippe",
+    "lastName": "Durand",
+    "born": "1960-11-11",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jean-Philippe_Durand",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1960-11-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+  },
+  {
+    "id": "jean-christophe-thomas-1964",
+    "firstName": "Jean-Christophe",
+    "lastName": "Thomas",
+    "born": "1964-10-16",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jean-Christophe_Thomas",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1964-10-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Olympique de Marseille, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+  },
+  {
+    "id": "pep-guardiola-1971",
+    "firstName": "Pep",
+    "lastName": "Guardiola",
+    "born": "1971-01-18",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pep_Guardiola",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1971-01-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "hristo-stoichkov-1966",
+    "firstName": "Hristo",
+    "lastName": "Stoichkov",
+    "born": "1966-02-08",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hristo_Stoichkov",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1966-02-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "albert-ferrer-1970",
+    "firstName": "Albert",
+    "lastName": "Ferrer",
+    "born": "1970-06-06",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Ferrer",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1970-06-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "txiki-begiristain-1964",
+    "firstName": "Txiki",
+    "lastName": "Begiristain",
+    "born": "1964-08-12",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Txiki_Begiristain",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1964-08-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "guillermo-amor-1967",
+    "firstName": "Guillermo",
+    "lastName": "Amor",
+    "born": "1967-12-04",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guillermo_Amor",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1994_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1967-12-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final."
+  },
+  {
+    "id": "eusebio-sacristan-1964",
+    "firstName": "Eusebio",
+    "lastName": "Sacristán",
+    "born": "1964-04-13",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eusebio_Sacristán",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1964-04-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "miguel-angel-nadal-1966",
+    "firstName": "Miguel Ángel",
+    "lastName": "Nadal",
+    "born": "1966-07-28",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miguel_Ángel_Nadal",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1994_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1966-07-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final."
+  },
+  {
+    "id": "jon-andoni-goikoetxea-1965",
+    "firstName": "Jon Andoni",
+    "lastName": "Goikoetxea",
+    "born": "1965-10-21",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jon_Andoni_Goikoetxea",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1965-10-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "quique-estebaranz-1965",
+    "firstName": "Quique",
+    "lastName": "Estebaranz",
+    "born": "1965-10-06",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quique_Estebaranz",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1994_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1965-10-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds FC Barcelona, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final."
+  },
+  {
+    "id": "moreno-mannini-1962",
+    "firstName": "Moreno",
+    "lastName": "Mannini",
+    "born": "1962-08-15",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moreno_Mannini",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1962-08-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds U.C. Sampdoria, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "marco-lanna-1968",
+    "firstName": "Marco",
+    "lastName": "Lanna",
+    "born": "1968-07-13",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marco_Lanna",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1968-07-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds U.C. Sampdoria, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "attilio-lombardo-1966",
+    "firstName": "Attilio",
+    "lastName": "Lombardo",
+    "born": "1966-01-06",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Attilio_Lombardo",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1966-01-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds U.C. Sampdoria, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "fausto-pari-1962",
+    "firstName": "Fausto",
+    "lastName": "Pari",
+    "born": "1962-09-15",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fausto_Pari",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1962-09-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds U.C. Sampdoria, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "ivano-bonetti-1964",
+    "firstName": "Ivano",
+    "lastName": "Bonetti",
+    "born": "1964-08-01",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ivano_Bonetti",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1964-08-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds U.C. Sampdoria, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "giovanni-invernizzi-1963",
+    "firstName": "Giovanni",
+    "lastName": "Invernizzi",
+    "born": "1963-08-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giovanni_Invernizzi",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1963-08-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds U.C. Sampdoria, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "renato-buso-1969",
+    "firstName": "Renato",
+    "lastName": "Buso",
+    "born": "1969-12-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renato_Buso",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: birth 1969-12-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds U.C. Sampdoria, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "sebastiano-rossi-1964",
+    "firstName": "Sebastiano",
+    "lastName": "Rossi",
+    "born": "1964-07-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sebastiano_Rossi",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1964-07-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+  },
+  {
+    "id": "demetrio-albertini-1971",
+    "firstName": "Demetrio",
+    "lastName": "Albertini",
+    "born": "1971-08-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Demetrio_Albertini",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1971-08-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+  },
+  {
+    "id": "gianluigi-lentini-1969",
+    "firstName": "Gianluigi",
+    "lastName": "Lentini",
+    "born": "1969-03-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gianluigi_Lentini",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1969-03-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+  },
+  {
+    "id": "christian-panucci-1973",
+    "firstName": "Christian",
+    "lastName": "Panucci",
+    "born": "1973-04-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christian_Panucci",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1994_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1973-04-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final."
+  },
+  {
+    "id": "zvonimir-boban-1968",
+    "firstName": "Zvonimir",
+    "lastName": "Boban",
+    "born": "1968-10-08",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zvonimir_Boban",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1994_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1968-10-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final."
+  },
+  {
+    "id": "stefano-eranio-1966",
+    "firstName": "Stefano",
+    "lastName": "Eranio",
+    "born": "1966-12-29",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stefano_Eranio",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1993_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1966-12-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1993 Champions League final."
+  },
+  {
+    "id": "stefano-nava-1969",
+    "firstName": "Stefano",
+    "lastName": "Nava",
+    "born": "1969-02-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stefano_Nava",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1994_Champions_League_final"
+    ],
+    "notes": "R-227: birth 1969-02-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds AC Milan, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the 1994 Champions League final."
+  },
+  {
+    "id": "lars-olsen-1961",
+    "firstName": "Lars",
+    "lastName": "Olsen",
+    "born": "1961-02-02",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lars_Olsen",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Euro_1992_final"
+    ],
+    "notes": "R-227: birth 1961-02-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Denmark men's national football team, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the Euro 1992 final."
+  },
+  {
+    "id": "torben-piechnik-1963",
+    "firstName": "Torben",
+    "lastName": "Piechnik",
+    "born": "1963-05-21",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Torben_Piechnik",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Euro_1992_final"
+    ],
+    "notes": "R-227: birth 1963-05-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Denmark men's national football team, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the Euro 1992 final."
+  },
+  {
+    "id": "kim-christofte-1960",
+    "firstName": "Kim",
+    "lastName": "Christofte",
+    "born": "1960-08-24",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kim_Christofte",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Euro_1992_final"
+    ],
+    "notes": "R-227: birth 1960-08-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Denmark men's national football team, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the Euro 1992 final."
+  },
+  {
+    "id": "kim-vilfort-1962",
+    "firstName": "Kim",
+    "lastName": "Vilfort",
+    "born": "1962-11-15",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kim_Vilfort",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Euro_1992_final"
+    ],
+    "notes": "R-227: birth 1962-11-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Denmark men's national football team, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the Euro 1992 final."
+  },
+  {
+    "id": "henrik-larsen-1966",
+    "firstName": "Henrik",
+    "lastName": "Larsen",
+    "born": "1966-05-17",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henrik_Larsen",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Euro_1992_final"
+    ],
+    "notes": "R-227: birth 1966-05-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Denmark men's national football team, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the Euro 1992 final."
+  },
+  {
+    "id": "brian-laudrup-1969",
+    "firstName": "Brian",
+    "lastName": "Laudrup",
+    "born": "1969-02-22",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brian_Laudrup",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Euro_1992_final"
+    ],
+    "notes": "R-227: birth 1969-02-22 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Denmark men's national football team, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the Euro 1992 final."
+  },
+  {
+    "id": "claus-christiansen-1967",
+    "firstName": "Claus",
+    "lastName": "Christiansen",
+    "born": "1967-10-19",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claus_Christiansen",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Euro_1992_final"
+    ],
+    "notes": "R-227: birth 1967-10-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Denmark men's national football team, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the Euro 1992 final."
+  },
+  {
+    "id": "thomas-helmer-1965",
+    "firstName": "Thomas",
+    "lastName": "Helmer",
+    "born": "1965-04-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Helmer",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Euro_1992_final"
+    ],
+    "notes": "R-227: birth 1965-04-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Germany men's national association football team, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the Euro 1992 final."
+  },
+  {
+    "id": "matthias-sammer-1967",
+    "firstName": "Matthias",
+    "lastName": "Sammer",
+    "born": "1967-09-05",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matthias_Sammer",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Euro_1992_final"
+    ],
+    "notes": "R-227: birth 1967-09-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Germany men's national association football team, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the Euro 1992 final."
+  },
+  {
+    "id": "stefan-effenberg-1968",
+    "firstName": "Stefan",
+    "lastName": "Effenberg",
+    "born": "1968-08-02",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stefan_Effenberg",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Euro_1992_final"
+    ],
+    "notes": "R-227: birth 1968-08-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Germany men's national association football team, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the Euro 1992 final."
+  },
+  {
+    "id": "thomas-doll-1966",
+    "firstName": "Thomas",
+    "lastName": "Doll",
+    "born": "1966-04-09",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Doll",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Euro_1992_final"
+    ],
+    "notes": "R-227: birth 1966-04-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Germany men's national association football team, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the Euro 1992 final."
+  },
+  {
+    "id": "andreas-thom-1965",
+    "firstName": "Andreas",
+    "lastName": "Thom",
+    "born": "1965-09-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andreas_Thom",
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Euro_1992_final"
+    ],
+    "notes": "R-227: birth 1965-09-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Germany men's national association football team, the club or team the match page places him at); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the club's country unless the club list names a national team (nationality not read on the pages). Printed in the XI or used substitutes of the staged event for the Euro 1992 final."
+  },
+  {
+    "id": "nando-fc-barcelona-1865",
+    "firstName": "Nando",
+    "lastName": "Nando",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: placeholder birth year 1865 (core's placeholder precedent): the name is printed as 'Nando' on the match page and Wikidata gave no exact-label footballer row whose club list holds FC Barcelona. Printed in the XI of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "juan-carlos-fc-barcelona-1865",
+    "firstName": "Juan Carlos",
+    "lastName": "Juan Carlos",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_European_Cup_final"
+    ],
+    "notes": "R-227: placeholder birth year 1865 (core's placeholder precedent): the name is printed as 'Juan Carlos' on the match page and Wikidata gave no exact-label footballer row whose club list holds FC Barcelona. Printed in the XI of the staged event for the 1992 European Cup final."
+  },
+  {
+    "id": "sergi-barjuan-fc-barcelona-1865",
+    "firstName": "Sergi",
+    "lastName": "Barjuán",
+    "born": "1865",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_Champions_League_final"
+    ],
+    "notes": "R-227: placeholder birth year 1865 (core's placeholder precedent): the name is printed as 'Sergi Barjuán' on the match page and Wikidata gave no exact-label footballer row whose club list holds FC Barcelona. Printed in the XI of the staged event for the 1994 Champions League final."
   }
 ]

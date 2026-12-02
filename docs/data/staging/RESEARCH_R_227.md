@@ -42,3 +42,13 @@ Every tie, group match or final with an English, Scottish, Welsh or Irish club (
 1. Cup Winners' Cup and UEFA Cup 1990-91 to 1993-94 round by round (non-British ties); Eastern European, Scandinavian, Swiss, Austrian, Greek and Turkish league tables 1990-94.
 2. Euro 1992 squads page (Wikidata births for the national-team men) and the group-match XIs; the 1991-92 FR Yugoslavia league and the 1992-94 Belarus/Georgia/Latvia/Lithuania/Estonia first leagues.
 3. Full club squads for Milan 1991-94 (Capello), Barcelona's Dream Team 1991-94, Marseille 1991-93, Ajax 1992-94.
+
+## Fold (R-227, 2026-12-02)
+- `incoming/R-227/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 190 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 60 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1990-91/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1991-92/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1992-93/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1993-94/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
