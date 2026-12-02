@@ -1,0 +1,75 @@
+{
+  "club": {
+    "trujillanos-fc": {
+      "hook": "Yellow-and-brown club of Valera, runners-up in 1994-95 and so in the 1995 Libertadores.",
+      "history": [
+        "Trujillanos Fútbol Club was founded on 25 August 1981 by Ramón Salazar and Manuel Matheus and turned professional for the 1989-90 season. It plays in yellow and brown and is nicknamed Los Guerreros de la Montaña.",
+        "It won the Copa Venezuela in 1992, and its runner-up place in the 1994-95 league took it to the group stage of the 1995 Copa Libertadores. Its ground is the Estadio José Alberto Pérez in Valera, opened in 1976."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Trujillanos_F%C3%BAtbol_Club"
+      ]
+    },
+    "espoli": {
+      "hook": "The police-school club of Quito, Serie A runners-up in 1995 and in the 1996 Libertadores.",
+      "history": [
+        "Club Social Cultural y Deportivo Espoli was founded on 5 February 1986 as the club of the police school of Quito; it plays in blue and grey. It turned professional in 1988, won the Serie B in 1993 and played its first Serie A season in 1994.",
+        "It finished runner-up in 1995 and played the 1996 Copa Libertadores, where it won at home against Olimpia and Cerro Porteño but lost to Corinthians in the round of 16. It plays at the Estadio Olímpico Atahualpa, inaugurated on 25 November 1951."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_ESPOLI"
+      ]
+    },
+    "atletico-bucaramanga": {
+      "hook": "Los Leopardos of Bucaramanga, founded in 1949 and in the 1998 Libertadores.",
+      "history": [
+        "Club Atlético Bucaramanga was founded on 11 May 1949 and lost its first professional match 1-5 at Deportivo Cali. It plays in green and yellow at the Estadio Américo Montanini, opened on 12 December 1941.",
+        "It was relegated for the first time in 1994 and came back in 1995. Runner-up to América de Cali, it played the 1998 Copa Libertadores."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Bucaramanga"
+      ]
+    },
+    "minerven": {
+      "hook": "The Blue Express of El Callao, Venezuelan champions in 1995-96.",
+      "history": [
+        "Minerven Fútbol Club was founded on 15 January 1985 as the club of the Corporación Venezolana de Minería in El Callao, Bolívar, and made its Primera División debut on 2 October 1988 with a 2-0 win. It was runner-up in 1991-92, 1992-93 and 1994-95, and champion in 1995-96.",
+        "It played the Copa Libertadores in 1993, 1994, 1996 and 1997. Relegated in 1998-99, the club disappeared in 1999-00 and was refounded in later years."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Minerv%C3%A9n_Bol%C3%ADvar_F%C3%BAtbol_Club"
+      ]
+    },
+    "mineros-de-guayana": {
+      "hook": "The Negriazules of Ciudad Guayana, Venezuelan champions in 1988-89.",
+      "history": [
+        "Mineros de Guayana was founded in Ciudad Guayana in 1981 (the founding act is dated 20 November 1981) with 36 founding members. It plays in black and blue, a shirt inspired by Grêmio, and is nicknamed Los Negriazules.",
+        "It won the Segunda División unbeaten in 1982 and the Primera División in 1988-89, and the Copa Venezuela in 1985, 2011 and 2017. It played the Copa Libertadores in 1990 and 1997, among other years. Its ground is the Cachamay, capacity 41,600."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Mineros_de_Guayana"
+      ]
+    },
+    "guabira": {
+      "hook": "The sugar-mill club of Montero, Bolivian champions in 1975.",
+      "history": [
+        "Club Deportivo Guabirá was founded on 14 April 1962 by workers of the maintenance section of the Guabirá sugar mill in Montero, Santa Cruz. It plays in red and white with green stripes and is nicknamed La Furia Roja.",
+        "It won the national championship in 1975 and played the 1976 Copa Libertadores, was a founder of the Liga del Fútbol Profesional Boliviano in 1977, and as 1995 runner-up played the 1996 Libertadores. It plays at the Estadio Gilberto Parada (capacity 18,000) from 1999."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Guabir%C3%A1"
+      ]
+    },
+    "atletico-zulia": {
+      "hook": "A Maracaibo club of 1996 that won the Venezuelan title in 1997-98.",
+      "history": [
+        "Atlético Zulia Fútbol Club was founded in 1996 in Maracaibo by Marcelo Bortolussi, who bought the rights of Unicol FC of Lagunillas. It debuted in the 1996-97 Apertura, won it and lost the final to Caracas.",
+        "In 1997-98 it won the league under Ratomir Dujkovic, beating Estudiantes de Mérida in the decider. It played at the Estadio José Encarnación Romero, opened in 1968, and gave up its top-flight place to Universidad de Los Andes FC for 1998-99."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Zulia_F%C3%BAtbol_Club"
+      ]
+    }
+  },
+  "person": {}
+}
