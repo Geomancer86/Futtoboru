@@ -1,0 +1,26 @@
+[
+ {
+  "id": "torquay",
+  "name": "Torquay",
+  "kind": "town",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Plainmoor"
+  ],
+  "notes": "R-111: Devon seaside town, Torquay United and Plainmoor. No census figure or coordinates read."
+ },
+ {
+  "id": "carlisle",
+  "name": "Carlisle",
+  "kind": "city",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brunton_Park"
+  ],
+  "notes": "R-111: Cumbrian city, Carlisle United and Brunton Park. No census figure or coordinates read."
+ }
+]

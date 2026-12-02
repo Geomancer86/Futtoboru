@@ -1,0 +1,566 @@
+[
+ {
+  "id": "press-1927-newcastle-league-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1927-05-01",
+  "effective": "1927-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-newcastle-league-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League",
+   "https://en.wikipedia.org/wiki/Hughie_Gallacher"
+  ],
+  "notes": "R-111: Newcastle United won the 1926-27 First Division, their fourth League title, with 56 points, five ahead of Huddersfield Town (51); Hughie Gallacher, the captain, scored 36 League goals in 38 matches (his page). Sunderland third, Bolton fourth. Leeds United and West Bromwich Albion (30 points each) were relegated. First Division top scorer Jimmy Trotter, 37 (the page puts it as The Wednesday's; club not stated in the League page itself). Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Newcastle United 25-6-11 96-58 56; 2 Huddersfield Town 17-17-8 76-60 51; 3 Sunderland 21-7-14 98-70 49; 4 Bolton Wanderers 19-10-13 84-62 48; 5 Burnley 19-9-14 91-80 47; 6 West Ham United 19-8-15 86-70 46; 7 Leicester City 17-12-13 85-70 46; 8 Sheffield United 17-10-15 74-86 44; 9 Liverpool 18-7-17 69-61 43; 10 Aston Villa 18-7-17 81-83 43; 11 Arsenal 17-9-16 77-86 43; 12 Derby County 17-7-18 86-73 41; 13 Tottenham Hotspur 16-9-17 76-78 41; 14 Cardiff City 16-9-17 55-65 41; 15 Manchester United 13-14-15 52-64 40; 16 The Wednesday 15-9-18 75-92 39; 17 Birmingham 17-4-21 64-73 38; 18 Blackburn Rovers 15-8-19 77-96 38; 19 Bury 12-12-18 68-77 36; 20 Everton 12-10-20 64-90 34; 21 Leeds United 11-8-23 69-88 30; 22 West Bromwich Albion 11-8-23 65-86 30. Date is the end of the season, month only (the page gives no clinching day)."
+ },
+ {
+  "id": "press-1927-middlesbrough-second-division-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1927-05-01",
+  "effective": "1927-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-middlesbrough-second-division-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+  ],
+  "notes": "R-111: Middlesbrough won the 1926-27 Second Division with 62 points and 122 goals (the most in the division), promoted with Portsmouth (54, ahead of Manchester City on goal average); George Camsell scored 59 League goals for Middlesbrough, the division's top scorer. Darlington and Bradford City were relegated. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Middlesbrough 27-8-7 122-60 62; 2 Portsmouth 23-8-11 87-49 54; 3 Manchester City 22-10-10 108-61 54; 4 Chelsea 20-12-10 62-52 52; 5 Nottingham Forest 18-14-10 80-55 50; 6 Preston North End 20-9-13 74-72 49; 7 Hull City 20-7-15 63-52 47; 8 Port Vale 16-13-13 88-78 45; 9 Blackpool 18-8-16 95-80 44; 10 Oldham Athletic 19-6-17 74-84 44; 11 Barnsley 17-9-16 88-87 43; 12 Swansea Town 16-11-15 68-72 43; 13 Southampton 15-12-15 60-62 42; 14 Reading 16-8-18 64-72 40; 15 Wolverhampton Wanderers 14-7-21 73-75 35; 16 Notts County 15-5-22 70-96 35; 17 Grimsby Town 11-12-19 74-91 34; 18 Fulham 13-8-21 58-92 34; 19 South Shields 11-11-20 71-96 33; 20 Clapton Orient 12-7-23 60-96 31; 21 Darlington 12-6-24 79-98 30; 22 Bradford City 7-9-26 50-88 23."
+ },
+ {
+  "id": "press-1927-stoke-city-third-north-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1927-05-01",
+  "effective": "1927-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-stoke-city-third-north-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+  ],
+  "notes": "R-111: Stoke City won the 1926-27 Third Division North with 63 points and went up; Rochdale second (58), Bradford (Park Avenue) third. Albert Whitehurst (Rochdale) was top scorer with 44. Stockport County had two points deducted for fielding Joe Smith without FA permission on 26 March 1927 (their 49 printed points are 51 by results). Barrow were re-elected; no club failed re-election. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points (Stockport County's 49 is after the two-point deduction), goals for = goals against and wins = losses over the division): 1 Stoke City 27-9-6 92-40 63; 2 Rochdale 26-6-10 105-65 58; 3 Bradford (Park Avenue) 24-7-11 101-59 55; 4 Halifax Town 21-11-10 70-53 53; 5 Nelson 22-7-13 104-75 51; 6 Stockport County 22-7-13 93-69 49; 7 Chesterfield 21-5-16 92-68 47; 8 Doncaster Rovers 18-11-13 81-65 47; 9 Tranmere Rovers 19-8-15 85-67 46; 10 New Brighton 18-10-14 79-67 46; 11 Lincoln City 15-12-15 90-78 42; 12 Southport 15-9-18 80-85 39; 13 Wrexham 14-10-18 65-73 38; 14 Walsall 14-10-18 68-81 38; 15 Crewe Alexandra 14-9-19 71-81 37; 16 Ashington 12-12-18 60-90 36; 17 Hartlepools United 14-6-22 66-81 34; 18 Wigan Borough 11-10-21 66-83 32; 19 Rotherham United 10-12-20 70-92 32; 20 Durham City 12-6-24 58-105 30; 21 Accrington Stanley 10-7-25 62-98 27; 22 Barrow 7-8-27 34-117 22."
+ },
+ {
+  "id": "press-1927-bristol-city-third-south-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1927-05-01",
+  "effective": "1927-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-bristol-city-third-south-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+  ],
+  "notes": "R-111: Bristol City won the 1926-27 Third Division South with 62 points (104 goals), promoted with Plymouth Argyle (60); Harry Morris (Swindon Town) was top scorer with 47. Aberdare Athletic (bottom, 25 points) failed re-election and left the League; Torquay United came in the next season. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Bristol City 27-8-7 104-54 62; 2 Plymouth Argyle 25-10-7 95-61 60; 3 Millwall 23-10-9 89-51 56; 4 Brighton & Hove Albion 21-11-10 79-50 53; 5 Swindon Town 21-9-12 100-85 51; 6 Crystal Palace 18-9-15 84-81 45; 7 Bournemouth & Boscombe Athletic 18-8-16 78-66 44; 8 Luton Town 15-14-13 68-66 44; 9 Newport County 19-6-17 57-71 44; 10 Bristol Rovers 16-9-17 78-80 41; 11 Brentford 13-14-15 70-61 40; 12 Exeter City 15-10-17 76-73 40; 13 Charlton Athletic 16-8-18 60-61 40; 14 Queens Park Rangers 15-9-18 65-71 39; 15 Coventry City 15-7-20 71-86 37; 16 Norwich City 12-11-19 59-71 35; 17 Merthyr Town 13-9-20 63-80 35; 18 Northampton Town 15-5-22 59-87 35; 19 Southend United 14-6-22 64-77 34; 20 Gillingham 11-10-21 54-72 32; 21 Watford 12-8-22 57-87 32; 22 Aberdare Athletic 9-7-26 62-101 25."
+ },
+ {
+  "id": "press-1928-everton-league-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1928-05-01",
+  "effective": "1928-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1928-everton-league-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League",
+   "https://en.wikipedia.org/wiki/Dixie_Dean"
+  ],
+  "notes": "R-111: Everton won the 1927-28 First Division, their third title, with 53 points; Dixie Dean scored a record 60 League goals (102 for the club). Huddersfield Town second (51), Leicester City third. A close finish at the bottom: seven clubs on 39 points (Wednesday, Sunderland, Liverpool, West Ham, Manchester United, Burnley, Portsmouth); Tottenham Hotspur (38) and Middlesbrough (37) were relegated. Biggest wins: Everton 7-0 West Ham United; Newcastle United won 7-1 at Manchester United; Newcastle United 7-5 Aston Villa was the highest-scoring match. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Everton 20-13-9 102-66 53; 2 Huddersfield Town 22-7-13 91-68 51; 3 Leicester City 18-12-12 96-72 48; 4 Derby County 17-10-15 96-83 44; 5 Bury 20-4-18 80-80 44; 6 Cardiff City 17-10-15 70-80 44; 7 Bolton Wanderers 16-11-15 81-66 43; 8 Aston Villa 17-9-16 78-73 43; 9 Newcastle United 15-13-14 79-81 43; 10 Arsenal 13-15-14 82-86 41; 11 Birmingham 13-15-14 70-75 41; 12 Blackburn Rovers 16-9-17 66-78 41; 13 Sheffield United 15-10-17 79-86 40; 14 The Wednesday 13-13-16 81-78 39; 15 Sunderland 15-9-18 74-76 39; 16 Liverpool 13-13-16 84-87 39; 17 West Ham United 14-11-17 81-88 39; 18 Manchester United 16-7-19 72-80 39; 19 Burnley 16-7-19 82-98 39; 20 Portsmouth 16-7-19 66-90 39; 21 Tottenham Hotspur 15-8-19 74-86 38; 22 Middlesbrough 11-15-16 81-88 37. Date is the end of the season, month only; the last matches were played on 5 May 1928."
+ },
+ {
+  "id": "press-1928-manchester-city-second-division-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1928-05-01",
+  "effective": "1928-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1928-manchester-city-second-division-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+  ],
+  "notes": "R-111: Manchester City won the 1927-28 Second Division (fourth title; 100 goals, 59 points), promoted with Leeds United (57); Jimmy Cookson (West Bromwich Albion) was top scorer with 38. Fulham and South Shields were relegated. Notts County 9-0 Barnsley was the biggest home win; Barnsley 8-4 Fulham the highest-scoring match. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Manchester City 25-9-8 100-59 59; 2 Leeds United 25-7-10 98-49 57; 3 Chelsea 23-8-11 75-45 54; 4 Preston North End 22-9-11 100-66 53; 5 Stoke City 22-8-12 78-59 52; 6 Swansea Town 18-12-12 75-63 48; 7 Oldham Athletic 19-8-15 75-51 46; 8 West Bromwich Albion 17-12-13 90-70 46; 9 Port Vale 18-8-16 68-57 44; 10 Nottingham Forest 15-10-17 83-84 40; 11 Grimsby Town 14-12-16 69-83 40; 12 Bristol City 15-9-18 76-79 39; 13 Barnsley 14-11-17 65-85 39; 14 Hull City 12-15-15 41-54 39; 15 Notts County 13-12-17 68-74 38; 16 Wolverhampton Wanderers 13-10-19 63-91 36; 17 Southampton 14-7-21 68-77 35; 18 Reading 11-13-18 53-75 35; 19 Blackpool 13-8-21 83-101 34; 20 Clapton Orient 11-12-19 55-85 34; 21 Fulham 13-7-22 68-89 33; 22 South Shields 7-9-26 56-111 23."
+ },
+ {
+  "id": "press-1928-bradford-park-avenue-third-north-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1928-05-01",
+  "effective": "1928-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1928-bradford-park-avenue-third-north-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+  ],
+  "notes": "R-111: Bradford (Park Avenue) won the 1927-28 Third Division North with 63 points and went up; Lincoln City second (55). Joe Smith (Stockport County) was top scorer with 38. Durham City (21st) failed re-election and Carlisle United replaced them for 1928-29; Nelson (bottom) were re-elected. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Bradford (Park Avenue) 27-9-6 101-45 63; 2 Lincoln City 24-7-11 91-64 55; 3 Stockport County 23-8-11 89-51 54; 4 Doncaster Rovers 23-7-12 80-44 53; 5 Tranmere Rovers 22-9-11 105-72 53; 6 Bradford City 18-12-12 85-60 48; 7 Darlington 21-5-16 89-74 47; 8 Southport 20-5-17 79-70 45; 9 Accrington Stanley 18-8-16 76-67 44; 10 New Brighton 14-14-14 72-62 42; 11 Wrexham 18-6-18 64-67 42; 12 Halifax Town 13-15-14 73-71 41; 13 Rochdale 17-7-18 74-77 41; 14 Rotherham United 14-11-17 65-69 39; 15 Hartlepools United 16-6-20 69-81 38; 16 Chesterfield 13-10-19 71-78 36; 17 Crewe Alexandra 12-10-20 77-86 34; 18 Ashington 11-11-20 77-103 33; 19 Barrow 10-11-21 54-102 31; 20 Wigan Borough 10-10-22 56-97 30; 21 Durham City 11-7-24 53-100 29; 22 Nelson 10-6-26 76-136 26."
+ },
+ {
+  "id": "press-1928-millwall-third-south-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1928-05-01",
+  "effective": "1928-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1928-millwall-third-south-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+  ],
+  "notes": "R-111: Millwall won the 1927-28 Third Division South with 65 points and 127 goals (the most in any division), promoted; Northampton Town second (55). Harry Morris (Swindon Town) was top scorer with 38. Torquay United, in their first League season, finished bottom (30 points, 103 goals against) and were re-elected. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Millwall 30-5-7 127-50 65; 2 Northampton Town 23-9-10 102-64 55; 3 Plymouth Argyle 23-7-12 85-54 53; 4 Brighton & Hove Albion 19-10-13 81-69 48; 5 Crystal Palace 18-12-12 79-72 48; 6 Swindon Town 19-9-14 90-69 47; 7 Southend United 20-6-16 80-64 46; 8 Exeter City 17-12-13 70-60 46; 9 Newport County 18-9-15 81-84 45; 10 Queens Park Rangers 17-9-16 72-71 43; 11 Charlton Athletic 15-13-14 60-70 43; 12 Brentford 16-8-18 76-74 40; 13 Luton Town 16-7-19 94-87 39; 14 Bournemouth & Boscombe Athletic 13-12-17 72-79 38; 15 Watford 14-10-18 68-78 38; 16 Gillingham 13-11-18 62-81 37; 17 Norwich City 10-16-16 66-70 36; 18 Walsall 12-9-21 75-101 33; 19 Bristol Rovers 14-4-24 67-93 32; 20 Coventry City 11-9-22 67-96 31; 21 Merthyr Town 9-13-20 53-91 31; 22 Torquay United 8-14-20 53-103 30."
+ },
+ {
+  "id": "press-1929-sheffield-wednesday-league-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1929-05-01",
+  "effective": "1929-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1929-sheffield-wednesday-league-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+  ],
+  "notes": "R-111: The Wednesday (Sheffield Wednesday) won the 1928-29 First Division, their third title, with 52 points, one ahead of Leicester City (51) and two ahead of Aston Villa (50, 98 goals); the page gives Dave Halliday as top scorer with 43 (club not stated). Bury and Cardiff City were relegated, Cardiff's 43 goals the lowest total. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 The Wednesday 21-10-11 86-62 52; 2 Leicester City 21-9-12 96-67 51; 3 Aston Villa 23-4-15 98-81 50; 4 Sunderland 20-7-15 93-75 47; 5 Liverpool 17-12-13 90-64 46; 6 Derby County 18-10-14 86-71 46; 7 Blackburn Rovers 17-11-14 72-63 45; 8 Manchester City 18-9-15 95-86 45; 9 Arsenal 16-13-13 77-72 45; 10 Newcastle United 19-6-17 70-72 44; 11 Sheffield United 15-11-16 86-85 41; 12 Manchester United 14-13-15 66-76 41; 13 Leeds United 16-9-17 71-84 41; 14 Bolton Wanderers 14-12-16 73-80 40; 15 Birmingham 15-10-17 68-77 40; 16 Huddersfield Town 14-11-17 70-61 39; 17 West Ham United 15-9-18 86-96 39; 18 Everton 17-4-21 63-75 38; 19 Burnley 15-8-19 81-103 38; 20 Portsmouth 15-6-21 56-80 36; 21 Bury 12-7-23 62-99 31; 22 Cardiff City 8-13-21 43-59 29."
+ },
+ {
+  "id": "press-1929-middlesbrough-second-division-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1929-05-01",
+  "effective": "1929-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1929-middlesbrough-second-division-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+  ],
+  "notes": "R-111: Middlesbrough won the 1928-29 Second Division (their second title) with 55 points, promoted with Grimsby Town (53); Jimmy Hampson (Blackpool) was top scorer with 40. Port Vale and Clapton Orient were relegated. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Middlesbrough 22-11-9 92-57 55; 2 Grimsby Town 24-5-13 82-61 53; 3 Bradford (Park Avenue) 22-4-16 88-70 48; 4 Southampton 17-14-11 74-60 48; 5 Notts County 19-9-14 78-65 47; 6 Stoke City 17-12-13 74-51 46; 7 West Bromwich Albion 19-8-15 80-79 46; 8 Blackpool 19-7-16 92-76 45; 9 Chelsea 17-10-15 64-65 44; 10 Tottenham Hotspur 17-9-16 75-81 43; 11 Nottingham Forest 15-12-15 71-70 42; 12 Hull City 13-14-15 58-63 40; 13 Preston North End 15-9-18 78-79 39; 14 Millwall 16-7-19 71-86 39; 15 Reading 15-9-18 63-86 39; 16 Barnsley 16-6-20 69-66 38; 17 Wolverhampton Wanderers 15-7-20 77-81 37; 18 Oldham Athletic 16-5-21 54-75 37; 19 Swansea Town 13-10-19 62-75 36; 20 Bristol City 13-10-19 58-72 36; 21 Port Vale 15-4-23 71-86 34; 22 Clapton Orient 12-8-22 45-72 32."
+ },
+ {
+  "id": "press-1929-bradford-city-third-north-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1929-05-01",
+  "effective": "1929-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1929-bradford-city-third-north-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+  ],
+  "notes": "R-111: Bradford City won the 1928-29 Third Division North (their first title there) with 63 points and 128 goals, going straight back up after relegation in 1927; Stockport County second (62). Carlisle United, new members, finished eighth; Jimmy McConnell (Carlisle) was top scorer with 42. Ashington (bottom, 23 points) failed re-election. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Bradford City 27-9-6 128-43 63; 2 Stockport County 28-6-8 111-58 62; 3 Wrexham 21-10-11 91-69 52; 4 Wigan Borough 21-9-12 82-49 51; 5 Doncaster Rovers 20-10-12 76-66 50; 6 Lincoln City 21-6-15 91-67 48; 7 Tranmere Rovers 22-3-17 79-77 47; 8 Carlisle United 19-8-15 86-77 46; 9 Crewe Alexandra 18-8-16 80-68 44; 10 South Shields 18-8-16 83-74 44; 11 Chesterfield 18-5-19 71-77 41; 12 Southport 16-8-18 75-85 40; 13 Halifax Town 13-13-16 63-62 39; 14 New Brighton 15-9-18 64-71 39; 15 Nelson 17-5-20 77-90 39; 16 Rotherham United 15-9-18 60-77 39; 17 Rochdale 13-10-19 79-96 36; 18 Accrington Stanley 13-8-21 68-82 34; 19 Darlington 13-7-22 64-88 33; 20 Barrow 10-8-24 64-93 28; 21 Hartlepools United 10-6-26 59-112 26; 22 Ashington 8-7-27 45-115 23."
+ },
+ {
+  "id": "press-1929-charlton-third-south-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1929-05-01",
+  "effective": "1929-05-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1929-charlton-third-south-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+  ],
+  "notes": "R-111: Charlton Athletic won the 1928-29 Third Division South with 54 points, ahead of Crystal Palace on goal average (the page marks both 54); Andy Rennie (Luton Town) was top scorer with 43. Six clubs were within two points of the top three. Gillingham (bottom, 29 points, level with Exeter City) were re-elected; no club failed re-election. Full table (W-D-L GF-GA Pts; every row checked: W+D+L = 42, 2W+D = points, goals for = goals against and wins = losses over the division): 1 Charlton Athletic 23-8-11 86-60 54; 2 Crystal Palace 23-8-11 81-67 54; 3 Northampton Town 20-12-10 96-57 52; 4 Plymouth Argyle 20-12-10 83-51 52; 5 Fulham 21-10-11 101-71 52; 6 Queens Park Rangers 19-14-9 82-61 52; 7 Luton Town 19-11-12 89-73 49; 8 Watford 19-10-13 79-74 48; 9 Bournemouth & Boscombe Athletic 19-9-14 84-77 47; 10 Swindon Town 15-13-14 75-72 43; 11 Coventry City 14-14-14 62-57 42; 12 Southend United 15-11-16 80-75 41; 13 Brentford 14-10-18 56-60 38; 14 Walsall 13-12-17 73-79 38; 15 Brighton & Hove Albion 16-6-20 58-76 38; 16 Newport County 13-9-20 69-86 35; 17 Norwich City 14-6-22 69-81 34; 18 Torquay United 14-6-22 66-84 34; 19 Bristol Rovers 13-7-22 60-79 33; 20 Merthyr Town 11-8-23 55-103 30; 21 Exeter City 9-11-22 67-88 29; 22 Gillingham 10-9-23 43-83 29."
+ },
+ {
+  "id": "fa-1927-cup-final-cardiff-arsenal",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1927-04-23",
+  "effective": "1927-04-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "fa-cup"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1927-cup-final-cardiff-arsenal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)"
+  ],
+  "notes": "R-111: Cardiff City 1-0 Arsenal at Wembley (Empire Stadium), 23 April 1927, 15:00, attendance 91,206, referee William F. Bunnell (Lancashire). The only goal, 74 minutes: Hughie Ferguson's shot was knocked into his own net with his elbow by Arsenal goalkeeper Dan Lewis. The only time the Cup has left England. Cardiff (manager Fred Stewart, captain Fred Keenor): Farquharson; Nelson, Watson; Keenor, Sloan, Hardy; Curtis, Irving, Ferguson, L. Davies, McLachlan. Arsenal (manager Herbert Chapman, captain Charlie Buchan): Lewis; Parker, Kennedy; Baker, Butler, John; Hulme, Buchan, Brain, Blyth, Hoar. Cardiff's route: Aston Villa 2-1 (h), Darlington 2-0 (a), Bolton Wanderers 2-0 (a), Chelsea 0-0 (a) and 3-2 (h, replay), Reading 3-0 (semi-final, Molineux). Arsenal's route: Sheffield United 3-2 (a), Port Vale 2-2 (a) and 1-0 (replay), Liverpool 2-0, Wolverhampton Wanderers 2-1, Southampton 2-1 (semi-final, Stamford Bridge). First final broadcast on BBC radio; 'Abide with Me' was sung at the pre-match singing for the first time (the page: the first formal performance at a final, a tradition after). Farquharson was the first Irish goalkeeper to win the Cup (page)."
+ },
+ {
+  "id": "fa-1928-cup-final-blackburn-huddersfield",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1928-04-21",
+  "effective": "1928-04-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "fa-cup"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1928-cup-final-blackburn-huddersfield",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1928_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)"
+  ],
+  "notes": "R-111: Blackburn Rovers 3-1 Huddersfield Town at Wembley, 21 April 1928, 15:00, attendance 92,041, referee T. G. Bryan (Willenhall). Goals: Jack Roscamp 1 minute, Tommy McLean 22, Alex Jackson 55 (Huddersfield), Roscamp 85. Blackburn (manager Bob Crompton, captain Harry Healless): Crawford; Hutton, Jones; Healless, Rankin, Campbell; Thornewell, Puddefoot, Roscamp, McLean, Rigby. Huddersfield (manager Jack Chaplin, captain Clem Stephenson): Mercer; Goodall, Barkas; Redfern, T. Wilson, Steele; Jackson, Kelly, Brown, Stephenson, B. Smith. The page's headings are swapped; lists assigned by the scorers and captains. Blackburn's route: Newcastle United 4-1 (h), Exeter City 2-2 (a) and 3-1 (replay), Port Vale 2-1, Manchester United 2-0, Arsenal 1-0 (semi-final, Filbert Street). Huddersfield: Lincoln City 4-2, West Ham United 2-1, Middlesbrough 4-0, Tottenham Hotspur 6-1, Sheffield United 0-0 and 1-0 (semi-final, Filbert Street and Goodison Park). Blackburn's sixth Cup, a record then; their last major trophy until the 1995 title; the first final in 18 years in which both teams scored."
+ },
+ {
+  "id": "fa-1929-cup-final-bolton-portsmouth",
+  "kind": "authority",
+  "authority": "fa",
+  "announced": "1929-04-27",
+  "effective": "1929-04-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "fa-cup"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.fa-1929-cup-final-bolton-portsmouth",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1929_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)"
+  ],
+  "notes": "R-111: Bolton Wanderers 2-0 Portsmouth at Wembley, 27 April 1929, 15:00, attendance 92,576, referee Arnold Josephs (South Shields). Goals: Billy Butler 79, Harold Blackmore 87. Bolton (manager Charles Foweraker, captain Jimmy Seddon): Pym; Haworth, Finney; Kean, Seddon, Nuttall; Butler, McClelland, Blackmore, Gibson, W. Cook. Portsmouth (manager Jack Tinn, captain Johnny McIlwaine): Gilfillan; Mackie, Bell; Nichol, McIlwaine, Thackeray; Forward, J. Smith, Weddle, Watson, F. Cook. Headings swapped on the page, lists assigned by the scorers and manager sections. Bolton's route: Oldham Athletic 2-0, Liverpool 0-0 and 5-2, Leicester City 2-1 (a; the page also prints 1-2), Blackburn Rovers 1-1 and 2-1, Huddersfield Town 3-1 (semi-final). Portsmouth: Charlton Athletic 2-1, Bradford City 2-1, Chelsea 1-1 and 1-0, West Ham United 3-2, Aston Villa 1-0 (semi-final). Bolton's fifth final (the 1928-29 English football page calls it their third Cup); Portsmouth's first final. The BBC did not broadcast it live (the FA refused permission); reporters left the ground at 15-20 minute intervals to transmit accounts from a nearby house."
+ },
+ {
+  "id": "press-1927-bbc-first-league-commentary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1927-01-22",
+  "effective": "1927-01-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-bbc-first-league-commentary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1927_in_British_radio",
+   "https://en.wikipedia.org/wiki/Teddy_Wakelam",
+   "https://en.wikipedia.org/wiki/1926%E2%80%9327_Arsenal_F.C._season"
+  ],
+  "notes": "R-111: the first running radio commentary on an English Football League match, 22 January 1927: Arsenal 1-1 Sheffield United at Highbury (First Division), transmitted by the BBC. The page '1927 in British radio' says it was commented on by Teddy Wakelam with C. A. (Cecil) Lewis, and the Wakelam page puts it a week after his rugby debut (15 January 1927); a pitch grid of eight numbered squares was published in the Radio Times so that listeners could follow (a second voice called the square; the grid is popularly said to be the origin of 'back to square one', which is not settled). A web search also found claims that George Allison called it, which the Wikipedia pages read do not support. Arsenal manager Herbert Chapman; attendance and scorers are blank on the Arsenal season page. Not verified: the Arsenal club history page (404) and The Star and 11v11 (403, treated as dead sources)."
+ },
+ {
+  "id": "press-1927-bbc-first-fa-cup-final-commentary",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1927-04-23",
+  "effective": "1927-04-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "fa-cup"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-bbc-first-fa-cup-final-commentary",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1927_FA_Cup_final",
+   "https://en.wikipedia.org/wiki/Derek_McCulloch"
+  ],
+  "notes": "R-111: the first FA Cup final broadcast on BBC radio, 23 April 1927 (Cardiff City 1-0 Arsenal, Wembley). The 1927 final page names George Allison and Derek McCulloch as the commentators; the Derek McCulloch page says he joined the BBC as an announcer in 1926 and commentated the first radio broadcast of the 1927 final (it does not mention Allison). Context: the match drew nearly 92,000 to Wembley. The FA refused permission for live commentary of the 1929 final."
+ },
+ {
+  "id": "press-1928-dean-60th-league-goal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1928-05-05",
+  "effective": "1928-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1928-dean-60th-league-goal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dixie_Dean",
+   "https://en.wikipedia.org/wiki/1927%E2%80%9328_in_English_football",
+   "https://www.soccerhistory.co.uk/dixie-dean-scores-60",
+   "https://www.efcstatto.com/stories/dixie-dean-the-joy-of-sixty/the-60th-goal/"
+  ],
+  "notes": "R-111: Dixie Dean (Everton, born Birkenhead 22 January 1907) scored his 60th League goal of 1927-28 on 5 May 1928, the last match of the season, at home to Arsenal at Goodison Park, breaking George Camsell's record of 59 (Middlesbrough, 1926-27); it still stands. He came into the match on 57; Arsenal scored first (James Shaw, 2nd minute), Dean equalised from a Critchley corner (58), scored a penalty (59) and headed in Alec Troup's corner in the last ten minutes (about the 82nd minute) for 60: a hat-trick. Everton had already won the title. Sources disagree on the final score and crowd: soccerhistory.co.uk gives 3-3 (Shaw scoring twice) and over 48,000; efcstatto.com implies 3-1 and about 60,000; 3-3 is kept as the better-supported reading. Dean played 39 of Everton's 42 League matches, 60 of the club's 102 goals (63 in all competitions in 41 matches, Wikipedia). It was also Charlie Buchan's last match for Arsenal (one secondary source)."
+ },
+ {
+  "id": "press-1927-stockport-county-points-deduction",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1927-03-26",
+  "effective": "1927-03-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1927-stockport-county-points-deduction",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League",
+   "https://en.wikipedia.org/wiki/1926%E2%80%9327_in_English_football"
+  ],
+  "notes": "R-111: Stockport County had two points deducted for fielding Joe Smith without the FA's permission on 26 March 1927; the Third Division North table prints their 49 points (51 by results), leaving them sixth. Smith was the division's top scorer in 1927-28 (38). The page gives no further detail (what permission was lacking, the date of the ruling)."
+ },
+ {
+  "id": "league-1927-new-member-torquay-united",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1927-06-01",
+  "effective": "1927-08-27",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.league-1927-new-member-torquay-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Torquay_United_F.C.",
+   "https://en.wikipedia.org/wiki/Plainmoor",
+   "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League",
+   "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+  ],
+  "notes": "R-111: Torquay United joined the Football League's Third Division South for 1927-28 after winning the Southern League's western division in 1926-27 (Torquay page); Aberdare Athletic had failed re-election (bottom, 25 points) in 1927. Their first League match was on 27 August 1927, a 1-1 draw before 11,625; they finished bottom with 30 points and 103 goals against and were re-elected. The club formed in 1921 from the town's merged rivals (Torquay Town, Babbacombe); Plainmoor has been the home ground since 1921. The vote counts and the replaced club's link to Torquay are not on the pages."
+ },
+ {
+  "id": "league-1928-new-member-carlisle-united",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1928-06-01",
+  "effective": "1928-08-01",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "england"
+   ],
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.league-1928-new-member-carlisle-united",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlisle_United_F.C.",
+   "https://en.wikipedia.org/wiki/Brunton_Park",
+   "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League",
+   "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+  ],
+  "notes": "R-111: Carlisle United were elected to the Third Division North in 1928, replacing Durham City, who failed re-election after finishing 21st: Carlisle polled 33 votes against Durham City's 11, applying alongside Chester, Nelson and York City (Carlisle page). First League match in August 1928, a 3-2 win over Accrington Stanley; they finished eighth in 1928-29, the best pre-war finish, and Jimmy McConnell was the division's top scorer with 42. Record league win 8-0 v Hartlepools United (1928). The founding date is given as 1904 (Shaddongate United first reported in 1896); Brunton Park from 2 September 1909."
+ }
+]
