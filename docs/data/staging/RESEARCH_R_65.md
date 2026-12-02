@@ -47,3 +47,15 @@ Each new man whose name is staged at another club has those ids in his note (not
 1. 1897-98 depth: more English squads from club heritage sites and player pages (Everton, Villa, Sunderland, Sheffield United, Burnley, Newton Heath).
 2. Season 1898-99 structure: new Second Division clubs' first season, automatic promotion at the end (Manchester City and Glossop up; Bolton and Wednesday down; the 1899 meeting).
 3. Births for the 58 new men (R-44 method).
+
+## Fold (R-65, 2026-12-01)
+- `incoming/R-65/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 58 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1897-98/squads.json`: 7 new, 0 identical, 1 differing, 1 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1897-98/squads.json: `liverpool` differs from the top-level record (top-level kept, sources/notes merged)
