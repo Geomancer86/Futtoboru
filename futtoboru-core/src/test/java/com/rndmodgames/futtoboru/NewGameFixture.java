@@ -77,6 +77,9 @@ public final class NewGameFixture {
 
         application.initializeJobSystem();
         application.getJobManager().initializeJobOpenings();
+        // NewCareerBuilder step 12b (FIX-RED2): every club's committee from day one, as the real new game has it; without
+        // it the first load seats them (startLoadedGame) and a save -> load -> save differs (FIX-RED5)
+        com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(game, Futtoboru.randomOf(application));
         return game;
     }
 
