@@ -46,5 +46,41 @@
    "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_Group_A"
   ],
   "applied": false
+ },
+ {
+  "kind": "person",
+  "id": "rodrigo-barrera-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1970-03-30",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+  ],
+  "applied": false,
+  "notes": "R-239: placeholder 1865 birth replaced by the date printed on the 1998 FIFA World Cup squads page (Chile, Universidad de Chile); the man is matched by exact name only (no club check) - unverified"
+ },
+ {
+  "kind": "person",
+  "id": "taribo-west-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1974-03-26",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+  ],
+  "applied": false,
+  "notes": "R-239: placeholder 1865 birth replaced by the date printed on the 1998 FIFA World Cup squads page (Nigeria, Inter Milan); the man is matched by exact name only (no club check) - unverified"
+ },
+ {
+  "kind": "person",
+  "id": "sergio-berti-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1969-09-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+  ],
+  "applied": false,
+  "notes": "R-239: placeholder 1865 birth replaced by the date printed on the 1998 FIFA World Cup squads page (Argentina, River Plate); the man is matched by exact name only (no club check) - unverified"
  }
 ]
