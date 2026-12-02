@@ -38,7 +38,8 @@ public final class DeskData {
     /**
      * One line of business.
      *
-     * @param subject the letter's title, the man's name, or the number of empty places (as text); null for the list
+     * @param subject the letter's title, the man's name, the number of empty places or of men still to decide on the
+     *                retained list (as text)
      * @param reason  the label key of why a man cannot play (sheet items), else null
      * @param letter  the letter to open (letters only)
      */
@@ -67,7 +68,9 @@ public final class DeskData {
                 sheetProblems(club, nextMatch, out);
             }
             if (retainedCloses != null && !today.isAfter(retainedCloses)) {
-                out.add(new Item(Kind.RETAINED_LIST, retainedCloses, null, null, null));
+                // RET-02e: the men still to decide (undecided, or declined and waiting on new terms), as the header
+                out.add(new Item(Kind.RETAINED_LIST, retainedCloses, String.valueOf(retainedToDecide(game, club)), null,
+                        null));
             }
             for (Offer o : game.getOffers()) {
                 if (o.isOpen() && club.getId() != null && club.getId().equals(o.getClub())) {
@@ -79,6 +82,16 @@ public final class DeskData {
         }
         out.sort(Comparator.comparing(Item::due, Comparator.nullsLast(Comparator.<LocalDate>naturalOrder())));
         return out;
+    }
+
+    /** RET-02e: the men of the club's open list still to decide, counted as the list's header counts them */
+    static int retainedToDecide(SaveGame game, Club club) {
+        Integer season = game.getContractsSeason();
+        if (season == null) {
+            return 0;
+        }
+        return com.rndmodgames.futtoboru.engine.contracts.RetainedTerms
+                .counts(com.rndmodgames.futtoboru.engine.contracts.ContractManager.endingOf(club, season)).toDecide();
     }
 
     /** The day of {@code fixture}, or null. */

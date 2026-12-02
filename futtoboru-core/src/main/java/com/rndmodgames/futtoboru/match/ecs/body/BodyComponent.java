@@ -24,9 +24,18 @@ public final class BodyComponent implements Component, HashedComponent {
     public double vx, vy;
     /** Position at the start of the current tick (before locomotion), for swept contacts. */
     public double prevX, prevY;
-    /** Direction the player faces, rad (0 = +x, counter-clockwise); the direction of motion while moving. */
-    public double facing;
-    /** Unit vector of {@link #facing} (kept by locomotion; set both together or use {@link #face(double)}). */
+    /**
+     * Direction the player faces, rad (0 = +x, counter-clockwise); the direction of motion while moving. Read it with
+     * {@link #facing()}: after {@link #turn(double, double)} it is {@code StrictMath.atan2(fy, fx)}, worked out only
+     * when read (E-19c: the simulation itself reads it only at half-time and in the state hash).
+     */
+    private double facing;
+    /** True when {@link #facing} is owed {@code atan2(fy, fx)} of the unit vector set by {@link #turn}. */
+    private boolean facingOwed;
+    /**
+     * Unit vector of the facing. Write it only through {@link #turn(double, double)} or {@link #face(double)}, which
+     * keep the angle in step.
+     */
     public double fx, fy;
     /** Body plus kit (boots as they soak, shin pads), kg; refreshed every tick by locomotion. */
     public double massKg;
@@ -54,8 +63,36 @@ public final class BodyComponent implements Component, HashedComponent {
     /** Sets the facing angle and its unit vector (spawn time, tests: uses StrictMath.cos/sin). */
     public void face(double angle) {
         facing = angle;
+        facingOwed = false;
         fx = StrictMath.cos(angle);
         fy = StrictMath.sin(angle);
+    }
+
+    /**
+     * Turns to the unit vector (hx, hy): the angle becomes {@code StrictMath.atan2(hy, hx)}, computed at the next
+     * {@link #facing()} (the same bits as computing it now, since only this method and {@link #face} move the vector).
+     */
+    public void turn(double hx, double hy) {
+        fx = hx;
+        fy = hy;
+        facingOwed = true;
+    }
+
+    /** Direction the player faces, rad in [-pi, pi] (0 = +x, counter-clockwise). */
+    public double facing() {
+        if (facingOwed) {
+            facing = StrictMath.atan2(fy, fx);
+            facingOwed = false;
+        }
+        return facing;
+    }
+
+    /** Turns about: the vector reversed, the angle moved by pi toward zero (half-time change of ends). */
+    public void turnAbout() {
+        double f = facing();
+        fx = -fx;
+        fy = -fy;
+        facing = f >= 0 ? f - StrictMath.PI : f + StrictMath.PI;
     }
 
     public double speed() {
@@ -78,7 +115,7 @@ public final class BodyComponent implements Component, HashedComponent {
         h.mix("body.vy", vy);
         h.mix("body.prevX", prevX);
         h.mix("body.prevY", prevY);
-        h.mix("body.facing", facing);
+        h.mix("body.facing", facing());
         h.mix("body.fx", fx);
         h.mix("body.fy", fy);
         h.mix("body.mass", massKg);

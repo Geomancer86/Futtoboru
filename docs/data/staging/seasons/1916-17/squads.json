@@ -1,0 +1,45 @@
+[
+  {
+    "club": "mtk-budapest",
+    "players": [
+      "miksa-knapp-1890",
+      "bela-revesz-1865",
+      "ferenc-csudor-1886",
+      "gyula-biro-1890",
+      "adolf-kertesz-1892",
+      "antal-vago-1891",
+      "jozsef-winkler-1898",
+      "kalman-konrad-1896",
+      "vilmos-kertesz-1890",
+      "alfred-schaffer-1893",
+      "imre-schlosser-1889",
+      "peter-szabo-1899"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1916-17 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Jimmy Hogan (English). Table top 3 as printed: 1 MTK 22-21-0-1 113-16 42 pts; 2 Torekves SE 34 pts; 3 Ujpesti TE 27 pts. Top scorer: Imre Schlosser (38 goals). Source: https://hu.wikipedia.org/wiki/1916%E2%80%931917-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "theodor-mantler-1893",
+      "vinzenz-dittrich-1893",
+      "willibald-stejskal-1865",
+      "josef-klima-1865",
+      "johann-frassl-1865",
+      "rudolf-rupec-1865",
+      "anton-blazevic-1865",
+      "franz-balzer-1865",
+      "leopold-nitsch-1897",
+      "engelbert-klein-1865",
+      "gustav-putzendopler-1865",
+      "max-cerny-1865",
+      "josef-hagler-1893",
+      "leopold-grundwald-1891",
+      "karl-wondrak-1895",
+      "gustav-blaha-1888",
+      "heinrich-korner-1865",
+      "eduard-bauer-1894",
+      "gustav-wieser-1898"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1916/17 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Dionys Schönecker. Final round 8 July 1917 (Wiener AC v ASV Hertha 0-0). Table top 3: 1 Rapid 18 games 13-3-2 64:28 29 pts; 2 Floridsdorfer AC 27 pts; 3 SpC Rudolfshügel 27 pts. Top scorer Eduard Bauer (21). Surname-only entries (Kovács, Oswald, Mäder, Bachura) and one garbled name are not staged. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1916/17"
+  }
+]

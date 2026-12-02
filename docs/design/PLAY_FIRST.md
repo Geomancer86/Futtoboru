@@ -204,14 +204,19 @@ Checked against the code on `b3/DOC-03-council-docs` (cut from develop 33db717f)
   (full + smoke + playthrough + soak, xvfb on EXECUTOR_BACKUP) that moves `green/develop` and archives
   `playable-latest`; a 0.x.0 release also needs the hand-played script (PLAYTEST). E-06 needs seven consecutive
   green daily verdicts.
-- **State today:** the `Jenkinsfile` runs the fast tier per develop commit and has **no nightly** (line 49: long
-  tests "only before a 0.x.0 release"); BUILD.md, STATUS and the roadmap now say D36-1; the `Jenkinsfile` still has to
-  change: that is **GATE-01** (a daily `cron` for develop with `-Pfull,smoke` + soak, `green/develop` moved only by a
-  green daily run, bisect on red). **INF-03** is the verdict itself (reading it: one status line the PM and the
-  producer check each morning, the red run triaged first, D31). Off-network rule (D36 review): when Jenkins cannot be
-  reached, the laptop runs the slow tier once per merge train and releases come only from `green/develop`.
+- **State (INF-03, 2026-12-02): built.** The `Jenkinsfile` keeps the fast tier per develop commit (moves nothing)
+  and runs the daily verdict from `cron('H 3 * * *')` (tier `daily`, also by hand): `-Pfull,smoke,coverage` under
+  xvfb (with `PlaythroughIT`), game data, the instant soak (`SoakTests` 8x3 + `GameplayLongTests`) and the ECS soak
+  (`SoakTests -Dsoak.engine=ecs`, 2x2). Only a green daily run on develop moves `green/develop` and archives
+  `playable-latest`; red bisects from the last green daily run. `python tools/dev/verdict.py` prints the one line
+  (date, SHA, GREEN/RED, failing tests, streak toward E-06's 7). "Futtoboru Branches" no longer builds lane branches
+  on push (manual builds only). BUILD.md "The gate" item 5 is the rule. Off-network rule (D36 review): when Jenkins
+  cannot be reached, the laptop runs the slow tier once per merge train and releases come only from `green/develop`.
 - **Data:** none. **AI side:** the soak plays AI clubs (5 seasons x 3 seeds); add bounds on solvency and the
-  champion's share of points (D36 review) as invariants in the same slice. **Checks:** one daily run on the
+  champion's share of points (D36 review) as invariants in the same slice (done, placeholder bounds in `SoakTests`:
+  at most half the clubs in debt at a rollover; champion 0.50-0.97 of the possible points). First finding: the
+  share of clubs in debt grows every season on every seed (about 13/35 after 1888-89, 19-20/35 after 1889-90,
+  24-27/35 after 1892-93), so the bound fails from season 2 until the club economy is fixed (D31). **Checks:** one daily run on the
   current SHA is green; `green/develop` moves; the rule text is the same in CLAUDE.md, BUILD.md, CODE_GUIDE.md.
   **Size:** M (Jenkinsfile; not a code lane).
 

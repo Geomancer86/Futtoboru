@@ -12,10 +12,26 @@ final class TickerFlow {
 
     private boolean next;
     private MinuteTicker ticker;
+    /** MATCH-02: the seconds the next ticker starts from (the change of ends), -1: from kick-off */
+    private float resumeAt = -1;
 
     /** Play match: the next build tells the result minute by minute. */
     void playNext() {
         next = true;
+    }
+
+    /**
+     * MATCH-02: the word at the interval was given: the next build tells the match again from {@code seconds} (the
+     * change of ends), its second half as now played.
+     */
+    void resume(float seconds) {
+        next = true;
+        resumeAt = seconds;
+    }
+
+    /** @return true when the next build starts a ticker */
+    boolean pending() {
+        return next;
     }
 
     /** Another match picked: no ticker running for it (a pending {@link #playNext()} stays). */
@@ -33,6 +49,10 @@ final class TickerFlow {
         if (next) {
             next = false;
             ticker = make.get();
+            if (ticker != null && resumeAt >= 0) {
+                ticker.resumeFrom(resumeAt);
+            }
+            resumeAt = -1;
         } else {
             ticker = null; // a fresh visit, a skip or the whistle: the report
         }

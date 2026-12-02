@@ -139,15 +139,20 @@ class MatchPreviewDataTest {
         assertEquals("preview_strength_good", MatchPreviewData.strengthKey(11.0));
         assertEquals("preview_strength_strong", MatchPreviewData.strengthKey(14.0));
 
-        com.rndmodgames.futtoboru.engine.team.TeamStrength strong =
-                new com.rndmodgames.futtoboru.engine.team.TeamStrength(13, 13, 11, 0);
-        com.rndmodgames.futtoboru.engine.team.TeamStrength weak =
-                new com.rndmodgames.futtoboru.engine.team.TeamStrength(10, 10, 11, 0);
-        com.rndmodgames.futtoboru.engine.team.TeamStrength close =
-                new com.rndmodgames.futtoboru.engine.team.TeamStrength(12.9, 12.8, 11, 0);
+        assertEquals("preview_strength_great", MatchPreviewData.strengthKey(16.0));
+
+        // STARS-02: the committee compares its views of the sides, not their true strength
+        com.rndmodgames.futtoboru.engine.recruitment.Perception.Range strong =
+                com.rndmodgames.futtoboru.engine.recruitment.Perception.exact(13f);
+        com.rndmodgames.futtoboru.engine.recruitment.Perception.Range weak =
+                com.rndmodgames.futtoboru.engine.recruitment.Perception.seen(9f, 11f, 10f);
+        com.rndmodgames.futtoboru.engine.recruitment.Perception.Range close =
+                com.rndmodgames.futtoboru.engine.recruitment.Perception.seen(12f, 14f, 12.85f);
         assertEquals(MatchPreviewData.Favourite.HOME, MatchPreviewData.favourite(strong, weak));
         assertEquals(MatchPreviewData.Favourite.AWAY, MatchPreviewData.favourite(weak, strong));
         assertEquals(MatchPreviewData.Favourite.EVEN, MatchPreviewData.favourite(strong, close));
-        assertEquals(MatchPreviewData.Favourite.EVEN, MatchPreviewData.favourite(null, null));
+        assertEquals(MatchPreviewData.Favourite.UNKNOWN, MatchPreviewData.favourite(null, null));
+        assertEquals(MatchPreviewData.Favourite.UNKNOWN, MatchPreviewData.favourite(strong,
+                com.rndmodgames.futtoboru.engine.recruitment.Perception.UNSEEN));
     }
 }

@@ -1,0 +1,131 @@
+[
+  {
+    "club": "torino-fc",
+    "ground": "stadio-filadelfia-turin",
+    "players": [
+      "valentino-mazzola-1919",
+      "franco-ossola-1921",
+      "pietro-ferraris-1912"
+    ],
+    "notes": "R-140: the three scorers of Torino's 4-0 Coppa Italia final v Venezia (30 May 1943): Ossola, Ferraris II, Mazzola. Only men the page names; the rest of the squad is not on the pages read."
+  },
+  {
+    "club": "dresdner-sc",
+    "players": [
+      "willibald-kress-1906",
+      "herbert-pechan-1918",
+      "heinz-hempel-1918",
+      "herbert-pohl-1916",
+      "walter-dzur-1919",
+      "helmut-schubert-1916",
+      "heiner-kugler-1911",
+      "heinrich-schaffer-1917",
+      "richard-hofmann-1906",
+      "helmut-schon-1915",
+      "franz-erdl-1911"
+    ],
+    "notes": "R-143: XI of the German championship final of 1943-06-27 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1942/43). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "fv-saarbruecken",
+    "players": [
+      "karl-dahlheimer-1906",
+      "hugo-decker-1865",
+      "heinrich-schmidt-1912",
+      "hans-joachim-pluckhahn-1916",
+      "wilhelm-sold-1911",
+      "johann-herberger-1919",
+      "heinz-kurtsiefer-1919",
+      "herbert-baier-1920",
+      "herbert-binkert-1923",
+      "jakob-balzert-1918",
+      "herbert-dorn-1920"
+    ],
+    "notes": "R-143: XI of the German championship final of 1943-06-27 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1942/43). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "tsv-1860-muenchen",
+    "players": [
+      "hans-keis-1914",
+      "georg-pledl-1919",
+      "franz-schmeiser-1913",
+      "josef-rockinger-1865",
+      "georg-bayerer-1915",
+      "rolf-kanitz-1865",
+      "martin-schiller-1916",
+      "ludwig-janda-1919",
+      "heinz-kruckeberg-1921",
+      "ernst-willimowski-1916",
+      "engelbert-schmidhuber-1916"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1942-11-15 (https://de.wikipedia.org/wiki/Tschammerpokal_1942). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "heinz-flotho-1915",
+      "heinz-hinz-1919",
+      "otto-schweisfurth-1916",
+      "hans-bornemann-1913",
+      "otto-tibulski-1912",
+      "walter-berg-1916",
+      "ernst-kalwitzki-1909",
+      "fritz-szepan-1907",
+      "hermann-eppenhoff-1919",
+      "ernst-kuzorra-1905",
+      "adolf-urban-1914"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1942-11-15 (https://de.wikipedia.org/wiki/Tschammerpokal_1942). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "mariano-martin-1919"
+    ],
+    "ground": "les-corts-barcelona",
+    "notes": "R-147: top scorer of 1942-43 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1942%E2%80%9343_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "deportivo-la-coruna",
+    "players": [
+      "juan-acuna-1923"
+    ],
+    "ground": "estadio-riazor-1944",
+    "notes": "R-147: Zamora Trophy of 1942-43 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1942%E2%80%9343_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "olympique-de-marseille",
+    "players": [
+      "jacques-delachet-1921",
+      "paul-patrone-1914",
+      "joseph-gonzales-1907",
+      "jean-veneziano-1923",
+      "jean-bastien-1915",
+      "franciszek-olejniczak-1910",
+      "georges-dard-1918",
+      "roger-scotti-1925",
+      "emmanuel-aznar-1915",
+      "jean-robin-1921",
+      "felix-pironti-1921"
+    ],
+    "notes": "R-146: the XI of the 1943 Coupe de France final only (1943 final and replay; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1942-1943 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "girondins-de-bordeaux",
+    "players": [
+      "andre-gerard-1911",
+      "michel-homar-1913",
+      "michel-normand-1865",
+      "nordine-ben-ali-1919",
+      "francisco-mateo-1917",
+      "said-ben-arab-1865",
+      "alphonse-rolland-1919",
+      "ahmed-nemeur-1917",
+      "santiago-urtizberea-1909",
+      "rene-persillon-1919",
+      "henri-arnaudeau-1922",
+      "claude-pruvot-1919"
+    ],
+    "notes": "R-146: the XI of the 1943 Coupe de France final only (1943 final (Nemeur) and replay (Pruvot in his place); marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1942-1943 ; see the final event for scorers and the coach."
+  }
+]

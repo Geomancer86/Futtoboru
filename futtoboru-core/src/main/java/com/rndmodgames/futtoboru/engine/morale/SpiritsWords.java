@@ -7,7 +7,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * MOR-01b: a man's spirits (0..100, {@link Spirits}) in period words. Pure data: the bands are placeholders (D30).
- * Read only; spirits never enter a match result.
+ * MOR-03: the eleven's mean spirits reach the instant result as a small factor ({@link Spirits#sideFactor}).
  */
 public final class SpiritsWords {
 
@@ -15,6 +15,11 @@ public final class SpiritsWords {
     public static final String[] KEYS = { "spirits_fine", "spirits_content", "spirits_out_of_sorts", "spirits_sulking" };
     /** Lower bound of each band but the last (placeholder, D30). */
     private static final double[] FLOORS = { 70, 45, 30 };
+    /**
+     * STARS-02 (D46): the four cuts of the spirits' stars: sulking one, out of sorts two, content three, fine four and
+     * five (from 85, placeholder D30).
+     */
+    public static final double[] STAR_CUTS = { 30, 45, 70, 85 };
 
     private SpiritsWords() {
     }

@@ -1,0 +1,212 @@
+[
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "alex-wilson-1908",
+      "george-male-1910",
+      "eddie-hapgood-1908",
+      "jack-crayston-1910",
+      "herbie-roberts-1905",
+      "wilf-copping-1909",
+      "joe-hulme-1904",
+      "ray-bowden-1909",
+      "ted-drake-1912",
+      "alex-james-1901",
+      "cliff-bastin-1912"
+    ],
+    "ground": "highbury",
+    "notes": "R-121: the XI of the 1936 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1936_FA_Cup_final ; Cup winners; manager George Allison; Alex James captain; 6th in the First Division."
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "jack-smith-1865-4",
+      "harry-hooper-1910",
+      "charlie-wilkinson-1907",
+      "ernest-jackson-1914",
+      "tom-johnson-1911",
+      "archie-mcpherson-1909",
+      "harold-barton-1911",
+      "bobby-barclay-1906",
+      "jock-dodds-1915",
+      "jack-pickering-1908",
+      "bertie-williams-1907"
+    ],
+    "ground": "bramall-lane",
+    "notes": "R-121: the XI of the 1936 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1936_FA_Cup_final ; beaten finalists; manager Teddy Davison; Harry Hooper captain; Second Division 3rd."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "jerry-dawson-1909",
+      "dougie-gray-1905",
+      "william-cheyne-1865",
+      "davie-meiklejohn-1900",
+      "jimmy-simpson-1908",
+      "george-brown-1907",
+      "james-fiddes-1865",
+      "alex-venters-1865",
+      "jimmy-smith-1911",
+      "bob-mcphail-1905",
+      "jim-turnbull-1865"
+    ],
+    "notes": "R-125: the 11 men of the 1936 Scottish Cup final (Rangers 1-0 Third Lanark, 18 April 1936); not a full squad. Source: https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+  },
+  {
+    "club": "third-lanark",
+    "players": [
+      "robert-muir-1865-4",
+      "jimmy-carabine-1911",
+      "bob-hamilton-1907",
+      "james-blair-1865-3",
+      "jimmy-denmark-1865",
+      "jimmy-mcinnes-1912",
+      "bobby-howe-1865",
+      "pat-gallacher-1865",
+      "george-hay-1865",
+      "robert-kennedy-1865-2",
+      "alex-kinnaird-1865"
+    ],
+    "notes": "R-125: the 11 men of the 1936 Scottish Cup final (Third Lanark, beaten 0-1 by Rangers); not a full squad. Source: https://en.wikipedia.org/wiki/1936_Scottish_Cup_final"
+  },
+  {
+    "club": "real-oviedo",
+    "players": [
+      "isidro-langara-1912"
+    ],
+    "ground": "buenavista-oviedo",
+    "notes": "R-133: men the 1935-36 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "agustin-sauto-1908"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-133: men the 1935-36 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "fernando-sanudo-1912"
+    ],
+    "ground": "chamartin-madrid-1924",
+    "notes": "R-133: men the 1935-36 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+  },
+  {
+    "club": "ca-osasuna",
+    "players": [
+      "julian-vergara-1865"
+    ],
+    "ground": "san-juan-pamplona",
+    "notes": "R-133: men the 1935-36 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1935%E2%80%9336_La_Liga"
+  },
+  {
+    "club": "sk-admira-wien",
+    "players": [
+      "peter-platzer-1910",
+      "emil-buchberger-1865",
+      "robert-pavlicek-1912",
+      "otto-marischka-1912",
+      "johann-urbanek-1910",
+      "karl-humenberger-1906",
+      "josef-mirschitzka-1914",
+      "franz-hartl-1865",
+      "siegfried-joksch-1917",
+      "leopold-vogl-1865",
+      "wilhelm-hahnemann-1914",
+      "karl-stoiber-1907",
+      "josef-bican-1913",
+      "anton-schall-1907",
+      "adolf-vogl-1910",
+      "karl-durspekt-1913"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1935/36 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Viktor Hierländer. Table top 3: 1 Admira 22 games 37 pts; 2 First Vienna 32 pts; 3 Rapid 26 pts. Top scorer Wilhelm Hahnemann (23). Rößler and Schmöllerl are printed with surnames only. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1935/36"
+  },
+  {
+    "club": "1-fc-nuernberg",
+    "players": [
+      "georg-kohl-1910",
+      "willi-billmann-1911",
+      "andreas-munkert-1908",
+      "hans-uebelein-1914",
+      "heinz-carolin-1911",
+      "richard-oehm-1909",
+      "karl-gussner-1908",
+      "max-eiberger-1908",
+      "georg-friedel-1913",
+      "josef-schmitt-1908",
+      "richard-schwab-1917",
+      "willi-spiess-1915"
+    ],
+    "notes": "R-143: XI of the German championship final of 1936-06-21 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1935/36) and XI of the Tschammerpokal final of 1935-12-08 (https://de.wikipedia.org/wiki/Tschammerpokal_1935). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "fortuna-duesseldorf",
+    "players": [
+      "willi-pesch-1907",
+      "paul-janes-1912",
+      "paul-bornefeld-1865",
+      "paul-mehl-1912",
+      "jakob-bender-1910",
+      "edmund-czaika-1909",
+      "ernst-albrecht-1907",
+      "willi-wigold-1909",
+      "josef-nachtigall-1904",
+      "felix-zwolanowski-1912",
+      "stanislaus-kobierski-1910"
+    ],
+    "notes": "R-143: XI of the German championship final of 1936-06-21 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1935/36). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "hermann-mellage-1906",
+      "hans-bornemann-1913",
+      "otto-schweisfurth-1916",
+      "otto-tibulski-1912",
+      "hermann-nattkamper-1911",
+      "rudolf-gellesch-1914",
+      "ernst-kalwitzki-1909",
+      "fritz-szepan-1907",
+      "ernst-poertgen-1912",
+      "ernst-kuzorra-1905",
+      "adolf-urban-1914"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1935-12-08 (https://de.wikipedia.org/wiki/Tschammerpokal_1935). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "racing-club-de-france",
+    "players": [
+      "rudi-hiden-1909",
+      "maurice-dupuis-1914",
+      "raoul-diagne-1910",
+      "maurice-banide-1905",
+      "auguste-jordan-1909",
+      "edmond-delfour-1907",
+      "henri-ozenne-1909",
+      "fred-kennedy-1902",
+      "roger-couard-1911",
+      "emile-veinante-1907",
+      "jules-mathe-1915"
+    ],
+    "notes": "R-146: the XI of the 1936 Coupe de France final only (1936 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1935-1936 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "fco-charleville",
+    "players": [
+      "julien-darui-1916",
+      "alphonse-languillat-1865",
+      "helenio-herrera-1910",
+      "pierre-brembilla-1914",
+      "karl-mrkvicka-1865",
+      "armand-frelin-1909",
+      "charles-woerth-1865",
+      "augustin-dujardin-1865",
+      "marcel-dufrasse-1865",
+      "erich-bieber-1910",
+      "georges-merveille-1865"
+    ],
+    "notes": "R-146: the XI of the 1936 Coupe de France final only (1936 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1935-1936 ; see the final event for scorers and the coach."
+  }
+]

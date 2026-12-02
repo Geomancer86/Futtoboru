@@ -1,0 +1,209 @@
+[
+  {
+    "club": "leeds-united",
+    "players": [
+      "david-harvey-1948",
+      "paul-reaney-1944",
+      "paul-madeley-1944",
+      "billy-bremner-1942",
+      "jack-charlton-1935",
+      "norman-hunter-1943",
+      "peter-lorimer-1946",
+      "allan-clarke-1946",
+      "mick-jones-1945",
+      "johnny-giles-1940",
+      "eddie-gray-1948",
+      "mick-bates-1947"
+    ],
+    "ground": "elland-road",
+    "notes": "R-191: the XI of the 1972 FA Cup final (Don Revie; Billy Bremner captain); substitute Mick Bates (No. 12) not used. Winners 1-0 v Arsenal, Wembley, 6 May 1972 (Clarke 53'). Event fa-1972-cup-final-leeds-united-arsenal."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "geoff-barnett-1946",
+      "pat-rice-1949",
+      "bob-mcnab-1943",
+      "peter-storey-1945",
+      "frank-mclintock-1939",
+      "peter-simpson-1945",
+      "george-armstrong-1944",
+      "alan-ball-1945",
+      "charlie-george-1950",
+      "john-radford-1947",
+      "george-graham-1944",
+      "ray-kennedy-1951"
+    ],
+    "ground": "highbury",
+    "notes": "R-191: the XI of the 1972 FA Cup final (Bertie Mee; Frank McLintock captain) plus substitute Ray Kennedy (on for John Radford, 73'). Lost 0-1 v Leeds United. Staged club id royal-arsenal = Arsenal. Event fa-1972-cup-final-leeds-united-arsenal."
+  },
+  {
+    "club": "stoke",
+    "players": [
+      "gordon-banks-1937",
+      "jackie-marsh-1948",
+      "mike-pejic-1950",
+      "mike-bernard-1948",
+      "denis-smith-1947",
+      "alan-bloor-1943",
+      "terry-conroy-1946",
+      "jimmy-greenhoff-1946",
+      "john-ritchie-1941",
+      "peter-dobing-1938",
+      "george-eastham-1936",
+      "john-mahoney-1946"
+    ],
+    "ground": "victoria-ground",
+    "notes": "R-191: the XI of the 1972 League Cup final (Tony Waddington; Peter Dobing captain; XIs printed under swapped headings, assigned by goalkeeper and manager) plus substitute John Mahoney (came on, no minute printed). Winners 2-1 v Chelsea, Wembley, 4 March 1972 (Conroy 5', Eastham 73'). Core club id stoke (Stoke City). Event press-1972-0304-football-league-cup-final-stoke-city-chelsea."
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "peter-bonetti-1941",
+      "paddy-mulligan-1945",
+      "ron-harris-1944",
+      "john-hollins-1946",
+      "john-dempsey-1946",
+      "david-webb-1946",
+      "charlie-cooke-1942",
+      "chris-garland-1949",
+      "peter-osgood-1947",
+      "alan-hudson-1951",
+      "peter-houseman-1945",
+      "tommy-baldwin-1945"
+    ],
+    "ground": "stamford-bridge",
+    "notes": "R-191: the XI of the 1972 League Cup final (Dave Sexton; Ron Harris captain) plus substitute Tommy Baldwin (came on, no minute printed). Lost 1-2 v Stoke City (Osgood 45'). Event press-1972-0304-football-league-cup-final-stoke-city-chelsea."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "pat-jennings-1945",
+      "joe-kinnear-1946",
+      "cyril-knowles-1944",
+      "alan-mullery-1941",
+      "mike-england-1941",
+      "phil-beal-1945",
+      "alan-gilzean-1938",
+      "steve-perryman-1951",
+      "martin-chivers-1945",
+      "martin-peters-1943",
+      "ralph-coates-1946",
+      "john-pratt-1948"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-191: the XI of both legs of the 1972 UEFA Cup final (Bill Nicholson; Alan Mullery captain; the page prints the XIs under swapped headings, assigned by managers and scorers) with John Pratt (on 68' for Coates in the first leg). Winners 3-2 on aggregate: 2-1 at Molineux (Chivers 57', 87') and 1-1 at White Hart Lane (Mullery 29'). Event press-1972-0517-uefa-cup-final-tottenham-hotspur-wolverhampton-wanderers."
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "phil-parkes-1947",
+      "bernard-shaw-1945",
+      "gerry-taylor-1947",
+      "danny-hegan-1943",
+      "frank-munro-1947",
+      "john-mcalle-1950",
+      "jim-mccalliog-1946",
+      "kenny-hibbitt-1951",
+      "john-richards-1950",
+      "derek-dougan-1938",
+      "dave-wagstaffe-1943",
+      "mike-bailey-1942",
+      "hugh-curran-1943"
+    ],
+    "ground": "molineux",
+    "notes": "R-191: the XI of both legs of the 1972 UEFA Cup final (Bill McGarry; Jim McCalliog captain); in the second leg Mike Bailey came on for Kenny Hibbitt (55') and Hugh Curran for Derek Dougan (84'). Lost 2-3 on aggregate (McCalliog 72', Wagstaffe 40'). Event press-1972-0517-uefa-cup-final-tottenham-hotspur-wolverhampton-wanderers."
+  },
+  {
+    "club": "panathinaikos",
+    "players": [
+      "takis-ikonomopoulos-1943",
+      "yiannis-tomaras-1865",
+      "anthimos-kapsis-1865",
+      "frangiskos-sourpis-1865",
+      "kostas-athanassopoulos-1865",
+      "kostas-eleftherakis-1950",
+      "totis-filakouris-1947",
+      "mitsos-dimitriou-1948",
+      "antonis-antoniadis-1946",
+      "mimis-domazos-1942",
+      "sakis-kouvas-1946",
+      "giorgos-vlachos-1865",
+      "victor-mitropoulos-1865",
+      "aristidis-kamaras-1939"
+    ],
+    "notes": "R-193: men printed in the XI or as substitutes of Intercontinental Cup 1971, first leg (not a full club squad). Season key follows the club's own season (1971-72). R-193: men printed in the XI or as substitutes of Intercontinental Cup 1971, second leg (not a full club squad). Season key follows the club's own season (1971-72)."
+  },
+  {
+    "club": "ajax-amsterdam",
+    "players": [
+      "heinz-stuy-1945",
+      "wim-suurbier-1945",
+      "barry-hulshoff-1946",
+      "horst-blankenburg-1947",
+      "ruud-krol-1949",
+      "johan-neeskens-1951",
+      "arie-haan-1948",
+      "gerrie-muhren-1946",
+      "sjaak-swart-1938",
+      "johan-cruyff-1947",
+      "piet-keizer-1943"
+    ],
+    "notes": "R-194: the XI of the 1972 European Cup final (Inter 0-2 Ajax, Rotterdam, 31 May 1972; manager Stefan Kovacs, captain Piet Keizer); no substitutes printed; event press-1972-0531-european-cup-final-inter-ajax."
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "ivano-bordon-1951",
+      "mauro-bellugi-1950",
+      "giacinto-facchetti-1942",
+      "gabriele-oriali-1952",
+      "mario-giubertoni-1945",
+      "tarcisio-burgnich-1939",
+      "jair-da-costa-1940",
+      "gianfranco-bedin-internazionale-milano-1865",
+      "roberto-boninsegna-1943",
+      "sandro-mazzola-internazionale-milano-1865",
+      "mario-frustalupi-1942",
+      "mario-bertini-1944",
+      "sergio-pellizzaro-1945"
+    ],
+    "notes": "R-194: the XI of the 1972 European Cup final (manager Giovanni Invernizzi, captain Sandro Mazzola) plus the two substitutes (Bertini on 12', Pellizzaro on 56'); event press-1972-0531-european-cup-final-inter-ajax."
+  },
+  {
+    "club": "rsc-anderlecht",
+    "players": [
+      "jan-ruiter-1946",
+      "georges-heylens-1941",
+      "jos-volders-1949",
+      "gilbert-van-binst-1951",
+      "hugo-broos-1952",
+      "jean-dockx-1941",
+      "jan-verheyen-1944",
+      "inge-ejderstedt-1946",
+      "jan-mulder-1945",
+      "paul-van-himst-1943",
+      "rob-rensenbrink-1947"
+    ],
+    "notes": "R-197: the XI and substitutes of the 1972 Belgian Cup final printed on fr.wikipedia (https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1971-1972); event press-1972-0528-belgian-cup-final-anderlecht-standard-liege."
+  },
+  {
+    "club": "standard-liege",
+    "players": [
+      "christian-piot-1947",
+      "jacky-beurlet-standard-1865",
+      "jean-thissen-1946",
+      "leon-dolmans-1945",
+      "nico-dewalque-standard-1865",
+      "louis-pilot-1940",
+      "leon-semmeling-1940",
+      "tommy-svensson-1945",
+      "ludovit-cvetler-1938",
+      "roger-henrotay-1949",
+      "silvester-takac-1940",
+      "leon-jeck-1947",
+      "bengt-johansson-1946"
+    ],
+    "notes": "R-197: the XI and substitutes of the 1972 Belgian Cup final printed on fr.wikipedia (https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1971-1972); event press-1972-0528-belgian-cup-final-anderlecht-standard-liege."
+  }
+]

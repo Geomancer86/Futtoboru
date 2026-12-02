@@ -1,0 +1,191 @@
+[
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "jim-sanders-1932",
+      "joe-kennedy-1925",
+      "len-millard-1919",
+      "jimmy-dudley-1928",
+      "jimmy-dugdale-1932",
+      "ray-barlow-1926",
+      "frank-griffin-1928",
+      "reg-ryan-1925",
+      "ronnie-allen-1929",
+      "johnny-nicholls-1931",
+      "george-lee-1919"
+    ],
+    "ground": "the-hawthorns",
+    "notes": "R-154: the XI of the 1954 FA Cup final only (marked); winners 3-2; manager Vic Buckingham; Len Millard captain. The page prints the heading \"Preston North End\" above Albion's XI and no heading above Preston's: assigned by the scorers and the managers (the page does not say which club each manager led; Buckingham = Albion and Symon = Preston are inferred from the scorers and the order). No captain is marked for Preston."
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "george-thompson-1926",
+      "willie-cunningham-1925",
+      "joe-walton-1925",
+      "tommy-docherty-1928",
+      "joe-marston-1926",
+      "willie-forbes-1922",
+      "tom-finney-1922",
+      "bobby-foster-1929",
+      "charlie-wayman-1922",
+      "jimmy-baxter-1925",
+      "angus-morrison-1924"
+    ],
+    "ground": "deepdale",
+    "notes": "R-154: the XI of the 1954 FA Cup final only (marked); runners-up; manager Scot Symon."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "gunnar-nordahl-1921"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Nordahl 23 goals (top scorer)); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1953%E2%80%9354_Serie_A, https://en.wikipedia.org/wiki/1953%E2%80%9354_La_Liga"
+  },
+  {
+    "club": "ssc-napoli",
+    "players": [
+      "hasse-jeppson-1925"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Jeppson 19 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1953%E2%80%9354_Serie_A, https://en.wikipedia.org/wiki/1953%E2%80%9354_La_Liga"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "alfredo-di-stefano-1926"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Di Stéfano 27 goals (top scorer of La Liga; club printed Real Madrid)); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1953%E2%80%9354_Serie_A, https://en.wikipedia.org/wiki/1953%E2%80%9354_La_Liga"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "laszlo-kubala-1927"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Kubala 23 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1953%E2%80%9354_Serie_A, https://en.wikipedia.org/wiki/1953%E2%80%9354_La_Liga"
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "john-bonnar-1924",
+      "mike-haughney-1926",
+      "frank-meechan-1929",
+      "bobby-evans-1927",
+      "jock-stein-1922",
+      "bertie-peacock-1928",
+      "john-higgins-1933",
+      "willie-fernie-1928",
+      "sean-fallon-1922",
+      "charlie-tully-1924",
+      "neil-mochan-1927"
+    ],
+    "notes": "R-158: the XI of the 1954 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1954_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "aberdeen",
+    "players": [
+      "fred-martin-1929",
+      "jimmy-mitchell-1924",
+      "dave-caldwell-1932",
+      "jack-allister-1927",
+      "alec-young-1925",
+      "archie-glen-1929",
+      "graham-leggat-1934",
+      "george-hamilton-1917",
+      "paddy-buckley-1925",
+      "jim-clunie-1933",
+      "jack-hather-1926"
+    ],
+    "notes": "R-158: the XI of the 1954 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1954_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "ogc-nice",
+    "players": [
+      "babkin-hairabedian-1865",
+      "mokhtar-ben-nacef-1927",
+      "guy-poitevin-1927",
+      "hector-cesar-gonzales-1865",
+      "antoine-cuissard-1924",
+      "abderrahman-mahjoub-1865",
+      "joseph-ujlaki-1929",
+      "emile-antonio-1928",
+      "luis-carniglia-1917",
+      "just-fontaine-1933",
+      "victor-nurenberg-1930"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1954 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1953-1954 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "olympique-de-marseille",
+    "players": [
+      "pierre-angel-1924",
+      "maurice-gransart-1930",
+      "gunnar-johansson-1924",
+      "abdelsalem-ben-miloud-1865",
+      "barthelemy-mesas-1865",
+      "gabriel-rossi-1930",
+      "larbi-ben-barek-1865",
+      "roger-scotti-1925",
+      "jean-palluch-1923",
+      "gunnar-andersson-1928",
+      "francois-mercurio-1930"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1954 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1953-1954 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "hannover-96",
+    "players": [
+      "hans-kramer-1865",
+      "helmut-geruschke-1930",
+      "hannes-kirk-1924",
+      "werner-muller-1865",
+      "heinz-bothe-1927",
+      "rolf-gehrcke-1932",
+      "heinz-wewetzer-1927",
+      "rolf-paetz-1922",
+      "hannes-tkotz-1925",
+      "klemens-zielinski-1922",
+      "helmut-kruhl-1928"
+    ],
+    "notes": "R-159: the XI of the German championship final of 1954-05-23 (Hannover 96 5-1 1. FC Kaiserslautern, winners); line-up as printed in page order; coach Helmut Kronsbein."
+  },
+  {
+    "club": "1-fc-kaiserslautern",
+    "players": [
+      "willi-holz-1929",
+      "werner-bassler-1921",
+      "werner-kohlmeyer-1924",
+      "horst-eckel-1932",
+      "werner-liebrich-1927",
+      "otto-render-1926",
+      "erwin-scheffler-1927",
+      "fritz-walter-1920",
+      "ottmar-walter-1924",
+      "willi-wenzel-1930",
+      "karl-wanger-1930"
+    ],
+    "notes": "R-159: the XI of the German championship final of 1954-05-23 (Hannover 96 5-1 1. FC Kaiserslautern, beaten finalists); line-up as printed in page order; coach Richard Schneider."
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "robert-dienst-1928",
+      "leopold-eineder-1865",
+      "leopold-gernhardt-1920",
+      "karl-giesser-1928",
+      "franz-golobic-1922",
+      "paul-halla-1931",
+      "gerhard-hanappi-1929",
+      "ernst-happel-1925",
+      "robert-kaffka-1865",
+      "alfred-korner-1926",
+      "robert-korner-1924",
+      "max-merkel-1918",
+      "bruno-messarosch-1865",
+      "dieter-pflug-1865",
+      "erich-probst-1927",
+      "johann-riegler-1929",
+      "walter-zeman-1927"
+    ],
+    "notes": "R-159 (de.wikipedia Österreichische Fußballmeisterschaft 1953/54): the Meistermannschaft of the Staatsliga A champions 1953-54 (17 men as printed); coach Josef Uridil."
+  }
+]

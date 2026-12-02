@@ -51,7 +51,13 @@ public class MatchSimulator {
      *             the order the day's matches are played
      */
     public MatchSimulator(Futtoboru gameInstance, RandomSource root) {
-        this(gameInstance, root, MatchEngines.selected());
+        this(gameInstance, root, MatchEngines.forGame(playerClubIdOf(gameInstance.getCurrentGame())));
+    }
+
+    /** MATCH-02: the secretary's club, whose interval word follows his orders; null when he has none. */
+    private static Long playerClubIdOf(SaveGame game) {
+        Club mine = game != null ? game.getCurrentClub() : null;
+        return mine != null ? mine.getId() : null;
     }
 
     public MatchSimulator(Futtoboru gameInstance, RandomSource root, MatchEngine engine) {
@@ -137,7 +143,7 @@ public class MatchSimulator {
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(), weather,
                 neutral, match.getHomeSheet(), match.getAwaySheet(), match.getHomeInjuries(), match.getAwayInjuries(),
-                InjuryRules.current(), match.getEngineSnapshot());
+                InjuryRules.current(), match.getEngineSnapshot(), competitionDataId(currentGame, match));
         return new Replay(new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture),
                 new EcsMatchEngineAdapter(),
                 match.getSeed() != null ? RandomSource.seeded(match.getSeed()) : root.fork("match:" + matchKey), match);
@@ -161,9 +167,13 @@ public class MatchSimulator {
             return prepared;
         }
 
-        /** The match readied again from tick 0 with its saved orders queued (a new world each call). */
+        /**
+         * The match readied again from tick 0 with its saved orders queued (a new world each call), at the clock it
+         * was played at (E-19d: the saved tick profile; a match saved before it played at 30 Hz).
+         */
         public WatchedMatch start() {
             return adapter.replay(prepared.fixture, rng,
+                    com.rndmodgames.futtoboru.match.ecs.TickProfile.decode(match.getTickProfile()),
                     match.getOrders() == null ? java.util.List.of()
                             : com.rndmodgames.futtoboru.match.ecs.ai.MatchCommand.decode(match.getOrders()));
         }
@@ -182,6 +192,26 @@ public class MatchSimulator {
                     && o.awayScorerIds().equals(match.getAwayScorerIds())
                     && java.util.Objects.equals(o.eventLog(), match.getEventLog());
         }
+    }
+
+    /** E-19d: data id of the match's competition (null: a friendly, or a competition made without one). */
+    static String competitionDataId(SaveGame game, Match match) {
+        Long id = match.getCompetitionId();
+        if (id == null || game == null) {
+            return null;
+        }
+        for (List<com.rndmodgames.futtoboru.data.Competition> list : java.util.Arrays.asList(game.getAllLeagues(),
+                game.getAllCups())) {
+            if (list == null) {
+                continue;
+            }
+            for (com.rndmodgames.futtoboru.data.Competition c : list) {
+                if (c != null && id.equals(c.getId())) {
+                    return c.getDataId();
+                }
+            }
+        }
+        return null;
     }
 
     static String matchKeyOf(Match match) {
@@ -230,6 +260,8 @@ public class MatchSimulator {
         // G-01: the team sheets at kick-off, frozen on the match
         TeamSheet homeSheet = TeamSheets.kickOff(match, homeClub, true, currentGame, root);
         TeamSheet awaySheet = TeamSheets.kickOff(match, awayClub, false, currentGame, root);
+        // MD-01d: each AI secretary says his word to the men (no draws; it moves spirits on Monday, never the score)
+        com.rndmodgames.futtoboru.engine.morale.DressingRoomWord.atKickOff(match, homeClub, awayClub, currentGame);
 
         // G-02 (D19-3): men hurt during the match, on their own stream (the other draws stay the same); the engine
         // weighs them (the instant result: a passenger is worth less from his minute on, a man carried off nothing)
@@ -246,7 +278,8 @@ public class MatchSimulator {
         MatchWeather weather = MatchWeather.of(root,
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(),
-                weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules);
+                weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules,
+                null, competitionDataId(currentGame, match));
         return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture);
     }
 
@@ -256,6 +289,31 @@ public class MatchSimulator {
      */
     public MatchOutcome compute(Prepared p) {
         return engine.play(p.fixture, root.fork("match:" + p.matchKey));
+    }
+
+    /** MATCH-02: true when this simulator's engine is the instant result in two halves (an interval to stop at). */
+    public boolean hasInterval() {
+        return engine instanceof InstantMatchEngine;
+    }
+
+    /**
+     * MATCH-02: the instant result of a prepared match with the secretary's own word at the interval ({@code said};
+     * null: his standing order), on the same stream as {@link #compute}: the first half is the same draw for draw,
+     * only the second half follows the word. AI sides' words are theirs as ever.
+     */
+    public MatchOutcome computeWithWord(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said) {
+        return computeAtInterval(p, said, java.util.Map.of());
+    }
+
+    /**
+     * MATCH-03: as {@link #computeWithWord}, with the secretary's calls on his men hurt in the first half
+     * ({@code calls} by person id; a man not named gets the trainer's advice).
+     */
+    public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls) {
+        InstantMatchEngine instant = new InstantMatchEngine(
+                IntervalWords.hook(playerClubIdOf(currentGame), said, calls));
+        return instant.play(p.fixture, root.fork("match:" + p.matchKey));
     }
 
     /**
@@ -340,16 +398,26 @@ public class MatchSimulator {
             match.setHomeGoalMinutes(new java.util.ArrayList<>(outcome.homeGoalMinutes()));
             match.setAwayGoalMinutes(new java.util.ArrayList<>(outcome.awayGoalMinutes()));
         } else {
-            GoalMinutes.assign(match, root.fork("minutes:" + matchKey));
+            // MATCH-01: a result played in two halves puts each goal in its half
+            GoalMinutes.assign(match, outcome.halfTime(), root.fork("minutes:" + matchKey));
         }
         // E-17 (D19-9): every event, compact, for the ticker and the report (null from the instant engine)
         match.setEventLog(outcome.eventLog());
+        // MATCH-03: the injuries as the second half left them (the interval's call, a worsening), else as kicked off
+        match.setHomeInjuries(outcome.homeInjuries() != null ? outcome.homeInjuries() : p.fixture.homeInjuries());
+        match.setAwayInjuries(outcome.awayInjuries() != null ? outcome.awayInjuries() : p.fixture.awayInjuries());
+        // MATCH-02: the word each captain carried into the second half (the full-time line says whether it worked)
+        IntervalDecisions interval = outcome.interval();
+        match.setHomeIntervalWord(interval != null && interval.homeWord() != null ? interval.homeWord().name() : null);
+        match.setAwayIntervalWord(interval != null && interval.awayWord() != null ? interval.awayWord().name() : null);
         // F-12b: the team stats counted live (ball control, corners), so the result screen shows what was played
         match.setStats(outcome.stats());
         // F-06: ratings and the man of the match, from the events (or the result for an instant match)
         com.rndmodgames.futtoboru.engine.report.MatchRatings.apply(match, homeClub, awayClub);
         // F-07: what a "watch again" needs to rebuild the match: the engine version and the manager's orders
         match.setEngineVersion(outcome.eventLog() != null ? com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine.ENGINE_VERSION : null);
+        // E-19d: the clock it was played at, so "watch again" replays it at the same rate
+        match.setTickProfile(outcome.tickProfile());
         match.setOrders(outcome.orders());
         // F-07b: the exact engine inputs, so "watch again" never reads today's ratings
         match.setEngineSnapshot(outcome.engineSnapshot());

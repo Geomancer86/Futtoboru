@@ -1,0 +1,47 @@
+[
+  {
+    "club": "club-atletico-independiente",
+    "players": [
+      "jose-perez-1865",
+      "eduardo-commisso-1948",
+      "miguel-angel-lopez-1942",
+      "francisco-sa-1945",
+      "ricardo-pavoni-1943",
+      "aldo-rodriguez-1865",
+      "ruben-galvan-1952",
+      "ricardo-bochini-1954",
+      "agustin-balbuena-1945",
+      "percy-rojas-1949",
+      "daniel-bertoni-1955",
+      "alejandro-semenewicz-1949",
+      "luis-giribet-1865",
+      "osvaldo-carrica-1865",
+      "hugo-saggioratto-1865",
+      "jose-alberto-perez-1947",
+      "ricardo-ruiz-moreno-1865"
+    ],
+    "notes": "R-193: men printed in the XI or as substitutes of Intercontinental Cup 1974, first leg (not a full club squad). Season key follows the club's own season (1975). R-193: men printed in the XI or as substitutes of Intercontinental Cup 1974, second leg (not a full club squad). Season key follows the club's own season (1975). R-199: men printed in the XI or as substitutes of Copa Libertadores 1975 final, first leg; Copa Libertadores 1975 final, second leg; Copa Libertadores 1975 final, play-off (not a full club squad). Season key follows the club's own season (1975)."
+  },
+  {
+    "club": "union-espanola",
+    "players": [
+      "leopoldo-vallejos-1944",
+      "juan-machuca-1951",
+      "hugo-berly-1941",
+      "mario-soto-1933",
+      "antonio-arias-1944",
+      "ruben-palacios-1865",
+      "francisco-las-heras-1914",
+      "reinaldo-hoffmann-1865",
+      "alejandro-trujillo-1952",
+      "sergio-ahumada-1948",
+      "jorge-spedaletti-1947",
+      "eddio-inostroza-1946",
+      "luis-miranda-1865",
+      "leonardo-veliz-1945",
+      "mario-maldonado-1865",
+      "manuel-gaete-1865"
+    ],
+    "notes": "R-199: men printed in the XI or as substitutes of Copa Libertadores 1975 final, first leg; Copa Libertadores 1975 final, second leg; Copa Libertadores 1975 final, play-off (not a full club squad). Season key follows the club's own season (1975)."
+  }
+]

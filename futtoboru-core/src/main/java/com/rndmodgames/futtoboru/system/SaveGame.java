@@ -241,10 +241,14 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.AnnualMeetingRecord> annualMeetings = new ArrayList<>();
     /** BUG-12: the men the committee would sign for the player's club on 1 May, until he answers (optional). */
     private com.rndmodgames.futtoboru.data.SigningProposal proposedSignings;
+    /** RET-02e: how the player's club's retained list was settled at the last rollover (optional, saveVersion 3). */
+    private com.rndmodgames.futtoboru.data.RetainedSettlement retainedSettlement;
     /** FC-01a: the fixture offers clubs wrote, open and recently answered (optional, saveVersion 3). */
     private List<com.rndmodgames.futtoboru.data.FixtureOffer> fixtureOffers = new ArrayList<>();
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
     private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
+    /** CRAM-WORLD: the world options the career began with (WorldOptions keys; optional, saveVersion 3). */
+    private java.util.Map<String, String> world = new java.util.TreeMap<>();
 
     /**
      * Proposed Matches
@@ -384,6 +388,18 @@ public class SaveGame implements Serializable {
         }
     }
 
+    /** CRAM-WORLD: the world options this career was created with (never null; empty in older saves) */
+    public java.util.Map<String, String> getWorld() {
+        if (world == null) {
+            world = new java.util.TreeMap<>();
+        }
+        return world;
+    }
+
+    public void setWorld(java.util.Map<String, String> world) {
+        this.world = world;
+    }
+
     /** @return the seed of the game's root random source, or null before the game is made current */
     public Long getSeed() {
         return seed;
@@ -505,6 +521,15 @@ public class SaveGame implements Serializable {
 
     public void setProposedSignings(com.rndmodgames.futtoboru.data.SigningProposal proposedSignings) {
         this.proposedSignings = proposedSignings;
+    }
+
+    /** @return RET-02e: how the player's club's last retained list was settled, or null */
+    public com.rndmodgames.futtoboru.data.RetainedSettlement getRetainedSettlement() {
+        return retainedSettlement;
+    }
+
+    public void setRetainedSettlement(com.rndmodgames.futtoboru.data.RetainedSettlement retainedSettlement) {
+        this.retainedSettlement = retainedSettlement;
     }
 
     /** @return the unhappy men's requests (never null) */

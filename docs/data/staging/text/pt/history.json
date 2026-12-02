@@ -182,6 +182,550 @@
         "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Campos_El%C3%ADseos",
         "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(LPF)"
       ]
+    },
+    "andarahy-rio": {
+      "hook": "Um clube verde e branco do bairro do Andaraí, no Rio, que passou os anos 1910 e o início dos 1920 na primeira divisão carioca.",
+      "history": [
+        "O Andarahy Athletico Club foi fundado em 9 de novembro de 1909 no bairro do Andaraí, na zona norte do Rio de Janeiro; suas cores eram o verde e o branco e o mascote, o periquito. Foi campeão da segunda divisão em 1915 e depois venceu o Rio Cricket na prova eliminatória, ganhando lugar na primeira divisão da Liga Metropolitana.",
+        "Nas temporadas seguintes ficou no meio da tabela, em quinto ou sexto lugar em 1916 e 1917 e novamente em quinto em 1920. Depois da fusão das duas ligas cariocas, em 1937, o clube deixou o Campeonato Carioca; o América comprou seu campo em 1961 para construir o estádio Volney Braune."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Andarahy_Atl%C3%A9tico_Clube",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1915"
+      ]
+    },
+    "vasco-da-gama": {
+      "hook": "Um clube de remo português que foi campeão carioca com jogadores negros e operários e se recusou a dispensá-los.",
+      "history": [
+        "O Vasco da Gama foi fundado em 21 de agosto de 1898 no bairro da Saúde, no Rio de Janeiro, por 62 jovens imigrantes portugueses e descendentes, e leva o nome do quarto centenário da viagem de Vasco da Gama à Índia. Começou como clube de regatas, de preto e branco; o departamento de futebol veio em 26 de novembro de 1915, com a incorporação do Lusitânia Sport Club, e a primeira partida oficial, em 3 de maio de 1916, foi uma derrota por 10 a 1 para o Paladino na terceira divisão da LMSA.",
+        "O clube venceu a divisão inferior em 1922 e, no primeiro ano na elite, o Carioca de 1923 da LMDT, com um time na maioria negro e operário, os Camisas Negras. Em 1924 os clubes da Zona Sul deixaram a liga e fundaram a AMEA, que disse que o Vasco só poderia entrar se dispensasse doze jogadores negros; o presidente José Augusto Prestes recusou na «Resposta Histórica» e o Vasco ganhou o título da LMDT invicto naquele ano. Filiou-se à AMEA em 1925, mandando seus jogos no Andarahy. O estádio próprio, São Januário, foi inaugurado em 21 de abril de 1927, depois de dez meses de obras pagas por subscrição pública, e o clube voltou a ser campeão carioca em 1929."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Club_de_Regatas_Vasco_da_Gama"
+      ]
+    },
+    "sao-paulo-futebol-clube": {
+      "hook": "O clube nascido em 1930 de uma fusão que foi campeão paulista de 1931.",
+      "history": [
+        "O São Paulo Futebol Clube foi fundado em 25 de janeiro de 1930 pela fusão da AA das Palmeiras com muitos jogadores e alguns diretores do Paulistano, cujo departamento de futebol fechara em 1929. Mandava os jogos na Chácara da Floresta.",
+        "Foi campeão paulista de 1931 e vice nos primeiros campeonatos da APEA, em 1933 e 1934, mas em maio de 1935 os sócios aprovaram a fusão com o Clube de Regatas Tietê, que encerrou o departamento de futebol; antigos sócios reergueram o time e o clube foi refundado em 16 de dezembro de 1935."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/São_Paulo_Futebol_Clube",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1933_(APEA)"
+      ]
+    },
+    "portuguesa-sao-paulo": {
+      "hook": "O clube das cinco sociedades portuguesas, campeão da APEA em 1936.",
+      "history": [
+        "A Associação Portuguesa de Esportes foi fundada em 14 de agosto de 1920 no salão da Câmara Portuguesa de Commercio, na rua de São Bento, em São Paulo, pela fusão de cinco sociedades da colônia portuguesa: Luzíadas Futebol Club, Associação 5 de Outubro, Esporte Club Lusitano, Associação Atlética Marquês de Pombal e Portugal Marinhense. Tornou-se Associação Portuguesa de Desportos em 1940.",
+        "Foi campeã paulista da APEA em 1935 e em 1936, quando bateu o Ypiranga por 6 a 1 na final, o que lhe deu vaga no Campeonato Brasileiro de 1937 da FBF; em 10 de janeiro de 1937 goleou o Fluminense por 4 a 1 em casa, a primeira goleada da competição."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associação_Portuguesa_de_Desportos"
+      ]
+    },
+    "madureira-esporte-clube": {
+      "hook": "O Tricolor Suburbano, vice-campeão carioca da FMD em 1936.",
+      "history": [
+        "O Madureira Atlético Clube foi fundado em 16 de fevereiro de 1933 por comerciantes do bairro de Madureira, pela fusão do Fidalgo Football Club (cuja data, 8 de agosto de 1914, o clube adota como oficial) com o Magno Football Club, de 15 de agosto de 1913. Virou Madureira Esporte Clube na fusão de 12 de outubro de 1971.",
+        "Em 1936 venceu o primeiro turno do Campeonato Carioca da FMD e perdeu a série final para o Vasco da Gama; em 1937 foi segundo no primeiro turno, e em 5 de janeiro de 1938 bateu o Botafogo por 5 a 2 no campo da rua Domingos Lopes. As listras grená, azul e amarelo dão o apelido de Tricolor Suburbano."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Madureira_Esporte_Clube"
+      ]
+    },
+    "canto-do-rio-niteroi": {
+      "hook": "Um clube de Niterói admitido no Carioca em 1941.",
+      "history": [
+        "O Canto do Rio Foot-Ball Club foi fundado em 14 de novembro de 1913 em Niterói, na praia de Icaraí.",
+        "Entrou no Campeonato Carioca em 1941, com licença especial, e disputou-o até 1964; foi campeão niteroiense em 1945."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Canto_do_Rio_Foot-Ball_Club"
+      ]
+    },
+    "bonsucesso-rio": {
+      "hook": "Um clube da Leopoldina fundado em 1913.",
+      "history": [
+        "O Bonsucesso Futebol Clube foi fundado em 12 de outubro de 1913, na Zona da Leopoldina do Rio de Janeiro, e joga no campo Teixeira de Castro.",
+        "Terminou nas últimas posições do Campeonato Carioca de 1941 a 1945."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Bonsucesso_Futebol_Clube"
+      ]
+    },
+    "portuguesa-santista-santos": {
+      "hook": "A Briosa, clube português de Santos fundado em 1917.",
+      "history": [
+        "A Associação Atlética Portuguesa, a Portuguesa Santista, foi fundada em 20 de novembro de 1917, em Santos.",
+        "Foi um dos fundadores da Federação Paulista de Futebol, em 1941."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Portuguesa_Santista"
+      ]
+    },
+    "juventus-sao-paulo": {
+      "hook": "O Moleque Travesso da Mooca, fundado em 1924.",
+      "history": [
+        "O Clube Atlético Juventus foi fundado em 20 de abril de 1924, na Mooca, em São Paulo, e joga no Estádio da Rua Javari.",
+        "A melhor campanha do período no Paulista foi o quarto lugar em 1943."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Juventus"
+      ]
+    },
+    "jabaquara-atletico-clube-santos": {
+      "hook": "O Leão da Caneleira, nascido Hespanha em 1914.",
+      "history": [
+        "O Jabaquara Atlético Clube foi fundado em 15 de novembro de 1914, em Santos, como Hespanha Foot Ball Club, e joga no Estádio Espanha.",
+        "Teve o melhor ataque do Paulista de 1944 e enfrentou grave crise financeira em 1945."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Jabaquara_Atl%C3%A9tico_Clube"
+      ]
+    },
+    "olaria-rio": {
+      "hook": "O clube suburbano carioca que voltou à primeira divisão em 1947 e inaugurou seu estádio no mesmo ano.",
+      "history": [
+        "O Olaria nasceu em 1º de julho de 1915 como Olaria Futebol Clube, formado por jovens do bairro e imigrantes portugueses na casa do capitão Alfredo de Oliveira. Em 1920 passou a Olaria Atlético Clube e trocou o preto e branco pelo azul e branco, ganhando o apelido de Azulão.",
+        "Depois da unificação do futebol do Rio em 1937, o clube ficou fora da nova federação e a sua existência foi ameaçada. Voltou à primeira divisão em 1947, ano em que foi inaugurado o estádio da Rua Bariri, em 6 de abril, com um amistoso em que o Fluminense venceu o Vasco por 5 a 4. Sob a presidência de Álvaro da Costa Mello (1945-49), terminou o Carioca de 1947 em sexto lugar, empatado com 17 pontos."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Olaria_Atl%C3%A9tico_Clube",
+        "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1947"
+      ]
+    },
+    "xv-de-novembro-piracicaba": {
+      "hook": "O time de Piracicaba que, em 1949, foi o primeiro campeão da Segunda Divisão paulista a ser promovido.",
+      "history": [
+        "O XV de Piracicaba foi fundado em 15 de novembro de 1913, quando as famílias Pousa e Guerrini, que organizavam o futebol amador da cidade, fundiram seus times; o dentista e capitão da Guarda Nacional Carlos Wingeter aceitou a presidência com a condição de que o clube levasse o nome da data da Proclamação da República. Suas cores são o preto e o branco.",
+        "Em 1948 a Segunda Divisão paulista passou de 14 para 43 clubes e o XV foi campeão, batendo Linense e Rio Pardo na fase final e o Lins por 5 a 1 na decisão; o título trouxe o acesso. Estreou na primeira divisão em 1949 e terminou em oitavo lugar, com 22 pontos em 22 jogos."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_XV_de_Novembro_(Piracicaba)",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1949"
+      ]
+    },
+    "sport-club-internacional-porto-alegre": {
+      "hook": "O time de Porto Alegre do Rolo Compressor, que conquistou oito campeonatos gaúchos em nove anos na década de 1940.",
+      "history": [
+        "O Internacional foi fundado em 4 de abril de 1909, em Porto Alegre, por Henrique Poppe Leão e seus irmãos Luiz Madeira e José Eduardo Poppe, e joga de vermelho e branco. Seu primeiro título estadual veio em 1927 e o segundo em 1934.",
+        "Entre 1940 e 1948 o seu time ofensivo, apelidado de Rolo Compressor, conquistou oito campeonatos gaúchos em nove anos; jogava no Estádio dos Eucaliptos, inaugurado em 1931. Adãozinho e Nena, do clube, estiveram na seleção brasileira da Copa do Mundo de 1950."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Sport_Club_Internacional"
+      ]
+    },
+    "sport-lisboa-e-benfica": {
+      "hook": "Um clube vermelho e branco de 1904 que ganhou sete campeonatos até 1950.",
+      "history": [
+        "O Benfica nasceu como Sport Lisboa, fundado em 28 de fevereiro de 1904 numa reunião na Farmácia Franco, em Lisboa, e a 13 de setembro de 1908 incorporou o Grupo Sport Benfica para se tornar Sport Lisboa e Benfica. Joga de vermelho e branco e passou de campos alugados ao seu Estádio das Amoreiras em 1925, e em 1940 ao Campo Grande arrendado.",
+        "Ganhou o Campeonato de Portugal em 1930, 1931 e 1935, a Primeira Liga sete vezes entre 1935-36 e 1949-50 e a Taça de Portugal em 1940, 1943, 1944 e 1949."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/S.L._Benfica",
+        "https://pt.wikipedia.org/wiki/Est%C3%A1dio_das_Amoreiras",
+        "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+      ]
+    },
+    "sporting-clube-de-portugal": {
+      "hook": "Um clube verde e branco de 1906 e os Cinco Violinos dos anos quarenta.",
+      "history": [
+        "O Sporting Clube de Portugal data a fundação de 1 de julho de 1906, depois de José Alvalade e outros deixarem um clube por causa de uma disputa e formarem o Campo Grande Sporting Clube. Joga de camisola às riscas verdes e brancas, usou o Campo Grande até 1937 e depois o Estádio do Lumiar até à abertura do Estádio José Alvalade em 1956.",
+        "Ganhou o Campeonato de Portugal em 1923, 1934, 1936 e 1938, o primeiro campeonato em 1940-41 com József Szabó e mais quatro até 1949; a sua linha avançada de Peyroteo, Travassos, Albano, Jesus Correia e Vasques ficou conhecida como os Cinco Violinos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sporting_CP",
+        "https://pt.wikipedia.org/wiki/Est%C3%A1dio_do_Lumiar"
+      ]
+    },
+    "futebol-clube-do-porto": {
+      "hook": "Um clube azul e branco de 1893, do Porto, primeiro campeão da Primeira Liga.",
+      "history": [
+        "O Futebol Clube do Porto foi fundado a 28 de setembro de 1893 como Foot-Ball Club do Porto, por António Nicolau de Almeida, comerciante de vinho do Porto. Joga às riscas azuis e brancas e deixou o Campo da Rainha pelo Campo da Constituição em 1913, onde ficou até à inauguração do Estádio das Antas a 28 de maio de 1952.",
+        "Ganhou o Campeonato de Portugal em 1922, 1925, 1932 e 1937 e foi o primeiro campeão da Primeira Liga em 1934-35, juntando os títulos de 1938-39 e 1939-40."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Porto",
+        "https://pt.wikipedia.org/wiki/Campo_da_Constitui%C3%A7%C3%A3o"
+      ]
+    },
+    "clube-de-futebol-os-belenenses": {
+      "hook": "Um clube azul de Belém, o primeiro fora dos três grandes a ganhar o campeonato.",
+      "history": [
+        "O Clube de Futebol Os Belenenses foi fundado a 23 de setembro de 1919 no bairro lisboeta de Belém e joga de azul. A partir de 1928 jogou no Campo das Salésias, que trocou pelo Estádio do Restelo em 1956.",
+        "Ganhou o Campeonato de Portugal em 1927, 1929 e 1933, a Taça de Portugal em 1942 e, em 1945-46, o campeonato por um ponto, o primeiro clube fora de Benfica, Porto e Sporting a consegui-lo."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.F._Os_Belenenses",
+        "https://pt.wikipedia.org/wiki/Campo_das_Sal%C3%A9sias"
+      ]
+    },
+    "associacao-academica-de-coimbra": {
+      "hook": "Os estudantes de Coimbra, vencedores da primeira Taça de Portugal.",
+      "history": [
+        "A Académica de Coimbra foi fundada a 3 de novembro de 1887 como organização de estudantes em Coimbra e tem a alcunha de Briosa. Chegou à final do Campeonato de Portugal de 1923 na sua estreia na competição, derrotada por 3-0 pelo Sporting em Faro.",
+        "Em 1939 venceu a primeira Taça de Portugal, por 4-3 ao Benfica, no Campo das Salésias."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Acad%C3%A9mica_de_Coimbra_%E2%80%93_O.A.F."
+      ]
+    },
+    "vitoria-futebol-clube-setubal": {
+      "hook": "Um clube de Setúbal que jogou a primeira Liga de 1934-35.",
+      "history": [
+        "O Vitória Futebol Clube, de Setúbal, foi fundado a 20 de novembro de 1910 como Sport Victoria, a partir do antigo Bonfim Foot-Ball Club. Participou no primeiro Campeonato da Liga em 1934-35.",
+        "Perdeu a final do Campeonato de Portugal de 1927 para o Belenenses e a final da Taça de Portugal de 1943 para o Benfica."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vit%C3%B3ria_F.C."
+      ]
+    },
+    "atletico-clube-de-portugal": {
+      "hook": "Um clube lisboeta de 1942 nascido de duas equipas de Alcântara.",
+      "history": [
+        "O Atlético Clube de Portugal foi fundado a 18 de setembro de 1942 em Alcântara, Lisboa, pela fusão do Carcavelinhos Football Club com a União Foot-Ball Lisboa. Joga no Estádio da Tapadinha.",
+        "Terminou em terceiro na primeira divisão em 1943-44 e perdeu as finais da Taça de Portugal de 1946 e 1949, para o Sporting e o Benfica."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Clube_de_Portugal"
+      ]
+    },
+    "gd-estoril-praia": {
+      "hook": "Um clube amarelo e azul de 1939, do Estoril.",
+      "history": [
+        "O Grupo Desportivo Estoril Praia foi fundado a 17 de maio de 1939 no Estoril como Grupo Desportivo Estoril Plage e joga de amarelo e azul, pelo sol e pelo Atlântico.",
+        "Perdeu a final da Taça de Portugal de 1944 por 8-0 com o Benfica e terminou em quarto na Primeira Divisão em 1947-48, com 36 pontos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/G.D._Estoril_Praia"
+      ]
+    },
+    "sporting-clube-olhanense": {
+      "hook": "O clube algarvio que ganhou o Campeonato de Portugal de 1924.",
+      "history": [
+        "O Sporting Clube Olhanense foi fundado a 27 de abril de 1912 em Olhão, no Algarve.",
+        "Ganhou o Campeonato de Portugal em 1924, ao vencer o Porto por 4-2 em Lisboa, e perdeu a final da Taça de Portugal de 1945 por 1-0 com o Sporting."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/S.C._Olhanense"
+      ]
+    },
+    "club-sport-maritimo": {
+      "hook": "O clube do Funchal que ganhou o Campeonato de Portugal de 1926.",
+      "history": [
+        "O Club Sport Marítimo foi fundado a 20 de setembro de 1910 no Funchal, Madeira, por Cândido Fernandes de Gouveia, e joga de vermelho e verde, as cores da nova bandeira republicana.",
+        "Ganhou o Campeonato de Portugal em 1926, ao vencer o Belenenses por 2-0 no Porto."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/C.S._Mar%C3%ADtimo"
+      ]
+    },
+    "futebol-clube-barreirense": {
+      "hook": "Um clube do Barreiro que perdeu duas finais nacionais.",
+      "history": [
+        "O Futebol Clube Barreirense foi fundado a 11 de abril de 1911 e joga no Campo da Verderena.",
+        "Perdeu a final do Campeonato de Portugal em 1930 para o Benfica e em 1934 para o Sporting, ambas no prolongamento."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/F.C._Barreirense"
+      ]
+    },
+    "carcavelinhos-football-club": {
+      "hook": "O clube de Alcântara que ganhou o Campeonato de Portugal de 1928.",
+      "history": [
+        "O Carcavelinhos Football Club foi fundado a 14 de fevereiro de 1912 em Alcântara, Lisboa, e inaugurou o Campo da Tapadinha a 27 de junho de 1926.",
+        "Ganhou o Campeonato de Portugal em 1928, ao vencer o Sporting por 3-1 na final, e a 18 de setembro de 1942 fundiu-se com a União Foot-Ball Lisboa para formar o Atlético Clube de Portugal."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carcavelinhos_F.C."
+      ]
+    },
+    "vitoria-sport-clube-guimaraes": {
+      "hook": "O clube de Guimarães que chegou à final da Taça no primeiro ano na primeira divisão.",
+      "history": [
+        "O Vitória Sport Clube, de Guimarães, conta a fundação desde 22 de setembro de 1922, embora alguns recuem a origem a equipas de estudantes de 1913, e tem a alcunha de Os Branquinhos.",
+        "Promovido à primeira divisão em 1941, chegou à final da Taça de Portugal na primeira época e perdeu por 2-0 com o Belenenses."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vit%C3%B3ria_S.C."
+      ]
+    },
+    "boavista-futebol-clube": {
+      "hook": "O clube axadrezado do Porto, fundado por dois irmãos ingleses em 1903.",
+      "history": [
+        "O Boavista Futebol Clube foi fundado a 1 de agosto de 1903 no oeste do Porto pelos irmãos ingleses Harry e Dick Lowe. Vestiu primeiro de preto e adotou os quadrados pretos e brancos em 1933, daí Os Axadrezados.",
+        "Ganhou o primeiro campeonato da Associação de Futebol do Porto em 1913-14 e alternou entre a primeira e a segunda divisão nos anos trinta e quarenta."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boavista_F.C."
+      ]
+    },
+    "casa-pia-atletico-clube": {
+      "hook": "Um clube lisboeta da Casa Pia, com quatro homens no primeiro jogo internacional de Portugal.",
+      "history": [
+        "O Casa Pia Atlético Clube foi oficialmente fundado a 3 de julho de 1920 em Lisboa, por iniciativa de Cândido de Oliveira e outros, embora uma equipa da escola da Casa Pia jogasse desde 1893.",
+        "Quatro dos seus jogadores, entre eles Cândido de Oliveira, participaram no primeiro jogo internacional de Portugal, a 18 de dezembro de 1921, uma derrota por 3-1 com a Espanha. Jogou uma só época na primeira divisão, a de 1938-39."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Casa_Pia_A.C."
+      ]
+    },
+    "ponte-preta-campinas": {
+      "hook": "A Macaca de Campinas, o clube mais antigo do interior paulista.",
+      "history": [
+        "A Associação Atlética Ponte Preta foi fundada em 11 de agosto de 1900 em Campinas; pela versão contada na página do clube, numa reunião em um terreno baldio sob duas paineiras, que a própria página chama de lenda romântica. Seu primeiro presidente foi Pedro Vieira da Silva. Conquistou o Campeonato Campineiro de 1912 e a segunda divisão do Paulista em 1927 e 1933, e em 1946 a Campanha dos Tijolos arrecadou 250 mil tijolos em dois meses para o estádio, hoje o Moisés Lucarelli. Moysés Lucarelli é apontado como criador da Lei do Acesso do futebol paulista, em vigor desde 1948. Em 1951 venceu o Campeonato Paulista do Interior e em 1952 foi o primeiro clube do interior a contratar estrangeiros, os uruguaios Cabreira e Raul Dias."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Ponte_Preta"
+      ]
+    },
+    "guarani-campinas": {
+      "hook": "O Bugre de Campinas, que inaugurou o Brinco de Ouro vencendo o Palmeiras em 1953.",
+      "history": [
+        "O Guarani foi fundado em 2 de abril de 1911 em Campinas como Guarany Foot-Ball Club por doze jovens reunidos na Praça Carlos Gomes; a página diz que a reunião foi em 1.º de abril e que a data foi adiada para evitar brincadeiras do dia da mentira. O nome vem da ópera Il Guarany, de Carlos Gomes. O primeiro estádio foi inaugurado em 15 de julho de 1923 com vitória por 1 a 0 sobre o Paulistano. O clube profissionalizou-se em 1947, venceu a segunda divisão em 1949, tornando-se o segundo clube do interior na elite do estado, e em 31 de maio de 1953 inaugurou o Estádio Brinco de Ouro da Princesa com vitória por 3 a 1 sobre o Palmeiras."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Guarani_Futebol_Clube"
+      ]
+    },
+    "xv-de-novembro-jau": {
+      "hook": "O Galo da Comarca verde e amarelo de Jaú, na elite paulista de 1952 a 1958.",
+      "history": [
+        "O Esporte Clube XV de Novembro foi fundado em 15 de novembro de 1924 por José Piragine Sobrinho e Herminio Cappabianca, que o batizaram em homenagem à Proclamação da República; é conhecido como Galo da Comarca e veste verde e amarelo.",
+        "Amador por duas décadas, profissionalizou-se em 1948 e foi campeão da Segunda Divisão paulista em 1951 ao vencer o Jabaquara na final. Passou cerca de oito anos na primeira divisão: em 1955 ficou em sétimo e em 1958 em 18.º, e caiu em 1959. Em 1953 empatou em 2 a 2 em casa e em 4 a 4 no Maracanã com o Flamengo, em amistosos."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_XV_de_Novembro_(Ja%C3%BA)"
+      ]
+    },
+    "esporte-clube-bahia": {
+      "hook": "O clube de Salvador que foi o primeiro campeão nacional do Brasil, em 1959.",
+      "history": [
+        "O Bahia foi fundado em 1º de janeiro de 1931, em Salvador, por ex-jogadores do Clube Bahiano de Tênis e da Associação Atlética da Bahia, cujos departamentos de futebol tinham sido fechados em 1930. O jovem médico Waldemar Costa foi o primeiro presidente, e as cores unem o azul, o branco e o vermelho.",
+        "O clube conquistou o Campeonato Baiano todos os anos de 1958 a 1962 e, em 1959, a Taça Brasil, primeiro campeão nacional do país. Foi o primeiro clube brasileiro a disputar a Copa Libertadores (1960, eliminado pelo San Lorenzo) e perdeu as finais da Taça Brasil de 1961 e 1963 para o Santos, a segunda por 8 a 0 no agregado."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_Bahia"
+      ]
+    },
+    "sport-club-do-recife": {
+      "hook": "O clube do Recife fundado por um pernambucano formado em Cambridge, cujo leão-mascote data de 1919.",
+      "history": [
+        "O Sport Club do Recife foi fundado em 13 de maio de 1905, no salão da Associação dos Empregados do Comércio do Recife, por Guilherme de Aquino Fonseca, um pernambucano que estudara em Cambridge. A primeira partida, em 22 de junho de 1905, foi um empate por 2 a 2 com o English Eleven; as cores são o preto e o vermelho.",
+        "Depois de conquistar o troféu Leão do Norte, em Belém, em 1919, o clube adotou o leão como mascote. Tinha 19 títulos pernambucanos até 1962 e joga na Ilha do Retiro desde 1937. Entre 1963 e 1968 foi vice-campeão do Náutico seis vezes seguidas."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Sport_Club_do_Recife"
+      ]
+    },
+    "clube-nautico-capibaribe": {
+      "hook": "O clube de regatas do Recife que virou potência do futebol, com seis títulos pernambucanos seguidos a partir de 1963.",
+      "history": [
+        "A data oficial de fundação do Náutico é 7 de abril de 1901, no Recife, embora o clube tenha nascido em 1898 como Club Náutico do Recife, da união de dois grupos de remo. João Victor da Cruz Alfarra liderou o grupo e Antônio Dias Ferreira presidiu a reunião de fundação; as cores são o vermelho e o branco.",
+        "O clube conquistou o primeiro título estadual em 1934, ao vencer o Santa Cruz em jogo único, e depois os de 1939, 1945, 1950-52, 1954 e 1960. De 1963 a 1968 venceu seis seguidos, com o Sport vice a cada vez. Em 1966 ganhou a zona Norte-Nordeste da Taça Brasil e bateu o Santos por 5 a 3 no Pacaembu. Joga nos Aflitos."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_N%C3%A1utico_Capibaribe"
+      ]
+    },
+    "santa-cruz-futebol-clube": {
+      "hook": "O clube do Recife fundado em 1914 por garotos de 14 a 16 anos no pátio de uma igreja.",
+      "history": [
+        "O Santa Cruz foi fundado em 3 de fevereiro de 1914, na Rua da Mangueira nº 2, no bairro da Boa Vista, no Recife, por volta das sete da noite, por garotos de 14 a 16 anos que jogavam no pátio da Igreja de Santa Cruz. José Luiz Vieira foi o primeiro presidente; as primeiras cores foram o preto e o branco, e o vermelho foi acrescentado em 1915.",
+        "O clube conquistou o primeiro título pernambucano em 13 de dezembro de 1931 (2 a 0 no Torre) e outros em 1935, 1940, 1946, 1947 e 1957 (3 a 2 no Sport, em 16 de março). A cidade concedeu ao clube a posse definitiva do terreno do Arruda em 1954 e as obras começaram em 1965; o Estádio José do Rego Maciel foi inaugurado em 4 de julho de 1972, com um 0 a 0 contra o Flamengo."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Santa_Cruz_Futebol_Clube"
+      ]
+    },
+    "cruzeiro-esporte-clube": {
+      "hook": "O clube de Belo Horizonte da colônia italiana, Palestra Itália até 1942, campeão da Taça Brasil em 1966.",
+      "history": [
+        "O Cruzeiro foi fundado em 2 de janeiro de 1921, em Belo Horizonte, por esportistas da colônia italiana, como Società Sportiva Palestra Itália, com o verde, o branco e o vermelho da bandeira da Itália; até 1925 só aceitou sócios de origem italiana. Foi campeão mineiro em 1928, 1929 e 1930.",
+        "Um decreto de 30 de janeiro de 1942 proibiu nomes ligados às nações inimigas; depois do provisório Palestra Mineiro, o clube aprovou em 7 de outubro de 1942 o nome Cruzeiro Esporte Clube, em referência ao Cruzeiro do Sul. Foi campeão estadual em 1943-45 e 1965 e, em 1966, conquistou o primeiro título nacional, a Taça Brasil, ao vencer o Santos por 6 a 2 no Mineirão e 3 a 2 no Pacaembu, depois de estar perdendo por 2 a 0."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Cruzeiro_Esporte_Clube"
+      ]
+    },
+    "jorge-wilstermann-cochabamba": {
+      "hook": "O clube de Cochabamba dos funcionários do Lloyd Aéreo Boliviano, quatro vezes campeão boliviano seguido a partir de 1957.",
+      "history": [
+        "O Jorge Wilstermann foi fundado em Cochabamba em 1949 por cerca de 23 funcionários da companhia aérea Lloyd Aéreo Boliviano (LAB), com Justo Mancilla como primeiro presidente; as fontes divergem entre 14 de setembro e 24 de novembro. Foi primeiro o Club Deportivo LAB e, em 1953, adotou o nome de Jorge Wilstermann, o primeiro piloto comercial boliviano. As cores são camisa vermelha e calção azul.",
+        "O clube foi campeão boliviano em 1957, 1958, 1959 e 1960. Na primeira partida da história da Copa Libertadores, em 19 de abril de 1960, perdeu por 7 a 1 para o Peñarol; em 1961 venceu o Independiente Santa Fe por 3 a 2 em casa, mas perdeu a volta e foi eliminado no sorteio da moeda. Joga no Estádio Félix Capriles, em Cochabamba."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Jorge_Wilstermann"
+      ]
+    },
+    "gremio-porto-alegre": {
+      "hook": "O clube de Porto Alegre que dominou o Rio Grande do Sul nos anos 1960.",
+      "history": [
+        "O Grêmio foi fundado em 15 de setembro de 1903 no Salão Grau, restaurante de um hotel no centro de Porto Alegre, numa reunião de 32 homens; a página cita Cândido Dias da Silva, que trouxe uma bola de couro à cidade. Veste azul, preto e branco e joga no Olímpico desde 1954.",
+        "Foi campeão gaúcho todos os anos de 1962 a 1968, conquistou invicto o Sul-Brasileiro de 1962 e chegou às semifinais da Taça Brasil em 1963 e 1967. Em 1967 ficou em quarto lugar no quadrangular final do Torneio Roberto Gomes Pedrosa."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Gr%C3%AAmio_Foot-Ball_Porto_Alegrense"
+      ]
+    },
+    "fortaleza-esporte-clube": {
+      "hook": "O clube cearense que chegou à final da Taça Brasil de 1968.",
+      "history": [
+        "O Fortaleza foi fundado em 18 de outubro de 1918 por um grupo liderado por Alcides Santos e adotou o azul, branco e vermelho da bandeira francesa, primeiro em listras verticais e, a partir dos anos 1930, horizontais. Conquistou o Campeonato Cearense 22 vezes até 1969.",
+        "Em 1968 chegou à final da Taça Brasil, eliminando o Náutico na semifinal, mas perdeu para o Botafogo depois de empatar por 2 a 2 em casa. Em 1970 foi campeão do Torneio Norte-Nordeste."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Fortaleza_Esporte_Clube"
+      ]
+    },
+    "atletico-mineiro": {
+      "hook": "Clube de Belo Horizonte, vencedor do primeiro Campeonato Brasileiro em 1971.",
+      "history": [
+        "O Atlético Mineiro foi fundado em 25 de março de 1908 em Belo Horizonte, por um grupo de estudantes de classe média, com o nome de Athlético Mineiro Football Club. Suas cores são o preto e o branco e seu apelido é Galo. O primeiro estádio, o Antônio Carlos, foi inaugurado em 30 de maio de 1929 e foi o primeiro de Minas Gerais com iluminação elétrica.",
+        "Sob o comando de Telê Santana, o clube venceu o primeiro Campeonato Brasileiro em 1971, à frente do São Paulo e do Botafogo, com Dario artilheiro com 15 gols. Em 1972 disputou a Copa Libertadores num grupo com São Paulo, Olimpia e Cerro Porteño e terminou em último, com quatro pontos."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Mineiro",
+        "https://en.wikipedia.org/wiki/1971_Campeonato_Brasileiro_S%C3%A9rie_A",
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1972"
+      ]
+    },
+    "clube-atletico-bragantino": {
+      "hook": "Clube de Bragança Paulista, campeão paulista em 1990.",
+      "history": [
+        "O Bragantino venceu o Campeonato Paulista de 1990, seu primeiro título, empatando em 1 a 1 duas vezes com o Novorizontino na final e ficando com a taça pela melhor campanha.",
+        "No mesmo ano terminou em sexto lugar na primeira fase do Campeonato Brasileiro."
+      ]
+    },
+    "criciuma-esporte-clube": {
+      "hook": "O tigre de Santa Catarina, cuja Copa do Brasil de 1991 o levou à Libertadores.",
+      "history": [
+        "O Criciúma Esporte Clube foi fundado em 13 de maio de 1947, na Praça Nereu Ramos, em Criciúma (SC), por um grupo de jovens do centro da cidade, a maioria com 18 anos, com o nome de Comerciário Esporte Clube. Adotou o nome atual em 2 de abril de 1978. Joga de amarelo, preto e branco e é conhecido como Tigre.",
+        "Seu grande ano foi 1991, quando conquistou a Copa do Brasil, o único clube catarinense a vencê-la. A vaga levou o clube à Copa Libertadores de 1992, em que chegou às quartas de final. Seu estádio é o Heriberto Hülse, inaugurado em 16 de outubro de 1955."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Crici%C3%BAma_Esporte_Clube"
+      ]
+    },
+    "coritiba-foot-ball-club": {
+      "hook": "O Coxa de Curitiba, único clube paranaense campeão do Campeonato Brasileiro (1985).",
+      "history": [
+        "O Coritiba Foot Ball Club foi fundado em Curitiba (PR) por descendentes de imigrantes alemães. O quadro de informações dá 12 de outubro de 1909, quando Frederico \"Fritz\" Essenfelder, que levara uma bola ao Teuto Brasilianischer Turnverein zu Curitiba em julho de 1909, convocou uma reunião no antigo Teatro Hauer; a página também traz 30 de janeiro de 1910 e 27 de outubro de 1909 para a fundação com o nome de Coritibano Foot Ball Club e não as concilia. Na primeira assembleia, em 21 de abril de 1910, com João Viana Seiler como presidente, o nome passou a Coritiba, porque Coritibano já era o de um clube social da cidade. Joga de verde e branco e é conhecido como Coxa.",
+        "Seu grande ano foi 1985, único título do clube na Série A do Campeonato Brasileiro; também conquistou a Série B (2007, 2010, 2025) e 39 campeonatos estaduais. Em 1995 foi vice-campeão da Série B e voltou à primeira divisão, e em 1998 terminou o Brasileirão em sexto lugar, após ser eliminado pela Portuguesa no mata-mata. Seu estádio é o Major Antônio Couto Pereira, inaugurado em 1932 com o nome de Belfort Duarte."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Coritiba_Foot_Ball_Club"
+      ]
+    },
+    "goias-esporte-clube": {
+      "hook": "O Verdão de Goiânia, tricampeão goiano de 1996 a 1998.",
+      "history": [
+        "O Goiás Esporte Clube foi fundado em 6 de abril de 1943, em Goiânia, idealizado pelos irmãos Carlos e Lino Barsi; a página diz que a fundação foi na calçada, sob um poste de iluminação do centro, sem se entender sobre a rua (rua 23 ou rua 7). Sua primeira partida foi contra o Atlético Goianiense, com camisas doadas pelo América Mineiro. Joga de verde e branco e é conhecido como Verdão.",
+        "O clube nunca ganhou a Série A (o terceiro lugar de 2005 é sua melhor colocação), mas conquistou a Série B (1999, 2012) e 29 campeonatos estaduais, entre eles 1996, 1997 e 1998 seguidos. Em 1995 ficou entre os oito melhores do Brasileiro e inaugurou o estádio da Serrinha, em amistoso contra o Kashima Antlers; em 1996 perdeu a semifinal do Brasileiro para o Grêmio, futuro campeão."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Goiás_Esporte_Clube"
+      ]
+    },
+    "parana-clube": {
+      "hook": "O Tricolor da Vila Capanema, nascido em 1989 de uma fusão e campeão estadual de 1993 a 1997.",
+      "history": [
+        "O Paraná Clube foi fundado em Curitiba em 19 de dezembro de 1989, pela fusão do Colorado Esporte Clube com o Esporte Clube Pinheiros. As conversas da fusão já corriam em 1988 e, numa reunião de setembro de 1988, seis homens, três de cada clube, aprovaram o nome, as cores e a camisa. Sua torcida o chama de Tricolor e seu estádio é a Vila Capanema, o Estádio Durival Britto e Silva.",
+        "Foi campeão da Série B em 1992 e do Campeonato Paranaense em 1991, 1993, 1994, 1995, 1996, 1997 e 2006. De 1995 a 1997 foram três títulos estaduais seguidos, os dois primeiros por 1 a 0 sobre o Coritiba. Em 1998 perdeu a sequência estadual, terminou em terceiro e escapou do rebaixamento na última rodada, ao vencer o Flamengo."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Paraná_Clube"
+      ]
+    },
+    "esporte-clube-juventude": {
+      "hook": "O Papo de Caxias do Sul, campeão gaúcho invicto em 1998.",
+      "history": [
+        "O Esporte Clube Juventude foi fundado em Caxias do Sul (RS) em 29 de junho de 1913, como Sport Club Foot Ball Juventude; a ata de fundação foi escrita em 10 de julho e assinada por 35 sócios, com Antônio Chiaradia Neto como primeiro presidente. Joga de verde e branco, é conhecido como Papo e atua no Estádio Alfredo Jaconi, inaugurado em 23 de março de 1975 com um jogo contra o Flamengo.",
+        "Foi campeão da Série B em 1994 e do Campeonato Gaúcho em 1998, invicto, com Lori Sandri, após vencer por 3 a 1 no Jaconi e empatar em 0 a 0 com o Internacional no Beira-Rio, título que, segundo a página, encerrou um jejum de 59 anos para clubes do interior. Em 1997 foi o quinto colocado da Série A, sua melhor posição no Brasileirão desde a estreia em 1977, e em 1999 conquistou a Copa do Brasil."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_Juventude"
+      ]
+    },
+    "club-athletico-paranaense": {
+      "hook": "O Furacão de Curitiba, nascido em 1924 da fusão de International e América.",
+      "history": [
+        "O Club Athletico Paranaense foi fundado em Curitiba em 26 de março de 1924, pela fusão do International Foot-Ball Club com o América Futebol Clube do Paraná. Joga de vermelho e preto, é conhecido como Furacão e atua na Arena da Baixada, totalmente reconstruída e reinaugurada em 1999.",
+        "Conquistou o Campeonato Brasileiro Série A em 2001 e foi vice em 2004, e mais tarde a Copa do Brasil em 2019. Na parte lida, a página não traz fatos dos anos de 1995 a 1998."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Club_Athletico_Paranaense"
+      ]
+    },
+    "esporte-clube-vitoria": {
+      "hook": "O Leão da Barra de Salvador, fundado em 1899 como clube de críquete.",
+      "history": [
+        "O Esporte Clube Vitória foi fundado em Salvador (BA) em 13 de maio de 1899, como Club de Cricket Victoria, por dezenove jovens do bairro da Vitória; Artêmio Valente foi seu primeiro presidente e a primeira reunião ocorreu na casa dos irmãos Arthêmio e Arthur Valente. Passou a Sport Club Victoria quando o futebol e outros esportes foram incluídos e adotou o nome atual em 1946. Joga de preto e vermelho e é conhecido como Leão da Barra.",
+        "Foi campeão baiano em 1995, 1996 e 1997 e, em 1997, conquistou a Copa do Nordeste. Seu estádio é o Manoel Barradas, inaugurado em 11 de novembro de 1986."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Esporte_Clube_Vitória"
+      ]
+    },
+    "america-futebol-clube-minas-gerais": {
+      "hook": "O Coelho de Belo Horizonte, decacampeão mineiro seguido de 1916 a 1925.",
+      "history": [
+        "O América Futebol Clube foi fundado em Belo Horizonte em 30 de abril de 1912, como América Foot-ball Club, por um grupo de jovens da elite mineira; a página cita dezoito deles, entre eles Ademar Meira, Afonso Silviano Brandão e Francisco Bueno Brandão, e diz que o clube preserva o mesmo nome e escudo desde a criação. Joga de verde e branco (o preto veio em 1913) e é conhecido como Coelho. Seu estádio é o Independência, inaugurado em 1950.",
+        "Foi campeão mineiro dez vezes seguidas, de 1916 a 1925, e 16 no total. Em 1997 conquistou a Série B e, em 1998, terminou em 21º na Série A e foi rebaixado de novo."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/América_Futebol_Clube_(Minas_Gerais)"
+      ]
+    },
+    "america-futebol-clube-rio-grande-do-norte": {
+      "hook": "O Mecão de Natal, campeão da Copa do Nordeste em 1998.",
+      "history": [
+        "O América Futebol Clube foi fundado em Natal (RN) em 14 de julho de 1915, como America Foot Ball Club, na casa do juiz Joaquim Homem de Siqueira, na Cidade Alta; cerca de 28 fundadores são citados em parte. Começou de azul e branco e depois adotou o vermelho e branco, e é conhecido como Mecão.",
+        "Em 1996 foi campeão estadual e vice da Série B, o que o levou de volta à Série A depois de 13 anos; foi 16º em 1997 e 24º, rebaixado, em 1998. Em 1998 conquistou a Copa do Nordeste, 3 a 1 sobre o Vitória na final, após perder a ida por 2 a 1 fora de casa."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/América_Futebol_Clube_(Rio_Grande_do_Norte)"
+      ]
+    },
+    "paysandu-sport-club": {
+      "hook": "O Papão de Belém, fundado em 1914 por membros do Norte Club.",
+      "history": [
+        "O Paysandu Sport Club foi fundado em Belém (PA) em 2 de fevereiro de 1914, por membros do Norte Club, 42 dos quais se reuniram na casa de Abelardo Leão Conduru; Hugo Leão liderou o movimento e Deodoro de Mendonça foi o primeiro presidente eleito. Chamou-se primeiro Paysandu Foot-Ball Club, nome proposto por Hugo Leão, e passou a Sport Club por voto da assembleia em 19 de fevereiro de 1914. É conhecido como Papão e joga no Curuzu e no Mangueirão.",
+        "Foi campeão da Série B em 1991 e 2001 e da Copa dos Campeões em 2002. Na parte lida, a página não traz fatos dos anos de 1995 a 1998."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Paysandu_Sport_Club"
+      ]
+    },
+    "uniao-sao-joao-esporte-clube": {
+      "hook": "O Verdão de Araras, fundado em 1981 pelo dono de uma usina de açúcar.",
+      "history": [
+        "O União São João Esporte Clube foi fundado em 14 de janeiro de 1981 por Hermínio Ometto, dono da Usina São João, e tem sede em Araras (SP). Joga de verde e branco, cores escolhidas para representar a cana e o açúcar, e é conhecido como Verdão de Araras. Seu estádio é o Doutor Hermínio Ometto, inaugurado em 18 de maio de 1988.",
+        "Foi campeão da Série C em 1988 e da Série B em 1996, o que o levou à Série A, e foi rebaixado de novo ao fim da temporada seguinte. Em 1997 Rogério Ceni, goleiro do São Paulo, marcou seu primeiro gol como profissional em seu estádio, de falta."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/União_São_João_Esporte_Clube"
+      ]
+    },
+    "sc-beira-mar": {
+      "hook": "O clube de Aveiro, vencedor da Taça de Portugal em 1999 e sexto em 1991.",
+      "history": [
+        "O Sport Clube Beira-Mar, de Aveiro, foi fundado a 31 de dezembro de 1922 (a secção de história diz 1 de janeiro de 1922). Regressou à Primeira Divisão em 1988, chegou à final da Taça de Portugal em 1990-91 e foi sexto no campeonato nessa época, e venceu a Taça em 1998-99. Joga no Estádio Municipal de Aveiro (capacidade de 32.830)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/S.C._Beira-Mar"
+      ]
+    },
+    "sc-farense": {
+      "hook": "O clube de Faro de 1910, quinto no campeonato português em 1995.",
+      "history": [
+        "O Sporting Clube Farense foi fundado a 1 de abril de 1910, em Faro, no Algarve. Jogou na Primeira Divisão em meados da década de 1990, com um oitavo lugar em 1993-94 e um quinto em 1994-95, no Estádio de São Luís (capacidade de 7.000)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/S.C._Farense"
+      ]
     }
   },
   "person": {

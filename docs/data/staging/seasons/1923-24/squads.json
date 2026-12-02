@@ -1,0 +1,269 @@
+[
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "leonard-boot-1899",
+      "billy-cowell-1902",
+      "ted-taylor-1887",
+      "ned-barkas-1901",
+      "harry-cawthorne-1905",
+      "roy-goodall-1902",
+      "george-shaw-1899",
+      "albert-smith-1900",
+      "norman-smith-1897",
+      "david-steele-1894",
+      "sam-wadsworth-1896",
+      "billy-watson-1865-2",
+      "tom-wilson-1865-2",
+      "billy-johnston-1901",
+      "ted-richardson-1902",
+      "billy-smith-1865-2",
+      "joe-walter-1895",
+      "george-brown-1903",
+      "george-cook-1895",
+      "clem-stephenson-1865",
+      "charlie-wilson-1895"
+    ],
+    "ground": "leeds-road",
+    "notes": "R-106: the 21 men of the Wikipedia season page's end-of-season squad table (league and FA Cup); manager Herbert Chapman; First Division champions on goal average (60/33 against Cardiff City 61/34; final day 3 May 1924, 3-0 v Nottingham Forest at Leeds Road). Ernie Islip and George Richardson (start-of-season squad only) are left out. Source: https://en.wikipedia.org/wiki/1923%E2%80%9324_Huddersfield_Town_A.F.C._season"
+  },
+  {
+    "club": "cardiff-city",
+    "players": [
+      "albert-barnett-1865",
+      "jimmy-blair-1888",
+      "joe-clennell-1889",
+      "elvet-collins-1865",
+      "len-davies-1899",
+      "herbie-evans-1894",
+      "jack-h-evans-1865",
+      "tom-farquharson-1899",
+      "jimmy-gill-1894",
+      "billy-grimshaw-1892",
+      "alfie-hagan-1865",
+      "billy-hardy-1865",
+      "eddie-jenkins-1865",
+      "jimmy-jones-1865-2",
+      "fred-keenor-1894",
+      "herbert-kneeshaw-1883",
+      "denis-lawson-1897",
+      "jack-lewis-1902",
+      "jimmy-nelson-1901",
+      "jack-nock-1865",
+      "jack-page-1865",
+      "bert-smith-1890",
+      "billy-taylor-1865",
+      "harry-wake-1901"
+    ],
+    "ground": "ninian-park",
+    "notes": "R-106: the 24 men of the Wikipedia season page's player-statistics table (all competitions); manager Fred Stewart (ninth season); runners-up to Huddersfield on goal average (0.024). Source: https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season"
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "bill-bradley-1893",
+      "billy-hampson-1865",
+      "frank-hudspeth-1890",
+      "peter-mooney-1897",
+      "charlie-spencer-1899",
+      "willie-gibson-1898",
+      "james-low-1894",
+      "billy-cowan-1896",
+      "neil-harris-1894",
+      "tommy-mcdonald-1895",
+      "stan-seymour-1895"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-106: the XI of the 26 April 1924 FA Cup final only (not a squad list); captain Frank Hudspeth; picked by the selection committee. Headings swapped on the page, assigned by the scorers (Harris, Seymour). Source: https://en.wikipedia.org/wiki/1924_FA_Cup_final"
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "tommy-jackson-1898",
+      "tommy-smart-1865",
+      "tommy-mort-1897",
+      "frank-moss-1865",
+      "vic-milne-1897",
+      "george-blackburn-1899",
+      "dicky-york-1899",
+      "billy-kirton-1865",
+      "len-capewell-1895",
+      "billy-walker-1865-2",
+      "arthur-dorrell-1865"
+    ],
+    "ground": "villa-park",
+    "notes": "R-106: the XI of the 26 April 1924 FA Cup final only (not a squad list); captain Frank Moss; secretary-manager George Ramsay. Headings swapped on the page. Source: https://en.wikipedia.org/wiki/1924_FA_Cup_final"
+  },
+  {
+    "club": "bologna-fc-1909",
+    "players": [
+      "gastone-baldi-1901",
+      "giuseppe-della-valle-1899"
+    ],
+    "notes": "R-107: men of Italy's 1924 Paris Olympic squad (coach Vittorio Pozzo) with the club printed on the squad page; a man listed here played for the club in 1923-24, not necessarily the whole season. Not named: Virgilio Levratto (Vado, not staged)."
+  },
+  {
+    "club": "calcio-padova",
+    "players": [
+      "antonio-fayenz-1899",
+      "feliciano-monti-1902"
+    ],
+    "notes": "R-107: men of Italy's 1924 Paris Olympic squad (coach Vittorio Pozzo) with the club printed on the squad page; a man listed here played for the club in 1923-24, not necessarily the whole season. Not named: Virgilio Levratto (Vado, not staged)."
+  },
+  {
+    "club": "casale-fbc",
+    "players": [
+      "umberto-caligaris-1901"
+    ],
+    "notes": "R-107: men of Italy's 1924 Paris Olympic squad (coach Vittorio Pozzo) with the club printed on the squad page; a man listed here played for the club in 1923-24, not necessarily the whole season. Not named: Virgilio Levratto (Vado, not staged)."
+  },
+  {
+    "club": "genoa-cfc",
+    "players": [
+      "giovanni-de-pra-1900",
+      "ferdinando-seriolo-1902",
+      "ottavio-barbieri-1899",
+      "delfo-bellini-1900",
+      "mario-costella-1893",
+      "renzo-de-vecchi-1894",
+      "daniele-moruzzi-1900",
+      "guido-aycard-1903",
+      "luigi-burlando-1899",
+      "ettore-leale-1896",
+      "enrico-sardi-1891",
+      "augusto-bergamino-1898",
+      "edoardo-catto-1900",
+      "luigi-cusano-1904",
+      "edoardo-mariani-1893",
+      "ettore-neri-1896",
+      "aristodemo-santamaria-1892"
+    ],
+    "notes": "R-107: the rosa on the Italian season page (coach William Garbutt); the 1924 Olympic squad page names De Prà, Barbieri, Burlando and De Vecchi with Genoa. No line-ups."
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "leopoldo-conti-1901"
+    ],
+    "notes": "R-107: men of Italy's 1924 Paris Olympic squad (coach Vittorio Pozzo) with the club printed on the squad page; a man listed here played for the club in 1923-24, not necessarily the whole season. Not named: Virgilio Levratto (Vado, not staged)."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "antonio-bruna-1895",
+      "gianpiero-combi-1902",
+      "virginio-rosetta-1902"
+    ],
+    "notes": "R-107: men of Italy's 1924 Paris Olympic squad (coach Vittorio Pozzo) with the club printed on the squad page; a man listed here played for the club in 1923-24, not necessarily the whole season. Not named: Virgilio Levratto (Vado, not staged)."
+  },
+  {
+    "club": "pro-vercelli",
+    "players": [
+      "mario-ardissone-1900",
+      "severino-rosso-1898"
+    ],
+    "notes": "R-107: men of Italy's 1924 Paris Olympic squad (coach Vittorio Pozzo) with the club printed on the squad page; a man listed here played for the club in 1923-24, not necessarily the whole season. Not named: Virgilio Levratto (Vado, not staged)."
+  },
+  {
+    "club": "torino-fc",
+    "players": [
+      "giuseppe-aliberti-1901",
+      "antonio-janni-1904",
+      "cesare-martin-1901",
+      "giuseppe-calvi-1901"
+    ],
+    "notes": "R-107: men of Italy's 1924 Paris Olympic squad (coach Vittorio Pozzo) with the club printed on the squad page; a man listed here played for the club in 1923-24, not necessarily the whole season. Not named: Virgilio Levratto (Vado, not staged)."
+  },
+  {
+    "club": "us-alessandria",
+    "players": [
+      "adolfo-baloncieri-1897"
+    ],
+    "notes": "R-107: men of Italy's 1924 Paris Olympic squad (coach Vittorio Pozzo) with the club printed on the squad page; a man listed here played for the club in 1923-24, not necessarily the whole season. Not named: Virgilio Levratto (Vado, not staged)."
+  },
+  {
+    "club": "us-livorno",
+    "players": [
+      "mario-magnozzi-1902"
+    ],
+    "notes": "R-107: men of Italy's 1924 Paris Olympic squad (coach Vittorio Pozzo) with the club printed on the squad page; a man listed here played for the club in 1923-24, not necessarily the whole season. Not named: Virgilio Levratto (Vado, not staged)."
+  },
+  {
+    "club": "1-fc-nuernberg",
+    "players": [
+      "heinrich-stuhlfauth-1896",
+      "gustav-bark-1889",
+      "anton-kugler-1898",
+      "hans-schmidt-1893",
+      "hans-kalb-1899",
+      "carl-riegel-1897",
+      "wolfgang-strobel-1896",
+      "ludwig-wieder-1900",
+      "georg-hochgesang-1897",
+      "heinrich-trag-1893",
+      "hans-sutor-1895"
+    ],
+    "notes": "R-109: XI of the 1924 final (1924-06-09; the English Wikipedia season page https://en.wikipedia.org/wiki/1924_German_football_championship). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "hans-martens-1896",
+      "albert-beier-1900",
+      "walter-risse-1893",
+      "hans-lang-1899",
+      "asbjorn-halvorsen-1898",
+      "hans-krohn-1897",
+      "walter-kolzen-1899",
+      "hugo-fick-1891",
+      "otto-harder-1892",
+      "karl-schneider-1865",
+      "hans-rave-1903"
+    ],
+    "notes": "R-109: XI of the 1924 final (1924-06-09; the English Wikipedia season page https://en.wikipedia.org/wiki/1924_German_football_championship). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "mtk-budapest",
+    "players": [
+      "ferenc-kropacsek-1899",
+      "gyula-mandi-1899",
+      "imre-senkey-1898",
+      "vilmos-kertesz-1890",
+      "henrik-nadler-1901",
+      "vilmos-nyul-1901",
+      "jozsef-braun-1901",
+      "gyorgy-molnar-1901",
+      "gyorgy-orth-1901",
+      "zoltan-opata-1900",
+      "rudolf-jeny-1901",
+      "sandor-fabian-1904",
+      "ferenc-nyul-1865",
+      "gyula-senkey-1901",
+      "lajos-stalmach-1865",
+      "gyorgy-varga-1865",
+      "robert-winkler-1900",
+      "karoly-wester-1897"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1923-24 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Döme Fronz. Table top 3 as printed: 1 MTK 22-19-2-1 50-11 40 pts; 2 Ferencvarosi TC 30 pts; 3 Ujpesti TE 28 pts. Top scorer: József Jeszmás (15 goals). Source: https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "fk-austria-wien",
+    "players": [
+      "theodor-lohrmann-1898",
+      "alexander-popovich-1865",
+      "johann-tandler-1901",
+      "karl-geyer-1899",
+      "jeno-konrad-1894",
+      "alois-hiltl-1865",
+      "friedrich-briza-1865",
+      "gustav-wieser-1898",
+      "franz-hansl-1897",
+      "alfred-schaffer-1893",
+      "ferdinand-swatosch-1894",
+      "wilhelm-morocutti-1865",
+      "viktor-hierlander-1900",
+      "kalman-konrad-1896"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1923/24 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Club printed as Wiener Amateur-SV. Coach Gustav Lanzer. Table top 3: 1 Wiener Amateur-SV 22 games 16-4-2 53:19 36 pts; 2 First Vienna 32 pts; 3 Wiener Sport-Club 30 pts. Top scorers Leopold Danis, Rudolf Hanel and Gustav Wieser, 16 goals each. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1923/24"
+  }
+]

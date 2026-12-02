@@ -1,0 +1,264 @@
+[
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "peter-shilton-1949",
+      "peter-rodrigues-1944",
+      "david-nish-1947",
+      "bobby-roberts-1940",
+      "alan-woollett-1947",
+      "graham-cross-1943",
+      "rodney-fern-1948",
+      "dave-gibson-1938",
+      "andy-lochhead-1941",
+      "allan-clarke-1946",
+      "lenny-glover-1944"
+    ],
+    "ground": "filbert-street",
+    "notes": "R-182: the XI of the 1969 FA Cup final (Frank O'Farrell; David Nish captain); substitute Malcolm Manley (on 70') is not staged. Lost 0-1 v Manchester City; event fa-1969-cup-final-leicester-city-manchester-city. Staged club id leicester-fosse = Leicester City."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "harry-dowd-1938",
+      "tony-book-1934",
+      "glyn-pardoe-1946",
+      "mike-doyle-1946",
+      "tommy-booth-1949",
+      "alan-oakes-1942",
+      "mike-summerbee-1942",
+      "colin-bell-1946",
+      "francis-lee-1944",
+      "neil-young-1944",
+      "tony-coleman-1945"
+    ],
+    "ground": "maine-road",
+    "notes": "R-182: the XI of the 1969 FA Cup final only (Joe Mercer; Tony Book captain). Winners 1-0 v Leicester City (Young 24'); event fa-1969-cup-final-leicester-city-manchester-city. Staged club id ardwick = Manchester City."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "bob-wilson-1941",
+      "peter-storey-1945",
+      "bob-mcnab-1943",
+      "frank-mclintock-1939",
+      "ian-ure-1939",
+      "peter-simpson-1945",
+      "john-radford-1947",
+      "jon-sammels-1945",
+      "david-court-1944",
+      "bobby-gould-1946",
+      "george-armstrong-1944",
+      "george-graham-1944"
+    ],
+    "ground": "highbury",
+    "notes": "R-182: the XI of the 1969 League Cup final plus George Graham, the substitute who came on (Bertie Mee; Frank McLintock captain). Lost 1-3 after extra time v Swindon Town; event press-1969-0315-football-league-cup-final-arsenal-swindon-town. Staged club id royal-arsenal = Arsenal."
+  },
+  {
+    "club": "swindon-town",
+    "players": [
+      "peter-downsborough-1943",
+      "rod-thomas-1947",
+      "john-trollope-1943",
+      "joe-butler-1943",
+      "frank-burrows-1944",
+      "stan-harland-1940",
+      "don-heath-1944",
+      "roger-smart-1943",
+      "john-smith-swindon-town-1865",
+      "peter-noble-1944",
+      "don-rogers-1945",
+      "willie-penman-1939"
+    ],
+    "notes": "R-182: the XI of the 1969 League Cup final plus Willie Penman, the substitute who came on (Danny Williams; Stan Harland captain), a Third Division side. Winners 3-1 after extra time v Arsenal; event press-1969-0315-football-league-cup-final-arsenal-swindon-town. No Swindon ground is staged. The printed 'John Smith' has no sourced birth (placeholder)."
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "gary-sprake-1945",
+      "paul-reaney-1944",
+      "terry-cooper-1944",
+      "billy-bremner-1942",
+      "jack-charlton-1935",
+      "norman-hunter-1943",
+      "peter-lorimer-1946",
+      "paul-madeley-1944",
+      "mick-jones-1945",
+      "johnny-giles-1940",
+      "eddie-gray-1948",
+      "rod-belfitt-1945",
+      "jimmy-greenhoff-1946",
+      "mike-o-grady-1942",
+      "terry-hibbitt-1947",
+      "mick-bates-1947"
+    ],
+    "ground": "elland-road",
+    "notes": "R-182: the men of the two legs of the 1967-68 Inter-Cities Fairs Cup final, played 7 August and 11 September 1968 (Don Revie; Billy Bremner captain): first-leg XI and substitutes Belfitt and Greenhoff; second-leg XI with O'Grady and Hibbitt and substitute Bates. Winners 1-0 on aggregate v Ferencvaros; event press-1968-0911-fairs-cup-final-leeds-united-ferencvaros."
+  },
+  {
+    "club": "ferencvarosi-tc",
+    "players": [
+      "istvan-geczi-1944",
+      "dezso-novak-1939",
+      "miklos-pancsics-1944",
+      "istvan-juhasz-1945",
+      "lajos-szucs-1943",
+      "sandor-havasi-1941",
+      "zoltan-varga-1945",
+      "istvan-szoke-1947",
+      "florian-albert-1941",
+      "gyula-rakosi-1938",
+      "mate-fenyvesi-1933",
+      "laszlo-balint-1948",
+      "sandor-katona-1943",
+      "janos-karaba-1942"
+    ],
+    "notes": "R-182: the men of the two legs of the 1967-68 Inter-Cities Fairs Cup final (Karoly Lakat; Dezso Novak captain): first-leg XI plus substitute Balint, second-leg change Katona for Fenyvesi and substitute Karaba. Lost 0-1 on aggregate v Leeds United; event press-1968-0911-fairs-cup-final-leeds-united-ferencvaros."
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "willie-mcfaul-1943",
+      "david-craig-1944",
+      "frank-clark-1943",
+      "tommy-gibb-1944",
+      "ollie-burton-1941",
+      "bobby-moncur-1945",
+      "jim-scott-1940",
+      "pop-robson-1945",
+      "wyn-davies-1942",
+      "preben-arentoft-1942",
+      "jackie-sinclair-1943",
+      "alan-foggon-1950"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-182: the XI of both legs of the 1969 Inter-Cities Fairs Cup final plus Alan Foggon, the substitute who came on in both (Joe Harvey). Winners 6-2 on aggregate v Ujpesti Dozsa; event press-1969-0611-fairs-cup-final-newcastle-united-ujpest. Players of the 1968-69 Fairs Cup season only; the page gives no other Newcastle line-ups."
+  },
+  {
+    "club": "ujpest-fc",
+    "players": [
+      "antal-szentmihalyi-1939",
+      "beno-kaposzta-1942",
+      "erno-solymosi-1940",
+      "istvan-bankuti-1946",
+      "erno-nosko-1945",
+      "ede-dunai-1949",
+      "laszlo-fazekas-1947",
+      "janos-gorocs-1939",
+      "ferenc-bene-1944",
+      "antal-dunai-1943",
+      "sandor-zambo-1944"
+    ],
+    "notes": "R-182: the XI of both legs of the 1969 Inter-Cities Fairs Cup final (Lajos Baroti), no substitutes. Lost 2-6 on aggregate v Newcastle United; event press-1969-0611-fairs-cup-final-newcastle-united-ujpest."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "alex-stepney-1942",
+      "tony-dunne-1941",
+      "francis-burns-1948",
+      "paddy-crerand-1939",
+      "bill-foulkes-1932",
+      "nobby-stiles-1942",
+      "willie-morgan-1944",
+      "david-sadler-1946",
+      "bobby-charlton-1937",
+      "denis-law-1940",
+      "george-best-1946",
+      "shay-brennan-1937",
+      "brian-kidd-1949",
+      "carlo-sartori-1948"
+    ],
+    "notes": "R-184: men printed in the XI of Intercontinental Cup 1968, first leg (not a full club squad). R-184: men printed in the XI of Intercontinental Cup 1968, second leg (not a full club squad)."
+  },
+  {
+    "club": "ajax-amsterdam",
+    "players": [
+      "gert-bals-1936",
+      "wim-suurbier-1945",
+      "barry-hulshoff-1946",
+      "velibor-vasovic-1939",
+      "theo-van-duivenbode-1943",
+      "henk-groot-1938",
+      "ton-pronk-ajax-1865",
+      "sjaak-swart-1938",
+      "inge-danielsson-1941",
+      "johan-cruyff-1947",
+      "piet-keizer-1943",
+      "klaas-nuninga-1940",
+      "bennie-muller-1938"
+    ],
+    "notes": "R-185: 1969 European Cup final XI plus the two substitutes (Nuninga and Muller came on at 46′); the page does not say which of Suurbier and Groot they replaced. Event press-1969-0528-european-cup-final-milan-ajax. Unused: Stuy, Muhren, Suurendonk (not staged)."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "fabio-cudicini-1935",
+      "angelo-anquilletti-1943",
+      "karl-heinz-schnellinger-1939",
+      "roberto-rosato-1943",
+      "saul-malatrasi-1938",
+      "giovanni-trapattoni-1939",
+      "kurt-hamrin-1934",
+      "giovanni-lodetti-1942",
+      "angelo-sormani-1939",
+      "gianni-rivera-1943",
+      "pierino-prati-1946"
+    ],
+    "notes": "R-185: XI of the 1969 European Cup final (Milan 4-1 Ajax, manager Nereo Rocco); event press-1969-0528-european-cup-final-milan-ajax."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "salvador-sadurni-1941",
+      "josep-franch-barcelona-1865",
+      "eladio-silvestre-1940",
+      "joaquim-rife-1942",
+      "ferran-olivella-1936",
+      "pedro-zabalza-barcelona-1865",
+      "carlos-pellicer-barcelona-1865",
+      "santiago-castro-1947",
+      "jose-antonio-zaldua-1941",
+      "josep-maria-fuste-1941",
+      "carles-rexach-1947",
+      "chus-pereda-real-madrid-1865",
+      "jorge-alberto-mendonca-1938"
+    ],
+    "notes": "R-185: XI and two substitutes of the 1969 Cup Winners' Cup final (lost 2-3 to Slovan Bratislava, Basel; manager Salvador Artigas); event press-1969-0521-cup-winners-cup-final-slovan-bratislava-barcelona."
+  },
+  {
+    "club": "slovan-bratislava",
+    "players": [
+      "alexander-vencel-1944",
+      "jozef-fillo-1945",
+      "vladimir-hrivnak-1945",
+      "jan-zlocha-1942",
+      "alexander-horvath-1938",
+      "ivan-hrdlicka-1943",
+      "ludovit-cvetler-1938",
+      "ladislav-moder-1945",
+      "jozef-capkovic-1948",
+      "karol-jokl-1945",
+      "jan-capkovic-1948",
+      "bohumil-bizon-1949"
+    ],
+    "notes": "R-185: XI and the substitute of the 1969 Cup Winners' Cup final (won 3-2 v Barcelona; manager Michal Vican, captain Alexander Horvath); event press-1969-0521-cup-winners-cup-final-slovan-bratislava-barcelona."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "jose-angel-iribar-1943",
+      "inaki-saez-1943",
+      "luis-maria-echeberria-1940",
+      "jesus-aranguren-1944",
+      "jose-maria-igartua-1950",
+      "jose-larrauri-athletic-club-1865",
+      "jose-argoitia-1940",
+      "fidel-uriarte-athletic-club-1865",
+      "anton-arieta-athletic-club-1865",
+      "javier-clemente-1950",
+      "txetxu-rojo-athletic-club-1865"
+    ],
+    "notes": "R-185: XI of the 1969 Copa del Generalisimo final (won 1-0 v Elche; manager Rafael Iriondo); event press-1969-0615-copa-del-generalisimo-final-athletic-bilbao-elche. Headings swapped on the page; assigned by the scorer Arieta."
+  }
+]

@@ -3,11 +3,11 @@
     "club": "heart-of-midlothian",
     "ground": "tynecastle-park",
     "players": [
-      "william-muir-1865-2",
+      "william-muir-1865",
       "rod-walker-1865",
       "robert-russell-1865",
       "frank-mclaren-1865",
-      "bob-mercer-1865",
+      "bob-mercer-1889",
       "peter-nellies-1865",
       "george-sinclair-1865-2",
       "dick-harker-1865",
@@ -58,14 +58,14 @@
     "players": [
       "george-mcturk-1865",
       "alex-watson-1865",
-      "james-blair-1865-2",
+      "jimmy-blair-1888",
       "william-walker-1865-4",
       "thomas-mcateer-1865",
       "george-robertson-1865-2",
       "john-stirling-1865-2",
       "william-mccartney-1865-2",
-      "john-chalmers-1865",
-      "patrick-travers-1865",
+      "jackie-chalmers-1865",
+      "patrick-travers-1865-2",
       "frank-booth-1865-2"
     ],
     "notes": "R-83: men printed in the Clyde line-up on https://www.londonhearts.com/scores/games/190908211.html (one sampled match; not a full-season squad)."
@@ -101,7 +101,7 @@
       "herbert-murray-1865-2",
       "robert-simpson-1865",
       "thomas-murray-1865",
-      "charles-ohagan-1865",
+      "charles-ohagan-1881",
       "william-lennie-1865-2"
     ],
     "notes": "R-83: men printed in the Aberdeen line-up on https://www.londonhearts.com/scores/games/190909041.html (one sampled match; not a full-season squad)."
@@ -150,7 +150,7 @@
     "players": [
       "robert-crumley-1865",
       "james-lawson-1865",
-      "george-duncan-chaplin-1865",
+      "george-chaplin-1888",
       "albert-lee-1865",
       "george-comrie-1865",
       "david-mair-1865",
@@ -160,7 +160,7 @@
       "alex-macfarlane-1865",
       "john-fraser-1865-4",
       "herbert-dainty-1865",
-      "john-hunter-1865-4"
+      "john-hunter-1865-2"
     ],
     "notes": "R-83: men printed in the Dundee line-up on https://www.londonhearts.com/scores/games/190909251.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1909-10 (190911131); appended to the existing squad, not a full-season list."
   },
@@ -178,7 +178,7 @@
       "aaron-ramsay-1865",
       "david-howie-1865",
       "george-hastie-1865",
-      "robert-templeton-1865-2"
+      "bobby-templeton-1865-2"
     ],
     "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190910021.html (one sampled match; not a full-season squad)."
   },
@@ -216,7 +216,7 @@
       "james-mcintosh-1865",
       "joseph-hendry-1865",
       "james-scoular-1865",
-      "robert-hamilton-1865-3",
+      "robert-hamilton-1865-2",
       "john-smith-1865-5",
       "alexander-mccubbin-1865",
       "william-lindsay-1865",
@@ -233,7 +233,7 @@
       "william-howden-1865",
       "alex-mcgregor-1865",
       "james-bennett-1865",
-      "maurice-pryce-parry-1865",
+      "maurice-pryce-parry-1877",
       "robert-lyle-1865",
       "robert-wilson-1865-3",
       "thomas-callaghan-1865",
@@ -247,7 +247,7 @@
     "club": "third-lanark",
     "ground": "cathkin-park-old",
     "players": [
-      "james-brownlie-1865",
+      "jimmy-brownlie-1885",
       "robert-barr-1865",
       "william-mcintosh-1865-2",
       "thomas-fairfoull-1865-2",
@@ -297,7 +297,7 @@
       "john-simpson-1865",
       "john-kay-mctavish-1865",
       "alex-logan-1865-2",
-      "archibald-devine-1865",
+      "archie-devine-1865",
       "william-davidson-1865-5",
       "john-morrison-1865-2",
       "william-leishman-1865",
@@ -347,13 +347,13 @@
       "james-gillespie-1865-3",
       "john-mclean-1865-3",
       "harry-duff-1865-2",
-      "david-taylor-1865-4",
+      "david-taylor-1865-2",
       "hugh-mcneil-1865-3",
       "george-nicol-1865",
       "edward-davidson-1865",
       "james-murray-1865",
       "john-gray-1865",
-      "george-robertson-1865-3"
+      "george-robertson-1865-2"
     ],
     "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1909-10 (190912111); appended to the existing squad, not a full-season list."
   },
@@ -366,11 +366,11 @@
       "john-findlay-1865",
       "william-mcgran-1865",
       "james-young-1865-4",
-      "charles-webb-1865-2",
+      "charles-webb-1865",
       "alex-thomson-1865-3",
       "james-nicholl-1865",
       "andrew-donaldson-1865-2",
-      "samuel-young-1865"
+      "sam-young-1865"
     ],
     "notes": "R-88: men printed in 1 further londonhearts.com match page(s) of 1909-10 (191001151); appended to the existing squad, not a full-season list."
   },
@@ -378,7 +378,7 @@
     "club": "newton-heath",
     "players": [
       "george-wall-1865",
-      "jimmy-turnbull-1865",
+      "james-turnbull-1865",
       "sandy-turnbull-1865-2",
       "charles-roberts-1883",
       "harold-halse-1865",
@@ -400,12 +400,12 @@
       "walter-smith-1865",
       "john-swann-1865",
       "james-buchan-1865",
-      "charlie-burgess-1865-2",
+      "charlie-burgess-1865",
       "dan-coupe-1865",
       "george-dorsett-1865",
       "tom-holford-1865",
       "john-brown-1865-4",
-      "lot-jones-1865",
+      "lot-jones-1882",
       "davie-ross-1865-2",
       "george-stewart-1865-2",
       "irvine-thornley-1883",
@@ -419,7 +419,7 @@
       "willie-gould-1865",
       "bertram-jackson-1865",
       "francis-james-1865",
-      "tommy-kelso-1865",
+      "thomas-kelso-1882",
       "frank-norgrove-1865",
       "jimmy-wilkinson-1865"
     ],
@@ -442,7 +442,7 @@
       "john-mcconnell-1865",
       "john-mcdonald-1865",
       "donald-mckinlay-1865",
-      "ronald-orr-1865-3",
+      "ronald-orr-1865-2",
       "jack-parkinson-1865-2",
       "ernie-peake-1865",
       "robbie-robinson-1865",
@@ -497,7 +497,7 @@
       "harry-king-1865",
       "harry-lappin-1865",
       "bernard-lowe-1865",
-      "charlie-millington-1865",
+      "charlie-millington-1865-2",
       "jack-needham-1865",
       "jack-wilcox-1865",
       "bob-mcroberts-1865"
@@ -520,7 +520,7 @@
       "william-mccracken-1883",
       "tony-whitson-1865",
       "colin-veitch-1865",
-      "wilf-low-1865",
+      "wilf-low-1884",
       "peter-mcwilliam-1879",
       "jock-rutherford-1884",
       "james-howie-1865",
@@ -583,5 +583,41 @@
       "carl-lafferenz-1865"
     ],
     "notes": "XI of the 1910 final (15 May 1910, Weidenpescher Park, Cologne; Karlsruher FV 1-0 a.e.t. Holstein Kiel), from the English Wikipedia season page. Eleven men of the final only (not a full season squad)."
+  },
+  {
+    "club": "ca-vitry",
+    "players": [
+      "andre-sollier-1865",
+      "henri-vascout-1886",
+      "etienne-jourde-1890"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1910 page (Belgium 3 Apr, England amateurs 16 Apr and Italy 15 May 1910; D. Mercier and Tessier have no full name and are not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910"
+  },
+  {
+    "club": "etoile-des-deux-lacs",
+    "players": [
+      "jean-ducret-1887",
+      "maurice-olivier-1887",
+      "henri-mouton-1881",
+      "henri-bellocq-1884",
+      "auguste-tousset-1889",
+      "henri-sellier-1889"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1910 page (Belgium 3 Apr, England amateurs 16 Apr and Italy 15 May 1910; D. Mercier and Tessier have no full name and are not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910"
+  },
+  {
+    "club": "af-garenne-colombes",
+    "players": [
+      "jean-rigal-1890"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1910 page (Belgium 3 Apr, England amateurs 16 Apr and Italy 15 May 1910; D. Mercier and Tessier have no full name and are not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910"
+  },
+  {
+    "club": "as-alfortvillaise",
+    "players": [
+      "eugene-petel-1888",
+      "joseph-delvecchio-1885"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1910 page (Belgium 3 Apr, England amateurs 16 Apr and Italy 15 May 1910; D. Mercier and Tessier have no full name and are not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1910"
   }
 ]

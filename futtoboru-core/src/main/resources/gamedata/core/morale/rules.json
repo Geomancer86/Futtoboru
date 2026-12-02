@@ -11,5 +11,8 @@
   {"id": "wage-met", "value": 0.5, "confidence": "placeholder", "sources": [], "notes": "MOR-01a: weekly gain when paid at least what he asked."},
   {"id": "fine", "value": -8, "confidence": "placeholder", "sources": [], "notes": "MOR-01a: one-off change when he is fined (DIS-01 calls Spirits.fine)."},
   {"id": "long-injury-days", "value": 21, "confidence": "placeholder", "sources": [], "notes": "MOR-01a: days out at which an injury counts as long."},
-  {"id": "long-injury", "value": -1.5, "confidence": "placeholder", "sources": [], "notes": "MOR-01a: weekly change while he is out long."}
+  {"id": "long-injury", "value": -1.5, "confidence": "placeholder", "sources": [], "notes": "MOR-01a: weekly change while he is out long."},
+  {"id": "result-weight", "value": 0.1, "confidence": "placeholder", "sources": [], "notes": "MOR-03 (D30): the instant result's side strength x (1 + weight x (mean spirits of the eleven - level) / 100), both ways like condition: an eleven 30 points over level is 3% stronger, 30 under 3% weaker; exactly 1 at level."},
+  {"id": "why-low", "value": 35, "confidence": "placeholder", "sources": [], "notes": "MOR-03: the eleven's mean spirits under this make \"the men were low\" a why of the match."},
+  {"id": "why-high", "value": 80, "confidence": "placeholder", "sources": [], "notes": "MOR-03: the eleven's mean spirits at or over this make \"the men were in good heart\" a why of the match."}
 ]

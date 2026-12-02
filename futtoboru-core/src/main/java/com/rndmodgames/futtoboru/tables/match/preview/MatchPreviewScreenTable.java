@@ -12,17 +12,23 @@ import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubStyle;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Stadium;
+import com.rndmodgames.futtoboru.data.StandingOrder;
+import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
 import com.rndmodgames.futtoboru.engine.fans.FanMeter;
+import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
+import com.rndmodgames.futtoboru.engine.recruitment.Perception;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
@@ -36,6 +42,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.futtoboru.ui.GroundArt;
 import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -118,6 +125,9 @@ public class MatchPreviewScreenTable extends VisTable {
     
     /** BUG-03: the next build shows this match (null: the club's next playable match). */
     public void setSelectedMatch(Match match) {
+        if (match != selectedMatch) {
+            wordOpen = false;
+        }
         this.selectedMatch = match;
         this.showingOpposition = false; // MD-01b: a new showing of the preview starts on the hub
     }
@@ -333,19 +343,283 @@ public class MatchPreviewScreenTable extends VisTable {
         TeamSheets.Check check = sheet != null ? TeamSheets.check(sheet, mine) : null;
         boolean night = sheet != null
                 && TeamSheets.committeeChangeFor(match, mine, isHome, save, game.random()) != null;
-        String captain = null;
-        if (sheet != null && sheet.getCaptainId() != null) {
-            Player p = TeamSheets.squadById(mine).get(sheet.getCaptainId());
-            captain = p != null ? name(p) : null;
+        Player captainMan = null;
+        if (sheet != null && sheet.getCaptainId() != null && sheet.isSelected(sheet.getCaptainId())) {
+            captainMan = TeamSheets.squadById(mine).get(sheet.getCaptainId());
         }
+        String captain = captainMan != null ? name(captainMan) : null;
+        boolean confirmed = CaptainOrders.confirmed(sheet, match);
+        String shape = sheet != null ? sheet.getShape().label() : null;
+        String style = sheet != null ? LanguageModLoader.getValue(ordersStyleKey(sheet.getStyle())) : null;
+        String word = DressingRoomWord.wordOf(match, mine); // MD-01d
         VisTable strip = new VisTable(true);
+        boolean changed = CaptainOrders.changedSince(sheet, match);
         MatchHub.StepView otherSide = MatchHub.otherSide(opposition != null ? opposition.hubLine() : null,
                 oppositionRead == match);
-        for (MatchHub.StepView view : MatchHub.steps(otherSide, check, night, captain)) {
+        for (MatchHub.StepView view : MatchHub.steps(otherSide, check, night, captain, confirmed, changed, shape,
+                style, word)) {
             strip.add(stepCard(view)).top().width(UiTheme.size("preview.hub.step")).pad(UiTheme.space("xs"));
         }
         this.row();
         this.add(strip).center().padTop(UiTheme.space("xs"));
+        // MD-01c: step 3's card, in place under the strip
+        boolean frozen = (isHome ? match.getHomeSheet() : match.getAwaySheet()) != null;
+        if (ordersOpen && sheet != null && !frozen) {
+            this.row();
+            this.add(ordersCard(match, mine, sheet, check, captainMan)).center().padTop(UiTheme.space("xs"));
+        }
+        if (wordOpen) {
+            this.row();
+            this.add(wordCard(match, mine, word)).center().padTop(UiTheme.space("xs"));
+        }
+    }
+
+    /** Name of step 3's card and its widgets, for the headless flow test. */
+    public static final String ORDERS_CARD_NAME = "hub-orders-card";
+    public static final String ORDERS_SHAPE_NAME = "hub-orders-shape";
+    public static final String ORDERS_STYLE_NAME = "hub-orders-style";
+    public static final String ORDERS_CAPTAIN_NAME = "hub-orders-captain";
+    public static final String ORDERS_CONFIRM_NAME = "hub-orders-confirm";
+    /** MATCH-02: the standing order's box */
+    public static final String ORDERS_STANDING_NAME = "hub-orders-standing";
+    public static final String ORDERS_ANSWER_NAME = "hub-orders-answer-";
+
+    /** MD-01c: step 3's card is open (stays open while its choices rebuild the screen). */
+    private boolean ordersOpen;
+
+    /** {@code orders_style_dribbling}: the style in words for the hub line ("dribbling game"). */
+    static String ordersStyleKey(ClubStyle style) {
+        return "orders_style_" + style.name().toLowerCase(java.util.Locale.ROOT);
+    }
+
+    /** A captain's choice in the card's box (null id: nobody). */
+    private record CaptainChoice(Long id, String label) {
+        @Override
+        public String toString() {
+            return label;
+        }
+    }
+
+    /**
+     * MD-01c (PT1-07): orders to the captain. Shape, style and captain are the team sheet's own (changing them here
+     * changes the sheet), each with the captain's answer in a line; the sheet's warnings; an honest note that today
+     * the orders weigh only as the sheet does; Confirm marks the step done.
+     */
+    private VisTable ordersCard(Match match, Club club, TeamSheet sheet, TeamSheets.Check check, Player captain) {
+        VisTable card = new VisTable(true);
+        card.setName(ORDERS_CARD_NAME);
+        card.setBackground(CompetitionUi.card());
+        card.pad(UiTheme.space("sm"));
+        VisLabel title = new VisLabel(LanguageModLoader.getValue("orders_title"));
+        title.setColor(UiTheme.color("text.heading"));
+        card.add(title).colspan(2).left().row();
+
+        VisSelectBox<TeamShape> shapeBox = new VisSelectBox<TeamShape>() {
+            @Override
+            protected String toString(TeamShape shape) {
+                return shape.label();
+            }
+        };
+        shapeBox.setName(ORDERS_SHAPE_NAME);
+        shapeBox.setItems(TeamShape.values());
+        shapeBox.setSelected(sheet.getShape());
+        UiTooltips.tip(shapeBox, sheet.getShape().tipKey());
+        shapeBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                CaptainOrders.setShape(sheet, shapeBox.getSelected());
+                updateDynamicComponents();
+            }
+        });
+
+        VisSelectBox<ClubStyle> styleBox = new VisSelectBox<ClubStyle>() {
+            @Override
+            protected String toString(ClubStyle style) {
+                return LanguageModLoader.getValue(style.labelKey());
+            }
+        };
+        styleBox.setName(ORDERS_STYLE_NAME);
+        styleBox.setItems(ClubStyle.values());
+        styleBox.setSelected(sheet.getStyle());
+        UiTooltips.tip(styleBox, sheet.getStyle().tipKey());
+        styleBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                CaptainOrders.setStyle(sheet, styleBox.getSelected());
+                updateDynamicComponents();
+            }
+        });
+
+        java.util.Map<Long, Player> squad = TeamSheets.squadById(club);
+        com.badlogic.gdx.utils.Array<CaptainChoice> items = new com.badlogic.gdx.utils.Array<>();
+        CaptainChoice none = new CaptainChoice(null, "-");
+        items.add(none);
+        CaptainChoice selected = none;
+        for (Long id : sheet.selectedIds()) {
+            Player p = squad.get(id);
+            if (p != null) {
+                CaptainChoice c = new CaptainChoice(id, name(p));
+                items.add(c);
+                if (id.equals(sheet.getCaptainId())) {
+                    selected = c;
+                }
+            }
+        }
+        VisSelectBox<CaptainChoice> captainBox = new VisSelectBox<>();
+        captainBox.setName(ORDERS_CAPTAIN_NAME);
+        captainBox.setItems(items);
+        captainBox.setSelected(selected);
+        captainBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                CaptainOrders.setCaptain(sheet, captainBox.getSelected().id());
+                updateDynamicComponents();
+            }
+        });
+
+        List<CaptainOrders.Line> answers = CaptainOrders.answers(sheet, captain);
+        Actor[] boxes = { shapeBox, styleBox, captainBox };
+        String[] labels = { "orders_shape", "orders_style", "orders_captain" };
+        for (int i = 0; i < boxes.length; i++) {
+            VisTable choice = new VisTable(true);
+            choice.add(CompetitionUi.dim(LanguageModLoader.getValue(labels[i]))).left()
+                    .width(UiTheme.size("preview.col.pos"));
+            choice.add(boxes[i]).left().width(UiTheme.size("preview.col.name"));
+            card.add(choice).left();
+            // the captain's answer to this choice (with no captain, one line for all)
+            CaptainOrders.Line line = answers.size() == boxes.length ? answers.get(i) : i == 0 ? answers.get(0) : null;
+            VisLabel answer = new VisLabel(line != null ? LanguageModLoader.format(line.key(), line.args().toArray())
+                    : "");
+            answer.setName(ORDERS_ANSWER_NAME + i);
+            answer.setWrap(true);
+            if (line != null && line.key().equals("orders_answer_no_captain")) {
+                answer.setColor(UiTheme.color("state.critical"));
+            }
+            card.add(answer).left().width(UiTheme.size("col.xwide")).row();
+        }
+
+        // MATCH-02: the standing order for the change of ends, with the captain's answer
+        VisSelectBox<StandingOrder> standingBox = new VisSelectBox<StandingOrder>() {
+            @Override
+            protected String toString(StandingOrder order) {
+                return LanguageModLoader.getValue(order.labelKey());
+            }
+        };
+        standingBox.setName(ORDERS_STANDING_NAME);
+        standingBox.setItems(StandingOrder.values());
+        standingBox.setSelected(sheet.getStandingOrder());
+        standingBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                CaptainOrders.setStandingOrder(sheet, standingBox.getSelected());
+                updateDynamicComponents();
+            }
+        });
+        VisTable standing = new VisTable(true);
+        standing.add(CompetitionUi.dim(LanguageModLoader.getValue("orders_standing"))).left()
+                .width(UiTheme.size("preview.col.pos"));
+        standing.add(standingBox).left().width(UiTheme.size("preview.col.name"));
+        card.add(standing).left();
+        VisLabel standingAnswer = new VisLabel(captain != null
+                ? LanguageModLoader.getValue(CaptainOrders.standingAnswerKey(sheet.getStandingOrder())) : "");
+        standingAnswer.setName(ORDERS_ANSWER_NAME + "standing");
+        standingAnswer.setWrap(true);
+        card.add(standingAnswer).left().width(UiTheme.size("col.xwide")).row();
+
+        for (CaptainOrders.Line warn : CaptainOrders.warnings(check)) {
+            VisLabel w = new VisLabel(LanguageModLoader.format(warn.key(), warn.args().toArray()));
+            w.setColor(UiTheme.color("state.critical"));
+            card.add(w).colspan(2).left().row();
+        }
+        VisLabel honest = CompetitionUi.dim(LanguageModLoader.getValue("orders_honest_note"));
+        honest.setWrap(true);
+        card.add(honest).colspan(2).left().width(UiTheme.size("text.wrap")).row();
+
+        VisTable buttons = new VisTable(true);
+        VisTextButton confirm = new VisTextButton(LanguageModLoader.getValue("orders_confirm"),
+                UiTheme.style("button.primary"));
+        confirm.setName(ORDERS_CONFIRM_NAME);
+        confirm.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                Log.info(Log.UI_MENU, "MatchPreview", "Orders to the captain confirmed: " + sheet);
+                CaptainOrders.confirm(sheet, match);
+                ordersOpen = false;
+                updateDynamicComponents();
+            }
+        });
+        VisTextButton close = new VisTextButton(LanguageModLoader.getValue("orders_close"));
+        close.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                ordersOpen = false;
+                updateDynamicComponents();
+            }
+        });
+        buttons.add(confirm).pad(UiTheme.space("xs"));
+        buttons.add(close).pad(UiTheme.space("xs"));
+        card.add(buttons).colspan(2).center();
+        return card;
+    }
+
+    /** Name of the word card, and prefix of its choice buttons' names (the kind follows), for the flow test. */
+    public static final String WORD_CARD_NAME = "hub-word-card";
+    public static final String WORD_CHOICE_NAME = "hub-word-";
+
+    /** MD-01d: whether the word card is open under the strip. */
+    private boolean wordOpen;
+
+    /**
+     * MD-01d (MATCH_DAY 1.5): the four words, each with what it does in a line, the honest line (spirits only, not
+     * the play) and how the men took the last word. A press chooses it for this match and closes the card.
+     */
+    private VisTable wordCard(Match match, Club mine, String chosen) {
+        VisTable card = new VisTable();
+        card.setName(WORD_CARD_NAME);
+        card.setBackground(CompetitionUi.card());
+        card.pad(UiTheme.space("sm"));
+        VisLabel title = new VisLabel(LanguageModLoader.getValue("word_card_title"));
+        title.setColor(UiTheme.color("text.heading"));
+        card.add(title).colspan(2).left().row();
+        VisLabel honest = new VisLabel(LanguageModLoader.getValue("word_card_honest"));
+        honest.setColor(UiTheme.color("state.warning"));
+        card.add(honest).colspan(2).left().row();
+        card.add(CompetitionUi.dim(LanguageModLoader.getValue("word_card_monday"))).colspan(2).left()
+                .padBottom(UiTheme.space("xs")).row();
+        DressingRoomWord.Taken last = DressingRoomWord.lastTaken(mine);
+        if (last != null && last.kind() != null) {
+            card.add(new VisLabel(LanguageModLoader.format("word_last",
+                    LanguageModLoader.getValue(DressingRoomWord.nameKey(last.kind())),
+                    LanguageModLoader.getValue(last.tookKey())))).colspan(2).left().padBottom(UiTheme.space("xs"))
+                    .row();
+        }
+        for (String kind : DressingRoomWord.KINDS) {
+            String label = LanguageModLoader.getValue(DressingRoomWord.nameKey(kind));
+            if (kind.equals(chosen)) {
+                label += " " + LanguageModLoader.getValue("word_chosen");
+            }
+            VisTextButton b = new VisTextButton(label);
+            b.setName(WORD_CHOICE_NAME + kind);
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    Log.info(Log.UI_MENU, "MatchPreview", "Word to the men: " + kind);
+                    if (DressingRoomWord.choose(match, mine, kind)) {
+                        wordOpen = false;
+                        updateDynamicComponents();
+                    }
+                }
+            });
+            card.add(b).left().growX().padRight(UiTheme.space("sm")).padTop(UiTheme.space("xs"));
+            String effect = LanguageModLoader.getValue(DressingRoomWord.effectKey(kind));
+            if (DressingRoomWord.repeatsIfSaid(mine, kind) > 0) {
+                effect += " " + LanguageModLoader.getValue("word_effect_stale");
+            }
+            VisLabel line = new VisLabel(effect);
+            line.setWrap(true);
+            card.add(line).left().width(UiTheme.size("text.wrap.narrow")).padTop(UiTheme.space("xs")).row();
+        }
+        return card;
     }
 
     private VisTable stepCard(MatchHub.StepView view) {
@@ -387,10 +661,19 @@ public class MatchPreviewScreenTable extends VisTable {
     private void openStep(MatchHub.Step step) {
         Log.info(Log.UI_MENU, "MatchPreview", "Hub step " + step);
         MainMenuManager menu = game.getGameEngine() != null ? game.getGameEngine().getMainMenuManager() : null;
+        if (step == MatchHub.Step.CAPTAIN_ORDERS) {
+            ordersOpen = !ordersOpen; // MD-01c: the card opens in place; a second press folds it
+            updateDynamicComponents();
+            return;
+        }
         if (menu != null && step == MatchHub.Step.TEAM_SHEET) {
             menu.openTeamSheet();
         } else if (step == MatchHub.Step.OTHER_SIDE) {
             showingOpposition = true;
+            updateDynamicComponents();
+        } else if (step == MatchHub.Step.WORD_TO_MEN) {
+            // MD-01d: opens in place, under the strip (a second press closes it)
+            wordOpen = !wordOpen;
             updateDynamicComponents();
         }
     }
@@ -517,63 +800,84 @@ public class MatchPreviewScreenTable extends VisTable {
         return l;
     }
 
-    /** Watch (new engine), Play match. */
+    /** MD-01e: prefix of the names of the hub's ways to follow the match (the mode's enum name follows). */
+    public static final String FOLLOW_NAME = "hub-follow-";
+
+    /**
+     * MD-01e: the main button offers how to follow the match: the remembered way first (the primary button), then
+     * the others; Watch only with "New (beta)" in Settings, otherwise disabled with a tooltip saying why. A press
+     * remembers the choice (Settings shows it) and plays the match that way.
+     */
     private void buildButtons(boolean future) {
+        if (future) { // BUG-03: a future fixture is only looked at
+            return;
+        }
+        // E-21f, BUG-04: only with "New (beta)" selected in Settings can the match be watched (on that engine)
+        boolean watchable = game.getGameEngine() != null && game.getGameEngine().canWatchMatch();
         VisTable buttons = new VisTable(true);
-        // E-21f, BUG-04: only with "New (beta)" selected in Settings can the match be watched (on that engine); with
-        // the instant engine there is no Watch button
-        boolean watchable = !future && game.getGameEngine() != null && game.getGameEngine().canWatchMatch();
-        if (watchable) {
-            VisTextButton watch = new VisTextButton(LanguageModLoader.getValue("watch_match"),
-                    UiTheme.style("button.primary"));
-            watch.addListener(new ChangeListener() {
+        buttons.add(new VisLabel(LanguageModLoader.getValue("follow_title"))).padRight(UiTheme.space("xs"));
+        boolean first = true;
+        for (GameOptions.FollowMode mode : GameOptions.followChoices(GameOptions.followMode(), watchable)) {
+            VisTextButton b = first ? new VisTextButton(LanguageModLoader.getValue(mode.labelKey()),
+                    UiTheme.style("button.primary")) : new VisTextButton(LanguageModLoader.getValue(mode.labelKey()));
+            first = false;
+            b.setName(FOLLOW_NAME + mode.name());
+            if (mode == GameOptions.FollowMode.WATCH && !watchable) {
+                b.setDisabled(true);
+                UiTooltips.tip(b, "follow_watch_off_tip");
+            }
+            b.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    Log.info(Log.UI_MENU, "MatchPreview", "Watch match");
-                    MainMenuManager menu = game.getGameEngine().getMainMenuManager();
-                    if (menu != null) {
-                        menu.watchMatch();
+                    if (b.isDisabled()) {
+                        return;
                     }
+                    follow(mode);
                 }
             });
-            buttons.add(watch).pad(UiTheme.space("sm"));
-        }
-        VisTextButton play = new VisTextButton(LanguageModLoader.getValue("preview_play_match"),
-                UiTheme.style("button.primary"));
-        play.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                Log.info(Log.UI_MENU, "MatchPreview", "Play match");
-                MainMenuManager menu = game.getGameEngine().getMainMenuManager();
-                if (menu != null && menu.getTopMenu() != null) {
-                    menu.getTopMenu().matchResult();
-                }
-            }
-        });
-        if (!future) {
-            buttons.add(play).pad(UiTheme.space("sm"));
+            buttons.add(b).pad(UiTheme.space("sm"));
         }
         // MD-01a: the team sheet is the hub's step 2 (no second button for it here)
         this.row();
         this.add(buttons).center();
-        if (watchable) {
-            this.row();
-            this.add(CompetitionUi.dim(LanguageModLoader.getValue("watch_match_beta_note"))).center();
+        this.row();
+        this.add(CompetitionUi.dim(LanguageModLoader.getValue(watchable ? "watch_match_beta_note"
+                : "follow_note"))).center();
+    }
+
+    /** MD-01e: remembers {@code mode} and plays the match that way (the top bar's Match Result reads the choice). */
+    private void follow(GameOptions.FollowMode mode) {
+        Log.info(Log.UI_MENU, "MatchPreview", "Play match, follow: " + mode);
+        if (game.preferences != null) {
+            game.preferences.updateFollowMode(mode);
+        } else {
+            GameOptions.setFollowMode(mode);
+        }
+        MainMenuManager menu = game.getGameEngine() != null ? game.getGameEngine().getMainMenuManager() : null;
+        if (menu != null && menu.getTopMenu() != null) {
+            menu.getTopMenu().matchResult();
         }
     }
 
     /**
      * PT-C01-3: a card with the committee's view ("The committee thinks Preston the stronger side") and, per side,
-     * its strength in words (the figure too with "Show figures" on) and its place in the league.
+     * its strength in words and stars and its place in the league. STARS-02 (D46): from our club's view of each
+     * eleven ({@link MatchPreviewData#sideView}: ours known, theirs through our judges), never the true strength; the
+     * figure of our own side only with "Show figures" on.
      */
     private void buildStrength(Club home, TeamSheet homeSheet, Club away, TeamSheet awaySheet) {
-        TeamStrength hs = TeamStrength.of(homeSheet, TeamSheets.squadById(home));
-        TeamStrength as = TeamStrength.of(awaySheet, TeamSheets.squadById(away));
-        MatchPreviewData.Favourite fav = MatchPreviewData.favourite(hs, as);
+        SaveGame save = game.getSession().getGame();
+        Club mine = save.getCurrentClub();
+        ClubJudges judges = mine != null && (home != mine || away != mine)
+                ? ClubJudges.of(save, mine, Futtoboru.randomOf(game)) : null;
+        Perception.Range hv = sideView(home, homeSheet, mine, judges);
+        Perception.Range av = sideView(away, awaySheet, mine, judges);
+        MatchPreviewData.Favourite fav = MatchPreviewData.favourite(hv, av);
         String view = switch (fav) {
             case HOME -> LanguageModLoader.format("preview_committee_thinks_stronger", home.getName());
             case AWAY -> LanguageModLoader.format("preview_committee_thinks_stronger", away.getName());
             case EVEN -> LanguageModLoader.getValue("preview_committee_thinks_even");
+            case UNKNOWN -> LanguageModLoader.getValue("preview_committee_thinks_unknown");
         };
         VisTable card = new VisTable(true);
         card.setBackground(CompetitionUi.card());
@@ -581,20 +885,27 @@ public class MatchPreviewScreenTable extends VisTable {
         VisLabel heading = new VisLabel(view);
         heading.setColor(UiTheme.color("text.heading"));
         card.add(heading).colspan(3).center().row();
-        strengthRow(card, home, hs);
-        strengthRow(card, away, as);
+        strengthRow(card, home, hv, home == mine ? TeamStrength.of(homeSheet, TeamSheets.squadById(home)) : null);
+        strengthRow(card, away, av, away == mine ? TeamStrength.of(awaySheet, TeamSheets.squadById(away)) : null);
         this.row();
         this.add(card).center().padTop(UiTheme.space("sm"));
     }
 
-    private void strengthRow(VisTable card, Club club, TeamStrength strength) {
-        String word = LanguageModLoader.getValue(MatchPreviewData.strengthKey(strength.overall()));
-        if (GameOptions.showFigures()) {
-            word = LanguageModLoader.format("preview_strength_figure", word, GameFormat.decimal(strength.overall(), 1));
-        }
+    /** STARS-02: our club's view of a side: ours known (exact), another through our judges (null: none of ours) */
+    private Perception.Range sideView(Club club, TeamSheet sheet, Club mine, ClubJudges judges) {
+        boolean own = club == mine;
+        return MatchPreviewData.sideView(MatchPreviewData.eleven(sheet, club), own,
+                p -> judges != null ? judges.quality(p) : Perception.UNSEEN);
+    }
+
+    /** @param own our own side's true strength for the figure with "Show figures" on; null for another club's */
+    private void strengthRow(VisTable card, Club club, Perception.Range view, TeamStrength own) {
+        String word = LanguageModLoader.getValue(MatchPreviewData.sideKey(view));
+        String figure = own != null ? GameFormat.decimal(own.overall(), 1) : null;
         HomeDashboard.LeaguePosition place = HomeDashboard.leaguePosition(game.getSession().getGame(), club);
         card.add(new VisLabel(club.getName())).left().padRight(UiTheme.space("md"));
-        card.add(new VisLabel(word)).left().padRight(UiTheme.space("md"));
+        card.add(PerceptionCard.verdict(word, MatchPreviewData.sideStars(view), figure, false)).left()
+                .padRight(UiTheme.space("md"));
         VisLabel where = CompetitionUi.dim(place == null ? LanguageModLoader.getValue("preview_place_none")
                 : LanguageModLoader.format("preview_place", GameFormat.integer(place.position()),
                         GameFormat.integer(place.clubs()), place.league()));
@@ -605,6 +916,9 @@ public class MatchPreviewScreenTable extends VisTable {
     private void addSheet(VisTable sheets, Match match, Club club, TeamSheet sheet) {
         SaveGame save = game.getSession().getGame();
         LocalDate date = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+        // STARS-01: another club's men are judged by our club's eyes (null without a club of our own)
+        ClubJudges judges = club != save.getCurrentClub() && save.getCurrentClub() != null
+                ? ClubJudges.of(save, save.getCurrentClub(), Futtoboru.randomOf(game)) : null;
 
         VisTable column = new VisTable(true);
         column.top().left();
@@ -616,7 +930,8 @@ public class MatchPreviewScreenTable extends VisTable {
         column.row();
         addForm(column, club);
         List<MatchPreviewData.Line> eleven = MatchPreviewData.eleven(sheet, club);
-        if (club == save.getCurrentClub() && MatchPreviewData.jaded(eleven)) {
+        if (club == save.getCurrentClub() && MatchPreviewData.jaded(eleven,
+                com.rndmodgames.futtoboru.engine.training.TrainingRules.of(game.getSession().database()))) {
             VisLabel jaded = new VisLabel(LanguageModLoader.getValue("preview_jaded"));
             jaded.setColor(UiTheme.color("state.warning"));
             column.add(jaded).left().colspan(4);
@@ -667,11 +982,33 @@ public class MatchPreviewScreenTable extends VisTable {
             VisLabel pos = new VisLabel(LanguageModLoader.getValue(line.slot().labelKey()));
             pos.setColor(UiTheme.color("text.secondary"));
             column.add(pos).left().width(UiTheme.size("preview.col.pos"));
-            column.add(new VisLabel(line.player() != null ? GameFormat.decimal(line.rating(), 1) : "-")).right()
-                    .width(UiTheme.size("preview.col.rating"));
+            column.add(manStars(save, club, line, judges)).left().width(UiTheme.size("preview.col.rating"));
             column.row();
         }
         sheets.add(column).top().left().padLeft(UiTheme.space("md")).padRight(UiTheme.space("md"));
+    }
+
+    /**
+     * STARS-01 (D46): a man of an eleven as stars, the word on hover, never his figure (it was the hidden truth, the
+     * other side's too): our own man fully known in his place (R-04, his rating there); another club's man as our
+     * trainer's (else the club's) eye sees him ({@link ClubJudges#quality}), vaguer the less he has been seen, "no
+     * opinion" when never. The figure beside only with "Show figures" on, for our own men.
+     */
+    private Actor manStars(SaveGame save, Club club, MatchPreviewData.Line line, ClubJudges judges) {
+        if (line.player() == null) {
+            return new VisLabel("");
+        }
+        VisTable cell = new VisTable();
+        boolean own = club == save.getCurrentClub();
+        Perception.Range view = own ? Perception.exact((float) line.rating())
+                : judges != null ? judges.quality(line.player()) : Perception.UNSEEN;
+        PerceptionStars.Rating stars = own ? PerceptionStars.exact((float) line.rating()) : PerceptionStars.of(view);
+        String word = LanguageModLoader.getValue(view.seen() ? Perception.bandKey(view) : "perceive_no_opinion");
+        cell.add(PerceptionCard.starsWithWord(word, stars)).left();
+        if (own && GameOptions.showFigures()) {
+            cell.add(new VisLabel(GameFormat.decimal(line.rating(), 1))).left().padLeft(UiTheme.space("xxs"));
+        }
+        return cell;
     }
 
     /** The last results as W/D/L chips. */

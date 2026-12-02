@@ -464,6 +464,8 @@ public final class NewCareerBuilder {
         }
         currentGame.setGameStartDate(startingSeason.getStartDate());
         currentGame.setGameDate(startingSeason.getStartDate());
+        WorldOptions.record(currentGame, startingSeason,
+                com.rndmodgames.futtoboru.engine.simulation.MatchEngines.selectedId());
 
         // Step 6: competitions, their participants, then the selected countries' clubs (P2-13: each club once)
         currentGame.setAllClubs(new ArrayList<>());
@@ -525,6 +527,9 @@ public final class NewCareerBuilder {
         } catch (Exception e) {
             Log.error(Log.UI_MENU, TAG, "ERROR creating initial attribute snapshots:", e);
         }
+
+        // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
+        com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
 
         // Step 13: the welcome letter (not fatal); no club: the unattached letter
         try {

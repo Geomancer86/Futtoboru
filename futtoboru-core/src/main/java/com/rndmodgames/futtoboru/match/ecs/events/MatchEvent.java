@@ -28,6 +28,10 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
 
     /** FOUL kinds beyond the LawRecord foul kinds (1 from behind, 2 keeper charge, 3 rough charge). */
     public static final int FOUL_HANDBALL = 4, FOUL_CARRYING = 5;
+    /** MD-02h: CHARGE kinds. */
+    public static final int CHARGE_FAIR = 1, CHARGE_FORBIDDEN = 2, BALL_WON = 3;
+    /** MD-02h: PASS data bit: it found a team-mate. */
+    public static final int PASS_FOUND = 1;
     /** Injury severities. */
     public static final int KNOCK = 1, PASSENGER = 2, CARRIED_OFF = 3;
 
@@ -52,6 +56,12 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
                 return given() ? MatchEventLevel.EXTENDED : MatchEventLevel.FULL;
             case INJURY:
                 return severity() >= PASSENGER ? MatchEventLevel.KEY : MatchEventLevel.EXTENDED;
+            case PASS:
+            case CHARGE:
+            case CORNER:
+            case FREE_KICK:
+            case BALL_CONTROL:
+                return MatchEventLevel.FULL; // MD-02h: counted for the stats, the reporter has no line for them
             default:
                 return MatchEventLevel.KEY;
         }
@@ -100,6 +110,16 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     /** SHOT: a header. */
     public boolean header() {
         return type == MatchEventType.SHOT && (data & 1) != 0;
+    }
+
+    /** PASS: it found a team-mate. */
+    public boolean passFound() {
+        return type == MatchEventType.PASS && (data & PASS_FOUND) != 0;
+    }
+
+    /** CHARGE: {@link #CHARGE_FAIR}, {@link #CHARGE_FORBIDDEN} or {@link #BALL_WON}; 0 for other events. */
+    public int chargeKind() {
+        return type == MatchEventType.CHARGE ? data : 0;
     }
 
     /** INJURY: {@link #KNOCK}, {@link #PASSENGER} or {@link #CARRIED_OFF}. */

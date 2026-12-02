@@ -11,6 +11,7 @@ import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
+import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.SimSystem;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
@@ -104,6 +105,10 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
     private final BodyParams bp;
     private final PitchGeometry pitch;
     private final int think;
+    private final int thinks;
+    /** E-19d: the tick counts and per-think chance at this match's tick rate (tuned at 30 Hz, 10 Hz AI). */
+    private final int armTicks, keeperHoldTicks;
+    private final double runStartChance;
     private final double hl, hw, postY;
     private final double cruiseShare;
 
@@ -154,6 +159,10 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         this.bp = world.params().body;
         this.pitch = pitch;
         this.think = world.params().thinkEveryTicks;
+        this.thinks = world.params().thinksPerCycle;
+        this.armTicks = world.params().ticks(ap.armTicks);
+        this.keeperHoldTicks = world.params().ticks(p.keeperHoldTicks);
+        this.runStartChance = world.params().perThink(p.runStartChance);
         this.hl = pitch.halfLength();
         this.hw = pitch.halfWidth();
         this.postY = pitch.postCentreY();
@@ -216,10 +225,12 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         // (tick + i) % think == 0 without a long modulo per player: both terms are below think, so the sum is 0 or think
         int phase = (int) (tick % think);
         int stagger = 0;
+        boolean banded = p.banded();
         for (int i = 0; i < cached; i++) {
             int sum = phase + stagger;
-            if (sum == 0 || sum == think) {
-                think(i, tick);
+            if (PhysicsParams.thinksAt(sum >= think ? sum - think : sum, think, thinks) && (!banded
+                    || AiParams.bandThinks(tick, i, think, p.bandEvery(PerceptionSystem.d2(body[i], ball))))) {
+                think(i, tick); // E-19e: a man far from the ball decides on fewer thinks (same rule as perception)
             }
             stagger = stagger + 1 == think ? 0 : stagger + 1;
         }
@@ -366,7 +377,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             return;
         }
         double steps = poss.carrySteps(ap.stepLengthM);
-        if (tick - poss.lastTouchTick < p.keeperHoldTicks && steps < p.keeperReleaseSteps) {
+        if (tick - poss.lastTouchTick < keeperHoldTicks && steps < p.keeperReleaseSteps) {
             return;
         }
         BodyComponent b = body[h];
@@ -390,10 +401,10 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             }
         }
         if (best >= 0) {
-            act[h].set(ActionIntent.THROW_IN, pc.x[best], pc.y[best], 0, 0.6, ap.armTicks);
+            act[h].set(ActionIntent.THROW_IN, pc.x[best], pc.y[best], 0, 0.6, armTicks);
         } else {
             double ty = b.y >= 0 ? hw * 0.5 : -hw * 0.5;
-            act[h].set(ActionIntent.CLEAR, clampX(b.x + s * 50), ty, 0, 1, ap.armTicks);
+            act[h].set(ActionIntent.CLEAR, clearX(b.x + s * 50, s), ty, 0, 1, armTicks);
         }
     }
 
@@ -540,7 +551,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             header(i);
         } else if (!low && !headable && d < 2.5 && pc.ballVz < 0 && !act[i].armed()) {
             // a dropping ball between foot and head: cushion it down when it comes into reach
-            act[i].set(ActionIntent.DRIBBLE_TOUCH, b.x + tactics[side[i]].attackSign * 3, b.y, 0, 0.2, ap.armTicks);
+            act[i].set(ActionIntent.DRIBBLE_TOUCH, b.x + tactics[side[i]].attackSign * 3, b.y, 0, 0.2, armTicks);
         }
         go(i, ix, iy, sprint(i));
         if (!ourBall) {
@@ -596,15 +607,15 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         int s = tactics[side[i]].attackSign;
         double fwd = s * pc.ballX;
         if (fwd > hl - 20 && Math.abs(pc.ballY) < 15) {
-            act[i].set(ActionIntent.HEADER, s * hl, keeperSideAim(i), 1.0, 1, ap.armTicks);
+            act[i].set(ActionIntent.HEADER, s * hl, keeperSideAim(i), 1.0, 1, armTicks);
         } else if (fwd < -hl + 30) {
-            act[i].set(ActionIntent.HEADER, clampX(pc.ballX + s * 25), clampY(pc.ballY * 1.3), 0, 1, ap.armTicks);
+            act[i].set(ActionIntent.HEADER, clampX(pc.ballX + s * 25), clampY(pc.ballY * 1.3), 0, 1, armTicks);
         } else {
             int mate = nearestMateAhead(i);
             if (mate >= 0) {
-                act[i].set(ActionIntent.HEADER, pc.x[mate], pc.y[mate], 0, 0.6, ap.armTicks);
+                act[i].set(ActionIntent.HEADER, pc.x[mate], pc.y[mate], 0, 0.6, armTicks);
             } else {
-                act[i].set(ActionIntent.HEADER, clampX(b.x + s * 15), b.y, 0, 0.6, ap.armTicks);
+                act[i].set(ActionIntent.HEADER, clampX(b.x + s * 15), b.y, 0, 0.6, armTicks);
             }
         }
     }
@@ -706,9 +717,11 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         double wClear = r.nextDouble() * p.whim;
         if (fwd < -hl + 30) {
             double u = p.wClear * (0.25 + pressure);
-            consider(u + wClear, ActionIntent.CLEAR, clampX(bx + s * 45), by >= 0 ? hw * 0.6 : -hw * 0.6, 0, 1);
+            consider(u + wClear, ActionIntent.CLEAR, clearX(bx + s * 45, s), by >= 0 ? hw * 0.6 : -hw * 0.6, 0, 1);
         } else if (pressure > 0.8) {
-            consider(0.35 * pressure + wClear, ActionIntent.CLEAR, clampX(bx + s * 40), clampY(by), 0, 1);
+            // a man hustled anywhere boots it on (kick and rush), FIX-DEADBALL: to land in play, not on the goal line
+            // (it did from the other half, and rolled dead: ~57 goal kicks a match)
+            consider(0.35 * pressure + wClear, ActionIntent.CLEAR, clearX(bx + s * 40, s), clampY(by), 0, 1);
         }
 
         // dribble
@@ -754,7 +767,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         double ty = clampY(by + ddy * 8);
         consider(u + wDribble, ActionIntent.DRIBBLE_TOUCH, tx, ty, 0, 0.2 + 0.5 * space01);
 
-        ac.set(bestIntent, bestX, bestY, bestZ, bestPower, ap.armTicks);
+        ac.set(bestIntent, bestX, bestY, bestZ, bestPower, armTicks);
         if (bestIntent == ActionIntent.DRIBBLE_TOUCH) {
             go(i, bx + ddx * 0.6, by + ddy * 0.6, sprint(i));
         } else {
@@ -867,7 +880,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         double me = s * pc.x[i];
         double ballT = s * pc.ballX;
         if (dBall > p.runCarrierRangeM || ballT > me || me < onside - p.runFromBehindM || me > onside
-                || onside > hl - 12 || draw >= p.runStartChance) {
+                || onside > hl - 12 || draw >= runStartChance) {
             return false;
         }
         runUntil[i] = tick + Math.round(p.runSeconds * world.params().tickHz);
@@ -1014,9 +1027,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         boolean crowded = nearestOpponent(pc, side[i], b.x, b.y) < 2.5;
         if (pc.ballZ > 1.9 && crowded) {
             act[i].set(ActionIntent.KEEPER_PUNCH, clampX(b.x + s * 25), pc.ballY >= 0 ? hw * 0.7 : -hw * 0.7, 0, 1,
-                    ap.armTicks);
+                    armTicks);
         } else {
-            act[i].set(ActionIntent.KEEPER_CATCH, 0, 0, 0, 0, 2 * ap.armTicks);
+            act[i].set(ActionIntent.KEEPER_CATCH, 0, 0, 0, 0, 2 * armTicks);
         }
     }
 
@@ -1107,15 +1120,16 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             }
             case THROW_IN: {
                 intent = ActionIntent.THROW_IN;
-                int mate = openMate(i, sx, sy, 25);
-                tx = mate >= 0 ? pc.x[mate] : clampX(sx + s * 12);
+                int mate = throwMate(i, sx, sy, 25);
+                // no open man: up the line, out of his own corner
+                tx = mate >= 0 ? pc.x[mate] : clampX(s * Math.max(s * sx + 12, -hl + p.throwOwnLineMarginM));
                 ty = mate >= 0 ? pc.y[mate] : sy * 0.7;
                 power = 0.6;
                 break;
             }
             case GOAL_KICK:
                 intent = ActionIntent.CLEAR;
-                tx = clampX(sx + s * 45);
+                tx = clearX(sx + s * 45, s);
                 ty = sy >= 0 ? hw * 0.5 : -hw * 0.5;
                 power = 1;
                 break;
@@ -1130,7 +1144,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                     power = 0.9;
                 } else if (fwd < -hl / 3) {
                     intent = ActionIntent.CLEAR;
-                    tx = clampX(sx + s * 45);
+                    tx = clearX(sx + s * 45, s);
                     ty = sy >= 0 ? hw * 0.5 : -hw * 0.5;
                     power = 1;
                 } else if (fwd > hl - 35) {
@@ -1168,7 +1182,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         }
         go(i, sx, sy, 1.5);
         if (!act[i].armed()) {
-            act[i].set(intent, tx, ty, tz, power, ap.armTicks);
+            act[i].set(intent, tx, ty, tz, power, armTicks);
         }
     }
 
@@ -1187,6 +1201,42 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             }
         }
         return best;
+    }
+
+    /**
+     * FIX-DEADBALL: the open team-mate for a throw-in, never one deep by his own goal line or back toward it from his
+     * own half (such throws ran on over his own goal line: a corner given away); -1 = none, throw up the line.
+     */
+    private int throwMate(int i, double x, double y, double max) {
+        int s = tactics[side[i]].attackSign;
+        PerceptionComponent pc = perception[i];
+        int best = -1;
+        double bs = 0;
+        for (int j = 0; j < cached; j++) {
+            if (j == i || side[j] != side[i] || !onField(j) || tactics[side[i]].slotOf[body[j].slot] == 0) {
+                continue;
+            }
+            double fwdJ = s * pc.x[j];
+            if (fwdJ < -hl + p.throwOwnLineMarginM || s * x < 0 && fwdJ < s * x - p.throwBackM) {
+                continue;
+            }
+            double d = dist(x, y, pc.x[j], pc.y[j]);
+            if (d < 4 || d > max) {
+                continue;
+            }
+            double score = clamp01(nearestOpponent(pc, side[i], pc.x[j], pc.y[j]) / 6) * (1 - d / (max + 10));
+            if (score > bs) {
+                bs = score;
+                best = j;
+            }
+        }
+        return best;
+    }
+
+    /** Where a clearance may land: in play, {@code clearLandMarginM} short of the goal line it is kicked toward. */
+    private double clearX(double x, int s) {
+        double far = hl - p.clearLandMarginM;
+        return s > 0 ? clamp(x, -hl + 1, far) : clamp(x, -far, hl - 1);
     }
 
     private int openMate(int i, double x, double y, double max) {

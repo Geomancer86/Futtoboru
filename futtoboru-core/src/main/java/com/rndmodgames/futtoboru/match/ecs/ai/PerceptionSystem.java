@@ -11,6 +11,7 @@ import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
+import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.SimSystem;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
@@ -46,6 +47,8 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
     private final MatchWorld world;
     private final AiParams p;
     private final int think;
+    private final int thinks;
+    private final int reaction;
     private final int history;
 
     private ImmutableArray<Entity> players;
@@ -66,7 +69,9 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
         this.world = world;
         this.p = world.params().ai;
         this.think = world.params().thinkEveryTicks;
-        this.history = p.reactionTicks + 1;
+        this.thinks = world.params().thinksPerCycle;
+        this.reaction = world.params().ticks(p.reactionTicks); // E-19d: the same reaction time at any tick rate
+        this.history = reaction + 1;
         this.pastBall = new double[history][6];
     }
 
@@ -110,15 +115,20 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
         sb[5] = ball.vz;
         recorded++;
 
-        long back = Math.min(p.reactionTicks, recorded - 1);
+        long back = Math.min(reaction, recorded - 1);
         int from = (int) ((tick - back) % history);
         int phase = (int) (tick % think);
         int stagger = 0;
+        boolean banded = p.banded();
         for (int i = 0; i < n; i++) {
             int sum = phase + stagger; // (tick + i) % think == 0: both terms are below think
             stagger = stagger + 1 == think ? 0 : stagger + 1;
-            if (sum != 0 && sum != think || injury[i] != null && injury[i].isOff()) {
+            if (!PhysicsParams.thinksAt(sum >= think ? sum - think : sum, think, thinks)
+                    || injury[i] != null && injury[i].isOff()) {
                 continue;
+            }
+            if (banded && !AiParams.bandThinks(tick, i, think, p.bandEvery(d2(body[i], ball)))) {
+                continue; // E-19e: far from the ball, he re-reads the field less often
             }
             refresh(i, past[from], pastBall[from], tick - back);
         }
@@ -161,6 +171,13 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
             pc.vx[j] = snap[4 * j + 2] + u(r) * v;
             pc.vy[j] = snap[4 * j + 3] + u(r) * v;
         }
+    }
+
+    /** E-19e: square distance from a man to the true ball (the same in perception and decision this tick). */
+    static double d2(BodyComponent b, BallComponent ball) {
+        double dx = b.x - ball.x;
+        double dy = b.y - ball.y;
+        return dx * dx + dy * dy;
     }
 
     /** Uniform noise with unit standard deviation. */

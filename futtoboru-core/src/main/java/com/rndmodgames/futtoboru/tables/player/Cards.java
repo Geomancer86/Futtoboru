@@ -89,6 +89,18 @@ public final class Cards {
         return "=".equals(t) || "No historical data".equals(t) ? "" : t;
     }
 
+    /**
+     * STARS-01 (D46): a change as shown: with "Show figures" on as it is ("[+1.5]"), off only its sign ("+", "-",
+     * nothing when it did not move), as the amount would tell the hidden number.
+     */
+    public static String changeShown(String display, boolean figures) {
+        if (figures) {
+            return display;
+        }
+        String t = change(display);
+        return t.startsWith("+") ? "+" : t.startsWith("-") ? "-" : "";
+    }
+
     /** a change of an attribute: small, green when up, red when down, empty when it did not move */
     public static VisLabel changeLabel(String display) {
         String text = change(display);

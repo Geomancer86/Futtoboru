@@ -90,10 +90,16 @@ public final class AiParams {
 
     /** Extra distance beyond foot reach at which the man on the ball decides what to do with it, m. */
     public double decideExtraM = 1.4;
-    /** Shots from inside this distance to the goal centre, m (CAL-01b: 27 to 26 m once CALM keeps its range). */
-    public double shotRangeM = 26;
-    /** Utility weights (before style). */
-    public double wShot = 1.4, wPass = 1.0, wLoft = 0.65, wDribble = 1.0, wCross = 0.9, wClear = 1.1;
+    /** Shots from inside this distance to the goal centre, m (CAL-01b: 27 to 26 m once CALM keeps its range; FIX-CORNERS: 26.5 m, shots now meet blocking bodies). */
+    public double shotRangeM = 26.5;
+    /**
+     * FIX-DEADBALL (D, placeholder D30): a clearance is aimed to land at least this far inside the goal line it is
+     * kicked toward (it bounces and rolls on ~20-30 m), m; a throw-in never goes to a man within this distance of his
+     * own goal line, nor further back than this from where it is taken in his own half, m.
+     */
+    public double clearLandMarginM = 25, throwOwnLineMarginM = 20, throwBackM = 3;
+    /** Utility weights (before style). E-19d: wShot 1.4 -> 1.45 (placeholder D30): the 30 Hz clock back in the draw band. */
+    public double wShot = 1.45, wPass = 1.0, wLoft = 0.65, wDribble = 1.0, wCross = 0.9, wClear = 1.1;
     /** Style multipliers on dribbling and on passing (dribbling side / combination side). */
     public double dribbleStyleDribbling = 1.35, dribbleStyleCombination = 0.95;
     public double passStyleDribbling = 0.80, passStyleCombination = 1.30;
@@ -113,9 +119,51 @@ public final class AiParams {
     /** He comes off his line for a loose ball within this distance of the goal line, m. */
     public double keeperRushM = 18;
 
+    /**
+     * E-19e (placeholder D30): perception and decision rates by distance to the ball, for a clock nobody watches
+     * ({@code aiBands} of {@code engine/ticks.json}). A man within {@code bandWithinM[k]} of the ball (the first band
+     * that holds him) re-reads the field and decides on one think in {@code bandEvery[k]}; beyond the last range, one
+     * in {@code bandEvery[last]}. Empty (the default, and the watched clock): every think.
+     */
+    public double[] bandWithinM = {};
+    public int[] bandEvery = {};
+
+    /** E-19e: true when the ranges are set (a far man may skip thinks). */
+    public boolean banded() {
+        return bandEvery.length > 0;
+    }
+
+    /** E-19e: one think in how many for a man {@code d2} square metres from the ball. */
+    public int bandEvery(double d2) {
+        for (int k = 0; k < bandWithinM.length; k++) {
+            if (d2 <= bandWithinM[k] * bandWithinM[k]) {
+                return bandEvery[k];
+            }
+        }
+        return bandEvery[bandEvery.length - 1];
+    }
+
+    /**
+     * E-19e: whether man {@code i}, at a think occasion of tick {@code tick} (think period {@code every} ticks), uses
+     * it: a man in a band of one think in {@code m} uses the occasions of every m-th think cycle, counted from his
+     * own stagger (the men sharing a think tick have consecutive cycle numbers), so the far men's thinks stay spread
+     * evenly over the ticks. A pure function of the tick, the man and his band: perception and decision agree without
+     * sharing state.
+     */
+    public static boolean bandThinks(long tick, int i, int every, int m) {
+        return m <= 1 || ((tick + i) / every) % m == 0;
+    }
+
     /** Throws on values the AI cannot run with. Returns this. */
     public AiParams validate() {
         req(reactionTicks >= 0 && reactionTicks <= 30, "reaction ticks");
+        req(bandEvery.length == 0 || bandEvery.length == bandWithinM.length + 1, "bands: one more rate than ranges");
+        for (int k = 0; k < bandEvery.length; k++) {
+            req(bandEvery[k] >= 1 && bandEvery[k] <= 10, "band rate");
+        }
+        for (int k = 0; k < bandWithinM.length; k++) {
+            req(bandWithinM[k] > 0 && (k == 0 || bandWithinM[k] > bandWithinM[k - 1]), "band ranges ascending");
+        }
         req(ballSigmaBaseM >= 0 && ballSigmaPerM >= 0 && playerSigmaBaseM >= 0 && playerSigmaPerM >= 0
                 && velSigmaBase >= 0 && velSigmaPerM >= 0 && behindFactor >= 1, "perception noise");
         req(rollDecelBelief > 0 && airDecelBelief > 0 && startDelayS >= 0 && rankMarginS >= 0, "interception");

@@ -267,6 +267,58 @@ the event list by minute; the report writer turns events into period prose.
 
 - **Budget (proposal):** ≤ 1 s CPU per match headless on a mid laptop core; a 1888-89 matchday (6 league games) ≤
   2 s wall on 4 cores; later seasons with two divisions and the cup ≤ 4 s. The Continue button shows progress.
+- **Measured (E-19c, 2026-12-02, `EcsPerfBenchTest`, WORKSTATION under other lanes' load; mean of two runs each, stub
+  sides, 162 000 ticks a match).** Since E-19b the new per-tick work (StatsDetector, body blocks, clearX/throwMate,
+  crowd) costs +0.4 µs/tick (+2 %, paired run: Action +0.10, after-tick readers +0.06). E-19c made the facing angle
+  lazy (`BodyComponent.turn`/`facing()`: one `StrictMath.atan2` per read, not per player per tick), cached the ball's
+  possession in the detector and hoisted the block loop; goldens and state hash unchanged, still `ecs-0.14`.
+
+  | µs/tick (match) | Perception | Decision | Locomotion | Contact | Action | rest | **total** | CPU/match | 6-game day, 4 threads |
+  |---|---|---|---|---|---|---|---|---|---|
+  | develop before | 4.4 | 5.5 | 4.2 | 2.6 | 0.65 | 0.9 | **18.1** | 2.8 s | 6.7 s |
+  | after E-19c | 3.5 | 4.8 | 2.9 | 2.2 | 0.53 | 0.8 | **15.1** | 2.5 s | 5.6 s |
+  | budget | | | | | | | ≈ 6 | ≤ 1 s | ≤ 2 s |
+
+  **Still over budget by about 2.5x (CPU per match) and 2.8x (match day).** Zero-bit cuts are nearly spent: allocation is
+  ~3 bytes/tick, and Perception + Decision are 55 % of the tick (4 uniforms per perceived pair at 10 Hz, an intercept
+  solve per team-mate). The next lever is the *tick profile per competition* below (15 Hz halves every system: ~1.3 s
+  a match, ~2.8 s a day), then perception/decision rates by distance; both move bits (version bump, CAL-01 again).
+- **Tick profile per competition (E-19d, ecs-0.15, 2026-12-02).** `gamedata/core/engine/ticks.json` (D14) names the
+  clock: a watched match runs `watched` (30 Hz, bodies 30 / ball 60 / AI 10 Hz); a match nobody watches (AI against AI,
+  the player's own on Result only or Minute by minute) runs its competition's `unwatched` profile, else the default
+  one: **15 Hz bodies, ball still 60 Hz (4 sub-steps), each man thinks at 7.5 Hz**, with its own `tuning`. Every tick
+  count is tuned at 30 Hz and scaled (`PhysicsParams.ticks`, per-think chances by `perThink`), so 30 Hz moves no bit;
+  at 15 Hz the ball is offered to reach at the 30 Hz instants inside a tick (bodies interpolated, `reachSamples`), so a
+  fast ball cannot pass a man or a block between two ticks. The clock goes on the saved match (`Match.tickProfile`,
+  next to the engine version) and a replay runs at it. Bench (same run, WORKSTATION under load):
+
+  | profile | Perception | Decision | Locomotion | Contact | Action | rest | **µs/tick** | CPU/match | 6-game day, 4 threads |
+  |---|---|---|---|---|---|---|---|---|---|
+  | develop (ecs-0.14) | 3.2 | 4.5 | 2.6 | 2.0 | 0.46 | 0.7 | **13.5** | 2.19 s | 4.55 s |
+  | watched 30 Hz | 2.9 | 4.1 | 2.4 | 1.8 | 0.44 | 0.7 | **12.3** | 2.00 s | 3.88 s |
+  | unwatched 15 Hz, AI 7.5 Hz | 4.5 | 6.6 | 2.4 | 1.9 | 0.75 | 0.8 | **17.0** (81 000 ticks) | **1.27 s** | **2.59 s** |
+
+  (AI at 10 Hz on the 15 Hz clock saved only ~15 %: 2.47 s a match; AI at 5 Hz: 1.09 s.) **The unwatched clock is still
+  over budget by ~27 % (CPU per match) and ~30 % (match day).** Next step, proposed and not built: **perception and
+  decision rates by distance to the ball** (a man 40 m from play re-reads the field and re-decides at ~3-5 Hz, the
+  three or four men near the ball at 10 Hz): Perception + Decision are 65 % of the 15 Hz tick, and most men are far
+  from the ball most of the time, so it should land the 15 Hz profile under 1 s a match; it moves bits (version bump,
+  recalibration of both clocks).
+- **AI rates by distance to the ball (E-19e, ecs-0.16, 2026-12-02), unwatched clock only.** The profile's `aiBands`
+  (placeholders): a man within 15 m of the ball perceives and decides on every think (7.5 Hz), within 30 m on one in
+  3, further on one in 6. Both systems apply the same pure rule (`AiParams.bandThinks`: the man's think cycle number,
+  counted from his stagger, modulo his band's rate), so perception and decision stay in step without shared state and
+  the far men's thinks stay spread evenly over the ticks. The watched clock has no bands: 30 Hz is bit-identical (its
+  goldens did not move). Bench (same run):
+
+  | profile | Perception | Decision | **µs/tick** | CPU/match | 6-game day, 4 threads |
+  |---|---|---|---|---|---|
+  | unwatched before (E-19d) | 4.5 | 6.6 | **17.0** | 1.27 s | 2.59 s |
+  | unwatched with bands | 2.3 | 3.6 | **11.4** | **0.90 s** | **1.83 s** |
+  | budget | | | ≈ 12 | ≤ 1 s | ≤ 2 s |
+
+  **Inside the budget.** What is left is the floor every tick pays (Locomotion, Contact, Action, ball, laws: ~5.5
+  µs/tick); later seasons (two divisions and the cup, ≤ 4 s a day) fit at this rate.
 - **Where we are:** the spike's 4.1 µs/tick (ball + 22 seekers) is 0.65 s per match at 30 Hz before AI. Perception
   and decisions at 10 Hz staggered should add 2-4x → **~1.5-2.5 s per match single core**: over budget, so E-19
   plans: hot loops over plain double arrays snapshotted once per tick (no mapper lookups per pair), spatial grid
@@ -295,6 +347,40 @@ compares distributions; tunes a few macro knobs (shot noise, keeper reach, decis
 home crowd effect, umpire accuracy) by coordinate search; commits tuned JSON. Acceptance bands from V2 §6 (goals
 ±0.25, home-win ±5 pp, draw ±4 pp, histogram TV distance < 0.08). The club strength factor (D19-1) is gone (CAL-01b): the RAT-01 hand
 ratings (D39) carry club strength, and the adapter maps their scale onto the engine's (`RATED_SCALE_OFFSET` 3.3).
+
+**Corners (FIX-CORNERS, ecs-0.13; placeholder band D30: a few a match per side, no period stats exist).** The last-touch
+rule was right, but no defender ever touched a ball going behind: a ball nobody played went through every body, and a
+parry always came straight back. Now a ball of 8 m/s or more that nobody plays turns off the first opponent body (plus a
+0.35 m leg for a low ball) in its path (`ActionParams.block*`), and a parry leaves the hands where they met the ball
+(`parryTangentKeep` 0.5). Six seeded matches: 3 corners in all before, 24 after (~4 a match); goal kicks ~60 to ~57 a
+match (most goal kicks are long clearances rolling dead: a separate tuning item). Shot range 26 to 26.5 m to keep the
+bands: N=528 4.66 goals, H/D/A 61.0/16.5/22.5; N=132 contract run 4.33, 60.6/15.9/23.5.
+
+**Goal kicks (FIX-DEADBALL, ecs-0.14; placeholder band D30: 10 to 40 a match).** 232 of the ~390 non-goal goal-line
+exits in six seeded matches were clearances kicked from the other half: a man under pressure "cleared" 40 m on and the
+aim was clamped onto the goal line (`clampX`), so the ball landed there and rolled dead. A clearance now aims to land
+`AiParams.clearLandMarginM` (25 m) short of the goal line it is kicked toward; a throw-in never goes to a man within 20 m
+of his own goal line or back toward it from his own half (`throwOwnLineMarginM`, `throwBackM`), which had given ~1.5
+corners a match away. Goal kicks ~57 to ~25 a match; no other knob moved: N=528 4.45 goals, H/D/A 62.9/15.0/22.2;
+N=132 contract 4.30, 56.1/18.9/25.0.
+
+**Tick profiles (E-19d, ecs-0.15; both clocks to the E-20 bands, coordinator D31).** Develop at ecs-0.14 missed the
+draw band on the N=132 contract (4.44 goals, H/D/A 54.5/21.2/24.2). Shot utility weight `AiParams.wShot` 1.4 to 1.45
+(placeholder D30) for the 30 Hz clock; the 15 Hz clock gave ~0.4 goals a game more (fewer catches, the AI's coarser
+step), so its profile carries `tuning: {"ai.wShot": 1.2}`. Numbers (contract = seed 1888, N=132; harness = seeds
+1888-1891, N=528; corners and goal kicks per match):
+
+| clock | contract goals, H/D/A | harness goals, H/D/A | corners | goal kicks |
+|---|---|---|---|---|
+| watched 30 Hz | 4.39, 58.3/19.7/22.0 | 4.55, 59.3/18.6/22.2 | 2.95 (0-11) | 21.9 |
+| unwatched 15 Hz | 4.47, 60.6/18.9/20.5 | 4.68, 57.2/16.3/26.5 | 2.41 (0-10) | 20.5 |
+
+**AI bands (E-19e, ecs-0.16).** The far men thinking less cost ~0.15 goals a game on the unwatched clock (contract
+seed 1888: 4.19, away wins 18.9 %, outside the bands); its tuning `ai.wShot` went 1.2 to 1.22. Unwatched now: contract
+4.61, H/D/A 57.6/18.9/23.5; harness N=528 4.68, 58.0/18.0/24.1; corners 2.54 a match (0-11), goal kicks 20.5. The
+watched clock did not change.
+
+The single-seed contract is noisy (draw σ ≈ 3.3 pp; any bit change reshuffles it): judge a knob on several seeds.
 
 **Test tiers:**
 1. **Physics, analytic:** no-drag flight matches the closed form; terminal speed under drag; bounce height ratio =

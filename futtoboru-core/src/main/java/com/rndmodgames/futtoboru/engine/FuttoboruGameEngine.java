@@ -555,6 +555,7 @@ public class FuttoboruGameEngine {
      * The same steps as {@link MatchResultRecorder#play}, so the result is the same split or not.
      */
     public PlayerMatch startMatchResult() {
+        settleInterval(); // MATCH-02: never two matches between the halves
         Match nextMatch = nextPlayerMatch();
         if (nextMatch == null) {
             return null;
@@ -571,6 +572,95 @@ public class FuttoboruGameEngine {
     /** PT1-13: applies and records the player's match (table, cup, lists, message, draw blocker), render thread. */
     public void finishMatchResult(PlayerMatch match, com.rndmodgames.futtoboru.engine.simulation.MatchOutcome outcome) {
         match.simulator.apply(match.prepared, outcome);
+        resultRecorder().record(match.prepared.match());
+        if (mainMenuManager != null) {
+            mainMenuManager.updateDynamicComponents();
+        }
+    }
+
+    // ------------------------------------------------------------------ MATCH-02: the interval of the player's match
+
+    /** MATCH-02: the player's match stopped at the change of ends, waiting for his word; null when none. */
+    private PlayerMatch atInterval;
+
+    /**
+     * MATCH-02: plays the player's match up to the change of ends to be followed minute by minute: the outcome on his
+     * standing order is written on the match (so the ticker can tell the first half) but not recorded until
+     * {@link #giveIntervalWord} or {@link #settleInterval}. On the ECS engine (no interval to stop at) the match is
+     * finished as before.
+     *
+     * @return true when the match waits at the interval, false when it was finished at once
+     */
+    public boolean playToInterval(PlayerMatch match) {
+        settleInterval();
+        if (match == null || !match.simulator.hasInterval()) {
+            if (match != null) {
+                finishMatchResult(match, match.compute());
+            }
+            return false;
+        }
+        match.simulator.apply(match.prepared, match.compute());
+        atInterval = match;
+        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Match " + match.prepared.match().getId()
+                + " waits at the interval");
+        return true;
+    }
+
+    /** MATCH-02: the player's match waiting at the change of ends, or null. */
+    public Match matchAtInterval() {
+        return atInterval != null ? atInterval.prepared.match() : null;
+    }
+
+    /** MATCH-02: true when the player's match is on the home side (the panel's own side). */
+    public boolean intervalHome() {
+        Club mine = gameInstance.getCurrentGame().getCurrentClub();
+        return atInterval != null && mine != null && mine.getId().equals(atInterval.prepared.match().getHomeClubId());
+    }
+
+    /**
+     * MATCH-02: the secretary's word at the interval: the second half is played again on it (the first half is the
+     * same draw for draw) and the match recorded. A null word leaves it to the standing order.
+     */
+    public void giveIntervalWord(com.rndmodgames.futtoboru.data.IntervalWord word) {
+        giveIntervalOrders(word, java.util.Map.of());
+    }
+
+    /**
+     * MATCH-03: the word and the calls on the secretary's men hurt in the first half ({@code calls} by person id; a
+     * man not named gets the trainer's advice): the second half is played again on them and the match recorded.
+     */
+    public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls) {
+        PlayerMatch match = atInterval;
+        if (match == null) {
+            return;
+        }
+        atInterval = null;
+        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Word at the interval: " + word + ", hurt men: " + calls);
+        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls));
+    }
+
+    /**
+     * MATCH-03: the player's men hurt in the first half who can still stand, from the match's kick-off record (what
+     * the interval panel asks about); empty when none or no match waits.
+     */
+    public java.util.List<com.rndmodgames.futtoboru.data.MatchInjury> intervalHurt() {
+        if (atInterval == null) {
+            return java.util.List.of();
+        }
+        com.rndmodgames.futtoboru.engine.simulation.MatchFixture f = atInterval.prepared.fixture();
+        return com.rndmodgames.futtoboru.engine.injuries.HurtMen
+                .standingAtInterval(intervalHome() ? f.homeInjuries() : f.awayInjuries());
+    }
+
+    /** MATCH-02: a match left at the interval is recorded as it stands (the standing order); nothing when none. */
+    public void settleInterval() {
+        PlayerMatch match = atInterval;
+        if (match == null) {
+            return;
+        }
+        atInterval = null;
+        Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Interval left to the standing order");
         resultRecorder().record(match.prepared.match());
         if (mainMenuManager != null) {
             mainMenuManager.updateDynamicComponents();
@@ -629,6 +719,8 @@ public class FuttoboruGameEngine {
 
         //
         Log.debug(Log.ENGINE_GAME, "FuttoboruGameEngine", "ADVANCING THE SIMULATION");
+        // MATCH-02: a match left at the interval is recorded on its standing order before the day moves on
+        step("matches.settleInterval", this::settleInterval);
         
         // Get Current Day
         LocalDateTime current = gameInstance.getCurrentGame().getGameDate();
@@ -723,7 +815,7 @@ public class FuttoboruGameEngine {
 
         // G-04: a new month's money starts from nothing (the Finances screen's "this month"; it never reset)
         if (newDate.getDayOfMonth() == 1) {
-            resetMonthTotals();
+            step("money.monthReset", this::resetMonthTotals);
         }
 
         // G-04: engagements (retained list from 16 April, answers the next day, the 1 May rollover for every club)
@@ -739,8 +831,8 @@ public class FuttoboruGameEngine {
         step("recruitment.signings", () -> com.rndmodgames.futtoboru.engine.recruitment.Signings.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));
         // G-09: every club's training day (week plan or week away, condition, training injuries, AI weeks away)
-        step("training", () -> com.rndmodgames.futtoboru.engine.training.Training.daily(
-                gameInstance.getCurrentGame(), newDate, gameInstance.random(), messageManager));
+        // RF-02: training takes its context from the session (no static lookups inside engine/training)
+        step("training", () -> com.rndmodgames.futtoboru.engine.training.Training.daily(trainingContext(), newDate));
         // TRN-01/02: trainers given notice, applicants arriving, men engaged; an AI club may change its trainer
         step("trainer.hiring", () -> com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));
@@ -760,8 +852,8 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
 
         // MOR-02: Mondays, a man long low in spirits asks for his release or says he will go home; men come back
-        com.rndmodgames.futtoboru.engine.morale.UnrestRequests.daily(gameInstance.getCurrentGame(), newDate,
-                Futtoboru.randomOf(gameInstance), messageManager);
+        step("unrest", () -> com.rndmodgames.futtoboru.engine.morale.UnrestRequests.daily(gameInstance.getCurrentGame(),
+                newDate, Futtoboru.randomOf(gameInstance), messageManager));
 
         /**
          * STEP 5: Deliver scheduled messages AFTER advancing date
@@ -850,7 +942,10 @@ public class FuttoboruGameEngine {
         Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "continueGame() completed. New date: " + gameInstance.getCurrentGame().getGameDate());
     }
 
-    /** PT1-13: told the cost of each step of a day (tests and tools); null in the game, so nothing is measured. */
+    /**
+     * PT1-13: told the cost of each step of a day (tests and tools); null in the game, so nothing is measured.
+     * ORD-01: the step names, in order, are the contract in {@code src/test/resources/day_order.txt} (DayOrderTest).
+     */
     private java.util.function.ObjLongConsumer<String> stepClock;
 
     /** PT1-13: {@code clock} gets each step's name and its cost in nanoseconds; null to stop measuring. */
@@ -869,6 +964,12 @@ public class FuttoboruGameEngine {
         } finally {
             stepClock.accept(name, System.nanoTime() - start);
         }
+    }
+
+    /** RF-02: what training needs (game, database, root random source, letters), built from the session. */
+    public com.rndmodgames.futtoboru.engine.training.TrainingContext trainingContext() {
+        return com.rndmodgames.futtoboru.engine.training.TrainingContext.of(gameInstance.getSession(),
+                gameInstance.random(), messageManager);
     }
 
     public CompetitionScheduler getCompetitionScheduler() {
@@ -892,13 +993,15 @@ public class FuttoboruGameEngine {
         
         int playersUpdated = 0;
         LocalDateTime currentDate = gameInstance.getCurrentGame().getGameDate();
+        com.rndmodgames.futtoboru.engine.training.TrainingRules trainingRules = trainingContext().rules();
         for (Club club : gameInstance.getCurrentGame().getAllClubs()) {
             for (Player player : club.getPlayers()) {
                 if (player != null && player.getPerson() != null) {
                     // G-09: the day's session shifts part of the random drift toward what was trained
                     com.rndmodgames.futtoboru.engine.training.TrainingDrift drift =
                             com.rndmodgames.futtoboru.engine.training.Training.driftFor(
-                                    gameInstance.getCurrentGame(), club, player, currentDate.toLocalDate());
+                                    gameInstance.getCurrentGame(), club, player, currentDate.toLocalDate(),
+                                    trainingRules);
                     int trained = attributeGenerator.applyDailyAttributeChanges(player, currentDate,
                             gameInstance.random().fork("training:" + player.getId() + ":" + currentDate.toLocalDate()),
                             drift);

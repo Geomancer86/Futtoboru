@@ -70,6 +70,32 @@ class DeskDataTest extends BaseTest {
         assertEquals(closes, items.get(3).due());
     }
 
+    /** RET-02e: the retained list's line counts the men still to decide, as the list's header counts them */
+    @Test
+    void theRetainedListCountsTheMenStillToDecide() {
+        SaveGame game = NewGameFixture.newGame(application);
+        game.setGameDate(TODAY.atTime(9, 0));
+        Club club = game.getCurrentClub();
+        int season = club.getPlayerContracts().stream().filter(c -> c.getSeason() != null)
+                .mapToInt(c -> c.getSeason()).min().orElseThrow();
+        game.setContractsSeason(season);
+        List<com.rndmodgames.futtoboru.data.PlayerContract> ending =
+                com.rndmodgames.futtoboru.engine.contracts.ContractManager.endingOf(club, season);
+        assertTrue(ending.size() > 1, "men whose engagements end");
+        LocalDate closes = LocalDate.of(1889, 4, 30);
+        assertEquals(String.valueOf(ending.size()), retained(DeskData.of(game, TODAY, closes, null)).subject(),
+                "every man undecided");
+        ending.get(0).setRetain(com.rndmodgames.futtoboru.data.PlayerContract.Retain.NOT_RETAINED);
+        assertEquals(String.valueOf(ending.size() - 1), retained(DeskData.of(game, TODAY, closes, null)).subject(),
+                "one fewer to decide");
+        assertTrue(DeskData.of(game, TODAY, null, null).stream().noneMatch(i -> i.kind() == DeskData.Kind.RETAINED_LIST),
+                "no line while the list is closed");
+    }
+
+    private static DeskData.Item retained(List<DeskData.Item> items) {
+        return items.stream().filter(i -> i.kind() == DeskData.Kind.RETAINED_LIST).findFirst().orElseThrow();
+    }
+
     @Test
     void nothingAwaitsAQuietDesk() {
         SaveGame game = NewGameFixture.newGame(application);

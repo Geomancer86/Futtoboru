@@ -1,0 +1,276 @@
+[
+  {
+    "club": "rangers",
+    "players": [
+      "alan-morton-1893",
+      "bob-hamilton-1907",
+      "bob-mcphail-1905",
+      "davie-meiklejohn-1900",
+      "dougie-gray-1905",
+      "james-marshall-1908",
+      "jimmy-fleming-1901",
+      "jock-buchanan-1899",
+      "sandy-archibald-1897",
+      "tom-hamilton-1906",
+      "tully-craig-1895",
+      "whitey-mcdonald-1902",
+      "willie-nicholson-1865"
+    ],
+    "notes": "R-114: the 12 men of the 1930 Scottish Cup final and replay (Whitey McDonald and Alan Morton replaced Jock Buchanan and Willie Nicholson in the replay); not a full squad. Source: https://en.wikipedia.org/wiki/1930_Scottish_Cup_final"
+  },
+  {
+    "club": "partick-thistle",
+    "players": [
+      "alec-elliott-1865",
+      "alex-lambie-1865",
+      "bobby-grove-1865",
+      "davie-ness-1865",
+      "eddie-mcleod-1865",
+      "george-boardman-1865",
+      "jimmy-rae-1907",
+      "john-jackson-1906",
+      "john-torbet-1903",
+      "johnny-ballantyne-1899",
+      "stewart-calderwood-1865"
+    ],
+    "notes": "R-114: the XI only (not a full squad), unchanged in the 1930 final and replay. Source: https://en.wikipedia.org/wiki/1930_Scottish_Cup_final"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "alf-baker-1898",
+      "cliff-bastin-1912",
+      "jimmy-brain-1900",
+      "jack-butler-1894",
+      "horace-cope-1899",
+      "dave-halliday-1901",
+      "eddie-hapgood-1908",
+      "alf-haynes-1907",
+      "joe-hulme-1904",
+      "bert-humpish-1902",
+      "david-jack-1898",
+      "alex-james-1901",
+      "bob-john-1899",
+      "bill-johnstone-1865",
+      "charlie-jones-1899",
+      "jack-lambert-1902",
+      "dan-lewis-1902",
+      "tom-parker-1897",
+      "harry-peel-1900",
+      "charlie-preedy-1900",
+      "herbie-roberts-1905",
+      "bill-seddon-1901",
+      "leonard-thompson-1901",
+      "joey-williams-1902"
+    ],
+    "ground": "highbury",
+    "notes": "R-116: the 24 men of the Wikipedia season page's squad/appearances table (all competitions); manager Herbert Chapman; 14th in the First Division, FA Cup winners. `royal-arsenal` = Arsenal. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_Arsenal_F.C._season"
+  },
+  {
+    "club": "cardiff-city",
+    "players": [
+      "don-bird-1908",
+      "george-blackburn-1899",
+      "len-davies-1899",
+      "tom-farquharson-1899",
+      "billy-hardy-1865",
+      "francis-harris-1908",
+      "thomas-helsby-1865",
+      "joe-hillier-1865",
+      "john-jennings-1865",
+      "emlyn-john-1865",
+      "leslie-jones-1911",
+      "fred-keenor-1894",
+      "wilfred-lievesley-1902",
+      "frank-matson-1905",
+      "jimmy-mcgrath-1907",
+      "jack-mcjennett-1906",
+      "george-mclachlan-1902",
+      "albert-miles-1865",
+      "paddy-moore-1909",
+      "jimmy-munro-1905",
+      "jimmy-nelson-1901",
+      "walter-robbins-1910",
+      "william-roberts-1907",
+      "matt-robinson-1907",
+      "billy-thirlaway-1896",
+      "albert-valentine-1907",
+      "harry-wake-1901",
+      "fred-warren-1907",
+      "ralph-williams-1905"
+    ],
+    "ground": "ninian-park",
+    "notes": "R-116: the 29 men of the Wikipedia season page's player statistics table (all competitions); manager Fred Stewart; 8th in the Second Division. Hughie Ferguson had been sold to Dundee before the season. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_Cardiff_City_F.C._season"
+  },
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "austen-campbell-1901",
+      "george-crownshaw-1908",
+      "laurie-cumming-1905",
+      "harry-davies-1904",
+      "johnny-dent-1903",
+      "ernie-dixon-1901",
+      "billy-fogg-1903",
+      "roy-goodall-1902",
+      "alex-jackson-1905",
+      "bob-kelly-1893",
+      "gerry-kelly-1908",
+      "wilf-lewis-1903",
+      "dave-mangnall-1905",
+      "reg-mountford-1908",
+      "jimmy-naylor-1901",
+      "harry-raw-1903",
+      "levi-redfern-1905",
+      "george-roughton-1909",
+      "jimmy-smailes-1907",
+      "billy-smith-1865-2",
+      "bon-spence-1899",
+      "hugh-turner-1904",
+      "tom-wade-1909",
+      "sam-wadsworth-1896",
+      "ernie-whittam-1911",
+      "tom-wilson-1865-2",
+      "alf-young-1905"
+    ],
+    "ground": "leeds-road",
+    "notes": "R-116: the 27 men of the Wikipedia season page's appearances table (all competitions); manager Clem Stephenson (first season); 10th in the First Division, FA Cup finalists. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_Huddersfield_Town_A.F.C._season"
+  },
+  {
+    "club": "hertha-bsc",
+    "players": [
+      "paul-gehlhaar-1905",
+      "willi-volker-1906",
+      "rudolf-wilhelm-1905",
+      "otto-leuschner-1901",
+      "ernst-muller-1901",
+      "herbert-radecke-1865",
+      "hans-ruch-1898",
+      "johannes-sobek-1900",
+      "bruno-lehmann-1896",
+      "willi-kirsei-1902",
+      "hermann-hahn-1865"
+    ],
+    "notes": "R-115: XI of the 1930 final (1930-06-22; https://en.wikipedia.org/wiki/1930_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1929/30). Eleven men of the final only, not a full season squad.",
+    "ground": "stadion-am-gesundbrunnen-berlin"
+  },
+  {
+    "club": "holstein-kiel",
+    "players": [
+      "alfred-kramer-1904",
+      "theodor-lagerquist-1865",
+      "josef-zimmermann-1865",
+      "christian-baasch-1865",
+      "oskar-ohm-1865",
+      "waldemar-lubke-1865",
+      "kurt-voss-1900",
+      "oskar-ritter-1901",
+      "johannes-ludwig-1903",
+      "werner-widmayer-1909",
+      "franz-esser-1900"
+    ],
+    "notes": "R-115: XI of the 1930 final (1930-06-22; https://en.wikipedia.org/wiki/1930_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1929/30). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "ujpest-fc",
+    "players": [
+      "janos-aknai-1908",
+      "karoly-kovago-1905",
+      "jozsef-fogl-1897",
+      "ferenc-borsanyi-1902",
+      "janos-koves-1905",
+      "janos-vig-1907",
+      "albert-strock-1903",
+      "istvan-avar-1905",
+      "janos-stofian-1904",
+      "illes-spitz-1902",
+      "gabor-p-szabo-1902",
+      "gyula-dudas-1902",
+      "bela-egri-1906",
+      "bela-enyedi-1865",
+      "karoly-fogl-1895",
+      "imre-harmat-1865",
+      "rezso-huba-1865",
+      "lajos-juhasz-1906",
+      "imre-koszta-1905",
+      "istvan-meszaros-1899",
+      "bela-volentik-1907"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1929-30 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Lajos Bányai. Table top 3 as printed: 1 Ujpest 22-18-2-2 74-30 38 pts; 2 Ferencvaros 36 pts; 3 Hungaria 27 pts. Top scorer: József Takács II of Ferencvaros (40 goals). Source: https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "guillermo-gorostiza-1909",
+      "victorio-unamuno-1909",
+      "jose-iraragorri-1912"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-133: men the 1929-30 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_La_Liga"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "gaspar-rubio-1907"
+    ],
+    "ground": "chamartin-madrid-1924",
+    "notes": "R-133: men the 1929-30 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_La_Liga"
+  },
+  {
+    "club": "real-union",
+    "players": [
+      "santiago-urtizberea-1909",
+      "luis-regueiro-1908"
+    ],
+    "ground": "gal-irun",
+    "notes": "R-133: men the 1929-30 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_La_Liga"
+  },
+  {
+    "club": "arenas-club-getxo",
+    "players": [
+      "manuel-gurruchaga-1865"
+    ],
+    "ground": "ibaiondo-getxo",
+    "notes": "R-133: men the 1929-30 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_La_Liga"
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "marti-ventolra-1906"
+    ],
+    "ground": "metropolitano-madrid-1923",
+    "notes": "R-133: men the 1929-30 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_La_Liga"
+  },
+  {
+    "club": "rcd-espanyol",
+    "players": [
+      "angel-arocha-1907"
+    ],
+    "ground": "sarria-barcelona",
+    "notes": "R-133: men the 1929-30 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1929%E2%80%9330_La_Liga"
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "josef-bugala-1908",
+      "franz-hribar-1865",
+      "leopold-czejka-1903",
+      "roman-schramseis-1906",
+      "toni-witschel-1865",
+      "josef-madlmayer-1907",
+      "josef-smistik-1905",
+      "karl-rappan-1905",
+      "johann-reithofer-1865",
+      "josef-fruhwirth-1907",
+      "johann-hoffmann-1908",
+      "willi-dyonis-1865",
+      "willibald-kirbes-1902",
+      "johann-luef-1905",
+      "matthias-kaburek-1911",
+      "franz-weselik-1903",
+      "johann-horvath-1903",
+      "ferdinand-wesely-1897"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1929/30 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Eduard Bauer; section leader Dionys Schönecker; Ferdinand Wesely captain. Table top 3: 1 Rapid 30 pts; 2 Admira 29 pts; 3 First Vienna 28 pts. Top scorer Franz Weselik (24). Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1929/30"
+  }
+]

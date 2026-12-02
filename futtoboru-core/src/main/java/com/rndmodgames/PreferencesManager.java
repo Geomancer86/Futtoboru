@@ -1,5 +1,6 @@
 package com.rndmodgames;
 
+import java.io.File;
 import java.util.Locale;
 
 import com.badlogic.gdx.Gdx;
@@ -8,6 +9,7 @@ import com.rndmodgames.darkblade.screens.tables.SoundSettingsTable;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.ui.UiScale;
+import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
 import com.rndmodgames.futtoboru.ui.shell.ShellOptions;
 import com.rndmodgames.futtoboru.ui.shell.ShellTheme;
 
@@ -25,6 +27,18 @@ public class PreferencesManager {
 	
 	// This is the Preferences File Name on User Filesystem 
 	public static final String PREFERENCES_NAME = "Futtuboru Preferences";
+	/** The folder of the preferences file, under the user's home (libGDX external files) */
+	public static final String PREFERENCES_DIR = ".prefs/";
+
+	/**
+	 * FIX-PREFS: "true" keeps every preference of this JVM in memory ({@link MemoryPreferences}), starting from the
+	 * game's defaults; set by the test run (surefire and a JUnit extension), so tests never read or write the
+	 * machine's saved settings.
+	 */
+	public static final String MEMORY_PROPERTY = "futtoboru.prefs.memory";
+
+	/** FIX-PREFS: the in-memory preferences of the latest {@link #PreferencesManager()} in memory mode */
+	private static MemoryPreferences memory;
 	
 	// GRAPHIC SETTINGS
 	public static final String SETTINGS_FULLSCREEN_PREF = "settings.fullscreen";
@@ -36,17 +50,26 @@ public class PreferencesManager {
 	public static final String UI_THEME_PREF = "ui.theme";
 	/** U-20a: "enabled" turns the screen fade and the pops off */
 	public static final String UI_REDUCE_MOTION_PREF = "ui.reduce_motion";
+	public static final String UI_TEXT_SIZE_PREF = "ui.text_size";
+	public static final String UI_HIGH_CONTRAST_PREF = "ui.high_contrast";
+	public static final String UI_COLOUR_BLIND_PREF = "ui.colour_blind_safe";
 
 	/** U-13: "instant" (Classic, default) or "ecs" (New, beta) */
 	public static final String SETTINGS_MATCH_ENGINE_PREF = "settings.match_engine";
 
 	/** DESK-01d: "enabled" shows figures beside the words (R-FUT-D19); off by default */
 	public static final String GAME_SHOW_FIGURES_PREF = "game.show_figures";
+	/** CRAM-FIGURES: WORDS / WORDS_STARS / FIGURES; supersedes the on/off above */
+	public static final String GAME_FIGURES_MODE_PREF = "game.figures_mode";
 	/** DESK-01d: prefix of the stop rules, "game.stop.fixtures" ...; "disabled" lets that kind of letter pass a run */
 	public static final String GAME_STOP_PREF = "game.stop.";
 	/** MD-02c: the match feed level, "KEY", "EXTENDED" (default) or "FULL" (MatchEventLevel names) */
 	public static final String GAME_FEED_LEVEL_PREF = "game.feed_level";
 	public static final String GAME_LABEL_MODE_PREF = "game.label_mode";
+	public static final String GAME_FOLLOW_MODE_PREF = "game.follow_mode";
+	/** MD-01i: the minute ticker's mode (key events / all voices) and speed */
+	public static final String GAME_TICKER_MODE_PREF = "game.ticker_mode";
+	public static final String GAME_TICKER_SPEED_PREF = "game.ticker_speed";
 
 	// SOUND SETTINGS
 	public static final String SETTINGS_MASTER_SOUND_LEVEL_PREF = "settings.master_sound_level";
@@ -70,7 +93,13 @@ public class PreferencesManager {
 
 	public PreferencesManager() {
 		
-		prefs = Gdx.app.getPreferences(PREFERENCES_NAME);
+		if (inMemory()) {
+			// FIX-PREFS: a new game application starts from the defaults, whatever an earlier test saved
+			synchronized (PreferencesManager.class) {
+				memory = new MemoryPreferences();
+			}
+		}
+		prefs = open();
 		
 		// create default preferences file to avoid null pointers
 		if (prefs == null) {
@@ -84,6 +113,32 @@ public class PreferencesManager {
 		Log.info(Log.SYSTEM_CONFIG, "[PreferencesManager] Preferences file is: " + PREFERENCES_NAME);
 	}
 	
+	/** FIX-PREFS: true when preferences live in memory only (the test run) */
+	public static boolean inMemory() {
+
+		return Boolean.getBoolean(MEMORY_PROPERTY);
+	}
+
+	/**
+	 * FIX-PREFS: the game's preferences, the one way to open them: the user's file, or in memory in the test run
+	 */
+	public static synchronized Preferences open() {
+
+		if (inMemory()) {
+			if (memory == null) {
+				memory = new MemoryPreferences();
+			}
+			return memory;
+		}
+		return Gdx.app.getPreferences(PREFERENCES_NAME);
+	}
+
+	/** FIX-PREFS: the user's preferences file (where the desktop and headless backends keep it) */
+	public static File preferencesFile() {
+
+		return new File(System.getProperty("user.home"), PREFERENCES_DIR + PREFERENCES_NAME);
+	}
+
 	/**
 	 * Returns the RESOLUTION preference, at least 1280x720 (D18): a missing, malformed or smaller saved value (an old
 	 * "640x480") is replaced by the default and saved.
@@ -215,17 +270,87 @@ public class PreferencesManager {
 		updateUserPreference(UI_REDUCE_MOTION_PREF, reduced ? ENABLED : DISABLED);
 	}
 
-	/** DESK-01d: the "Show figures" setting; off by default */
-	public boolean getShowFigures() {
+	/** CRAM-MATCH-UI: a saved Match setting ({@link com.rndmodgames.futtoboru.ui.gfx.MatchGraphics}), null when none */
+	public String getMatchSetting(String id) {
 
-		return ENABLED.equals(prefs.getString(GAME_SHOW_FIGURES_PREF, null));
+		return prefs.getString(com.rndmodgames.futtoboru.ui.gfx.MatchGraphics.prefKey(id), null);
 	}
 
-	/** DESK-01d: saves "Show figures" and applies it at once */
+	/** CRAM-MATCH-UI: saves a Match setting; the watched match reads it when it opens */
+	public void updateMatchSetting(String id, String value) {
+
+		updateUserPreference(com.rndmodgames.futtoboru.ui.gfx.MatchGraphics.prefKey(id), value);
+	}
+
+	/** CRAM-ACC: the text size id (small, normal, large); normal by default */
+	public String getTextSize() {
+
+		return AccessOptions.normalize(prefs.getString(UI_TEXT_SIZE_PREF, null));
+	}
+
+	public void updateTextSize(String id) {
+
+		String size = AccessOptions.normalize(id);
+		AccessOptions.setTextSize(size);
+		updateUserPreference(UI_TEXT_SIZE_PREF, size);
+	}
+
+	/** CRAM-ACC: high contrast; off by default */
+	public boolean getHighContrast() {
+
+		return ENABLED.equals(prefs.getString(UI_HIGH_CONTRAST_PREF, null));
+	}
+
+	public void updateHighContrast(boolean on) {
+
+		AccessOptions.setHighContrast(on);
+		updateUserPreference(UI_HIGH_CONTRAST_PREF, on ? ENABLED : DISABLED);
+	}
+
+	/** CRAM-ACC: colour-blind-safe ratings (blue to orange); off by default */
+	public boolean getColourBlindSafe() {
+
+		return ENABLED.equals(prefs.getString(UI_COLOUR_BLIND_PREF, null));
+	}
+
+	public void updateColourBlindSafe(boolean on) {
+
+		AccessOptions.setColourBlindSafe(on);
+		updateUserPreference(UI_COLOUR_BLIND_PREF, on ? ENABLED : DISABLED);
+	}
+
+	/**
+	 * CRAM-FIGURES: the figures dial; words and stars by default. An old save of the DESK-01d on/off maps on (on:
+	 * figures, off or unset: words and stars).
+	 */
+	public com.rndmodgames.futtoboru.system.GameOptions.FiguresMode getFiguresMode() {
+
+		String saved = prefs.getString(GAME_FIGURES_MODE_PREF, null);
+		if (saved != null) {
+			return com.rndmodgames.futtoboru.system.GameOptions.FiguresMode.parse(saved);
+		}
+		return ENABLED.equals(prefs.getString(GAME_SHOW_FIGURES_PREF, null))
+				? com.rndmodgames.futtoboru.system.GameOptions.FiguresMode.FIGURES
+				: com.rndmodgames.futtoboru.system.GameOptions.DEFAULT_FIGURES_MODE;
+	}
+
+	/** CRAM-FIGURES: saves the figures dial and applies it at once */
+	public void updateFiguresMode(com.rndmodgames.futtoboru.system.GameOptions.FiguresMode mode) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setFiguresMode(mode);
+		updateUserPreference(GAME_FIGURES_MODE_PREF, com.rndmodgames.futtoboru.system.GameOptions.figuresMode().name());
+	}
+
+	/** DESK-01d (kept): true in the figures mode */
+	public boolean getShowFigures() {
+
+		return getFiguresMode() == com.rndmodgames.futtoboru.system.GameOptions.FiguresMode.FIGURES;
+	}
+
+	/** DESK-01d (kept): on is the figures mode, off words and stars */
 	public void updateShowFigures(boolean show) {
 
-		com.rndmodgames.futtoboru.system.GameOptions.setShowFigures(show);
-		updateUserPreference(GAME_SHOW_FIGURES_PREF, show ? ENABLED : DISABLED);
+		updateFiguresMode(show ? com.rndmodgames.futtoboru.system.GameOptions.FiguresMode.FIGURES : com.rndmodgames.futtoboru.system.GameOptions.DEFAULT_FIGURES_MODE);
 	}
 
 	/** DESK-01d: true unless the stop rule {@code id} was switched off */
@@ -252,6 +377,45 @@ public class PreferencesManager {
 
 		com.rndmodgames.futtoboru.system.GameOptions.setFeedLevel(level);
 		updateUserPreference(GAME_FEED_LEVEL_PREF, com.rndmodgames.futtoboru.system.GameOptions.feedLevel().name());
+	}
+
+	/** MD-01e: the saved way to follow a match; minute by minute when none or unknown */
+	public com.rndmodgames.futtoboru.system.GameOptions.FollowMode getFollowMode() {
+
+		return com.rndmodgames.futtoboru.system.GameOptions.FollowMode.parse(prefs.getString(GAME_FOLLOW_MODE_PREF, null));
+	}
+
+	/** MD-01e: saves the way to follow a match and applies it at once */
+	public void updateFollowMode(com.rndmodgames.futtoboru.system.GameOptions.FollowMode mode) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setFollowMode(mode);
+		updateUserPreference(GAME_FOLLOW_MODE_PREF, com.rndmodgames.futtoboru.system.GameOptions.followMode().name());
+	}
+
+	/** MD-01i: the saved minute-ticker mode; all voices when none or unknown */
+	public com.rndmodgames.futtoboru.system.GameOptions.TickerMode getTickerMode() {
+
+		return com.rndmodgames.futtoboru.system.GameOptions.TickerMode.parse(prefs.getString(GAME_TICKER_MODE_PREF, null));
+	}
+
+	/** MD-01i: saves the minute-ticker mode and applies it at once */
+	public void updateTickerMode(com.rndmodgames.futtoboru.system.GameOptions.TickerMode mode) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setTickerMode(mode);
+		updateUserPreference(GAME_TICKER_MODE_PREF, com.rndmodgames.futtoboru.system.GameOptions.tickerMode().name());
+	}
+
+	/** MD-01i: the saved minute-ticker speed; normal when none or unknown */
+	public com.rndmodgames.futtoboru.system.GameOptions.TickerSpeed getTickerSpeed() {
+
+		return com.rndmodgames.futtoboru.system.GameOptions.TickerSpeed.parse(prefs.getString(GAME_TICKER_SPEED_PREF, null));
+	}
+
+	/** MD-01i: saves the minute-ticker speed and applies it at once */
+	public void updateTickerSpeed(com.rndmodgames.futtoboru.system.GameOptions.TickerSpeed speed) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setTickerSpeed(speed);
+		updateUserPreference(GAME_TICKER_SPEED_PREF, com.rndmodgames.futtoboru.system.GameOptions.tickerSpeed().name());
 	}
 
 	/** MD-02b: the saved name-label mode of the watched match; BALL when none or unknown */
@@ -373,4 +537,4 @@ public class PreferencesManager {
 		// NOTE: only will get persisted if you explicitly call the flush() method
 		prefs.flush();
 	}
-}
+}

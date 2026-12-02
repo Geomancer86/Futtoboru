@@ -28,7 +28,11 @@ import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.PreferencesManager;
+import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.Log;
@@ -37,6 +41,8 @@ import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
+import com.rndmodgames.futtoboru.ui.gfx.MatchGraphics;
+import com.rndmodgames.futtoboru.ui.shell.AccessOptions;
 import com.rndmodgames.futtoboru.ui.shell.Motion;
 import com.rndmodgames.futtoboru.ui.shell.PendingSettings;
 import com.rndmodgames.futtoboru.ui.shell.ShellChoice;
@@ -51,7 +57,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * Settings Screen v2 (U-20d)
  *
  * One window in the front-end theme with tabs: Display (window mode, resolution, interface size), Look &amp; sound
- * (theme, shown at once; reduce motion), Gameplay (match engine), Language and, only in dev mode
+ * (theme, shown at once), Match (match engine, picture quality, effects, camera), Accessibility (text size, high
+ * contrast, colour-blind-safe ratings, reduce motion), Gameplay (follow, figures, stop rules), Language and, only in dev mode
  * ({@link Futtoboru#isDevMode()}), Developer (debug logging, table outlines, the match engine debug screen). Each row:
  * the changed-from-default dot, the label, the control and a help line.
  *
@@ -72,7 +79,11 @@ public class SettingsScreen implements Screen {
     static final String TAB_DISPLAY = "display";
     static final String TAB_LOOK = "look";
     static final String TAB_GAMEPLAY = "gameplay";
+    static final String TAB_MATCH = "match";
+    static final String TAB_ACCESS = "accessibility";
     static final String TAB_LANGUAGE = "language";
+    /** CRAM-WORLD: the read-only World tab (the options the career began with; no model rows, no controls) */
+    static final String TAB_WORLD = "world";
     static final String TAB_DEVELOPER = "developer";
 
     static final String WINDOW = "window_mode";
@@ -80,9 +91,14 @@ public class SettingsScreen implements Screen {
     static final String UI_SCALE = "ui_scale";
     static final String THEME = "theme";
     static final String REDUCE_MOTION = "reduce_motion";
+    /** CRAM-ACC: the Accessibility tab rows (reduce motion lives there too) */
+    static final String TEXT_SIZE = "text_size";
+    static final String HIGH_CONTRAST = "high_contrast";
+    static final String COLOUR_BLIND = "colour_blind_safe";
     static final String MATCH_ENGINE = "match_engine";
     /** DESK-01d: "Show figures" and the stop rules ("stop_fixtures" ...) */
     static final String SHOW_FIGURES = "show_figures";
+    static final String FOLLOW_MODE = "follow_mode";
     static final String STOP_PREFIX = "stop_";
     private static final String SETTINGS_KEY_PREFIX = "settings_";
     /** PT1-06: the hover text of a stop rule ({@code settings_stop_fixtures_tip}) */
@@ -153,7 +169,10 @@ public class SettingsScreen implements Screen {
         tabs.add(TAB_DISPLAY);
         tabs.add(TAB_LOOK);
         tabs.add(TAB_GAMEPLAY);
+        tabs.add(TAB_MATCH);
+        tabs.add(TAB_ACCESS);
         tabs.add(TAB_LANGUAGE);
+        tabs.add(TAB_WORLD);
         if (Futtoboru.isDevMode()) {
             tabs.add(TAB_DEVELOPER);
         }
@@ -195,6 +214,11 @@ public class SettingsScreen implements Screen {
         build();
     }
 
+    /** a saved Match setting, null when none (or no preferences) */
+    private String savedMatch(String id) {
+        return game.preferences != null && game.preferences.prefs != null ? game.preferences.getMatchSetting(id) : null;
+    }
+
     /** the values in use now, and their defaults */
     private void loadModel() {
         PreferencesManager prefs = game.preferences;
@@ -202,9 +226,23 @@ public class SettingsScreen implements Screen {
         model.add(TAB_DISPLAY, RESOLUTION, PreferencesManager.DEFAULT_RESOLUTION, Futtoboru.RESOLUTION);
         model.add(TAB_DISPLAY, UI_SCALE, scaleValue(UiScale.AUTO), scaleValue(UiScale.getSetting()));
         model.add(TAB_LOOK, THEME, ShellTheme.DEFAULT_ID, prefs != null ? prefs.getUiTheme() : ShellOptions.themeId());
-        model.add(TAB_LOOK, REDUCE_MOTION, Boolean.toString(false), Boolean.toString(ShellOptions.reducedMotion()));
-        model.add(TAB_GAMEPLAY, MATCH_ENGINE, MatchEngine.INSTANT, MatchEngines.selectedId());
-        model.add(TAB_GAMEPLAY, SHOW_FIGURES, Boolean.toString(false), Boolean.toString(GameOptions.showFigures()));
+        model.add(TAB_MATCH, MATCH_ENGINE, MatchEngine.INSTANT, MatchEngines.selectedId());
+        model.add(TAB_MATCH, MatchGraphics.QUALITY, MatchGraphics.AUTO,
+                MatchGraphics.quality(savedMatch(MatchGraphics.QUALITY)));
+        for (String id : MatchGraphics.SWITCHES) {
+            model.add(TAB_MATCH, id, MatchGraphics.TRUE, Boolean.toString(MatchGraphics.on(savedMatch(id))));
+        }
+        model.add(TAB_MATCH, MatchGraphics.CAMERA, MatchGraphics.CLOSE,
+                MatchGraphics.camera(savedMatch(MatchGraphics.CAMERA)));
+        model.add(TAB_MATCH, MatchGraphics.PIXEL_SIZE, MatchGraphics.AUTO,
+                MatchGraphics.pixelSize(savedMatch(MatchGraphics.PIXEL_SIZE)));
+        model.add(TAB_ACCESS, TEXT_SIZE, AccessOptions.NORMAL, AccessOptions.textSize());
+        model.add(TAB_ACCESS, HIGH_CONTRAST, Boolean.toString(false), Boolean.toString(AccessOptions.highContrast()));
+        model.add(TAB_ACCESS, COLOUR_BLIND, Boolean.toString(false), Boolean.toString(AccessOptions.colourBlindSafe()));
+        model.add(TAB_ACCESS, REDUCE_MOTION, Boolean.toString(false), Boolean.toString(ShellOptions.reducedMotion()));
+        model.add(TAB_GAMEPLAY, FOLLOW_MODE, GameOptions.DEFAULT_FOLLOW_MODE.name(), GameOptions.followMode().name());
+        model.add(TAB_GAMEPLAY, SHOW_FIGURES, GameOptions.DEFAULT_FIGURES_MODE.name(),
+                GameOptions.figuresMode().name());
         for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
             model.add(TAB_GAMEPLAY, STOP_PREFIX + rule.id(), Boolean.toString(true),
                     Boolean.toString(GameOptions.stopsFor(rule)));
@@ -309,8 +347,17 @@ public class SettingsScreen implements Screen {
         case TAB_GAMEPLAY:
             buildGameplay(pane);
             break;
+        case TAB_MATCH:
+            buildMatch(pane);
+            break;
+        case TAB_ACCESS:
+            buildAccessibility(pane);
+            break;
         case TAB_LANGUAGE:
             buildLanguage(pane);
+            break;
+        case TAB_WORLD:
+            buildWorld(pane);
             break;
         default:
             buildDeveloper(pane);
@@ -356,22 +403,43 @@ public class SettingsScreen implements Screen {
         ShellChoice theme = skin.segmented(themes, Math.max(0, ShellTheme.IDS.indexOf(model.get(THEME))),
                 i -> change(THEME, ShellTheme.IDS.get(i)));
         row(pane, THEME, text("ui_theme"), theme, text("ui_theme_help"));
+    }
 
+    /** CRAM-ACC: text size, high contrast, colour-blind-safe ratings, reduce motion (moved here from Look & sound) */
+    private void buildAccessibility(Table pane) {
+
+        String[] sizes = { text("text_size_small"), text("text_size_normal"), text("text_size_large") };
+        ShellChoice size = skin.segmented(sizes,
+                Math.max(0, AccessOptions.TEXT_SIZES.indexOf(AccessOptions.normalize(model.get(TEXT_SIZE)))),
+                i -> change(TEXT_SIZE, AccessOptions.TEXT_SIZES.get(i)));
+        row(pane, TEXT_SIZE, text("text_size"), size, text("text_size_help"));
+        row(pane, HIGH_CONTRAST, text("high_contrast"), toggle(HIGH_CONTRAST), text("high_contrast_help"));
+        row(pane, COLOUR_BLIND, text("colour_blind_safe"), toggle(COLOUR_BLIND), text("colour_blind_safe_help"));
         row(pane, REDUCE_MOTION, text("reduce_motion"), toggle(REDUCE_MOTION), text("reduce_motion_help"));
     }
 
     private void buildGameplay(Table pane) {
 
-        ShellChoice engine = skin.segmented(new String[] { text("match_engine_classic"), text("match_engine_new") },
-                MatchEngine.ECS.equals(model.get(MATCH_ENGINE)) ? 1 : 0,
-                i -> change(MATCH_ENGINE, i == 1 ? MatchEngine.ECS : MatchEngine.INSTANT));
-        // -Dfuttoboru.match.engine set: the command line decides
-        engine.setDisabled(MatchEngines.flagGiven());
-        row(pane, MATCH_ENGINE, text("match_engine"), engine,
-                MatchEngines.flagGiven() ? text("match_engine_locked") : text("match_engine_note"));
+        // MD-01e: how the match is followed at kick-off (the hub offers the last choice first)
+        GameOptions.FollowMode[] modes = GameOptions.FollowMode.values();
+        String[] modeLabels = new String[modes.length];
+        for (int i = 0; i < modes.length; i++) {
+            modeLabels[i] = text(modes[i].labelKey());
+        }
+        ShellChoice follow = skin.segmented(modeLabels, GameOptions.FollowMode.parse(model.get(FOLLOW_MODE)).ordinal(),
+                i -> change(FOLLOW_MODE, modes[i].name()));
+        row(pane, FOLLOW_MODE, text("settings_follow_mode"), follow, text("settings_follow_mode_help"));
 
         // DESK-01d: words by default, figures beside them when on (R-FUT-D19)
-        row(pane, SHOW_FIGURES, text("settings_show_figures"), toggle(SHOW_FIGURES), text("settings_show_figures_help"));
+        GameOptions.FiguresMode[] figureModes = GameOptions.FiguresMode.values();
+        String[] figureLabels = new String[figureModes.length];
+        for (int i = 0; i < figureModes.length; i++) {
+            figureLabels[i] = text(figureModes[i].labelKey());
+        }
+        ShellChoice figures = skin.segmented(figureLabels,
+                GameOptions.FiguresMode.parse(model.get(SHOW_FIGURES)).ordinal(),
+                i -> change(SHOW_FIGURES, figureModes[i].name()));
+        row(pane, SHOW_FIGURES, text("settings_show_figures"), figures, text("settings_show_figures_help"));
 
         // DESK-01d: which new letters stop "Continue to next event"
         GameOptions.StopRule[] rules = GameOptions.StopRule.values();
@@ -383,6 +451,87 @@ public class SettingsScreen implements Screen {
             row(pane, key, i == 0 ? text("settings_stop_title") : "", box,
                     i == rules.length - 1 ? text("settings_stop_help") : null);
         }
+    }
+
+    /**
+     * CRAM-WORLD: the options this career was created with, read-only (no model rows, so Apply and Restore ignore the
+     * tab). Front-end: "start a career to see this". More world options (divergence, economy, institution backing)
+     * are one {@link #worldRow} each.
+     */
+    private void buildWorld(Table pane) {
+
+        SaveGame current = game.getCurrentGame();
+        if (current == null) {
+            Label none = new Label(text("settings_world_none"), skin.smallDimStyle);
+            none.setWrap(true);
+            pane.add(none).width(UiTheme.size("settings.help.w")).padTop(UiTheme.space("md"));
+            pane.row();
+            return;
+        }
+        Label intro = new Label(text("settings_world_intro"), skin.smallDimStyle);
+        intro.setWrap(true);
+        pane.add(intro).width(UiTheme.size("settings.help.w")).padBottom(UiTheme.space("sm"));
+        pane.row();
+
+        String began = current.getGameStartDate() != null ? GameFormat.longDate(current.getGameStartDate()) : "-";
+        String help = LanguageModLoader.format("settings_world_set", began);
+        Map<String, String> world = current.getWorld();
+
+        String year = world.get(WorldOptions.START_SEASON);
+        worldRow(pane, text("newcareer_sum_season"),
+                year != null ? Season.label(Integer.parseInt(year)) : text("settings_world_unknown"), help);
+        String engine = world.get(WorldOptions.MATCH_ENGINE);
+        worldRow(pane, text("match_engine"), engine == null ? text("settings_world_unknown")
+                : text(MatchEngine.ECS.equals(engine) ? "match_engine_new" : "match_engine_classic"), help);
+        if (current.getSeed() != null) {
+            worldRow(pane, text("settings_world_seed"), Long.toString(current.getSeed()), help);
+        }
+        // TODO(post-1.0): divergence, world source, economy / inflation, institution backing (one worldRow each)
+    }
+
+    /** CRAM-WORLD: one static row of the World tab: label, value, "set when the career began" line */
+    private void worldRow(Table pane, String label, String value, String help) {
+        row(pane, null, label, new Label(value, skin.textStyle), help);
+    }
+
+    /** CRAM-MATCH-UI: the match engine and how the watched match looks (nothing here changes a result) */
+    private void buildMatch(Table pane) {
+
+        ShellChoice engine = skin.segmented(new String[] { text("match_engine_classic"), text("match_engine_new") },
+                MatchEngine.ECS.equals(model.get(MATCH_ENGINE)) ? 1 : 0,
+                i -> change(MATCH_ENGINE, i == 1 ? MatchEngine.ECS : MatchEngine.INSTANT));
+        // -Dfuttoboru.match.engine set: the command line decides
+        engine.setDisabled(MatchEngines.flagGiven());
+        row(pane, MATCH_ENGINE, text("match_engine"), engine,
+                MatchEngines.flagGiven() ? text("match_engine_locked") : text("match_engine_note"));
+
+        ShellChoice quality = skin.segmented(new String[] { text("settings_match_auto"), text("settings_match_low"),
+                text("settings_match_medium"), text("settings_match_high") },
+                Math.max(0, MatchGraphics.QUALITY_CHOICES.indexOf(model.get(MatchGraphics.QUALITY))),
+                i -> change(MatchGraphics.QUALITY, MatchGraphics.QUALITY_CHOICES.get(i)));
+        row(pane, MatchGraphics.QUALITY, text("settings_match_quality"), quality, text("settings_match_quality_help"));
+
+        matchSwitch(pane, MatchGraphics.CROWD, "settings_match_gfx_crowd");
+        matchSwitch(pane, MatchGraphics.WEATHER, "settings_match_gfx_weather");
+        matchSwitch(pane, MatchGraphics.SHADOWS, "settings_match_gfx_shadows");
+        matchSwitch(pane, MatchGraphics.MARKS, "settings_match_gfx_marks");
+        matchSwitch(pane, MatchGraphics.GROUND, "settings_match_gfx_ground");
+        matchSwitch(pane, MatchGraphics.SHAKE, "settings_match_gfx_shake");
+
+        ShellChoice camera = skin.segmented(new String[] { text("settings_match_close"), text("settings_match_wide") },
+                MatchGraphics.WIDE.equals(model.get(MatchGraphics.CAMERA)) ? 1 : 0,
+                i -> change(MatchGraphics.CAMERA, MatchGraphics.CAMERA_CHOICES.get(i)));
+        row(pane, MatchGraphics.CAMERA, text("settings_match_camera"), camera, text("settings_match_camera_help"));
+
+        ShellChoice pixel = skin.segmented(new String[] { text("settings_match_auto"), "1x", "2x", "3x" },
+                Math.max(0, MatchGraphics.PIXEL_CHOICES.indexOf(model.get(MatchGraphics.PIXEL_SIZE))),
+                i -> change(MatchGraphics.PIXEL_SIZE, MatchGraphics.PIXEL_CHOICES.get(i)));
+        row(pane, MatchGraphics.PIXEL_SIZE, text("settings_match_pixel"), pixel, text("settings_match_pixel_help"));
+    }
+
+    /** a Match switch row: the label key, and its help line under the key plus {@code _help} */
+    private void matchSwitch(Table pane, String id, String labelKey) {
+        row(pane, id, text(labelKey), toggle(id), text(labelKey + "_help"));
     }
 
     private void buildLanguage(Table pane) {
@@ -534,6 +683,10 @@ public class SettingsScreen implements Screen {
         return stage;
     }
 
+    int tabIndex(String name) {
+        return tabs.indexOf(name);
+    }
+
     int tabCount() {
         return tabs.size();
     }
@@ -598,12 +751,26 @@ public class SettingsScreen implements Screen {
         case THEME:
             game.preferences.updateUiTheme(value);
             break;
+        case TEXT_SIZE:
+            game.preferences.updateTextSize(value);
+            break;
+        case HIGH_CONTRAST:
+            game.preferences.updateHighContrast(Boolean.parseBoolean(value));
+            break;
+        case COLOUR_BLIND:
+            game.preferences.updateColourBlindSafe(Boolean.parseBoolean(value));
+            break;
         case REDUCE_MOTION:
             game.preferences.updateReducedMotion(Boolean.parseBoolean(value));
             break;
         case MATCH_ENGINE:
             game.preferences.updateMatchEngine(value);
             Log.info(Log.SYSTEM_CONFIG, "Match engine setting " + value + " -> " + MatchEngines.selectedId());
+            break;
+        case MatchGraphics.QUALITY:
+        case MatchGraphics.CAMERA:
+        case MatchGraphics.PIXEL_SIZE:
+            game.preferences.updateMatchSetting(key, value);
             break;
         case LANGUAGE:
             game.updateLanguage(value);
@@ -612,9 +779,16 @@ public class SettingsScreen implements Screen {
             Futtoboru.DEBUG_TABLES = Boolean.parseBoolean(value);
             break;
         case SHOW_FIGURES:
-            game.preferences.updateShowFigures(Boolean.parseBoolean(value));
+            game.preferences.updateFiguresMode(GameOptions.FiguresMode.parse(value));
+            break;
+        case FOLLOW_MODE:
+            game.preferences.updateFollowMode(GameOptions.FollowMode.parse(value));
             break;
         default:
+            if (MatchGraphics.SWITCHES.contains(key)) {
+                game.preferences.updateMatchSetting(key, value);
+                break;
+            }
             for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
                 if ((STOP_PREFIX + rule.id()).equals(key)) {
                     game.preferences.updateStopRule(rule, Boolean.parseBoolean(value));

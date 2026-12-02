@@ -1,0 +1,146 @@
+[
+  {
+    "club": "athletic-club",
+    "players": [
+      "victorio-unamuno-1909"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-133: men the 1939-40 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga"
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "luigi-griffanti-1917",
+      "giorgio-da-costa-1920",
+      "carlo-piccardi-1919",
+      "giuseppe-bigogno-1909",
+      "mario-celoria-1911",
+      "giacinto-ellena-1914",
+      "arrigo-morselli-1911",
+      "gipo-poggi-1865",
+      "giuseppe-baldini-1922",
+      "romeo-menti-1919",
+      "giuliano-tagliasacchi-1914"
+    ],
+    "notes": "R-140: the XI printed for Fiorentina in the 1940 Coppa Italia final, 15 June 1940 (assigned by the scorer Celoria; see the event). Not the whole squad."
+  },
+  {
+    "club": "genoa-cfc",
+    "players": [
+      "carlo-ceresoli-1910",
+      "michele-borelli-1909",
+      "sergio-marchi-1920",
+      "giorgio-michelini-1917",
+      "vittorio-sardelli-1918",
+      "mario-genta-1912",
+      "giacomo-neri-1916",
+      "bruno-arcari-1915",
+      "sergio-bertoni-1915",
+      "elisio-gabardo-1911",
+      "tomas-garibaldi-1914"
+    ],
+    "notes": "R-140: the XI printed for Genova 1893 in the 1940 Coppa Italia final, 15 June 1940 (the other list on the page; see the event). Not the whole squad."
+  },
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "hans-klodt-1914",
+      "hans-bornemann-1913",
+      "heinz-hinz-1919",
+      "bernhard-fuller-1921",
+      "otto-tibulski-1912",
+      "herbert-burdenski-1922",
+      "hermann-eppenhoff-1919",
+      "fritz-szepan-1907",
+      "ernst-kalwitzki-1909",
+      "ernst-kuzorra-1905",
+      "willi-schuh-1922"
+    ],
+    "notes": "R-143: XI of the German championship final of 1940-07-21 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1939/40). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "dresdner-sc",
+    "players": [
+      "willibald-kress-1906",
+      "herbert-pohl-1916",
+      "heinz-hempel-1918",
+      "werner-strauch-1865",
+      "walter-dzur-1919",
+      "helmut-schubert-1916",
+      "emanuel-boczek-1914",
+      "heinrich-schaffer-1917",
+      "helmut-schon-1915",
+      "richard-hofmann-1906",
+      "heinz-kopping-1865"
+    ],
+    "notes": "R-143: XI of the German championship final of 1940-07-21 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1939/40). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "1-fc-nuernberg",
+    "players": [
+      "georg-kohl-1910",
+      "willi-billmann-1911",
+      "hans-uebelein-1914",
+      "georg-luber-1912",
+      "wilhelm-sold-1911",
+      "heinz-carolin-1911",
+      "karl-gussner-1908",
+      "max-eiberger-1908",
+      "julius-uebelein-1916",
+      "alfred-pfander-1920",
+      "willi-kund-1908"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1940-04-28 (https://de.wikipedia.org/wiki/Tschammerpokal_1939). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "sv-waldhof-mannheim",
+    "players": [
+      "hubert-fischer-1920",
+      "helmut-schneider-1913",
+      "georg-siegel-1918",
+      "hans-mayer-1914",
+      "ernst-heermann-1914",
+      "karl-ramge-1920",
+      "hans-eberhardt-1919",
+      "reinhold-fanz-1921",
+      "josef-erb-1921",
+      "willi-pennig-1908",
+      "ludwig-gunderoth-1910"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1940-04-28 (https://de.wikipedia.org/wiki/Tschammerpokal_1939). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "racing-club-de-france",
+    "players": [
+      "rudi-hiden-1909",
+      "maurice-dupuis-1914",
+      "raoul-diagne-1910",
+      "ramon-de-zabalo-1865",
+      "auguste-jordan-1909",
+      "christian-rouelle-1922",
+      "jules-mathe-1915",
+      "heinrich-hiltl-1865",
+      "rene-roulier-1920",
+      "oscar-heisserer-1914",
+      "edmund-weiskopf-1865"
+    ],
+    "notes": "R-146: the XI of the 1940 Coupe de France final only (1940 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1939-1940 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "olympique-de-marseille",
+    "players": [
+      "jacques-delachet-1921",
+      "joseph-gonzales-1907",
+      "camille-malvy-1865",
+      "jean-bastien-1915",
+      "max-conchy-1911",
+      "raymond-durand-1908",
+      "georges-dard-1918",
+      "wilhelm-heiss-1913",
+      "emmanuel-aznar-1915",
+      "jozsef-eisenhoffer-1900",
+      "friedrich-donnenfeld-1865"
+    ],
+    "notes": "R-146: the XI of the 1940 Coupe de France final only (1940 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1939-1940 ; see the final event for scorers and the coach."
+  }
+]

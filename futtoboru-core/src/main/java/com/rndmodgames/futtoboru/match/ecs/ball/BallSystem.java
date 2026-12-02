@@ -77,12 +77,16 @@ public final class BallSystem extends EntitySystem implements SimSystem {
             Entity e = entities.get(i);
             BallComponent b = balls.get(e);
             physics.soak(b, wetness, tickSeconds);
+            double used = b.usedS;
+            b.usedS = 0;
             PossessionComponent held = possession.get(e);
             if (held != null && held.held) {
                 continue;
             }
+            // E-19d: played at an instant inside the tick, it flies only the rest of it
+            double step = used > 0 ? (tickSeconds - used) / substeps : substepSeconds;
             for (int k = 0; k < substeps; k++) {
-                substep(b, pitch, substepSeconds);
+                substep(b, pitch, step);
             }
         }
     }

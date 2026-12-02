@@ -15,13 +15,10 @@
       "james-mcginn-1865",
       "john-campbell-1872",
       "john-curran-1865",
-      "alexander-mcmahon-1865-2",
+      "sandy-mcmahon-1870",
       "john-divers-1865",
       "charles-mceleny-1865",
-      "sandy-mcmahon-1870",
-      "joseph-cullen-1865",
-      "jake-madden-1865",
-      "joe-cassidy-1865"
+      "joseph-cullen-1865"
     ],
     "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189309091.html, https://londonhearts.com/scores/games/189403101.html, https://londonhearts.com/scores/games/189405191.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1894_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
   },
@@ -207,7 +204,7 @@
       "david-tait-1865-2",
       "james-mccall-1865",
       "john-mcnee-1865",
-      "robert-glen-1865",
+      "robert-glen-1865-3",
       "john-murray-1865-2",
       "john-bell-1865-3"
     ],
@@ -255,7 +252,7 @@
       "james-mclean-1865",
       "alex-wylie-1865",
       "david-bell-1865",
-      "alex-smith-1865"
+      "alex-smith-1865-2"
     ],
     "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1893-94; not a full squad. Sources: https://londonhearts.com/scores/games/189308261.html, https://londonhearts.com/scores/games/189311181.html, https://londonhearts.com/scores/games/189311251.html, https://londonhearts.com/scores/games/189402031.html"
   },
@@ -265,7 +262,7 @@
     "players": [
       "ned-doig-1866",
       "john-walker-1865-2",
-      "peter-meehan-1865-2",
+      "peter-meehan-1865",
       "hughie-wilson-1869",
       "james-dalton-1865",
       "billy-dunlop-1865",
@@ -342,7 +339,7 @@
     "ground": "racecourse-ground",
     "players": [
       "jonathan-staley-1868",
-      "john-mcmillan-1871",
+      "john-mcmillan-1865",
       "john-goodall-1863"
     ],
     "notes": "R-43: men named in the opposing XIs printed for Everton matches (Derby XIs v Everton 8 Sep, 13 Nov 1893), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list and pages: Staley 1891-1901, McMillan 1890-96); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/september1893.html, https://www.bluecorrespondent.co.uk/1893-94/november1893.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
@@ -390,11 +387,11 @@
       "tom-brandon-1867",
       "geordie-dewar-1867",
       "henry-chippendale-1870",
-      "geordie-anderson-1865",
+      "george-anderson-1865",
       "william-townley-1866",
       "harry-campbell-1867",
       "adam-ogilvie-1867",
-      "john-murray-1865-3",
+      "john-murray-1865",
       "jimmy-whitehead-1870"
     ],
     "notes": "R-43: men named in the opposing XIs printed for Everton matches (Blackburn XIs v Everton 16 Oct, 16-18 Dec 1893, 19 Mar 1894), kept only where a Wikipedia list or player page gives the full name and a span covering the season (Wikipedia list: Forrest 1883-95, Brandon 1893-1900, Dewar 1889-97, Chippendale 1891-97, Anderson 1892-97, Townley 1887-92 and 1893-94, Campbell 1889-94, Ogilvie 1893-97, Murray 1892-96); surname-only men not staged (see RESEARCH.md). Not a full squad. Sources: https://www.bluecorrespondent.co.uk/1893-94/october1893.html, https://www.bluecorrespondent.co.uk/1893-94/december1893.html, https://www.bluecorrespondent.co.uk/1893-94/march1894.html R-61: men capped in the 1893-94 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad."
@@ -508,7 +505,7 @@
       "arthur-watson-1865-2",
       "sam-donnelly-1865",
       "james-logan-1865",
-      "dan-bruce-1865",
+      "daniel-bruce-1865",
       "elijah-allsopp-1865",
       "william-burrows-1865",
       "jimmy-burke-1865",
@@ -602,7 +599,7 @@
       "bob-mccrindle-1865",
       "jimmy-scarratt-1865",
       "james-smith-1865-2",
-      "alf-wood-1865",
+      "alf-wood-1865-2",
       "billy-beats-1865",
       "lewis-campbell-1865",
       "dick-danks-1865",
@@ -633,7 +630,7 @@
     "ground": "manor-ground-plumstead",
     "players": [
       "charles-booth-1865",
-      "james-boyle-1865-2",
+      "james-boyle-1865",
       "stanley-briggs-1865",
       "thomas-bryan-1865",
       "robert-buist-1865",
@@ -654,7 +651,7 @@
       "joseph-powell-1865",
       "walter-shaw-1865-2",
       "john-storrs-1865",
-      "charlie-williams-1865",
+      "charlie-williams-1873",
       "walter-williams-1865",
       "arthur-worrall-1865-2"
     ],

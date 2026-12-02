@@ -35,7 +35,33 @@ public final class GameOptions {
     }
 
     private static final Set<StopRule> STOPS = EnumSet.allOf(StopRule.class);
-    private static boolean showFigures;
+    /**
+     * CRAM-FIGURES (D46): how the game shows what it judges: words only, words and 1-5 stars (default), or the
+     * figures too. The spread of the stars is the observer's ({@code PerceptionStars}); this only decides what shows.
+     */
+    public enum FiguresMode {
+        WORDS, WORDS_STARS, FIGURES;
+
+        /** {@code figures_mode_words}, {@code figures_mode_words_stars}, {@code figures_mode_figures} */
+        public String labelKey() {
+            return "figures_mode_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved mode; the default when null or unknown */
+        public static FiguresMode parse(String saved) {
+            if (saved != null) {
+                for (FiguresMode mode : values()) {
+                    if (mode.name().equalsIgnoreCase(saved.trim())) {
+                        return mode;
+                    }
+                }
+            }
+            return DEFAULT_FIGURES_MODE;
+        }
+    }
+
+    public static final FiguresMode DEFAULT_FIGURES_MODE = FiguresMode.WORDS_STARS;
+    private static FiguresMode figuresMode = DEFAULT_FIGURES_MODE;
     /** MD-02c: what the match feed prints (key / extended / full); extended by default */
     public static final MatchEventLevel DEFAULT_FEED_LEVEL = MatchEventLevel.EXTENDED;
     private static MatchEventLevel feedLevel = DEFAULT_FEED_LEVEL;
@@ -43,7 +69,143 @@ public final class GameOptions {
     /** MD-02b: which name labels the watched match shows; the ball carrier by default */
     private static LabelPass.Mode labelMode = LabelPass.Mode.BALL;
 
+    /**
+     * MD-01e: how the player follows his match at kick-off: the result only (straight to the report), minute by
+     * minute (the ticker), or watched on the new engine (only with "New (beta)" in Settings).
+     */
+    public enum FollowMode {
+        RESULT, TICKER, WATCH;
+
+        /** the bundle key of its button and Settings choice ({@code follow_result}...) */
+        public String labelKey() {
+            return "follow_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved mode ("RESULT", "TICKER", "WATCH"); the default when null or unknown */
+        public static FollowMode parse(String saved) {
+            if (saved != null) {
+                for (FollowMode mode : values()) {
+                    if (mode.name().equalsIgnoreCase(saved.trim())) {
+                        return mode;
+                    }
+                }
+            }
+            return DEFAULT_FOLLOW_MODE;
+        }
+    }
+
+    /** MD-01e: minute by minute, what Play match did before the choice */
+    public static final FollowMode DEFAULT_FOLLOW_MODE = FollowMode.TICKER;
+    private static FollowMode followMode = DEFAULT_FOLLOW_MODE;
+
+    /** MD-01i: what the minute ticker prints: the key events only, or every voice (the default). */
+    public enum TickerMode {
+        KEY, ALL;
+
+        /** {@code ticker_mode_key}, {@code ticker_mode_all} */
+        public String labelKey() {
+            return "ticker_mode_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved mode; the default when null or unknown */
+        public static TickerMode parse(String saved) {
+            if (saved != null) {
+                for (TickerMode mode : values()) {
+                    if (mode.name().equalsIgnoreCase(saved.trim())) {
+                        return mode;
+                    }
+                }
+            }
+            return DEFAULT_TICKER_MODE;
+        }
+    }
+
+    /** MD-01i: how fast the minute ticker runs; normal is the whole match in {@code MinuteTicker.SECONDS}. */
+    public enum TickerSpeed {
+        /** placeholder (D30) factors: half, once and twice the normal pace */
+        SLOW(0.5f), NORMAL(1f), FAST(2f);
+
+        /** match time per real second, against normal */
+        public final float factor;
+
+        TickerSpeed(float factor) {
+            this.factor = factor;
+        }
+
+        /** {@code ticker_speed_slow}... */
+        public String labelKey() {
+            return "ticker_speed_" + name().toLowerCase(Locale.ROOT);
+        }
+
+        /** a saved speed; the default when null or unknown */
+        public static TickerSpeed parse(String saved) {
+            if (saved != null) {
+                for (TickerSpeed speed : values()) {
+                    if (speed.name().equalsIgnoreCase(saved.trim())) {
+                        return speed;
+                    }
+                }
+            }
+            return DEFAULT_TICKER_SPEED;
+        }
+    }
+
+    public static final TickerMode DEFAULT_TICKER_MODE = TickerMode.ALL;
+    public static final TickerSpeed DEFAULT_TICKER_SPEED = TickerSpeed.NORMAL;
+    private static TickerMode tickerMode = DEFAULT_TICKER_MODE;
+    private static TickerSpeed tickerSpeed = DEFAULT_TICKER_SPEED;
+
     private GameOptions() {
+    }
+
+    public static TickerMode tickerMode() {
+        return tickerMode;
+    }
+
+    /** MD-01i: null keeps the default */
+    public static void setTickerMode(TickerMode mode) {
+        tickerMode = mode == null ? DEFAULT_TICKER_MODE : mode;
+    }
+
+    public static TickerSpeed tickerSpeed() {
+        return tickerSpeed;
+    }
+
+    /** MD-01i: null keeps the default */
+    public static void setTickerSpeed(TickerSpeed speed) {
+        tickerSpeed = speed == null ? DEFAULT_TICKER_SPEED : speed;
+    }
+
+    /** MD-01e: the last way the player chose to follow a match */
+    public static FollowMode followMode() {
+        return followMode;
+    }
+
+    /** MD-01e: null keeps the default */
+    public static void setFollowMode(FollowMode mode) {
+        followMode = mode == null ? DEFAULT_FOLLOW_MODE : mode;
+    }
+
+    /**
+     * MD-01e: the way a one-press play follows the match: the remembered one, minute by minute when it is Watch and
+     * the match cannot be watched (the instant engine is selected).
+     */
+    public static FollowMode followModeFor(FollowMode remembered, boolean watchable) {
+        FollowMode mode = remembered == null ? DEFAULT_FOLLOW_MODE : remembered;
+        return mode == FollowMode.WATCH && !watchable ? FollowMode.TICKER : mode;
+    }
+
+    /** MD-01e: the hub's choices, the one a press of Play uses first, then the others in their order */
+    public static java.util.List<FollowMode> followChoices(FollowMode remembered, boolean watchable) {
+        FollowMode first = followModeFor(remembered, watchable);
+        java.util.List<FollowMode> out = new java.util.ArrayList<>();
+        out.add(first);
+        for (FollowMode mode : FollowMode.values()) {
+            if (mode != first) {
+                out.add(mode);
+            }
+        }
+        return out;
     }
 
     public static LabelPass.Mode labelMode() {
@@ -55,12 +217,28 @@ public final class GameOptions {
         labelMode = mode == null ? LabelPass.Mode.BALL : mode;
     }
 
-    public static boolean showFigures() {
-        return showFigures;
+    public static FiguresMode figuresMode() {
+        return figuresMode;
     }
 
+    /** null keeps the default */
+    public static void setFiguresMode(FiguresMode mode) {
+        figuresMode = mode == null ? DEFAULT_FIGURES_MODE : mode;
+    }
+
+    /** true in the figures mode: the number shows beside the word */
+    public static boolean showFigures() {
+        return figuresMode == FiguresMode.FIGURES;
+    }
+
+    /** true unless the words-only mode: the 1-5 stars show beside the word */
+    public static boolean showStars() {
+        return figuresMode != FiguresMode.WORDS;
+    }
+
+    /** the old on/off: on is the figures mode, off the default (words and stars) */
     public static void setShowFigures(boolean show) {
-        showFigures = show;
+        figuresMode = show ? FiguresMode.FIGURES : DEFAULT_FIGURES_MODE;
     }
 
     public static MatchEventLevel feedLevel() {
@@ -142,9 +320,12 @@ public final class GameOptions {
         if (preferences == null) {
             return;
         }
-        showFigures = preferences.getShowFigures();
+        figuresMode = preferences.getFiguresMode();
         feedLevel = preferences.getFeedLevel();
         labelMode = preferences.getLabelMode();
+        followMode = preferences.getFollowMode();
+        tickerMode = preferences.getTickerMode();
+        tickerSpeed = preferences.getTickerSpeed();
         for (StopRule rule : StopRule.values()) {
             setStop(rule, preferences.getStopRule(rule.id()));
         }
@@ -152,9 +333,12 @@ public final class GameOptions {
 
     /** tests */
     public static void reset() {
-        showFigures = false;
+        figuresMode = DEFAULT_FIGURES_MODE;
         feedLevel = DEFAULT_FEED_LEVEL;
         labelMode = LabelPass.Mode.BALL;
+        followMode = DEFAULT_FOLLOW_MODE;
+        tickerMode = DEFAULT_TICKER_MODE;
+        tickerSpeed = DEFAULT_TICKER_SPEED;
         STOPS.addAll(EnumSet.allOf(StopRule.class));
     }
 }

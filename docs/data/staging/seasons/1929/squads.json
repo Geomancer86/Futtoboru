@@ -1,0 +1,134 @@
+[
+  {
+    "club": "rcd-espanyol",
+    "players": [
+      "prat-espanyol-1911",
+      "ricardo-zamora-1901",
+      "ricardo-saprissa-1901",
+      "rafael-gonzalez-1903",
+      "ramon-trabal-1903",
+      "pedro-sole-1905",
+      "julio-kaiser-1903",
+      "marti-ventolra-1906",
+      "domingo-broto-1903",
+      "francisco-tena-1901",
+      "jose-padron-1865",
+      "crisant-bosch-1907"
+    ],
+    "notes": "R-108: men the es.wikipedia 1928-29 Primera Division page names for this club (scorers and the best goalkeeper); not a squad list. Calendar-year season 1929. R-133: the XI of the 1929 Copa final only (winners; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1929 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "jaime-lazcano-1909",
+      "gaspar-rubio-1907",
+      "jose-maria-cabo-1907",
+      "felix-quesada-1902",
+      "juan-urquizu-1901",
+      "pachuco-prats-1902",
+      "desiderio-esparza-1905",
+      "jose-maria-pena-1895",
+      "ramon-triana-1865",
+      "rafael-morera-1903",
+      "francisco-lopez-1865"
+    ],
+    "notes": "R-108: men the es.wikipedia 1928-29 Primera Division page names for this club (scorers and the best goalkeeper); not a squad list. Calendar-year season 1929. R-133: the XI of the 1929 Copa final only (beaten finalists; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1929 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "alfonso-olaso-1905",
+      "cosme-vazquez-1904",
+      "luis-marin-1865"
+    ],
+    "notes": "R-108: men the es.wikipedia 1928-29 Primera Division page names for this club (scorers and the best goalkeeper); not a squad list. Calendar-year season 1929."
+  },
+  {
+    "club": "real-sociedad",
+    "players": [
+      "francisco-bienzobas-1909"
+    ],
+    "notes": "R-108: men the es.wikipedia 1928-29 Primera Division page names for this club (scorers and the best goalkeeper); not a squad list. Calendar-year season 1929."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "ramon-lafuente-1865"
+    ],
+    "notes": "R-108: men the es.wikipedia 1928-29 Primera Division page names for this club (scorers and the best goalkeeper); not a squad list. Calendar-year season 1929."
+  },
+  {
+    "club": "real-union",
+    "players": [
+      "santiago-urtizberea-1909",
+      "luis-regueiro-1908"
+    ],
+    "notes": "R-108: men the es.wikipedia 1928-29 Primera Division page names for this club (scorers and the best goalkeeper); not a squad list. Calendar-year season 1929."
+  },
+  {
+    "club": "racing-santander",
+    "players": [
+      "loredo-racing-santander-1865",
+      "cladera-racing-santander-1865"
+    ],
+    "notes": "R-108: men the es.wikipedia 1928-29 Primera Division page names for this club (scorers and the best goalkeeper); not a squad list. Calendar-year season 1929."
+  },
+  {
+    "club": "talleres-remedios-de-escalada",
+    "players": [
+      "angel-bossio-1905"
+    ],
+    "notes": "R-113: men a source places with this club in 1929, calendar-year season: Argentina XIs of the 1929 Copa América with club as printed by albicelestes. A man listed here played that tournament for the club, not necessarily the whole year. No other line-up of the club read."
+  },
+  {
+    "club": "sportivo-palermo-buenos-aires",
+    "players": [
+      "juan-evaristo-1902",
+      "adolfo-zumelzu-1902",
+      "mario-evaristo-1908"
+    ],
+    "notes": "R-113: men a source places with this club in 1929, calendar-year season: Argentina XIs of the 1929 Copa América with club as printed by albicelestes. A man listed here played that tournament for the club, not necessarily the whole year. No other line-up of the club read."
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "players": [
+      "fernando-paternoster-1903"
+    ],
+    "notes": "R-113: men a source places with this club in 1929, calendar-year season: Argentina XIs of the 1929 Copa América with club as printed by albicelestes. A man listed here played that tournament for the club, not necessarily the whole year. No other line-up of the club read."
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "players": [
+      "manuel-ferreira-1905"
+    ],
+    "notes": "R-113: men a source places with this club in 1929, calendar-year season: Argentina XIs of the 1929 Copa América with club as printed by albicelestes. A man listed here played that tournament for the club, not necessarily the whole year. No other line-up of the club read."
+  },
+  {
+    "club": "colon-santa-fe",
+    "players": [
+      "juan-antonio-rivarola-1908"
+    ],
+    "notes": "R-113: men a source places with this club in 1929, calendar-year season: Argentina XIs of the 1929 Copa América with club as printed by albicelestes. A man listed here played that tournament for the club, not necessarily the whole year. No other line-up of the club read."
+  },
+  {
+    "club": "club-atletico-independiente",
+    "players": [
+      "manuel-seoane-1902"
+    ],
+    "notes": "R-113: men a source places with this club in 1929, calendar-year season: Argentina XIs of the 1929 Copa América with club as printed by albicelestes. A man listed here played that tournament for the club, not necessarily the whole year. No other line-up of the club read."
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "players": [
+      "oscar-tarrio-1909"
+    ],
+    "notes": "R-113: men a source places with this club in 1929, calendar-year season: Argentina XIs of the 1929 Copa América with club as printed by albicelestes. A man listed here played that tournament for the club, not necessarily the whole year. No other line-up of the club read."
+  },
+  {
+    "club": "boca-juniors",
+    "players": [
+      "roberto-cherro-1907"
+    ],
+    "notes": "R-113: men a source places with this club in 1929, calendar-year season: Argentina XIs of the 1929 Copa América with club as printed by albicelestes. A man listed here played that tournament for the club, not necessarily the whole year. No other line-up of the club read."
+  }
+]

@@ -1,0 +1,55 @@
+# ORD-01: the order of one day of FuttoboruGameEngine (startDay -> matches.compute -> finishDay), one step(...)
+# name per line. DayOrderTest records a real continueGame() on saves/v0.6.1_1888-89_autumn.json.gz and fails when
+# the order differs. Move a step here and in docs/CODE_GUIDE.md "The day loop" in the same commit.
+#
+# AI clubs: there is no separate AI day. Each step runs every club (the player's and the AI clubs) through the same
+# call; the ".ai" steps are the AI side of a choice the player makes on a screen (friendlies, words, motions, gate).
+# Steps that act only on some days (Mondays, the 8th, Wednesdays) still run every day and decide inside.
+# Not day steps: the committee ensure (CommitteeManager.ensureAll, new game and load only) and playToInterval
+# (the player's own match, before the day, from the Match Result screen).
+#
+# A line ending in "?" is a step that runs only when its condition holds:
+#   matches.compute   ECS engine, a day with matches (DayAdvance.needsCompute; the instant engine plays them in
+#                     matches.simulate)
+#   jobs.openings     when the JobManager exists
+#   money.monthReset  on the 1st of a month
+#   ui.refresh        when a MainMenuManager exists (null in tests)
+
+# startDay (today)
+matches.settleInterval
+messages.deliver
+matches.simulate
+matches.compute?
+# finishDay: today's outcomes, then date + 1 and every daily system on the new date
+matches.apply
+era.announce
+injuries.recover
+scripts
+authority.schedule
+committee
+preseason
+jobs.openings?
+money.monthReset?
+contracts
+recruitment
+recruitment.sources
+recruitment.signings
+training
+trainer.hiring
+spirits
+words
+words.ai
+motions.ai
+discipline
+unrest
+messages.deliver
+messages.paper
+messages.replyMarks
+attributes.daily
+attributes.snapshots
+expenses.weekly
+friendlies.ai
+gate.ai
+clubs.matches
+autosave
+ui.refresh?

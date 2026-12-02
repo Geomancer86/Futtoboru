@@ -1,0 +1,241 @@
+[
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "jack-blackwell-1909",
+      "wilf-bott-1907",
+      "frank-bungay-1905",
+      "austen-campbell-1901",
+      "billy-carr-1905",
+      "norman-christie-1909",
+      "george-crownshaw-1908",
+      "harry-davies-1904",
+      "bill-dodgin-1909",
+      "billy-fogg-1903",
+      "roy-goodall-1902",
+      "dennis-jennings-1910",
+      "bob-kelly-1893",
+      "gerry-kelly-1908",
+      "charlie-luke-1909",
+      "dave-mangnall-1905",
+      "george-mclean-1897",
+      "reg-mountford-1908",
+      "joe-robson-1903",
+      "george-roughton-1909",
+      "billy-smith-1865-2",
+      "bon-spence-1899",
+      "george-thorpe-1908",
+      "hugh-turner-1904",
+      "ernie-whittam-1911",
+      "tom-wilson-1865-2",
+      "alf-young-1905"
+    ],
+    "ground": "leeds-road",
+    "notes": "R-116: the 27 men of the Wikipedia season page's appearances table (all competitions); manager Clem Stephenson; 4th in the First Division; Dave Mangnall's 42 goals a club record. Source: https://en.wikipedia.org/wiki/1931%E2%80%9332_Huddersfield_Town_A.F.C._season"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "frank-moss-1909",
+      "tom-parker-1897",
+      "eddie-hapgood-1908",
+      "charlie-jones-1899",
+      "herbie-roberts-1905",
+      "george-male-1910",
+      "joe-hulme-1904",
+      "david-jack-1898",
+      "jack-lambert-1902",
+      "cliff-bastin-1912",
+      "bob-john-1899"
+    ],
+    "ground": "highbury",
+    "notes": "R-116: the XI of the 1932 FA Cup final only (marked: not the whole squad); 2nd in the First Division. Source: https://en.wikipedia.org/wiki/1932_FA_Cup_final"
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "albert-mcinroy-1901",
+      "jimmy-nelson-1901",
+      "david-fairhurst-1906",
+      "roddie-mackenzie-1901",
+      "dave-davidson-1905",
+      "sam-weaver-1909",
+      "jimmy-boyd-1865",
+      "jimmy-richardson-1911",
+      "jack-allen-1903",
+      "harry-mcmenemy-1912",
+      "tommy-lang-1906"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-116: the XI of the 1932 FA Cup final only (marked: not the whole squad); FA Cup winners. Source: https://en.wikipedia.org/wiki/1932_FA_Cup_final"
+  },
+  {
+    "club": "fc-bayern-muenchen",
+    "players": [
+      "josef-lechler-1865",
+      "sigmund-haringer-1908",
+      "konrad-heidkamp-1905",
+      "robert-breindl-1909",
+      "ludwig-goldbrunner-1908",
+      "ernst-nagelschmitz-1902",
+      "josef-bergmaier-1909",
+      "franz-krumm-1909",
+      "oskar-rohr-1912",
+      "hans-schmid-1865",
+      "hans-welker-1907"
+    ],
+    "notes": "R-115: XI of the 1932 final (1932-06-12; https://en.wikipedia.org/wiki/1932_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1931/32). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "eintracht-frankfurt",
+    "players": [
+      "ludwig-schmitt-1910",
+      "franz-schutz-1900",
+      "hans-stubb-1906",
+      "rudolf-gramlich-1908",
+      "bernhard-leis-1906",
+      "hugo-mantel-1907",
+      "fritz-schaller-1902",
+      "theodor-trumpler-1907",
+      "karl-ehmer-1906",
+      "walter-dietrich-1902",
+      "august-mobs-1908"
+    ],
+    "notes": "R-115: XI of the 1932 final (1932-06-12; https://en.wikipedia.org/wiki/1932_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1931/32). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "alan-morton-1893",
+      "bob-mcauley-1904",
+      "bob-mcphail-1905",
+      "davie-meiklejohn-1900",
+      "dougie-gray-1905",
+      "george-brown-1907",
+      "james-marshall-1908",
+      "jimmy-fleming-1901",
+      "jimmy-simpson-1908",
+      "sam-english-1908",
+      "sandy-archibald-1897",
+      "tom-hamilton-1906"
+    ],
+    "notes": "R-117: the 12 men of the 1932 Scottish Cup final and replay (Jimmy Fleming for Alan Morton in the replay); not a full squad. Source: https://en.wikipedia.org/wiki/1932_Scottish_Cup_final"
+  },
+  {
+    "club": "kilmarnock",
+    "players": [
+      "bud-maxwell-1913",
+      "hugh-morton-1902",
+      "james-duncan-1865",
+      "james-leslie-1865-2",
+      "jim-muir-1865",
+      "jock-aitken-1897",
+      "jock-mcewan-1865",
+      "joe-nibloe-1903",
+      "tom-smith-1865-2",
+      "william-bell-1865-2",
+      "willie-connell-1865"
+    ],
+    "notes": "R-117: the 11 men of the 1932 Scottish Cup final and replay (unchanged); not a full squad. Source: https://en.wikipedia.org/wiki/1932_Scottish_Cup_final"
+  },
+  {
+    "club": "first-vienna-fc",
+    "players": [
+      "karl-horeschovsky-1865",
+      "karl-rainer-1901",
+      "josef-blum-1898",
+      "willibald-schmaus-1911",
+      "leopold-hofmann-1905",
+      "leonhard-machu-1909",
+      "anton-brosenbauer-1909",
+      "josef-adelbrecht-1910",
+      "fritz-gschweidl-1901",
+      "gustav-toegel-1907",
+      "franz-erdl-1911"
+    ],
+    "notes": "R-122: the men printed in the XIs of the Mitropa Cup final legs (1931, both legs), not a full squad; calendar and season per the club's league (final played in autumn)."
+  },
+  {
+    "club": "wiener-ac",
+    "players": [
+      "rudi-hiden-1909",
+      "johann-becher-1865",
+      "karl-sesta-1906",
+      "georg-braun-1907",
+      "ernst-loewinger-1865",
+      "rudolf-kubesch-1910",
+      "franz-cisar-1908",
+      "heinrich-mueller-1909",
+      "heinrich-hiltl-1865",
+      "walter-hanke-1865",
+      "karl-huber-1865",
+      "wilhelm-cutti-1900"
+    ],
+    "notes": "R-122: the men printed in the XIs of the Mitropa Cup final legs (1931, both legs (Cutti for Cisar in the second leg)), not a full squad; calendar and season per the club's league (final played in autumn)."
+  },
+  {
+    "club": "ferencvarosi-tc",
+    "players": [
+      "jozsef-hada-1911",
+      "geza-takacs-1899",
+      "lajos-koranyi-1907",
+      "antal-lyka-1908",
+      "gyorgy-sarosi-1912",
+      "gyula-lazar-1911",
+      "mihaly-tancos-1905",
+      "jozsef-takacs-1904",
+      "jozsef-turay-1905",
+      "geza-toldi-1909",
+      "vilmos-kohut-1906",
+      "ferenc-szedlacsik-1865",
+      "ignac-amsel-1899",
+      "laszlo-papp-lajos-1906",
+      "elemer-berkessy-1905",
+      "marton-bukovi-1903"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1931-32 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Zoltán Blum. Table top 3 as printed: 1 Ferencvaros 22-22-0-0 105-18 44 pts; 2 Ujpest 36 pts; 3 Hungaria 35 pts. Top scorer: József Takács II (42 goals). Source: https://hu.wikipedia.org/wiki/1931%E2%80%931932-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "guillermo-gorostiza-1909",
+      "agustin-sauto-1908",
+      "jose-iraragorri-1912"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-133: men the 1931-32 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1931%E2%80%9332_La_Liga"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "jose-samitier-1902"
+    ],
+    "ground": "les-corts-barcelona",
+    "notes": "R-133: men the 1931-32 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1931%E2%80%9332_La_Liga"
+  },
+  {
+    "club": "sk-admira-wien",
+    "players": [
+      "rudolf-zohrer-1911",
+      "robert-pavlicek-1912",
+      "anton-janda-1904",
+      "karl-szoldatics-1865",
+      "johann-urbanek-1910",
+      "josef-mirschitzka-1914",
+      "karl-humenberger-1906",
+      "ernst-galli-1865",
+      "johann-porscht-1865",
+      "matthias-andre-1865",
+      "ignaz-sigl-1902",
+      "johann-klima-1900",
+      "karl-stoiber-1907",
+      "wilhelm-hahnemann-1914",
+      "leopold-facco-1907",
+      "anton-schall-1907",
+      "adolf-vogl-1910",
+      "johann-dostal-1865",
+      "anton-koch-1865"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1931/32 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Hans Skolaut. Table top 3: 1 Admira 33 pts; 2 First Vienna 31 pts; 3 Rapid 31 pts. Top scorer Anton Schall (22). Scheilko (1 game) is printed with a surname only. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1931/32"
+  }
+]

@@ -81,6 +81,13 @@ public class Match implements Serializable {
     private java.util.List<Long> homeOutIds;
     private java.util.List<Long> awayOutIds;
 
+    /** MD-01d: the word each secretary said to his men before kick-off ({@code DressingRoomWord}); null: none. */
+    private String homeWord;
+    private String awayWord;
+    /** MATCH-02: the word each captain carried into the second half ({@link IntervalWord} name); null: none. */
+    private String homeIntervalWord;
+    private String awayIntervalWord;
+
     private java.util.List<String> homeWhy;
     private java.util.List<String> awayWhy;
     // D36-8a: the one place the committee changed on each side's sheet at kick-off (optional, null when none)
@@ -122,6 +129,12 @@ public class Match implements Serializable {
      * or a save made before F-07; such a match cannot be watched again).
      */
     private String engineVersion;
+
+    /**
+     * E-19d: the ECS clock the match was played at, {@code TickProfile.encode} form ("15:4:2"); null: the instant
+     * engine, or a match played before E-19d (30 Hz). "Watch again" replays it at this rate.
+     */
+    private String tickProfile;
 
     /** F-07: the manager's orders given while the match was watched, {@code MatchCommand.encode} form; null when none. */
     private String orders;
@@ -294,6 +307,40 @@ public class Match implements Serializable {
 
     public void setAwayCommitteeChange(CommitteeChange awayCommitteeChange) {
         this.awayCommitteeChange = awayCommitteeChange;
+    }
+
+    /** MD-01d: the home secretary's word to his men before kick-off; null when none was said. */
+    public String getHomeWord() {
+        return homeWord;
+    }
+
+    public void setHomeWord(String homeWord) {
+        this.homeWord = homeWord;
+    }
+
+    public String getAwayWord() {
+        return awayWord;
+    }
+
+    public void setAwayWord(String awayWord) {
+        this.awayWord = awayWord;
+    }
+
+    /** MATCH-02: the home side's word at the interval ({@link IntervalWord} name); null when none was said. */
+    public String getHomeIntervalWord() {
+        return homeIntervalWord;
+    }
+
+    public void setHomeIntervalWord(String homeIntervalWord) {
+        this.homeIntervalWord = homeIntervalWord;
+    }
+
+    public String getAwayIntervalWord() {
+        return awayIntervalWord;
+    }
+
+    public void setAwayIntervalWord(String awayIntervalWord) {
+        this.awayIntervalWord = awayIntervalWord;
     }
 
     public java.util.List<Long> getHomeOutIds() {
@@ -545,6 +592,15 @@ public class Match implements Serializable {
 
     public void setEngineVersion(String engineVersion) {
         this.engineVersion = engineVersion;
+    }
+
+    /** E-19d: the ECS tick profile the match was played at, null when unknown (30 Hz). */
+    public String getTickProfile() {
+        return tickProfile;
+    }
+
+    public void setTickProfile(String tickProfile) {
+        this.tickProfile = tickProfile;
     }
 
     /** F-07: the encoded manager's orders of the match, null when none. */

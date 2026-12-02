@@ -125,6 +125,11 @@ public final class ActionParams {
     public double wetCatchPenalty = 0.3;
     /** Share of the relative speed a parried ball keeps, reflected (D). */
     public double parryRestitution = 0.35;
+    /**
+     * Share of the glancing relative speed a parried ball keeps (FIX-CORNERS; D, placeholder D30): the hands meet the
+     * ball where it is, so one met to his side goes on wide of him instead of straight back.
+     */
+    public double parryTangentKeep = 0.5;
     /** Fist drive of worst / best handling, m/s, plus this share of the incoming relative speed (D). */
     public double punchDriveMin = 7.0, punchDriveMax = 13.0, punchRestitution = 0.3;
     /** Height of the ball in the keeper's hands, m (D). */
@@ -140,6 +145,18 @@ public final class ActionParams {
     public double throwReleaseZ = 2.0;
     /** Throw speed of worst / best technique, m/s (D). */
     public double throwSpeedMin = 10.0, throwSpeedMax = 16.0;
+
+    // ---- blocks (FIX-CORNERS) -----------------------------------------------------------------------------------
+
+    /**
+     * A ball nobody plays turns off the body of an opponent in its path (D, placeholder D30): slower balls than this
+     * relative to him he would play himself, m/s; the highest ball (lowest point) a body stops, m; the share of the
+     * incoming normal speed that comes back off him, of the glancing speed kept, and of the vertical speed kept.
+     */
+    public double blockMinSpeedMps = 8.0, blockMaxZ = 1.6;
+    /** A low ball (up to {@link #footMaxZ}) also meets the leg he puts out: reach beyond the body circle, m (D). */
+    public double blockLegM = 0.35;
+    public double blockRestitution = 0.4, blockTangentKeep = 0.85, blockVerticalKeep = 0.5;
 
     // ---- commands -----------------------------------------------------------------------------------------------
 
@@ -169,11 +186,15 @@ public final class ActionParams {
         req(laceStrikeShare >= 0 && laceStrikeShare <= 1 && laceCutChance >= 0 && laceCutChance <= 1
                 && laceCutWetFactor >= 0, "lace");
         req(penaltyAreaDepthM > 0 && penaltyAreaHalfWidthM > 0, "keeper law");
-        req(catchSpeedMax >= catchSpeedMin && catchSpeedMin > 0 && parryRestitution >= 0 && parryRestitution <= 1,
+        req(catchSpeedMax >= catchSpeedMin && catchSpeedMin > 0 && parryRestitution >= 0 && parryRestitution <= 1
+                && parryTangentKeep >= 0 && parryTangentKeep <= 1,
                 "catch");
         req(punchDriveMax >= punchDriveMin && punchDriveMin >= 0 && punchRestitution >= 0, "punch");
         req(holdZ > 0 && maxCarrySteps >= 0 && stepLengthM > 0 && bounceSpeedMps > 0, "carry");
         req(throwReleaseZ > 0 && throwSpeedMax >= throwSpeedMin && throwSpeedMin > 0, "throw");
+        req(blockMinSpeedMps > 0 && blockMaxZ > 0 && blockLegM >= 0 && blockRestitution >= 0 && blockRestitution <= 1
+                && blockTangentKeep >= 0 && blockTangentKeep <= 1 && blockVerticalKeep >= 0 && blockVerticalKeep <= 1,
+                "block");
         req(armTicks > 0, "arm ticks");
         return this;
     }

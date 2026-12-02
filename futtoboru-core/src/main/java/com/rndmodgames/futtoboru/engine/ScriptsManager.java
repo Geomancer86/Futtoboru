@@ -39,6 +39,17 @@ public class ScriptsManager {
     Futtoboru gameInstance;
     SaveGame currentGame;
     
+    /**
+     * FIX-RED4: a club joining the game mid-career (League election or expansion, a cup entrant) gets its committee
+     * at once, from the same seeded forks as the new game's setup.
+     */
+    private void joined(Club club) {
+        if (currentGame != null && currentGame.getGameDate() != null) {
+            com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensure(currentGame, club,
+                    Futtoboru.randomOf(gameInstance));
+        }
+    }
+
     public ScriptsManager(Game parent) {
         
         // keep track for easier access
@@ -205,6 +216,7 @@ public class ScriptsManager {
                     // Add to SaveGame so fixture generator can find it
                     Log.info(Log.ENGINE_SCRIPTS, "ScriptsManager: Adding club " + club.getName() + " (ID: " + clubId + ") to SaveGame from DatabaseLoader");
                     currentGame.getAllClubs().add(club);
+                    joined(club);
                 } else {
                     String errorMsg = "CRITICAL ERROR: Club ID " + clubId + " not found in DatabaseLoader or SaveGame! The league MUST have all historical clubs.";
                     Log.info(Log.ENGINE_SCRIPTS, errorMsg);
@@ -294,9 +306,10 @@ public class ScriptsManager {
             if (currentGame.getClubById(club.getId()) == null) {
                 Log.info(Log.ENGINE_SCRIPTS, "ScriptsManager: Adding missing league club " + club.getName() + " (ID: " + club.getId() + ") to SaveGame");
                 currentGame.getAllClubs().add(club);
+                joined(club);
             }
         }
-        
+
         // The season's edition: the one from the game data (season.json) if there is one (P2-9: a second,
         // script-made edition was never drawn or finished), else a new one
         String seasonName = (startDate != null) ? com.rndmodgames.futtoboru.data.Season.label(startDate.getYear()) : "Season 1";
@@ -661,6 +674,7 @@ public class ScriptsManager {
                 if (club != null) {
                     Log.info(Log.ENGINE_SCRIPTS, "ScriptsManager: Adding missing cup club " + club.getName() + " (ID: " + id + ") to SaveGame");
                     currentGame.getAllClubs().add(club);
+                    joined(club);
                 }
             }
         }

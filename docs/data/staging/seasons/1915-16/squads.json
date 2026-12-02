@@ -1,0 +1,63 @@
+[
+  {
+    "club": "ac-milan",
+    "players": [
+      "luigi-barbieri-1887",
+      "armando-gambuti-1896",
+      "arrigo-gandolfi-1865",
+      "marco-sala-1886",
+      "amilcare-pizzi-1891",
+      "amedeo-guarnieri-1890",
+      "augusto-gaetano-avanzini-1865",
+      "enio-moroni-1865",
+      "ernesto-morandi-1893",
+      "emilio-cazzaniga-1865",
+      "anselmo-greppi-1865",
+      "francesco-soldera-1892",
+      "oreste-perfetti-1897",
+      "dante-raineri-1899",
+      "carlo-bozzi-1896",
+      "romolo-ferrario-1893",
+      "aldo-cevenini-1889",
+      "luigi-cevenini-1895",
+      "louis-van-hege-1889",
+      "mario-crespi-1865",
+      "giovanni-mazzoni-1865",
+      "gustavo-zacchi-1899"
+    ],
+    "notes": "R-107: the players named on the English season page for the Coppa Federale year (Milan, the unofficial winners); no line-ups."
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "josef-koceny-1865",
+      "franz-leuthe-1865",
+      "josef-herschl-1897",
+      "franz-balzer-1865",
+      "willibald-stejskal-1865",
+      "robert-cimera-1887",
+      "fritz-brandstetter-1892",
+      "josef-lukaschovsky-1865",
+      "oskar-krampf-1865",
+      "karl-harmer-1865",
+      "otto-eisenschimmel-1865",
+      "josef-brandstetter-1891",
+      "josef-klima-1865",
+      "gustav-putzendopler-1865",
+      "karl-jech-1865",
+      "johann-frassl-1865",
+      "rudolf-rupec-1865",
+      "karl-wondrak-1895",
+      "leopold-nitsch-1897",
+      "franz-kuba-1865",
+      "josef-hagler-1893",
+      "leopold-grundwald-1891",
+      "heinrich-korner-1865",
+      "ferdinand-swatosch-1894",
+      "eduard-bauer-1894",
+      "richard-kuthan-1891",
+      "gustav-wieser-1898"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1915/16 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Section leader Dionys Schönecker (no coach named). Final round 16 July 1916, Rapid 7-1 Wiener Association FC. Table top 3: 1 Rapid 18 games 15-1-2 87:26 31 pts; 2 Floridsdorfer AC 29 pts; 3 Wiener Association FC 26 pts. Top scorer Richard Kuthan (24). Surname-only entries on the page (Eisler, Sickerl, Knechtle, Oswald) are not staged. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1915/16"
+  }
+]

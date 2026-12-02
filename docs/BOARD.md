@@ -11,12 +11,14 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | VH-1 research: drink, temperance, the pledge, illness (Russian flu 1889-90, TB), patent medicines, gambling, 1888-92; sourced rates for DIS-03 and VH-2+ (docs/data only) | BOOK3PRO | `b3/VH-1` | 2026-12-02 |
 | DIS-02 FA discipline by complaint after the match: commission, suspension by letter with dates (H-DIS; no match-engine change) | BOOK3PRO | `b3/DIS-02` | 2026-12-02 |
-| WS lane: MD-01b hub step 1 the other side (expected eleven in words + stars, shape, form, men to fear, men out) | WORKSTATION | `ws/MD-01b` | 2026-12-02 |
-| WS lane: MD-01c hub step 3 orders to the captain (shape, style, captain; his answer line) | WORKSTATION | `ws/MD-01c` | 2026-12-02 |
-| WS lane: MD-01d hub step 4 a word to the men (four choices moving Spirits; AI clubs same function) | WORKSTATION | `ws/MD-01d` | 2026-12-02 |
-| WS fix: FIX-RED develop red on Jenkins #202/#203: PlayerBotSigningTests (since #202) + MatchWorldTest golden (since #203) | WORKSTATION | `ws/FIX-RED` | 2026-12-02 |
+| WS fix: FIX-DEBT club debt grows every season (soak: ~13/35 clubs in debt after season 1, 19-20 after 2, 24-27 after 5; lowest balance −£300/season) → the daily verdict is red until fixed | WORKSTATION | `ws/FIX-DEBT` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
+| CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
+| CRAM-ACC: Accessibility settings tab (text size, high-contrast, colour-blind-safe star colours) for the Fri 4 Dec playtest, per SETTINGS_V2 §4 | WORKSTATION | `ws/CRAM-ACC` | 2026-12-02 |
+| CRAM-MATCH-UI: Match settings tab + expose the ECS graphics-quality switches in-game + fix G-1 (GraphicsQuality.adoptRenderer no caller), per MATCH_AUDIO_GRAPHICS MP-01/02 | WORKSTATION | `ws/CRAM-MATCH-UI` | 2026-12-02 |
+| CRAM-WORLD: read-only "World" settings mirror (season, match engine, seed + any world options) + badge non-default/World choices on the New Career summary & save header, serving the "why" lines, per SETTINGS_V2 §3-4 | WORKSTATION | `ws/CRAM-WORLD` | 2026-12-02 |
+| CRAM-FIGURES: upgrade Show-figures to the D46 3-way dial (words / words+stars / figures; default words+stars) wired to the rating surfaces (PerceptionStars/StarRating), per SETTINGS_V2 §4-5 | WORKSTATION | `ws/CRAM-FIGURES` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

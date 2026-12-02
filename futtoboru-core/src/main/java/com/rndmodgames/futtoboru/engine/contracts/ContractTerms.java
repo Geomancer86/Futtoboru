@@ -3,13 +3,19 @@ package com.rndmodgames.futtoboru.engine.contracts;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.temporal.ChronoUnit;
+import java.util.Collections;
+import java.util.LinkedHashMap;
+import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.recruitment.Approach;
+import com.rndmodgames.futtoboru.engine.fans.FanMeter;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
  * G-04: what a man is worth and what he costs, with no state: his ability, the wage he asks within his club's band,
@@ -18,7 +24,8 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
  * placeholder).
  *
  * <p>Placeholders (D30 A3, listed in docs/STATUS.md for review): the ability scale, the age factors, the answer
- * curve, {@link #LOYALTY}, {@link #VETERAN_WILLING}, {@link #AMATEUR_ACCEPTS}.
+ * curve, {@link #LOYALTY}, {@link #VETERAN_WILLING}, {@link #AMATEUR_ACCEPTS}; RET-02f's treatment terms
+ * (spirits, place, crowd, summer cut, another club's approach).
  */
 public final class ContractTerms {
 
@@ -165,49 +172,235 @@ public final class ContractTerms {
 
     // ----------------------------------------------------------------------------------------------- answer
 
+    /*
+     * RET-02f (RETAINED_LIST.md 5): how he was treated moves his answer. Each a small term added to the chance
+     * (placeholders, D30, listed in docs/STATUS.md for review); the refusal names the largest term against.
+     */
+    /** Spirits (0-100) below which he is unhappy here, and what spirits of 0 take off the chance (placeholder) */
+    public static final double SPIRITS_LOW = 35;
+    public static final double SPIRITS_WEIGHT = 0.30;
+    /** Spirits from which he is glad to stay, and what spirits of 100 add (placeholder) */
+    public static final double SPIRITS_HIGH = 70;
+    public static final double SPIRITS_GLAD = 0.05;
+    /** A man never picked (share 0) loses this much; it falls to nothing at the trainer's seldom-picked share */
+    public static final double PLACE_WEIGHT = 0.20;
+    /** A regular of the side (the trainer's first-eleven share) is a little more willing (placeholder) */
+    public static final double REGULAR_WILLING = 0.03;
+    /** From this fan tier the town is his home: each tier above the one before adds this (placeholder) */
+    public static final int CROWD_FROM_TIER = 3;
+    public static final double CROWD_PER_TIER = 0.04;
+    /** A cut in his summer pay: this times the share cut, at most {@link #SUMMER_CUT_MAX} (placeholder) */
+    public static final double SUMMER_CUT_WEIGHT = 0.5;
+    public static final double SUMMER_CUT_MAX = 0.25;
+    /** Another club holds an open approach for him (placeholder) */
+    public static final double COURTED = 0.15;
+    /** A term this small is not a cause */
+    static final double CAUSE_EPS = 1e-6;
+
+    /** RET-01: a refusal of terms below what he asks: he wants more ({@link #wantsMore}) */
+    public static final String REFUSED_WAGE = "wage";
+    /** RET-01: a refusal of fair terms: he has terms elsewhere (the club named when an approach is why, RET-02f) */
+    public static final String REFUSED_ELSEWHERE = "elsewhere";
+    /** RET-02f: low spirits: "he has not been happy here" */
+    public static final String REFUSED_SPIRITS = "spirits";
+    /** RET-02f: seldom picked: "he wants his place in the side" */
+    public static final String REFUSED_PLACE = "place";
+    /** RET-02f: his summer pay cut: "he cannot live through the summer on that" */
+    public static final String REFUSED_SUMMER = "summer";
+    /** RET-02f: declined twice with the offer at the band's ceiling: "he will not stay on any terms we can pay" */
+    public static final String REFUSED_WILL_NOT_STAY = "will-not-stay";
+
     /**
-     * The chance he accepts. An amateur: {@link #AMATEUR_ACCEPTS}. A professional compares the year's pay offered
-     * (35 season weeks at the wage, 17 close-season weeks at the summer pay) with what he asks (his asking wage and
-     * the summer pay he has now): a fair offer is accepted {@link #FAIR_OFFER} of the time, more for a better one, and
-     * the chance falls fast below it. Loyalty and age add a little.
+     * RET-02f: how the club treated him, as his answer weighs it. {@code picked} of {@code clubMatches} this season
+     * on the frozen sheets (0 matches: his place is not known and counts nothing); {@code fanTier} the crowd's view
+     * (0-5); {@code courtedBy} the club holding an open approach for him, or null.
+     */
+    public record Standing(double spirits, int picked, int clubMatches, int fanTier, String courtedBy) {
+        /** No term moves: middling spirits, place unknown, no crowd, nobody after him */
+        public static final Standing NEUTRAL = new Standing(50, 0, 0, 0, null);
+
+        /** @return his share of the club's matches, or -1 when none was played */
+        public double share() {
+            return clubMatches > 0 ? picked / (double) clubMatches : -1;
+        }
+    }
+
+    /**
+     * RET-02f: his chance and the terms that make it. {@code terms} in a fixed order (wage, summer, spirits, place,
+     * crowd, elsewhere): each the amount it adds to the chance (negative: against).
+     */
+    public record Odds(double chance, Map<String, Double> terms, String courtedBy) {
+        public Odds {
+            terms = Collections.unmodifiableMap(new LinkedHashMap<>(terms));
+        }
+
+        /**
+         * @return the reason code of the largest term against him ({@link #REFUSED_WAGE}, {@link #REFUSED_SUMMER},
+         *         {@link #REFUSED_SPIRITS}, {@link #REFUSED_PLACE}, {@link #REFUSED_ELSEWHERE}); with none against,
+         *         fair terms turned down all the same: {@link #REFUSED_ELSEWHERE}
+         */
+        public String cause() {
+            String worst = REFUSED_ELSEWHERE;
+            double low = -CAUSE_EPS;
+            for (Map.Entry<String, Double> e : terms.entrySet()) {
+                if (e.getValue() < low) {
+                    low = e.getValue();
+                    worst = e.getKey();
+                }
+            }
+            return worst;
+        }
+    }
+
+    /** The term key of the crowd (never a cause: it only ever helps) */
+    public static final String TERM_CROWD = "crowd";
+
+    /**
+     * The chance he accepts under {@code standing} ({@link Standing#NEUTRAL}: treatment moves nothing): see
+     * {@link #odds(PlayerContract, BigDecimal, BigDecimal, BigDecimal, int, Standing)}.
      */
     public static double acceptChance(PlayerContract current, BigDecimal offeredWage, BigDecimal offeredSummer,
-            BigDecimal asking, int age) {
+            BigDecimal asking, int age, Standing standing) {
+        return odds(current, offeredWage, offeredSummer, asking, age, standing).chance();
+    }
+
+    /**
+     * The chance he accepts and why. An amateur: {@link #AMATEUR_ACCEPTS}. A professional compares the year's pay
+     * offered (35 season weeks at the wage, 17 close-season weeks at the summer pay) with what he asks (his asking
+     * wage and the summer pay he has now): a fair offer is accepted {@link #FAIR_OFFER} of the time, more for a better
+     * one, and the chance falls fast below it (that fall is split between the wage and the summer pay by how short
+     * each is). RET-02f: a summer cut, low spirits, a seldom-picked man and another club's approach take off; good
+     * spirits, a regular place and a crowd favourite add a little. Loyalty and age add a little.
+     */
+    public static Odds odds(PlayerContract current, BigDecimal offeredWage, BigDecimal offeredSummer,
+            BigDecimal asking, int age, Standing standing) {
+        Standing s = standing != null ? standing : Standing.NEUTRAL;
+        Map<String, Double> terms = new LinkedHashMap<>();
+        double wageTerm = 0;
+        double summerTerm = 0;
         double p;
         if (current != null && current.isAmateur()) {
             p = AMATEUR_ACCEPTS;
         } else {
-            double askAnnual = value(asking) * ContractCalendar.SEASON_WEEKS
-                    + value(current != null ? current.getSummerWage() : null) * ContractCalendar.SUMMER_WEEKS;
-            double offerAnnual = value(offeredWage) * ContractCalendar.SEASON_WEEKS
-                    + value(offeredSummer) * ContractCalendar.SUMMER_WEEKS;
-            double r = askAnnual <= 0 ? 2 : offerAnnual / askAnnual;
-            p = r >= 1 ? FAIR_OFFER + Math.min(0.1, (r - 1) * 0.5) : FAIR_OFFER - (1 - r) * 2.0;
+            double askSeason = value(asking) * ContractCalendar.SEASON_WEEKS;
+            double askSummer = value(current != null ? current.getSummerWage() : null) * ContractCalendar.SUMMER_WEEKS;
+            double offerSeason = value(offeredWage) * ContractCalendar.SEASON_WEEKS;
+            double offerSummer = value(offeredSummer) * ContractCalendar.SUMMER_WEEKS;
+            double askAnnual = askSeason + askSummer;
+            double r = askAnnual <= 0 ? 2 : (offerSeason + offerSummer) / askAnnual;
+            p = FAIR_OFFER;
+            double money = r >= 1 ? Math.min(0.1, (r - 1) * 0.5) : -(1 - r) * 2.0;
+            if (money < 0) {
+                double shortSeason = Math.max(0, askSeason - offerSeason);
+                double shortSummer = Math.max(0, askSummer - offerSummer);
+                double shortAll = shortSeason + shortSummer;
+                double summerShare = shortAll <= 0 ? 0 : shortSummer / shortAll;
+                summerTerm = money * summerShare;
+                wageTerm = money - summerTerm;
+            } else {
+                wageTerm = money;
+            }
+            double had = value(current != null ? current.getSummerWage() : null);
+            double cut = had <= 0 ? 0 : Math.max(0, had - value(offeredSummer)) / had;
+            summerTerm -= Math.min(SUMMER_CUT_MAX, cut * SUMMER_CUT_WEIGHT);
+        }
+        terms.put(REFUSED_WAGE, wageTerm);
+        terms.put(REFUSED_SUMMER, summerTerm);
+        terms.put(REFUSED_SPIRITS, spiritsTerm(s.spirits()));
+        terms.put(REFUSED_PLACE, placeTerm(s.share()));
+        terms.put(TERM_CROWD, crowdTerm(s.fanTier()));
+        terms.put(REFUSED_ELSEWHERE, s.courtedBy() != null ? -COURTED : 0.0);
+        for (double t : terms.values()) {
+            p += t;
         }
         p += LOYALTY;
         if (age >= VETERAN_AGE) {
             p += VETERAN_WILLING;
         }
-        return Math.max(MIN_CHANCE, Math.min(MAX_CHANCE, p));
+        return new Odds(Math.max(MIN_CHANCE, Math.min(MAX_CHANCE, p)), terms, s.courtedBy());
     }
 
-    /** RET-01: a refusal of terms below what he asks: he wants more ({@link #wantsMore}) */
-    public static final String REFUSED_WAGE = "wage";
-    /** RET-01: a refusal of fair terms: he has terms elsewhere */
-    public static final String REFUSED_ELSEWHERE = "elsewhere";
+    /** RET-02f: what his spirits do to the chance: nothing between {@link #SPIRITS_LOW} and {@link #SPIRITS_HIGH} */
+    static double spiritsTerm(double spirits) {
+        if (spirits < SPIRITS_LOW) {
+            return -SPIRITS_WEIGHT * (SPIRITS_LOW - spirits) / SPIRITS_LOW;
+        }
+        if (spirits > SPIRITS_HIGH) {
+            return SPIRITS_GLAD * Math.min(1, (spirits - SPIRITS_HIGH) / (100 - SPIRITS_HIGH));
+        }
+        return 0;
+    }
+
+    /** RET-02f: what his place does: a seldom-picked man wants his place, a regular is settled (-1: not known) */
+    static double placeTerm(double share) {
+        if (share < 0) {
+            return 0;
+        }
+        Map<String, Double> w = RetainedAdvice.rules();
+        double seldom = w.get("seldom-share");
+        if (share < seldom && seldom > 0) {
+            return -PLACE_WEIGHT * (1 - share / seldom);
+        }
+        return share >= w.get("first-eleven-share") ? REGULAR_WILLING : 0;
+    }
+
+    /** RET-02f: the crowd's view: a favourite (from {@link #CROWD_FROM_TIER}) is a little more willing */
+    static double crowdTerm(int fanTier) {
+        return fanTier >= CROWD_FROM_TIER ? CROWD_PER_TIER * (fanTier - CROWD_FROM_TIER + 1) : 0;
+    }
 
     /**
-     * RET-01: why a man refused the terms: below what he asks ({@link #REFUSED_WAGE}), or fair terms turned down all
-     * the same ({@link #REFUSED_ELSEWHERE}; an amateur asked to stay on expenses too).
+     * RET-02f: how {@code club} treated {@code p} by {@code day}: his spirits, his share of this season's sheets
+     * (as the trainer counts it), the crowd's tier and an open approach from another club.
+     */
+    public static Standing standingOf(SaveGame g, Club club, Player p, LocalDate day) {
+        if (club == null || p == null || day == null) {
+            return Standing.NEUTRAL;
+        }
+        RetainedAdvice.TrainerFacts f = RetainedAdvice.trainerFacts(club, p, day);
+        return new Standing(f.spirits(), f.picked(), f.clubMatches(), FanMeter.tierOf(p, club), courtedBy(g, club, p));
+    }
+
+    /** @return the name of the club holding an open approach for him, or null */
+    static String courtedBy(SaveGame g, Club club, Player p) {
+        Long id = ContractManager.idOf(p);
+        if (g == null || id == null || club.getId() == null) {
+            return null;
+        }
+        for (Approach a : g.getApproaches()) {
+            if (a != null && a.isOpen() && id.equals(a.getPlayer()) && club.getId().equals(a.getOwnClub())) {
+                Club rival = g.getClubById(a.getClub());
+                if (rival != null && rival.getName() != null) {
+                    return rival.getName();
+                }
+            }
+        }
+        return null;
+    }
+
+    /**
+     * RET-02f: the one function of a man's answer: his odds of taking the terms drafted for him (the wage and summer
+     * pay offered, his present terms while none are drafted) as {@code club} treated him by {@code day}. The seeded
+     * answer draws on its chance, and the terms panel's likely-answer word reads the same chance.
+     */
+    public static Odds odds(SaveGame g, Club club, Player p, PlayerContract c, BigDecimal asking, LocalDate day) {
+        return odds(c, RetainedTerms.offeredWage(c), RetainedTerms.offeredSummer(c), asking, age(p, day),
+                standingOf(g, club, p, day));
+    }
+
+    /**
+     * RET-01: why a man refused the terms with neutral treatment: below what he asks ({@link #REFUSED_WAGE}), his
+     * summer pay cut ({@link #REFUSED_SUMMER}), or fair terms turned down all the same ({@link #REFUSED_ELSEWHERE};
+     * an amateur asked to stay on expenses too).
      */
     public static String refusalReason(PlayerContract current, BigDecimal offeredWage, BigDecimal offeredSummer,
             BigDecimal asking) {
-        return wantsMore(current, offeredWage, offeredSummer, asking) > 0 ? REFUSED_WAGE : REFUSED_ELSEWHERE;
+        return odds(current, offeredWage, offeredSummer, asking, 25, Standing.NEUTRAL).cause();
     }
 
     /**
      * RET-01: how much more a week (whole shillings, rounded up) the offer needs to reach his ask over the year
-     * (the season wage and summer pay, as {@link #acceptChance} weighs them); 0 when it reaches it or he is an amateur.
+     * (the season wage and summer pay, as {@link #odds} weighs them); 0 when it reaches it or he is an amateur.
      */
     public static int wantsMore(PlayerContract current, BigDecimal offeredWage, BigDecimal offeredSummer,
             BigDecimal asking) {

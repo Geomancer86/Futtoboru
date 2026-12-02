@@ -36,6 +36,7 @@ import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /**
  * A-01: what must hold in any game on any day. Each check throws an {@link AssertionError} naming the seed, the
@@ -592,7 +593,7 @@ public final class GameInvariants {
         int n = 0;
         for (Club c : game.getAllClubs()) {
             for (Player p : c.getPlayers()) {
-                sum += com.rndmodgames.futtoboru.engine.training.Training.conditionOf(p);
+                sum += com.rndmodgames.futtoboru.engine.training.Training.conditionOf(p, TrainingRules.of(DatabaseLoader.getInstance()));
                 n++;
             }
         }
@@ -663,8 +664,8 @@ public final class GameInvariants {
                     continue;
                 }
                 if (Boolean.TRUE.equals(m.getIsMandatory()) && !Boolean.TRUE.equals(m.getIsRead())) {
-                    check(m.getActionScreen() != null, where, "dead end: the mandatory letter " + letter(m)
-                            + " opens no screen");
+                    String refused = screenRefuses(game, m);
+                    check(refused == null, where, "dead end: the mandatory letter " + letter(m) + " " + refused);
                     drawLetter |= isDraw(m);
                 }
                 // marked and not lapsed, answered or not: ReplyMarks.answered takes a letter whose approach or
@@ -682,6 +683,8 @@ public final class GameInvariants {
             List<Message> scheduled = game.getScheduledMessages() != null ? game.getScheduledMessages() : List.of();
             for (Message m : scheduled) {
                 if (m != null && Boolean.TRUE.equals(m.getIsMandatory()) && isDraw(m)) {
+                    String refused = screenRefuses(game, m); // the DRAW button delivers and opens it at once
+                    check(refused == null, where, "dead end: the scheduled draw " + letter(m) + " " + refused);
                     LocalDate due = m.getScheduledDate() != null ? m.getScheduledDate().toLocalDate() : null;
                     dueDraw |= due != null && !due.isAfter(today);
                     if (due != null && (firstDue == null || due.isBefore(firstDue))) {
@@ -714,6 +717,192 @@ public final class GameInvariants {
                 fail(where, "stuck queue: " + r + " is still pending after its day " + r.getApproval().toLocalDate());
             }
         }
+        // INV-01, AI side: the queues where one club waits on another (the player's club included) settle on their
+        // day; an AI club never waits for the player
+        for (com.rndmodgames.futtoboru.data.FixtureOffer o : game.getFixtureOffers()) {
+            if (o != null && o.isOpen() && o.getAnswerBy() != null && o.getAnswerBy().toLocalDate().isBefore(today)) {
+                fail(where, "stuck queue: the fixture offer of match " + o.getMatchId() + " from club "
+                        + o.getFromClubId() + " to club " + o.getToClubId() + " is still open after its day "
+                        + o.getAnswerBy().toLocalDate());
+            }
+        }
+        for (com.rndmodgames.futtoboru.data.UnrestRequest u : game.getUnrestRequests()) {
+            if (u != null && u.isOpen() && u.getReplyBy() != null && u.getReplyBy().toLocalDate().isBefore(today)) {
+                fail(where, "stuck queue: an unrest request at club " + u.getClubId()
+                        + " is still open after its day " + u.getReplyBy().toLocalDate());
+            }
+        }
+        for (com.rndmodgames.futtoboru.data.DisciplineCase c : game.getDisciplineCases()) {
+            if (c != null && c.isOpen() && c.getReplyBy() != null && c.getReplyBy().toLocalDate().isBefore(today)) {
+                fail(where, "stuck queue: a discipline case at club " + c.getClubId()
+                        + " is still open after its day " + c.getReplyBy().toLocalDate());
+            }
+        }
+    }
+
+    /**
+     * INV-01: what the game looks like at one stop, for {@link #wayForward}: the Continue button's action, whether
+     * Continue would move the day ({@code dayBlocked}: a mandatory draw stops it), and the player's match waiting at
+     * the interval for his word (null when none).
+     */
+    public record Stop(int nextAction, boolean dayBlocked, Match atInterval) {
+
+        /** The stop as the engine has it now. */
+        public static Stop of(FuttoboruGameEngine engine, SaveGame game) {
+            return new Stop(engine.getNextGameAction(),
+                    com.rndmodgames.futtoboru.engine.simulation.MatchResultRecorder.hasMandatoryDrawBlocker(game),
+                    engine.matchAtInterval());
+        }
+    }
+
+    /**
+     * INV-01 "no dead end", the positive half: at a stop (each time Continue returns without moving the day, and each
+     * press of the bot) at least one legal action moves the day forward:
+     * <ul>
+     *   <li>Continue offered and not stopped by a draw; or "Play match" with a match today (with fewer than eleven
+     *       fit men the sheet plays short: G-01 {@code kickOff} fills what it can, nothing refuses it);</li>
+     *   <li>a mandatory letter whose action resolves to a {@code GameScreenId} the menu manager shows and whose
+     *       screen accepts the answer (a draw screen finds its league or cup edition);</li>
+     *   <li>a dismissed secretary with an open post of his profession on the Job Board or a job offer to answer
+     *       (there is no "New Club" path in the game today);</li>
+     *   <li>a pending draw that can be made (delivered or scheduled: the DRAW button delivers it);</li>
+     *   <li>the interval panel waiting for its word, answerable (the match of the player's club, both sides known).</li>
+     * </ul>
+     * A stop with none fails with the date, the club and the unread letters.
+     */
+    public static void wayForward(String where, SaveGame game, Stop stop) {
+        List<String> ways = waysForward(game, stop);
+        if (!ways.isEmpty()) {
+            return;
+        }
+        Club club = game.getCurrentClub();
+        List<String> unread = new ArrayList<>();
+        if (game.getAllMessages() != null) {
+            for (Message m : game.getAllMessages()) {
+                if (m != null && !Boolean.TRUE.equals(m.getIsDeleted()) && !Boolean.TRUE.equals(m.getIsRead())) {
+                    unread.add(letter(m) + (Boolean.TRUE.equals(m.getIsMandatory()) ? " mandatory" : "")
+                            + " -> " + m.getActionScreen());
+                }
+            }
+        }
+        fail(where, "dead end: nothing moves the day forward on " + game.getGameDate().toLocalDate() + " at "
+                + (club == null ? "no club" : club.getName()) + " (next action " + stop.nextAction()
+                + (stop.dayBlocked() ? ", the day is stopped by a draw" : "") + "); unread letters: " + unread);
+    }
+
+    /** INV-01: the legal actions that move the day forward at {@code stop}, named; empty at a dead end. */
+    static List<String> waysForward(SaveGame game, Stop stop) {
+        List<String> ways = new ArrayList<>();
+        LocalDate today = game.getGameDate().toLocalDate();
+        Club club = game.getCurrentClub();
+        if (stop.nextAction() == FuttoboruGameEngine.CONTINUE_GAME_ACTION && !stop.dayBlocked()) {
+            ways.add("Continue");
+        }
+        if (stop.nextAction() == FuttoboruGameEngine.MATCH_PREVIEW_ACTION && !stop.dayBlocked() && club != null
+                && playableToday(club, today)) {
+            boolean shortSide = com.rndmodgames.futtoboru.engine.team.TeamSheets.available(club).size()
+                    < TeamShape.SLOTS;
+            ways.add(shortSide ? "Play match (short)" : "Play match");
+        }
+        List<Message> letters = game.getAllMessages() != null ? game.getAllMessages() : List.of();
+        for (Message m : letters) {
+            if (m != null && !Boolean.TRUE.equals(m.getIsDeleted()) && Boolean.TRUE.equals(m.getIsMandatory())
+                    && !Boolean.TRUE.equals(m.getIsRead()) && screenRefuses(game, m) == null) {
+                ways.add(isDraw(m) ? "the draw " + letter(m) : "the letter " + letter(m));
+            }
+        }
+        List<Message> scheduled = game.getScheduledMessages() != null ? game.getScheduledMessages() : List.of();
+        for (Message m : scheduled) {
+            if (m != null && Boolean.TRUE.equals(m.getIsMandatory()) && isDraw(m) && screenRefuses(game, m) == null) {
+                ways.add("the DRAW button for " + letter(m));
+            }
+        }
+        if (club == null && game.getOwner() != null) {
+            String post = jobWayBack(game, game.getOwner());
+            if (post != null) {
+                ways.add(post);
+            }
+        }
+        Match half = stop.atInterval();
+        if (half != null && club != null && half.getHomeClubId() != null && half.getAwayClubId() != null
+                && game.getClubById(half.getHomeClubId()) != null && game.getClubById(half.getAwayClubId()) != null
+                && (club.getId().equals(half.getHomeClubId()) || club.getId().equals(half.getAwayClubId()))) {
+            ways.add("the word at the interval");
+        }
+        return ways;
+    }
+
+    /** INV-01: a dismissed secretary's way back: an open post of his profession or a job offer, or null. */
+    private static String jobWayBack(SaveGame game, com.rndmodgames.futtoboru.data.Person owner) {
+        Long profession = owner.getPrimaryProfession() != null ? owner.getPrimaryProfession().getId() : null;
+        for (JobOpening job : game.getActiveJobOpenings() != null ? game.getActiveJobOpenings()
+                : List.<JobOpening>of()) {
+            if (job != null && job.isAcceptingApplications(game.getGameDate())
+                    && (profession == null || profession.equals(job.getProfessionId()))) {
+                return "the Job Board (post " + job.getId() + ")";
+            }
+        }
+        for (com.rndmodgames.futtoboru.data.jobs.JobOffer offer : game.getPendingOffers() != null
+                ? game.getPendingOffers() : List.<com.rndmodgames.futtoboru.data.jobs.JobOffer>of()) {
+            if (offer != null && owner.getId() != null && owner.getId().equals(offer.getRecipientId())
+                    && !offer.isExpired(game.getGameDate())
+                    && (offer.getStatus() == com.rndmodgames.futtoboru.data.jobs.OfferStatus.PENDING
+                            || offer.getStatus() == com.rndmodgames.futtoboru.data.jobs.OfferStatus.NEGOTIATING)) {
+                return "a job offer to answer";
+            }
+        }
+        return null;
+    }
+
+    /** Screens {@code MainMenuManager.setActiveMainScreen} shows: the menu's entries and their drill-downs. */
+    private static Set<com.rndmodgames.futtoboru.menu.GameScreenId> shownScreens() {
+        Set<com.rndmodgames.futtoboru.menu.GameScreenId> shown = new HashSet<>();
+        for (com.rndmodgames.futtoboru.menu.MenuEntries.MenuEntry e : com.rndmodgames.futtoboru.menu.MenuEntries.ALL) {
+            shown.add(e.screen());
+        }
+        shown.addAll(com.rndmodgames.futtoboru.menu.MenuEntries.DRILL_DOWNS.keySet());
+        return shown;
+    }
+
+    /**
+     * INV-01: why a letter's action button leads nowhere, or null when its screen takes the answer: no screen or an
+     * unknown number ({@code NONE}), a screen the menu manager does not show, a draw whose league or cup edition is
+     * not in the game.
+     */
+    static String screenRefuses(SaveGame game, Message m) {
+        com.rndmodgames.futtoboru.menu.GameScreenId screen = m.getActionScreen();
+        if (screen == null || screen == com.rndmodgames.futtoboru.menu.GameScreenId.NONE) {
+            return "opens no screen";
+        }
+        if (!shownScreens().contains(screen)) {
+            return "opens " + screen + ", a screen the game does not show";
+        }
+        Object data = m.getActionData();
+        if (screen == com.rndmodgames.futtoboru.menu.GameScreenId.LEAGUE_DRAW) {
+            if (game.getMainAuthority() != null && game.getMainAuthority().getLeagues() != null
+                    && data instanceof Long) {
+                for (League l : game.getMainAuthority().getLeagues()) {
+                    if (l != null && data.equals(l.getId())) {
+                        return null;
+                    }
+                }
+            }
+            return "opens the league draw of league " + data + ", not in the game";
+        }
+        if (screen == com.rndmodgames.futtoboru.menu.GameScreenId.CUP_DRAW) {
+            if (data instanceof Long && game.getAllCups() != null) {
+                for (Competition cup : game.getAllCups()) {
+                    for (CompetitionEdition ed : cup != null && cup.getEditions() != null ? cup.getEditions()
+                            : List.<CompetitionEdition>of()) {
+                        if (ed != null && data.equals(ed.getId())) {
+                            return null;
+                        }
+                    }
+                }
+            }
+            return "opens the cup draw of edition " + data + ", not in the game";
+        }
+        return null;
     }
 
     /** INV-01: what a letter awaiting a reply lacks to be answered, or null when it has its action. */

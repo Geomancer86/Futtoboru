@@ -169,6 +169,8 @@ public final class CommitteeManager {
         }
         List<CommitteeMover> movers = new ArrayList<>();
         int delta = weeklyDelta(club, league, c, from, today, tables, movers);
+        // RET-02g: a man let go against the advice who has done well elsewhere is held against the secretary
+        delta -= com.rndmodgames.futtoboru.engine.contracts.RetainedMemory.weekly(game, club, c, today, movers);
         c.addMovers(byWeight(movers)); // WHY-01a: what moved them, kept for the Committee screen
         int mood = root.fork("committee-week:" + key(club) + ":" + today.toLocalDate()).nextInt(3) - 1;
         // a quiet week: the committee drifts back towards an even temper
@@ -195,19 +197,86 @@ public final class CommitteeManager {
 
     // ------------------------------------------------------------------------------------------ the committee
 
+    /**
+     * FIX-RED2: every club's committee, made at the new game's setup and on loading a save without one, so no vote
+     * ever falls on a club with no committee. The same seeded forks as {@link #ensure}: the members are those the
+     * club's first day would make. A committee with no members is seated again (FIX-RED3), with a warning.
+     */
+    public static void ensureAll(SaveGame game, RandomSource root) {
+        if (game == null || game.getGameDate() == null || game.getAllClubs() == null || root == null) {
+            return;
+        }
+        for (Club club : game.getAllClubs()) {
+            if (club != null) {
+                seat(game, club, root, false);
+            }
+        }
+    }
+
+    /**
+     * FIX-RED4: the club's committee for a wage vote, made there when the club has none (a club joining mid-career,
+     * a test fixture) or seated again when it is empty, with a warning; the root is the game's own (its seed), so the
+     * members are those the setup or the first day would make.
+     */
+    public static ClubCommittee seated(SaveGame game, Club club) {
+        RandomSource root = game != null && game.getSeed() != null ? RandomSource.seeded(game.getSeed())
+                : DatabaseLoader.getRandom();
+        return seat(game, club, root, true);
+    }
+
+    /**
+     * FIX-RED6: the members {@link #ensure} would seat at the club, from a fresh source on the game's seed: nothing
+     * stored, no stream drawn. Empty when there is no game seed (a preview makes no one up).
+     */
+    static List<CommitteeMember> previewMembers(SaveGame game, Club club) {
+        if (game == null || game.getSeed() == null || club == null) {
+            return List.of();
+        }
+        ClubCommittee scratch = new ClubCommittee();
+        seatMembers(game, club, scratch, RandomSource.seeded(game.getSeed()));
+        return scratch.getMembers();
+    }
+
+    /** The club's committee, made ({@link #ensure}) or an empty one seated again (FIX-RED3), with a warning. */
+    static ClubCommittee seat(SaveGame game, Club club, RandomSource root, boolean warnMissing) {
+        ClubCommittee c = club.getCommittee();
+        if (c != null && c.getMembers().isEmpty()) {
+            // FIX-RED3: a committee with nobody on it (a damaged or older save) would vote nothing: seated again
+            Log.warn(Log.ENGINE_GAME, "CommitteeManager", "the committee of " + club.getName()
+                    + " had no members: seated from its seed");
+            seatMembers(game, club, c, root);
+            return c;
+        }
+        if (c == null && warnMissing) {
+            Log.warn(Log.ENGINE_GAME, "CommitteeManager", "a wage vote at " + club.getName()
+                    + " found no committee: made from its seed");
+        }
+        return ensure(game, club, root);
+    }
+
     /** @return the club's committee, made on its first day (seeded members) */
     public static ClubCommittee ensure(SaveGame game, Club club, RandomSource root) {
         if (club.getCommittee() != null) {
             return club.getCommittee();
         }
         ClubCommittee c = new ClubCommittee();
+        seatMembers(game, club, c, root);
+        c.setConfidence(START_CONFIDENCE);
+        c.setWarnings(0);
+        club.setCommittee(c);
+        return c;
+    }
+
+    /** The club's seeded members (president, treasurer, 2-4 committee men) added to {@code c}. */
+    private static void seatMembers(SaveGame game, Club club, ClubCommittee c, RandomSource root) {
         RandomSource rng = root.fork("committee:" + key(club));
         Country country = club.getCountry();
         if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
                 || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
             country = DatabaseLoader.getInstance().getCountryByDataId("england");
         }
-        int thisYear = game.getGameDate().getYear();
+        int thisYear = game != null && game.getGameDate() != null ? game.getGameDate().getYear()
+                : 1888; // a bare club with no game (a forecast): the first season's year
         int men = 4 + rng.nextInt(3); // president, treasurer, 2-4 committee men
         for (int i = 0; i < men; i++) {
             CommitteeMember m = new CommitteeMember();
@@ -221,10 +290,6 @@ public final class CommitteeManager {
             m.setGenerosity(round2(rng.nextDouble()));
             c.getMembers().add(m);
         }
-        c.setConfidence(START_CONFIDENCE);
-        c.setWarnings(0);
-        club.setCommittee(c);
-        return c;
     }
 
     /** The season a day belongs to, as the calendar has it (April turns it): 1888 = the 1888-89 season. */

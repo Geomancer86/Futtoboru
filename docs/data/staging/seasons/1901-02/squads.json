@@ -68,13 +68,13 @@
       "harry-marshall-1865-2",
       "john-hodge-1865",
       "george-livingstone-1865",
-      "james-quinn-1865",
+      "jimmy-quinn-1865",
       "william-orr-1865",
       "thomas-mcdermott-1865-2",
       "sandy-mcmahon-1870",
       "thomas-clifford-1865",
       "david-hamilton-1865-2",
-      "william-mccafferty-1865",
+      "bill-mccafferty-1865",
       "daniel-mcarthur-1865"
     ],
     "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1901-02 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190108201.html, https://londonhearts.com/scores/games/190109051.html, https://londonhearts.com/scores/games/190111021.html, https://londonhearts.com/scores/games/190111301.html, https://londonhearts.com/scores/games/190202011.html, https://londonhearts.com/scores/games/190202081.html, https://londonhearts.com/scores/games/190202151.html, https://londonhearts.com/scores/games/190202221.html, https://londonhearts.com/scores/games/190203311.html, https://londonhearts.com/scores/games/190204211.html, https://londonhearts.com/scores/games/190205191.html R-67: men whose Home Championship cap in 1901-02 names this club (match events cited on the person records); not a full squad. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship"
@@ -114,7 +114,7 @@
       "john-barron-1865",
       "david-mckay-1865",
       "david-storrier-1865",
-      "frank-lloyd-1865",
+      "frank-lloyd-1865-2",
       "sandy-macfarlane-1865",
       "thomas-henry-atherton-1865",
       "george-hunter-henderson-1865-2"
@@ -137,7 +137,7 @@
       "thomas-clarkson-1865",
       "herbert-craik-1865",
       "alexander-crawford-1865-3",
-      "james-oswald-1865-3",
+      "jimmy-oswald-1868",
       "andrew-sharp-1865",
       "james-russell-1865-2"
     ],
@@ -182,7 +182,7 @@
       "james-howie-1865",
       "hugh-morton-1865",
       "john-wyllie-1865",
-      "thomas-findlay-1865"
+      "thomas-findlay-1865-2"
     ],
     "notes": "R-59: the men named in the London Hearts match pages for Hearts' matches against this club in 1901-02 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/190109211.html, https://londonhearts.com/scores/games/190110191.html"
   },
@@ -264,7 +264,7 @@
       "alex-lee-1865",
       "james-stanners-1865",
       "robert-mcewan-1865",
-      "alex-barrie-1865",
+      "alex-barrie-1865-2",
       "alexander-ross-1865",
       "thomas-brown-1865",
       "peter-walker-1865",
@@ -285,7 +285,7 @@
       "walter-bruce-1865-2",
       "michael-mcavoy-1865",
       "joseph-moffat-1865",
-      "john-fraser-1865-2",
+      "john-fraser-1865-4",
       "david-hamilton-1865",
       "robert-robertson-1865",
       "james-stark-1865-2",
@@ -342,7 +342,7 @@
   {
     "club": "ardwick",
     "players": [
-      "frank-barrett-1865",
+      "francis-barrett-1865",
       "jack-hillman-1871",
       "charlie-williams-1873",
       "tommy-hynds-1865",
@@ -377,19 +377,19 @@
   {
     "club": "liverpool",
     "players": [
-      "george-bowen-1865",
+      "george-bowen-1865-2",
       "jack-cox-1865",
       "jack-davies-1865",
       "billy-dunlop-1865-2",
       "george-fleming-1865",
-      "john-glover-1865",
+      "john-glover-1865-2",
       "arthur-goddard-1865",
-      "billy-goldie-1865",
+      "bill-goldie-1865",
       "tommy-green-1865",
       "thomas-hunter-1865",
-      "john-hunter-1865-3",
+      "john-hunter-1865-2",
       "bill-marshall-1865",
-      "andy-mcguigan-1865",
+      "andrew-mcguigan-1865",
       "dickie-morris-1865",
       "maurice-parry-1865",
       "bill-perkins-1865",
@@ -397,8 +397,8 @@
       "sam-raybould-1865",
       "jack-robertson-1865",
       "tommy-robertson-1865",
-      "charlie-satterthwaite-1865",
-      "john-walker-1865-4",
+      "charlie-satterthwaite-1865-2",
+      "johnny-walker-1865",
       "billy-white-1865",
       "charlie-wilson-1865"
     ],
@@ -411,14 +411,14 @@
       "george-boote-1865",
       "george-lawton-1864",
       "leigh-roose-1877",
-      "tom-wilkes-1865",
+      "tom-wilkes-1874",
       "harry-benson-1865",
       "charlie-burgess-1865",
       "bill-capewell-1865",
       "andy-clark-1865",
       "sam-meredith-1865",
       "samuel-ashworth-1865",
-      "george-baddeley-1865",
+      "george-baddeley-1865-2",
       "james-bradley-1865",
       "tom-holford-1865",
       "billy-leech-1865-2",
@@ -454,7 +454,7 @@
       "leonard-jones-1865",
       "tommy-lander-1865",
       "george-price-1865",
-      "george-rushton-1865",
+      "george-rushton-1865-2",
       "danny-simpson-1865",
       "tom-simpson-1865",
       "william-tunstall-1865"
@@ -473,7 +473,7 @@
       "claude-howland-1865",
       "bert-lee-1865",
       "alex-mcdonald-1865-3",
-      "samuel-meston-1865-2",
+      "samuel-meston-1865",
       "harry-moger-1865",
       "george-molyneux-1865-2",
       "george-northey-1865",
@@ -493,9 +493,9 @@
     "club": "aston-villa",
     "players": [
       "joe-bache-1880",
-      "alf-wood-1865-3",
-      "jimmy-crabtree-1865",
-      "albert-wilkes-1865",
+      "alf-wood-1865-2",
+      "jimmy-crabtree-1871",
+      "albert-wilkes-1875",
       "billy-garraty-1865",
       "billy-george-1865",
       "bobby-templeton-1865-2",
@@ -509,7 +509,7 @@
       "george-johnson-1865",
       "jack-whitley-1865",
       "billy-marriott-1865",
-      "bert-banks-1865-2",
+      "bert-banks-1865",
       "joe-pearson-1865",
       "george-smith-1865-3",
       "jack-devey-1866",
@@ -517,10 +517,10 @@
       "tommy-wilson-1865",
       "frank-lloyd-1865-2",
       "george-harris-1865-2",
-      "billy-brawn-1865",
+      "billy-brawn-1878",
       "harry-cooch-1865",
       "jimmy-cowan-1868",
-      "jimmy-murray-1865"
+      "jimmy-murray-1865-2"
     ],
     "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season for aston-villa in 1901-02 (manager George Ramsay; Joe Bache and Jimmy Crabtree shared the captaincy. The page does not say whether the appearance counts are league only.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1901%E2%80%9302_Aston_Villa_F.C._season",
     "ground": "villa-park"
@@ -567,7 +567,7 @@
       "bernard-wilkinson-1878",
       "harry-johnson-1876",
       "walter-bennett-1865",
-      "alf-common-1865",
+      "alf-common-1880",
       "george-hedley-1865",
       "fred-priest-1875",
       "bert-lipsham-1865",
@@ -575,5 +575,39 @@
     ],
     "notes": "R-75: the men named on https://en.wikipedia.org/wiki/1902_FA_Cup_final for sheffield-united in 1901-02 (the 1902 FA Cup final (19 and 26 April 1902), both matches: first match XI plus Billy Barnes, who replaced the injured Walter Bennett in the replay; secretary John Nicholson, captain Ernest Needham.) Not a full squad if the page lists only appearances; no entry copied from another season. Source: https://en.wikipedia.org/wiki/1902_FA_Cup_final",
     "ground": "bramall-lane"
+  },
+  {
+    "club": "vienna-cricket-and-football-club",
+    "players": [
+      "singer-1865",
+      "mac-john-1865",
+      "relee-1865",
+      "friedl-1865",
+      "redfern-1865",
+      "charley-1865",
+      "konig-1865",
+      "huttl-1865",
+      "schonewolf-1865",
+      "bugno-1865",
+      "erni-1865"
+    ],
+    "notes": "XI of the 18 May 1902, Cricketer 2-1 BTC Challenge Cup final (Cricketer), names as printed by RSSSF (surnames only; some may be initials or nicknames). Eleven men of the final only, not a season squad."
+  },
+  {
+    "club": "budapesti-tc",
+    "players": [
+      "gyula-badonyi-1882",
+      "harsavy-1865",
+      "lucius-1865",
+      "cservanka-1865",
+      "ordody-1865",
+      "scrobak-1865",
+      "istvan-buda-1884",
+      "roca-1865",
+      "mano-1865",
+      "guttmann-1865",
+      "minden-1865"
+    ],
+    "notes": "XI of the 18 May 1902, Cricketer 2-1 BTC Challenge Cup final (BTC), names as printed by RSSSF (surnames only; some may be initials or nicknames). Eleven men of the final only, not a season squad. Badonyi and Buda are assumed to be the BTC men Gyula Bádonyi and István Buda of the 1902 Hungary XI (same surname, same club era); unproved."
   }
 ]

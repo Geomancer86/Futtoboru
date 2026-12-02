@@ -6,6 +6,7 @@ import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
@@ -16,7 +17,8 @@ import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
-import com.rndmodgames.futtoboru.engine.team.TeamStrength;
+import com.rndmodgames.futtoboru.engine.recruitment.Perception;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 
 /**
  * F-08: the data lookups of the Match Preview, headless (no libGDX) so they are unit tested: the expected eleven in
@@ -47,32 +49,85 @@ public final class MatchPreviewData {
         }
     }
 
-    /** PT-C01-3: which side the committee thinks the stronger, from the two elevens' strength. */
+    /**
+     * PT-C01-3: which side the committee thinks the stronger, from its view of the two elevens (STARS-02); UNKNOWN
+     * when it has seen nothing of a side.
+     */
     public enum Favourite {
-        HOME, AWAY, EVEN
+        HOME, AWAY, EVEN, UNKNOWN
     }
 
     /** PT-C01-3: within this share of the stronger side's overall the sides are "evenly matched" (D30: placeholder). */
     public static final double EVEN_MARGIN = 0.03;
 
-    /** PT-C01-3: overall strength bands (attribute scale, pivot 11) for the words (D30: placeholder). */
-    private static final double[] STRENGTH_BANDS = { 8.5, 10.5, 12.5 };
+    /**
+     * PT-C01-3, STARS-02: the four cuts between a side's five strength words (attribute scale, pivot 11; D30:
+     * placeholder), also the cuts of its stars ({@code PerceptionStars.onScale}).
+     */
+    static final double[] STRENGTH_CUTS = { 8.5, 10.5, 12.5, 14.5 };
     private static final String[] STRENGTH_KEYS = { "preview_strength_weak", "preview_strength_ordinary",
-            "preview_strength_good", "preview_strength_strong" };
+            "preview_strength_good", "preview_strength_strong", "preview_strength_great" };
 
-    /** PT-C01-3: the word for a side's overall strength ("a weak side" ... "a strong side"), as a bundle key. */
+    /** PT-C01-3: the word for a side's strength ("a weak side" ... "a very strong side"), as a bundle key. */
     public static String strengthKey(double overall) {
-        int band = 0;
-        while (band < STRENGTH_BANDS.length && overall >= STRENGTH_BANDS[band]) {
-            band++;
-        }
-        return STRENGTH_KEYS[band];
+        return STRENGTH_KEYS[PerceptionStars.band(overall, STRENGTH_CUTS) - 1];
     }
 
-    /** PT-C01-3: the committee's view of who is stronger: EVEN when the overalls are within {@link #EVEN_MARGIN}. */
-    public static Favourite favourite(TeamStrength home, TeamStrength away) {
-        double h = home != null ? home.overall() : 0;
-        double a = away != null ? away.overall() : 0;
+    /**
+     * STARS-02 (D46): how our club sees a side, never its true strength. Our own eleven we know fully (each man's
+     * rating in his place, R-04: exact). Another club's is our judges' view of each man ({@code judge}, e.g.
+     * {@code ClubJudges.quality}): the mean of their ranges, a man never seen counting the whole scale (so the less
+     * seen, the wider the view), the estimate over those seen; unseen when no man was seen. Empty places are left
+     * out. Reads the ranges only: no new number, no draw.
+     */
+    public static Perception.Range sideView(List<Line> eleven, boolean own, Function<Player, Perception.Range> judge) {
+        double lo = 0;
+        double hi = 0;
+        double centre = 0;
+        int men = 0;
+        int seen = 0;
+        for (Line l : eleven) {
+            if (l.player() == null) {
+                continue;
+            }
+            men++;
+            Perception.Range r = own ? Perception.exact((float) l.rating()) : judge.apply(l.player());
+            if (r == null || !r.seen()) {
+                lo += Perception.MIN;
+                hi += Perception.MAX;
+                continue;
+            }
+            lo += r.lo();
+            hi += r.hi();
+            centre += r.centre();
+            seen++;
+        }
+        if (seen == 0) {
+            return Perception.UNSEEN;
+        }
+        return Perception.seen((float) (lo / men), (float) (hi / men), (float) (centre / seen));
+    }
+
+    /** STARS-02: the stars of a side's view, on the strength words' cuts */
+    public static PerceptionStars.Rating sideStars(Perception.Range view) {
+        return PerceptionStars.onScale(view, STRENGTH_CUTS);
+    }
+
+    /** STARS-02: the word of a side's view ("a good side"), "no opinion" when unseen, as a bundle key */
+    public static String sideKey(Perception.Range view) {
+        return view != null && view.seen() ? strengthKey(view.centre()) : "perceive_no_opinion";
+    }
+
+    /**
+     * PT-C01-3, STARS-02: the committee's view of who is stronger, from its views of the sides (their estimates):
+     * EVEN within {@link #EVEN_MARGIN}, UNKNOWN when a side was never seen.
+     */
+    public static Favourite favourite(Perception.Range home, Perception.Range away) {
+        if (home == null || away == null || !home.seen() || !away.seen()) {
+            return Favourite.UNKNOWN;
+        }
+        double h = home.centre();
+        double a = away.centre();
         double top = Math.max(h, a);
         if (top <= 0 || Math.abs(h - a) <= top * EVEN_MARGIN) {
             return Favourite.EVEN;
@@ -130,14 +185,14 @@ public final class MatchPreviewData {
     }
 
     /** CON-01: true when the men of the expected eleven are on average below the condition pivot ("jaded"). */
-    public static boolean jaded(List<Line> eleven) {
+    public static boolean jaded(List<Line> eleven, com.rndmodgames.futtoboru.engine.training.TrainingRules rules) {
         List<Player> men = new ArrayList<>();
         for (Line l : eleven) {
             if (l.player() != null) {
                 men.add(l.player());
             }
         }
-        return com.rndmodgames.futtoboru.engine.training.Training.isJaded(men);
+        return com.rndmodgames.futtoboru.engine.training.Training.isJaded(men, rules);
     }
 
     /** The forecast keys for a kick-off weather. */

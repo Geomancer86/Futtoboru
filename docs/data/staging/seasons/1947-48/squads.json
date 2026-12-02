@@ -1,0 +1,188 @@
+[
+  {
+    "club": "newton-heath",
+    "players": [
+      "jack-crompton-1921",
+      "johnny-carey-1919",
+      "john-aston-1921",
+      "john-anderson-1921",
+      "allenby-chilton-1918",
+      "henry-cockburn-1921",
+      "jimmy-delaney-1914",
+      "johnny-morris-1923",
+      "jack-rowley-1920",
+      "stan-pearson-1919",
+      "charlie-mitten-1921"
+    ],
+    "notes": "R-136: Manchester United (staged under the club id newton-heath: no 'manchester-united' id exists in staging, see RESEARCH). The XI of the 1948 FA Cup final only (marked: not the whole squad); winners 4-2; manager Matt Busby; Johnny Carey captain; 2nd in the First Division (52 points). Ground not set: the page read does not name the club's home ground."
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "joe-robinson-1919",
+      "eddie-shimwell-1920",
+      "john-crosland-1922",
+      "harry-johnston-1919",
+      "eric-hayward-1917",
+      "hugh-kelly-1865",
+      "stanley-matthews-1915",
+      "alex-munro-1912",
+      "stan-mortensen-1921",
+      "george-dick-1921",
+      "walter-rickett-1917"
+    ],
+    "ground": "bloomfield-road",
+    "notes": "R-136: The XI of the 1948 FA Cup final only (marked); runners-up; manager Joe Smith; Harry Johnston captain; 9th in the First Division (44 points)."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "bobby-brown-1923",
+      "george-young-1922",
+      "jock-shaw-1912",
+      "ian-mccoll-1927",
+      "willie-woodburn-1919",
+      "sammy-cox-1924",
+      "eddie-rutherford-1921",
+      "torry-gillick-1915",
+      "willie-thornton-1920",
+      "willie-findlay-1865",
+      "jimmy-duncanson-1919",
+      "billy-williamson-1922"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish Cup final 1948 (first match 1-1 aet; the replay had Billy Williamson at inside-left for Willie Findlay; won the replay 1-0 aet) (manager Bill Struth). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "greenock-morton",
+    "players": [
+      "jimmy-cowan-1926",
+      "jimmy-mitchell-1924",
+      "john-whigham-1865",
+      "billy-campbell-1920",
+      "alex-millar-1865",
+      "jimmy-whyte-1865",
+      "john-hepburn-1865",
+      "eddie-murphy-1865",
+      "davie-cupples-1865",
+      "tommy-orr-1920",
+      "colin-liddell-1925"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish Cup final 1948 (runners-up, same XI in both matches) (manager Jimmy Davies). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "east-fife",
+    "players": [
+      "john-niven-1921",
+      "willie-laird-1865-2",
+      "sammy-stewart-1920",
+      "jimmy-philp-1865",
+      "willie-finlay-1926",
+      "george-aitken-1925",
+      "tommy-adams-1916",
+      "doug-davidson-1865",
+      "henry-morris-1919",
+      "jack-davidson-1925",
+      "davie-duncan-1921"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish League Cup final 1947 (October; 0-0 then 4-1 replay, winners; the replay XI was unchanged) (manager Scot Symon; captain Tommy Adams). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "falkirk",
+    "players": [
+      "jerry-dawson-1909",
+      "jock-whyte-1921",
+      "jim-mcphie-1920",
+      "bobby-bolt-1865",
+      "bob-henderson-1865",
+      "john-whitelaw-1865-2",
+      "jim-fiddes-1916",
+      "neil-fleck-1865",
+      "archie-aikman-1925",
+      "jackie-henderson-1865",
+      "ken-dawson-1865",
+      "jimmy-gallacher-1865",
+      "jimmy-alison-1923"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish League Cup final 1947 (October; runners-up; in the replay Jimmy Gallacher played for John Whitelaw and Jimmy Alison for Neil Fleck) (manager Tully Craig; captain Bob Henderson). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "1-fc-nuernberg",
+    "players": [
+      "eduard-schaffer-1921",
+      "hans-uebelein-1914",
+      "adolf-knoll-1924",
+      "gerhard-bergner-1927",
+      "georg-kennemann-1913",
+      "robert-gebhardt-1920",
+      "helmut-herbolsheimer-1925",
+      "max-morlock-1925",
+      "hans-poschl-1921",
+      "konrad-winterstein-1927",
+      "georg-hagen-1919"
+    ],
+    "notes": "R-143: XI of the German championship final of 1948-08-08 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1947/48; https://en.wikipedia.org/wiki/1948_German_football_championship). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "1-fc-kaiserslautern",
+    "players": [
+      "willi-holz-1929",
+      "rudolf-huppert-1920",
+      "werner-kohlmeyer-1924",
+      "ernst-liebrich-1923",
+      "werner-liebrich-1927",
+      "heinz-klee-1924",
+      "gunther-grewenig-1926",
+      "fritz-walter-1920",
+      "ottmar-walter-1924",
+      "werner-bassler-1921",
+      "hans-christmann-1922"
+    ],
+    "notes": "R-143: XI of the German championship final of 1948-08-08 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1947/48; https://en.wikipedia.org/wiki/1948_German_football_championship). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "rc-celta-de-vigo",
+    "players": [
+      "manuel-fernandez-1923"
+    ],
+    "notes": "R-147: top scorer of 1947-48 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1947%E2%80%9348_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "juan-zambudio-velasco-1922"
+    ],
+    "ground": "les-corts-barcelona",
+    "notes": "R-147: Zamora Trophy of 1947-48 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1947%E2%80%9348_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "lille-osc",
+    "players": [
+      "felix-witkowski-1923",
+      "joseph-jadrejak-1918",
+      "jean-marie-prevost-1918",
+      "marceau-somerlinck-1922",
+      "albert-dubreucq-1924",
+      "jules-bigot-1915",
+      "bolek-tempowski-1921",
+      "roger-carre-1921",
+      "roger-vandooren-1923",
+      "jean-baratte-1923",
+      "jean-lechantre-1922"
+    ],
+    "notes": "R-146: the XI of the 1948 Coupe de France final only (1948 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1947-1948 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "rc-lens",
+    "players": [
+      "georges-duffuler-1925",
+      "rene-gouillard-1921",
+      "stanislas-golinski-1924",
+      "elias-melul-1916",
+      "marcel-ourdouillie-1913",
+      "marian-pachurka-1918",
+      "jean-mankowski-1927",
+      "michel-habera-1927"
+    ],
+    "notes": "R-146: the XI of the 1948 Coupe de France final only (1948 final (eight of eleven; three men printed by one name only); marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1947-1948 ; see the final event for scorers and the coach."
+  }
+]

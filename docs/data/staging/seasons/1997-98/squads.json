@@ -1,0 +1,253 @@
+[
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "david-seaman-1963",
+      "lee-dixon-1964",
+      "martin-keown-1966",
+      "tony-adams-1966",
+      "nigel-winterburn-1963",
+      "ray-parlour-1973",
+      "patrick-vieira-1976",
+      "emmanuel-petit-1970",
+      "marc-overmars-1973",
+      "nicolas-anelka-1979",
+      "christopher-wreh-1975",
+      "david-platt-1966",
+      "alex-manninger-1865",
+      "steve-bould-1962",
+      "gilles-grimandi-1970",
+      "ian-wright-1963"
+    ],
+    "ground": "highbury",
+    "notes": "R-231: the 1997-98 FA Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1998_FA_Cup_final."
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "shay-given-1976",
+      "alessandro-pistone-1975",
+      "nikos-dabizas-1973",
+      "steve-howey-1971",
+      "stuart-pearce-1962",
+      "warren-barton-1969",
+      "rob-lee-1966",
+      "david-batty-1968",
+      "gary-speed-1969",
+      "temuri-ketsbaia-1865",
+      "alan-shearer-1970",
+      "andreas-andersson-1974",
+      "steve-watson-1974",
+      "john-barnes-1963",
+      "shaka-hislop-1969",
+      "philippe-albert-1967"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-231: the 1997-98 FA Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1998_FA_Cup_final."
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "ed-de-goey-1966",
+      "dan-petrescu-1967",
+      "frank-leboeuf-1968",
+      "michael-duberry-1975",
+      "frank-sinclair-1971",
+      "graeme-le-saux-1968",
+      "roberto-di-matteo-1970",
+      "dennis-wise-1966",
+      "eddie-newton-1971",
+      "gianfranco-zola-1966",
+      "mark-hughes-1963",
+      "steve-clarke-1963",
+      "tore-andre-flo-1973",
+      "kevin-hitchcock-1962",
+      "danny-granville-1975",
+      "gus-poyet-1967",
+      "gianluca-vialli-1964",
+      "andy-myers-1973",
+      "laurent-charvet-1973",
+      "jody-morris-1978"
+    ],
+    "ground": "stamford-bridge",
+    "notes": "R-231: the 1997-98 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1998_Football_League_Cup_final. the 1997-98 Cup Winners' Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1998_UEFA_Cup_Winners%27_Cup_final."
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "mark-schwarzer-1972",
+      "gianluca-festa-1969",
+      "steve-vickers-1967",
+      "nigel-pearson-1963",
+      "vladimir-kinder-1969",
+      "paul-merson-1968",
+      "robbie-mustoe-1968",
+      "neil-maddison-1969",
+      "andy-townsend-1963",
+      "hamilton-ricard-1865",
+      "marco-branca-1965",
+      "paul-gascoigne-1967",
+      "mikkel-beck-1973",
+      "curtis-fleming-1968"
+    ],
+    "ground": "riverside-stadium",
+    "notes": "R-231: the 1997-98 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1998_Football_League_Cup_final."
+  },
+  {
+    "club": "heart-of-midlothian",
+    "players": [
+      "dave-mcpherson-1964",
+      "david-weir-1970",
+      "paul-ritchie-1975",
+      "gary-naysmith-1978",
+      "neil-mccann-1974",
+      "steve-fulton-1970",
+      "colin-cameron-1972",
+      "grant-murray-1975",
+      "john-robertson-1964",
+      "jim-hamilton-1976"
+    ],
+    "ground": "tynecastle-park",
+    "notes": "R-234: the XI and substitutes of the Heart of Midlothian 2-1 Rangers Scottish Cup final staged for 1998-05-16 (only men a page places in that match with a staged id; foreign-born men are not staged as people, see the event)."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "andy-goram-1964",
+      "richard-gough-1962",
+      "ian-ferguson-1967",
+      "stuart-mccall-1964",
+      "gordon-durie-1965",
+      "brian-laudrup-1969",
+      "ian-durrant-1966",
+      "ally-mccoist-1962"
+    ],
+    "ground": "ibrox-park-1899",
+    "notes": "R-234: the XI and substitutes of the Heart of Midlothian 2-1 Rangers Scottish Cup final staged for 1998-05-16 (only men a page places in that match with a staged id; foreign-born men are not staged as people, see the event)."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "angelo-peruzzi-1865",
+      "moreno-torricelli-1865",
+      "mark-iuliano-1865",
+      "paolo-montero-1865",
+      "gianluca-pessotto-1970",
+      "angelo-di-livio-1865",
+      "didier-deschamps-1968",
+      "edgar-davids-1865",
+      "alessandro-del-piero-1865",
+      "zinedine-zidane-1865",
+      "filippo-inzaghi-1973",
+      "alessio-tacchinardi-1865",
+      "daniel-fonseca-1969",
+      "antonio-conte-1969"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (champions-league-final-juventus-real-madrid); only men a page places in the match, see the events."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "bodo-illgner-1967",
+      "christian-panucci-1865",
+      "manolo-sanchis-1965",
+      "fernando-hierro-1968",
+      "roberto-carlos-1865",
+      "christian-karembeu-1970",
+      "fernando-redondo-1969",
+      "clarence-seedorf-1865",
+      "fernando-morientes-1865",
+      "predrag-mijatovic-1865",
+      "raul-1865",
+      "jaime-sanchez-1865",
+      "davor-suker-1968",
+      "jose-amavisca-1971"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (champions-league-final-juventus-real-madrid); only men a page places in the match, see the events."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "ruud-hesp-1965",
+      "albert-ferrer-1865",
+      "winston-bogarde-1865",
+      "michael-reiziger-1865",
+      "albert-celades-1975",
+      "ivan-de-la-pena-1976",
+      "rivaldo-1972",
+      "luis-figo-1972",
+      "luis-enrique-1970",
+      "sonny-anderson-1970",
+      "abelardo-valencia-1865",
+      "hristo-stoichkov-1865",
+      "miguel-angel-nadal-1865",
+      "oscar-1954",
+      "guillermo-amor-1865",
+      "dragan-ciric-1974"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (super-cup-1997-first-leg-barcelona-borussia-dortmund, super-cup-1997-second-leg-borussia-dortmund-barcelona); only men a page places in the match, see the events."
+  },
+  {
+    "club": "borussia-dortmund",
+    "players": [
+      "stefan-klos-1865",
+      "manfred-binz-1965",
+      "martin-kree-1865",
+      "rene-schneider-1973",
+      "lars-ricken-1976",
+      "jorg-heinrich-1865",
+      "steffen-freund-1865",
+      "vladimir-but-1865",
+      "jovan-kirovski-1865",
+      "harry-decheiver-1865",
+      "ibrahim-tanko-1977",
+      "knut-reinhardt-1865",
+      "michael-zorc-1865",
+      "stephane-chapuisat-1969",
+      "jurgen-kohler-1965",
+      "bjorn-mehnert-1976",
+      "bashiru-gambo-1978"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (super-cup-1997-first-leg-barcelona-borussia-dortmund, super-cup-1997-second-leg-borussia-dortmund-barcelona); only men a page places in the match, see the events."
+  },
+  {
+    "club": "lazio",
+    "players": [
+      "luca-marchegiani-1966",
+      "alessandro-grandoni-1977",
+      "alessandro-nesta-1976",
+      "paolo-negro-1972",
+      "giuseppe-favalli-1972",
+      "diego-fuser-1968",
+      "giorgio-venturin-1968",
+      "vladimir-jugovic-1865",
+      "pavel-nedved-1972",
+      "pierluigi-casiraghi-1969",
+      "roberto-mancini-1964",
+      "matias-almeyda-1865",
+      "guerino-gottardi-1970"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (uefa-cup-final-lazio-internazionale); only men a page places in the match, see the events."
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "gianluca-pagliuca-1966",
+      "salvatore-fresi-1973",
+      "francesco-colonnese-1971",
+      "taribo-west-1865",
+      "javier-zanetti-1973",
+      "aron-winter-1967",
+      "ze-elias-1976",
+      "diego-simeone-1970",
+      "youri-djorkaeff-1968",
+      "ivan-zamorano-1967",
+      "ronaldo-1976",
+      "benoit-cauet-1969",
+      "francesco-moriero-1969",
+      "nwankwo-kanu-1865",
+      "luigi-sartor-1975"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (uefa-cup-final-lazio-internazionale); only men a page places in the match, see the events."
+  }
+]

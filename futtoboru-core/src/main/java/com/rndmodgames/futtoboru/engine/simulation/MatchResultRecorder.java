@@ -201,7 +201,8 @@ public class MatchResultRecorder {
         com.rndmodgames.futtoboru.engine.fans.FanMeter.applyAfterMatch(game, match, Futtoboru.randomOf(gameInstance),
                 homeTie, awayTie, homeClub.getId().equals(champion), awayClub.getId().equals(champion));
         // G-09: the match costs every man on the sheets some condition
-        com.rndmodgames.futtoboru.engine.training.Training.afterMatch(game, match);
+        com.rndmodgames.futtoboru.engine.training.Training.afterMatch(game, match,
+                com.rndmodgames.futtoboru.engine.training.TrainingRules.of(gameInstance.getSession().database()));
 
         // R-04: the player's club's observers who were there saw the other side
         com.rndmodgames.futtoboru.engine.recruitment.Perception.afterMatch(game, match);

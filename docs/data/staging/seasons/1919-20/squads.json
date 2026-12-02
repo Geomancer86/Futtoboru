@@ -1,0 +1,179 @@
+[
+  {
+    "club": "aston-villa",
+    "players": [
+      "sam-hardy-1865",
+      "tommy-smart-1865",
+      "tommy-weston-1865",
+      "andy-ducat-1886",
+      "frank-barson-1865",
+      "frank-moss-1865",
+      "charlie-wallace-1865",
+      "billy-kirton-1865",
+      "billy-walker-1865-2",
+      "clem-stephenson-1865",
+      "arthur-dorrell-1865"
+    ],
+    "notes": "R-98: the final XI of the 24 April 1920 FA Cup final only (not a squad list); manager George Ramsay. Sources: https://en.wikipedia.org/wiki/1920_FA_Cup_final , https://en.wikipedia.org/wiki/1919%E2%80%9320_Aston_Villa_F.C._season",
+    "ground": "villa-park"
+  },
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "alex-mutch-1865",
+      "james-wood-1865-2",
+      "fred-bullock-1865",
+      "charlie-slade-1865",
+      "tom-wilson-1865-2",
+      "billy-watson-1865-2",
+      "george-richardson-1865",
+      "frank-mann-1865",
+      "sam-taylor-1865",
+      "jack-swann-1865",
+      "ernie-islip-1865"
+    ],
+    "notes": "R-98: the final XI of the 24 April 1920 FA Cup final only (not a squad list); manager Ambrose Langley; Second Division runners-up. Source: https://en.wikipedia.org/wiki/1920_FA_Cup_final",
+    "ground": "leeds-road"
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "ermanno-aebi-1892",
+      "giuseppe-asti-1891",
+      "franco-bontadini-1893",
+      "luigi-cevenini-1895",
+      "leopoldo-conti-1901",
+      "emilio-agradi-1895",
+      "aldo-cevenini-1889",
+      "paolo-scheidler-1891",
+      "alessandro-beltrame-1902",
+      "cesare-cevenini-1899",
+      "mario-cevenini-1891",
+      "angelo-fabbri-1898",
+      "giuseppe-fossati-1894",
+      "gustavo-francesconi-1900",
+      "alessandro-milesi-1897",
+      "guido-olivares-1900",
+      "oreste-vigano-1891",
+      "piero-campelli-1893",
+      "silvio-dal-corso-1898",
+      "dante-silvestri-1900"
+    ],
+    "notes": "R-107: the rosa printed on the Italian season page of the 1920 champions (coaches Francesco Mauro and Nino Resegotti); the page gives no final line-up (scorers Agradi 2, Aebi)."
+  },
+  {
+    "club": "cardiff-city",
+    "ground": "ninian-park",
+    "players": [
+      "charlie-hewitt-1865",
+      "herbert-kneeshaw-1883",
+      "albert-barnett-1865",
+      "charlie-brittain-1887",
+      "patrick-cassidy-1887",
+      "henry-harvey-1865-2",
+      "fred-keenor-1894",
+      "edward-layton-1865",
+      "bert-smith-1890",
+      "billy-hardy-1865",
+      "george-beare-1885",
+      "arthur-cashmore-1893",
+      "joe-clark-1890",
+      "billy-cox-1865",
+      "len-davies-1899",
+      "billy-devlin-1865",
+      "jack-h-evans-1865",
+      "billy-grimshaw-1892",
+      "len-hopkins-1865",
+      "george-west-1889"
+    ],
+    "notes": "R-110: the 20 men of the first-team squad table of the Wikipedia season page (no appearances printed; the page was read through the fetch tool's summary, first 100,000 characters). Source: https://en.wikipedia.org/wiki/1919%E2%80%9320_Cardiff_City_F.C._season"
+  },
+  {
+    "club": "1-fc-nuernberg",
+    "players": [
+      "heinrich-stuhlfauth-1896",
+      "gustav-bark-1889",
+      "johann-steinlein-1891",
+      "anton-kugler-1898",
+      "hans-kalb-1899",
+      "carl-riegel-1897",
+      "wolfgang-strobel-1896",
+      "luitpold-popp-1893",
+      "willy-boss-1896",
+      "heinrich-trag-1893",
+      "peter-szabo-1899"
+    ],
+    "notes": "R-109: XI of the 1920 final (1920-06-13; the English Wikipedia season page https://en.wikipedia.org/wiki/1920_German_football_championship). Eleven men of the final only, not a full season squad."
+  },
+  {
+    "club": "spvgg-fuerth",
+    "players": [
+      "ludwig-gebhardt-1865",
+      "hans-ammerbacher-1865",
+      "georg-wellhofer-1893",
+      "heinrich-schuster-1865",
+      "hans-hagen-1894",
+      "georg-loblein-1893",
+      "leopold-fiederer-1897",
+      "andreas-franz-1897",
+      "leonhard-seiderer-1895",
+      "viktor-hierlander-1900",
+      "hans-sutor-1895"
+    ],
+    "notes": "R-109: XI of the 1920 final (1920-06-13; the English Wikipedia season page https://en.wikipedia.org/wiki/1920_German_football_championship). Eleven men of the final only, not a full season squad.",
+    "ground": "sportpark-ronhof-fuerth"
+  },
+  {
+    "club": "mtk-budapest",
+    "players": [
+      "ferenc-kropacsek-1899",
+      "gyula-feldmann-1865",
+      "gyula-mandi-1899",
+      "vilmos-kertesz-1890",
+      "gyorgy-orth-1901",
+      "ferenc-nyul-1865",
+      "jozsef-braun-1901",
+      "gyorgy-molnar-1901",
+      "jozsef-winkler-1898",
+      "imre-schlosser-1889",
+      "jozsef-nagy-1892",
+      "antal-vago-1891",
+      "adolf-kertesz-1892",
+      "endre-boros-1901",
+      "nandor-boros-1865",
+      "jeno-hertzka-1865",
+      "gyorgy-hlavay-1888",
+      "henrik-nadler-1901",
+      "miklos-szekely-1865",
+      "imre-taussig-1894",
+      "tibor-welser-1865"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1919-20 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Jimmy Hogan (English). Table top 3 as printed: 1 MTK 28-26-1-1 113-17 53 pts; 2 Kispesti AC 43 pts; 3 FTC 40 pts. Top scorer: György Orth (28 goals). Source: https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "hans-baron-1865",
+      "eduard-bauer-1894",
+      "josef-brandstetter-1891",
+      "vinzenz-dittrich-1893",
+      "leopold-grundwald-1891",
+      "engelbert-klein-1865",
+      "august-kraupar-1865",
+      "heinrich-korner-1865",
+      "richard-kuthan-1891",
+      "leopold-nitsch-1897",
+      "gustav-putzendopler-1865",
+      "karl-putzendopler-1865",
+      "franz-rolle-1865",
+      "rudolf-rupec-1865",
+      "franz-schediwy-1865",
+      "friedrich-stach-1865",
+      "julius-tomsche-1865",
+      "josef-uridil-1895",
+      "gustav-wieser-1898",
+      "karl-wondrak-1895"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1919/20 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). No coach named (Dionys Schönecker section leader). Table top 3: 1 Rapid 22 games 33 pts 71:29; 2 Wiener Amateur-SV 33 pts 55:24; 3 Wiener Sport-Club 30 pts. Top scorer Ernst Winkler (SpC Rudolfshügel, 23). One man (Sittler) has no first name on the page and is not staged. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1919/20"
+  }
+]

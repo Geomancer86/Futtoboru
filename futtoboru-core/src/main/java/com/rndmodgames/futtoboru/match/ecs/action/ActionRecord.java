@@ -9,7 +9,9 @@ public final class ActionRecord {
 
     /** Outcomes. */
     public static final int KICKED = 1, TOUCHED = 2, HEADED = 3, CAUGHT = 4, PARRIED = 5, PUNCHED = 6, THROWN = 7,
-            BOUNCED = 8, RELEASED_CARRY_LIMIT = 9, DROPPED_KNOCKED_DOWN = 10;
+            BOUNCED = 8, RELEASED_CARRY_LIMIT = 9, DROPPED_KNOCKED_DOWN = 10,
+            /** FIX-CORNERS: the ball hit a player who did not play it and turned off his body. */
+            BLOCKED = 11;
 
     public long tick;
     /** Creation index of the player and his {@code Team.ordinal()}. */

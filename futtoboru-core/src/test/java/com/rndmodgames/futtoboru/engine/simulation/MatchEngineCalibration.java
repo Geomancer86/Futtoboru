@@ -85,6 +85,16 @@ final class MatchEngineCalibration {
      * Loads the database (the caller restores it afterwards).
      */
     static Report run(MatchEngine engine, long seed, int repeats) throws Exception {
+        return run(engine, seed, repeats, clubs -> {
+        });
+    }
+
+    /**
+     * As {@link #run(MatchEngine, long, int)}, with {@code prepare} called once on the loaded clubs (with their
+     * attributes) before any sheet is picked: MOR-03 sets their men's spirits there.
+     */
+    static Report run(MatchEngine engine, long seed, int repeats,
+            java.util.function.Consumer<java.util.Collection<Club>> prepare) throws Exception {
         List<EcsCalibrationHarness.Pairing> pairings = EcsCalibrationHarness.readPairings();
         DatabaseLoader.load(GameData.loadDefault(), RandomSource.seeded(seed));
         RandomSource root = RandomSource.seeded(seed);
@@ -107,6 +117,7 @@ final class MatchEngineCalibration {
                 });
             }
         }
+        prepare.accept(clubs.values());
         InjuryRules rules = InjuryRules.current();
         List<MatchFixture> fixtures = new ArrayList<>();
         List<RandomSource> streams = new ArrayList<>();

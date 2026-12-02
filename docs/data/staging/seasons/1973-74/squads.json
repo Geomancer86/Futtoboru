@@ -1,0 +1,253 @@
+[
+  {
+    "club": "liverpool",
+    "players": [
+      "ray-clemence-1948",
+      "tommy-smith-1945",
+      "alec-lindsay-1948",
+      "phil-thompson-1954",
+      "peter-cormack-1946",
+      "emlyn-hughes-1947",
+      "kevin-keegan-1951",
+      "brian-hall-1946",
+      "steve-heighway-1947",
+      "john-toshack-1949",
+      "ian-callaghan-1942",
+      "chris-lawler-1943"
+    ],
+    "ground": "anfield",
+    "notes": "R-191: the XI of the 1974 FA Cup final (Bill Shankly; Emlyn Hughes captain); substitute Chris Lawler (No. 12) not used. Winners 3-0 v Newcastle United, Wembley, 4 May 1974 (Keegan 57', 88', Heighway 74'). Event fa-1974-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "willie-mcfaul-1943",
+      "frank-clark-1943",
+      "alan-kennedy-1954",
+      "terry-mcdermott-1951",
+      "pat-howard-1947",
+      "bobby-moncur-1945",
+      "jimmy-smith-1947",
+      "tommy-cassidy-1950",
+      "malcolm-macdonald-1950",
+      "john-tudor-1946",
+      "terry-hibbitt-1947",
+      "tommy-gibb-1944"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-191: the XI of the 1974 FA Cup final (Joe Harvey; Bobby Moncur captain) plus substitute Tommy Gibb (on for Jimmy Smith, 75'). Lost 0-3 v Liverpool. Event fa-1974-cup-final-liverpool-newcastle-united."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "keith-macrae-1951",
+      "glyn-pardoe-1946",
+      "willie-donachie-1951",
+      "mike-doyle-1946",
+      "tommy-booth-1949",
+      "tony-towers-1952",
+      "mike-summerbee-1942",
+      "colin-bell-1946",
+      "francis-lee-1944",
+      "denis-law-1940",
+      "rodney-marsh-1944",
+      "frank-carrodus-1949"
+    ],
+    "ground": "maine-road",
+    "notes": "R-191: the XI of the 1974 League Cup final (Ron Saunders; Mike Summerbee captain; the page prints it under the Wolves heading, assigned by scorers) plus the named substitute Frank Carrodus (no minute printed). Lost 1-2 v Wolverhampton Wanderers (Bell 59'). Staged club id ardwick = Manchester City. Event press-1974-0302-football-league-cup-final-wolverhampton-wanderers-manchester-city."
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "gary-pierce-1951",
+      "geoff-palmer-1954",
+      "derek-parkin-1948",
+      "mike-bailey-1942",
+      "frank-munro-1947",
+      "john-mcalle-1950",
+      "kenny-hibbitt-1951",
+      "alan-sunderland-1953",
+      "john-richards-1950",
+      "derek-dougan-1938",
+      "dave-wagstaffe-1943",
+      "barry-powell-1954"
+    ],
+    "ground": "molineux",
+    "notes": "R-191: the XI of the 1974 League Cup final (Bill McGarry; Mike Bailey captain) plus substitute Barry Powell (on for Dave Wagstaffe, 83'). Winners 2-1 v Manchester City, Wembley, 2 March 1974 (Hibbitt 44', Richards 85'). Core club id wolverhampton-wanderers. Event press-1974-0302-football-league-cup-final-wolverhampton-wanderers-manchester-city."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "pat-jennings-1945",
+      "ray-evans-1949",
+      "terry-naylor-1948",
+      "john-pratt-1948",
+      "mike-england-1941",
+      "phil-beal-1945",
+      "chris-mcgrath-1954",
+      "steve-perryman-1951",
+      "martin-chivers-1945",
+      "martin-peters-1943",
+      "ralph-coates-1946",
+      "mike-dillon-1952",
+      "phil-holder-1952"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-191: the XI of both legs of the 1974 UEFA Cup final (Bill Nicholson; Martin Peters captain; XIs printed under swapped headings in both legs, assigned by managers and captains); Mike Dillon on for Phil Beal (81') in the first leg, Phil Holder on for John Pratt (77') in the second. Drew 2-2 at White Hart Lane (England 39', own goal 64') and lost 0-2 in Rotterdam: Feyenoord won 4-2 on aggregate. Event press-1974-0529-uefa-cup-final-feyenoord-tottenham-hotspur."
+  },
+  {
+    "club": "feyenoord",
+    "players": [
+      "eddy-treijtel-1946",
+      "wim-rijsbergen-1952",
+      "joop-van-daele-1947",
+      "rinus-israel-1942",
+      "harry-vos-1946",
+      "lex-schoenmaker-1947",
+      "wim-jansen-1946",
+      "peter-ressel-1945",
+      "theo-de-jong-1947",
+      "willem-van-hanegem-1944",
+      "jorgen-kristensen-1946",
+      "mladen-ramljak-1945",
+      "johan-boskamp-1948",
+      "henk-wery-1865-2"
+    ],
+    "notes": "R-191: the first-leg XI of the 1974 UEFA Cup final (Wiel Coerver; Rinus Israël captain); in the second leg Mladen Ramljak played in place of Willem van Hanegem, with Johan Boskamp on for Kristensen (76') and Henk Wery on for Boskamp (86'). Winners 4-2 on aggregate (van Hanegem 43', de Jong 85' at White Hart Lane; Rijsbergen 43', Ressel 84' in Rotterdam). Event press-1974-0529-uefa-cup-final-feyenoord-tottenham-hotspur."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "dino-zoff-1942",
+      "luciano-spinosi-1950",
+      "francesco-morini-1944",
+      "sandro-salvadore-1939",
+      "gianpietro-marchetti-1948",
+      "franco-causio-1949",
+      "antonello-cuccureddu-1949",
+      "claudio-gentile-1953",
+      "pietro-anastasi-1948",
+      "jose-altafini-1938",
+      "roberto-bettega-1950",
+      "silvio-longobucco-1951",
+      "fernando-viola-1951"
+    ],
+    "notes": "R-193: men printed in the XI or as substitutes of Intercontinental Cup 1973 (not a full club squad). Season key follows the club's own season (1973-74)."
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "miguel-reina-1946",
+      "francisco-melo-athletic-club-de-madrid-1865",
+      "jose-luis-capon-1948",
+      "adelardo-rodriguez-1939",
+      "ramon-heredia-1951",
+      "eusebio-athletic-club-de-madrid-1865",
+      "jose-ufarte-1941",
+      "luis-aragones-athletic-club-de-madrid-1865",
+      "jose-eulogio-garate-1944",
+      "javier-irureta-1948",
+      "ignacio-salcedo-1947",
+      "alberto-fernandez-athletic-club-de-madrid-1865",
+      "heraldo-bezerra-1946",
+      "domingo-benegas-1946"
+    ],
+    "notes": "R-194: the XIs of the 1974 European Cup final and replay (manager Juan Carlos Lorenzo, captain Adelardo Rodriguez) with the substitutes of both matches; the club is the one staged as athletic-club-de-madrid (Atletico Madrid); event press-1974-0515-european-cup-final-atletico-madrid-bayern."
+  },
+  {
+    "club": "fc-bayern-muenchen",
+    "players": [
+      "sepp-maier-1944",
+      "johnny-hansen-1943",
+      "paul-breitner-1951",
+      "hans-georg-schwarzenbeck-1948",
+      "franz-beckenbauer-1945",
+      "franz-roth-1946",
+      "conny-torstensson-1949",
+      "rainer-zobel-1948",
+      "gerd-muller-1945",
+      "uli-hoeness-1952",
+      "jupp-kapellmann-1949",
+      "bernd-durnberger-1953"
+    ],
+    "notes": "R-194: the XI of the 1974 European Cup final (manager Udo Lattek, captain Franz Beckenbauer; the same eleven in the replay) plus substitute Durnberger (on 75'); event press-1974-0515-european-cup-final-atletico-madrid-bayern."
+  },
+  {
+    "club": "magdeburg",
+    "players": [
+      "ulrich-schulze-1947",
+      "manfred-zapf-1946",
+      "axel-tyll-1953",
+      "wolfgang-abraham-1942",
+      "detlef-enge-1952",
+      "jurgen-pommerenke-1953",
+      "helmut-gaube-1946",
+      "wolfgang-seguin-1945",
+      "detlef-raugust-1954",
+      "jurgen-sparwasser-1948",
+      "martin-hoffmann-1955",
+      "hans-werner-heine-magdeburg-1865",
+      "hans-jurgen-hermann-magdeburg-1865",
+      "siegmund-mewes-1951",
+      "jorg-ohm-1944"
+    ],
+    "notes": "R-194: the XI of the 1974 Cup Winners' Cup final (Magdeburg 2-0 Milan, Rotterdam, 8 May 1974; manager Heinz Krugel, captain Manfred Zapf) plus the four substitutes the page prints (none used); event press-1974-0508-cup-winners-cup-final-magdeburg-milan."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "pierluigi-pizzaballa-1939",
+      "karl-heinz-schnellinger-1939",
+      "angelo-anquilletti-1943",
+      "enrico-lanzi-1953",
+      "giuseppe-sabadini-1949",
+      "aldo-maldera-1953",
+      "romeo-benetti-1945",
+      "gianni-rivera-1943",
+      "franco-bergamaschi-1951",
+      "carlo-tresoldi-1952",
+      "alberto-bigon-1947",
+      "villiam-vecchi-1948",
+      "ottavio-bianchi-1943",
+      "giorgio-biasiolo-1946",
+      "dario-dolci-1947",
+      "alessandro-turini-1950"
+    ],
+    "notes": "R-194: the XI of the 1974 Cup Winners' Cup final (manager Giovanni Trapattoni, captain Gianni Rivera) plus the five substitutes (Turini on 60'); event press-1974-0508-cup-winners-cup-final-magdeburg-milan."
+  },
+  {
+    "club": "sk-tongeren",
+    "players": [
+      "victor-gerardu-tongeren-1865",
+      "auguste-geossens-tongeren-1865",
+      "jean-pierre-buntinx-1865",
+      "marcel-collas-tongeren-1865",
+      "john-crossan-1938",
+      "jos-daerden-tongeren-1865",
+      "guido-palmers-1956",
+      "jean-sente-tongeren-1865",
+      "berto-bosch-tongeren-1865",
+      "yvan-hoste-1952",
+      "francois-ensink-tongeren-1865",
+      "remi-vanheusden-tongeren-1865"
+    ],
+    "notes": "R-197: the XI and substitutes of the 1974 Belgian Cup final printed on fr.wikipedia (https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1973-1974); event press-1974-0526-belgian-cup-final-tongeren-waregem."
+  },
+  {
+    "club": "sv-waregem",
+    "players": [
+      "philippe-mesmaekers-waregem-1865",
+      "jacky-vergote-waregem-1865",
+      "alex-saelen-waregem-1865",
+      "luc-millecamps-1951",
+      "norbert-deviaene-waregem-1865",
+      "johnny-bogaert-waregem-1865",
+      "marc-millecamps-1950",
+      "eduardo-giba-waregem-1865",
+      "nico-veeken-waregem-1865",
+      "aad-koudijzer-waregem-1865",
+      "herve-delesie-1951"
+    ],
+    "notes": "R-197: the XI and substitutes of the 1974 Belgian Cup final printed on fr.wikipedia (https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1973-1974); event press-1974-0526-belgian-cup-final-tongeren-waregem."
+  }
+]

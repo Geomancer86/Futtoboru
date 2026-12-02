@@ -1,0 +1,182 @@
+[
+  {
+    "club": "west-ham-united",
+    "players": [
+      "jim-standen-1935",
+      "john-bond-1932",
+      "jack-burkett-1942",
+      "eddie-bovington-1941",
+      "ken-brown-1934",
+      "bobby-moore-1941",
+      "peter-brabrook-1937",
+      "ronnie-boyce-1943",
+      "johnny-byrne-1939",
+      "geoff-hurst-1941",
+      "john-sissons-1945"
+    ],
+    "ground": "boleyn-ground-upton-park",
+    "notes": "R-175: the XI of the 1964 FA Cup final only (Ron Greenwood; Bobby Moore captain). Winners 3-2 v Preston North End. The page prints this XI without a heading; event fa-1964-cup-final-west-ham-united-preston-north-end."
+  },
+  {
+    "club": "preston-north-end",
+    "players": [
+      "alan-kelly-1936",
+      "george-ross-1943",
+      "jim-smith-1937",
+      "nobby-lawton-1940",
+      "tony-singleton-1936",
+      "howard-kendall-1946",
+      "dave-wilson-1942",
+      "alec-ashworth-1939",
+      "alex-dawson-1940",
+      "alan-spavin-1942",
+      "doug-holden-1930"
+    ],
+    "ground": "deepdale",
+    "notes": "R-175: the XI of the 1964 FA Cup final only (Jimmy Milne; Nobby Lawton captain). Beaten finalists 2-3. The page prints this XI under the heading West Ham United; assigned by scorers and managers; event fa-1964-cup-final-west-ham-united-preston-north-end."
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "giuliano-sarti-1933",
+      "tarcisio-burgnich-1939",
+      "giacinto-facchetti-1942",
+      "carlo-tagnin-1932",
+      "aristide-guarneri-1938",
+      "armando-picchi-1935",
+      "jair-da-costa-1940",
+      "sandro-mazzola-internazionale-milano-1865",
+      "aurelio-milani-1934",
+      "luis-suarez-1935",
+      "mario-corso-1941"
+    ],
+    "notes": "R-176: men named in the XIs printed for: 1964 European Cup final (final-only lists, not a full squad; the page headings of some XIs are swapped and were assigned by scorers and managers, see the event notes)."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "jose-vicente-madrid-fc-1865",
+      "isidro-real-madrid-1865",
+      "pachin-1938",
+      "lucien-muller-1934",
+      "jose-santamaria-1929",
+      "ignacio-zoco-1939",
+      "amancio-amaro-1939",
+      "felo-real-madrid-1865",
+      "alfredo-di-stefano-1926",
+      "ferenc-puskas-1927",
+      "paco-gento-1933"
+    ],
+    "notes": "R-176: men named in the XIs printed for: 1964 European Cup final (final-only lists, not a full squad; the page headings of some XIs are swapped and were assigned by scorers and managers, see the event notes)."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "giorgio-ghezzi-1930",
+      "mario-david-1934",
+      "cesare-maldini-1932",
+      "mario-trebbi-1939",
+      "giovanni-trapattoni-ac-milan-1865",
+      "pelagalli-ac-milan-1865",
+      "giovanni-lodetti-1942",
+      "gianni-rivera-1943",
+      "bruno-mora-1937",
+      "jose-altafini-1938",
+      "amarildo-ac-milan-1865",
+      "balzarini-ac-milan-1865",
+      "victor-benitez-1935",
+      "fortunato-ac-milan-1865"
+    ],
+    "notes": "R-176: men named in the XIs printed for: 1963 Intercontinental Cup (three matches) (final-only lists, not a full squad; the page headings of some XIs are swapped and were assigned by scorers and managers, see the event notes)."
+  },
+  {
+    "club": "santos-futebol-clube",
+    "players": [
+      "gilmar-1930",
+      "lima-1865",
+      "haroldo-1931",
+      "calvet-1865",
+      "geraldino-1865",
+      "mengalvio-1865",
+      "zito-santos-futebol-clube-1865",
+      "dorval-1935",
+      "pele-1940",
+      "coutinho-1865",
+      "pepe-1935",
+      "ismael-santos-futebol-clube-1865",
+      "mauro-ramos-1930",
+      "dalmo-1865",
+      "almir-pernambuquinho-1937"
+    ],
+    "notes": "R-176: men named in the XIs printed for: 1963 Intercontinental Cup (three matches) (final-only lists, not a full squad; the page headings of some XIs are swapped and were assigned by scorers and managers, see the event notes)."
+  },
+  {
+    "club": "sporting-clube-de-portugal",
+    "players": [
+      "joaquim-carvalho-1937",
+      "pedro-gomes-sporting-clube-de-portugal-1865",
+      "joao-morais-1935",
+      "jose-carlos-sporting-clube-de-portugal-1865",
+      "alexandre-baptista-1942",
+      "fernando-mendes-1937",
+      "geo-sporting-clube-de-portugal-1865",
+      "mascarenhas-sporting-clube-de-portugal-1865",
+      "be-bocareli-sporting-clube-de-portugal-1865",
+      "ernesto-figueiredo-1937",
+      "osvaldo-da-silva-sporting-clube-de-portugal-1865",
+      "jose-perides-1935"
+    ],
+    "notes": "R-176: men named in the XIs printed for: 1964 Cup Winners Cup final and replay (final-only lists, not a full squad; the page headings of some XIs are swapped and were assigned by scorers and managers, see the event notes)."
+  },
+  {
+    "club": "mtk-budapest",
+    "players": [
+      "ferenc-kovalik-mtk-budapest-1865",
+      "gyorgy-keszei-1940",
+      "istvan-nagy-1939",
+      "jozsef-danszky-1937",
+      "istvan-jenei-1936",
+      "ferenc-kovacs-1934",
+      "karoly-sandor-1928",
+      "mihaly-vasas-1933",
+      "istvan-kuti-1938",
+      "istvan-halapi-1939",
+      "laszlo-bodor-1933"
+    ],
+    "notes": "R-176: men named in the XIs printed for: 1964 Cup Winners Cup final and replay (final-only lists, not a full squad; the page headings of some XIs are swapped and were assigned by scorers and managers, see the event notes)."
+  },
+  {
+    "club": "real-zaragoza",
+    "players": [
+      "enrique-yarza-1930",
+      "joaquin-cortizo-1932",
+      "paco-santamaria-real-zaragoza-1865",
+      "severino-reija-1938",
+      "santiago-isasi-1936",
+      "pepin-real-zaragoza-1865",
+      "canario-1934",
+      "eleuterio-santos-1940",
+      "marcelino-martinez-1940",
+      "juan-manuel-villa-1938",
+      "carlos-lapetra-1938"
+    ],
+    "notes": "R-176: men named in the XIs printed for: 1964 Copa del Generalisimo final (final-only lists, not a full squad; the page headings of some XIs are swapped and were assigned by scorers and managers, see the event notes)."
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "edgardo-madinabeytia-1932",
+      "feliciano-rivilla-1936",
+      "jorge-griffa-1935",
+      "isacio-calleja-1936",
+      "ramiro-atletico-madrid-1865",
+      "jesus-glaria-1942",
+      "jesus-martinez-jayo-1942",
+      "jose-cardona-1939",
+      "miguel-jones-1938",
+      "adelardo-rodriguez-1939",
+      "enrique-collar-1934"
+    ],
+    "notes": "R-176: men named in the XIs printed for: 1964 Copa del Generalisimo final (final-only lists, not a full squad; the page headings of some XIs are swapped and were assigned by scorers and managers, see the event notes)."
+  }
+]

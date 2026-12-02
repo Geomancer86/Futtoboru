@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.AutoAdvanceStop;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
 import com.rndmodgames.futtoboru.engine.messages.AwaySummary;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.menu.UnsavedProgress;
 import com.rndmodgames.futtoboru.screens.SettingsScreen;
@@ -475,6 +476,10 @@ public class MainGameMenuTable extends VisTable {
 
     /** Shows the P2-5 save dialog; {@code afterSave} runs once after a successful save. */
     private void showSaveDialog(Stage stage, Runnable afterSave) {
+        // MATCH-02: a match waiting at the interval is recorded on its standing order before it is saved
+        if (((Futtoboru) game).getGameEngine() != null) {
+            ((Futtoboru) game).getGameEngine().settleInterval();
+        }
         if (saveGameDialog == null) {
             /**
              * Pass the reference to the Continue Game button so we can enable that after saving the game once
@@ -750,16 +755,21 @@ public class MainGameMenuTable extends VisTable {
        
         //
         Log.info(Log.UI_MENU, "LOADING MATCH RESULT SCREEN!");
-        
+
+        // MD-01e: the remembered way to follow the match; Watch opens the match screen (recorded when it ends)
+        if (watchInstead()) {
+            return;
+        }
         if (!beginBusy()) {
             return; // PT1-13: a match or a day is already being played
         }
         matchResultButton.setDisabled(true);
         startFailsafeTimer();
-        playPlayerMatch(() -> {
+        // MATCH-02: followed minute by minute, the match stops at the change of ends for the secretary's word
+        playPlayerMatch(followMode() == GameOptions.FollowMode.TICKER, () -> {
             matchResultButton.setDisabled(false);
-            // CMP-01: the instant result is told minute by minute first (one press skips to the report)
-            mainMenuManager.showLatestMatchResultWithTicker();
+            // CMP-01 / MD-01e: minute by minute (one press skips to the report), or the report at once
+            showPlayedMatch();
             resetProcessingState("Match result");
             mainButtonContainer.clear();
             mainButtonContainer.add(continueGameButton);
@@ -767,10 +777,48 @@ public class MainGameMenuTable extends VisTable {
     }
 
     /**
+     * MD-01e: the way a one-press play follows the match: the remembered choice, minute by minute when that is Watch
+     * and the match cannot be watched.
+     */
+    private GameOptions.FollowMode followMode() {
+        return GameOptions.followModeFor(GameOptions.followMode(),
+                mainMenuManager != null && mainMenuManager.canWatchMatch());
+    }
+
+    /** MD-01e: Watch remembered and possible: the match screen opens; @return true when it did */
+    private boolean watchInstead() {
+        if (followMode() != GameOptions.FollowMode.WATCH || busy.busy() || autoAdvancing) {
+            return false;
+        }
+        Log.info(Log.UI_MENU, "MainGameMenuTable", "Watch match (remembered way to follow)");
+        return mainMenuManager.watchMatch();
+    }
+
+    /** MD-01e: the match just played, told minute by minute or straight to the report */
+    private void showPlayedMatch() {
+        if (mainMenuManager == null) {
+            return;
+        }
+        if (followMode() == GameOptions.FollowMode.RESULT) {
+            mainMenuManager.showLatestMatchResult();
+        } else {
+            mainMenuManager.showLatestMatchResultWithTicker();
+        }
+    }
+
+    /**
      * PT1-13: plays the player's match (busy already begun): readied on the render thread, its outcome computed off
      * it on the ECS engine (seconds), applied on the render thread; then {@code then}. Same result either way.
      */
     private void playPlayerMatch(Runnable then) {
+        playPlayerMatch(false, then);
+    }
+
+    /**
+     * @param toInterval MATCH-02: the instant result stops at the change of ends (written, recorded at the word or when
+     *                   left); the ECS engine plays to the end as before
+     */
+    private void playPlayerMatch(boolean toInterval, Runnable then) {
         FuttoboruGameEngine engine = ((Futtoboru) game).getGameEngine();
         FuttoboruGameEngine.PlayerMatch match;
         try {
@@ -785,7 +833,11 @@ public class MainGameMenuTable extends VisTable {
             return;
         }
         if (!match.slow()) {
-            engine.finishMatchResult(match, match.compute());
+            if (toInterval) {
+                engine.playToInterval(match);
+            } else {
+                engine.finishMatchResult(match, match.compute());
+            }
             then.run();
             return;
         }
@@ -829,10 +881,14 @@ public class MainGameMenuTable extends VisTable {
     
     /**
      * DESK-01d: "Play match and continue": the player's match is played (instant result), the day is advanced as
-     * Continue does, then the result screen tells the match with the minute ticker (CMP-01).
+     * Continue does, then the result screen tells the match the remembered way (MD-01e: minute by minute, CMP-01, or
+     * the report at once); with Watch remembered and possible, the match screen opens instead.
      */
     public void playMatchAndContinue() {
         if (busy.busy() || autoAdvancing || playAndContinueButton.isDisabled()) {
+            return;
+        }
+        if (watchInstead()) { // MD-01e: watched, the day goes on with Continue after the result
             return;
         }
         if (!beginBusy()) {
@@ -843,9 +899,7 @@ public class MainGameMenuTable extends VisTable {
         continueGameButton.setDisabled(true);
         startFailsafeTimer();
         playPlayerMatch(() -> continueGame(() -> {
-            if (mainMenuManager != null) {
-                mainMenuManager.showLatestMatchResultWithTicker();
-            }
+            showPlayedMatch();
             return false;
         }));
     }

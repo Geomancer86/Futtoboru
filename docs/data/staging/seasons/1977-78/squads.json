@@ -1,0 +1,200 @@
+[
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "pat-jennings-1945",
+      "pat-rice-1949",
+      "sammy-nelson-1949",
+      "david-price-1955",
+      "david-oleary-1958",
+      "willie-young-1951",
+      "liam-brady-1956",
+      "alan-sunderland-1953",
+      "malcolm-macdonald-1950",
+      "frank-stapleton-1956",
+      "alan-hudson-1951",
+      "graham-rix-1957"
+    ],
+    "ground": "highbury",
+    "notes": "R-198: the XI and named substitutes of the FA Cup final 1978 (Arsenal) as printed on https://en.wikipedia.org/wiki/1978_FA_Cup_final."
+  },
+  {
+    "club": "ipswich-town",
+    "players": [
+      "paul-cooper-1953",
+      "george-burley-1956",
+      "mick-mills-1949",
+      "brian-talbot-1953",
+      "allan-hunter-1946",
+      "kevin-beattie-1953",
+      "roger-osborne-1950",
+      "john-wark-1957",
+      "paul-mariner-1953",
+      "david-geddis-1958",
+      "clive-woods-1947",
+      "mick-lambert-1950"
+    ],
+    "ground": "portman-road",
+    "notes": "R-198: the XI and named substitutes of the FA Cup final 1978 (Ipswich Town) as printed on https://en.wikipedia.org/wiki/1978_FA_Cup_final."
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "chris-woods-1959",
+      "viv-anderson-1956",
+      "frank-clark-1943",
+      "john-mcgovern-1949",
+      "larry-lloyd-1948",
+      "kenny-burns-1953",
+      "martin-o-neill-1952",
+      "ian-bowyer-1951",
+      "peter-withe-1951",
+      "tony-woodcock-1955",
+      "john-robertson-1953",
+      "john-ohare-1946",
+      "steve-elliott-1958"
+    ],
+    "ground": "city-ground-nottingham",
+    "notes": "R-198: the XI and named substitutes of the League Cup final 1978 (Nottingham Forest) as printed on https://en.wikipedia.org/wiki/1978_Football_League_Cup_final."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "ray-clemence-1948",
+      "phil-neal-1951",
+      "tommy-smith-1945",
+      "phil-thompson-1954",
+      "ray-kennedy-1951",
+      "emlyn-hughes-1947",
+      "kenny-dalglish-1951",
+      "jimmy-case-1954",
+      "steve-heighway-1947",
+      "terry-mcdermott-1951",
+      "ian-callaghan-1942",
+      "david-fairclough-1957",
+      "alan-hansen-1955",
+      "graeme-souness-1953",
+      "steve-ogrizovic-1957",
+      "joey-jones-1955",
+      "colin-irwin-1957"
+    ],
+    "ground": "anfield",
+    "notes": "R-198: the XI and named substitutes of the League Cup final 1978 (Liverpool) as printed on https://en.wikipedia.org/wiki/1978_Football_League_Cup_final. R-204: the XI, substitutes and named unused substitutes of the final(s) of 1977-78 as printed on https://en.wikipedia.org/wiki/1978_European_Cup_final."
+  },
+  {
+    "club": "borussia-monchengladbach",
+    "players": [
+      "kleff-1865",
+      "vogts-1865",
+      "hannes-1865",
+      "wohlers-1865",
+      "bonhof-1865",
+      "schafer-1865",
+      "del-haye-1865",
+      "wimmer-1865",
+      "carsten-nielsen-1955",
+      "kulik-1865",
+      "lienen-1865",
+      "danner-1865"
+    ],
+    "notes": "R-199: men printed in the XI or as substitutes of Intercontinental Cup 1977, first leg (played 1978) (not a full club squad). Season key follows the club's own season (1977-78)."
+  },
+  {
+    "club": "rsc-anderlecht",
+    "players": [
+      "nico-de-bree-1944",
+      "gilbert-van-binst-1951",
+      "hugo-broos-1952",
+      "johnny-dusbaba-1956",
+      "jean-thissen-1946",
+      "franky-vercauteren-1956",
+      "francois-van-der-elst-1954",
+      "arie-haan-1948",
+      "benny-nielsen-1951",
+      "ludo-coeck-1955",
+      "rob-rensenbrink-1947",
+      "jean-dockx-1941"
+    ],
+    "notes": "R-201: Raymond Goethals; XI of the 1978 Cup Winners' Cup final (4-0 v Austria Wien, Paris, 3 May 1978; Rensenbrink captain); Jean Dockx on for Vercauteren 87'. Event press-1978-0503-european-cup-winners-cup-final-1977-78-anderlecht-v-austria-wien."
+  },
+  {
+    "club": "fk-austria-wien",
+    "players": [
+      "hubert-baumgartner-1955",
+      "robert-sara-1946",
+      "erich-obermayer-1953",
+      "ernst-baumeister-1957",
+      "karl-daxbacher-1953",
+      "josef-sara-1954",
+      "thomas-parits-1946",
+      "herbert-prohaska-1955",
+      "hans-pirkner-1946",
+      "felix-gasselich-1955",
+      "julio-morales-1945",
+      "alberto-martinez-1865",
+      "fritz-drazan-1957"
+    ],
+    "notes": "R-201: Hermann Stessl; XI of the 1978 Cup Winners' Cup final (lost 0-4 to Anderlecht; Robert Sara captain); Alberto Martinez on for Daxbacher 60', Fritz Drazan on for Morales 74'. Event press-1978-0503-european-cup-winners-cup-final-1977-78-anderlecht-v-austria-wien."
+  },
+  {
+    "club": "psv-eindhoven",
+    "players": [
+      "jan-van-beveren-1948",
+      "kees-krijgh-1950",
+      "adrie-van-kraay-1953",
+      "ernie-brandts-1956",
+      "huub-stevens-1953",
+      "harry-lubse-1951",
+      "jan-poortvliet-1955",
+      "willy-van-de-kerkhof-1951",
+      "rene-van-de-kerkhof-1951",
+      "willy-van-der-kuijlen-1946",
+      "gerrie-deijkers-1946",
+      "nick-deacy-1953"
+    ],
+    "notes": "R-201: Kees Rijvers; men of the two 1978 UEFA Cup final XIs and substitute (0-0 at Bastia 26 April, 3-0 at Eindhoven 9 May 1978; Van der Kuijlen captain). Event press-1978-0509-uefa-cup-final-1977-78-psv-eindhoven-v-bastia."
+  },
+  {
+    "club": "bastia",
+    "players": [
+      "pierrick-hiard-1955",
+      "jean-louis-cazes-1951",
+      "andre-guesdon-1948",
+      "charles-orlanducci-1951",
+      "andre-burkhard-1950",
+      "felix-lacuesta-1958",
+      "jean-francois-larios-1956",
+      "claude-papi-1949",
+      "johnny-rep-1951",
+      "abdelkrim-merry-1955",
+      "yves-mariot-1948",
+      "francois-felix-1949",
+      "paul-marchioni-1955",
+      "marc-weller-1951",
+      "jean-marie-de-zerbi-1959"
+    ],
+    "notes": "R-201: Pierre Cahuzac; men of the two 1978 UEFA Cup final XIs and substitutes (lost 0-3 on aggregate; Orlanducci captain). Event press-1978-0509-uefa-cup-final-1977-78-psv-eindhoven-v-bastia."
+  },
+  {
+    "club": "club-brugge",
+    "players": [
+      "birger-jensen-1951",
+      "fons-bastijns-1947",
+      "eddie-krieger-1865",
+      "georges-leekens-1949",
+      "gino-maes-1957",
+      "julien-cools-1947",
+      "rene-vandereycken-1953",
+      "daniel-de-cubber-1865",
+      "jan-simoen-1953",
+      "lajos-ku-1948",
+      "jan-sorensen-1955",
+      "dirk-sanders-1955",
+      "jos-volders-1949",
+      "leen-barth-1952",
+      "raoul-lambert-1944",
+      "bernard-verheecke-1865"
+    ],
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1977-78 as printed on https://en.wikipedia.org/wiki/1978_European_Cup_final."
+  }
+]

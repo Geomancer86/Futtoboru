@@ -1,0 +1,274 @@
+[
+  {
+    "club": "cardiff-city",
+    "players": [
+      "don-bird-1908",
+      "george-blackburn-1899",
+      "ralph-blakemore-1865",
+      "len-davies-1899",
+      "george-emmerson-1906",
+      "len-evans-1903",
+      "tom-farquharson-1899",
+      "jack-galbraith-1898",
+      "billy-hardy-1865",
+      "francis-harris-1908",
+      "thomas-helsby-1865",
+      "eddie-jenkins-1865",
+      "emlyn-john-1865",
+      "leslie-jones-1911",
+      "albert-keating-1902",
+      "fred-keenor-1894",
+      "alfred-mayo-1865",
+      "jimmy-mccambridge-1905",
+      "jimmy-mcgrath-1907",
+      "jack-mcjennett-1906",
+      "bill-merry-1865",
+      "idris-miles-1908",
+      "walter-robbins-1910",
+      "william-roberts-1907",
+      "matt-robinson-1907",
+      "john-smith-1898",
+      "albert-valentine-1907",
+      "harry-wake-1901",
+      "tom-ware-1865",
+      "bobby-weale-1903",
+      "ralph-williams-1905",
+      "tom-wilson-1902"
+    ],
+    "ground": "ninian-park",
+    "notes": "R-116: the 32 men of the Wikipedia season page's player statistics table (all competitions); manager Fred Stewart; bottom of the Second Division, relegated. Source: https://en.wikipedia.org/wiki/1930%E2%80%9331_Cardiff_City_F.C._season"
+  },
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "wilf-bott-1907",
+      "austen-campbell-1901",
+      "billy-carr-1905",
+      "george-crownshaw-1908",
+      "harry-davies-1904",
+      "bill-dodgin-1909",
+      "billy-fogg-1903",
+      "roy-goodall-1902",
+      "alex-jackson-1905",
+      "dennis-jennings-1910",
+      "bob-kelly-1893",
+      "gerry-kelly-1908",
+      "wilf-lewis-1903",
+      "dave-mangnall-1905",
+      "george-mclean-1897",
+      "reg-mountford-1908",
+      "harry-raw-1903",
+      "levi-redfern-1905",
+      "joe-robson-1903",
+      "george-roughton-1909",
+      "jimmy-smailes-1907",
+      "billy-smith-1865-2",
+      "bon-spence-1899",
+      "hugh-turner-1904",
+      "ernie-whittam-1911",
+      "tom-wilson-1865-2",
+      "alf-young-1905"
+    ],
+    "ground": "leeds-road",
+    "notes": "R-116: the 27 men of the Wikipedia season page's player statistics table (all competitions); manager Clem Stephenson; 5th in the First Division. Alex Jackson left for Chelsea four games into the season (page). Source: https://en.wikipedia.org/wiki/1930%E2%80%9331_Huddersfield_Town_A.F.C._season"
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "harold-pearson-1908",
+      "george-shaw-1899",
+      "bert-trentham-1908",
+      "tommy-magee-1899",
+      "bill-richardson-1908",
+      "jimmy-edwards-1905",
+      "tommy-glidden-1902",
+      "joe-carter-1899",
+      "wg-richardson-1909",
+      "teddy-sandford-1910",
+      "stan-wood-1905"
+    ],
+    "ground": "the-hawthorns",
+    "notes": "R-116: the XI of the 1931 FA Cup final only (marked: not the whole squad); Second Division club, promoted. Source: https://en.wikipedia.org/wiki/1931_FA_Cup_final"
+  },
+  {
+    "club": "small-heath",
+    "players": [
+      "harry-hibbs-1906",
+      "george-liddell-1895",
+      "ned-barkas-1901",
+      "jimmy-cringan-1904",
+      "george-morrall-1905",
+      "alec-leslie-1902",
+      "george-briggs-1903",
+      "johnny-crosbie-1896",
+      "joe-bradford-1901",
+      "bob-gregg-1904",
+      "ernie-curtis-1907"
+    ],
+    "ground": "st-andrews-birmingham",
+    "notes": "R-116: the XI of the 1931 FA Cup final only (marked: not the whole squad); Birmingham (the core club small-heath, later Birmingham City). Source: https://en.wikipedia.org/wiki/1931_FA_Cup_final"
+  },
+  {
+    "club": "hertha-bsc",
+    "players": [
+      "paul-gehlhaar-1905",
+      "willi-volker-1906",
+      "rudolf-wilhelm-1905",
+      "hans-appel-1911",
+      "ernst-muller-1901",
+      "alfred-stahr-1911",
+      "hans-ruch-1898",
+      "johannes-sobek-1900",
+      "bruno-lehmann-1896",
+      "willi-kirsei-1902",
+      "hermann-hahn-1865"
+    ],
+    "notes": "R-115: XI of the 1931 final (1931-06-14; https://en.wikipedia.org/wiki/1931_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1930/31). Eleven men of the final only, not a full season squad.",
+    "ground": "stadion-am-gesundbrunnen-berlin"
+  },
+  {
+    "club": "tsv-1860-muenchen",
+    "players": [
+      "alfred-riemke-1865",
+      "max-schafer-1907",
+      "josef-wendl-1906",
+      "ludwig-stock-1865",
+      "alois-pledl-1903",
+      "fritz-eiberle-1904",
+      "ludwig-stiglbauer-1905",
+      "ludwig-lachner-1910",
+      "anton-huber-1865",
+      "otto-oeldenberger-1865",
+      "gustav-thalmeier-1865"
+    ],
+    "notes": "R-115: XI of the 1931 final (1931-06-14; https://en.wikipedia.org/wiki/1931_German_football_championship and https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1930/31). Eleven men of the final only, not a full season squad.",
+    "ground": "gruenwalder-stadion-munich"
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "alec-thomson-1901",
+      "bertie-thomson-1907",
+      "billy-cook-1865-2",
+      "charlie-napier-1910",
+      "chic-geatons-1907",
+      "jimmy-mcgrory-1904",
+      "jimmy-mcstay-1893",
+      "john-thomson-1909",
+      "peter-mcgonagle-1865",
+      "peter-scarff-1908",
+      "peter-wilson-1905"
+    ],
+    "notes": "R-117: the 11 men of the 1931 Scottish Cup final and replay (XI unchanged); not a full squad. Source: https://en.wikipedia.org/wiki/1931_Scottish_Cup_final"
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "allan-craig-1865",
+      "allan-mcclory-1865",
+      "bob-ferrier-1899",
+      "george-stevenson-1905",
+      "hugh-wales-1910",
+      "john-johnman-1865",
+      "john-mcmenemy-1908",
+      "john-murdoch-1901",
+      "sandy-hunter-1865",
+      "willie-macfadyen-1904",
+      "willie-telfer-1909"
+    ],
+    "notes": "R-117: the 11 men of the 1931 Scottish Cup final and replay (XI unchanged); not a full squad. Source: https://en.wikipedia.org/wiki/1931_Scottish_Cup_final"
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "josef-bugala-1908",
+      "roman-schramseis-1906",
+      "leopold-czejka-1903",
+      "karl-rappan-1905",
+      "josef-smistik-1905",
+      "johann-vana-1908",
+      "willibald-kirbes-1902",
+      "franz-weselik-1903",
+      "matthias-kaburek-1911",
+      "johann-luef-1905",
+      "ferdinand-wesely-1897"
+    ],
+    "notes": "R-122: the men printed in the XIs of the Mitropa Cup final legs (1930, both legs), not a full squad; calendar and season per the club's league (final played in autumn)."
+  },
+  {
+    "club": "sparta-prague",
+    "players": [
+      "ladislav-belik-1865",
+      "jaroslav-burgr-1906",
+      "antonin-hojer-1894",
+      "josef-ctyroky-1906",
+      "jan-knobloch-1905",
+      "karel-pesek-1895",
+      "erich-srbek-1908",
+      "adolf-patek-1900",
+      "karel-podrazil-1905",
+      "josef-kostalek-1909",
+      "raymond-braine-1907",
+      "josef-silny-1902",
+      "karel-hejma-1905"
+    ],
+    "notes": "R-122: the men printed in the XIs of the Mitropa Cup final legs (1930, both legs), not a full squad; calendar and season per the club's league (final played in autumn)."
+  },
+  {
+    "club": "ujpest-fc",
+    "players": [
+      "rezso-huba-1865",
+      "gyula-dudas-1902",
+      "jozsef-fogl-1897",
+      "ferenc-borsanyi-1902",
+      "janos-koves-1905",
+      "janos-vig-1907",
+      "albert-strock-1903",
+      "istvan-avar-1905",
+      "janos-stofian-1904",
+      "illes-spitz-1902",
+      "gabor-p-szabo-1902",
+      "miklos-saros-1906",
+      "bela-volentik-1907",
+      "janos-aknai-1908",
+      "karoly-kovago-1905",
+      "vilmos-possak-1865",
+      "antal-szalay-1912",
+      "jozsef-karman-1865",
+      "jeno-ligeti-1905",
+      "janos-havas-1865",
+      "istvan-lukacs-1912"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1930-31 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Lajos Bányai. Table top 3 as printed: 1 Ujpest 22-16-3-3 71-33 35 pts; 2 Hungaria 30 pts; 3 Ferencvaros 29 pts. Top scorer: Jenő Vincze of Bocskai (20 goals). Source: https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "agustin-sauto-1908"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-133: men the 1930-31 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1930%E2%80%9331_La_Liga"
+  },
+  {
+    "club": "first-vienna-fc",
+    "players": [
+      "karl-horeschofsky-1905",
+      "karl-rainer-1901",
+      "josef-blum-1898",
+      "otto-kaller-1907",
+      "leopold-hofmann-1905",
+      "willibald-schmaus-1911",
+      "anton-brosenbauer-1909",
+      "josef-adelbrecht-1910",
+      "fritz-gschweidl-1901",
+      "leonhard-machu-1909",
+      "leopold-marat-1865",
+      "gustav-togel-1907",
+      "franz-erdl-1911",
+      "leopold-giebisch-1865",
+      "karl-gerhold-1865",
+      "johann-penzinger-1865"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1930/31 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Ferdinand Frithum. Table top 3: 1 First Vienna 18 games 12-5-1 53:25 29 pts; 2 Admira 27 pts; 3 Rapid 26 pts. Top scorer Anton Schall (Admira, 25). Pramer (1 game) is printed with a surname only. Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1930/31"
+  }
+]

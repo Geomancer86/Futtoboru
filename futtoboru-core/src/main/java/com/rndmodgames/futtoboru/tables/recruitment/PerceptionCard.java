@@ -179,18 +179,48 @@ public final class PerceptionCard {
 
     /** PT1-04: the stars of a range, with their words on hover ("2 to 4 stars: not sure yet") */
     public static StarRating stars(Range r) {
-        PerceptionStars.Rating rating = PerceptionStars.of(r);
-        StarRating stars = new StarRating(rating);
-        String tip;
+        return stars(PerceptionStars.of(r));
+    }
+
+    /** STARS-01 (D46): the stars of any rating, with their words on hover */
+    public static StarRating stars(PerceptionStars.Rating rating) {
+        return UiTooltips.tipText(new StarRating(rating), starsTip(rating));
+    }
+
+    /** @return the words of a rating's stars ("3 stars: he is sure of it", "2 to 4 stars: not sure yet") */
+    public static String starsTip(PerceptionStars.Rating rating) {
         if (rating.exact()) {
-            tip = LanguageModLoader.format("perceive_stars_exact", PerceptionStars.starsText(rating.lo()));
-        } else if (rating.seen()) {
-            tip = LanguageModLoader.format("perceive_stars_range", PerceptionStars.starsText(rating.lo()),
-                    PerceptionStars.starsText(rating.hi()));
-        } else {
-            tip = text("perceive_stars_none");
+            return LanguageModLoader.format("perceive_stars_exact", PerceptionStars.starsText(rating.lo()));
         }
-        return UiTooltips.tipText(stars, tip);
+        if (rating.seen()) {
+            return LanguageModLoader.format("perceive_stars_range", PerceptionStars.starsText(rating.lo()),
+                    PerceptionStars.starsText(rating.hi()));
+        }
+        return text("perceive_stars_none");
+    }
+
+    /**
+     * STARS-01 (D46): the stars of a judgement in a dense row (a list column, a sheet), its word on hover ("Good: 4
+     * stars"): where a word per cell would not fit, the word is one hover away and never a figure.
+     */
+    public static StarRating starsWithWord(String word, PerceptionStars.Rating rating) {
+        return UiTooltips.tipText(new StarRating(rating),
+                LanguageModLoader.format("stars_word_tip", word, starsTip(rating)));
+    }
+
+    /**
+     * STARS-01 (D46): a judgement in full: its word ("good") then its stars; the figure after the word only with
+     * "Show figures" on ({@code figure} null: none).
+     *
+     * @param strong true: the word in strong type (a card's verdict); false: the body font (a row of a list)
+     */
+    public static VisTable verdict(String word, PerceptionStars.Rating rating, String figure, boolean strong) {
+        VisTable t = new VisTable();
+        String shown = figure != null && com.rndmodgames.futtoboru.system.GameOptions.showFigures()
+                ? LanguageModLoader.format("stars_word_figure", word, figure) : word;
+        t.add(strong ? strong(shown) : new VisLabel(shown)).left().padRight(UiTheme.space("xs"));
+        t.add(stars(rating)).left();
+        return t;
     }
 
     /** PT1-04: a key word in strong type: the primary text colour, a size up (there is no bold face) */

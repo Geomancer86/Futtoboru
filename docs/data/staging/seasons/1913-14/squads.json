@@ -7,12 +7,12 @@
       "paddy-crossan-1865",
       "david-taylor-1865-3",
       "peter-nellies-1865",
-      "bob-mercer-1865",
+      "bob-mercer-1889",
       "lol-abram-1865",
-      "jimmy-low-1865",
+      "james-low-1894",
       "robert-malcolm-1865",
       "percy-dawson-1865",
-      "harry-graham-1865",
+      "harry-graham-1865-3",
       "jimmy-speedie-1865",
       "robert-currie-1865-2",
       "walter-scott-1865",
@@ -38,7 +38,7 @@
     "players": [
       "james-brown-1865-8",
       "thomas-murray-1865-2",
-      "robert-mackie-1865-2",
+      "bob-mackie-1865",
       "thomas-paton-1865-3",
       "arthur-murphy-1865",
       "daniel-rafferty-1865",
@@ -65,7 +65,7 @@
       "harry-mcgowan-1865",
       "alexander-hill-goodwin-1865",
       "james-mcdougall-1865",
-      "herbert-dainty-1865-2",
+      "herbert-dainty-1865",
       "william-baxter-1865",
       "john-anderson-crosbie-1865",
       "joseph-cassidy-1865",
@@ -86,7 +86,7 @@
       "john-arthur-mcnaught-1865",
       "john-meaney-1865",
       "james-robertson-1865-5",
-      "james-anderson-croal-1865",
+      "james-croal-1885",
       "archibald-jack-1865",
       "alex-stewart-1865",
       "stephen-macdonald-1865",
@@ -151,7 +151,7 @@
       "james-logan-1865-5",
       "joe-hendry-1865",
       "doc-paterson-1865",
-      "james-bowie-1865-3",
+      "james-bowie-1865-2",
       "willie-reid-1865",
       "alex-bennett-1865",
       "andrew-brown-1865-2",
@@ -171,7 +171,7 @@
       "james-young-1865-3",
       "peter-johnstone-1865",
       "john-mcmaster-1865",
-      "andrew-mcatee-1865",
+      "andrew-mcatee-1888",
       "patrick-gallagher-1865",
       "bernard-connolly-1865",
       "jimmy-mcmenemy-1865",
@@ -186,9 +186,9 @@
     "players": [
       "roger-henderson-1865",
       "john-gilligan-1865",
-      "james-blair-1865-2",
+      "jimmy-blair-1888",
       "william-walker-1865-4",
-      "willie-mcandrew-1865-2",
+      "willie-mcandrew-1865",
       "harry-collins-1865-2",
       "george-low-1865",
       "thomas-mcdermott-1865",
@@ -206,7 +206,7 @@
       "alexander-craig-1865",
       "john-stewart-wright-1865",
       "james-stark-1865-3",
-      "john-may-1865-2",
+      "john-may-1878",
       "james-mclean-1865-2",
       "james-gourlay-1865-3",
       "samuel-fitzpatrick-1865",
@@ -226,10 +226,10 @@
       "william-morrison-1865-4",
       "george-mclay-1865",
       "william-porter-1865-3",
-      "harry-anderson-1865-2",
+      "harry-anderson-1865",
       "thomas-cranston-1865",
       "john-waugh-1865",
-      "john-rattray-1865-2",
+      "john-rattray-1865",
       "alex-mcculloch-1865",
       "james-scott-1865",
       "william-wallace-1865-3",
@@ -260,15 +260,15 @@
   {
     "club": "dundee",
     "players": [
-      "john-lyall-1865",
-      "thomas-kelso-1865-2",
+      "john-lyall-1881",
+      "thomas-kelso-1882",
       "alex-aitken-1865",
       "robert-anderson-mcintosh-1865",
       "george-philip-1865",
       "david-thomson-1865",
-      "william-hogg-1865",
+      "william-hogg-1879",
       "george-steven-1865",
-      "robert-hamilton-1865-4",
+      "robert-hamilton-1865-2",
       "william-montgomery-1865",
       "william-wylie-1865",
       "david-balfour-1865",
@@ -331,7 +331,7 @@
       "robert-weir-bryson-1865",
       "james-thomson-1865-3",
       "william-mcalpine-1865-2",
-      "finlay-speedie-1865-2",
+      "finlay-speedie-1865",
       "henry-gildea-1865",
       "peter-mcfie-1865-2",
       "james-mcdade-1865",
@@ -367,7 +367,7 @@
   {
     "club": "third-lanark",
     "players": [
-      "james-brownlie-1865",
+      "jimmy-brownlie-1885",
       "william-armstrong-1865-2",
       "robert-orr-1865",
       "james-hullock-1865",
@@ -394,7 +394,7 @@
       "george-connor-1865",
       "alex-mcgregor-1865-2",
       "fred-gray-1865",
-      "archibald-kyle-1865-2",
+      "archie-kyle-1865",
       "george-elmore-1865",
       "adam-gibson-1865",
       "fred-sowerby-1865-2"
@@ -432,7 +432,7 @@
       "ted-hanney-1865",
       "jimmy-hindmarsh-1865",
       "fred-howard-1865",
-      "lot-jones-1865",
+      "lot-jones-1882",
       "harry-taylor-1865",
       "george-wynn-1865",
       "bill-bottomley-1865-2",
@@ -504,7 +504,7 @@
   {
     "club": "huddersfield-town",
     "players": [
-      "sandy-mutch-1865",
+      "alex-mutch-1865",
       "simon-beaton-1865",
       "fred-blackman-1865",
       "harry-brough-1865",
@@ -606,7 +606,7 @@
       "edmund-eyre-1865",
       "arthur-foster-1865",
       "richard-gibson-1865",
-      "jack-hall-1865",
+      "jack-hall-1865-2",
       "bill-hastings-1865-2",
       "frank-hodges-1865",
       "billy-jones-1865",
@@ -658,5 +658,122 @@
       "adalbert-friedrich-1884"
     ],
     "notes": "XI of the 1914 final (31 May 1914, Viktoria-Platz, Magdeburg; SpVgg Fuerth 3-2 a.e.t. VfB Leipzig; Michel injured 42 min, Schmidt sent off 138 min), from the English Wikipedia season page. Eleven men of the final only (not a full season squad)."
+  },
+  {
+    "club": "red-star-fc",
+    "players": [
+      "pierre-chayrigues-1892",
+      "lucien-gamblin-1890",
+      "emilien-devic-1888"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "gallia-club-paris",
+    "players": [
+      "jean-loubiere-1892"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "us-tourcoing",
+    "players": [
+      "albert-parsys-1890",
+      "gabriel-hanot-1889",
+      "henri-lesur-1892",
+      "jules-dubly-1889"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "olympique-lillois",
+    "players": [
+      "jean-degouve-1889",
+      "jean-ducret-1887",
+      "paul-chandelier-1892",
+      "albert-eloy-1892"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "as-francaise",
+    "players": [
+      "rene-bonnet-1865"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "ca-societe-generale",
+    "players": [
+      "maurice-mathieu-1865",
+      "juste-brouzes-1894"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "fec-levallois",
+    "players": [
+      "gaston-barreau-1883",
+      "maurice-gastiger-1896",
+      "marcel-triboulet-1890"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "etoile-des-deux-lacs",
+    "players": [
+      "maurice-olivier-1887"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "ca-vitry",
+    "players": [
+      "albert-jourda-1865"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "cercle-athletique-de-paris",
+    "players": [
+      "maurice-bigue-1886"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "racing-club-de-france",
+    "players": [
+      "henri-bard-1892"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "racing-club-de-roubaix",
+    "players": [
+      "raymond-dubly-1893",
+      "emile-dusart-1896"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "af-garenne-colombes",
+    "players": [
+      "charles-geronimi-1895"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "ca-xive",
+    "players": [
+      "albert-schaff-1885"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+  },
+  {
+    "club": "olympique-de-pantin",
+    "players": [
+      "jean-picy-1893"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1914 page (Belgium 25 Jan, Luxembourg 8 Feb, Switzerland 8 Mar, Italy 29 Mar and Hungary 31 May 1914; Etienne Jourde's club is printed 'Cercle des sports athlétiques', unidentified, so he has no entry; Union athlétique intergadzarique, Allegre's club, is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
   }
 ]

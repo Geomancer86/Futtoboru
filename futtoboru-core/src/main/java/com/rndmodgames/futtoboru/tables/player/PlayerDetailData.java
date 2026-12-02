@@ -200,6 +200,19 @@ public final class PlayerDetailData {
                 : mark >= FAIR_FROM ? MarkWord.FAIR : MarkWord.POOR;
     }
 
+    /** placeholder (D30): below this a poor mark is one star, at or above it two ("poor" spans both) */
+    public static final double POOR_STAR_FROM = 4.5;
+    /** STARS-01 (D46): the cuts of a mark's five star bands: the word thresholds, "poor" split in two */
+    static final double[] MARK_CUTS = { POOR_STAR_FROM, FAIR_FROM, GOOD_FROM, GREAT_FROM };
+
+    /**
+     * STARS-01 (D46): a match mark as stars: fair three, good four, great five, poor one or two; exact, as everyone at
+     * the ground saw the same match.
+     */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating markStars(double mark) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(mark, MARK_CUTS);
+    }
+
     /**
      * @param marks the last marks, oldest first (the stored match ratings; nothing is drawn)
      * @return improving or going back when the newest two differ from the older ones by {@link #TREND_GAP}; steady
@@ -222,6 +235,21 @@ public final class PlayerDetailData {
         }
         double gap = newer - older;
         return gap >= TREND_GAP ? Trend.IMPROVING : gap <= -TREND_GAP ? Trend.GOING_BACK : Trend.STEADY;
+    }
+
+    /**
+     * STARS-02 (D46): the word under the last-ratings bars: the word of their mean (null when there are none), so the
+     * graph reads in words, never a figure.
+     */
+    public static MarkWord sparkWord(List<Double> marks) {
+        if (marks == null || marks.isEmpty()) {
+            return null;
+        }
+        double sum = 0;
+        for (double m : marks) {
+            sum += m;
+        }
+        return markWord(sum / marks.size());
     }
 
     /** @return his last {@link #FORM} marks, oldest first (matches with no stored mark are skipped) */
@@ -290,5 +318,24 @@ public final class PlayerDetailData {
 
     private static int value(Integer i) {
         return i == null ? 0 : i;
+    }
+
+    /** STARS-03 (D46): the cuts of the fan meter (0-100 % of the way to the next tier): five words, the stars alike */
+    public static final double[] FAN_METER_CUTS = { 20, 40, 60, 80 };
+
+    /**
+     * STARS-03 (D46): the bundle key of the fan meter's words ({@code player_fan_meter_1} barely started ..
+     * {@code _5} nearly there; {@code player_fan_meter_top} at the top tier, {@code percent} below 0).
+     */
+    public static String fanMeterKey(int percent) {
+        return percent < 0 ? "player_fan_meter_top"
+                : "player_fan_meter_" + com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.band(percent,
+                        FAN_METER_CUTS);
+    }
+
+    /** STARS-03 (D46): the fan meter as exact stars (the crowd's voice is plain); five at the top tier */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating fanMeterStars(int percent) {
+        return percent < 0 ? com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(5)
+                : com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(percent, FAN_METER_CUTS);
     }
 }

@@ -3,7 +3,7 @@
     "club": "heart-of-midlothian",
     "ground": "tynecastle-park",
     "players": [
-      "william-muir-1865-2",
+      "william-muir-1865",
       "rod-walker-1865",
       "tom-collins-1865",
       "frank-mclaren-1865",
@@ -33,13 +33,13 @@
     "players": [
       "robert-crumley-1865",
       "james-lawson-1865",
-      "george-duncan-chaplin-1865",
+      "george-chaplin-1888",
       "albert-lee-1865",
       "herbert-dainty-1865",
       "albert-neal-1865",
       "james-bellamy-1865",
       "alex-macfarlane-1865",
-      "john-hunter-1865-4",
+      "john-hunter-1865-2",
       "george-langlands-1865",
       "john-fraser-1865-4",
       "david-mair-1865",
@@ -54,7 +54,7 @@
     "players": [
       "george-mcturk-1865",
       "alex-watson-1865",
-      "james-blair-1865-2",
+      "jimmy-blair-1888",
       "william-walker-1865-4",
       "thomas-mcateer-1865",
       "george-robertson-1865-2",
@@ -62,10 +62,10 @@
       "james-hamilton-speirs-1865",
       "albert-cunningham-1865-2",
       "james-loney-1865",
-      "john-kirwan-1865",
+      "jack-kirwan-1865-2",
       "john-stirling-1865-2",
-      "patrick-travers-1865",
-      "john-chalmers-1865"
+      "patrick-travers-1865-2",
+      "jackie-chalmers-1865"
     ],
     "notes": "R-83: men printed in the Clyde line-up on https://www.londonhearts.com/scores/games/190808221.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190903131); appended to the existing squad, not a full-season list."
   },
@@ -138,7 +138,7 @@
       "james-stewart-1865",
       "robert-tait-1865-3",
       "andrew-sharp-1865-3",
-      "george-robertson-1865-3"
+      "george-robertson-1865-2"
     ],
     "notes": "R-83: men printed in the Motherwell line-up on https://www.londonhearts.com/scores/games/190809121.html (one sampled match; not a full-season squad)."
   },
@@ -156,7 +156,7 @@
       "alex-thomson-1865-3",
       "william-hunter-1865-2",
       "andrew-donaldson-1865-2",
-      "samuel-young-1865",
+      "sam-young-1865",
       "james-young-1865-4",
       "thomas-farrell-1865"
     ],
@@ -176,7 +176,7 @@
       "aaron-ramsay-1865",
       "alexander-douglas-1865",
       "david-howie-1865",
-      "robert-templeton-1865-2",
+      "bobby-templeton-1865-2",
       "willie-bulloch-1865-3"
     ],
     "notes": "R-83: men printed in the Kilmarnock line-up on https://www.londonhearts.com/scores/games/190810101.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1908-09 (190901231); appended to the existing squad, not a full-season list."
@@ -220,15 +220,15 @@
     "ground": "ibrox-park-1887",
     "players": [
       "harry-rennie-1865",
-      "james-sharp-1865-4",
-      "alec-craig-1865",
+      "james-sharp-1865-3",
+      "alexander-craig-1865",
       "james-stark-1865",
       "david-taylor-1865-2",
-      "john-may-1865",
+      "john-may-1878",
       "alex-bennett-1865",
       "william-mcpherson-1865",
       "robert-campbell-1865-3",
-      "george-livingstone-1865-3",
+      "george-livingstone-1865",
       "john-mcdonald-1865",
       "george-law-1865",
       "jimmy-gordon-1865",
@@ -282,7 +282,7 @@
       "john-mcgillivray-1865",
       "charles-roberts-1883",
       "ernest-thomson-1865",
-      "jimmy-bannister-1865-2",
+      "jimmy-bannister-1865",
       "bill-berry-1865",
       "david-christie-1865",
       "joe-ford-1865",
@@ -292,7 +292,7 @@
       "ernest-payne-1865",
       "jack-picken-1865",
       "jack-quin-1865",
-      "jimmy-turnbull-1865",
+      "james-turnbull-1865",
       "sandy-turnbull-1865-2",
       "george-wall-1865"
     ],
@@ -306,16 +306,16 @@
       "walter-smith-1865",
       "james-buchan-1865",
       "frank-buckley-1865",
-      "charlie-burgess-1865-2",
+      "charlie-burgess-1865",
       "george-dorsett-1865",
       "tom-holford-1865",
       "john-brown-1865-4",
       "patsy-hendren-1865",
-      "lot-jones-1865",
+      "lot-jones-1882",
       "davie-ross-1865-2",
       "george-stewart-1865-2",
       "irvine-thornley-1883",
-      "charles-webb-1865-2",
+      "charles-webb-1865",
       "john-wood-1865-2",
       "james-blair-1865",
       "bill-bottomley-1865-2",
@@ -324,7 +324,7 @@
       "bob-grieve-1865",
       "ernest-hitchcock-1865",
       "bertram-jackson-1865",
-      "tommy-kelso-1865",
+      "thomas-kelso-1882",
       "eversley-mansfield-1865",
       "frank-norgrove-1865",
       "david-ramsey-1865",
@@ -337,7 +337,7 @@
     "club": "liverpool",
     "ground": "anfield",
     "players": [
-      "dick-allman-1865-2",
+      "dick-allman-1865",
       "arthur-berry-1888",
       "sam-bowyer-1865",
       "james-bradley-1865",
@@ -353,7 +353,7 @@
       "joe-hewitt-1865",
       "jimmy-hughes-1865",
       "bill-hunter-1865",
-      "ronald-orr-1865-3",
+      "ronald-orr-1865-2",
       "jack-parkinson-1865-2",
       "maurice-parry-1865",
       "ernie-peake-1865",
@@ -408,13 +408,13 @@
     "ground": "white-hart-lane",
     "players": [
       "fred-boreham-1865",
-      "robert-hewitson-1865",
+      "bob-hewitson-1865",
       "walter-bull-1865",
       "oliver-burton-1865",
       "thomas-leslie-1865",
       "ernie-coquet-1865",
       "jabez-darnell-1865",
-      "danny-steel-1865",
+      "daniel-steel-1865-2",
       "john-watson-1865-4",
       "tom-morris-1865",
       "bert-middlemiss-1865",
@@ -422,9 +422,9 @@
       "max-seeburg-1865",
       "charlie-woodruff-1865",
       "fred-massey-1865",
-      "doug-macfarlane-1865-2",
-      "joe-brough-1865-2",
-      "james-morton-1865-4",
+      "doug-macfarlane-1865",
+      "joe-brough-1865",
+      "james-morton-1865-2",
       "billy-minter-1865",
       "robert-steel-1865",
       "vivian-woodward-1865"
@@ -479,7 +479,7 @@
       "archie-annan-1865-2",
       "joe-cottle-1886",
       "pat-hanlin-1865",
-      "billy-wedlock-1865",
+      "billy-wedlock-1880",
       "arthur-spear-1865",
       "fred-staniforth-1865",
       "bob-hardy-1865",
@@ -514,11 +514,11 @@
       "james-mcintosh-1865-2",
       "alex-halkett-1865-2",
       "george-wilson-1865-3",
-      "wilf-low-1865",
+      "wilf-low-1884",
       "robert-blackburn-1865-2",
       "james-muir-1865",
       "william-mcnair-1865",
-      "charles-ohagan-1865",
+      "charles-ohagan-1881",
       "william-lennie-1865-2",
       "john-hume-1865",
       "robert-simpson-1865"
@@ -579,7 +579,7 @@
   {
     "club": "third-lanark",
     "players": [
-      "james-brownlie-1865",
+      "jimmy-brownlie-1885",
       "thomas-parker-sloan-1865",
       "robert-barr-1865",
       "thomas-fairfoull-1865-2",
@@ -626,5 +626,61 @@
       "alfred-gelbhaar-1880"
     ],
     "notes": "XI of the 1909 final (30 May 1909, Schlesien-Sportplatz, Breslau; Phoenix Karlsruhe 4-2 Viktoria 89 Berlin), from the English Wikipedia season page. Eleven men of the final only (not a full season squad)."
+  },
+  {
+    "club": "patronage-olier",
+    "players": [
+      "ernest-tossier-1888",
+      "henri-guerre-1885"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1909 page (Belgium 9 May and England amateurs 22 May 1909; Tessier of AS Bon Conseil has no first name and is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+  },
+  {
+    "club": "ca-vitry",
+    "players": [
+      "andre-sollier-1865"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1909 page (Belgium 9 May and England amateurs 22 May 1909; Tessier of AS Bon Conseil has no first name and is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+  },
+  {
+    "club": "etoile-des-deux-lacs",
+    "players": [
+      "gilbert-brebion-1887",
+      "henri-bellocq-1884",
+      "henri-mouton-1881",
+      "maurice-meunier-1890"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1909 page (Belgium 9 May and England amateurs 22 May 1909; Tessier of AS Bon Conseil has no first name and is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+  },
+  {
+    "club": "af-garenne-colombes",
+    "players": [
+      "jean-rigal-1890"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1909 page (Belgium 9 May and England amateurs 22 May 1909; Tessier of AS Bon Conseil has no first name and is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+  },
+  {
+    "club": "ja-levallois",
+    "players": [
+      "raymond-gouin-1888",
+      "alfred-compeyrat-1890",
+      "victor-hitzel-1883"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1909 page (Belgium 9 May and England amateurs 22 May 1909; Tessier of AS Bon Conseil has no first name and is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+  },
+  {
+    "club": "as-bon-conseil",
+    "players": [
+      "jean-marie-barat-1892",
+      "felix-julien-1884"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1909 page (Belgium 9 May and England amateurs 22 May 1909; Tessier of AS Bon Conseil has no first name and is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
+  },
+  {
+    "club": "ca-pierrefitte",
+    "players": [
+      "jean-pacot-1890"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1909 page (Belgium 9 May and England amateurs 22 May 1909; Tessier of AS Bon Conseil has no first name and is not staged) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1909"
   }
 ]

@@ -1,0 +1,183 @@
+[
+  {
+    "club": "liverpool",
+    "players": [
+      "bruce-grobbelaar-1957",
+      "rob-jones-1971",
+      "david-burrows-1968",
+      "steve-nicol-1961",
+      "jan-molby-1963",
+      "mark-wright-1963",
+      "dean-saunders-1964",
+      "ray-houghton-1962",
+      "ian-rush-1961",
+      "steve-mcmanaman-1972",
+      "michael-thomas-1967",
+      "mike-marsh-1969",
+      "mark-walters-1964"
+    ],
+    "ground": "anfield",
+    "notes": "R-224: the XIs, substitutes and named unused substitutes of the match(es) staged for FA Cup 1992 (only men a page places in that match; see the events)."
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "tony-norman-1958",
+      "gary-owers-1968",
+      "kevin-ball-1964",
+      "gary-bennett-1961",
+      "anton-rogan-1966",
+      "david-rush-1971",
+      "paul-bracewell-1962",
+      "peter-davenport-1961",
+      "gordon-armstrong-1967",
+      "john-byrne-1961",
+      "brian-atkinson-1971",
+      "paul-hardyman-1964",
+      "warren-hawke-1970"
+    ],
+    "ground": "roker-park",
+    "notes": "R-224: the XIs, substitutes and named unused substitutes of the match(es) staged for FA Cup 1992 (only men a page places in that match; see the events)."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "peter-schmeichel-1963",
+      "paul-parker-1964",
+      "denis-irwin-1965",
+      "steve-bruce-1960",
+      "mike-phelan-1962",
+      "gary-pallister-1965",
+      "andrei-kanchelskis-1969",
+      "paul-ince-1967",
+      "brian-mcclair-1963",
+      "mark-hughes-1963",
+      "ryan-giggs-1973",
+      "lee-sharpe-1971",
+      "neil-webb-1963",
+      "lee-martin-1968",
+      "clayton-blackmore-1964",
+      "malachy-donaghy-1957",
+      "gary-walsh-1968",
+      "russell-beardsmore-1968",
+      "mark-robins-1969"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-224: the XIs, substitutes and named unused substitutes of the match(es) staged for League Cup 1992 + Super Cup 1991 (only men a page places in that match; see the events)."
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "andy-marriott-1970",
+      "gary-charles-1970",
+      "brett-williams-1968",
+      "des-walker-1965",
+      "darren-wassall-1968",
+      "roy-keane-1971",
+      "gary-crosby-1964",
+      "scot-gemmill-1971",
+      "nigel-clough-1966",
+      "teddy-sheringham-1966",
+      "kingsley-black-1968",
+      "brian-laws-1961",
+      "lee-glover-1970"
+    ],
+    "ground": "city-ground-nottingham",
+    "notes": "R-224: the XIs, substitutes and named unused substitutes of the match(es) staged for League Cup 1992 (only men a page places in that match; see the events)."
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "john-burridge-1951",
+      "willie-miller-1969",
+      "graham-mitchell-1962",
+      "gordon-hunter-1967",
+      "tommy-mcintyre-1963",
+      "murdo-macleod-1958",
+      "mickey-weir-1966",
+      "brian-hamilton-1967",
+      "keith-wright-1965",
+      "gareth-evans-1967",
+      "pat-mcginlay-1967",
+      "dave-beaumont-1963"
+    ],
+    "ground": "easter-road",
+    "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
+  },
+  {
+    "club": "dunfermline-athletic",
+    "players": [
+      "andy-rhodes-1964",
+      "tommy-wilson-1961",
+      "ray-sharp-1969",
+      "norrie-mccathie-1961",
+      "david-moyes-1963",
+      "craig-robertson-1963",
+      "derek-mcwilliams-1966",
+      "scott-leitch-1969",
+      "billy-davies-1964",
+      "chris-sinclair-1970",
+      "eddie-cunnington-1969",
+      "ian-mccall-1964"
+    ],
+    "ground": "east-end-park",
+    "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "andy-goram-1964",
+      "richard-gough-1962",
+      "john-brown-1962",
+      "david-robertson-1968",
+      "nigel-spackman-1960",
+      "stuart-mccall-1964",
+      "ian-durrant-1966",
+      "ally-mccoist-1962",
+      "mark-hateley-1961",
+      "dale-gordon-1967",
+      "paul-rideout-1964"
+    ],
+    "ground": "ibrox-park-1899",
+    "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
+  },
+  {
+    "club": "airdrieonians",
+    "players": [
+      "john-martin-1958",
+      "walter-kidd-1958",
+      "sandy-stewart-1965",
+      "chris-honor-1968",
+      "gus-caesar-1966",
+      "paul-jack-1965",
+      "jimmy-boyle-1972",
+      "evan-balfour-1965",
+      "davie-kirkwood-1967",
+      "alan-lawrence-1962",
+      "owen-coyle-1966",
+      "andy-smith-1968",
+      "wes-reid-1968"
+    ],
+    "ground": "broomfield-park",
+    "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "andoni-zubizarreta-1961",
+      "ronald-koeman-1963",
+      "albert-ferrer-1970",
+      "nando-fc-barcelona-1865",
+      "pep-guardiola-1971",
+      "eusebio-sacristan-1964",
+      "juan-carlos-fc-barcelona-1865",
+      "jose-mari-bakero-1963",
+      "michael-laudrup-1964",
+      "hristo-stoichkov-1966",
+      "julio-salinas-1962",
+      "jon-andoni-goikoetxea-1965",
+      "jose-ramon-alexanko-1956"
+    ],
+    "notes": "R-227: the 1992 European Cup final (XI and the two used substitutes; unused substitutes not staged) as printed on https://en.wikipedia.org/wiki/1992_European_Cup_final."
+  }
+]

@@ -80,6 +80,19 @@ def test_history_merge_keeps_longer_text_and_unions_sources(staging):
     assert res.stats["text/en/history.json"]["new"] == 1
 
 
+def test_dedupe_row_upgraded_to_certain_by_a_later_lane(staging):
+    put(staging, "proposed/dedupe.json", [
+        {"keep": "a-1870", "drop": "a-1865", "confidence": "probable", "applied": True, "sources": ["s1"]},
+        {"keep": "b-1870", "drop": "b-1865", "confidence": "certain", "sources": ["s1"]}])
+    put(staging, "incoming/x/proposed/dedupe.json", [
+        {"keep": "a-1870", "drop": "a-1865", "confidence": "certain", "sources": ["s2"]},
+        {"keep": "b-1870", "drop": "b-1865", "confidence": "probable", "sources": ["s1"]}])
+    rows = fi.fold(staging, "x").outputs["proposed/dedupe.json"]
+    assert rows[0]["confidence"] == "certain" and "applied" not in rows[0]
+    assert rows[0]["sources"] == ["s1", "s2"]
+    assert rows[1]["confidence"] == "certain"  # a later probable never downgrades a certain row
+
+
 def test_proposed_files_are_created_and_list_merged(staging):
     put(staging, "proposed/core_corrections.json", [{"id": "a", "v": 1}])
     put(staging, "incoming/x/proposed/core_corrections.json", [{"id": "a", "v": 1}, {"id": "b", "v": 2}])

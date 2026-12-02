@@ -12,18 +12,22 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.morale.Spirits;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.team.TeamStrength;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /**
  * PT-C02b: the two or three things that decided a match, per side, read from what the instant result already used
  * (the frozen sheets, {@link TeamStrength}, condition) and stored on the {@link Match} as cause codes
  * ({@code homeWhy}/{@code awayWhy}) when it is recorded, for every match. Pure: no engine change (D40-2).
  * Codes: {@code short:N}, {@code out_of_position:N}, {@code jaded}, {@code stronger}, {@code weaker},
- * {@code regular_missing:<playerId>}, {@code bold_shape}. All thresholds are placeholders (D30).
+ * {@code regular_missing:<playerId>}, {@code bold_shape}; MOR-03: {@code low_spirits} / {@code good_heart} (the
+ * eleven's mean spirits past {@link Spirits#WHY_LOW} / {@link Spirits#WHY_HIGH}). All thresholds are placeholders (D30).
  */
 public final class MatchWhy {
 
@@ -34,6 +38,10 @@ public final class MatchWhy {
     public static final String WEAKER = "weaker";
     public static final String REGULAR_MISSING = "regular_missing";
     public static final String BOLD_SHAPE = "bold_shape";
+    /** MOR-03: "the men were low" (the eleven's mean spirits under {@code why-low}). */
+    public static final String LOW_SPIRITS = "low_spirits";
+    /** MOR-03: "the men were in good heart" (the eleven's mean spirits at or over {@code why-high}). */
+    public static final String GOOD_HEART = "good_heart";
 
     /** Causes shown per side. */
     public static final int MAX_CAUSES = 3;
@@ -48,8 +56,17 @@ public final class MatchWhy {
     private MatchWhy() {
     }
 
-    /** The facts of one side that the causes are read from. */
-    public record Side(TeamStrength strength, boolean jaded, TeamShape shape, List<Long> regularsMissing) {
+    /**
+     * The facts of one side that the causes are read from; {@code spirits}: -1 low, +1 in good heart, 0 neither
+     * ({@link Spirits#why}).
+     */
+    public record Side(TeamStrength strength, boolean jaded, TeamShape shape, List<Long> regularsMissing,
+            int spirits) {
+
+        /** A side whose spirits are no cause. */
+        public Side(TeamStrength strength, boolean jaded, TeamShape shape, List<Long> regularsMissing) {
+            this(strength, jaded, shape, regularsMissing, 0);
+        }
     }
 
     /** The cause codes of {@code mine} against {@code theirs}, most telling first, at most {@link #MAX_CAUSES}. */
@@ -64,6 +81,11 @@ public final class MatchWhy {
         }
         if (mine.jaded()) {
             out.add(JADED);
+        }
+        if (mine.spirits() < 0) {
+            out.add(LOW_SPIRITS);
+        } else if (mine.spirits() > 0) {
+            out.add(GOOD_HEART);
         }
         double m = ms != null ? ms.overall() : 0;
         double t = theirs.strength() != null ? theirs.strength().overall() : 0;
@@ -108,7 +130,8 @@ public final class MatchWhy {
                 missing.add(id);
             }
         }
-        return new Side(TeamStrength.of(sheet, squad), Training.isJaded(men), sheet.getShape(), missing);
+        return new Side(TeamStrength.of(sheet, squad), Training.isJaded(men, TrainingRules.of(DatabaseLoader.getInstance())), sheet.getShape(), missing,
+                Spirits.why(men));
     }
 
     /** The men in the club's eleven in {@link #REGULAR_STARTS} or more of its last {@link #RECENT} matches before this one. */
@@ -187,6 +210,10 @@ public final class MatchWhy {
             return LanguageModLoader.format("match_why_out_of_position", GameFormat.integer(parse(arg)));
         case JADED:
             return LanguageModLoader.getValue("match_why_jaded");
+        case LOW_SPIRITS:
+            return LanguageModLoader.getValue("match_why_low_spirits");
+        case GOOD_HEART:
+            return LanguageModLoader.getValue("match_why_good_heart");
         case STRONGER:
             return LanguageModLoader.getValue("match_why_stronger");
         case WEAKER:

@@ -9,16 +9,24 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.Function;
 
+import com.rndmodgames.futtoboru.data.IntervalWord;
+import com.rndmodgames.futtoboru.engine.simulation.IntervalWords;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.InjuryKind;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.cup.NeutralVenues;
 import com.rndmodgames.futtoboru.engine.fans.FanMeter;
+import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
+import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.match.preview.CaptainOrders;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -30,12 +38,21 @@ import com.rndmodgames.localization.LanguageModLoader;
  * Pure: the variant of each line is a hash of the match key, the line's kind and its minute, never a random draw, so
  * results and determinism are untouched and the same match always reads the same. Texts are {@code voices_*} keys in
  * the four bundles ({@link #keys()}).
+ *
+ * <p>MD-01h: at the half-time minute the feed marks the change of ends with the score, then the captain of the
+ * secretary's side speaks (from the {@link MatchWhy} codes stored on the match and the orders he was given, MD-01c) and
+ * his trainer (from the injuries recorded with the result and the jaded code, the men's condition at kick-off). At the
+ * whistle both speak again; the captain names the word to the men when one was said (MD-01d). Same rule: hash-picked,
+ * nothing invented, no draw.
  */
 public final class MatchVoices {
 
     /** Who speaks. */
     public enum Voice {
-        REPORTER("voices_label_reporter"), CROWD("voices_label_crowd");
+        REPORTER("voices_label_reporter"), CROWD("voices_label_crowd"),
+        /** MD-01h: the change-of-ends mark at half time, with the score */
+        INTERVAL("voices_label_interval"),
+        CAPTAIN("voices_label_captain"), TRAINER("voices_label_trainer");
 
         /** the small label before the line */
         public final String labelKey;
@@ -50,12 +67,66 @@ public final class MatchVoices {
         NONE, HOME, AWAY
     }
 
-    /** One line of the feed, shown when the ticker reaches its minute. */
-    public record Line(int minute, Voice voice, Side side, String text) {
+    /**
+     * One line of the feed, shown when the ticker reaches its minute.
+     *
+     * @param key MD-01i: a key event (a goal, a man hurt, the change of ends, half time, full time): the lines the
+     *            ticker's "Key events" mode keeps
+     */
+    public record Line(int minute, Voice voice, Side side, String text, boolean key) {
+
+        /** a line that is not a key event */
+        public Line(int minute, Voice voice, Side side, String text) {
+            this(minute, voice, side, text, false);
+        }
+    }
+
+    /** MD-01i: a man hurt in the match, either side, as the reporter tells it. */
+    public record Injury(boolean home, Hurt hurt) {
     }
 
     /** A goal as the voices know it: minute, side, scorer's surname (null: own goal or unrecorded), fan tier (-1). */
     public record Goal(int minute, boolean home, String scorer, int fanTier) {
+    }
+
+    /** MD-01h: the orders to the captain for this match (MD-01c). */
+    public enum Orders {
+        /** none were given */
+        NONE,
+        /** given, and the sheet still plays them */
+        KEPT,
+        /** given, but the sheet was changed after */
+        CHANGED
+    }
+
+    /**
+     * MD-01h: a man hurt in the match, as the trainer knows it ({@link MatchInjury}).
+     *
+     * @param name    surname, null when unknown
+     * @param back    carried off only: the minute he came back on, or null
+     * @param daysOut days out after the match
+     */
+    public record Hurt(int minute, String name, InjuryKind kind, Integer back, int daysOut) {
+    }
+
+    /**
+     * MD-01h: what the captain and the trainer of one side speak from.
+     *
+     * @param home    the side is the home club
+     * @param captain the captain's surname, null with no captain (he does not speak)
+     * @param why     the side's {@link MatchWhy} codes, a missing regular's id already turned into his surname
+     *                ({@code regular_missing:Ross})
+     * @param word    the word to the men ({@link DressingRoomWord}), null when none
+     * @param hurt    the side's men hurt in the match
+     * @param interval MATCH-02: the side's word at the interval ({@code IntervalWord}), null when none
+     */
+    public record Bench(boolean home, String captain, List<String> why, Orders orders, String word, List<Hurt> hurt,
+            IntervalWord interval) {
+
+        /** With no word at the interval. */
+        public Bench(boolean home, String captain, List<String> why, Orders orders, String word, List<Hurt> hurt) {
+            this(home, captain, why, orders, word, hurt, null);
+        }
     }
 
     /**
@@ -67,9 +138,35 @@ public final class MatchVoices {
      * @param surface    {@code Surface.ordinal()}, -1 when unknown (no weather line)
      * @param attendance 0 when unknown (no gate line)
      * @param capacity   the ground's capacity, 0 when unknown
+     * @param bench      MD-01h: the secretary's side's captain and trainer, null for none (no such lines)
+     * @param injuries   MD-01i: the men hurt on both sides (the reporter tells each at its minute), null for none
      */
     public record Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
-            double wetness, int attendance, int capacity, boolean derby) {
+            double wetness, int attendance, int capacity, boolean derby, Bench bench, List<Injury> injuries) {
+
+        /** the reporter, the crowd and the bench, no injury lines */
+        public Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
+                double wetness, int attendance, int capacity, boolean derby, Bench bench) {
+            this(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench, null);
+        }
+
+        /** the reporter and the crowd only */
+        public Input(String matchKey, String home, String away, List<Goal> goals, int length, int surface,
+                double wetness, int attendance, int capacity, boolean derby) {
+            this(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, null);
+        }
+
+        /** the same match with this bench */
+        public Input withBench(Bench b) {
+            return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, b,
+                    injuries);
+        }
+
+        /** MD-01i: the same match with these injuries */
+        public Input withInjuries(List<Injury> list) {
+            return new Input(matchKey, home, away, goals, length, surface, wetness, attendance, capacity, derby, bench,
+                    list);
+        }
     }
 
     /** Fan tier from which the home crowd hails a scorer by name (0..5). placeholder (D30) */
@@ -85,6 +182,8 @@ public final class MatchVoices {
     static final double PACKED = 0.9;
     /** Half time. */
     static final int HALF = 45;
+    /** Days out from which the trainer speaks of weeks laid up. placeholder (D30) */
+    static final int LONG_LAYOFF = 14;
 
     /** Variants per token: the keys are {@code voices_<token>_1 .. _n}. */
     static final Map<String, Integer> VARIANTS = new LinkedHashMap<>();
@@ -117,11 +216,53 @@ public final class MatchVoices {
         VARIANTS.put("crowd_full_home", 3);
         VARIANTS.put("crowd_full_draw", 3);
         VARIANTS.put("crowd_full_away", 3);
+        // MD-01h: the change of ends, the captain and the trainer
+        VARIANTS.put("ends", 2);
+        for (String t : new String[] { "short", "short_one", "out_of_position", "jaded", "stronger", "weaker",
+                "regular_missing", "bold_shape", "low_spirits", "good_heart", "ahead", "level", "behind" }) {
+            VARIANTS.put("cap_half_" + t, 2);
+        }
+        for (String t : new String[] { "kept", "changed", "none" }) {
+            VARIANTS.put("cap_orders_" + t, 2);
+        }
+        for (String t : new String[] { "win", "draw", "loss" }) {
+            VARIANTS.put("cap_full_" + t, 2);
+        }
+        for (String t : new String[] { "short", "short_one", "out_of_position", "jaded", "stronger", "weaker",
+                "regular_missing", "bold_shape", "low_spirits", "good_heart" }) {
+            VARIANTS.put("cap_why_" + t, 1);
+        }
+        for (String t : new String[] { DressingRoomWord.STEADY, DressingRoomWord.MORE, DressingRoomWord.TOWN }) {
+            VARIANTS.put("cap_word_" + t, 2);
+        }
+        // MATCH-02: the captain on his word at the interval
+        for (String t : new String[] { "tight", "attack", "steady" }) {
+            VARIANTS.put("cap_interval_" + t + "_worked", 1);
+            VARIANTS.put("cap_interval_" + t + "_failed", 1);
+        }
+        // MD-01i: the reporter tells a man hurt at its minute
+        VARIANTS.put("injury_off", 3);
+        VARIANTS.put("injury_passenger", 2);
+        VARIANTS.put("injury_knock", 2);
+        for (String t : new String[] { "off", "back", "passenger", "knock", "half_tired", "half_fit", "full_long",
+                "full_short", "full_knocks", "full_tired", "full_fit" }) {
+            VARIANTS.put("trainer_" + t, 2);
+        }
+        // MD-02g: the captain and the crowd of a watched match, on live events (match/watch/LiveVoices)
+        for (String t : new String[] { "order", "goal_pressed", "goal_clear", "goal_against", "pressed", "on_top",
+                "clear_theirs", "clear_ours", "half_better", "half_even", "half_worse", "full_better", "full_even",
+                "full_worse" }) {
+            VARIANTS.put("cap_live_" + t, 2);
+        }
+        VARIANTS.put("crowd_live_roar", 3);
+        VARIANTS.put("crowd_live_angry", 3);
+        VARIANTS.put("crowd_live_ropes", 2);
     }
 
     /** order of the lines inside one minute */
-    private static final int O_WEATHER = 0, O_GATE = 1, O_DERBY = 2, O_GOAL = 3, O_CHEER = 4, O_SPELL = 5,
-            O_HALF = 6, O_FULL = 7;
+    private static final int O_WEATHER = 0, O_GATE = 1, O_DERBY = 2, O_GOAL = 3, O_CHEER = 4, O_INJURY = 5,
+            O_SPELL = 6, O_ENDS = 7, O_HALF = 8, O_CAPTAIN = 9, O_TRAINER = 10, O_FULL = 11, O_CAPTAIN_FULL = 12,
+            O_TRAINER_FULL = 13;
 
     private MatchVoices() {
     }
@@ -138,6 +279,8 @@ public final class MatchVoices {
             keys.add(v.labelKey);
         }
         keys.add("voices_unknown_scorer");
+        keys.add("voices_unknown_man");
+        keys.add("voices_whistle_heading");
         return keys;
     }
 
@@ -148,7 +291,7 @@ public final class MatchVoices {
 
     /**
      * The feed of a match, in minute order (inside a minute: weather, gate, derby, goal, the crowd's answer, a quiet
-     * spell, half time, full time).
+     * spell, the change of ends, half time, the captain and the trainer, full time, the captain and the trainer).
      *
      * @param text key to template ({@code LanguageModLoader::getValue}, or one bundle in tests)
      */
@@ -186,8 +329,114 @@ public final class MatchVoices {
             ground = homeClub.getStadium();
         }
         int capacity = ground != null && ground.getCapacity() != null ? Math.max(0, ground.getCapacity()) : 0;
+        Club mine = game.getCurrentClub();
+        Bench bench = mine != null && mine == homeClub ? benchOf(match, homeClub, true)
+                : mine != null && mine == awayClub ? benchOf(match, awayClub, false) : null;
+        List<Injury> injuries = new ArrayList<>();
+        for (Hurt h : homeClub != null ? hurtOf(match, homeClub, true) : List.<Hurt>of()) {
+            injuries.add(new Injury(true, h));
+        }
+        for (Hurt h : awayClub != null ? hurtOf(match, awayClub, false) : List.<Hurt>of()) {
+            injuries.add(new Injury(false, h));
+        }
         return new Input(facts.matchKey(), facts.home(), facts.away(), goals, Math.max(90, last), surface, wetness,
-                facts.attendance(), capacity, FanMeter.isRival(homeClub, awayClub));
+                facts.attendance(), capacity, FanMeter.isRival(homeClub, awayClub), bench, injuries);
+    }
+
+    /**
+     * MD-01h: the captain's and trainer's facts of one side of a played match: its frozen sheet's captain and orders,
+     * its why codes, its word and its injuries. Reads only what the match stored.
+     */
+    public static Bench benchOf(Match match, Club club, boolean home) {
+        Map<Long, Player> squad = TeamSheets.squadById(club);
+        TeamSheet sheet = home ? match.getHomeSheet() : match.getAwaySheet();
+        String captain = null;
+        Orders orders = Orders.NONE;
+        if (sheet != null) {
+            Player c = sheet.getCaptainId() != null ? squad.get(sheet.getCaptainId()) : null;
+            captain = c != null ? surname(c) : null;
+            orders = CaptainOrders.confirmed(sheet, match) ? Orders.KEPT
+                    : CaptainOrders.given(sheet, match) ? Orders.CHANGED : Orders.NONE;
+        }
+        List<String> why = new ArrayList<>();
+        List<String> codes = home ? match.getHomeWhy() : match.getAwayWhy();
+        if (codes != null) {
+            for (String code : codes) {
+                if (code == null) {
+                    continue;
+                }
+                if (code.startsWith(MatchWhy.REGULAR_MISSING + ":")) {
+                    Player p = squad.get(parseLong(code.substring(code.indexOf(':') + 1)));
+                    String name = p != null ? surname(p) : null;
+                    if (name != null) {
+                        why.add(MatchWhy.REGULAR_MISSING + ":" + name);
+                    }
+                } else {
+                    why.add(code);
+                }
+            }
+        }
+        return new Bench(home, captain, why, orders, DressingRoomWord.wordOf(match, club), hurtOf(match, club, home),
+                IntervalWord.parse(home ? match.getHomeIntervalWord() : match.getAwayIntervalWord()));
+    }
+
+    /** MD-01h / MD-01i: the men of one side hurt in a played match, in minute order (what the result recorded) */
+    static List<Hurt> hurtOf(Match match, Club club, boolean home) {
+        Map<Long, String> byPerson = new HashMap<>();
+        if (club.getPlayers() != null) {
+            for (Player p : club.getPlayers()) {
+                if (p != null && p.getPerson() != null && p.getPerson().getId() != null) {
+                    byPerson.putIfAbsent(p.getPerson().getId(), surname(p));
+                }
+            }
+        }
+        List<Hurt> hurt = new ArrayList<>();
+        List<MatchInjury> recorded = home ? match.getHomeInjuries() : match.getAwayInjuries();
+        for (MatchInjury i : recorded != null ? recorded : List.<MatchInjury>of()) {
+            if (i == null || i.getKindEnum() == null || i.getMinute() == null) {
+                continue;
+            }
+            String name = i.getPersonId() != null ? byPerson.get(i.getPersonId()) : null;
+            hurt.add(new Hurt(i.getMinute(), name, i.getKindEnum(), i.getReturnedMinute(),
+                    i.getDaysOut() != null ? i.getDaysOut() : 0));
+            if (i.getWorsenedMinute() != null) {
+                // MATCH-03: kept on after the interval, his injury got worse and he was carried off
+                hurt.add(new Hurt(i.getWorsenedMinute(), name, InjuryKind.CARRIED_OFF, null, 0));
+            }
+        }
+        hurt.sort(Comparator.comparingInt(Hurt::minute));
+        return hurt;
+    }
+
+    /** MD-02g: the surname of a side's captain on its frozen sheet, null with no sheet or no captain. */
+    public static String captainOf(Match match, Club club, boolean home) {
+        TeamSheet sheet = match == null || club == null ? null : home ? match.getHomeSheet() : match.getAwaySheet();
+        if (sheet == null || sheet.getCaptainId() == null) {
+            return null;
+        }
+        Player c = TeamSheets.squadById(club).get(sheet.getCaptainId());
+        return c != null ? surname(c) : null;
+    }
+
+    /** a man's surname, his name when he has none, null without a person */
+    public static String surname(Player p) {
+        if (p.getPerson() == null) {
+            return null;
+        }
+        String last = p.getPerson().getLastname();
+        if (last != null && !last.isBlank()) {
+            return last.trim();
+        }
+        String name = p.getPerson().getName();
+        return name != null && !name.isBlank() ? name.trim() : null;
+    }
+
+    private static long parseLong(String s) {
+        try {
+            return Long.parseLong(s.trim());
+        } catch (NumberFormatException e) {
+            return -1;
+        }
     }
 
     /** surname to fan tier for a club's men (a surname two men share keeps the first) */
@@ -254,13 +503,14 @@ public final class MatchVoices {
     private static final class Writer {
         private final Input in;
         private final Function<String, String> text;
-        private final Map<String, Integer> lastVariant = new HashMap<>();
+        private final Picker picker;
         private final List<Line> lines = new ArrayList<>();
         private final List<Integer> order = new ArrayList<>();
 
         Writer(Input in, Function<String, String> text) {
             this.in = in;
             this.text = text;
+            this.picker = new Picker(in.matchKey(), text);
         }
 
         List<Line> write() {
@@ -293,8 +543,18 @@ public final class MatchVoices {
                 goal(g, home, away);
             }
             quietSpells(goals);
-            add(HALF, O_HALF, Voice.REPORTER, Side.NONE, half(halfHome, halfAway));
+            if (in.injuries() != null) {
+                for (Injury i : in.injuries()) {
+                    injury(i);
+                }
+            }
+            addKey(HALF, O_ENDS, Voice.INTERVAL, Side.NONE,
+                    pick("ends", HALF, in.home(), in.away(), halfHome, halfAway));
+            addKey(HALF, O_HALF, Voice.REPORTER, Side.NONE, half(halfHome, halfAway));
             full(home, away);
+            if (in.bench() != null) {
+                bench(in.bench(), halfHome, halfAway, home, away);
+            }
             List<Integer> idx = new ArrayList<>();
             for (int i = 0; i < lines.size(); i++) {
                 idx.add(i);
@@ -314,7 +574,7 @@ public final class MatchVoices {
             String line = g.scorer() != null
                     ? pick("goal", g.minute(), g.scorer(), club, home, away)
                     : pick("goal_unknown", g.minute(), text.apply("voices_unknown_scorer"), club, home, away);
-            add(g.minute(), O_GOAL, Voice.REPORTER, side, line);
+            addKey(g.minute(), O_GOAL, Voice.REPORTER, side, line);
             String cheer;
             if (!g.home()) {
                 cheer = pick("crowd_away_goal", g.minute(), club);
@@ -326,6 +586,22 @@ public final class MatchVoices {
                 cheer = pick("crowd_home_goal", g.minute(), club);
             }
             add(g.minute(), O_CHEER, Voice.CROWD, side, cheer);
+        }
+
+        /** MD-01i: the reporter tells a man hurt at its minute (carried off, a passenger, a knock) */
+        private void injury(Injury i) {
+            Hurt h = i.hurt();
+            if (h == null || h.kind() == null) {
+                return;
+            }
+            String token = switch (h.kind()) {
+                case CARRIED_OFF -> "injury_off";
+                case PASSENGER -> "injury_passenger";
+                default -> "injury_knock";
+            };
+            int minute = Math.max(1, Math.min(in.length(), h.minute()));
+            addKey(minute, O_INJURY, Voice.REPORTER, i.home() ? Side.HOME : Side.AWAY,
+                    pick(token, minute, man(h), i.home() ? in.home() : in.away()));
         }
 
         /** a crowd line after {@link #QUIET_SPELL} minutes without a goal, once per spell, inside its half */
@@ -388,8 +664,130 @@ public final class MatchVoices {
                 reporter = pick("full_win", end, winner, loser, Math.max(home, away), Math.min(home, away));
                 crowd = pick(home > away ? "crowd_full_home" : "crowd_full_away", end, in.home());
             }
-            add(end, O_FULL, Voice.REPORTER, Side.NONE, reporter);
+            addKey(end, O_FULL, Voice.REPORTER, Side.NONE, reporter);
             add(end, O_FULL, Voice.CROWD, Side.NONE, crowd);
+        }
+
+        /** MD-01h: the captain and the trainer at the interval and at the whistle */
+        private void bench(Bench b, int halfHome, int halfAway, int home, int away) {
+            Side side = b.home() ? Side.HOME : Side.AWAY;
+            int end = in.length();
+            List<String> why = b.why() != null ? b.why() : List.of();
+            List<Hurt> hurt = b.hurt() != null ? b.hurt() : List.of();
+            boolean jaded = why.contains(MatchWhy.JADED);
+            if (b.captain() != null) {
+                int mine = b.home() ? halfHome : halfAway;
+                int theirs = b.home() ? halfAway : halfHome;
+                String[] cause = cause(why);
+                String half = cause != null ? pick("cap_half_" + cause[0], HALF, b.captain(), cause[1])
+                        : pick(mine > theirs ? "cap_half_ahead" : mine == theirs ? "cap_half_level" : "cap_half_behind",
+                                HALF, b.captain());
+                add(HALF, O_CAPTAIN, Voice.CAPTAIN, side, half);
+                Orders orders = b.orders() != null ? b.orders() : Orders.NONE;
+                add(HALF, O_CAPTAIN, Voice.CAPTAIN, side,
+                        pick("cap_orders_" + orders.name().toLowerCase(java.util.Locale.ROOT), HALF, b.captain()));
+                int fm = b.home() ? home : away;
+                int ft = b.home() ? away : home;
+                String full = pick(fm > ft ? "cap_full_win" : fm == ft ? "cap_full_draw" : "cap_full_loss", end,
+                        b.captain());
+                if (cause != null) {
+                    full = full + " " + pick("cap_why_" + cause[0], end, cause[1]);
+                }
+                add(end, O_CAPTAIN_FULL, Voice.CAPTAIN, side, full);
+                if (DressingRoomWord.isKind(b.word()) && !DressingRoomWord.NOTHING.equals(b.word())) {
+                    add(end, O_CAPTAIN_FULL, Voice.CAPTAIN, side, pick("cap_word_" + b.word(), end, b.captain()));
+                }
+                // MATCH-02: whether the word at the interval worked, by the second half alone
+                int secondFor = fm - (b.home() ? halfHome : halfAway);
+                int secondAgainst = ft - (b.home() ? halfAway : halfHome);
+                Boolean worked = IntervalWords.worked(b.interval(), secondFor, secondAgainst);
+                if (worked != null) {
+                    add(end, O_CAPTAIN_FULL, Voice.CAPTAIN, side, pick("cap_interval_"
+                            + b.interval().name().toLowerCase(java.util.Locale.ROOT) + (worked ? "_worked" : "_failed"),
+                            end, b.captain()));
+                }
+            }
+            add(HALF, O_TRAINER, Voice.TRAINER, side, trainerHalf(hurt, jaded));
+            add(end, O_TRAINER_FULL, Voice.TRAINER, side, trainerFull(hurt, jaded, end));
+        }
+
+        /** the first why code the captain speaks of: its token and its argument (a count or a name), or null */
+        private String[] cause(List<String> why) {
+            for (String code : why) {
+                int colon = code.indexOf(':');
+                String kind = colon < 0 ? code : code.substring(0, colon);
+                String arg = colon < 0 ? "" : code.substring(colon + 1);
+                switch (kind) {
+                    case MatchWhy.SHORT:
+                        return "1".equals(arg) ? new String[] { "short_one", arg } : new String[] { "short", arg };
+                    case MatchWhy.OUT_OF_POSITION:
+                    case MatchWhy.REGULAR_MISSING:
+                        if (!arg.isEmpty()) {
+                            return new String[] { kind, arg };
+                        }
+                        break;
+                    case MatchWhy.JADED:
+                    case MatchWhy.LOW_SPIRITS:
+                    case MatchWhy.GOOD_HEART:
+                    case MatchWhy.STRONGER:
+                    case MatchWhy.WEAKER:
+                    case MatchWhy.BOLD_SHAPE:
+                        return new String[] { kind, arg };
+                    default:
+                        break;
+                }
+            }
+            return null;
+        }
+
+        private String man(Hurt h) {
+            return h.name() != null ? h.name() : text.apply("voices_unknown_man");
+        }
+
+        /** the worst hurt by half time, or how the men are blowing */
+        private String trainerHalf(List<Hurt> hurt, boolean jaded) {
+            Hurt worst = null;
+            int rank = 0;
+            for (Hurt h : hurt) {
+                if (h.minute() > HALF || h.kind() == null) {
+                    continue;
+                }
+                int r = switch (h.kind()) {
+                    case CARRIED_OFF -> h.back() != null && h.back() <= HALF ? 3 : 4;
+                    case PASSENGER -> 2;
+                    default -> 1;
+                };
+                if (r > rank) {
+                    rank = r;
+                    worst = h;
+                }
+            }
+            if (worst == null) {
+                return pick(jaded ? "trainer_half_tired" : "trainer_half_fit", HALF);
+            }
+            String token = rank == 4 ? "trainer_off" : rank == 3 ? "trainer_back" : rank == 2 ? "trainer_passenger"
+                    : "trainer_knock";
+            return pick(token, HALF, man(worst));
+        }
+
+        /** who will be out and for how long, or how the men came through */
+        private String trainerFull(List<Hurt> hurt, boolean jaded, int end) {
+            Hurt worst = null;
+            for (Hurt h : hurt) {
+                if (worst == null || h.daysOut() > worst.daysOut()) {
+                    worst = h;
+                }
+            }
+            if (worst == null) {
+                return pick(jaded ? "trainer_full_tired" : "trainer_full_fit", end);
+            }
+            if (worst.daysOut() >= LONG_LAYOFF) {
+                return pick("trainer_full_long", end, man(worst));
+            }
+            if (worst.daysOut() > 0) {
+                return pick("trainer_full_short", end, man(worst));
+            }
+            return pick("trainer_full_knocks", end);
         }
 
         private void add(int minute, int o, Voice voice, Side side, String line) {
@@ -397,10 +795,37 @@ public final class MatchVoices {
             order.add(o);
         }
 
+        /** MD-01i: a key event's line (kept by the ticker's "Key events" mode) */
+        private void addKey(int minute, int o, Voice voice, Side side, String line) {
+            lines.add(new Line(minute, voice, side, line, true));
+            order.add(o);
+        }
+
         /** the variant for this match, token and minute; never the one used last for the same token */
         private String pick(String token, int salt, Object... args) {
+            return picker.pick(token, salt, args);
+        }
+    }
+
+    /**
+     * Picks the variant of a voices line for one match: a hash of the match key, the token and a salt (the minute),
+     * never the variant used last for the same token. Pure; MD-02g's live voices of a watched match share it.
+     */
+    public static final class Picker {
+        private final String matchKey;
+        private final Function<String, String> text;
+        private final Map<String, Integer> lastVariant = new HashMap<>();
+
+        /** @param text key to template ({@code LanguageModLoader::getValue}, or one bundle in tests) */
+        public Picker(String matchKey, Function<String, String> text) {
+            this.matchKey = matchKey;
+            this.text = text;
+        }
+
+        /** The line of {@code token} ({@code voices_<token>_<n>}) with its {@code {i}} filled from {@code args}. */
+        public String pick(String token, int salt, Object... args) {
             int n = VARIANTS.getOrDefault(token, 1);
-            int v = Math.floorMod(hash(in.matchKey(), token, salt), n);
+            int v = Math.floorMod(hash(matchKey, token, salt), n);
             Integer last = lastVariant.get(token);
             if (n > 1 && last != null && last == v) {
                 v = (v + 1) % n;
@@ -411,6 +836,11 @@ public final class MatchVoices {
                 result = result.replace("{" + i + "}", String.valueOf(args[i]));
             }
             return result;
+        }
+
+        /** The plain text of a key (the unknown man). */
+        public String text(String key) {
+            return text.apply(key);
         }
     }
 }

@@ -25,6 +25,8 @@ public final class MinuteTicker {
     private final List<Goal> goals;
     private final int length;
     private float elapsed;
+    /** MATCH-02: the minute the clock stops at until {@link #release()} (the change of ends); -1: none */
+    private int holdAt = -1;
 
     public MinuteTicker(List<Goal> goals) {
         this.goals = new ArrayList<>(goals != null ? goals : List.of());
@@ -33,11 +35,37 @@ public final class MinuteTicker {
         this.length = Math.max(MINUTES, last);
     }
 
-    /** Lets {@code seconds} of real time pass. */
+    /** Lets {@code seconds} of real time pass (never past a hold). */
     public void advance(float seconds) {
         if (seconds > 0) {
-            elapsed = Math.min(SECONDS, elapsed + seconds);
+            float cap = holdAt >= 0 ? Math.min(SECONDS, holdAt * SECONDS / length) : SECONDS;
+            elapsed = Math.max(elapsed, Math.min(cap, elapsed + seconds));
         }
+    }
+
+    /** MATCH-02: the clock stops at {@code minute} until {@link #release()} (a skip still ends the match). */
+    public void holdAt(int minute) {
+        holdAt = minute;
+    }
+
+    /** MATCH-02: the hold is lifted; the clock runs on. */
+    public void release() {
+        holdAt = -1;
+    }
+
+    /** MATCH-02: true while the clock stands at its hold minute. */
+    public boolean held() {
+        return holdAt >= 0 && !finished() && minute() >= holdAt;
+    }
+
+    /** Real seconds passed on this ticker (MATCH-02: a ticker rebuilt after the interval word starts from here). */
+    public float elapsed() {
+        return elapsed;
+    }
+
+    /** MATCH-02: the clock starts from {@code seconds} already passed (a ticker rebuilt at the change of ends). */
+    public void resumeFrom(float seconds) {
+        elapsed = Math.max(0, Math.min(SECONDS, seconds));
     }
 
     /** One press: straight to the final whistle. */

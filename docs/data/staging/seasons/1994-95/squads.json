@@ -1,0 +1,232 @@
+[
+  {
+    "club": "everton",
+    "players": [
+      "neville-southall-1958",
+      "gary-ablett-1965",
+      "dave-watson-1961",
+      "matt-jackson-1971",
+      "graham-stuart-1970",
+      "joe-parkinson-1971",
+      "barry-horne-1962",
+      "david-unsworth-1973",
+      "anders-limpar-1965",
+      "paul-rideout-1964",
+      "andy-hinchcliffe-1969",
+      "duncan-ferguson-1971",
+      "daniel-amokachi-1972",
+      "jason-kearton-1969"
+    ],
+    "ground": "goodison-park",
+    "notes": "R-231: the 1994-95 FA Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1995_FA_Cup_final."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "peter-schmeichel-1963",
+      "gary-neville-1975",
+      "steve-bruce-1960",
+      "gary-pallister-1965",
+      "denis-irwin-1965",
+      "roy-keane-1971",
+      "nicky-butt-1975",
+      "paul-ince-1967",
+      "lee-sharpe-1971",
+      "brian-mcclair-1963",
+      "mark-hughes-1963",
+      "ryan-giggs-1973",
+      "paul-scholes-1974",
+      "gary-walsh-1968"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-231: the 1994-95 FA Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1995_FA_Cup_final."
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "keith-branagan-1966",
+      "scott-green-1970",
+      "mark-seagraves-1966",
+      "alan-stubbs-1971",
+      "jimmy-phillips-1966",
+      "david-lee-1967",
+      "richard-sneekes-1968",
+      "jason-mcateer-1971",
+      "alan-thompson-1973",
+      "mixu-paatelainen-1967",
+      "john-mcginlay-1964",
+      "gu-ni-bergsson-1965",
+      "aidan-davison-1968",
+      "mark-patterson-1965"
+    ],
+    "ground": "burnden-park",
+    "notes": "R-231: the 1994-95 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1995_Football_League_Cup_final."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "david-james-1970",
+      "rob-jones-1971",
+      "phil-babb-1970",
+      "john-scales-1966",
+      "neil-ruddock-1968",
+      "stig-inge-bjornebye-1969",
+      "john-barnes-1963",
+      "jamie-redknapp-1973",
+      "steve-mcmanaman-1972",
+      "ian-rush-1961",
+      "robbie-fowler-1975",
+      "alec-chamberlain-1964",
+      "mark-walters-1964",
+      "michael-thomas-1967"
+    ],
+    "ground": "anfield",
+    "notes": "R-231: the 1994-95 League Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1995_Football_League_Cup_final."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "david-seaman-1963",
+      "tony-adams-1966",
+      "andy-linighan-1962",
+      "martin-keown-1966",
+      "lee-dixon-1964",
+      "ray-parlour-1973",
+      "stefan-schwarz-1969",
+      "nigel-winterburn-1963",
+      "paul-merson-1968",
+      "john-hartson-1975",
+      "ian-wright-1963",
+      "steve-morrow-1970",
+      "david-hillier-1969",
+      "eddie-mcgoldrick-1965",
+      "chris-kiwomya-1969",
+      "vince-bartram-1968"
+    ],
+    "ground": "highbury",
+    "notes": "R-231: the 1994-95 Cup Winners' Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1995_UEFA_Cup_Winners%27_Cup_final."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "pat-bonner-1865",
+      "tosh-mckinlay-1964",
+      "mark-mcnally-1971",
+      "tom-boyd-1965",
+      "peter-grant-1965",
+      "paul-mcstay-1964",
+      "brian-mclaughlin-1865",
+      "john-collins-1968",
+      "simon-donnelly-1974",
+      "gordon-marshall-1964",
+      "phil-o-donnell-1972",
+      "willie-falconer-1966"
+    ],
+    "ground": "celtic-park-1892",
+    "notes": "R-234: the XI and substitutes of the Celtic 1-0 Airdrieonians Scottish Cup final staged for 1995-05-27 (only men a page places in that match with a staged id; foreign-born men are not staged as people, see the event)."
+  },
+  {
+    "club": "airdrieonians",
+    "players": [
+      "john-martin-1958",
+      "sandy-stewart-1965",
+      "jimmy-sandison-1965",
+      "graham-hay-1965",
+      "paul-jack-1965",
+      "jimmy-boyle-1972",
+      "kenny-black-1963",
+      "paul-harvey-1865",
+      "steve-cooper-1964",
+      "andy-smith-1968",
+      "alan-lawrence-1962",
+      "willie-mcculloch-1948",
+      "jim-mcintyre-1972",
+      "tony-smith-1973"
+    ],
+    "ground": "broomfield-park",
+    "notes": "R-234: the XI and substitutes of the Celtic 1-0 Airdrieonians Scottish Cup final staged for 1995-05-27 (only men a page places in that match with a staged id; foreign-born men are not staged as people, see the event)."
+  },
+  {
+    "club": "ajax-amsterdam",
+    "players": [
+      "edwin-van-der-sar-1970",
+      "michael-reiziger-1865",
+      "danny-blind-1961",
+      "frank-rijkaard-1962",
+      "frank-de-boer-1970",
+      "clarence-seedorf-1865",
+      "finidi-george-1971",
+      "edgar-davids-1865",
+      "ronald-de-boer-1970",
+      "jari-litmanen-1865",
+      "marc-overmars-1973",
+      "nwankwo-kanu-1865",
+      "patrick-kluivert-1865"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (champions-league-final-ajax-milan); only men a page places in the match, see the events."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "sebastiano-rossi-1865",
+      "christian-panucci-1865",
+      "paolo-maldini-1968",
+      "demetrio-albertini-1865",
+      "alessandro-costacurta-1966",
+      "franco-baresi-1960",
+      "roberto-donadoni-1963",
+      "marcel-desailly-1865",
+      "daniele-massaro-1961",
+      "zvonimir-boban-1865",
+      "marco-simone-1969",
+      "gianluigi-lentini-1969",
+      "stefano-eranio-1966"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (champions-league-final-ajax-milan); only men a page places in the match, see the events."
+  },
+  {
+    "club": "parma-calcio-1913",
+    "players": [
+      "luca-bucci-1969",
+      "lorenzo-minotti-1967",
+      "roberto-sensini-1966",
+      "fernando-couto-1969",
+      "luigi-apolloni-1967",
+      "dino-baggio-1971",
+      "antonio-benarrivo-1968",
+      "gabriele-pin-1962",
+      "alberto-di-chiara-1964",
+      "gianfranco-zola-1966",
+      "faustino-asprilla-1969",
+      "roberto-mussi-1963",
+      "stefano-fiore-1975",
+      "massimo-susic-1967",
+      "massimo-crippa-1965",
+      "marcello-castellini-1973"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (uefa-cup-final-first-leg-parma-juventus, uefa-cup-final-second-leg-juventus-parma); only men a page places in the match, see the events."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "michelangelo-rampulla-1865",
+      "luca-fusi-1963",
+      "massimo-carrera-1964",
+      "alessio-tacchinardi-1865",
+      "robert-jarni-1968",
+      "angelo-di-livio-1865",
+      "paulo-sousa-1865",
+      "didier-deschamps-1968",
+      "roberto-baggio-1967",
+      "gianluca-vialli-1964",
+      "fabrizio-ravanelli-1968",
+      "giancarlo-marocchi-1965",
+      "alessandro-del-piero-1865",
+      "angelo-peruzzi-1865",
+      "moreno-torricelli-1865",
+      "ciro-ferrara-1967",
+      "sergio-porrini-1865"
+    ],
+    "notes": "R-236: the XI and used substitutes of the final(s) staged for this season (uefa-cup-final-first-leg-parma-juventus, uefa-cup-final-second-leg-juventus-parma); only men a page places in the match, see the events."
+  }
+]

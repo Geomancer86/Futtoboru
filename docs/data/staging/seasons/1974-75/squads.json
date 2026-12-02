@@ -1,0 +1,219 @@
+[
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "miguel-reina-1946",
+      "francisco-melo-1865",
+      "ramon-heredia-1951",
+      "domingo-benegas-1946",
+      "jose-luis-capon-1948",
+      "eusebio-bejarano-1948",
+      "alberto-fernandez-1865",
+      "adelardo-1865",
+      "javier-irureta-1948",
+      "jose-eulogio-garate-1944",
+      "ruben-ayala-1950",
+      "heraldo-bezerra-1946",
+      "jose-pacheco-1865",
+      "francisco-aguilar-1865",
+      "ignacio-salcedo-1947"
+    ],
+    "notes": "R-193: men printed in the XI or as substitutes of Intercontinental Cup 1974, first leg (not a full club squad). Season key follows the club's own season (1974-75). R-193: men printed in the XI or as substitutes of Intercontinental Cup 1974, second leg (not a full club squad). Season key follows the club's own season (1974-75)."
+  },
+  {
+    "club": "west-ham-united",
+    "players": [
+      "mervyn-day-1955",
+      "john-mcdowell-1865",
+      "frank-lampard-1948",
+      "billy-bonds-1946",
+      "tommy-taylor-1951",
+      "kevin-lock-1953",
+      "billy-jennings-1952",
+      "graham-paddon-1950",
+      "alan-taylor-1953",
+      "trevor-brooking-1948",
+      "pat-holland-1950",
+      "bobby-gould-1946"
+    ],
+    "ground": "boleyn-ground-upton-park",
+    "notes": "R-198: the XI and named substitutes of the FA Cup final 1975 (West Ham United) as printed on https://en.wikipedia.org/wiki/1975_FA_Cup_final."
+  },
+  {
+    "club": "fulham",
+    "players": [
+      "peter-mellor-1947",
+      "john-cutbush-1949",
+      "john-fraser-1953",
+      "alan-mullery-1941",
+      "john-lacy-1951",
+      "bobby-moore-1941",
+      "john-mitchell-1952",
+      "jimmy-conway-1946",
+      "viv-busby-1949",
+      "alan-slough-1947",
+      "les-barrett-1947",
+      "barry-lloyd-1949"
+    ],
+    "ground": "craven-cottage",
+    "notes": "R-198: the XI and named substitutes of the FA Cup final 1975 (Fulham) as printed on https://en.wikipedia.org/wiki/1975_FA_Cup_final."
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "jim-cumbes-1944",
+      "john-robson-1950",
+      "charlie-aitken-1942",
+      "ian-ross-1947",
+      "chris-nicholl-1946",
+      "bobby-mcdonald-1955",
+      "ray-graydon-1947",
+      "brian-little-1953",
+      "keith-leonard-1950",
+      "chico-hamilton-1865",
+      "frank-carrodus-1949",
+      "alun-evans-1949"
+    ],
+    "ground": "villa-park",
+    "notes": "R-198: the XI and named substitutes of the League Cup final 1975 (Aston Villa) as printed on https://en.wikipedia.org/wiki/1975_Football_League_Cup_final."
+  },
+  {
+    "club": "norwich-city",
+    "players": [
+      "kevin-keelan-1941",
+      "mel-machin-1945",
+      "colin-sullivan-1951",
+      "peter-morris-1943",
+      "duncan-forbes-1941",
+      "dave-stringer-1944",
+      "johnny-miller-1950",
+      "ted-macdougall-1947",
+      "phil-boyer-1949",
+      "colin-suggett-1948",
+      "tony-powell-1947",
+      "billy-steele-1865"
+    ],
+    "notes": "R-198: the XI and named substitutes of the League Cup final 1975 (Norwich City) as printed on https://en.wikipedia.org/wiki/1975_Football_League_Cup_final."
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "david-stewart-1947",
+      "paul-reaney-1944",
+      "paul-madeley-1944",
+      "norman-hunter-1943",
+      "frank-gray-1954",
+      "peter-lorimer-1946",
+      "billy-bremner-1942",
+      "johnny-giles-1940",
+      "terry-yorath-1950",
+      "allan-clarke-1946",
+      "joe-jordan-1951",
+      "glan-letheren-1956",
+      "trevor-cherry-1948",
+      "peter-hampton-1954",
+      "eddie-gray-1948",
+      "duncan-mckenzie-1950"
+    ],
+    "ground": "elland-road",
+    "notes": "R-198: the XI and named substitutes of the European Cup final 1975 (Leeds United) as printed on https://en.wikipedia.org/wiki/1975_European_Cup_final."
+  },
+  {
+    "club": "fc-bayern-muenchen",
+    "players": [
+      "sepp-maier-1944",
+      "bernd-durnberger-1953",
+      "hans-georg-schwarzenbeck-1948",
+      "franz-beckenbauer-1945",
+      "bjorn-andersson-1951",
+      "rainer-zobel-1948",
+      "conny-torstensson-1949",
+      "franz-roth-1946",
+      "uli-hoeness-1952",
+      "gerd-muller-1945",
+      "jupp-kapellmann-1949",
+      "klaus-wunder-1950",
+      "sepp-wei-1952",
+      "karl-heinz-rummenigge-1955",
+      "bernd-forster-1956",
+      "hugo-robl-1865"
+    ],
+    "notes": "R-198: the XI and named substitutes of the European Cup final 1975 (Bayern Munich) as printed on https://en.wikipedia.org/wiki/1975_European_Cup_final."
+  },
+  {
+    "club": "dynamo-kyiv",
+    "players": [
+      "yevhen-rudakov-1942",
+      "anatoliy-konkov-1949",
+      "viktor-matviyenko-1948",
+      "mykhaylo-fomenko-1948",
+      "stefan-reshko-1947",
+      "volodymyr-troshkin-1947",
+      "vladimir-muntyan-1946",
+      "volodymyr-onyshchenko-1949",
+      "viktor-kolotov-1949",
+      "leonid-buryak-1953",
+      "oleg-blokhin-1952"
+    ],
+    "notes": "R-201: Valeriy Lobanovskyi; XI of the 1975 Cup Winners' Cup final (3-0 v Ferencvaros, Basel, 14 May 1975; Kolotov captain); no substitutes printed. Event press-1975-0514-european-cup-winners-cup-final-1974-75-dynamo-kyiv-v-ferencvaros."
+  },
+  {
+    "club": "ferencvarosi-tc",
+    "players": [
+      "istvan-geczi-1944",
+      "gyozo-martos-1949",
+      "miklos-pataki-1944",
+      "istvan-megyesi-1949",
+      "istvan-juhasz-1945",
+      "tibor-rab-1955",
+      "ferenc-szabo-1865",
+      "tibor-nyilasi-1955",
+      "janos-mate-1948",
+      "jozsef-mucha-1951",
+      "istvan-magyar-1955",
+      "tibor-onhausz-1955"
+    ],
+    "notes": "R-201: Jeno Dalnoki; XI of the 1975 Cup Winners' Cup final (lost 0-3 to Dynamo Kyiv, Basel; Geczi captain); Tibor Onhausz on for Nyilasi 60'. Event press-1975-0514-european-cup-winners-cup-final-1974-75-dynamo-kyiv-v-ferencvaros."
+  },
+  {
+    "club": "borussia-monchengladbach",
+    "players": [
+      "wolfgang-kleff-1946",
+      "berti-vogts-1946",
+      "ulrich-surau-1952",
+      "hans-jurgen-wittkamp-1947",
+      "rainer-bonhof-1952",
+      "uli-stielike-1954",
+      "allan-simonsen-1952",
+      "herbert-wimmer-1944",
+      "henning-jensen-1949",
+      "dietmar-danner-1950",
+      "christian-kulik-1952",
+      "karl-del-haye-1955",
+      "frank-schaffer-1952",
+      "hans-klinkhammer-1953",
+      "horst-koppel-1948",
+      "jupp-heynckes-1945"
+    ],
+    "notes": "R-201: Hennes Weisweiler; men of the two 1975 UEFA Cup final XIs and substitutes (0-0 at Dusseldorf 7 May, 5-1 at Enschede 21 May 1975; Vogts captain). Event press-1975-0521-uefa-cup-final-1974-75-borussia-monchengladbach-v-twente."
+  },
+  {
+    "club": "twente",
+    "players": [
+      "volkmar-gross-1948",
+      "kees-van-ierssel-1945",
+      "epi-drost-1945",
+      "jaap-bos-1865",
+      "frans-thijssen-1952",
+      "niels-overweg-1948",
+      "kick-van-der-vall-1946",
+      "kalle-oranen-1865",
+      "jan-jeuring-1865",
+      "theo-pahlplatz-1947",
+      "johan-zuidema-1948",
+      "eddy-achterberg-1947",
+      "arnold-muhren-1951"
+    ],
+    "notes": "R-201: Antoine Kohn; men of the two 1975 UEFA Cup final XIs and substitutes (lost 0-5 on aggregate to Gladbach; Epi Drost captain). Event press-1975-0521-uefa-cup-final-1974-75-borussia-monchengladbach-v-twente."
+  }
+]

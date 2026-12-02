@@ -1,0 +1,63 @@
+[
+  {
+    "club": "dresdner-sc",
+    "players": [
+      "willibald-kress-1906",
+      "fritz-belger-1914",
+      "heinz-hempel-1918",
+      "herbert-pohl-1916",
+      "walter-dzur-1919",
+      "helmut-schubert-1916",
+      "rudi-voigtmann-1921",
+      "helmut-schon-1915",
+      "fritz-machate-1916",
+      "richard-hofmann-1906",
+      "heinrich-schaffer-1917"
+    ],
+    "notes": "R-143: XI of the German championship final of 1944-06-18 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1943/44). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "lsv-hamburg",
+    "players": [
+      "willy-jurissen-1912",
+      "karl-miller-1913",
+      "reinhold-munzenberg-1909",
+      "walter-ochs-1912",
+      "heinrich-gartner-1918",
+      "robert-gebhardt-1920",
+      "fritz-zahn-1919",
+      "heinz-muhle-1920",
+      "willi-gornick-1916",
+      "ludwig-janda-1919",
+      "jakob-lotz-1918",
+      "reinhard-heinrich-1913"
+    ],
+    "notes": "R-143: XI of the German championship final of 1944-06-18 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1943/44) and XI of the Tschammerpokal final of 1943-10-31 (https://de.wikipedia.org/wiki/Tschammerpokal_1943). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "first-vienna-fc",
+    "players": [
+      "hans-schwarzer-1865",
+      "otto-kaller-1907",
+      "karl-bortoli-1912",
+      "gottfried-grobel-1865",
+      "ernst-sabeditsch-1920",
+      "richard-dorfel-1911",
+      "franz-holeschofsky-1865",
+      "karl-decker-1921",
+      "richard-fischer-1917",
+      "rudolf-noack-1913",
+      "franz-widhalm-1865"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1943-10-31 (https://de.wikipedia.org/wiki/Tschammerpokal_1943). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "valencia-cf",
+    "players": [
+      "edmundo-suarez-1916",
+      "ignacio-eizaguirre-1920"
+    ],
+    "ground": "mestalla-valencia",
+    "notes": "R-147: top scorer and Zamora Trophy of 1943-44 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1943%E2%80%9344_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  }
+]

@@ -54,7 +54,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * retained; terms sent are answered the next day by a seeded draw ({@link ContractTerms#acceptChance}).</li>
  * <li><b>1 May</b>, the rollover: every club's engagements of the season that ended are settled. The manager's marks
  * count for his club (undecided men are decided by the committee; terms not yet answered are answered now); every
- * other club's committee retains and offers by its own seeded rule ({@link #committeeDecides}). A man who accepts
+ * other club decides through the same advice ({@link AiRetainedList}, RET-02g: its trainer or its committee by the
+ * committee's confidence). A man who accepts
  * gets a new one-season engagement; the others become free agents (before 1893-94 a man not re-engaged may join any
  * club). Then every club short of men (fewer than its band's minimum, or no 2-3-5) signs free agents, best first and
  * by the line it lacks, or a local man when the pool has none, so every club can field eleven.</li>
@@ -174,6 +175,44 @@ public class ContractManager {
         return RetainedListState.of(runningSeason(g), g.getGameDate().toLocalDate());
     }
 
+    /**
+     * RET-02e (RETAINED_LIST.md 3.3): the settled summary of the club's list, from 1 May until the next list opens:
+     * after the rollover the record it kept (the close-season letter's lines); between 30 April and a rollover that
+     * waits on a vote, the list as it stands (answers given, men let go, men the committee still settles).
+     *
+     * @return the summary, or null while the list is open or nothing was settled for this club
+     */
+    public com.rndmodgames.futtoboru.data.RetainedSettlement settledSummary(Club club) {
+        SaveGame g = game();
+        if (club == null || g == null || g.getGameDate() == null) {
+            return null;
+        }
+        int running = runningSeason(g);
+        RetainedListState state = retainedListState();
+        if (state == RetainedListState.SETTLED) {
+            com.rndmodgames.futtoboru.data.RetainedSettlement live =
+                    new com.rndmodgames.futtoboru.data.RetainedSettlement(club.getId(), running + 1);
+            for (PlayerContract c : endingContracts(club)) {
+                String name = name(playerOf(club, c));
+                if (c.getAnswer() == PlayerContract.Answer.ACCEPTED) {
+                    live.getStayed().add(replyLine(name, c));
+                } else if (c.getRetain() == PlayerContract.Retain.NOT_RETAINED
+                        || c.getAnswer() == PlayerContract.Answer.DECLINED) {
+                    live.getLeft().add(settledLine(name, c, false));
+                } else {
+                    live.getPending().add(LanguageModLoader.format("retained_settled_pending", name));
+                }
+            }
+            return live;
+        }
+        com.rndmodgames.futtoboru.data.RetainedSettlement kept = g.getRetainedSettlement();
+        if (state == RetainedListState.CLOSED && kept != null && kept.getSeason() == running
+                && club.getId() != null && club.getId().equals(kept.getClub())) {
+            return kept;
+        }
+        return null;
+    }
+
     // ------------------------------------------------------------------------------------------- the manager
 
     /** The engagements of the club's men that end this season, by player id. */
@@ -285,6 +324,8 @@ public class ContractManager {
         c.setAnswer(null);
         c.setOfferSentDate(null);
         c.setRefusalReason(null);
+        c.setRefusalShillings(null);
+        c.setRefusalClub(null);
         return true;
     }
 
@@ -314,6 +355,8 @@ public class ContractManager {
         c.setAnswer(null);
         c.setOfferSentDate(null);
         c.setRefusalReason(null);
+        c.setRefusalShillings(null);
+        c.setRefusalClub(null);
         return more;
     }
 
@@ -394,14 +437,33 @@ public class ContractManager {
      */
     private void answer(Club club, Player p, PlayerContract c, int season, LocalDate today) {
         ContractBand band = bandOf(club, season + 1);
-        int age = ContractTerms.age(p, today);
         BigDecimal asking = ContractTerms.askingWage(p, band, today);
-        double chance = ContractTerms.acceptChance(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking, age);
+        // RET-02f: the one function the terms panel's word reads too (how he was treated moves it)
+        ContractTerms.Odds odds = ContractTerms.odds(game(), club, p, c, asking, today);
         RandomSource rng = random().fork("contracts:answer:" + season + ":" + c.getPlayerId());
-        c.setAnswer(ContractTerms.accepts(chance, rng) ? PlayerContract.Answer.ACCEPTED : PlayerContract.Answer.DECLINED);
-        // RET-01: why he said no, for the retained list
-        c.setRefusalReason(c.getAnswer() == PlayerContract.Answer.DECLINED
-                ? ContractTerms.refusalReason(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking) : null);
+        c.setAnswer(ContractTerms.accepts(odds.chance(), rng) ? PlayerContract.Answer.ACCEPTED
+                : PlayerContract.Answer.DECLINED);
+        // RET-01 / RET-02f: why he said no (the largest term against him), for the row and the letter
+        c.setRefusalReason(c.getAnswer() == PlayerContract.Answer.DECLINED ? refusalCause(c, odds, band) : null);
+        c.setRefusalClub(ContractTerms.REFUSED_ELSEWHERE.equals(c.getRefusalReason()) ? odds.courtedBy() : null);
+        // RET-02e: the sum he named, kept so the row says what the letter said on any later day
+        int more = ContractTerms.REFUSED_WAGE.equals(c.getRefusalReason())
+                ? ContractTerms.wantsMore(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking) : 0;
+        c.setRefusalShillings(more > 0 ? more : null);
+    }
+
+    /**
+     * RET-02f: the reason a refusal gives: a professional who declines a second time with the wage offered at the
+     * band's ceiling will not stay on any terms the club can pay; otherwise the largest term against him.
+     */
+    static String refusalCause(PlayerContract c, ContractTerms.Odds odds, ContractBand band) {
+        if (!c.isAmateur() && c.getOffers() >= 2 && band != null) {
+            int ceiling = ContractBand.shillings(band.getSeasonWageMax());
+            if (ceiling > 0 && ContractBand.shillings(RetainedTerms.offeredWage(c)) >= ceiling) {
+                return ContractTerms.REFUSED_WILL_NOT_STAY;
+            }
+        }
+        return odds.cause();
     }
 
     // ------------------------------------------------------------------------------------------- the rollover
@@ -411,7 +473,13 @@ public class ContractManager {
         final List<String> stayed = new ArrayList<>();
         final List<String> left = new ArrayList<>();
         final List<String> signed = new ArrayList<>();
+        /** RET-02g: the men other clubs let go, with the club's name (for "Not retained elsewhere") */
+        final List<AiRetainedList.Choice> elsewhere = new ArrayList<>();
+        final java.util.Map<AiRetainedList.Choice, String> elsewhereClub = new IdentityHashMap<>();
     }
+
+    /** RET-02g: the notable men other clubs let go named in the close-season letter (placeholder, D30) */
+    static final int NOTABLE_ELSEWHERE = 5;
 
     /**
      * Settles every club's engagements of {@code season} and starts {@code season + 1}'s (see the class comment).
@@ -447,7 +515,26 @@ public class ContractManager {
                     c.clearRetainedList(); // a manager who left the club: his marks no longer count
                 }
             }
-            committeeDecides(club, ending, season, day);
+            // RET-02e: the men the secretary left undecided are the committee's to settle (named so in the summary)
+            Set<PlayerContract> byCommittee = Collections.newSetFromMap(new IdentityHashMap<>());
+            for (PlayerContract c : ending) {
+                if (c.getRetain() == null) {
+                    byCommittee.add(c);
+                }
+            }
+            // RET-02g: the advice on the list as the secretary left it, for the committee's memory (no draws)
+            List<RetainedAdvice.Advice> advice = null;
+            if (managed) {
+                advice = RetainedAdvice.forClub(g, random(), club, season, day);
+                committeeDecides(club, ending, season, day);
+            } else {
+                // RET-02g: an AI club decides through the same advice (trainer or committee by confidence)
+                AiRetainedList.Decision decision = AiRetainedList.decide(g, random(), club, ending, season, day);
+                for (AiRetainedList.Choice choice : decision.letGo()) {
+                    summary.elsewhere.add(choice);
+                    summary.elsewhereClub.put(choice, club.getName());
+                }
+            }
 
             ContractBand band = bandOf(club, next);
             for (PlayerContract c : ending) {
@@ -467,18 +554,21 @@ public class ContractManager {
                     club.getPlayerContracts().set(club.getPlayerContracts().indexOf(c), renewed);
                     stayed++;
                     if (managed) {
-                        summary.stayed.add(LanguageModLoader.format("contracts_summary_stayed", name(p),
-                                terms(renewed)));
+                        summary.stayed.add(settledLine(name(p), c, byCommittee.contains(c)));
                     }
                 } else {
                     leave(g, club, p, c);
                     releasedBy.put(p, club);
                     left++;
                     if (managed) {
-                        summary.left.add(LanguageModLoader.format(c.getRetain() == PlayerContract.Retain.RETAINED
-                                ? "contracts_summary_declined" : "contracts_summary_not_retained", name(p)));
+                        summary.left.add(settledLine(name(p), c, byCommittee.contains(c)));
                     }
                 }
+            }
+            if (advice != null) {
+                // RET-02g: a decision against the advice that turned out badly is remembered
+                RetainedMemory.atRollover(club.getCommittee(), advice, byCommittee, now != null ? now : start,
+                        ContractCalendar.retainedListOpens(next).atStartOfDay());
             }
             // the season's money starts again from nothing (the Finances screen's "this season")
             club.setSeasonIncome(BigDecimal.ZERO);
@@ -507,13 +597,45 @@ public class ContractManager {
                     GameScreenId.SIGNING_PROPOSAL, proposal.getReplyBy().toLocalDate());
         }
         if (mine != null && containsSame(settled, mine)) {
+            // RET-02e: the settled summary of the retained list shows the same lines as the letter until next April
+            com.rndmodgames.futtoboru.data.RetainedSettlement record =
+                    new com.rndmodgames.futtoboru.data.RetainedSettlement(mine.getId(), next);
+            record.getStayed().addAll(summary.stayed);
+            record.getLeft().addAll(summary.left);
+            g.setRetainedSettlement(record);
             String none = LanguageModLoader.getValue("contracts_summary_none");
             letter(mine, MESSAGE_CLOSE_SEASON,
                     LanguageModLoader.format("contracts_close_season_title", ContractCalendar.seasonName(next)),
                     LanguageModLoader.format("contracts_close_season_body", ContractCalendar.seasonName(next),
-                            lines(summary.stayed, none), lines(summary.left, none), lines(summary.signed, none)),
+                            lines(summary.stayed, none), lines(summary.left, none), lines(summary.signed, none),
+                            lines(notRetainedElsewhere(g, mine, summary), none)),
                     true);
         }
+    }
+
+    /**
+     * RET-02g: the close-season letter's "Not retained elsewhere": the men other clubs let go that the player's club
+     * rates best among those still free (its judges' estimates, SCT-03; ties by id), at most {@link #NOTABLE_ELSEWHERE}, each with the
+     * reason the voice his club followed gave.
+     */
+    private List<String> notRetainedElsewhere(SaveGame g, Club mine, Summary summary) {
+        List<AiRetainedList.Choice> men = new ArrayList<>();
+        for (AiRetainedList.Choice c : summary.elsewhere) {
+            if (containsSame(g.getFreeAgents(), c.advice().player())) {
+                men.add(c); // still free once the clubs have signed theirs
+            }
+        }
+        ClubJudges judges = ClubJudges.of(g, mine, random());
+        men.sort(Comparator.comparingDouble((AiRetainedList.Choice c) -> -judges.clubAbility(c.advice().player()))
+                .thenComparing(c -> idOf(c.advice().player()), Comparator.nullsLast(Comparator.naturalOrder())));
+        List<String> out = new ArrayList<>();
+        for (AiRetainedList.Choice c : men.subList(0, Math.min(NOTABLE_ELSEWHERE, men.size()))) {
+            Player p = c.advice().player();
+            out.add(AdviceWords.elsewhere(name(p),
+                    p.getPosition() != null ? LanguageModLoader.getValue(p.getPosition().labelKey()) : "",
+                    summary.elsewhereClub.get(c), c));
+        }
+        return out;
     }
 
     /**
@@ -537,7 +659,7 @@ public class ContractManager {
     }
 
     /**
-     * A committee's retained list for the men it has not decided (all of them at an AI club): {@link CommitteeView}
+     * A committee's retained list for the men the secretary has not decided (the player's club): {@link CommitteeView}
      * (RET-02b), the same view the committee's advice on the retained list shows, applied to the undecided men.
      */
     void committeeDecides(Club club, List<PlayerContract> ending, int season, LocalDate day) {
@@ -1031,20 +1153,88 @@ public class ContractManager {
         return LanguageModLoader.format("contracts_terms", Money.format(c.getWeeklyWage()));
     }
 
-    private static String replyLine(Player p, PlayerContract c) {
-        if (c.getAnswer() == PlayerContract.Answer.ACCEPTED) {
-            String offered;
-            if (c.isAmateur()) {
-                offered = LanguageModLoader.getValue("contracts_terms_amateur_short");
-            } else if (c.getOfferedSummerWage() != null && c.getOfferedSummerWage().signum() > 0) {
-                offered = LanguageModLoader.format("contracts_terms_summer", Money.format(c.getOfferedWage()),
-                        Money.format(c.getOfferedSummerWage()));
-            } else {
-                offered = LanguageModLoader.format("contracts_terms", Money.format(c.getOfferedWage()));
-            }
-            return LanguageModLoader.format("contracts_reply_accepted", name(p), offered);
+    /** RET-02f: the sentence of each reason with no sum or club in it */
+    static final java.util.Map<String, String> REFUSAL_KEYS = java.util.Map.of(
+            ContractTerms.REFUSED_SPIRITS, "retained_answer_declined_spirits",
+            ContractTerms.REFUSED_PLACE, "retained_answer_declined_place",
+            ContractTerms.REFUSED_SUMMER, "retained_answer_declined_summer",
+            ContractTerms.REFUSED_WILL_NOT_STAY, "retained_answer_declined_will_not_stay");
+
+    /**
+     * RET-02e (RETAINED_LIST.md 5): the sentence of a man's answer to the terms sent, reason first, the one function
+     * the replies letter, the retained list's row and the settled summary all use: "Holmes declines: he wants 5s more
+     * a week.", "Ross declines though the terms are fair: he has terms from another club.", "Brown accepts: 30s a
+     * week, 15s in summer.". Built from what the engagement holds (his answer, the terms offered, the refusal reason
+     * and the sum he named, the club whose terms he has), so it reads the same on any day. RET-02f adds his spirits,
+     * his place, a summer cut and "he will not stay on any terms we can pay".
+     *
+     * @return the sentence, or "" while he has not answered
+     */
+    public static String replyLine(String name, PlayerContract c) {
+        if (c == null || c.getAnswer() == null) {
+            return "";
         }
-        return LanguageModLoader.format("contracts_reply_declined", name(p));
+        if (c.getAnswer() == PlayerContract.Answer.ACCEPTED) {
+            return c.isAmateur() ? LanguageModLoader.format("retained_answer_accepted_amateur", name)
+                    : LanguageModLoader.format("retained_answer_accepted", name, offeredTerms(c));
+        }
+        String reason = c.getRefusalReason();
+        if (ContractTerms.REFUSED_WAGE.equals(reason)) {
+            Integer more = c.getRefusalShillings();
+            return more != null && more > 0
+                    ? LanguageModLoader.format("retained_answer_declined_wage", name,
+                            Money.format(ContractBand.ofShillings(more)))
+                    : LanguageModLoader.format("retained_answer_declined_wage_plain", name);
+        }
+        if (ContractTerms.REFUSED_ELSEWHERE.equals(reason)) {
+            if (c.getRefusalClub() != null) { // RET-02f: another club's approach, named
+                return LanguageModLoader.format("retained_answer_declined_elsewhere_named", name, c.getRefusalClub());
+            }
+            return LanguageModLoader.format(c.isAmateur() ? "retained_answer_declined_amateur"
+                    : "retained_answer_declined_elsewhere", name);
+        }
+        String key = reason != null ? REFUSAL_KEYS.get(reason) : null; // RET-02f: spirits, place, summer cut, will not stay
+        return LanguageModLoader.format(key != null ? key : "retained_answer_declined", name);
+    }
+
+    /** {@link #replyLine(String, PlayerContract)} for a man by his full name */
+    public static String replyLine(Player p, PlayerContract c) {
+        return replyLine(name(p), c);
+    }
+
+    /**
+     * RET-02e (RETAINED_LIST.md 3.3): one man's line in the settled summary and the close-season letter: his answer
+     * ({@link #replyLine}) when terms went to him (marked when the committee chose the terms), or why he left without
+     * terms (not retained by the secretary, or let go by the committee).
+     *
+     * @param byCommittee true when the secretary left him undecided and the committee settled him
+     */
+    public static String settledLine(String name, PlayerContract c, boolean byCommittee) {
+        if (c == null) {
+            return "";
+        }
+        if (c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() != null) {
+            String answer = replyLine(name, c);
+            return byCommittee ? LanguageModLoader.format("retained_settled_committee_terms", answer) : answer;
+        }
+        return LanguageModLoader.format(byCommittee ? "retained_left_committee" : "retained_left_not_retained", name);
+    }
+
+    /** The terms offered in words: "30s a week, 15s in summer", "30s a week" or "Expenses only" */
+    public static String offeredTerms(PlayerContract c) {
+        if (c.isAmateur()) {
+            return LanguageModLoader.getValue("contracts_terms_amateur_short");
+        }
+        BigDecimal wage = c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage();
+        BigDecimal summer = c.getOfferedSummerWage() != null ? c.getOfferedSummerWage() : c.getSummerWage();
+        return summer != null && summer.signum() > 0
+                ? LanguageModLoader.format("contracts_terms_summer", Money.format(wage), Money.format(summer))
+                : LanguageModLoader.format("contracts_terms", Money.format(wage));
+    }
+
+    /** RET-02e: the full name the letters and the list use for a man */
+    public static String nameOf(Player p) {
+        return name(p);
     }
 
     private static String name(Player p) {

@@ -1,0 +1,120 @@
+[
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "rudolf-raftl-1911",
+      "stefan-wagner-1913",
+      "heribert-sperner-1915",
+      "franz-wagner-1911",
+      "leopold-gernhardt-1920",
+      "stefan-skoumal-1909",
+      "willy-fitz-1918",
+      "georg-schors-1913",
+      "franz-binder-1911",
+      "hermann-dvoracek-1920",
+      "johann-pesser-1865"
+    ],
+    "notes": "R-143: XI of the German championship final of 1941-06-22 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1940/41). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "hans-klodt-1914",
+      "hans-bornemann-1913",
+      "otto-schweisfurth-1916",
+      "bernhard-fuller-1921",
+      "otto-tibulski-1912",
+      "rudolf-gellesch-1914",
+      "herbert-burdenski-1922",
+      "fritz-szepan-1907",
+      "hermann-eppenhoff-1919",
+      "ernst-kuzorra-1905",
+      "heinz-hinz-1919"
+    ],
+    "notes": "R-143: XI of the German championship final of 1941-06-22 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1940/41). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "dresdner-sc",
+    "players": [
+      "willibald-kress-1906",
+      "karl-miller-1913",
+      "heinz-hempel-1918",
+      "herbert-pohl-1916",
+      "walter-dzur-1919",
+      "helmut-schubert-1916",
+      "emanuel-boczek-1914",
+      "heinrich-schaffer-1917",
+      "fritz-machate-1916",
+      "helmut-schon-1915",
+      "gustav-carstens-1913"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1940-12-01 (https://de.wikipedia.org/wiki/Tschammerpokal_1940). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "1-fc-nuernberg",
+    "players": [
+      "georg-kohl-1910",
+      "willi-billmann-1911",
+      "hans-uebelein-1914",
+      "georg-luber-1912",
+      "georg-kennemann-1913",
+      "heinz-carolin-1911",
+      "karl-gussner-1908",
+      "max-eiberger-1908",
+      "georg-friedel-1913",
+      "alfred-pfander-1920",
+      "willi-kund-1908"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1940-12-01 (https://de.wikipedia.org/wiki/Tschammerpokal_1940). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "pruden-sanchez-1916"
+    ],
+    "ground": "chamartin-madrid-1924",
+    "notes": "R-147: top scorer (es Pichichi) of 1940-41 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1940%E2%80%9341_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "jose-maria-echevarria-1920"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-147: Zamora Trophy of 1940-41 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1940%E2%80%9341_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "girondins-de-bordeaux",
+    "players": [
+      "andre-gerard-1911",
+      "michel-homar-1913",
+      "jaime-mancisidor-1910",
+      "nordine-ben-ali-1919",
+      "joseph-plesiak-1917",
+      "emile-rummelhardt-1914",
+      "francois-szego-1914",
+      "emmanuel-lopez-1865",
+      "santiago-urtizberea-1909",
+      "claude-pruvot-1919",
+      "henri-arnaudeau-1922"
+    ],
+    "notes": "R-146: the XI of the 1941 Coupe de France final only (1941 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1940-1941 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "sc-fives",
+    "players": [
+      "tadeusz-juszczyk-1865",
+      "roger-pollet-1865",
+      "robert-gyselinck-1865",
+      "andre-trenelle-1865",
+      "joseph-jadrejak-1918",
+      "francois-bourbotte-1913",
+      "marceau-somerlinck-1922",
+      "albert-tancre-1865",
+      "norbert-van-caeneghem-1912",
+      "marius-dudziak-1865",
+      "edouard-wawrzeniak-1865"
+    ],
+    "notes": "R-146: the XI of the 1941 Coupe de France final only (1941 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1940-1941 ; see the final event for scorers and the coach."
+  }
+]

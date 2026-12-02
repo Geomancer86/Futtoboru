@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.engine.injuries;
 import java.util.ArrayList;
 import java.util.List;
 
+import com.rndmodgames.futtoboru.data.HurtCall;
 import com.rndmodgames.futtoboru.data.InjuryKind;
 import com.rndmodgames.futtoboru.data.MatchInjury;
 import com.rndmodgames.futtoboru.data.Player;
@@ -63,23 +64,47 @@ public final class MatchInjuries {
      * {@code strengthWhileHurt} from his minute on; a carried-off man nothing while off, then as a passenger).
      */
     public static double effectiveMen(int menOnField, List<MatchInjury> injuries, InjuryRules rules) {
+        return effectiveMen(menOnField, injuries, rules, 0, MINUTES);
+    }
+
+    /**
+     * MATCH-01: men the side is worth on average over the minutes {@code (from, to]} (a half: 0-45 or 45-90), by the
+     * same rule as over the match: the loss of each hurt man counts only for the part of his spell inside the window.
+     */
+    public static double effectiveMen(int menOnField, List<MatchInjury> injuries, InjuryRules rules, int from,
+            int to) {
         double men = menOnField;
+        double span = to - from;
         for (MatchInjury i : injuries) {
             InjuryKind k = i.getKindEnum();
             if (k == null || k == InjuryKind.KNOCK) {
                 continue;
             }
             double s = rules.get(k).strengthWhileHurt;
-            int from = i.getMinute();
-            if (k == InjuryKind.PASSENGER) {
-                men -= (1 - s) * (MINUTES - from) / (double) MINUTES;
+            int hurt = i.getMinute();
+            // MATCH-03: the passenger spell (from his minute, or his return) and what the interval made of it
+            int spell = k == InjuryKind.PASSENGER ? hurt
+                    : i.getReturnedMinute() != null ? i.getReturnedMinute() : MINUTES;
+            if (k != InjuryKind.PASSENGER) {
+                men -= overlap(hurt, spell, from, to) / span;
+            }
+            HurtCall call = i.getCallEnum();
+            if (call == null) {
+                men -= (1 - s) * overlap(spell, MINUTES, from, to) / span;
             } else {
-                int back = i.getReturnedMinute() != null ? i.getReturnedMinute() : MINUTES;
-                men -= (back - from) / (double) MINUTES;
-                men -= (1 - s) * (MINUTES - back) / (double) MINUTES;
+                int half = HurtMen.HALF;
+                int end = i.getWorsenedMinute() != null ? i.getWorsenedMinute() : MINUTES;
+                men -= (1 - s) * overlap(spell, half, from, to) / span;
+                men -= (1 - HurtMen.worth(call, s)) * overlap(Math.max(spell, half), end, from, to) / span;
+                men -= overlap(Math.max(end, half), MINUTES, from, to) / span;
             }
         }
         return Math.max(0, men);
+    }
+
+    /** Minutes of {@code (a, b]} inside {@code (from, to]}. */
+    private static double overlap(int a, int b, int from, int to) {
+        return Math.max(0, Math.min(b, to) - Math.max(a, from));
     }
 
     /** True when the man was carried off and did not come back (he cannot score after it: kept simple, not at all). */

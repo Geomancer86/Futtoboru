@@ -4270,5 +4270,941 @@
     "notes": "Casseler FV; the cancelled 1904 final was set for Kassel. Population not read.",
     "lat": 51.31578,
     "lon": 9.49792
+  },
+  {
+    "id": "uccle",
+    "name": "Uccle",
+    "kind": "town",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uccle",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Brussels municipality; Stade du Vivier d'Oie (Racing Club de Bruxelles, 1902) and the Longchamps velodrome, venues of Belgium's home internationals 1904-1914. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 50.803611,
+    "lon": 4.333889
+  },
+  {
+    "id": "saint-gilles-be",
+    "name": "Saint-Gilles",
+    "kind": "town",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saint-Gilles,_Belgium",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Brussels municipality; Union Saint-Gilloise (founded 1 Nov 1897). Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 50.826667,
+    "lon": 4.345556
+  },
+  {
+    "id": "molenbeek-saint-jean",
+    "name": "Molenbeek-Saint-Jean",
+    "kind": "town",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molenbeek-Saint-Jean",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Brussels municipality; Daring Club moved here in 1920 (outside the window). Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 50.854722,
+    "lon": 4.338611
+  },
+  {
+    "id": "bruges",
+    "name": "Bruges",
+    "kind": "city",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruges",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Home of FC Brugeois (Club Brugge) and Cercle Brugge (CS Brugeois), the two clubs of the 1911 title race. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 51.208889,
+    "lon": 3.224167
+  },
+  {
+    "id": "ghent",
+    "name": "Ghent",
+    "kind": "city",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghent",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: AA La Gantoise and RC Gantois, first-division clubs of 1899-1914. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 51.053611,
+    "lon": 3.725278
+  },
+  {
+    "id": "verviers",
+    "name": "Verviers",
+    "kind": "town",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Verviers",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: CS Verviétois, a first-division club 1901-07; Belgium v Switzerland, 2 Nov 1913. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 50.583333,
+    "lon": 5.85
+  },
+  {
+    "id": "deventer",
+    "name": "Deventer",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deventer",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Home of Be Quick, later Go Ahead (founded 2 Dec 1902). Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 52.25,
+    "lon": 6.166667
+  },
+  {
+    "id": "arnhem",
+    "name": "Arnhem",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arnhem",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Vitesse, East division champion 1902-03, 1912-13 and 1913-14. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 51.983333,
+    "lon": 5.916667
+  },
+  {
+    "id": "wageningen",
+    "name": "Wageningen",
+    "kind": "town",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wageningen",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Victoria Wageningen, Go Ahead Wageningen and GVC: East champions of the 1900s. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 51.964444,
+    "lon": 5.663056
+  },
+  {
+    "id": "nijmegen",
+    "name": "Nijmegen",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nijmegen",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Quick Nijmegen, East champion 1909-10. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 51.8475,
+    "lon": 5.8625
+  },
+  {
+    "id": "enschede",
+    "name": "Enschede",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enschede",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: PW (EFC PW 1885), East champion 1898-99, 1903-06. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 52.2225,
+    "lon": 6.8925
+  },
+  {
+    "id": "dordrecht",
+    "name": "Dordrecht",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dordrecht",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: DFC; Netherlands v Belgium at the D.F.C. ground, 2 Apr 1911 and 28 Apr 1912. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 51.795833,
+    "lon": 4.678333
+  },
+  {
+    "id": "zwolle",
+    "name": "Zwolle",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zwolle",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Netherlands v Belgium at the ZAC stadium, 20 Apr 1913. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 52.516667,
+    "lon": 6.1
+  },
+  {
+    "id": "le-havre",
+    "name": "Le Havre",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q42810"
+    ],
+    "notes": "R-100: Le Havre AC; first provincial USFSA champion 1899-1900; Stade de Sanvic (1901 final replay). No census figure on Wikidata for 1901/1911.",
+    "lat": 49.494167,
+    "lon": 0.108056
+  },
+  {
+    "id": "roubaix",
+    "name": "Roubaix",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q34001",
+      "https://en.wikipedia.org/wiki/Roubaix",
+      "https://rsssf.org/tablesx/xporoobeke1911.html"
+    ],
+    "notes": "R-100: RC Roubaix (five USFSA titles 1902-08). No census figure for 1901/1911 on Wikidata. Textile city in the Nord; the Racing Club de Roubaix's Stade de l'Exposition hosted the 1911 Grand Tournoi Européen (25-29 May 1911). 1901 census 124,365 (Wikipedia).",
+    "lat": 50.69,
+    "lon": 3.181667,
+    "population": {
+      "count": 124365,
+      "year": 1901
+    }
+  },
+  {
+    "id": "tourcoing",
+    "name": "Tourcoing",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q182481"
+    ],
+    "notes": "R-100: US Tourcoing (USFSA champion 1910); 1906 and 1908 national finals played there. No census figure for 1901/1911 on Wikidata.",
+    "lat": 50.7225,
+    "lon": 3.160278
+  },
+  {
+    "id": "lille",
+    "name": "Lille",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q648"
+    ],
+    "notes": "R-100: Olympique lillois (USFSA champion 1914); 1903 and 1904 finals played in Lille. No census figure for 1901/1911 on Wikidata.",
+    "lat": 50.631944,
+    "lon": 3.0575
+  },
+  {
+    "id": "marseille",
+    "name": "Marseille",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23482"
+    ],
+    "notes": "R-100: Olympique de Marseille, Stade helvétique; 1911 USFSA final at the Huveaune. Wikidata: 491,161 in 1901 and 550,619 in 1911 (the 1911 figure is the one used).",
+    "lat": 43.296667,
+    "lon": 5.376389,
+    "population": {
+      "count": 550619,
+      "year": 1911
+    }
+  },
+  {
+    "id": "rennes",
+    "name": "Rennes",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q647"
+    ],
+    "notes": "R-100: Stade Rennais (1901); Route de Lorient ground 1912. No census figure for 1901/1911 on Wikidata.",
+    "lat": 48.114167,
+    "lon": -1.680833
+  },
+  {
+    "id": "sete",
+    "name": "Sète",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q191141"
+    ],
+    "notes": "R-100: Olympique de Cette (finalist 1914); the town was spelt Cette until 1927. No census figure for 1901/1911 on Wikidata.",
+    "lat": 43.404444,
+    "lon": 3.696667
+  },
+  {
+    "id": "rouen",
+    "name": "Rouen",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q30974"
+    ],
+    "notes": "R-100: FC rouennais (1913 finalist), Stade des Bruyeres. Wikidata gives only 106,825 for 1896 (the figure used; no 1901/1911 value).",
+    "lat": 49.443056,
+    "lon": 1.1025,
+    "population": {
+      "count": 106825,
+      "year": 1896
+    }
+  },
+  {
+    "id": "bordeaux",
+    "name": "Bordeaux",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1479"
+    ],
+    "notes": "R-100: First Trophée de France final 9 May 1907 (Étoile des Deux Lacs 8-3 FC Simiotin); VGA Médoc and AS Bons Gars Bordeaux. No census figure for 1901/1911 on Wikidata.",
+    "lat": 44.837778,
+    "lon": -0.579444
+  },
+  {
+    "id": "courbevoie",
+    "name": "Courbevoie",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q189715"
+    ],
+    "notes": "R-100: Bécon-les-Bruyeres (Courbevoie) hosted the USFSA finals of 1894, 1900, 1901 (first match), 1902. No census figure on Wikidata.",
+    "lat": 48.897222,
+    "lon": 2.252222
+  },
+  {
+    "id": "saint-ouen-sur-seine",
+    "name": "Saint-Ouen-sur-Seine",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q208889"
+    ],
+    "notes": "R-100: Red Star's Stade de Paris/Stade Bauer (24 Oct 1909); six France internationals 1911-14. Wikidata: 35,436 in 1901 and 41,904 in 1911 (the 1911 figure is the one used).",
+    "lat": 48.906944,
+    "lon": 2.333056,
+    "population": {
+      "count": 41904,
+      "year": 1911
+    }
+  },
+  {
+    "id": "colombes",
+    "name": "Colombes",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q174002"
+    ],
+    "notes": "R-100: Stade du Matin (1907); USFSA finals 1909 and 1912; France v Belgium 12 Apr 1908. No census figure on Wikidata.",
+    "lat": 48.923611,
+    "lon": 2.252222
+  },
+  {
+    "id": "maisons-alfort",
+    "name": "Maisons-Alfort",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q208314"
+    ],
+    "notes": "R-100: Charentonneau ground (CA Paris from 1905; Dewar finals 1906-1916; France v Hungary 1 Jan 1911). No census figure on Wikidata.",
+    "lat": 48.805833,
+    "lon": 2.437778
+  },
+  {
+    "id": "levallois-perret",
+    "name": "Levallois-Perret",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q166640"
+    ],
+    "notes": "R-100: Place Collange (1901 Dewar final); JA Levallois, FEC Levallois. No census figure on Wikidata.",
+    "lat": 48.893333,
+    "lon": 2.287778
+  },
+  {
+    "id": "suresnes",
+    "name": "Suresnes",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q193929"
+    ],
+    "notes": "R-100: Haras de Suresnes, Club français ground 1898-1910 (1900 Dewar final). No census figure on Wikidata.",
+    "lat": 48.871111,
+    "lon": 2.226944
+  },
+  {
+    "id": "vincennes",
+    "name": "Vincennes",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q193819"
+    ],
+    "notes": "R-100: Belle-Gabrielle pitch in the Bois de Vincennes (CA Paris from 1897); Hippodrome (1908 Dewar final). No census figure on Wikidata.",
+    "lat": 48.847778,
+    "lon": 2.439167
+  },
+  {
+    "id": "saint-raphael",
+    "name": "Saint-Raphaël",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q234281"
+    ],
+    "notes": "R-100: Stade raphaëlois, USFSA champion 1912. No census figure on Wikidata.",
+    "lat": 43.424722,
+    "lon": 6.767778
+  },
+  {
+    "id": "charenton-le-pont",
+    "name": "Charenton-le-Pont",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q212793"
+    ],
+    "notes": "R-100: Trophée de France finals 1910, 1911 and 1914. No census figure on Wikidata.",
+    "lat": 48.821389,
+    "lon": 2.411944
+  },
+  {
+    "id": "gentilly",
+    "name": "Gentilly",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q640102"
+    ],
+    "notes": "R-100: Stade de la FGSPF: France v Belgium 3 Apr 1910 and v England amateurs 22 May 1909; FGSPF final 1909. No census figure on Wikidata.",
+    "lat": 48.813333,
+    "lon": 2.344444
+  },
+  {
+    "id": "arcueil",
+    "name": "Arcueil",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q467132"
+    ],
+    "notes": "R-100: FGSPF final 1913 and Trophée de France final 1912. No census figure on Wikidata.",
+    "lat": 48.806667,
+    "lon": 2.335278
+  },
+  {
+    "id": "meudon",
+    "name": "Meudon",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q234735"
+    ],
+    "notes": "R-100: Red Star's second base after the Champ de Mars. No census figure on Wikidata.",
+    "lat": 48.8075,
+    "lon": 2.240278
+  },
+  {
+    "id": "joinville-le-pont",
+    "name": "Joinville-le-Pont",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q609134"
+    ],
+    "notes": "R-100: FC Paris ground, 1904 Dewar final (Standard AC 2-1 RC France). No census figure on Wikidata.",
+    "lat": 48.821389,
+    "lon": 2.472778
+  },
+  {
+    "id": "prague",
+    "name": "Prague",
+    "kind": "city",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prague",
+      "https://en.wikipedia.org/wiki/SK_Slavia_Prague"
+    ],
+    "notes": "Capital of Bohemia; Slavia (Vinohrady, 1892), Sparta (Vinohrady, 1893), the Bohemian Football Union (19 Oct 1901). Coordinates from the Wikipedia header; the 1890/1900 census figures were not read.",
+    "lat": 50.0875,
+    "lon": 14.42139
+  },
+  {
+    "id": "ashington",
+    "name": "Ashington",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashington_A.F.C."
+    ],
+    "notes": "R-104: Northumberland pit town; Ashington AFC, Portland Park; Third Division North 1921-29. No census or coordinates sourced."
+  },
+  {
+    "id": "durham-city",
+    "name": "Durham",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_City_A.F.C."
+    ],
+    "notes": "R-104: Durham City AFC, Kepier Haughs (1920-23) and Holiday Park; Third Division North 1921-28. No census or coordinates sourced."
+  },
+  {
+    "id": "nelson-lancashire",
+    "name": "Nelson",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nelson_F.C."
+    ],
+    "notes": "R-104: Lancashire cotton town (now Borough of Pendle); Nelson FC, Seedhill; Third Division North champions 1922-23. No census or coordinates sourced."
+  },
+  {
+    "id": "wigan",
+    "name": "Wigan",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wigan_Borough_F.C."
+    ],
+    "notes": "R-104: Wigan Borough (1920-31), Springfield Park; the rugby league town. No census or coordinates sourced."
+  },
+  {
+    "id": "birkenhead",
+    "name": "Birkenhead",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tranmere_Rovers_F.C."
+    ],
+    "notes": "R-104: Tranmere Rovers, Prenton Park (Tranmere was a township absorbed into Birkenhead). No census or coordinates sourced."
+  },
+  {
+    "id": "rochdale",
+    "name": "Rochdale",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rochdale_A.F.C."
+    ],
+    "notes": "R-104: Rochdale AFC, Spotland (opened 1920). No census or coordinates sourced."
+  },
+  {
+    "id": "southport",
+    "name": "Southport",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southport_F.C."
+    ],
+    "notes": "R-104: Southport FC (Southport Central 1888 -> Vulcan 1918 -> Southport 1921), Haig Avenue from 1905-06. No census or coordinates sourced."
+  },
+  {
+    "id": "stalybridge",
+    "name": "Stalybridge",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stalybridge_Celtic_F.C."
+    ],
+    "notes": "R-104: Stalybridge Celtic, Bower Fold; Third Division North 1921-23. No census or coordinates sourced."
+  },
+  {
+    "id": "barrow-in-furness",
+    "name": "Barrow-in-Furness",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barrow_A.F.C."
+    ],
+    "notes": "R-104: Barrow AFC, Holker Street from 1909 (the shipbuilding town on the Furness peninsula, then Lancashire). No census or coordinates sourced."
+  },
+  {
+    "id": "halifax",
+    "name": "Halifax",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halifax_Town_A.F.C."
+    ],
+    "notes": "R-104: Halifax Town, The Shay from 1921. No census or coordinates sourced."
+  },
+  {
+    "id": "hartlepool",
+    "name": "Hartlepool",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hartlepool_United_F.C."
+    ],
+    "notes": "R-104: Hartlepools United, Victoria Ground; the club represented both West Hartlepool and old Hartlepool. No census or coordinates sourced."
+  },
+  {
+    "id": "swansea",
+    "name": "Swansea",
+    "kind": "town",
+    "area": "glamorgan",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swansea_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/Swansea",
+      "https://en.wikipedia.org/wiki/Vetch_Field"
+    ],
+    "notes": "R-104: Swansea Town (1912), Vetch Field. No census or coordinates sourced. R-105: Swansea Town (Vetch Field, 1912). Coordinates from the Wikipedia header (51.617 N 3.950 W); the 1901/1911 census not in the part of the page read.",
+    "lat": 51.617,
+    "lon": -3.95
+  },
+  {
+    "id": "newport-gwent",
+    "name": "Newport",
+    "kind": "town",
+    "area": "monmouthshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newport_County_A.F.C."
+    ],
+    "notes": "R-104: Newport County (1912), Somerton Park; Lysaght's Orb Works. No census or coordinates sourced."
+  },
+  {
+    "id": "charlton",
+    "name": "Charlton",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
+    ],
+    "notes": "R-104: Charlton Athletic (1905), The Valley from 1919; district of south-east London (staged as the club's home, no census). No coordinates sourced."
+  },
+  {
+    "id": "south-shields",
+    "name": "South Shields",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gateshead_A.F.C."
+    ],
+    "notes": "R-104: South Shields (the first club, 1899, Horsley Hill) Second Division 1919-30. No census or coordinates sourced."
+  },
+  {
+    "id": "aberdare",
+    "name": "Aberdare",
+    "kind": "town",
+    "area": "glamorgan",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/Aberdare"
+    ],
+    "notes": "R-104: Aberdare Athletic, the Athletic Ground; Third Division South 1921-27. No census or coordinates sourced. R-105: Aberdare Athletic (Athletic Ground) and the Welsh League's first champions 1904-05. Coordinates from the header. 1911 figure from the page (area not specified; the 1901 figure 43,365 is for the Aberdare Registration District).",
+    "lat": 51.713,
+    "lon": -3.445,
+    "population": {
+      "count": 53779,
+      "year": 1911
+    }
+  },
+  {
+    "id": "leeds",
+    "name": "Leeds",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_United_F.C."
+    ],
+    "notes": "R-104: Leeds United from 17 Oct 1919, Elland Road. No census or coordinates sourced."
+  },
+  {
+    "id": "wembley",
+    "name": "Wembley",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)"
+    ],
+    "notes": "R-104: Wembley Park, site of the Empire Stadium (opened 28 April 1923, the first FA Cup final there). Coordinates of the stadium from its page: 51 33 20 N, 0 16 47 W.",
+    "lat": 51.5556,
+    "lon": -0.2797
+  },
+  {
+    "id": "cardiff",
+    "name": "Cardiff",
+    "kind": "city",
+    "area": "glamorgan",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cardiff",
+      "https://en.wikipedia.org/wiki/Ninian_Park",
+      "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
+    ],
+    "notes": "R-105: Cardiff City (Sophia Gardens, then Ninian Park 1910). City status 1905; the largest town in Wales by 1881. Header coordinates and 1901/1911 census not found in the part of the page read. R-106: Cardiff City (Riverside A.F.C. 1899) and Ninian Park (Leckwith, Sloper Road). No census figure or coordinates read."
+  },
+  {
+    "id": "newport-wales",
+    "name": "Newport",
+    "kind": "town",
+    "area": "monmouthshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "lat": 51.58861,
+    "lon": -2.99778,
+    "population": {
+      "count": 79342,
+      "year": 1901
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newport,_Wales",
+      "https://en.wikipedia.org/wiki/Somerton_Park"
+    ],
+    "notes": "R-105: Newport County (Somerton Park, 1912). Coordinates from the header; 1901 figure as printed on the page (the 1911 figure is not in the part read)."
+  },
+  {
+    "id": "merthyr-tydfil",
+    "name": "Merthyr Tydfil",
+    "kind": "town",
+    "area": "glamorgan",
+    "country": "wales",
+    "confidence": "unverified",
+    "lat": 51.743,
+    "lon": -3.378,
+    "population": {
+      "count": 80990,
+      "year": 1911
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Merthyr_Tydfil",
+      "https://en.wikipedia.org/wiki/Penydarren_Park"
+    ],
+    "notes": "R-105: Merthyr Town (Penydarren Park, 1908-34). Coordinates from the header. 1911 figure: the page gives 81,000 in the introduction, 80,990 in the industrial-decline section and 74,596 in the Welsh-language section (80,990 used; conflict)."
+  },
+  {
+    "id": "moss-side",
+    "name": "Moss Side",
+    "kind": "district",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maine_Road"
+    ],
+    "notes": "R-106: district of Manchester, site of Maine Road (opened 25 August 1923). No census figure or coordinates read."
+  },
+  {
+    "id": "kiveton-park",
+    "name": "Kiveton Park",
+    "kind": "village",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Chapman"
+    ],
+    "notes": "R-106: village near Rotherham in the West Riding, birthplace of Herbert Chapman (19 January 1878), who also played for Kiveton Park. No census figure or coordinates read."
+  },
+  {
+    "id": "frankfurt-am-main",
+    "name": "Frankfurt am Main",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frankfurt"
+    ],
+    "notes": "Eintracht (Frankfurter FV), FSV Frankfurt; Waldstadion 1925; 1920 and 1925-26 final venues. Coordinates (50.11 N 8.68 E) not re-read from the page; no census figure.",
+    "lat": 50.11,
+    "lon": 8.68
+  },
+  {
+    "id": "duesseldorf",
+    "name": "Düsseldorf",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/D%C3%BCsseldorf"
+    ],
+    "notes": "1921 German final (Sport-Club 1899-Platz); Rheinstadion, Germany 4-2 Netherlands, 18 April 1926. Coordinates 51.23 N 6.77 E not re-read.",
+    "lat": 51.23,
+    "lon": 6.77
+  },
+  {
+    "id": "dortmund",
+    "name": "Dortmund",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dortmund"
+    ],
+    "notes": "Borussia Dortmund, founded there 19 December 1909. Coordinates 51.51 N 7.47 E not re-read. PM: coordinates removed (R-109 gave them from memory, not a source)."
+  },
+  {
+    "id": "gelsenkirchen",
+    "name": "Gelsenkirchen",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gelsenkirchen"
+    ],
+    "notes": "Schalke district; Westfalia Schalke 1904, FC Schalke 04 1924. Coordinates 51.52 N 7.10 E not re-read. PM: coordinates removed (R-109 gave them from memory, not a source)."
+  },
+  {
+    "id": "torquay",
+    "name": "Torquay",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plainmoor"
+    ],
+    "notes": "R-111: Devon seaside town, Torquay United and Plainmoor. No census figure or coordinates read."
+  },
+  {
+    "id": "carlisle",
+    "name": "Carlisle",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brunton_Park"
+    ],
+    "notes": "R-111: Cumbrian city, Carlisle United and Brunton Park. No census figure or coordinates read."
+  },
+  {
+    "id": "mansfield",
+    "name": "Mansfield",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
+    ],
+    "notes": "R-116: Nottinghamshire town, Mansfield Town and Field Mill. No census figure or coordinates read."
+  },
+  {
+    "id": "koenigsberg",
+    "name": "Königsberg",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kaliningrad"
+    ],
+    "notes": "Now Kaliningrad, Russia (Königsberg until 1946); capital of East Prussia in 1927-33. VfB Königsberg and Prussia-Samland Königsberg won the Baltic championship. Coordinates 54.70028 N 20.45306 E (Kaliningrad page, the modern city centre). Population: the page gives only 1897 (162,000) and a general pre-war figure of about 370,000, so none is staged.",
+    "lat": 54.70028,
+    "lon": 20.45306
+  },
+  {
+    "id": "beuthen",
+    "name": "Beuthen",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bytom"
+    ],
+    "notes": "Beuthen O.S. in Upper Silesia, now Bytom, Poland; home of Beuthener SuSV 09, South-Eastern champion 1930-33 (reaching the German championship each year). Coordinates 50.34833 N 18.91556 E (Bytom page). Population 62,543 in 1925 (the page's table; its 1933 figure is 99,352, probably after boundary changes).",
+    "lat": 50.34833,
+    "lon": 18.91556,
+    "population": {
+      "count": 62543,
+      "year": 1925
+    }
+  },
+  {
+    "id": "stettin",
+    "name": "Stettin",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Szczecin"
+    ],
+    "notes": "Now Szczecin, Poland; home of Titania Stettin, Preußen Stettin and VfB Stettin of the Baltic championship. Coordinates 53.4325 N 14.54806 E (Szczecin page). Population 255,500 in 1925 (page).",
+    "lat": 53.4325,
+    "lon": 14.54806,
+    "population": {
+      "count": 255500,
+      "year": 1925
+    }
   }
 ]

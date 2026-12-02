@@ -25,6 +25,8 @@ import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.system.GameOptions;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
@@ -241,8 +243,8 @@ public class TeamSheetEditor extends VisTable {
         for (Player p : rest) {
             restRows.add(new VisLabel(name(p))).left().width(UiTheme.size("col.wide"));
             restRows.add(ownPosition(p, null)).left().width(UiTheme.size("col.short"));
-            restRows.add(condition(p)).left().width(UiTheme.size("col.number"));
-            restRows.add(spirits(p)).left().width(UiTheme.size("col.value"));
+            restRows.add(condition(p)).left().minWidth(UiTheme.size("col.number"));
+            restRows.add(spirits(p)).left().minWidth(UiTheme.size("col.value"));
             restRows.row();
         }
         if (rest.isEmpty()) {
@@ -412,7 +414,10 @@ public class TeamSheetEditor extends VisTable {
         return label;
     }
 
-    /** PT-C02c: his condition in a word (the figure beside it when "Show figures" is on); tired orange, jaded red. */
+    /**
+     * PT-C02c: his condition in a word (the figure beside it when "Show figures" is on); tired orange, jaded red.
+     * STARS-02 (D46): its stars beside the word, exact (the trainer sees his own men every day).
+     */
     static Actor condition(Player p) {
         if (p == null) {
             return new VisLabel("");
@@ -425,10 +430,18 @@ public class TeamSheetEditor extends VisTable {
             label.setColor(UiTheme.color("state.critical"));
         }
         UiTooltips.tip(label, "tip_team_sheet_condition");
-        return label;
+        return withStars(label, conditionStars(ConditionWords.conditionOf(p)));
     }
 
-    /** MOR-01b: his spirits in a word (the figure beside it when "Show figures" is on); out of sorts orange, sulking red. */
+    /** STARS-02: a condition 0..100 as exact stars on its words' cuts ({@link ConditionWords#STAR_CUTS}) */
+    public static PerceptionStars.Rating conditionStars(double condition) {
+        return PerceptionStars.onScale(condition, ConditionWords.STAR_CUTS);
+    }
+
+    /**
+     * MOR-01b: his spirits in a word (the figure beside it when "Show figures" is on); out of sorts orange, sulking red.
+     * STARS-02 (D46): its stars beside the word, exact (the trainer's eye on his own men).
+     */
     static Actor spirits(Player p) {
         if (p == null) {
             return new VisLabel("");
@@ -443,12 +456,28 @@ public class TeamSheetEditor extends VisTable {
             label.setColor(UiTheme.color("state.critical"));
         }
         UiTooltips.tip(label, "tip_team_sheet_spirits");
-        return label;
+        return withStars(label, spiritsStars(s));
+    }
+
+    /** STARS-02: spirits 0..100 as exact stars on its words' cuts ({@link SpiritsWords#STAR_CUTS}) */
+    public static PerceptionStars.Rating spiritsStars(double spirits) {
+        return PerceptionStars.onScale(spirits, SpiritsWords.STAR_CUTS);
+    }
+
+    /**
+     * STARS-02: a word with its stars under it (the stars' words on hover): stacked, so the sheet's rows keep their
+     * width
+     */
+    private static VisTable withStars(VisLabel word, PerceptionStars.Rating rating) {
+        VisTable cell = new VisTable();
+        cell.add(word).left().row();
+        cell.add(PerceptionCard.stars(rating)).left();
+        return cell;
     }
 
     /** "Tired", or "Tired 62" with figures on */
     static String conditionText(Player p, boolean figures) {
-        double c = Training.conditionOf(p);
+        double c = ConditionWords.conditionOf(p);
         String word = LanguageModLoader.getValue(ConditionWords.of(c).key());
         return figures ? word + " " + ConditionWords.figure(c) : word;
     }

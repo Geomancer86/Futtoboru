@@ -60,6 +60,25 @@ public class RewatchTests extends BaseTest {
         assertFalse(replay.matchesRecord(), "a different engine version");
     }
 
+    /** E-19d: a result nobody watched ran at the data's low-rate clock; the clock is saved and the replay uses it. */
+    @Test
+    void theTickProfileIsStoredAndTheReplayRunsAtIt() {
+        EngineTestWorld world = new EngineTestWorld(application, 4);
+        MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(7), new EcsMatchEngineAdapter());
+        Match match = played(world, sim);
+        com.rndmodgames.futtoboru.match.ecs.TickProfile low = TickProfiles.loadDefault()
+                .unwatched(MatchSimulator.competitionDataId(application.getCurrentGame(), match));
+        assertEquals(low.encode(), match.getTickProfile(), "the clock it was played at is on the match");
+
+        MatchSimulator.Replay replay = sim.replay(match);
+        WatchedMatch w = replay.start();
+        assertEquals(1.0 / low.tickHz(), w.live().world().tickSeconds(), 1e-12, "the replay runs at that clock");
+        assertTrue(replay.matchesRecord());
+
+        match.setTickProfile(com.rndmodgames.futtoboru.match.ecs.TickProfile.FULL.encode());
+        assertFalse(sim.replay(match).matchesRecord(), "at another clock it is another match");
+    }
+
     @Test
     void anInstantMatchCannotBeWatchedAgain() {
         EngineTestWorld world = new EngineTestWorld(application, 4);

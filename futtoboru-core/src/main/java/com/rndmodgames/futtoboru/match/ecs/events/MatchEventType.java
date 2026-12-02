@@ -41,7 +41,25 @@ public enum MatchEventType {
     /** A man sent off by the referee: side = his side, actor = him. */
     SENDING_OFF(13),
     /** E-23: the toss before the first tick: side = the winner, data = the PitchEnd ordinal he chose to defend. */
-    TOSS(14);
+    TOSS(14),
+    /**
+     * MD-02h: a pass settled (a kick with the PASS or CROSS intent): side = the passer's side, actor = the passer,
+     * other = the next man to play the ball (-1 when play stopped first); x, y = where it was kicked; data bit 0 = found
+     * a team-mate. Logged when settled, so its tick is the next touch's or the stoppage's.
+     */
+    PASS(15),
+    /**
+     * MD-02h: a charge: side = the charger's side, actor = the charger, other = the man charged; data =
+     * {@link MatchEvent#CHARGE_FAIR}, {@link MatchEvent#CHARGE_FORBIDDEN} (from behind or at a protected keeper) or
+     * {@link MatchEvent#BALL_WON} (the ball taken off a dribbler: actor = the winner, other = the dribbler).
+     */
+    CHARGE(16),
+    /** MD-02h: a corner awarded: side = the side taking it; x, y = the corner. */
+    CORNER(17),
+    /** MD-02h: a free kick awarded (foul, handball, carrying, offside): side = the side taking it; data = LawRecord type. */
+    FREE_KICK(18),
+    /** MD-02h: at the break and at full time, one per side: side, data = ticks that side was last on the ball so far. */
+    BALL_CONTROL(19);
 
     private static final MatchEventType[] BY_CODE = new MatchEventType[32];
     static {

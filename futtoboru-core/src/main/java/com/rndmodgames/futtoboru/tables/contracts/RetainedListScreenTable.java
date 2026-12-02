@@ -212,6 +212,12 @@ public class RetainedListScreenTable extends VisTable {
                 Money.format(ContractTerms.wageBill(currentClub, true))))).left().row();
 
         rows.clear();
+        // RET-02e: from 1 May until the next list, the settled summary heads the register (inside the scroll)
+        com.rndmodgames.futtoboru.data.RetainedSettlement settled = manager.settledSummary(currentClub);
+        VisTable content = new VisTable(true);
+        if (settled != null) {
+            content.add(settledCard(manager, settled, season, listState)).left().row();
+        }
         String[] headers = { "contracts_col_name", "contracts_col_position", "contracts_col_age", "contracts_col_type",
                 "contracts_col_now", "retained_col_year_cost", "retained_col_until", "retained_col_trainer" };
         for (String h : headers) {
@@ -239,10 +245,51 @@ public class RetainedListScreenTable extends VisTable {
             rows.add(trainerWord(p, advice.get(c))).left(); // RET-02c: the trainer's word only
             rows.row();
         }
-        VisScrollPane scroll = UiScroll.vertical(rows);
+        content.add(rows).left().top();
+        VisScrollPane scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
         this.add(scroll).grow().row();
         this.align(Align.top);
+    }
+
+    /**
+     * RET-02e: the settled summary (RETAINED_LIST.md 3.3): who stays and on what, who left and why (each line the
+     * close-season letter's, {@link ContractManager#settledLine}), the men the committee still settles before a late
+     * rollover, and the wage bill for the season the engagements run.
+     */
+    private VisTable settledCard(ContractManager manager, com.rndmodgames.futtoboru.data.RetainedSettlement settled,
+            int season, RetainedListState listState) {
+        VisTable card = Cards.card();
+        card.setName("settled-summary");
+        String next = ContractCalendar.seasonName(settled.getSeason());
+        card.add(PerceptionCard.strong(LanguageModLoader.format("retained_settled_title", next))).left().row();
+        settledPart(card, "retained_settled_stayed", settled.getStayed(), "settled-stayed", "state.positive");
+        settledPart(card, "retained_settled_left", settled.getLeft(), "settled-left", "state.negative");
+        if (!settled.getPending().isEmpty()) {
+            settledPart(card, "retained_settled_waiting", settled.getPending(), "settled-pending", "text.secondary");
+        }
+        BigDecimal bill = listState == RetainedListState.SETTLED ? RetainedTerms.billAsListStands(currentClub, season)
+                : ContractTerms.wageBill(currentClub, false);
+        VisLabel billLine = new VisLabel(LanguageModLoader.format("retained_settled_bill", next, Money.format(bill)));
+        billLine.setName("settled-bill");
+        card.add(billLine).left().padTop(UiTheme.space("xs")).row();
+        return card;
+    }
+
+    private static void settledPart(VisTable card, String headingKey, List<String> lines, String name, String colour) {
+        card.add(com.rndmodgames.futtoboru.tables.player.Cards.dim(text(headingKey))).left().padTop(UiTheme.space("xs"))
+                .row();
+        if (lines.isEmpty()) {
+            card.add(new VisLabel(text("contracts_summary_none"))).left().row();
+            return;
+        }
+        for (String line : lines) {
+            VisLabel label = new VisLabel(line);
+            label.setName(name);
+            label.setWrap(true);
+            label.setColor(UiTheme.color(colour));
+            card.add(label).left().width(UiTheme.size("text.wrap")).row();
+        }
     }
 
     /** An in-game link (INTERFACE_GUIDE): the man's player screen */
@@ -293,18 +340,6 @@ public class RetainedListScreenTable extends VisTable {
         return ContractTerms.askingWage(p, band, save.getGameDate().toLocalDate());
     }
 
-    /** RET-01: "Declined: wants 5s more a week", "Declined: has terms elsewhere", or the plain reply state */
-    static String replyText(PlayerContract c, BigDecimal asking, String plain) {
-        if (c.getAnswer() != PlayerContract.Answer.DECLINED || c.getRefusalReason() == null) {
-            return plain;
-        }
-        int more = ContractTerms.wantsMore(c, c.getOfferedWage(), c.getOfferedSummerWage(), asking);
-        String why = ContractTerms.REFUSED_WAGE.equals(c.getRefusalReason()) && more > 0
-                ? LanguageModLoader.format("retained_refused_wage", Money.format(ContractBand.ofShillings(more)))
-                : LanguageModLoader.getValue("retained_refused_elsewhere");
-        return LanguageModLoader.format("retained_refused", why);
-    }
-
     /**
      * RET-02d: one man, the state table of RETAINED_LIST.md 3.2: his facts and the presses his state offers (no
      * disabled control: a state with nothing to press shows none), then the state in a sentence.
@@ -343,15 +378,14 @@ public class RetainedListScreenTable extends VisTable {
         switch (RetainedTerms.stateOf(c)) {
             case DRAFTED:
                 return LanguageModLoader.format("retained_row_drafted", offerTerms(c),
-                        text(RetainedTerms.likelyKey(RetainedTerms.chance(c, asking, ContractTerms.age(p, today)))));
+                        text(RetainedTerms.likelyKey(RetainedTerms.chance(game.getSession().getGame(), currentClub,
+                                p, c, asking, today))));
             case SENT:
                 return LanguageModLoader.format("retained_row_sent",
                         ContractManager.formatDate(c.getOfferSentDate().toLocalDate()));
             case ACCEPTED:
-                return LanguageModLoader.format("retained_row_accepted", ContractCalendar.seasonName(season + 1),
-                        offerTerms(c));
             case DECLINED:
-                return replyText(c, asking, text("contracts_reply_state_declined"));
+                return ContractManager.replyLine(p, c); // RET-02e: the replies letter's sentence, word for word
             case NOT_RETAINED:
                 return LanguageModLoader.format("retained_row_not_retained",
                         ContractManager.formatDate(ContractCalendar.seasonEnd(season).toLocalDate()));
@@ -378,14 +412,7 @@ public class RetainedListScreenTable extends VisTable {
 
     /** The terms offered in words: "30s a week, 15s in summer", "30s a week" or "Expenses only" */
     static String offerTerms(PlayerContract c) {
-        if (c.isAmateur()) {
-            return text("contracts_terms_amateur_short");
-        }
-        BigDecimal wage = c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage();
-        BigDecimal summer = c.getOfferedSummerWage() != null ? c.getOfferedSummerWage() : c.getSummerWage();
-        return summer != null && summer.signum() > 0
-                ? LanguageModLoader.format("contracts_terms_summer", Money.format(wage), Money.format(summer))
-                : LanguageModLoader.format("contracts_terms", Money.format(wage));
+        return ContractManager.offeredTerms(c);
     }
 
     /** One press of the state table: it changes the man, redraws the list and names the change in the status strip */
@@ -572,7 +599,7 @@ public class RetainedListScreenTable extends VisTable {
         }
         if (state == RetainedTerms.RowState.UNDECIDED || state == RetainedTerms.RowState.DRAFTED
                 || state == RetainedTerms.RowState.DECLINED || state == RetainedTerms.RowState.SENT) {
-            double chance = RetainedTerms.chance(c, asks, ContractTerms.age(p, today));
+            double chance = RetainedTerms.chance(game.getSession().getGame(), currentClub, p, c, asks, today);
             String word = text(RetainedTerms.likelyKey(chance));
             String line = com.rndmodgames.futtoboru.system.GameOptions.showFigures()
                     ? LanguageModLoader.format("retained_terms_likely_figure", word, Math.round(chance * 100))

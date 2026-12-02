@@ -70,7 +70,7 @@ public final class BetterTerms {
     /** The committee's answer to the standard raise, without changing anything (for the button and its question). */
     public static Committee.WageDecision forecast(SaveGame game, Club club, Player p) {
         PlayerContract c = club != null && p != null ? club.getContractForPlayer(p.getId()) : null;
-        return Committee.approveWage(game, club, Shortlists.pounds(proposedPence(c)));
+        return Committee.previewWage(game, club, Shortlists.pounds(proposedPence(c)), true); // FIX-RED6: a preview
     }
 
     /** {@link #raise(SaveGame, Club, Player, int, LocalDateTime)} at the standard raise. */

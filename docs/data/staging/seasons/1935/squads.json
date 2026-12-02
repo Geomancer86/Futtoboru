@@ -1,0 +1,92 @@
+[
+  {
+    "club": "club-atletico-independiente",
+    "players": [
+      "antonio-sastre-1911",
+      "fernando-bello-1865",
+      "rodolfo-de-jonge-1909"
+    ],
+    "notes": "R-118: men the albicelestes 1935 Copa América pages print for this club (Argentina XI of 6, 20 and 27 Jan 1935); not a squad list. Calendar-year season 1935."
+  },
+  {
+    "club": "club-atletico-huracan",
+    "players": [
+      "herminio-masantonio-1910"
+    ],
+    "notes": "R-118: men the albicelestes 1935 Copa América pages print for this club (Argentina XI of 6, 20 and 27 Jan 1935); not a squad list. Calendar-year season 1935."
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "players": [
+      "arturo-arrieta-1911",
+      "diego-garcia-1907",
+      "sebastian-gualco-1912"
+    ],
+    "notes": "R-118: men the albicelestes 1935 Copa América pages print for this club (Argentina XI of 6, 20 and 27 Jan 1935); not a squad list. Calendar-year season 1935."
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "players": [
+      "antonio-de-mare-1909",
+      "jose-scarcella-1865",
+      "vicente-zito-1912"
+    ],
+    "notes": "R-118: men the albicelestes 1935 Copa América pages print for this club (Argentina XI of 6, 20 and 27 Jan 1935); not a squad list. Calendar-year season 1935."
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "players": [
+      "miguel-angel-lauri-1908",
+      "roberto-sbarra-1912"
+    ],
+    "notes": "R-118: men the albicelestes 1935 Copa América pages print for this club (Argentina XI of 6, 20 and 27 Jan 1935); not a squad list. Calendar-year season 1935."
+  },
+  {
+    "club": "gimnasia-y-esgrima-la-plata",
+    "players": [
+      "jose-maria-minella-1865"
+    ],
+    "notes": "R-118: men the albicelestes 1935 Copa América pages print for this club (Argentina XI of 6, 20 and 27 Jan 1935); not a squad list. Calendar-year season 1935."
+  },
+  {
+    "club": "talleres-remedios-de-escalada",
+    "players": [
+      "carlos-wilson-1912"
+    ],
+    "notes": "R-118: men the albicelestes 1935 Copa América pages print for this club (Argentina XI of 6, 20 and 27 Jan 1935); not a squad list. Calendar-year season 1935."
+  },
+  {
+    "club": "sevilla-fc",
+    "players": [
+      "guillermo-eizaguirre-1909",
+      "euskalduna-1865",
+      "deva-1865",
+      "alcazar-1865",
+      "segura-1865",
+      "fede-1865",
+      "lopez-sevilla-1865",
+      "miguel-torrontegui-1913",
+      "campanal-i-1912",
+      "tache-1865",
+      "adolfo-bracero-1909"
+    ],
+    "notes": "R-133: the XI of the 1935 Copa final only (winners; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_F%C3%BAtbol_1935 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+  },
+  {
+    "club": "ce-sabadell",
+    "players": [
+      "massip-1865",
+      "morral-1865",
+      "blanch-1865",
+      "josep-argemi-1911",
+      "font-1865",
+      "gracia-1865",
+      "sanguesa-1865",
+      "calvet-1865",
+      "miguel-gual-1911",
+      "barcelo-1865",
+      "manuel-parera-1907"
+    ],
+    "notes": "R-133: the XI of the 1935 Copa final only (beaten finalists; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_F%C3%BAtbol_1935 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+  }
+]

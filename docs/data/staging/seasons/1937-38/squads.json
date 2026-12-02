@@ -1,0 +1,264 @@
+[
+  {
+    "club": "preston-north-end",
+    "players": [
+      "george-holdcroft-1909",
+      "frank-gallimore-1865",
+      "andy-beattie-1913",
+      "bill-shankly-1913",
+      "tom-smith-1865-2",
+      "bob-batey-1912",
+      "dickie-watmough-1912",
+      "george-mutch-1912",
+      "bud-maxwell-1913",
+      "bobby-beattie-1916",
+      "hugh-odonnell-1913"
+    ],
+    "ground": "deepdale",
+    "notes": "R-121: the XI of the 1938 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1938_FA_Cup_final ; Cup winners; acting manager James Taylor; Tom Smith captain; 3rd in the First Division."
+  },
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "bob-hesford-1916",
+      "benny-craig-1915",
+      "reg-mountford-1908",
+      "ken-willingham-1912",
+      "alf-young-1905",
+      "eddie-boot-1915",
+      "joe-hulme-1904",
+      "jimmy-isaac-1916",
+      "willie-macfadyen-1904",
+      "bobby-barclay-1906",
+      "pat-beasley-1913"
+    ],
+    "ground": "leeds-road",
+    "notes": "R-121: the XI of the 1938 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1938_FA_Cup_final ; beaten finalists; manager Clem Stephenson; Alf Young captain; 15th in the First Division."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "frank-swift-1913",
+      "bill-dale-1905",
+      "sam-barkas-1909",
+      "jack-percival-1913",
+      "bobby-marshall-1903",
+      "jackie-bray-1909",
+      "ernie-toseland-1905",
+      "alec-herd-1911",
+      "fred-tilson-1903",
+      "peter-doherty-1913",
+      "eric-brook-1907"
+    ],
+    "ground": "maine-road",
+    "notes": "R-121: the XI of the 1937 Charity Shield only (3 Nov 1937; marked: not the whole squad; Manchester City stored as ardwick). Source: https://en.wikipedia.org/wiki/1937_FA_Charity_Shield ; League champions 1937; manager Wilf Wild; Sam Barkas captain; relegated at the end of this season."
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "johnny-mapson-1917",
+      "jimmy-gorman-1910",
+      "alex-hall-1865-2",
+      "charlie-thomson-1865-2",
+      "bert-johnston-1909",
+      "alexander-hastings-1865",
+      "johnny-spuhler-1865",
+      "raich-carter-1913",
+      "bobby-gurney-1907",
+      "patsy-gallacher-1865",
+      "fred-rowell-1865"
+    ],
+    "ground": "roker-park",
+    "notes": "R-121: the XI of the 1937 Charity Shield only (3 Nov 1937; marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1937_FA_Charity_Shield ; Cup winners 1937; manager Johnny Cochrane; Raich Carter captain; 8th in the First Division 1937-38."
+  },
+  {
+    "club": "east-fife",
+    "players": [
+      "jimmy-milton-1865",
+      "willie-laird-1865",
+      "bobby-tait-1865",
+      "davie-russell-1914",
+      "john-sneddon-1865-3",
+      "andy-herd-1865",
+      "tommy-adams-1916",
+      "eddie-mcleod-1865-2",
+      "bobby-mccartney-1865",
+      "larry-miller-1865",
+      "danny-mckerrell-1865",
+      "john-harvey-1865-3"
+    ],
+    "notes": "R-125: the men of the 1938 Scottish Cup final and replay (East Fife 1-1, 4-2 Kilmarnock; manager David McLean): eleven in the first match, John Harvey for Andy Herd in the replay. East Fife were a Second Division club; not a full squad. Source: https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+  },
+  {
+    "club": "kilmarnock",
+    "players": [
+      "john-hunter-1865-5",
+      "andy-fyfe-1913",
+      "freddie-milloy-1865",
+      "george-robertson-1915",
+      "john-stewart-1914",
+      "sammy-ross-1914",
+      "benny-thomson-1865",
+      "george-reid-1865-3",
+      "allan-collins-1918",
+      "doug-mcavoy-1865",
+      "felix-mcgrogan-1914"
+    ],
+    "notes": "R-125: the 11 men of the 1938 Scottish Cup final and replay (Kilmarnock 1-1, 2-4 East Fife; manager Jimmy McGrory); not a full squad. Source: https://en.wikipedia.org/wiki/1938_Scottish_Cup_final"
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "joe-kennaway-1905",
+      "bobby-hogg-1914",
+      "john-morrison-1865-3",
+      "chic-geatons-1907",
+      "willie-lyon-1912",
+      "george-paterson-1914",
+      "jimmy-delaney-1914",
+      "malky-macdonald-1865",
+      "johnny-crum-1912",
+      "john-divers-1911",
+      "frank-murphy-1915"
+    ],
+    "notes": "R-125: the 11 men of the Empire Exhibition Trophy final (Celtic 1-0 Everton a.e.t., Ibrox, 10 June 1938); not a full squad. Source: https://en.wikipedia.org/wiki/Empire_Exhibition_Trophy"
+  },
+  {
+    "club": "cardiff-city",
+    "ground": "ninian-park",
+    "players": [
+      "albert-turner-1907",
+      "arthur-granville-1911",
+      "billy-bassett-1912",
+      "bob-jones-1865-2",
+      "cecil-mccaughey-1865",
+      "cliff-godfrey-1909",
+      "enoch-mort-1912",
+      "ernie-blenkinsop-1902",
+      "george-nicholson-1905",
+      "george-walton-1911",
+      "jack-mellor-1906",
+      "jack-prescott-1865",
+      "james-mckenzie-1865",
+      "jimmy-collins-1911",
+      "les-talbot-1910",
+      "louis-ford-1914",
+      "reg-pugh-1917",
+      "ted-melaniphy-1912",
+      "thomas-williams-1865"
+    ],
+    "notes": "R-131: the 19 men of the squad table (no appearances printed; Third Division South, 10th; manager Bill Jennings) of the Wikipedia season page. Source: https://en.wikipedia.org/wiki/1937%E2%80%9338_Cardiff_City_F.C._season"
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "rudolf-raftl-1911",
+      "josef-musil-1920",
+      "anton-mayer-1865",
+      "stefan-wagner-1913",
+      "rudolf-schlauf-1910",
+      "heribert-sperner-1915",
+      "august-fellner-1865",
+      "franz-wagner-1911",
+      "stefan-skoumal-1909",
+      "johann-hofstatter-1913",
+      "johann-meister-1865",
+      "josef-adelbrecht-1910",
+      "wilhelm-holec-1914",
+      "josef-wanzenbock-1865",
+      "lukas-aurednik-1918",
+      "johann-pesser-1865",
+      "franz-binder-1911",
+      "georg-schors-1913",
+      "franz-hofer-1918",
+      "walter-probst-1865"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1937/38 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Leopold Nitsch; Franz Binder captain. Nationalliga table top 3: 1 Rapid 18 games 30 pts 59:19; 2 Wiener Sport-Club 23 pts; 3 SC Ostmark Wien 21 pts. Top scorer Franz Binder (22). Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1937/38"
+  },
+  {
+    "club": "hannover-96",
+    "players": [
+      "ludwig-pritzer-1911",
+      "helmut-sievert-1914",
+      "willi-petzold-1914",
+      "johannes-jakobs-1917",
+      "ernst-deike-1915",
+      "ludwig-manner-1912",
+      "edmund-malecki-1914",
+      "ludwig-pohler-1916",
+      "erich-meng-1912",
+      "peter-lay-1910",
+      "richard-meng-1915"
+    ],
+    "notes": "R-143: XI of the German championship final of 1938-06-26 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1937/38). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "hans-klodt-1914",
+      "ernst-sontow-1918",
+      "hans-bornemann-1913",
+      "rudolf-gellesch-1914",
+      "otto-tibulski-1912",
+      "walter-berg-1916",
+      "ernst-kalwitzki-1909",
+      "fritz-szepan-1907",
+      "ernst-poertgen-1912",
+      "ernst-kuzorra-1905",
+      "willi-mecke-1918",
+      "adolf-urban-1914"
+    ],
+    "notes": "R-143: XI of the German championship final of 1938-06-26 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1937/38) and XI of the Tschammerpokal final of 1938-01-09 (https://de.wikipedia.org/wiki/Tschammerpokal_1937). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "fortuna-duesseldorf",
+    "players": [
+      "willi-pesch-1907",
+      "paul-janes-1912",
+      "bernhard-kluth-1920",
+      "paul-mehl-1912",
+      "jakob-bender-1910",
+      "edmund-czaika-1909",
+      "ernst-albrecht-1907",
+      "willi-wigold-1909",
+      "hans-heibach-1918",
+      "felix-zwolanowski-1912",
+      "stanislaus-kobierski-1910"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1938-01-09 (https://de.wikipedia.org/wiki/Tschammerpokal_1937). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "olympique-de-marseille",
+    "players": [
+      "jaguare-vasconcellos-1865",
+      "abdelkader-ben-bouali-1912",
+      "henri-conchy-1908",
+      "jean-bastien-1915",
+      "ferdinand-bruhin-1908",
+      "joseph-gonzales-1907",
+      "emile-zermani-1865",
+      "franciszek-olejniczak-1910",
+      "mario-zatelli-1912",
+      "emmanuel-aznar-1915",
+      "willy-kohut-1865"
+    ],
+    "notes": "R-146: the XI of the 1938 Coupe de France final only (1938 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1937-1938 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "fc-metz",
+    "players": [
+      "charles-kappe-1865",
+      "henri-nock-1865",
+      "charles-zehren-1910",
+      "nicolas-hibst-1915",
+      "charles-fosset-1910",
+      "marcel-marchal-1913",
+      "jean-lauer-1916",
+      "ignace-kowalczyk-1913",
+      "marcel-muller-1916",
+      "karl-hes-1865",
+      "albert-rohrbacher-1910"
+    ],
+    "notes": "R-146: the XI of the 1938 Coupe de France final only (1938 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1937-1938 ; see the final event for scorers and the coach."
+  }
+]

@@ -272,6 +272,7 @@ public final class GameplayRun {
         GameInvariants.todaysSides(w, bot.game(), fit, today);
         // INV-01: something to press at every stop, no stuck letter or offer queue
         GameInvariants.noDeadEnd(w, bot.game(), bot.app.getGameEngine().getNextGameAction());
+        GameInvariants.wayForward(w, bot.game(), GameInvariants.Stop.of(bot.app.getGameEngine(), bot.game()));
         countInjuries();
         rolloverBookkeeping();
 

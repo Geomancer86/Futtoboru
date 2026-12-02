@@ -39,6 +39,8 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SavedManager;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SeasonOption;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
 import com.rndmodgames.futtoboru.system.newgame.NewManagerForm;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -676,6 +678,10 @@ public class NewCareerScreen implements Screen {
 
         Season season = choices.season();
         summaryRow("newcareer_sum_season", season != null ? season.getName() : null);
+        // CRAM-WORLD: a non-default world choice is badged, and is written to the save (WorldOptions)
+        if (WorldOptions.nonDefaultSeason(season)) {
+            summary.add(new Label(text("newcareer_sum_badge_season"), skin.smallAccentStyle)).colspan(2).left().row();
+        }
         summaryRow("newcareer_sum_start", season != null && season.getStartDate() != null
                 ? GameFormat.longDate(season.getStartDate()) : null);
         summaryRow("newcareer_sum_manager", managerName());
@@ -692,6 +698,11 @@ public class NewCareerScreen implements Screen {
         summaryRow("newcareer_sum_clubs", choices.countries().isEmpty() ? null
                 : LanguageModLoader.format("newcareer_clubs_players", builder.clubCount(choices.countries()),
                         builder.estimatePlayers(choices.countries())));
+        // TODO(post-1.0): badge divergence, economy and institution backing here (WorldOptions)
+        if (WorldOptions.nonDefaultEngine(MatchEngines.selectedId())) {
+            summaryRow("newcareer_sum_engine", text("match_engine_new"));
+            summary.add(new Label(text("newcareer_sum_badge_engine"), skin.smallAccentStyle)).colspan(2).left().row();
+        }
         summary.add(skin.divider()).growX().height(skin.hairline).colspan(2).padTop(UiTheme.space("xs"))
                 .padBottom(UiTheme.space("sm")).row();
         boolean started = reached >= START;

@@ -109,7 +109,7 @@ public class DesktopLauncher {
 
         // U-03a / D18: one source for the window size, the saved preference (default and minimum 1280x720), so
         // Futtoboru.create() does not resize the window a second time
-        Lwjgl3Preferences saved = new Lwjgl3Preferences(PreferencesManager.PREFERENCES_NAME, ".prefs/");
+        Lwjgl3Preferences saved = new Lwjgl3Preferences(PreferencesManager.PREFERENCES_NAME, PreferencesManager.PREFERENCES_DIR);
         int[] size = UiScale.windowSize(saved.getString(PreferencesManager.SETTINGS_RESOLUTION_PREF, null));
         configuration.setWindowedMode(size[0], size[1]);
         configuration.setWindowSizeLimits(UiScale.MIN_WIDTH, UiScale.MIN_HEIGHT, -1, -1);
@@ -140,4 +140,4 @@ public class DesktopLauncher {
             return 1f;
         }
     }
-}
+}

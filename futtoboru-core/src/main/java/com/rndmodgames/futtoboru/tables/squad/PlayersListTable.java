@@ -29,6 +29,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /**
  * The squad list: name, age, country, position, wage, contract, condition (PT-C02c's word), injury, fans, then the
@@ -124,7 +125,7 @@ public class PlayersListTable extends VisTable {
         for (Attribute a : ATTRIBUTES) {
             // U-20: an attribute is two columns, the sortable name over the value and an empty header over the change
             this.add(UiTooltips.tip(controls.heading(a.key(), a.column(), refresh), "tip_attr_" + a.tip()))
-                    .minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
+                    .left().minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
             this.add(new VisLabel(""));
         }
         this.row();
@@ -179,8 +180,8 @@ public class PlayersListTable extends VisTable {
             this.add(TeamSheetEditor.condition(player)).left();
             // G-02: injury mark + days out (empty when available)
             this.add(injuryCell(player)).width(UiTheme.size("table.squad.injury"));
-            // G-10: fan-love tier marker (0-5), shown as the tier number in the tier colour
-            this.add(fanMarker(r.fan())).width(UiTheme.size("table.squad.fan"));
+            // G-10, STARS-02: fan-love tier (0-5) as the crowd's stars, the tier word on hover
+            this.add(fanMarker(r.fan())).left().minWidth(UiTheme.size("table.squad.fan"));
             this.add(TeamSheetEditor.spirits(player)).left();
             for (Attribute a : ATTRIBUTES) {
                 addAttributeCell(player, a.change(), a.value().apply(player));
@@ -221,7 +222,7 @@ public class PlayersListTable extends VisTable {
         String country = p.getPerson().getCountry() != null ? p.getPerson().getCountry().getCommonName() : null;
         int fan = com.rndmodgames.futtoboru.engine.fans.FanMeter.tierOf(p, club); // G-10: the runtime meter
         return new Row<>(p, name(p), (int) PersonDisplay.age(p.getPerson(), today), country, p.getPosition(), weekly,
-                end, Training.conditionOf(p), Availability.of(p, today).getDaysLeft(), fan, attributes,
+                end, Training.conditionOf(p, TrainingRules.of(game.getSession().database())), Availability.of(p, today).getDaysLeft(), fan, attributes,
                 com.rndmodgames.futtoboru.engine.morale.Spirits.of(p));
     }
 
@@ -294,11 +295,19 @@ public class PlayersListTable extends VisTable {
         }
     }
 
-    /** G-10: the tier of a player at his club as a small coloured number. */
-    private static VisLabel fanMarker(int tier) {
-        VisLabel label = new VisLabel(String.valueOf(tier));
-        label.setColor(UiTheme.color(com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable.fanTierColor(tier)));
-        return label;
+    /**
+     * G-10: the tier of a player at his club. STARS-02 (D46): as the crowd's stars, the tier word on hover ("Crowd
+     * idol"), never its number; unknown to the crowd is no stars.
+     */
+    private static com.badlogic.gdx.scenes.scene2d.Actor fanMarker(int tier) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsWithWord(
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.history.HistoryFacts.tierKey(tier)),
+                fanStars(tier));
+    }
+
+    /** STARS-02: a fan-love tier (0-5) as the crowd's stars: one a tier, none when the crowd does not know him */
+    public static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating fanStars(int tier) {
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(tier);
     }
 
     /**
@@ -306,7 +315,7 @@ public class PlayersListTable extends VisTable {
      * change beside it smaller and coloured ("+1.5" up, "-2.0" down, nothing when it did not move).
      */
     private void addAttributeCell(Player player, String attributeName, Float value) {
-        String valueText = value != null ? GameFormat.decimal(value, 1) : LanguageModLoader.getValue("not_available");
+        boolean figures = com.rndmodgames.futtoboru.system.GameOptions.showFigures();
         String changeText = "";
         if (changeCalculator != null && value != null) {
             AttributeChangeCalculator.AttributeChangeResult result =
@@ -316,8 +325,25 @@ public class PlayersListTable extends VisTable {
                 changeText = result.getDisplayText();
             }
         }
-        this.add(new VisLabel(valueText)).minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
-        this.add(com.rndmodgames.futtoboru.tables.player.Cards.changeLabel(changeText)).left();
+        // STARS-01 (D46): our own men are fully known (R-04): exact stars, the band word on hover; the figure beside
+        // them only with "Show figures" on
+        com.badlogic.gdx.scenes.scene2d.Actor shown;
+        if (value == null) {
+            shown = new VisLabel(LanguageModLoader.getValue("not_available"));
+        } else {
+            VisTable cell = new VisTable();
+            cell.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsWithWord(
+                    LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.recruitment.Perception.bandKey(
+                            com.rndmodgames.futtoboru.engine.recruitment.Perception.exact(value))),
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.exact(value)));
+            if (figures) {
+                cell.add(new VisLabel(GameFormat.decimal(value, 1))).padLeft(UiTheme.space("xxs"));
+            }
+            shown = cell;
+        }
+        this.add(shown).left().minWidth(UiTheme.size("col.short")).padLeft(UiTheme.space("sm"));
+        this.add(com.rndmodgames.futtoboru.tables.player.Cards.changeLabel(
+                com.rndmodgames.futtoboru.tables.player.Cards.changeShown(changeText, figures))).left();
     }
 
     public List<Player> getCurrentPlayers() {

@@ -31,6 +31,8 @@ public class ScheduleScreenTable extends VisTable {
     private LocalDate selectedDate;
 
     final ArrangeFriendlyTable arrangeFriendlyTable;
+    /** QOL-13: the gate book's sort and filter, kept for the session */
+    final GateBookCard.View gateBookView = new GateBookCard.View();
 
     public ScheduleScreenTable(Game parent) {
         super(true);
@@ -85,7 +87,7 @@ public class ScheduleScreenTable extends VisTable {
             }
         })).growX().row();
         right.add(arrangeFriendlyTable).growX().padTop(UiTheme.space("md")).row();
-        right.add(GateBookCard.build(save, currentClub, skin, this::rebuild)).growX().padTop(UiTheme.space("md")).row(); // FC-01c
+        right.add(GateBookCard.build(save, currentClub, skin, this::rebuild, gateBookView)).growX().padTop(UiTheme.space("md")).row(); // FC-01c
 
         VisTable page = new VisTable();
         page.top();

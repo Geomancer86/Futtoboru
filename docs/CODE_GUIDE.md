@@ -20,9 +20,29 @@ Package paths below are under `futtoboru-core/src/main/java/com/rndmodgames/futt
 ## Application, session, data (RF-01)
 `Futtoboru` owns one root `RandomSource`, one `GameSession` (`getSession()`) and the database. `GameSession` gives the
 screens the current `SaveGame` (`getGame()`), `database()` (`DatabaseLoader`), `navigation()` (`ScreenNavigation`) and
-`progress()` (`UnsavedProgress`). Screens never reach static state; engine code still calls `DatabaseLoader.getInstance()`.
+`progress()` (`UnsavedProgress`). Screens never reach static state; most engine code still calls `DatabaseLoader.getInstance()`
+(see "Engine context" below for the way out, one area per lane).
 `DatabaseLoader` builds the world (clubs, people, competitions) from `GameData`, seeded by `random().fork("database")`.
 `SaveGame` is the whole game state (date, clubs, messages, seed, ids allocator).
+
+## Engine context (RF-02): one area per lane
+An engine area takes what it needs in a context record instead of looking it up. Proof: `engine/training` takes
+`TrainingContext(game, database, random, messages)`; the day loop builds it from the session
+(`FuttoboruGameEngine.trainingContext()` = `TrainingContext.of(gameInstance.getSession(), gameInstance.random(), messageManager)`)
+and calls `Training.daily(ctx, date)`. Helpers that only need data take the derived value (`TrainingRules rules`,
+`TrainingRules.of(database)`); screens pass `TrainingRules.of(game.getSession().database())`. To move the next area:
+1. Add `<Area>Context` (record) with `of(GameSession, RandomSource, ...)`; the day loop passes it.
+2. Replace every `getCurrentGame()` / `DatabaseLoader.getInstance()` in the package by the context or a parameter;
+   callers outside the area that have no session yet may call `DatabaseLoader.getInstance()` themselves (their area is
+   counted below and gets its own lane).
+3. Prove no behaviour change: a seeded 60-day `PlayerBot` run's `SaveCodec.encode` text is byte-identical before and
+   after; the area's tests unchanged in what they assert.
+4. Add the package to `EngineContextGuardTest.CLEAN`.
+
+Lookups left in `engine/` (`getCurrentGame(` + `DatabaseLoader.getInstance(`, 2 Dec 2026, 197 in all): engine root
+(`FuttoboruGameEngine` and siblings) 76, `recruitment` 28, `jobs` 14, `temporal` 13, `messages` 12, `contracts` 11,
+`season` 8, `committee` 8, `simulation` 6, `finances` 5, `fans` 5, `cup` 4, `injuries` 2, `team`, `report`, `morale`,
+`era`, `discipline` 1 each; `training` 0 (guarded).
 
 ## Game data
 `GameData` loads the packs listed in `gamedata/index.txt` (today `core/`: clubs, people, competitions, `seasons/<id>/`,
@@ -31,15 +51,19 @@ screens the current `SaveGame` (`getGame()`), `database()` (`DatabaseLoader`), `
 
 ## The day loop: `engine/FuttoboruGameEngine.continueGame()`
 `nextAction()` decides the Continue button (draw message, match preview, continue). One `continueGame()` is one day:
-1. `MessageManager.deliverScheduledMessages(today)`; stop if a mandatory draw letter is unread.
-2. `simulateMatchesForDate(today)`: every match of the day through `MatchResultRecorder.play`.
-3. Date + 1 day, then in order: `EraEventScheduler.announce`, `InjuryManager.recoverDaily`, `ScriptsManager.checkGameScripts`,
-   `AuthorityManager.checkCompetitionsSchedule`, `CommitteeManager.daily`, `JobManager.updateJobOpenings`,
-   month reset (1st), `ContractManager.afterDay`, `Recruitment.afterDay`, `CandidateSources.daily` (R-05), `Signings.daily` (R-07),
-   `deliverScheduledMessages(newDate)`.
-4. Daily attributes, weekly snapshots, weekly expenses; `FriendlyArranger.arrangeAiFriendlies`; per club
-   `CompetitionScheduler` proposed/scheduled matches; `Autosave.afterDay`; `MainMenuManager.updateDynamicComponents()` (null in tests).
-Add a daily system as a static `X.daily/afterDay(game, date, random)` call at the right place here, not inside a screen.
+`startDay()`, `matches.compute` (ECS only, may run on a worker), `finishDay()`. Each part is a named `step("...")`;
+the order is pinned in [day_order.txt](../futtoboru-core/src/test/resources/day_order.txt) (`DayOrderTest`, ORD-01).
+1. `startDay` (today): `settleInterval` (a match left at the half), `deliverScheduledMessages(today)`; stop if a
+   mandatory draw letter is unread; `matches.simulate` collects the day's matches (the instant engine plays them here).
+2. `finishDay`: `matches.apply` (`MatchResultRecorder`), then date + 1 and, on the new date: era announce, injuries,
+   scripts, authority schedule, committee, preseason, job openings, month reset (1st), contracts, recruitment,
+   candidate sources, signings, training, trainer hiring, spirits, words (+ `words.ai`), `motions.ai`, discipline,
+   unrest, `deliverScheduledMessages(newDate)`, weekly paper, reply marks.
+3. Daily attributes, weekly snapshots, weekly expenses; `friendlies.ai`, `gate.ai`; per club `CompetitionScheduler`
+   proposed/scheduled matches; `Autosave.afterDay`; `MainMenuManager.updateDynamicComponents()` (null in tests).
+Every step runs every club, the AI clubs and the player's alike; weekly/monthly systems run daily and check the date.
+Add a daily system as a static `X.daily/afterDay(game, date, random)` call wrapped in `step("name", ...)` at the right
+place here (and its line in `day_order.txt`), not inside a screen.
 
 ## Match path today
 `MatchSimulator` (`engine/simulation`): `TeamSheets.kickOff` freezes both sheets (G-01), the `MatchEngine` from
@@ -84,6 +108,7 @@ Stream names contain what makes the draw unique (club, day). Same seed = same ga
 | `match/ecs/JdkRandomnessGuardTest` | JDK RNGs (`SplittableRandom`, `ThreadLocalRandom`), `nextGaussian` |
 | `match/ecs/EcsDeterminismGuardTest` | Gdx, clocks, hash order, `Math` transcendentals, statics in `match/ecs` |
 | `history/ReferenceDataGuardTest` | main code outside `history/` reading real results (D17) |
+| `engine/EngineContextGuardTest` | `getCurrentGame()` / `DatabaseLoader.getInstance()` in an engine package moved to a context (RF-02) |
 
 ## How to add a feature
 1. Claim it in [BOARD.md](BOARD.md); branch `b3/<item>` or `ws/<item>` from `origin/develop` (own worktree).

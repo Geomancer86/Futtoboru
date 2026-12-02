@@ -1,0 +1,200 @@
+[
+  {
+    "club": "liverpool",
+    "players": [
+      "ray-clemence-1948",
+      "phil-neal-1951",
+      "joey-jones-1955",
+      "tommy-smith-1945",
+      "ray-kennedy-1951",
+      "emlyn-hughes-1947",
+      "kevin-keegan-1951",
+      "jimmy-case-1954",
+      "steve-heighway-1947",
+      "david-johnson-1951",
+      "terry-mcdermott-1951",
+      "ian-callaghan-1942",
+      "david-fairclough-1957",
+      "peter-mcdonnell-1953",
+      "alan-waddle-1954",
+      "alec-lindsay-1948"
+    ],
+    "ground": "anfield",
+    "notes": "R-198: the XI and named substitutes of the FA Cup final 1977 (Liverpool) as printed on https://en.wikipedia.org/wiki/1977_FA_Cup_final. R-198: the XI and named substitutes of the European Cup final 1977 (Liverpool) as printed on https://en.wikipedia.org/wiki/1977_European_Cup_final."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "alex-stepney-1942",
+      "jimmy-nicholl-1956",
+      "arthur-albiston-1957",
+      "sammy-mcilroy-1954",
+      "brian-greenhoff-1953",
+      "martin-buchan-1949",
+      "steve-coppell-1955",
+      "jimmy-greenhoff-1946",
+      "stuart-pearson-1949",
+      "lou-macari-1949",
+      "gordon-hill-1954",
+      "david-mccreery-1957"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-198: the XI and named substitutes of the FA Cup final 1977 (Manchester United) as printed on https://en.wikipedia.org/wiki/1977_FA_Cup_final."
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "john-burridge-1951",
+      "john-gidman-1954",
+      "john-robson-1950",
+      "leighton-phillips-1949",
+      "chris-nicholl-1946",
+      "dennis-mortimer-1952",
+      "john-deehan-1957",
+      "brian-little-1953",
+      "andy-gray-1955",
+      "alex-cropley-1951",
+      "frank-carrodus-1949",
+      "gordon-cowans-1958",
+      "ray-graydon-1947",
+      "gordon-smith-1954"
+    ],
+    "ground": "villa-park",
+    "notes": "R-198: the XI and named substitutes of the League Cup final 1977 (Aston Villa) as printed on https://en.wikipedia.org/wiki/1977_Football_League_Cup_final."
+  },
+  {
+    "club": "everton",
+    "players": [
+      "david-lawson-1947",
+      "dave-jones-1956",
+      "terry-darracott-1950",
+      "mick-lyons-1951",
+      "ken-mcnaught-1955",
+      "andy-king-1956",
+      "bryan-hamilton-1946",
+      "martin-dobson-1948",
+      "bob-latchford-1951",
+      "duncan-mckenzie-1950",
+      "ronny-goodlass-1953",
+      "mike-bernard-1948",
+      "roger-kenyon-1949",
+      "jim-pearson-1953",
+      "neil-robinson-1957",
+      "steve-seargeant-1951"
+    ],
+    "ground": "goodison-park",
+    "notes": "R-198: the XI and named substitutes of the League Cup final 1977 (Everton) as printed on https://en.wikipedia.org/wiki/1977_Football_League_Cup_final."
+  },
+  {
+    "club": "borussia-monchengladbach",
+    "players": [
+      "wolfgang-kneib-1952",
+      "berti-vogts-1946",
+      "hans-klinkhammer-1953",
+      "hans-jurgen-wittkamp-1947",
+      "rainer-bonhof-1952",
+      "horst-wohlers-1949",
+      "allan-simonsen-1952",
+      "herbert-wimmer-1944",
+      "uli-stielike-1954",
+      "frank-schaffer-1952",
+      "jupp-heynckes-1945",
+      "christian-kulik-1952",
+      "wilfried-hannes-1957"
+    ],
+    "notes": "R-198: the XI and named substitutes of the European Cup final 1977 (Borussia Monchengladbach) as printed on https://en.wikipedia.org/wiki/1977_European_Cup_final."
+  },
+  {
+    "club": "fc-bayern-muenchen",
+    "players": [
+      "sepp-maier-1944",
+      "bjorn-andersson-1951",
+      "udo-horsmann-1952",
+      "hans-georg-schwarzenbeck-1948",
+      "franz-beckenbauer-1945",
+      "bernd-durnberger-1953",
+      "karl-heinz-rummenigge-1955",
+      "conny-torstensson-1949",
+      "gerd-muller-1945",
+      "uli-hoeness-1952",
+      "jupp-kapellmann-1949",
+      "sepp-wei-1952",
+      "fred-arbinger-1957"
+    ],
+    "notes": "R-199: men printed in the XI or as substitutes of Intercontinental Cup 1976, first leg; Intercontinental Cup 1976, second leg (not a full club squad). Season key follows the club's own season (1976-77)."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "dino-zoff-1942",
+      "antonello-cuccureddu-1949",
+      "francesco-morini-1944",
+      "gaetano-scirea-1953",
+      "claudio-gentile-1953",
+      "giuseppe-furino-1946",
+      "romeo-benetti-1945",
+      "marco-tardelli-1954",
+      "franco-causio-1949",
+      "roberto-boninsegna-1943",
+      "roberto-bettega-1950",
+      "sergio-gori-1946",
+      "luciano-spinosi-1950"
+    ],
+    "notes": "R-201: Giovanni Trapattoni; men of the two 1977 UEFA Cup final XIs and substitutes (1-0 Turin 4 May, 1-2 Bilbao 18 May 1977; won on away goals; Furino captain). Event press-1977-0518-uefa-cup-final-1976-77-juventus-v-athletic-bilbao."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "jose-angel-iribar-1943",
+      "jose-ignacio-onaederra-1952",
+      "agustin-guisasola-1952",
+      "andoni-goikoetxea-1956",
+      "javier-escalza-1952",
+      "javier-irureta-1948",
+      "angel-maria-villar-1950",
+      "txetxu-rojo-athletic-club-1865",
+      "dani-1951",
+      "jose-ignacio-churruca-1865",
+      "jose-angel-rojo-1948",
+      "jose-lasa-1865",
+      "jose-ramon-alexanko-1956",
+      "jose-maria-amorrortu-1953"
+    ],
+    "notes": "R-201: Koldo Aguirre; men of the two 1977 UEFA Cup final XIs and substitutes (lost on away goals to Juventus; Iribar captain); the page names the 78' scorer only as Ruiz (linked to Carlos Ruiz, born 1948) and the 64' substitute as Carlos. Event press-1977-0518-uefa-cup-final-1976-77-juventus-v-athletic-bilbao."
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "rudi-kargus-1952",
+      "manfred-kaltz-1953",
+      "peter-nogly-1947",
+      "caspar-memering-1953",
+      "peter-hidien-1953",
+      "hans-jurgen-ripp-1946",
+      "arno-steffenhagen-1949",
+      "ferdinand-keller-1946",
+      "willi-reimann-1949",
+      "felix-magath-1953",
+      "georg-volkert-1945"
+    ],
+    "notes": "R-201: Kuno Klotzer; XI of the 1977 Cup Winners' Cup final (2-0 v Anderlecht, Amsterdam, 11 May 1977; Nogly captain); no substitutes printed. Event press-1977-0511-european-cup-winners-cup-final-1976-77-hamburger-sv-v-anderlecht."
+  },
+  {
+    "club": "rsc-anderlecht",
+    "players": [
+      "jan-ruiter-1946",
+      "gilbert-van-binst-1951",
+      "hugo-broos-1952",
+      "erwin-vandendaele-1945",
+      "jean-thissen-1946",
+      "jean-dockx-1941",
+      "francois-van-der-elst-1954",
+      "arie-haan-1948",
+      "peter-ressel-1945",
+      "ludo-coeck-1955",
+      "rob-rensenbrink-1947",
+      "ronny-van-poucke-1957"
+    ],
+    "notes": "R-201: Raymond Goethals; XI of the 1977 Cup Winners' Cup final (lost 0-2 to Hamburg; Vandendaele captain); Ronny van Poucke on for Jean Dockx (minute not printed). Event press-1977-0511-european-cup-winners-cup-final-1976-77-hamburger-sv-v-anderlecht."
+  }
+]

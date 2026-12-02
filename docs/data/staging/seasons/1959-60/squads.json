@@ -1,0 +1,157 @@
+[
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "malcolm-finlayson-1930",
+      "george-showell-1934",
+      "gerry-harris-1935",
+      "eddie-clamp-1934",
+      "bill-slater-1927",
+      "ron-flowers-1934",
+      "norman-deeley-1933",
+      "barry-stobart-1938",
+      "jimmy-murray-1935",
+      "peter-broadbent-1933",
+      "des-horne-1939"
+    ],
+    "ground": "molineux",
+    "notes": "R-169: the XI of the 1960 FA Cup final only (the page's XI; Stan Cullis; Bill Slater captain. Winners Wolves 3-0 Blackburn Rovers). The headings of the page's XIs are swapped or missing as noted in the event `fa-1960-cup-final-wolverhampton-wanderers-blackburn-rovers`; assigned by scorers and managers."
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "harry-leyland-1930",
+      "john-bray-1937",
+      "dave-whelan-1936",
+      "ronnie-clayton-1934",
+      "matt-woods-1931",
+      "mick-mcgrath-1936",
+      "louis-bimpson-1929",
+      "peter-dobing-1938",
+      "derek-dougan-1938",
+      "bryan-douglas-1934",
+      "ally-macleod-1931"
+    ],
+    "ground": "ewood-park",
+    "notes": "R-169: the XI of the 1960 FA Cup final only (the page's XI; Dally Duncan; Ronnie Clayton captain. Beaten finalists, Wolves 3-0 Blackburn Rovers). The headings of the page's XIs are swapped or missing as noted in the event `fa-1960-cup-final-wolverhampton-wanderers-blackburn-rovers`; assigned by scorers and managers."
+  },
+  {
+    "club": "heart-of-midlothian",
+    "players": [
+      "gordon-marshall-1939",
+      "bobby-kirk-1927",
+      "george-thomson-1936",
+      "andy-bowman-1934",
+      "john-cumming-1930",
+      "billy-higgins-1940",
+      "gordon-smith-1924",
+      "ian-crawford-1934",
+      "alex-young-1937",
+      "bobby-blackwood-1934",
+      "johnny-hamilton-1935"
+    ],
+    "notes": "R-171: men named in the XIs of the final(s) printed in press-1959-1024-scottish-league-cup-final-hearts-third-lanark (final-only lists, not a squad)."
+  },
+  {
+    "club": "third-lanark",
+    "players": [
+      "jocky-robertson-1926",
+      "billy-lewis-1865-2",
+      "john-brown-1935",
+      "jim-reilly-1865",
+      "george-mccallum-1865",
+      "willie-cunningham-1938",
+      "joe-mcinnes-1932",
+      "bobby-craig-1935",
+      "dave-hilley-1938",
+      "matt-gray-1936",
+      "ian-hilley-1865"
+    ],
+    "notes": "R-171: men named in the XIs of the final(s) printed in press-1959-1024-scottish-league-cup-final-hearts-third-lanark (final-only lists, not a squad)."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "george-niven-1929",
+      "eric-caldow-1934",
+      "john-little-1930",
+      "ian-mccoll-1927",
+      "bill-paterson-1930",
+      "willie-stevenson-1939",
+      "alex-scott-1936",
+      "ian-mcmillan-1931",
+      "jimmy-millar-1934",
+      "sammy-baird-1930",
+      "davie-wilson-1939"
+    ],
+    "notes": "R-171: men named in the XIs of the final(s) printed in press-1960-0423-scottish-cup-final-rangers-kilmarnock (final-only lists, not a squad)."
+  },
+  {
+    "club": "kilmarnock",
+    "players": [
+      "jimmy-brown-1925",
+      "jim-richmond-1865",
+      "matt-watson-1865",
+      "frank-beattie-1933",
+      "willie-toner-1929",
+      "bobby-kennedy-1937",
+      "jim-stewart-1865",
+      "jackie-mcinally-1936",
+      "andy-kerr-1931",
+      "bertie-black-1934",
+      "billy-muir-1934"
+    ],
+    "notes": "R-171: men named in the XIs of the final(s) printed in press-1960-0423-scottish-cup-final-rangers-kilmarnock (final-only lists, not a squad)."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "rogelio-dominguez-1931",
+      "marquitos-1933",
+      "pachin-1938",
+      "jose-maria-vidal-1935",
+      "jose-santamaria-1929",
+      "jose-maria-zarraga-1930",
+      "canario-1934",
+      "luis-del-sol-1935",
+      "alfredo-di-stefano-1926",
+      "ferenc-puskas-1927",
+      "paco-gento-1933"
+    ],
+    "notes": "R-172: the XI of the 1960 European Cup final only (7-3 v Eintracht Frankfurt; not the whole squad); manager Miguel Munoz; Zarraga captain. Source: https://en.wikipedia.org/wiki/1960_European_Cup_final"
+  },
+  {
+    "club": "eintracht-frankfurt",
+    "players": [
+      "egon-loy-1931",
+      "friedel-lutz-1939",
+      "hermann-hofer-1865",
+      "hans-weilbacher-1933",
+      "hans-walter-eigenbrodt-1935",
+      "dieter-stinka-1937",
+      "richard-kress-1925",
+      "dieter-lindner-1939",
+      "erwin-stein-1935",
+      "alfred-pfaff-1926",
+      "erich-meier-1935"
+    ],
+    "notes": "R-172: the XI of the 1960 European Cup final only (not the whole squad); manager Paul Osswald; Hans Weilbacher captain. Source: https://en.wikipedia.org/wiki/1960_European_Cup_final"
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "horst-schnoor-1934",
+      "erwin-piechowiak-1936",
+      "gerhard-krug-1936",
+      "jurgen-werner-1935",
+      "jochenfritz-meinke-1930",
+      "dieter-seeler-1931",
+      "klaus-neisner-1936",
+      "horst-dehn-1937",
+      "uwe-seeler-1936",
+      "klaus-sturmer-1935",
+      "gert-dorfel-1939"
+    ],
+    "notes": "R-172: the XI of the 1960 German final only (3-2 v 1. FC Koln; not the whole squad); coach Gunter Mahlmann. Source: https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1959/60"
+  }
+]

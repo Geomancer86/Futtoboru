@@ -1,0 +1,187 @@
+[
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "jack-brown-1899",
+      "joe-nibloe-1903",
+      "ted-catlin-1910",
+      "wilf-sharp-1907",
+      "walter-millership-1910",
+      "horace-burrows-1910",
+      "mark-hooper-1901",
+      "jack-surtees-1911",
+      "jack-palethorpe-1909",
+      "ronnie-starling-1909",
+      "ellis-rimmer-1907"
+    ],
+    "ground": "owlerton-hillsborough",
+    "notes": "R-119: the XI of the 1935 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1935_FA_Cup_final ; Cup winners; manager Billy Walker; Starling captain; 3rd in the First Division."
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "harold-pearson-1908",
+      "george-shaw-1899",
+      "bert-trentham-1908",
+      "jimmy-murphy-1910",
+      "bill-richardson-1908",
+      "jimmy-edwards-1905",
+      "tommy-glidden-1902",
+      "joe-carter-1899",
+      "wg-richardson-1909",
+      "teddy-sandford-1910",
+      "wally-boyes-1913"
+    ],
+    "ground": "the-hawthorns",
+    "notes": "R-119: the XI of the 1935 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1935_FA_Cup_final ; secretary-manager Fred Everiss; Glidden captain; 9th in the First Division."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "alex-venters-1865",
+      "bob-mcphail-1905",
+      "bobby-main-1865",
+      "dougie-gray-1905",
+      "george-brown-1907",
+      "james-kennedy-1865",
+      "jerry-dawson-1909",
+      "jimmy-simpson-1908",
+      "jimmy-smith-1911",
+      "torry-gillick-1915",
+      "whitey-mcdonald-1902"
+    ],
+    "notes": "R-117: the 11 men of the 1935 Scottish Cup final; not a full squad. Source: https://en.wikipedia.org/wiki/1935_Scottish_Cup_final"
+  },
+  {
+    "club": "hamilton-academical",
+    "players": [
+      "bobby-reid-1911",
+      "bobby-wallace-1865",
+      "david-wilson-1908",
+      "jackie-cox-1911",
+      "james-king-1906",
+      "jamie-bulloch-1865",
+      "jimmy-mcstay-1865",
+      "jimmy-morgan-1865",
+      "joe-murray-1914",
+      "robert-harrison-1865",
+      "willie-mclaren-1865"
+    ],
+    "notes": "R-117: the 11 men of the 1935 Scottish Cup final; not a full squad. Source: https://en.wikipedia.org/wiki/1935_Scottish_Cup_final"
+  },
+  {
+    "club": "ujpest-fc",
+    "players": [
+      "gyorgy-hori-1909",
+      "gyula-futo-1908",
+      "laszlo-sternberg-1905",
+      "gyula-seres-1912",
+      "gyorgy-szucs-1912",
+      "antal-szalay-1912",
+      "istvan-tamassy-1906",
+      "ferenc-pusztai-1910",
+      "istvan-avar-1905",
+      "pal-javor-1907",
+      "geza-kocsis-1910",
+      "jeno-vincze-1908",
+      "istvan-balogh-1912",
+      "karoly-deri-1910",
+      "peter-joos-1908",
+      "gabor-kiss-1865",
+      "ferenc-borsanyi-1902",
+      "ferenc-sziklai-1914",
+      "janos-szaniszlo-1865"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1934-35 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Béla Jánosi. Table top 3 as printed: 1 Ujpest 22-15-5-2 66-17 35 pts; 2 Ferencvaros 33 pts; 3 Hungaria 29 pts. Top scorer: László Cseh II of Hungaria (23 goals). Source: https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+  },
+  {
+    "club": "real-oviedo",
+    "players": [
+      "isidro-langara-1912"
+    ],
+    "ground": "buenavista-oviedo",
+    "notes": "R-133: men the 1934-35 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1934%E2%80%9335_La_Liga"
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "julio-elicegui-1865"
+    ],
+    "ground": "metropolitano-madrid-1923",
+    "notes": "R-133: men the 1934-35 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1934%E2%80%9335_La_Liga"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "fernando-sanudo-1912"
+    ],
+    "ground": "chamartin-madrid-1924",
+    "notes": "R-133: men the 1934-35 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1934%E2%80%9335_La_Liga"
+  },
+  {
+    "club": "sevilla-fc",
+    "players": [
+      "campanal-i-1912"
+    ],
+    "ground": "nervion-sevilla",
+    "notes": "R-133: men the 1934-35 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1934%E2%80%9335_La_Liga"
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "rudolf-raftl-1911",
+      "leopold-czejka-1903",
+      "karl-jestrab-1907",
+      "ludwig-tauschek-1865",
+      "franz-wagner-1911",
+      "stefan-skoumal-1909",
+      "josef-smistik-1905",
+      "rudolf-fiala-1865",
+      "franz-smistik-1865",
+      "johann-ostermann-1911",
+      "karl-hochreiter-1865",
+      "johann-luef-1905",
+      "matthias-kaburek-1911",
+      "johann-pesser-1865",
+      "franz-binder-1911",
+      "josef-bican-1913",
+      "ernst-letsch-1865",
+      "leopold-zeman-1865"
+    ],
+    "notes": "R-132: the champions of the Austrian championship 1934/35 as the de.wikipedia season page lists them (Meistermannschaft section; games/goals printed there are not stored). Coach Eduard Bauer; Josef Smistik captain. Table top 3: 1 Rapid 22 games 18-4-0 95:30 40 pts; 2 Admira 34 pts; 3 First Vienna 27 pts. Top scorer Matthias Kaburek (27). Source: https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_1934/35"
+  },
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "hermann-mellage-1906",
+      "hans-bornemann-1913",
+      "hermann-nattkamper-1911",
+      "otto-tibulski-1912",
+      "fritz-szepan-1907",
+      "valentin-przybylski-1906",
+      "ernst-kalwitzki-1909",
+      "rudolf-gellesch-1914",
+      "ernst-poertgen-1912",
+      "ernst-kuzorra-1905",
+      "adolf-urban-1914"
+    ],
+    "notes": "R-143: XI of the German championship final of 1935-06-23 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1934/35). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "vfb-stuttgart",
+    "players": [
+      "oskar-kapp-1912",
+      "franz-seybold-1912",
+      "walter-kotz-1911",
+      "hermann-hahn-1865",
+      "heinrich-buck-1911",
+      "gustav-rebmann-1910",
+      "erwin-haaga-1914",
+      "willi-rutz-1907",
+      "otto-bokle-1912",
+      "erich-koch-1907",
+      "alfred-lehmann-1911"
+    ],
+    "notes": "R-143: XI of the German championship final of 1935-06-23 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1934/35). Eleven men of the final(s) only, not a full season squad."
+  }
+]

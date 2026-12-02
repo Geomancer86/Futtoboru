@@ -1,0 +1,107 @@
+[
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "heinz-flotho-1915",
+      "heinz-hinz-1919",
+      "otto-schweisfurth-1916",
+      "hans-bornemann-1913",
+      "otto-tibulski-1912",
+      "herbert-burdenski-1922",
+      "ernst-kalwitzki-1909",
+      "fritz-szepan-1907",
+      "hermann-eppenhoff-1919",
+      "ernst-kuzorra-1905",
+      "adolf-urban-1914",
+      "hans-klodt-1914",
+      "rudolf-gellesch-1914",
+      "bernhard-fuller-1921",
+      "karl-barufka-1921"
+    ],
+    "notes": "R-143: XI of the German championship final of 1942-07-05 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1941/42) and XI of the Tschammerpokal final of 1941-11-02 (https://de.wikipedia.org/wiki/Tschammerpokal_1941). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "first-vienna-fc",
+    "players": [
+      "stefan-ploc-1914",
+      "otto-kaller-1907",
+      "willibald-schmaus-1911",
+      "vitus-kubicka-1915",
+      "ernst-sabeditsch-1920",
+      "franz-jaburek-1911",
+      "karl-bortoli-1912",
+      "karl-decker-1921",
+      "franz-holeschofsky-1865",
+      "karl-lechner-1865",
+      "franz-erdl-1911"
+    ],
+    "notes": "R-143: XI of the German championship final of 1942-07-05 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1941/42). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "dresdner-sc",
+    "players": [
+      "willibald-kress-1906",
+      "karl-miller-1913",
+      "heinz-hempel-1918",
+      "herbert-pohl-1916",
+      "walter-dzur-1919",
+      "helmut-schubert-1916",
+      "heiner-kugler-1911",
+      "heinrich-schaffer-1917",
+      "richard-hofmann-1906",
+      "helmut-schon-1915",
+      "gustav-carstens-1913"
+    ],
+    "notes": "R-143: XI of the Tschammerpokal final of 1941-11-02 (https://de.wikipedia.org/wiki/Tschammerpokal_1941). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "valencia-cf",
+    "players": [
+      "edmundo-suarez-1916"
+    ],
+    "ground": "mestalla-valencia",
+    "notes": "R-147: top scorer of 1941-42 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1941%E2%80%9342_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "deportivo-la-coruna",
+    "players": [
+      "juan-acuna-1923"
+    ],
+    "ground": "estadio-riazor-1944",
+    "notes": "R-147: Zamora Trophy of 1941-42 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1941%E2%80%9342_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "red-star-fc",
+    "players": [
+      "julien-darui-1916",
+      "helenio-herrera-1910",
+      "henri-roessler-1910",
+      "georges-meuris-1907",
+      "gabriel-braun-1921",
+      "rene-sergent-1865",
+      "alfred-aston-1912",
+      "andre-simonyi-1914",
+      "paul-bersoulle-1918",
+      "henri-joncourt-1922",
+      "roger-vandevelde-1921"
+    ],
+    "notes": "R-146: the XI of the 1942 Coupe de France final only (1942 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1941-1942 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "fc-sete",
+    "players": [
+      "armenak-erevanian-1915",
+      "jean-mathieu-1914",
+      "rene-franques-1910",
+      "jules-robisco-1865",
+      "lucien-leduc-1918",
+      "charlie-laurent-1865",
+      "mohamed-laid-1865",
+      "edmond-novicki-1912",
+      "desire-koranyi-1914",
+      "pierre-danzelle-1919",
+      "jean-miramond-1922"
+    ],
+    "notes": "R-146: the XI of the 1942 Coupe de France final only (1942 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1941-1942 ; see the final event for scorers and the coach."
+  }
+]

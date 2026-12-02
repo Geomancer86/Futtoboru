@@ -6,7 +6,7 @@
       "tom-allan-1865",
       "thomas-hegarty-1865",
       "rod-walker-1865",
-      "bob-mercer-1865",
+      "bob-mercer-1889",
       "fred-burden-1865",
       "lol-abram-1865",
       "george-sinclair-1865-2",
@@ -36,7 +36,7 @@
       "david-ferguson-1865",
       "andrew-smith-1865",
       "william-lawson-1865-2",
-      "james-morton-1865-3",
+      "james-morton-1865-2",
       "patrick-dougan-1865"
     ],
     "notes": "R-83: men printed in the St Bernards line-up on https://www.londonhearts.com/scores/games/191108151.html (one sampled match; not a full-season squad)."
@@ -47,7 +47,7 @@
     "players": [
       "james-simpson-grant-1865-2",
       "alex-watson-1865",
-      "james-blair-1865-2",
+      "jimmy-blair-1888",
       "william-walker-1865-4",
       "william-morrison-1865-3",
       "harry-collins-1865-2",
@@ -106,7 +106,7 @@
       "robert-macleod-1865",
       "david-philip-1865-2",
       "arthur-cumming-1865",
-      "samuel-aitken-1865",
+      "sam-aitken-1865",
       "john-wilson-1865-2",
       "thomas-gillespie-snoddy-1865",
       "duncan-ritchie-1865",
@@ -125,13 +125,13 @@
     "players": [
       "john-ewart-1865",
       "james-young-1865-4",
-      "robert-mackie-1865-2",
+      "bob-mackie-1865",
       "robert-williams-1865",
       "arthur-murphy-1865",
       "daniel-rafferty-1865",
       "william-templeman-1865",
       "alex-thomson-1865-3",
-      "samuel-young-1865",
+      "sam-young-1865",
       "william-watt-1865",
       "philip-cole-1865-3"
     ],
@@ -174,7 +174,7 @@
       "james-cunningham-1865-2",
       "andy-cunningham-1865",
       "matthew-shortt-1865",
-      "robert-templeton-1865-2",
+      "bobby-templeton-1865-2",
       "william-johnston-1865-3",
       "alex-steel-1865",
       "robert-anderson-1865-3",
@@ -194,11 +194,11 @@
       "william-turnbull-1865",
       "hugh-bolton-1865-2",
       "robert-stewart-1865",
-      "charles-ohagan-1865-2",
+      "charles-ohagan-1881",
       "william-lindsay-1865",
-      "john-may-1865-2",
+      "john-may-1878",
       "david-alex-torrance-1865",
-      "john-chalmers-1865-3"
+      "jackie-chalmers-1865"
     ],
     "notes": "R-83: men printed in the Greenock Morton line-up on https://www.londonhearts.com/scores/games/191109231.html (one sampled match; not a full-season squad). R-88: men printed in 1 further londonhearts.com match page(s) of 1911-12 (191203091); appended to the existing squad, not a full-season list."
   },
@@ -212,7 +212,7 @@
       "james-young-1865-3",
       "thomas-mcateer-1865-2",
       "peter-johnstone-1865",
-      "andrew-mcatee-1865",
+      "andrew-mcatee-1888",
       "jimmy-mcmenemy-1865",
       "william-nichol-1865",
       "andrew-donaldson-1865",
@@ -228,13 +228,13 @@
   {
     "club": "dundee",
     "players": [
-      "john-lyall-1865",
+      "john-lyall-1881",
       "john-ferguson-1865-2",
       "archibald-lindsay-1865",
-      "andrew-aitken-1865",
+      "andy-aitken-1865",
       "albert-neal-1865",
       "david-mair-1865",
-      "robert-hamilton-1865-4",
+      "robert-hamilton-1865-2",
       "john-andrew-maclachlan-1865",
       "david-martin-1865",
       "alex-macfarlane-1865",
@@ -253,12 +253,12 @@
     "players": [
       "alex-stewart-1865",
       "william-leishman-1865",
-      "william-agnew-1865-2",
+      "william-agnew-1865",
       "stephen-macdonald-1865",
       "john-anderson-1865-3",
       "james-mcmillan-1865",
       "john-arthur-mcnaught-1865",
-      "james-anderson-croal-1865",
+      "james-croal-1885",
       "john-rattray-1865",
       "thomas-logan-1865",
       "thomas-laing-1865",
@@ -279,7 +279,7 @@
       "james-galt-1865",
       "joe-hendry-1865",
       "william-hogg-1879",
-      "james-bowie-1865-3",
+      "james-bowie-1865-2",
       "willie-reid-1865",
       "alex-bennett-1865",
       "alec-smith-1865"
@@ -305,7 +305,7 @@
   {
     "club": "third-lanark",
     "players": [
-      "james-brownlie-1865",
+      "jimmy-brownlie-1885",
       "james-thomson-1865-4",
       "robert-orr-1865",
       "thomas-fairfoull-1865-2",
@@ -339,14 +339,14 @@
   {
     "club": "st-mirren",
     "players": [
-      "william-duncan-1865-2",
+      "william-duncan-1865",
       "andrew-reid-1865-3",
       "david-white-1865",
       "william-mcdonald-1865-3",
       "harry-duff-1865-4",
       "james-weir-1865-3",
       "thomas-callaghan-1865-2",
-      "archibald-kyle-1865-2",
+      "archie-kyle-1865",
       "thomas-milne-1865",
       "john-baird-1865-3",
       "william-robertson-1865-4"
@@ -378,7 +378,7 @@
       "thomas-greer-1865",
       "jack-hall-1865-2",
       "ian-hastie-1865",
-      "bill-hastings-1865",
+      "bill-hastings-1865-2",
       "billy-jones-1865",
       "thomas-jones-1865",
       "jack-kidd-1865",
@@ -398,12 +398,12 @@
       "sam-bowyer-1865",
       "kenny-campbell-1865",
       "bob-crawford-1865",
-      "sammy-gilligan-1865",
+      "samuel-gilligan-1865",
       "arthur-goddard-1865",
       "tommy-gracie-1865",
       "sam-hardy-1865-2",
       "jimmy-harrop-1865",
-      "billy-lacey-1865-2",
+      "billy-lacey-1865",
       "hugh-lester-1865",
       "ephraim-longworth-1865",
       "harry-lowe-1865",
@@ -411,7 +411,7 @@
       "john-mcdonald-1865-4",
       "donald-mckinlay-1865",
       "tom-miller-1865",
-      "ronald-orr-1865-3",
+      "ronald-orr-1865-2",
       "jack-parkinson-1865-2",
       "ernie-peake-1865",
       "bob-pursell-1865",
@@ -437,7 +437,7 @@
       "sid-hoad-1865",
       "tom-holford-1865",
       "frank-booth-1882",
-      "lot-jones-1865",
+      "lot-jones-1882",
       "davie-ross-1865-2",
       "irvine-thornley-1883",
       "george-wynn-1865",
@@ -527,7 +527,7 @@
       "sandy-turnbull-1865-2",
       "george-wall-1865",
       "george-stacey-1865",
-      "enoch-west-1865-2",
+      "enoch-west-1865",
       "charles-roberts-1883",
       "billy-meredith-1874",
       "tom-nuttall-1865",
@@ -571,7 +571,7 @@
       "dickie-downs-1865",
       "archie-taylor-1865",
       "bob-glendenning-1865",
-      "philip-bratley-1865",
+      "phil-bratley-1865",
       "george-utley-1887",
       "wilfred-bartrop-1865",
       "harry-tufnell-1865",
@@ -633,5 +633,69 @@
       "hermann-kachele-1865"
     ],
     "notes": "XI of the 1912 final (26 May 1912, Victoria-Sportplatz, Hamburg; Holstein Kiel 1-0 Karlsruher FV), from the English Wikipedia season page. Eleven men of the final only (not a full season squad)."
+  },
+  {
+    "club": "red-star-fc",
+    "players": [
+      "pierre-chayrigues-1892",
+      "alfred-gindrat-1883",
+      "eugene-maes-1890"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1912 page (Belgium 28 Jan, Switzerland 18 Feb and Italy 17 Mar 1912; the October 1911 match is on the 1911 page and not covered) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+  },
+  {
+    "club": "cercle-athletique-de-paris",
+    "players": [
+      "louis-mesnier-1884",
+      "maurice-bigue-1886"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1912 page (Belgium 28 Jan, Switzerland 18 Feb and Italy 17 Mar 1912; the October 1911 match is on the 1911 page and not covered) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+  },
+  {
+    "club": "etoile-des-deux-lacs",
+    "players": [
+      "paul-romano-1891",
+      "jean-ducret-1887",
+      "maurice-olivier-1887"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1912 page (Belgium 28 Jan, Switzerland 18 Feb and Italy 17 Mar 1912; the October 1911 match is on the 1911 page and not covered) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+  },
+  {
+    "club": "olympique-de-pantin",
+    "players": [
+      "emile-fievet-1886",
+      "fernand-faroux-1887"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1912 page (Belgium 28 Jan, Switzerland 18 Feb and Italy 17 Mar 1912; the October 1911 match is on the 1911 page and not covered) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+  },
+  {
+    "club": "af-garenne-colombes",
+    "players": [
+      "jean-rigal-1890"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1912 page (Belgium 28 Jan, Switzerland 18 Feb and Italy 17 Mar 1912; the October 1911 match is on the 1911 page and not covered) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+  },
+  {
+    "club": "fec-levallois",
+    "players": [
+      "gaston-barreau-1883",
+      "marcel-triboulet-1890"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1912 page (Belgium 28 Jan, Switzerland 18 Feb and Italy 17 Mar 1912; the October 1911 match is on the 1911 page and not covered) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+  },
+  {
+    "club": "ja-saint-ouen",
+    "players": [
+      "emile-lesmann-1891"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1912 page (Belgium 28 Jan, Switzerland 18 Feb and Italy 17 Mar 1912; the October 1911 match is on the 1911 page and not covered) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
+  },
+  {
+    "club": "ca-vitry",
+    "players": [
+      "henri-viallemonteil-1892",
+      "etienne-jourde-1890"
+    ],
+    "notes": "R-100: partial entry (capped men only): the men of the squad list of the 1912 page (Belgium 28 Jan, Switzerland 18 Feb and Italy 17 Mar 1912; the October 1911 match is on the 1911 page and not covered) with the club printed on the fr page; not a club line-up for the season. Sources: https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1912"
   }
 ]

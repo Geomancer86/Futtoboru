@@ -26,6 +26,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
+import com.rndmodgames.futtoboru.engine.training.TrainingRules;
 
 /**
  * RET-02b (docs/design/RETAINED_LIST.md section 4): the retained-list advice. For each man whose engagement ends with
@@ -103,8 +104,12 @@ public final class RetainedAdvice {
         }
     }
 
-    /** Both voices on one man */
-    public record Advice(Player player, PlayerContract contract, Voice trainer, Voice committee) {
+    /**
+     * Both voices on one man; {@code facts} what the trainer knew of him and {@code asking} his ask (RET-02g: the
+     * numbers the reason sentences name).
+     */
+    public record Advice(Player player, PlayerContract contract, Voice trainer, Voice committee, TrainerFacts facts,
+            BigDecimal asking) {
         /** True when one would keep him and the other let him go */
         public boolean disagree() {
             return (trainer.verdict() == Verdict.LET_GO) != (committee.verdict() == Verdict.LET_GO);
@@ -209,16 +214,20 @@ public final class RetainedAdvice {
      * @param day the advice day (the April day the list is read, or 1 May at the rollover)
      */
     public static List<Advice> forClub(SaveGame g, RandomSource root, Club club, int season, LocalDate day) {
-        List<Advice> out = new ArrayList<>();
         if (club == null || root == null) {
-            return out;
+            return new ArrayList<>();
         }
+        return of(club, CommitteeView.of(g, root, club, ContractManager.endingOf(club, season), season, day), day);
+    }
+
+    /** RET-02g: the advice on the men of a committee view already computed (an AI club applies the same view). */
+    public static List<Advice> of(Club club, CommitteeView view, LocalDate day) {
+        List<Advice> out = new ArrayList<>();
         Map<String, Double> w = rules();
-        CommitteeView view = CommitteeView.of(g, root, club, ContractManager.endingOf(club, season), season, day);
         for (CommitteeView.Choice choice : view.choices()) {
             TrainerFacts tf = trainerFacts(club, choice.player(), day);
             out.add(new Advice(choice.player(), choice.contract(), trainer(tf, view.band(), choice.asking(), w),
-                    committee(committeeFacts(club, choice, view, tf), choice, w)));
+                    committee(committeeFacts(club, choice, view, tf), choice, w), tf, choice.asking()));
         }
         return out;
     }
@@ -256,7 +265,7 @@ public final class RetainedAdvice {
         Availability.Status status = Availability.of(p, day.atStartOfDay());
         int injured = status.getInjury() != null ? status.getDaysLeft() : 0;
         return new TrainerFacts(MatchRatings.seasonAverage(club, id, day), picked, matches,
-                ContractTerms.age(p, day), Training.conditionOf(p), injured, Spirits.of(p), others, needs);
+                ContractTerms.age(p, day), Training.conditionOf(p, TrainingRules.of(DatabaseLoader.getInstance())), injured, Spirits.of(p), others, needs);
     }
 
     /** Men a 2-3-5 needs in each line (goal, backs, halves, forwards), as {@code ContractManager.shortLine} */

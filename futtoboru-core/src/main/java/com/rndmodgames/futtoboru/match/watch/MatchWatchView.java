@@ -24,6 +24,7 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
 import com.rndmodgames.futtoboru.engine.report.MatchEvents;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
+import com.rndmodgames.futtoboru.engine.report.MatchVoices;
 import com.rndmodgames.futtoboru.engine.simulation.MatchFixture;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.match.ecs.CrowdSystem;
@@ -56,6 +57,8 @@ import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
+import com.rndmodgames.futtoboru.ui.gfx.MatchGraphics;
+import com.rndmodgames.futtoboru.ui.shell.ShellOptions;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -65,7 +68,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  * only read it. Controls: pause, 1x/2x/4x, "Skip to result" (the rest is played at once over the frozen pitch, with
  * a "playing the rest" line) and, at full time,
  * "Match result"; the feed level (key / extended / full, MD-02c) and the stats at any moment (MD-02e). A scoreboard
- * strip sits over the pitch (MD-02a). Keys: {@code SPACE} pause, {@code 1}/{@code 2}/{@code 4} speed, {@code S} stats,
+ * strip sits over the pitch (MD-02a). The pitch follows the feed level (MD-02d, {@link ClipPlayback}): every minute at
+ * full; at key and extended, clips around the events of the level, the world run ahead between them under a
+ * "minute N" card (the same ticks either way, so the same match). Keys: {@code SPACE} pause, {@code 1}/{@code 2}/{@code 4} speed, {@code S} stats,
  * {@code ESC} skip.
  *
  * <p>Owned by the game screen, which draws it in place of its own stage while it is {@link #active()}; call every
@@ -75,6 +80,10 @@ public final class MatchWatchView {
 
     /** Real time one frame may spend playing the rest of the match when skipping, seconds. */
     static final double SKIP_BUDGET_SECONDS = 0.025;
+    /** MD-02d: least time the "minute N" card stays up when a jump skipped play, seconds (placeholder, D30) */
+    static final double MINUTE_CARD_SECONDS = 1.2;
+    /** MD-02d: ticks run ahead per call while jumping between clips (the frame budget still applies) */
+    private static final int JUMP_CHUNK_TICKS = 64;
     /** events the reporter has a line for, kept at every level so a switch of the feed level reprints them */
     private static final int MAX_LINES = 400;
     private static final double[] SPEEDS = { 1, 2, 4 };
@@ -93,6 +102,8 @@ public final class MatchWatchView {
     private final Stage stage;
     private final SpriteBatch batch;
     private final ViewFrame frame;
+    /** CRAM-MATCH-UI: the camera shake switch is on and Reduce motion is off */
+    private final boolean shakeAllowed;
     private final MatchViewer viewer;
 
     private final VisLabel scoreLabel = new VisLabel();
@@ -145,7 +156,22 @@ public final class MatchWatchView {
     private final Scoreboard scoreboard;
     private boolean halfTimeShown;
     private boolean fullTimeShown;
-    private final java.util.ArrayDeque<MatchEvent> printed = new java.util.ArrayDeque<>();
+    /** what the strip holds, newest first: the reporter's events and (MD-02g) the captain's, trainer's, crowd's lines */
+    private final java.util.ArrayDeque<Printed> printed = new java.util.ArrayDeque<>();
+    /** MD-02g: the captain, the trainer and the crowd on the shown events */
+    private final LiveVoices voices;
+    /** MD-02g: the world's crowd, read (never written) for its mood; null without one */
+    private final CrowdSystem crowd;
+    /** MD-02g: orders of the match already passed to the captain */
+    private int commandsRead;
+
+    /** MD-02g: one entry of the strip: a reporter's event, or a voice's line. */
+    record Printed(MatchEvent event, LiveVoices.Line voice) {
+    }
+
+    /** MD-02g: one row of the strip as drawn: minute, the voice's label key (null: the reporter), words, ink, heavy type. */
+    record TickerRow(String minute, String labelKey, String text, String colour, boolean strong) {
+    }
 
     /** The last ~20 s up to a goal, copied from the viewer's ring when the replay starts (E-21j). */
     private final ReplayBuffer clip = new ReplayBuffer(ReplayBuffer.DEFAULT_TICKS);
@@ -153,6 +179,19 @@ public final class MatchWatchView {
     private long autoReplayTick = -1;
     private boolean hasClip;
     private int eventsRead;
+    /** MD-02d: what the pitch plays at the feed level: every tick at full, clips around the events at key/extended */
+    private final ClipPlayback playback;
+    private final ClipPlayback.Feed feed;
+    /** MD-02d: the lead-in of a clip is playing from the recorded poses */
+    private boolean leadInPlaying;
+    private final ReplayBuffer leadInClip = new ReplayBuffer(ReplayBuffer.DEFAULT_TICKS);
+    /** MD-02d: the score before the latest tick (the lead-in up to a goal shows the score before it) */
+    private int heldHome;
+    private int heldAway;
+    /** MD-02d: how long the "minute N" card has been up between clips */
+    private double cardSeconds;
+    private final VisTable minuteCard = new VisTable();
+    private final VisLabel minuteCardLine = new VisLabel();
     private boolean skipping;
     private boolean done;
     private boolean disposed;
@@ -177,11 +216,24 @@ public final class MatchWatchView {
         this.text = new MatchTickerText(homeClub.getName(), awayClub.getName(),
                 ref -> MatchEvents.surname(game.getCurrentGame(), match, ref));
         this.text.setLevel(GameOptions.feedLevel());
+        this.playback = new ClipPlayback(text.level(), live.events().tickHz());
+        this.feed = ClipPlayback.of(live);
         this.preferences = game.preferences;
+        Club mine = managerSide == Team.HOME ? homeClub : awayClub;
+        this.voices = new LiveVoices(fixture.matchKey(), managerSide,
+                MatchVoices.captainOf(match, mine, managerSide == Team.HOME), homeClub.getName(), surnameOf,
+                live.events()::minuteOf, LanguageModLoader::getValue);
+        this.crowd = live.world().engine().getSystem(CrowdSystem.class);
 
         // the viewer: the engine's own world, the engine's own tick
         PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
-        frame = new ViewFrame(GraphicsQuality.load());
+        GraphicsQuality gfx = GraphicsQuality.load();
+        frame = new ViewFrame(gfx);
+        // CRAM-MATCH-UI: the Match settings (quality level, effect switches); Auto asks the renderer (G-1)
+        java.util.function.UnaryOperator<String> saved = key -> preferences == null || preferences.prefs == null ? null
+                : preferences.prefs.getString(key, null);
+        Log.info(Log.UI_MATCH, "MatchWatchView", "picture quality " + MatchGraphics.apply(gfx, saved, glRenderer()));
+        shakeAllowed = MatchGraphics.shakeAllowed(saved, ShellOptions.reducedMotion());
         frame.setPitch(pitch, PitchArt.Style.of1888(), fixture.matchKey().hashCode());
         IndexActorSprites sprites = new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, homeClub.getDataId(),
                 awayClub.getDataId());
@@ -190,6 +242,11 @@ public final class MatchWatchView {
         batch = new SpriteBatch(4000);
         frame.setBatch(batch);
         viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);
+        frame.viewCamera().setWide(MatchGraphics.WIDE.equals(MatchGraphics.camera(saved.apply(MatchGraphics.prefKey(MatchGraphics.CAMERA)))));
+        int magnification = MatchGraphics.magnification(saved.apply(MatchGraphics.prefKey(MatchGraphics.PIXEL_SIZE)));
+        if (magnification > 0) {
+            frame.viewCamera().setMagnification(magnification);
+        }
 
         // the ticker column and the controls
         stage = new Stage(UiScale.newViewport());
@@ -206,6 +263,7 @@ public final class MatchWatchView {
                 awayClub.getName(), Scoreboard.chipColour(sprites.shirtColour(1)));
         stage.addActor(scoreboard);
         buildBanner();
+        buildMinuteCard();
         intro = buildIntro(game);
         statsPanel.setVisible(false);
         frame.setNames(new ActorLabels.Names() {
@@ -246,6 +304,15 @@ public final class MatchWatchView {
         resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
         refreshScore();
         Log.info(Log.UI_MATCH, "MatchWatchView", "watching " + homeClub.getName() + " - " + awayClub.getName());
+    }
+
+    /** The GL renderer name for the software-renderer fallback (G-1); null without GL. */
+    private static String glRenderer() {
+        try {
+            return Gdx.gl == null ? null : Gdx.gl.glGetString(com.badlogic.gdx.graphics.GL20.GL_RENDERER);
+        } catch (RuntimeException noGl) {
+            return null;
+        }
     }
 
     /** F-21: the pre-match scene from the engine's own decisions (kick-off side, ends, gate, ground). */
@@ -310,7 +377,18 @@ public final class MatchWatchView {
     /** One simulation tick, the engine's own (events, goals) while the match is on. */
     private void step() {
         if (!live.finished()) {
+            heldHome = live.homeGoals();
+            heldAway = live.awayGoals();
             live.tick();
+            sampleCrowd();
+        }
+    }
+
+    /** MD-02g: once a match second, the crowd's mood as the world has it, for the voices (read only). */
+    private void sampleCrowd() {
+        long t = live.world().tickCount();
+        if (crowd != null && t % live.events().tickHz() == 0) {
+            voices.crowd(t, crowd.homeMood(), crowd.maxEncroachment());
         }
     }
 
@@ -418,6 +496,9 @@ public final class MatchWatchView {
     /** MD-02c: the feed prints this level from now on, the lines already given reprinted; saved for the next match. */
     public void setFeedLevel(MatchEventLevel level) {
         text.setLevel(level);
+        if (!skipping) { // MD-02d: the pitch follows from the next event
+            playback.setLevel(text.level());
+        }
         VisTextButton b = feedButtons.get(text.level().ordinal());
         if (!b.isChecked()) {
             b.setChecked(true);
@@ -603,6 +684,107 @@ public final class MatchWatchView {
                 worldH * 0.5f - skipBox.getHeight() / 2f);
     }
 
+    /** MD-02d: the "minute N" card shown over the frozen pitch while the clock jumps on between two clips. */
+    private void buildMinuteCard() {
+        minuteCardLine.setFontScale(UiTheme.fontScale("heading"));
+        minuteCardLine.setColor(UiTheme.color("ticker.ink"));
+        minuteCard.setBackground(tinted("ticker.paper"));
+        minuteCard.pad(UiTheme.space("sm"));
+        minuteCard.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).row();
+        minuteCard.add(minuteCardLine).center().pad(UiTheme.space("xs")).row();
+        minuteCard.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy"));
+        minuteCard.setVisible(false);
+        minuteCard.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+        stage.addActor(minuteCard);
+    }
+
+    /** MD-02d: shows the card, centred over the pitch, while the clock jumps on between clips. */
+    private void layoutMinuteCard() {
+        ClipPlayback.Phase phase = playback.phase();
+        boolean on = showsMinuteCard(phase, leadInPlaying, skipping, playback.cardDue(live.world().tickCount()));
+        minuteCard.setVisible(on);
+        if (!on) {
+            return;
+        }
+        long tick = phase == ClipPlayback.Phase.JUMP ? live.world().tickCount() : playback.resumeTick();
+        minuteCardLine.setText(minuteCardText(live.events().minuteOf(tick)));
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        minuteCard.pack();
+        minuteCard.setPosition(Math.round(minuteCardX(worldW, minuteCard.getWidth())),
+                Math.round(worldH * 0.5f - minuteCard.getHeight() / 2f));
+    }
+
+    /**
+     * MD-02d: the card is up while the world is run ahead past a lead-in's length (play really is skipped) and while
+     * it holds before the next lead-in; never while skipping to the result or once the lead-in plays.
+     */
+    static boolean showsMinuteCard(ClipPlayback.Phase phase, boolean leadInPlaying, boolean skipping, boolean due) {
+        if (skipping || !due) {
+            return false;
+        }
+        return phase == ClipPlayback.Phase.JUMP || phase == ClipPlayback.Phase.LEAD_IN && !leadInPlaying;
+    }
+
+    /** "Minute 63" */
+    static String minuteCardText(int minute) {
+        return LanguageModLoader.format("watch_minute_card", minute);
+    }
+
+    /** MD-02d: the card's left edge, centred over the pitch like the strip, never off its left side. */
+    static float minuteCardX(float worldW, float cardW) {
+        return scoreboardX(worldW, cardW);
+    }
+
+    /**
+     * MD-02d: between clips (key and extended), runs the world ahead within the frame budget until the next event of
+     * the level, holds the "minute N" card for its least time, then starts the lead-in from the recorded poses.
+     *
+     * @return true while the pitch is held frozen (jumping or holding the card)
+     */
+    private boolean advancePlayback(float delta) {
+        ClipPlayback.Phase phase = playback.phase();
+        if (phase == ClipPlayback.Phase.LIVE || phase == ClipPlayback.Phase.LEAD_IN && leadInPlaying) {
+            cardSeconds = 0;
+            return false;
+        }
+        if (intro.active() || viewer.paused()) {
+            return true;
+        }
+        cardSeconds += delta;
+        if (phase == ClipPlayback.Phase.JUMP) {
+            autoReplayTick = -1;
+            long start = System.nanoTime();
+            while (playback.phase() == ClipPlayback.Phase.JUMP
+                    && (System.nanoTime() - start) / 1e9 < SKIP_BUDGET_SECONDS) {
+                viewer.runAhead(JUMP_CHUNK_TICKS, () -> playback.afterJumpTick(feed));
+            }
+            phase = playback.phase();
+        }
+        if (phase == ClipPlayback.Phase.LEAD_IN
+                && leadInReady(playback.cardDue(live.world().tickCount()), cardSeconds)) {
+            leadInClip.copyLast(viewer.recorder(), playback.leadIn());
+            viewer.startReplay(leadInClip, true);
+            leadInPlaying = viewer.replaying();
+            if (!leadInPlaying) {
+                playback.leadInDone();
+            }
+            cardSeconds = 0;
+            return false;
+        }
+        return phase != ClipPlayback.Phase.LIVE;
+    }
+
+    /** MD-02d: the lead-in starts at once, or once the card (shown when play was skipped) has been up long enough. */
+    static boolean leadInReady(boolean cardShown, double cardSeconds) {
+        return !cardShown || cardSeconds >= MINUTE_CARD_SECONDS;
+    }
+
+    /** MD-02d: the match is over for the screen: full time reached and no lead-in up to it still to show. */
+    private boolean over() {
+        return live.finished() && playback.phase() != ClipPlayback.Phase.LEAD_IN;
+    }
+
     /** E-21n: the skip line shows from "Skip to result" until the match is over (then the result panel comes up). */
     static boolean showsSkipLine(boolean skipping, boolean finished) {
         return skipping && !finished;
@@ -663,6 +845,10 @@ public final class MatchWatchView {
         skipIntro();
         skipping = true;
         stopReplay();
+        // MD-02d: no more clips; the pitch stays frozen while the rest is played
+        playback.setLevel(MatchEventLevel.FULL);
+        leadInPlaying = false;
+        playback.leadInDone();
         if (statsPanel.isVisible() && statsMode == StatsMode.LIVE) {
             statsPanel.setVisible(false);
         }
@@ -677,7 +863,7 @@ public final class MatchWatchView {
         autoReplayTick = -1;
         if (viewer.replaying()) {
             stopReplay();
-        } else if (hasClip && !skipping && !done) {
+        } else if (hasClip && !skipping && !done && playback.phase() == ClipPlayback.Phase.LIVE) {
             startReplay(false);
         }
     }
@@ -719,7 +905,7 @@ public final class MatchWatchView {
 
     /** Ends the screen: the match is recorded (the engine's outcome) and the result screen opens. */
     public void finish() {
-        if (done || !live.finished()) {
+        if (done || !over()) {
             return;
         }
         done = true;
@@ -742,7 +928,7 @@ public final class MatchWatchView {
 
             @Override
             public boolean keyDown(int keycode) {
-                if (live.finished()) {
+                if (over()) {
                     return false;
                 }
                 if (intro.active() && (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER)) {
@@ -826,6 +1012,7 @@ public final class MatchWatchView {
             long start = System.nanoTime();
             while (!live.finished() && (System.nanoTime() - start) / 1e9 < SKIP_BUDGET_SECONDS) {
                 live.tick();
+                sampleCrowd();
             }
             if (live.finished()) {
                 skipping = false;
@@ -837,20 +1024,36 @@ public final class MatchWatchView {
             drawViewer(viewerFrameSeconds(true, delta));
             viewer.setPaused(wasPaused);
         } else {
-            if (autoReplayTick >= 0 && !viewer.replaying()
+            boolean frozen = advancePlayback(delta); // MD-02d: between clips the world runs ahead, not drawn
+            if (autoReplayTick >= 0 && !viewer.replaying() && playback.phase() == ClipPlayback.Phase.LIVE
                     && (live.world().tickCount() >= autoReplayTick || live.finished())) {
                 autoReplayTick = -1;
                 startReplay(true);
             }
             boolean was = viewer.replaying();
-            drawViewer(viewerFrameSeconds(false, delta));
+            if (frozen) {
+                boolean wasPaused = viewer.paused();
+                viewer.setPaused(true);
+                drawViewer(0.0);
+                viewer.setPaused(wasPaused);
+            } else {
+                drawViewer(viewerFrameSeconds(false, delta));
+            }
             if (was && !viewer.replaying()) {
                 refreshReplayButton();
+                if (leadInPlaying) { // the lead-in is over (or cut short): the clip goes on live
+                    leadInPlaying = false;
+                    playback.leadInDone();
+                }
+            }
+            if (!intro.active() && !viewer.replaying() && playback.phase() == ClipPlayback.Phase.LIVE) {
+                playback.afterLive(feed);
             }
         }
         syncTicker();
         updateBanner();
         layoutSkipLine();
+        layoutMinuteCard();
         layoutIntro();
         layoutStats();
         layoutScoreboard();
@@ -896,14 +1099,28 @@ public final class MatchWatchView {
         return lastGoalTick != Long.MIN_VALUE && live.ticksDone() - lastGoalTick < 12L * 30;
     }
 
+    /**
+     * MD-02d: the last tick whose events the screen may give (ticker, banner, half-time): the lead-in frame on screen
+     * while a lead-in plays, short of the clip's event while the card holds; every tick otherwise.
+     */
+    private long shownTickLimit() {
+        if (playback.phase() != ClipPlayback.Phase.LEAD_IN) {
+            return Long.MAX_VALUE;
+        }
+        return leadInPlaying ? viewer.shownTick() : playback.target() - 1;
+    }
+
     /** Prints the events the match has made since the last frame and refreshes the score. */
     private void syncTicker() {
         MatchEventLog log = live.events();
         text.ground(log.surface(), log.wetness());
         boolean added = false;
-        for (; eventsRead < log.size(); eventsRead++) {
+        long shown = shownTickLimit();
+        for (; eventsRead < log.size() && log.tick(eventsRead) + 1 <= shown; eventsRead++) {
             MatchEvent e = log.get(eventsRead);
-            if (frame.moment().onEvent(e, frame.viewSeconds(), frame.shake())) {
+            feedOrders(e.tick());
+            added = print(voices.upTo(e.tick())) || added;
+            if (frame.moment().onEvent(e, frame.viewSeconds(), shakeAllowed ? frame.shake() : null)) {
                 String who = e.ownGoal() ? null : surnameOf.apply(e.actor());
                 bannerSub.setText(who == null ? e.minute() + "'" : who + "  " + e.minute() + "'");
             }
@@ -918,10 +1135,12 @@ public final class MatchWatchView {
                 autoReplayTick = e.tick() + 2L * 30;
             }
             if (text.speaks(e)) { // kept at every level; rebuildLines prints those of the chosen one
-                printed.addFirst(e);
+                printed.addFirst(new Printed(e, null));
                 added = added || text.shows(e);
             }
+            added = print(voices.event(e)) || added; // MD-02g: the captain and the trainer, after the event
         }
+        added = print(voices.upTo(Math.min(shown, live.world().tickCount()))) || added; // MD-02g: the crowd
         while (printed.size() > MAX_LINES) {
             printed.removeLast();
         }
@@ -929,16 +1148,79 @@ public final class MatchWatchView {
             rebuildLines();
         }
         refreshScore();
-        if (live.finished() && !resultButton.isVisible()) {
+        if (over() && !resultButton.isVisible()) {
             resultButton.setVisible(true);
             skipButton.setVisible(false);
             pauseButton.setDisabled(true);
             statsButton.setDisabled(true);
         }
-        if (live.finished() && !fullTimeShown) {
+        if (over() && !fullTimeShown) {
             fullTimeShown = true;
             showStats(StatsMode.FULL_TIME);
         }
+    }
+
+    /** MD-02g: puts the voices' lines in the strip; true when one shows at the chosen level. */
+    private boolean print(java.util.List<LiveVoices.Line> said) {
+        boolean shows = false;
+        for (LiveVoices.Line l : said) {
+            printed.addFirst(new Printed(null, l));
+            shows = shows || showsVoice(text.level(), l);
+        }
+        return shows;
+    }
+
+    /** MD-02g: passes the secretary's orders given up to {@code tick} to the captain (he speaks at the next dead ball). */
+    private void feedOrders(long tick) {
+        java.util.List<MatchCommand> given = live.commands();
+        for (; commandsRead < given.size() && given.get(commandsRead).tick() <= tick; commandsRead++) {
+            MatchCommand c = given.get(commandsRead);
+            if (c.side() == managerSide && c.kind() != MatchCommand.Kind.TALK) {
+                voices.order(c.tick(), orderLabel(c.kind(), c.arg()));
+            }
+        }
+    }
+
+    /** MD-02g: the words of an order as its button reads, null when it has none. */
+    static String orderLabel(MatchCommand.Kind kind, int arg) {
+        switch (kind) {
+            case SHAPE:
+                return arg >= 0 && arg < Shape.values().length ? Shape.values()[arg].label() : null;
+            case STYLE:
+                return arg == TeamStyle.DRIBBLING.ordinal() ? LanguageModLoader.getValue("watch_style_dribbling")
+                        : arg == TeamStyle.COMBINATION.ordinal() ? LanguageModLoader.getValue("watch_style_combination")
+                                : null;
+            case INSTRUCTION:
+                return arg == TeamInstruction.PRESS.ordinal() ? LanguageModLoader.getValue("watch_order_press")
+                        : arg == TeamInstruction.KEEP_TIGHT.ordinal() ? LanguageModLoader.getValue("watch_order_tight")
+                                : arg == TeamInstruction.WINGS.ordinal() ? LanguageModLoader.getValue("watch_order_wings")
+                                        : null;
+            default:
+                return null;
+        }
+    }
+
+    /** MD-02g: a voice's line shows at the feed level when its own level does (key: goals and whistles; extended: all). */
+    static boolean showsVoice(MatchEventLevel filter, LiveVoices.Line line) {
+        return line != null && (filter == null ? MatchTickerText.DEFAULT_LEVEL : filter).shows(line.level());
+    }
+
+    /** MD-02g: the rows of the strip at the feed level, newest first, as {@link #rebuildLines} draws them. */
+    static java.util.List<TickerRow> rows(Iterable<Printed> printed, MatchTickerText text) {
+        java.util.List<TickerRow> out = new java.util.ArrayList<>();
+        for (Printed p : printed) {
+            if (p.voice() != null) {
+                if (showsVoice(text.level(), p.voice())) {
+                    out.add(new TickerRow(p.voice().minute() + "'", p.voice().voice().labelKey, p.voice().text(),
+                            "ticker.ink", false));
+                }
+            } else if (text.shows(p.event())) {
+                MatchEvent e = p.event();
+                out.add(new TickerRow(e.minute() + "'", null, text.line(e),
+                        e.type() == MatchEventType.GOAL ? "ticker.goal" : "ticker.ink", MatchTickerText.emphasised(e)));
+            }
+        }
+        return out;
     }
 
     // ---- F-12: stats at half-time and full time; MD-02e: at any moment ----------------------------------------------
@@ -954,7 +1236,7 @@ public final class MatchWatchView {
             }
             return;
         }
-        if (!canOpenLiveStats(intro.active(), skipping, live.finished())) {
+        if (!canOpenLiveStats(intro.active(), skipping, over())) {
             return;
         }
         pausedBeforeStats = viewer.paused();
@@ -1106,15 +1388,20 @@ public final class MatchWatchView {
     }
 
     private void refreshScore() {
-        scoreLabel.setText(homeClub.getName() + " " + live.homeGoals() + " - " + live.awayGoals() + " "
-                + awayClub.getName());
+        // MD-02d: a lead-in (and the card before it) shows the clock and score of its own frames, not the world's
+        boolean leadIn = playback.phase() == ClipPlayback.Phase.LEAD_IN;
+        int home = leadIn ? heldHome : live.homeGoals();
+        int away = leadIn ? heldAway : live.awayGoals();
+        long tick = !leadIn ? live.world().tickCount() : leadInPlaying ? viewer.shownTick() : playback.resumeTick();
+        boolean secondHalf = leadIn ? tick > live.totalTicks() / 2 : live.inSecondHalf();
+        boolean replayed = viewer.replaying() && !leadInPlaying;
+        scoreLabel.setText(homeClub.getName() + " " + home + " - " + away + " " + awayClub.getName());
         MatchEventLog log = live.events();
-        int minute = log.minuteOf(live.world().tickCount());
+        int minute = log.minuteOf(tick);
         String replayTag = LanguageModLoader.getValue("watch_replay_tag");
-        minuteLabel.setText(viewer.replaying() ? replayTag : live.finished() ? LanguageModLoader.getValue("watch_full_time")
+        minuteLabel.setText(replayed ? replayTag : over() ? LanguageModLoader.getValue("watch_full_time")
                 : LanguageModLoader.format("match_goal_minute", minute));
-        scoreboard.set(live.homeGoals(), live.awayGoals(),
-                viewer.replaying() ? replayTag : Scoreboard.clockText(minute, live.inSecondHalf(), live.finished()));
+        scoreboard.set(home, away, replayed ? replayTag : Scoreboard.clockText(minute, secondHalf, over()));
     }
 
     /** MD-02a: the strip centred at the top of the pitch, left of the ticker column. */
@@ -1139,22 +1426,28 @@ public final class MatchWatchView {
     private void rebuildLines() {
         lines.clearChildren();
         float lineW = UiTheme.size("ticker.line.w");
-        for (MatchEvent e : printed) {
-            if (!text.shows(e)) {
-                continue;
-            }
-            boolean strong = MatchTickerText.emphasised(e);
-            VisLabel minute = new VisLabel(e.minute() + "'");
+        float wordsW = lineW - UiTheme.size("col.short") * 0.8f;
+        for (TickerRow row : rows(printed, text)) {
+            VisLabel minute = new VisLabel(row.minute());
             minute.setColor(UiTheme.color("ticker.ink.soft"));
-            VisLabel words = new VisLabel(text.line(e));
+            VisLabel words = new VisLabel(row.text());
             words.setWrap(true);
-            words.setColor(UiTheme.color(e.type() == MatchEventType.GOAL ? "ticker.goal" : "ticker.ink"));
-            if (strong) {
+            words.setColor(UiTheme.color(row.colour()));
+            if (row.strong()) {
                 words.setFontScale(UiTheme.fontScale("subheading.minor"));
             }
             lines.add(minute).top().left().width(UiTheme.size("col.short") * 0.8f);
-            lines.add(words).width(lineW - UiTheme.size("col.short") * 0.8f).left().padBottom(UiTheme.space("xs"))
-                    .row();
+            if (row.labelKey() == null) {
+                lines.add(words).width(wordsW).left().padBottom(UiTheme.space("xs")).row();
+                continue;
+            }
+            // MD-02g: a voice's line carries its small label (captain, trainer, crowd) above the words
+            VisTable said = new VisTable();
+            VisLabel voice = new VisLabel(LanguageModLoader.getValue(row.labelKey()));
+            voice.setColor(UiTheme.color("ticker.ink.soft"));
+            said.add(voice).left().row();
+            said.add(words).width(wordsW).left();
+            lines.add(said).width(wordsW).left().padBottom(UiTheme.space("xs")).row();
         }
         scroll.setScrollPercentY(0f);
     }

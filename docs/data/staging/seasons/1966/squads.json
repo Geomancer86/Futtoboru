@@ -1,0 +1,932 @@
+[
+  {
+    "club": "curcc",
+    "players": [
+      "ladislao-mazurkiewicz-1945",
+      "pablo-forlan-1945",
+      "juan-lezcano-1865-2",
+      "nelson-diaz-1942",
+      "omar-caetano-1938",
+      "nestor-goncalves-1936",
+      "julio-abbadie-1930",
+      "pedro-rocha-1942",
+      "hector-silva-1940",
+      "julio-cesar-cortes-1941",
+      "juan-joya-1934",
+      "alberto-spencer-1937",
+      "tabare-gonzalez-1865",
+      "walter-taibo-1931"
+    ],
+    "notes": "R-177: men printed in the XIs of the Copa Libertadores 1966 final, first leg; Copa Libertadores 1966 final, play-off (substitutes included) (not a full club squad). Calendar-year season 1966. R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "players": [
+      "amadeo-carrizo-1926",
+      "alberto-sainz-1937",
+      "j-carlos-guzman-1865",
+      "roberto-matosas-1940",
+      "abel-vieytez-1865",
+      "juan-carlos-sarnari-1942",
+      "daniel-bayo-1865",
+      "miguel-loayza-1865",
+      "luis-cubilla-1940",
+      "daniel-onega-1945",
+      "jorge-solari-1941",
+      "ermindo-onega-1940",
+      "juan-lallana-1865",
+      "grispo-1865",
+      "oscar-mas-1946",
+      "hugo-gatti-1944"
+    ],
+    "notes": "R-177: men printed in the XIs of the Copa Libertadores 1966 final, first leg; Copa Libertadores 1966 final, play-off; Copa Libertadores 1966 final, second leg (substitutes included) (not a full club squad). Calendar-year season 1966. R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "gordon-banks-1937"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fulham",
+    "players": [
+      "george-cohen-1939"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "everton",
+    "players": [
+      "ray-wilson-1934"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "nobby-stiles-1942",
+      "bobby-charlton-1937",
+      "john-connelly-1938"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "jack-charlton-1935",
+      "norman-hunter-1943"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "west-ham-united",
+    "players": [
+      "bobby-moore-1941",
+      "geoff-hurst-1941",
+      "martin-peters-1943"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "alan-ball-1945",
+      "jimmy-armfield-1935"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "jimmy-greaves-1940"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "ron-springett-1935"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "peter-bonetti-1941"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "gerry-byrne-1938",
+      "ian-callaghan-1942",
+      "roger-hunt-1938"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "ron-flowers-1934"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "southampton",
+    "players": [
+      "terry-paine-1939"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "george-eastham-1936"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "toulouse-fc-1937",
+    "players": [
+      "edmond-baraffe-1942"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "us-valenciennes-anzin",
+    "players": [
+      "joseph-bonnel-1939",
+      "jean-claude-piumi-1940"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "sochaux",
+    "players": [
+      "bernard-bosquier-1942"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fc-nantes",
+    "players": [
+      "robert-budzynski-1940",
+      "gabriel-de-michele-1941",
+      "philippe-gondet-1942",
+      "jacques-simon-1941"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "girondins-de-bordeaux",
+    "players": [
+      "andre-chorda-1938",
+      "didier-couecou-1944",
+      "hector-de-bourgoing-1934",
+      "laurent-robuschi-1935"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "rc-strasbourg",
+    "players": [
+      "gerard-hausser-1939",
+      "johnny-schuth-1941"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "cs-sedan-ardennes",
+    "players": [
+      "yves-herbet-1945"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "lucien-muller-1934",
+      "eladio-silvestre-1940",
+      "ferran-olivella-1936",
+      "gallego-1944",
+      "josep-maria-fuste-1941"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "club-leon",
+    "players": [
+      "antonio-carbajal-1929"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "cd-guadalajara",
+    "players": [
+      "arturo-chaires-1937",
+      "isidoro-diaz-1940",
+      "francisco-jara-1941",
+      "ignacio-calderon-1943",
+      "salvador-reyes-1936"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "cd-oro-guadalajara",
+    "players": [
+      "gustavo-pena-1941",
+      "felipe-ruvalcaba-1941",
+      "ramiro-navarro-1943"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "pumas-unam",
+    "players": [
+      "aaron-padilla-1942",
+      "luis-regueiro-1943",
+      "elias-munoz-1941",
+      "enrique-borja-1945"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "atlas-guadalajara",
+    "players": [
+      "ernesto-cisneros-1940",
+      "guillermo-hernandez-1942",
+      "magdaleno-mercado-1944",
+      "javier-vargas-1941"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "club-america-mexico-city",
+    "players": [
+      "javier-fragoso-1942"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "necaxa-mexico-city",
+    "players": [
+      "jose-luis-gonzalez-1942"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "club-atletico-zacatepec",
+    "players": [
+      "gabriel-nunez-1942"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "cerro-montevideo",
+    "players": [
+      "horacio-troche-1936"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "nacional-uruguay",
+    "players": [
+      "jorge-manicera-1938",
+      "jose-urruzmendi-1944",
+      "domingo-perez-1936",
+      "roberto-sosa-1935",
+      "emilio-alvarez-1939",
+      "milton-viera-1946",
+      "luis-ramos-1939",
+      "victor-esparrago-1944"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "defensor-montevideo",
+    "players": [
+      "jose-sasia-1933"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "rampla-juniors-montevideo",
+    "players": [
+      "luis-ubina-1940",
+      "eliseo-alvarez-1940"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "danubio-montevideo",
+    "players": [
+      "hector-salva-1939"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "boca-juniors",
+    "players": [
+      "antonio-roma-1932",
+      "silvio-marzolini-1940",
+      "carmelo-simeone-1934",
+      "antonio-rattin-1937",
+      "alberto-gonzalez-1941",
+      "alfredo-rojas-1937"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "club-atletico-lanus",
+    "players": [
+      "rolando-irusta-1938"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "players": [
+      "roberto-perfumo-1942"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "players": [
+      "jose-varacka-1932",
+      "oscar-calics-1939",
+      "rafael-albrecht-1941",
+      "mario-chaldu-1942"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "players": [
+      "roberto-ferreiro-1935",
+      "jose-pastoriza-1942",
+      "luis-artime-1938",
+      "anibal-tarabini-1941"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "banfield-athletic-club",
+    "players": [
+      "nelson-lopez-1941"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "jose-angel-iribar-1943"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "manuel-sanchis-1938",
+      "ignacio-zoco-1939",
+      "amancio-amaro-1939",
+      "paco-gento-1933",
+      "antonio-betancort-1938",
+      "pirri-madrid-fc-1865"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "luis-del-sol-1935",
+      "roberto-anzolin-1938",
+      "gianfranco-leoncini-1939",
+      "sandro-salvadore-1939"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "jesus-glaria-1942",
+      "jose-ufarte-1941",
+      "feliciano-rivilla-1936",
+      "adelardo-rodriguez-1939"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "real-zaragoza",
+    "players": [
+      "marcelino-martinez-1940",
+      "severino-reija-1938",
+      "carlos-lapetra-1938"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "luis-suarez-1935",
+      "joaquin-peiro-1936",
+      "tarcisio-burgnich-1939",
+      "giacinto-facchetti-1942",
+      "aristide-guarneri-1938",
+      "spartaco-landini-1944",
+      "sandro-mazzola-internazionale-milano-1865"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "lausanne-sports",
+    "players": [
+      "karl-elsener-1934",
+      "kurt-armbruster-1934",
+      "richard-durr-1938",
+      "andre-grobety-1933",
+      "robert-hosp-1939",
+      "ely-tacchella-1936",
+      "georges-vuilleumier-1944"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fc-zuerich",
+    "players": [
+      "heinz-bani-1936",
+      "rene-brodmann-1933",
+      "kobi-kuhn-1943",
+      "fritz-kunzli-1946",
+      "werner-leimgruber-1934",
+      "xavier-stierli-1940"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "young-boys-bern",
+    "players": [
+      "hansruedi-fuhrer-1937",
+      "heinz-schneiter-1935"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fc-lugano",
+    "players": [
+      "vittore-gottardi-1941",
+      "mario-prosperi-1945"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fc-basel",
+    "players": [
+      "karl-odermatt-1942"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "servette-fc",
+    "players": [
+      "jean-claude-schindelholz-1940"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "borussia-dortmund",
+    "players": [
+      "hans-tilkowski-1935",
+      "sigfried-held-1942",
+      "lothar-emmerich-1941",
+      "wolfgang-paul-1940"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "werder-bremen",
+    "players": [
+      "horst-dieter-hottges-1943",
+      "max-lorenz-1939",
+      "gunter-bernard-1939"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "karl-heinz-schnellinger-1939",
+      "giovanni-lodetti-1942",
+      "gianni-rivera-1943"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fc-bayern-muenchen",
+    "players": [
+      "franz-beckenbauer-1945",
+      "sepp-maier-1944"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "willi-schulz-1938",
+      "uwe-seeler-1936"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "1-fc-koeln",
+    "players": [
+      "wolfgang-weber-1944",
+      "wolfgang-overath-1943",
+      "heinz-hornig-1937"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "bologna-fc-1909",
+    "players": [
+      "helmut-haller-1939",
+      "giacomo-bulgarelli-1940",
+      "romano-fogli-1938",
+      "francesco-janich-1937",
+      "ezio-pascutti-1937",
+      "marino-perani-1939"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "eintracht-frankfurt",
+    "players": [
+      "friedel-lutz-1939",
+      "jurgen-grabowski-1944"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "tsv-1860-muenchen",
+    "players": [
+      "bernd-patzke-1943"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "vfb-stuttgart",
+    "players": [
+      "klaus-dieter-sieloff-1942"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "santos-futebol-clube",
+    "players": [
+      "gilmar-1930",
+      "orlando-1935",
+      "pele-1940",
+      "lima-1865",
+      "zito-1932",
+      "edu-1949"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "palestra-italia-sao-paulo",
+    "players": [
+      "djalma-santos-1929"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "bangu-athletic-club",
+    "players": [
+      "fidelis-1944"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "sao-paulo-futebol-clube",
+    "players": [
+      "hilderaldo-bellini-1930",
+      "parana-1942"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "vasco-da-gama",
+    "players": [
+      "brito-1939"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fluminense-football-club",
+    "players": [
+      "altair-1938",
+      "denilson-1943"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "clube-de-regatas-do-flamengo",
+    "players": [
+      "paulo-henrique-1943",
+      "silva-batuta-1940"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "botafogo-football-club",
+    "players": [
+      "rildo-1942",
+      "gerson-1941",
+      "manga-1937",
+      "jairzinho-1944"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "sport-club-corinthians-paulista",
+    "players": [
+      "garrincha-1933"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "cska-sofia",
+    "players": [
+      "georgi-naydenov-1931",
+      "boris-gaganelov-1941",
+      "dimitar-penev-1945",
+      "ivan-kolev-1930",
+      "dimitar-yakimov-1941"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "slavia-sofia",
+    "players": [
+      "aleksandar-shalamanov-1941",
+      "dimitar-largov-1936",
+      "ivan-davidov-1943",
+      "simeon-simeonov-1946"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "levski-sofia",
+    "players": [
+      "ivan-vutsov-1939",
+      "georgi-asparuhov-1943",
+      "aleksandar-kostov-1938",
+      "stefan-abadzhiev-1934"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "lokomotiv-sofia",
+    "players": [
+      "vasil-metodiev-1935",
+      "nikola-kotkov-1938",
+      "ivan-deyanov-1937"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "ujpest-fc",
+    "players": [
+      "antal-szentmihalyi-1939",
+      "beno-kaposzta-1942",
+      "kalman-sovari-1940",
+      "ferenc-bene-1944"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "ferencvarosi-tc",
+    "players": [
+      "sandor-matrai-1932",
+      "zoltan-varga-1945",
+      "florian-albert-1941",
+      "gyula-rakosi-1938",
+      "mate-fenyvesi-1933",
+      "istvan-geczi-1944"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "vasas-sc",
+    "players": [
+      "kalman-meszoly-1941",
+      "janos-farkas-1942",
+      "imre-mathesz-1937",
+      "dezso-molnar-1939",
+      "kalman-ihasz-1941",
+      "lajos-puskas-1944"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "budapest-honved",
+    "players": [
+      "ferenc-sipos-1932",
+      "lajos-tichy-1935",
+      "antal-nagy-1944"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "mtk-budapest",
+    "players": [
+      "istvan-nagy-1939"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "futebol-clube-do-porto",
+    "players": [
+      "americo-1933",
+      "custodio-pinto-1942",
+      "alberto-festa-1939"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "sporting-clube-de-portugal",
+    "players": [
+      "joaquim-carvalho-1937",
+      "fernando-peres-1942",
+      "ernesto-figueiredo-1937",
+      "joao-lourenco-1942",
+      "hilario-1939",
+      "joao-morais-1935",
+      "alexandre-baptista-1942",
+      "jose-carlos-1941"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "clube-de-futebol-os-belenenses",
+    "players": [
+      "jose-pereira-1931",
+      "vicente-1935"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "germano-1933",
+      "mario-coluna-1935",
+      "antonio-simoes-1943",
+      "jose-augusto-1937",
+      "eusebio-1942",
+      "fernando-cruz-1940",
+      "jose-torres-1938"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "vitoria-futebol-clube-setubal",
+    "players": [
+      "jaime-graca-1942"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "universidad-de-chile",
+    "players": [
+      "pedro-araya-1942",
+      "carlos-campos-1937",
+      "humberto-donoso-1938",
+      "luis-eyzaguirre-1939",
+      "roberto-hodge-1944",
+      "ruben-marcos-1942",
+      "jaime-ramirez-1931",
+      "orlando-ramirez-1943",
+      "leonel-sanchez-1936",
+      "hugo-villanueva-1939",
+      "guillermo-yavar-1943"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "audax-italiano",
+    "players": [
+      "hugo-berly-1941"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "colo-colo",
+    "players": [
+      "humberto-cruz-1939",
+      "francisco-valdes-1943",
+      "alberto-valentini-1938"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "santiago-wanderers",
+    "players": [
+      "elias-figueroa-1946",
+      "juan-olivares-1941"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "universidad-catolica",
+    "players": [
+      "alberto-fouilloux-1940",
+      "adan-godoy-1936",
+      "ignacio-prieto-1943",
+      "armando-tobar-1938"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "enrico-albertosi-1939"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "as-roma",
+    "players": [
+      "paolo-barison-1936"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "ssc-napoli",
+    "players": [
+      "antonio-juliano-1942"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "torino-fc",
+    "players": [
+      "luigi-meroni-1943",
+      "roberto-rosato-1943"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "dynamo-moscow",
+    "players": [
+      "lev-yashin-1929",
+      "igor-chislenko-1939"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "dynamo-kyiv",
+    "players": [
+      "viktor-serebryanikov-1940",
+      "leonid-ostrovskiy-1936",
+      "yozhef-sabo-1940",
+      "valeriy-porkujan-1944",
+      "viktor-bannikov-1938"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "cska-moscow",
+    "players": [
+      "vladimir-ponomaryov-1940",
+      "albert-shesternyov-1941"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "dinamo-tbilisi",
+    "players": [
+      "murtaz-khurtsilava-1943",
+      "georgi-sichinava-1944",
+      "slava-metreveli-1936"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "torpedo-moscow",
+    "players": [
+      "valery-voronin-1939",
+      "anzor-kavazashvili-1940"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "spartak-moscow",
+    "players": [
+      "alexey-korneyev-1939",
+      "galimzyan-khusainov-1937"
+    ],
+    "notes": "R-179: men of the 1966 World Cup squads (22-man squads as printed; not a full club squad). Calendar-year season 1966. Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+  }
+]

@@ -90,7 +90,7 @@
       "jimmy-millar-1871",
       "andrew-sharp-1865-2",
       "jack-wilkie-1865",
-      "james-sharp-1865-4",
+      "james-sharp-1865-3",
       "jimmy-oswald-1868"
     ],
     "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Rangers in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189808161.html, https://londonhearts.com/scores/games/189809031.html, https://londonhearts.com/scores/games/189810011.html, https://londonhearts.com/scores/games/189901141.html R-61: men capped in the 1898-99 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season, https://en.wikipedia.org/wiki/1899_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
@@ -160,7 +160,7 @@
       "james-dallas-1865",
       "william-steel-1865",
       "walter-bruce-1865-2",
-      "ronald-orr-1865",
+      "ronald-orr-1865-2",
       "alex-wylie-1865",
       "alexander-chalmers-1865",
       "james-mcneilly-1865"
@@ -187,7 +187,6 @@
       "peter-somers-1865",
       "john-divers-1865",
       "harry-marshall-1865-2",
-      "dan-mcarthur-1865",
       "johnny-hodge-1865"
     ],
     "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Celtic in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189809191.html, https://londonhearts.com/scores/games/189812171.html R-61: men capped in the 1898-99 Home Championship while named at this club by the cap source (englandstats, londonhearts or the Welsh archive); not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1899_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
@@ -269,13 +268,13 @@
       "william-james-macdonald-1865",
       "charles-james-craig-1865",
       "thomas-stewart-1865",
-      "charles-thompson-leckie-1865",
+      "charles-leckie-1865",
       "william-turner-1865",
       "jonathan-white-1865-3",
       "william-johnston-1865-2",
       "hugh-goldie-1865-3",
       "joseph-clark-1865",
-      "william-mcaulay-1865",
+      "william-mcaulay-1865-2",
       "stewart-methven-1865",
       "hugh-dailly-1865",
       "harry-stewart-1865",
@@ -291,7 +290,7 @@
     "players": [
       "charlie-watts-1865",
       "william-higgins-1865",
-      "james-jackson-1865",
+      "jimmy-jackson-1865-2",
       "johnny-harvey-1865",
       "colin-veitch-1865",
       "jimmy-stott-1865",
@@ -311,7 +310,7 @@
       "tommy-niblo-1865",
       "jack-peddie-1865",
       "billy-reid-1865",
-      "willie-wardrope-1865"
+      "william-wardrope-1865"
     ],
     "notes": "R-50: the men named in the line-ups of the London Hearts match pages for Hearts' matches against Newcastle United in 1898-99 (full names only; surname-only, initial-only and nickname-only entries skipped); not a full squad. Sources: https://londonhearts.com/scores/games/189901031.html R-69: 1898-99 Newcastle United squad table (First Division, 13th on 30 points, first season in the top flight; the fold unions it with the R-50 Hearts-opponent entry). Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): andy-aitken-1865, billy-lindsay-1865, jack-ostler-1865, jack-peddie-1865, james-jackson-1865, james-stott-1865, jim-lockley-1865, jimmy-stevenson-1865, joe-rogers-1865, john-campbell-1865-3, johnny-harvey-1865, matt-kingsley-1865, sandy-macfarlane-1865, tommy-ghee-1865, tommy-niblo-1865, william-higgins-1865, william-smith-1865-5, willie-wardrope-1865. Sources: https://en.wikipedia.org/wiki/1898%E2%80%9399_Newcastle_United_F.C._season",
     "ground": "st-james-park-newcastle"
@@ -325,7 +324,7 @@
       "alex-raisbeck-1865",
       "thomas-cleghorn-1865",
       "bobby-marshall-1865",
-      "john-walker-1865-4",
+      "johnny-walker-1865",
       "george-allan-1865-3",
       "hugh-morgan-1865",
       "thomas-robertson-1865-2",
@@ -336,7 +335,7 @@
       "archie-goldie-1865",
       "bill-goldie-1865",
       "andrew-mccowie-1865",
-      "matt-mcqueen-1865",
+      "matthew-mcqueen-1865",
       "general-stevenson-1865",
       "harry-storer-1865",
       "tom-wilkie-1865-2",
@@ -360,7 +359,7 @@
       "thomas-shanks-1865",
       "hugh-mcqueen-1865",
       "jonathan-staley-1868",
-      "johnny-may-1865",
+      "john-may-1878",
       "john-boag-1865",
       "billy-macdonald-1865",
       "harry-allen-1865"
@@ -399,7 +398,7 @@
       "jimmy-whitehead-1865",
       "fred-williams-1865",
       "andrew-cowie-1865",
-      "george-dougal-1865-2",
+      "george-dougal-1865",
       "billy-holmes-1865",
       "bobby-moffatt-1865",
       "thomas-read-1865",
@@ -420,7 +419,7 @@
       "frank-stokes-1865",
       "jim-beech-1865",
       "lucien-boullemier-1865-2",
-      "john-bowman-1865-2",
+      "john-bowman-1865-3",
       "ted-mcdonald-1865",
       "ernest-beckett-1865",
       "fred-belfield-1865",
@@ -536,5 +535,39 @@
     ],
     "ground": "bramall-lane",
     "notes": "R-69: the Sheffield United XI of the 1899 FA Cup final (15 April 1899; captain Ernest Needham, secretary John Nicholson); not a full squad; no nationality on the page. Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): ernest-needham-1873, harry-thickett-1865, jack-almond-1865, peter-boyle-1865-2, tommy-morren-1865, walter-bennett-1865, william-foulke-1874. Sources: https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+  },
+  {
+    "club": "first-vienna-fc",
+    "players": [
+      "mollisch-1865",
+      "alfred-1865",
+      "nicholson-1865",
+      "o-hofer-1865",
+      "anlauf-1865",
+      "niedl-1865",
+      "retzbach-1865",
+      "schonpflug-1865",
+      "eckstein-1865",
+      "hans-1865",
+      "soldat-1865"
+    ],
+    "notes": "XI of the 5 Mar 1899, First Vienna 4-1 Viktoria Challenge Cup final (Vienna), names as printed by RSSSF (surnames only; some may be initials or nicknames). Eleven men of the final only, not a season squad."
+  },
+  {
+    "club": "ac-viktoria-wien",
+    "players": [
+      "w-zander-1865",
+      "grossmann-1865",
+      "sauer-1865",
+      "wurth-1865",
+      "gross-1865",
+      "albala-1865",
+      "siems-1865",
+      "sohr-ii-1865",
+      "sohr-i-1865",
+      "e-zander-1865",
+      "geiringer-1865"
+    ],
+    "notes": "XI of the 5 Mar 1899, First Vienna 4-1 Viktoria Challenge Cup final (Victoria), names as printed by RSSSF (surnames only; some may be initials or nicknames). Eleven men of the final only, not a season squad."
   }
 ]

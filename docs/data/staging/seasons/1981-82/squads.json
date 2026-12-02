@@ -1,0 +1,218 @@
+[
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "ray-clemence-1948",
+      "chris-hughton-1958",
+      "paul-miller-1959",
+      "paul-price-1954",
+      "micky-hazard-1960",
+      "steve-perryman-1951",
+      "graham-roberts-1959",
+      "steve-archibald-1956",
+      "tony-galvin-1956",
+      "glenn-hoddle-1957",
+      "garth-crooks-1958",
+      "garry-brooke-1960",
+      "osvaldo-ardiles-1952",
+      "ricardo-villa-1952"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1981-82 as printed on https://en.wikipedia.org/wiki/1982_FA_Cup_final, https://en.wikipedia.org/wiki/1982_Football_League_Cup_final."
+  },
+  {
+    "club": "queens-park-rangers",
+    "players": [
+      "peter-hucker-1959",
+      "terry-fenwick-1959",
+      "ian-gillard-1950",
+      "gary-waddock-1962",
+      "bob-hazell-1959",
+      "glenn-roeder-1955",
+      "tony-currie-1950",
+      "mike-flanagan-1952",
+      "clive-allen-1961",
+      "simon-stainrod-1959",
+      "john-gregory-1954",
+      "gary-micklewhite-1961",
+      "warren-neill-1962",
+      "steve-burke-1960"
+    ],
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1981-82 as printed on https://en.wikipedia.org/wiki/1982_FA_Cup_final."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "bruce-grobbelaar-1957",
+      "phil-neal-1951",
+      "mark-lawrenson-1957",
+      "alan-kennedy-1954",
+      "ronnie-whelan-1961",
+      "phil-thompson-1954",
+      "kenny-dalglish-1951",
+      "sammy-lee-1959",
+      "ian-rush-1961",
+      "terry-mcdermott-1951",
+      "graeme-souness-1953",
+      "david-johnson-1951"
+    ],
+    "ground": "anfield",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1981-82 as printed on https://en.wikipedia.org/wiki/1982_Football_League_Cup_final."
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "jimmy-rimmer-1948",
+      "kenny-swain-1952",
+      "gary-williams-1960",
+      "allan-evans-1956",
+      "ken-mcnaught-1955",
+      "dennis-mortimer-1952",
+      "des-bremner-1952",
+      "gary-shaw-1961",
+      "peter-withe-1951",
+      "gordon-cowans-1958",
+      "tony-morley-1954",
+      "nigel-spink-1958",
+      "pat-heard-1960",
+      "andy-blair-1959",
+      "david-geddis-1958",
+      "colin-gibson-1960"
+    ],
+    "ground": "villa-park",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1981-82 as printed on https://en.wikipedia.org/wiki/1982_European_Cup_final."
+  },
+  {
+    "club": "fc-bayern-muenchen",
+    "players": [
+      "manfred-muller-1947",
+      "wolfgang-dremmler-1954",
+      "udo-horsmann-1952",
+      "hans-weiner-1950",
+      "klaus-augenthaler-1957",
+      "wolfgang-kraus-1953",
+      "bernd-durnberger-1953",
+      "paul-breitner-1951",
+      "dieter-hoeness-1953",
+      "reinhold-mathy-1962",
+      "karl-heinz-rummenigge-1955",
+      "gunter-guttler-1961",
+      "kurt-niedermayer-1955",
+      "walter-junghans-1958",
+      "hans-pflugler-1960",
+      "asgeir-sigurvinsson-1955"
+    ],
+    "ground": "olympiastadion-munich",
+    "notes": "R-204: the XI, substitutes and named unused substitutes of the final(s) of 1981-82 as printed on https://en.wikipedia.org/wiki/1982_European_Cup_final."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "urruti-1952",
+      "gerardo-barcelona-1865",
+      "migueli-1951",
+      "manolo-barcelona-1865",
+      "tente-sanchez-1956",
+      "jose-ramon-alexanko-1956",
+      "allan-simonsen-1952",
+      "josep-moratalla-1958",
+      "quini-1949",
+      "esteban-barcelona-1865",
+      "lobo-carrasco-1959"
+    ],
+    "notes": "R-207: XI of the 1982 Cup Winners' Cup final (2-1 v Standard Liege; manager Udo Lattek, captain Tente Sanchez); the page does not say which of the five named substitutes came on."
+  },
+  {
+    "club": "standard-liege",
+    "players": [
+      "michel-preudhomme-1959",
+      "eric-gerets-1954",
+      "gerard-plessers-1959",
+      "theo-poel-1951",
+      "walter-meeuws-1951",
+      "guy-vandersmissen-1957",
+      "simon-tahamata-1956",
+      "jos-daerden-tongeren-1865",
+      "arie-haan-1948",
+      "benny-wendt-1950",
+      "rene-botteron-1954"
+    ],
+    "notes": "R-207: XI of the 1982 Cup Winners' Cup final (1-2 v Barcelona; manager Raymond Goethals, captain Eric Gerets); Walter Meeuws sent off 89'."
+  },
+  {
+    "club": "ifk-goteborg",
+    "players": [
+      "thomas-wernersson-1865",
+      "ruben-svensson-1953",
+      "glenn-hysen-1959",
+      "conny-karlsson-1953",
+      "stig-fredriksson-1956",
+      "tord-holmgren-1957",
+      "glenn-stromberg-1960",
+      "jerry-carlsson-1953",
+      "torbjorn-nilsson-1954",
+      "dan-corneliusson-1961",
+      "tommy-holmgren-1959",
+      "glenn-schiller-1960",
+      "hakan-sandberg-1958"
+    ],
+    "notes": "R-207: XIs of the 1982 UEFA Cup final (1-0, 3-0 v Hamburg; manager Sven-Goran Eriksson, captain Conny Karlsson); Glenn Schiller and Hakan Sandberg on as substitutes."
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "uli-stein-1954",
+      "manfred-kaltz-1953",
+      "jurgen-groh-1956",
+      "ditmar-jakobs-1953",
+      "holger-hieronymus-1959",
+      "jimmy-hartwig-1954",
+      "bernd-wehmeyer-1952",
+      "thomas-von-heesen-1961",
+      "horst-hrubesch-1951",
+      "felix-magath-1953",
+      "lars-bastrup-1955",
+      "caspar-memering-1953",
+      "peter-hidien-1953"
+    ],
+    "notes": "R-207: XIs of the 1982 UEFA Cup final (0-1, 0-3 v IFK Goeteborg; manager Ernst Happel, captain Horst Hrubesch); Caspar Memering on 82' in leg 1, Peter Hidien on 75' in leg 2."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "agustin-real-madrid-1865",
+      "isidoro-san-jose-1955",
+      "andres-sabido-1957",
+      "uli-stielike-1954",
+      "jose-antonio-camacho-1955",
+      "ito-real-madrid-1865",
+      "vicente-del-bosque-1950",
+      "francisco-garcia-hernandez-1954",
+      "juanito-1954",
+      "santillana-1952",
+      "laurie-cunningham-1956",
+      "rafael-garcia-cortes-1958",
+      "angel-real-madrid-1865"
+    ],
+    "notes": "R-207: XI of the 1982 Copa del Rey final (2-1 v Sporting Gijon; manager Luis Molowny, captain Santillana); Rafael Garcia Cortes on 46', Angel on 52'."
+  },
+  {
+    "club": "sporting-gijon",
+    "players": [
+      "jose-aurelio-rivero-1865",
+      "jose-antonio-redondo-1865",
+      "manuel-jimenez-1865",
+      "antonio-maceda-1957",
+      "nicolas-pereda-1865",
+      "andres-sporting-gijon-1865",
+      "joaquin-sporting-gijon-1865",
+      "manuel-mesa-1952",
+      "francisco-uria-1865",
+      "abel-sporting-gijon-1865",
+      "enzo-ferrero-1953",
+      "fernando-gomes-1956",
+      "jose-luis-urrecho-1959"
+    ],
+    "notes": "R-207: XI of the 1982 Copa del Rey final (1-2 v Real Madrid; manager Jose Manuel Diaz Novoa, captain Jose Antonio Redondo); Fernando Gomes on 66', Jose Luis Urrecho on 63'."
+  }
+]

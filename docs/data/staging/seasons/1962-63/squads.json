@@ -1,0 +1,141 @@
+[
+  {
+    "club": "newton-heath",
+    "players": [
+      "david-gaskell-1940",
+      "tony-dunne-1941",
+      "noel-cantwell-1932",
+      "paddy-crerand-1939",
+      "bill-foulkes-1932",
+      "maurice-setters-1936",
+      "johnny-giles-1940",
+      "albert-quixall-1933",
+      "david-herd-1934",
+      "denis-law-1940",
+      "bobby-charlton-1937"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-175: the XI of the 1963 FA Cup final only (Manchester United, the staged club newton-heath; Matt Busby; Noel Cantwell captain). Winners 3-1 v Leicester City. Headings correct on the page; event fa-1963-cup-final-manchester-united-leicester-city."
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "gordon-banks-1937",
+      "john-sjoberg-1941",
+      "richie-norman-1935",
+      "frank-mclintock-1939",
+      "ian-king-1937",
+      "colin-appleton-1936",
+      "howard-riley-1938",
+      "graham-cross-1943",
+      "ken-keyworth-1934",
+      "dave-gibson-1938",
+      "mike-stringfellow-1943"
+    ],
+    "ground": "filbert-street",
+    "notes": "R-175: the XI of the 1963 FA Cup final only (Leicester City, the staged club leicester-fosse; Matt Gillies; Colin Appleton captain). Beaten finalists 1-3. Event fa-1963-cup-final-manchester-united-leicester-city."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "bill-brown-1931",
+      "peter-baker-1931",
+      "maurice-norman-1934",
+      "ron-henry-1934",
+      "danny-blanchflower-1926",
+      "tony-marchi-1933",
+      "john-white-1937",
+      "cliff-jones-1935",
+      "jimmy-greaves-1940",
+      "bobby-smith-1933",
+      "terry-dyson-1934"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-175: the XI of the 1963 Cup Winners' Cup final only (Bill Nicholson; Danny Blanchflower captain). Winners 5-1 v Atletico Madrid, Rotterdam, 15 May 1963. The page prints this XI without a heading (the Atletico XI sits under the Tottenham heading); event press-1963-0515-cup-winners-cup-final-tottenham-hotspur-atletico-madrid."
+  },
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "costa-pereira-benfica-1865",
+      "domiciano-cavem-1932",
+      "raul-machado-sport-lisboa-e-benfica-1865",
+      "fernando-cruz-1940",
+      "humberto-fernandes-1940",
+      "mario-coluna-1935",
+      "jose-augusto-1937",
+      "santana-benfica-1865",
+      "jose-torres-sport-lisboa-e-benfica-1865",
+      "eusebio-1942",
+      "antonio-simoes-1943"
+    ],
+    "notes": "R-176: men named in the XIs printed for: 1963 European Cup final (final-only lists, not a full squad; the page headings of some XIs are swapped and were assigned by scorers and managers, see the event notes)."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "giorgio-ghezzi-1930",
+      "mario-david-1934",
+      "mario-trebbi-1939",
+      "victor-benitez-1935",
+      "cesare-maldini-1932",
+      "giovanni-trapattoni-ac-milan-1865",
+      "gino-pivatelli-1933",
+      "dino-sani-1932",
+      "jose-altafini-1938",
+      "gianni-rivera-1943",
+      "bruno-mora-1937"
+    ],
+    "notes": "R-176: men named in the XIs printed for: 1963 European Cup final (final-only lists, not a full squad; the page headings of some XIs are swapped and were assigned by scorers and managers, see the event notes)."
+  },
+  {
+    "club": "borussia-dortmund",
+    "players": [
+      "hans-wessel-borussia-dortmund-1865",
+      "wilhelm-burgsmuller-1932",
+      "paul-borussia-dortmund-1865",
+      "lothar-geisler-1936",
+      "helmut-bracht-1929",
+      "dieter-kurrat-1942",
+      "wosab-borussia-dortmund-1865",
+      "aki-schmidt-1935",
+      "jurgen-schutz-1939",
+      "timo-konietzka-unknown-1865",
+      "gerhard-cyliax-1934"
+    ],
+    "notes": "R-176: men named in the XIs printed for: 1963 German championship final (final-only lists, not a full squad; the page headings of some XIs are swapped and were assigned by scorers and managers, see the event notes)."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "jose-manuel-pesudo-1936",
+      "rodri-fc-barcelona-1865",
+      "ferran-olivella-1936",
+      "sigfrid-gracia-1932",
+      "joan-segarra-1927",
+      "jesus-garay-1930",
+      "pedro-zaballa-1938",
+      "marti-verges-1934",
+      "jose-antonio-zaldua-1941",
+      "sandor-kocsis-1929",
+      "chus-pereda-real-madrid-1865"
+    ],
+    "notes": "R-176: men named in the XIs printed for: 1963 Copa del Generalisimo final (final-only lists, not a full squad; the page headings of some XIs are swapped and were assigned by scorers and managers, see the event notes)."
+  },
+  {
+    "club": "real-zaragoza",
+    "players": [
+      "enrique-yarza-1930",
+      "juan-zubiaurre-1936",
+      "paco-santamaria-real-zaragoza-1865",
+      "joaquin-cortizo-1932",
+      "santiago-isasi-1936",
+      "pepin-real-zaragoza-1865",
+      "joaquin-murillo-1932",
+      "sigifredo-martinez-real-zaragoza-1865",
+      "marcelino-martinez-1940",
+      "juan-manuel-villa-1938",
+      "carlos-lapetra-1938"
+    ],
+    "notes": "R-176: men named in the XIs printed for: 1963 Copa del Generalisimo final (final-only lists, not a full squad; the page headings of some XIs are swapped and were assigned by scorers and managers, see the event notes)."
+  }
+]

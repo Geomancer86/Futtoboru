@@ -241,7 +241,11 @@ public class PlayerDetailScreenTable extends VisTable {
 
         // E-01: this season's position in the 2-3-5
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_spirits"))).left().width(UiTheme.size("col.label"));
-        infoTable.add(new VisLabel(com.rndmodgames.futtoboru.engine.morale.SpiritsWords.word(currentPlayer))).left();
+        // STARS-02 (D46): the word and its stars
+        double spirits = com.rndmodgames.futtoboru.engine.morale.Spirits.of(currentPlayer);
+        infoTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                com.rndmodgames.futtoboru.engine.morale.SpiritsWords.word(spirits),
+                com.rndmodgames.futtoboru.tables.squad.TeamSheetEditor.spiritsStars(spirits), null, false)).left();
         infoTable.row();
         addWordRows(infoTable);
 
@@ -270,8 +274,7 @@ public class PlayerDetailScreenTable extends VisTable {
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_season_rating"))).left().width(UiTheme.size("col.label"));
         double seasonRating = com.rndmodgames.futtoboru.engine.report.MatchRatings.seasonAverage(sheetClub,
                 currentPlayer.getId(), futtoboru.getSession().getGame().getGameDate().toLocalDate());
-        infoTable.add(new VisLabel(seasonRating > 0 ? GameFormat.decimal(seasonRating, 1)
-                : LanguageModLoader.getValue("player_season_rating_none"))).left();
+        infoTable.add(markVerdict(seasonRating)).left(); // STARS-01: the word and stars, no figure
         infoTable.row();
 
         // Player Profession (day job for amateur/semi-pro)
@@ -959,31 +962,31 @@ public class PlayerDetailScreenTable extends VisTable {
         // Attribute name
         table.add(Cards.dim(attributeLabel(attributeKey))).left().width(UiTheme.size("col.label"));
         
-        // Current value (v2.0 - 3d6 system: display as integer)
-        String valueText;
-        if (currentValue != null) {
-            // Display as integer for 3d6 system (3-23 range)
-            int intValue = Math.round(currentValue);
-            valueText = String.valueOf(intValue);
+        // STARS-01 (D46): our own man is fully known (R-04): his band word and exact stars; the figure only with
+        // "Show figures" on (the bar of F-17 drew the hidden number, so it went)
+        boolean figures = com.rndmodgames.futtoboru.system.GameOptions.showFigures();
+        if (currentValue == null) {
+            VisLabel none = new VisLabel(LanguageModLoader.getValue("perceive_no_opinion"));
+            none.setColor(UiTheme.color("text.muted"));
+            table.add(none).left().width(UiTheme.size("col.value")).padRight(UiTheme.space("xs"));
+            table.add(new VisLabel("")).left();
         } else {
-            valueText = LanguageModLoader.getValue("not_available");
+            com.rndmodgames.futtoboru.engine.recruitment.Perception.Range known =
+                    com.rndmodgames.futtoboru.engine.recruitment.Perception.exact(currentValue);
+            String word = LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.recruitment.Perception.bandKey(known));
+            VisLabel wordLabel = new VisLabel(figures
+                    ? LanguageModLoader.format("stars_word_figure", word, GameFormat.integer(Math.round(currentValue)))
+                    : word);
+            table.add(wordLabel).left().width(UiTheme.size("col.value")).padRight(UiTheme.space("xs"));
+            table.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.exact(currentValue))).left()
+                    .padRight(UiTheme.space("xs"));
         }
-        VisLabel valueLabel = new VisLabel(valueText);
-        
-        valueLabel.setColor(UiTheme.color(PlayerDetailData.bandToken(currentValue)));
 
-        valueLabel.setAlignment(com.badlogic.gdx.utils.Align.right);
-        table.add(valueLabel).right().width(UiTheme.size("col.short")).padRight(UiTheme.space("xs"));
-
-        // F-17: the bar, in the colour of the value band
-        float barW = UiTheme.size("attr.bar.w");
-        VisTable bar = new VisTable();
-        bar.add(new Image(VisUI.getSkin().newDrawable("white", UiTheme.color(PlayerDetailData.bandToken(currentValue)))))
-                .size(Math.max(1f, barW * PlayerDetailData.barFraction(currentValue)), UiTheme.size("attr.bar.h")).left();
-        table.add(bar).left().width(barW);
-        
-        // Change indicator (30-day tracking); U-20: small, coloured, nothing when it did not move
-        VisLabel changeLabel = Cards.changeLabel(formatAttributeChange(attributeKey, currentValue));
+        // Change indicator (30-day tracking); U-20: small, coloured, nothing when it did not move; STARS-01: the
+        // sign only unless "Show figures" is on
+        VisLabel changeLabel = Cards.changeLabel(Cards.changeShown(formatAttributeChange(attributeKey, currentValue),
+                figures));
         table.add(changeLabel).left().width(UiTheme.size("col.mid"));
     }
     
@@ -1032,20 +1035,17 @@ public class PlayerDetailScreenTable extends VisTable {
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_fan_tier"))).left().width(UiTheme.size("col.label"));
         VisLabel badge = new VisLabel(LanguageModLoader.getValue(com.rndmodgames.futtoboru.history.HistoryFacts.tierKey(h.tier)));
         badge.setColor(UiTheme.color(fanTierColor(h.tier)));
-        infoTable.add(badge).left();
+        infoTable.add(fanVerdict(badge, h.tier)).left();
         // G-10: the fans' meter towards the next tier (the tier itself has hysteresis, FanMeter)
         infoTable.row();
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_fan_meter"))).left().width(UiTheme.size("col.label"));
         int toNext = com.rndmodgames.futtoboru.engine.fans.FanMeter.percentToNext(currentPlayer, club);
-        VisTable meter = new VisTable(true);
-        com.kotcrab.vis.ui.widget.VisProgressBar bar = new com.kotcrab.vis.ui.widget.VisProgressBar(0, 100, 1, false);
-        bar.setValue(toNext < 0 ? 100 : toNext);
-        meter.add(bar).width(UiTheme.size("col.label")).left();
-        meter.add(new VisLabel(toNext < 0 ? LanguageModLoader.getValue("player_fan_meter_top")
-                : LanguageModLoader.format("player_fan_meter_line", toNext,
-                        LanguageModLoader.getValue(com.rndmodgames.futtoboru.history.HistoryFacts.tierKey(h.tier + 1)))))
-                .left();
-        infoTable.add(meter).left();
+        // STARS-03 (D46): the meter in words and stars ("halfway to Favourite"), the % only with "Show figures"
+        String meterWord = LanguageModLoader.format(PlayerDetailData.fanMeterKey(toNext),
+                LanguageModLoader.getValue(com.rndmodgames.futtoboru.history.HistoryFacts.tierKey(h.tier + 1)));
+        infoTable.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(meterWord,
+                PlayerDetailData.fanMeterStars(toNext), toNext < 0 ? null
+                        : LanguageModLoader.format("player_fan_meter_figure", toNext), false)).left();
         if (h.knownAs != null) {
             infoTable.row();
             infoTable.add(Cards.dim(LanguageModLoader.getValue("player_known_as"))).left().width(UiTheme.size("col.label"));
@@ -1067,6 +1067,15 @@ public class PlayerDetailScreenTable extends VisTable {
             bio.setWrap(true);
             infoTable.add(bio).left().width(UiTheme.size("text.wrap.narrow"));
         }
+    }
+
+    /** STARS-02 (D46): the fan-love word (its tier colour) and the crowd's stars beside it */
+    private static VisTable fanVerdict(VisLabel word, int tier) {
+        VisTable t = new VisTable();
+        t.add(word).left().padRight(UiTheme.space("xs"));
+        t.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(
+                com.rndmodgames.futtoboru.tables.squad.PlayersListTable.fanStars(tier))).left();
+        return t;
     }
 
     /** The theme colour token of a fan-love tier badge (0 unknown, muted, up to 5 legend, gold). */
@@ -1121,7 +1130,7 @@ public class PlayerDetailScreenTable extends VisTable {
         VisLabel badge = new VisLabel(LanguageModLoader.getValue("player_fan_tier") + " "
                 + LanguageModLoader.getValue(com.rndmodgames.futtoboru.history.HistoryFacts.tierKey(tier)));
         badge.setColor(UiTheme.color(fanTierColor(tier)));
-        text.add(badge).left();
+        text.add(fanVerdict(badge, tier)).left();
         text.row();
         text.add(noteLine(save, currentPlayer)).left();
         header.add(text).left().top();
@@ -1173,21 +1182,26 @@ public class PlayerDetailScreenTable extends VisTable {
         block.add(new VisLabel(String.valueOf(season.goals))).left().colspan(2);
         block.row();
         block.add(Cards.dim(LanguageModLoader.getValue("player_season_rating"))).left().width(UiTheme.size("col.label"));
-        VisLabel avg = new VisLabel(season.average > 0 ? GameFormat.decimal(season.average, 1)
-                : LanguageModLoader.getValue("player_season_rating_none"));
-        if (season.average > 0) {
-            avg.setColor(UiTheme.color(PlayerDetailData.ratingBandToken(season.average)));
-        }
-        block.add(avg).left().colspan(2);
+        block.add(markVerdict(season.average)).left().colspan(2); // STARS-01
         block.row();
         block.add(Cards.dim(LanguageModLoader.getValue("player_last_ratings"))).left().width(UiTheme.size("col.label"));
         VisTable spark = new VisTable();
         float maxH = UiTheme.size("spark.bar.h");
         for (double r : season.lastRatings) {
-            spark.add(new Image(VisUI.getSkin().newDrawable("white", UiTheme.color(PlayerDetailData.ratingBandToken(r)))))
-                    .size(UiTheme.size("spark.bar.w"), Math.max(1f, (float) (maxH * r / 10.0))).bottom()
+            // STARS-02 (D46): each bar says its mark in words and stars on hover
+            Image bar = new Image(VisUI.getSkin().newDrawable("white", UiTheme.color(PlayerDetailData.ratingBandToken(r))));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tipText(bar, LanguageModLoader.format("stars_word_tip",
+                    LanguageModLoader.getValue(PlayerDetailData.markWord(r).key()),
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsTip(PlayerDetailData.markStars(r))));
+            spark.add(bar).size(UiTheme.size("spark.bar.w"), Math.max(1f, (float) (maxH * r / 10.0))).bottom()
                     .padRight(UiTheme.space("xs"));
         }
+        // STARS-02: the graph labelled in words: the word of the bars' mean and their direction
+        PlayerDetailData.MarkWord sparkWord = PlayerDetailData.sparkWord(season.lastRatings);
+        VisLabel caption = Cards.dim(sparkWord == null ? LanguageModLoader.getValue("player_spark_none")
+                : LanguageModLoader.format("player_spark_caption", LanguageModLoader.getValue(sparkWord.key()),
+                        LanguageModLoader.getValue(PlayerDetailData.trend(season.lastRatings).key())));
+        spark.add(caption).bottom().left().padLeft(UiTheme.space("sm"));
         block.add(spark).left().height(maxH).colspan(2);
         block.row();
         java.util.List<Double> form = PlayerDetailData.lastMarks(club, currentPlayer);
@@ -1222,11 +1236,12 @@ public class PlayerDetailScreenTable extends VisTable {
             VisLabel result = new VisLabel(row.result);
             result.setColor(UiTheme.color(row.outcome > 0 ? "state.positive" : row.outcome < 0 ? "state.negative" : "text.secondary"));
             log.add(result).left().width(UiTheme.size("col.score"));
-            VisLabel rating = new VisLabel(row.rating > 0 ? GameFormat.decimal(row.rating, 1) : "");
+            // STARS-01 (D46): his mark as stars, its word on hover (a figure only with "Show figures" on)
             if (row.rating > 0) {
-                rating.setColor(UiTheme.color(PlayerDetailData.ratingBandToken(row.rating)));
+                log.add(markStarsCell(row.rating)).left();
+            } else {
+                log.add(new VisLabel("")).left();
             }
-            log.add(rating).left().width(UiTheme.size("col.short"));
             log.add(new VisLabel(row.goals > 0 ? String.valueOf(row.goals) : "")).left().width(UiTheme.size("col.short"));
         }
         block.row();
@@ -1235,6 +1250,31 @@ public class PlayerDetailScreenTable extends VisTable {
     }
 
     private static final int LOG_ROWS = 15;
+
+    /**
+     * STARS-01 (D46): a mark (a season's average or one match's) as its word and stars, the figure only with "Show
+     * figures" on; "not rated yet" when there is none.
+     */
+    public static com.badlogic.gdx.scenes.scene2d.Actor markVerdict(double mark) {
+        if (mark <= 0) {
+            return new VisLabel(LanguageModLoader.getValue("player_season_rating_none"));
+        }
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                LanguageModLoader.getValue(PlayerDetailData.markWord(mark).key()), PlayerDetailData.markStars(mark),
+                GameFormat.decimal(mark, 1), false);
+    }
+
+    /** STARS-01 (D46): a mark in a dense row: the stars, the word on hover, the figure beside only with "Show figures" */
+    public static com.badlogic.gdx.scenes.scene2d.Actor markStarsCell(double mark) {
+        VisTable cell = new VisTable();
+        cell.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsWithWord(
+                LanguageModLoader.getValue(PlayerDetailData.markWord(mark).key()), PlayerDetailData.markStars(mark)))
+                .left();
+        if (com.rndmodgames.futtoboru.system.GameOptions.showFigures()) {
+            cell.add(new VisLabel(GameFormat.decimal(mark, 1))).left().padLeft(UiTheme.space("xs"));
+        }
+        return cell;
+    }
 
     private static String competitionName(com.rndmodgames.futtoboru.system.SaveGame save, Long id) {
         java.util.List<com.rndmodgames.futtoboru.data.Competition> all = new java.util.ArrayList<>();

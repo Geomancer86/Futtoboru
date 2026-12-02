@@ -26,10 +26,12 @@ import com.rndmodgames.futtoboru.engine.injuries.InjuryRules;
  * @param injuryRules   rules the injuries were rolled with
  * @param engineSnapshot F-07b: engine inputs of a match already played ({@link EngineSnapshot}), null to build them
  *                      from the clubs as they are now
+ * @param competition   E-19d: data id of the competition (null: a friendly), which picks the clock of a match nobody
+ *                      watches ({@link TickProfiles})
  */
 public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
         boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
-        List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot) {
+        List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot, String competition) {
 
     public MatchFixture {
         if (matchKey == null || home == null || away == null || weather == null || homeSheet == null
@@ -38,6 +40,14 @@ public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime 
         }
         homeInjuries = homeInjuries == null ? List.of() : homeInjuries;
         awayInjuries = awayInjuries == null ? List.of() : awayInjuries;
+    }
+
+    /** Without a competition (a friendly's clock). */
+    public MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
+            boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
+            List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot) {
+        this(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries, awayInjuries,
+                injuryRules, engineSnapshot, null);
     }
 
     /** Without a snapshot. */

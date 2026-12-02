@@ -19,6 +19,10 @@ public class MatchInjury implements Serializable {
     private Integer returnedMinute;
     /** Days out after the match (0 = fit for the next one). */
     private Integer daysOut;
+    /** MATCH-03: what was done with him at the interval ({@link HurtCall} name), null when nothing was decided. */
+    private String call;
+    /** MATCH-03: the minute in the second half his injury got worse and he left the field, null when it did not. */
+    private Integer worsenedMinute;
 
     public MatchInjury() {
     }
@@ -29,6 +33,29 @@ public class MatchInjury implements Serializable {
         this.minute = minute;
         this.returnedMinute = returnedMinute;
         this.daysOut = daysOut;
+    }
+
+    /** MATCH-03: a copy of this record (the interval's choice is written on copies, never on the kick-off record). */
+    public MatchInjury copy() {
+        MatchInjury c = new MatchInjury();
+        c.personId = personId;
+        c.kind = kind;
+        c.minute = minute;
+        c.returnedMinute = returnedMinute;
+        c.daysOut = daysOut;
+        c.call = call;
+        c.worsenedMinute = worsenedMinute;
+        return c;
+    }
+
+    /** MATCH-03: the choice made at the interval, or null. */
+    public HurtCall getCallEnum() {
+        return HurtCall.parse(call);
+    }
+
+    /** MATCH-03: the kind the man is out with after the match: an injury that got worse lasts as a carried-off one. */
+    public InjuryKind lastingKind() {
+        return worsenedMinute != null ? InjuryKind.CARRIED_OFF : getKindEnum();
     }
 
     public InjuryKind getKindEnum() {
@@ -73,5 +100,21 @@ public class MatchInjury implements Serializable {
 
     public void setDaysOut(Integer daysOut) {
         this.daysOut = daysOut;
+    }
+
+    public String getCall() {
+        return call;
+    }
+
+    public void setCall(String call) {
+        this.call = call;
+    }
+
+    public Integer getWorsenedMinute() {
+        return worsenedMinute;
+    }
+
+    public void setWorsenedMinute(Integer worsenedMinute) {
+        this.worsenedMinute = worsenedMinute;
     }
 }

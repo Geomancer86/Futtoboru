@@ -51,8 +51,8 @@ import com.rndmodgames.futtoboru.system.save.LoadResult;
  * draw screen's Continue), the Match Preview with a checked team sheet (G-01 TeamSheetEditor: Auto-pick when a man
  * is out or a place is empty, a captain named, now and then a bench man moved in), Match Result, Continue;</li>
  * <li>a friendly a fortnight when the calendar is empty (U-08 ArrangeFriendlyTable);</li>
- * <li>the Retained List (G-04): keeps the younger and better men, releases veterans and the worst, sends the terms,
- * raises a refused offer twice;</li>
+ * <li>the Retained List (G-04, RET-02g): follows the trainer or the committee (the screen's bulk presses), sends
+ * the terms, meets a refused offer's named sum (or raises it) twice;</li>
  * <li>signings (R-07): from the Shortlist (the longest listed first), one man a week while the squad is short,
  * else one a month, on the form's default terms; asked for more, the bot meets his price up to the third round;
  * refused or voted down, he is removed; a rival's approach to a man in the side is countered once, others let go;</li>
@@ -70,10 +70,8 @@ public final class PlayerBot {
         public String clubDataId = "preston-north-end";
         /** chance a month that he moves a bench man into the side */
         public double tinkerChance = 0.3;
-        /** releases men this old or older */
-        public int releaseAge = 33;
-        /** keeps at least this many men at the rollover */
-        public int keepAtLeast = 16;
+        /** RET-02g: chance the retained list follows the trainer (else the committee), as the bulk presses do */
+        public double followTrainerChance = 0.5;
         /** a friendly when there is no fixture this many days ahead */
         public int friendlyGapDays = 14;
         /** a new offer a week while the squad is under the band's squad size, else one every this many days */
@@ -200,6 +198,11 @@ public final class PlayerBot {
         return game().getGameDate().toLocalDate();
     }
 
+    /** "seed S, date": where an invariant failed. */
+    String where() {
+        return "seed " + seed + ", " + today();
+    }
+
     private RandomSource dice(String what) {
         return dice.fork(what + ":" + today());
     }
@@ -217,6 +220,8 @@ public final class PlayerBot {
         for (int press = 0; press < 8; press++) {
             readInbox();
             manageClub();
+            // INV-01: every stop the player faces has a legal action that moves the day forward
+            GameInvariants.wayForward(where(), game(), GameInvariants.Stop.of(engine(), game()));
             int action = engine().getNextGameAction();
             if (action == FuttoboruGameEngine.DRAW_ACTION) {
                 presses++;
@@ -235,6 +240,8 @@ public final class PlayerBot {
             if (!game().getGameDate().equals(before)) {
                 return fitBefore;
             }
+            // INV-01: Continue returned without moving the day: something else must
+            GameInvariants.wayForward(where(), game(), GameInvariants.Stop.of(engine(), game()));
         }
         throw new AssertionError("seed " + seed + ", " + before.toLocalDate()
                 + ": the day does not move on after 8 presses (next action " + engine().getNextGameAction() + ")");
@@ -539,11 +546,11 @@ public final class PlayerBot {
             actions.trainingPlans++;
             decide("training");
         }
-        Match tie = com.rndmodgames.futtoboru.engine.training.Training.bookableTie(club, today());
+        Match tie = com.rndmodgames.futtoboru.engine.training.Training.bookableTie(club, today(), engine().trainingContext().rules());
         if (tie != null && com.rndmodgames.futtoboru.engine.training.Training.bookedFor(club, tie) == null
                 && club.getClubBalance() != null && club.getClubBalance().compareTo(java.math.BigDecimal.valueOf(100)) > 0
                 && com.rndmodgames.futtoboru.engine.training.Training.bookSpecialWeek(game(), club, "country-retreat",
-                        game().getGameDate()) == com.rndmodgames.futtoboru.engine.training.Training.Booking.BOOKED) {
+                        game().getGameDate(), engine().trainingContext().rules()) == com.rndmodgames.futtoboru.engine.training.Training.Booking.BOOKED) {
             actions.weeksAway++;
             decide("training");
         }
@@ -628,47 +635,30 @@ public final class PlayerBot {
         if (ending.isEmpty()) {
             return;
         }
-        // decide once: the worst and the veterans go, as long as enough men stay
-        List<PlayerContract> undecided = new ArrayList<>();
+        // RET-02g: decide once with the screen's bulk press, "Follow the trainer" or "Follow the committee" (seeded)
+        boolean undecided = false;
         for (PlayerContract c : ending) {
-            if (c.getRetain() == null) {
-                undecided.add(c);
-            }
+            undecided |= com.rndmodgames.futtoboru.engine.contracts.FollowAdvice.undecided(c);
         }
-        if (!undecided.isEmpty()) {
-            undecided.sort((a, b) -> Double.compare(ability(club, a), ability(club, b)));
-            int keep = club.getPlayers().size();
-            for (PlayerContract c : undecided) {
-                Player p = ContractManager.playerOf(club, c);
-                int age = p != null ? ContractTerms.age(p, today()) : 99;
-                boolean worst = undecided.indexOf(c) < 2;
-                if (keep > strategy.keepAtLeast && (age >= strategy.releaseAge || worst)) {
-                    cm.release(c);
-                    actions.released++;
-                    decide("retained-list");
-                    keep--;
-                } else {
-                    cm.retain(c);
-                    actions.retained++;
-                    decide("retained-list");
-                }
-            }
+        if (undecided) {
+            boolean trainer = dice("retained-voice").nextDouble() < strategy.followTrainerChance;
+            com.rndmodgames.futtoboru.engine.contracts.FollowAdvice.Result result = cm.followAdvice(club, trainer);
+            actions.retained += result.kept().size();
+            actions.released += result.letGo().size();
+            decide("retained-list");
         }
-        // a refused offer is raised (2 shillings) twice at most, then sent again
+        // a refused offer: "Meet his terms" when he named a sum, else +2s; twice at most, then sent again
         for (PlayerContract c : ending) {
             if (c.getRetain() == PlayerContract.Retain.RETAINED && c.getAnswer() == PlayerContract.Answer.DECLINED
                     && c.getOffers() < 3) {
-                cm.changeOfferedWage(club, c, 2);
+                if (cm.meetHisTerms(club, c) <= 0) {
+                    cm.changeOfferedWage(club, c, 2);
+                }
                 actions.offersRaised++;
                 decide("retained-list");
             }
         }
         actions.termsSent += cm.sendTerms(club);
-    }
-
-    private static double ability(Club club, PlayerContract c) {
-        Player p = ContractManager.playerOf(club, c);
-        return p != null ? ContractTerms.ability(p) : 0;
     }
 
     /** FC-01a, the inbox's Accept / Decline of a fixture offer: seeded, three in four accepted (the arranger may still refuse). */

@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.engine.committee;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;
+import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
@@ -23,6 +24,8 @@ public final class Committee {
 
     /** Without a committee or band (before the first game day): the R-02 "middling" band maximum, 40s. */
     static final int DEFAULT_BAND_PENCE = 480;
+    /** FIX-RED6: the even-handed member of a neutral forecast (generosity is drawn from 0 to 1). */
+    static final double NEUTRAL_GENEROSITY = 0.5;
     /** Pence in a pound (pre-decimal). */
     static final BigDecimal PENCE_PER_POUND = BigDecimal.valueOf(240);
 
@@ -34,12 +37,13 @@ public final class Committee {
     }
 
     /**
-     * May the secretary offer this weekly wage (pounds, like {@code PlayerContract.getWeeklyWage()})?
+     * May the secretary offer this weekly wage (pounds, like {@code PlayerContract.getWeeklyWage()})? With no game:
+     * a preview ({@link #previewWage}), the band alone, nothing made or stored.
      *
      * @return approved without a vote when within the band; otherwise the members' vote (a majority approves)
      */
     public static WageDecision approveWage(Club club, BigDecimal weekly) {
-        return approveWage(null, club, weekly);
+        return decide(null, club, weekly, false, false);
     }
 
     /**
@@ -48,9 +52,32 @@ public final class Committee {
      * like the excess over the band (a committee votes down what the gates cannot carry).
      */
     public static WageDecision approveWage(SaveGame game, Club club, BigDecimal weekly) {
+        return decide(game, club, weekly, true, true);
+    }
+
+    /**
+     * FIX-RED6: a staff wage (a trainer) voted on the committee's band alone, not on the players' means; a club
+     * without a committee gets it from the game's seed as for {@link #approveWage(SaveGame, Club, BigDecimal)}.
+     */
+    public static WageDecision approveStaffWage(SaveGame game, Club club, BigDecimal weekly) {
+        return decide(game, club, weekly, false, true);
+    }
+
+    /**
+     * FIX-RED6: the vote as it would go today, for a form's forecast: nothing is made, stored or drawn. The members
+     * are the committee's, or, when it has none, those {@link CommitteeManager#ensure} would seat from the game's
+     * seed (not kept); with no game and no members, a neutral forecast: the vote of an even-handed member.
+     *
+     * @param meansCap whether the club's means count (as for a player's wage), or the band alone (staff)
+     */
+    public static WageDecision previewWage(SaveGame game, Club club, BigDecimal weekly, boolean meansCap) {
+        return decide(game, club, weekly, meansCap, false);
+    }
+
+    private static WageDecision decide(SaveGame game, Club club, BigDecimal weekly, boolean meansCap, boolean seat) {
         ClubCommittee committee = club != null ? club.getCommittee() : null;
         BigDecimal band = bandWeekly(club);
-        BigDecimal means = game != null && game.getGameDate() != null && weekly != null
+        BigDecimal means = meansCap && game != null && game.getGameDate() != null && weekly != null
                 ? StartingTerms.meansOf(game, club, ContractCalendar.seasonOf(game.getGameDate().toLocalDate())) : null;
         double overMeans = 0;
         if (means != null && means.signum() > 0) {
@@ -63,20 +90,35 @@ public final class Committee {
         if (club == null) {
             return new WageDecision(false, false, 0, 0, band);
         }
+        boolean empty = committee == null || committee.getMembers().isEmpty();
+        List<CommitteeMember> members;
+        int confidence;
+        if (!empty) {
+            members = committee.getMembers();
+            confidence = committee.getConfidence();
+        } else if (seat) {
+            // FIX-RED4: a club reaching its first vote without a committee (a fixture, a club joining mid-career) or
+            // with an empty one gets it here, seated from the same seed as at the setup; never an empty vote
+            committee = CommitteeManager.seated(game, club);
+            members = committee.getMembers();
+            confidence = committee.getConfidence();
+        } else {
+            members = CommitteeManager.previewMembers(game, club); // FIX-RED6: not kept; empty without a game seed
+            confidence = committee != null ? committee.getConfidence() : CommitteeManager.START_CONFIDENCE;
+        }
         double excess = Math.max(weekly.subtract(band).divide(band, 4, RoundingMode.HALF_UP).doubleValue(), 0)
                 + overMeans;
-        int confidence = committee != null ? committee.getConfidence() : 50;
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         // a year of the extra wage the club can carry: easier; a club in debt: harder
         double money = balance.signum() < 0 ? -0.25
                 : balance.compareTo(weekly.subtract(band).multiply(BigDecimal.valueOf(52))) >= 0 ? 0.1 : -0.1;
         double mood = (confidence - 50) / 100.0 - excess + money;
+        if (members.isEmpty()) {
+            return new WageDecision(NEUTRAL_GENEROSITY + mood >= 0.5, true, 0, 0, band); // FIX-RED6: no one made up
+        }
         int yes = 0;
         int no = 0;
-        if (committee == null || committee.getMembers().isEmpty()) {
-            return new WageDecision(false, true, 0, 1, band);
-        }
-        for (CommitteeMember member : committee.getMembers()) {
+        for (CommitteeMember member : members) {
             if (member.getGenerosity() + mood >= 0.5) {
                 yes++;
             } else {

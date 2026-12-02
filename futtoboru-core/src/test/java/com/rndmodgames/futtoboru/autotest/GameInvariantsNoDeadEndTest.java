@@ -11,7 +11,9 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.function.Executable;
 
+import com.rndmodgames.futtoboru.data.Authority;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Person;
@@ -53,6 +55,15 @@ class GameInvariantsNoDeadEndTest {
         return game;
     }
 
+    /** INV-01: a league draw screen finds its league in the game. */
+    private static void withLeague(SaveGame game, long id) {
+        League league = new League();
+        league.setId(id);
+        Authority fa = new Authority();
+        fa.setLeagues(new ArrayList<>(List.of(league)));
+        game.setMainAuthority(fa);
+    }
+
     private static Message letter(long id, String type) {
         Message m = new Message();
         m.setId(id);
@@ -75,7 +86,9 @@ class GameInvariantsNoDeadEndTest {
         Message draw = letter(1, "LEAGUE_DRAW");
         draw.setIsMandatory(true);
         draw.setActionScreen(GameScreenId.LEAGUE_DRAW);
+        draw.setActionData(30L);
         game.getAllMessages().add(draw);
+        withLeague(game, 30L);
         Message invitation = ReplyMarks.mark(letter(2, FriendlyArranger.MESSAGE_INVITATION), TODAY.toLocalDate());
         invitation.setActionData(77L);
         game.getAllMessages().add(invitation);
@@ -127,6 +140,9 @@ class GameInvariantsNoDeadEndTest {
                 () -> GameInvariants.noDeadEnd("here", game, FuttoboruGameEngine.DRAW_ACTION));
         Message later = letter(7, "LEAGUE_DRAW");
         later.setIsMandatory(true);
+        later.setActionScreen(GameScreenId.LEAGUE_DRAW);
+        later.setActionData(30L);
+        withLeague(game, 30L);
         later.setScheduledDate(TODAY.plusDays(5));
         game.getScheduledMessages().add(later);
         fails("(the first is scheduled for 1888-10-11)",

@@ -38,6 +38,14 @@ public class TeamSheet implements Serializable {
     /** Player id per place, in slot order; {@code null} = empty. Always {@link TeamShape#SLOTS} entries. */
     private List<Long> playerIds = emptySlots();
     private Long captainId;
+    /** MD-01c: the match whose orders to the captain the player confirmed on this sheet (null: none). */
+    private Long ordersMatchId;
+    /** MD-01c: what was ordered (shape, style, captain) when the orders were given; null: none given. */
+    private TeamShape ordersShape;
+    private ClubStyle ordersStyle;
+    private Long ordersCaptainId;
+    /** MATCH-02: the standing order for the change of ends (null: none, as {@link StandingOrder#NONE}). */
+    private StandingOrder standingOrder;
 
     public TeamSheet() {
     }
@@ -63,6 +71,11 @@ public class TeamSheet implements Serializable {
             c.playerIds.set(i, getPlayerId(i));
         }
         c.captainId = captainId;
+        c.ordersMatchId = ordersMatchId;
+        c.ordersShape = ordersShape;
+        c.ordersStyle = ordersStyle;
+        c.ordersCaptainId = ordersCaptainId;
+        c.standingOrder = standingOrder;
         return c;
     }
 
@@ -243,6 +256,44 @@ public class TeamSheet implements Serializable {
         if (captainId == null || isSelected(captainId)) {
             this.captainId = captainId;
         }
+    }
+
+    /** MD-01c: the match whose orders the player confirmed on this sheet, or null. */
+    public Long getOrdersMatchId() {
+        return ordersMatchId;
+    }
+
+    public void setOrdersMatchId(Long ordersMatchId) {
+        this.ordersMatchId = ordersMatchId;
+    }
+
+    public TeamShape getOrdersShape() {
+        return ordersShape;
+    }
+
+    public ClubStyle getOrdersStyle() {
+        return ordersStyle;
+    }
+
+    public Long getOrdersCaptainId() {
+        return ordersCaptainId;
+    }
+
+    /** MATCH-02: the standing order for the change of ends, never null ({@link StandingOrder#NONE}: none). */
+    public StandingOrder getStandingOrder() {
+        return StandingOrder.orNone(standingOrder);
+    }
+
+    public void setStandingOrder(StandingOrder standingOrder) {
+        this.standingOrder = standingOrder;
+    }
+
+    /** MD-01c: records the orders given for {@code matchId}: the sheet's shape, style and captain as they are now. */
+    public void recordOrders(Long matchId) {
+        this.ordersMatchId = matchId;
+        this.ordersShape = getShape();
+        this.ordersStyle = getStyle();
+        this.ordersCaptainId = captainId;
     }
 
     /** @return the player ids in slot order (null = empty place), a copy */

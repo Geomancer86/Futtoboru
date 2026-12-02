@@ -1,0 +1,136 @@
+[
+  {
+    "club": "chelsea",
+    "players": [
+      "peter-bonetti-1941",
+      "david-webb-1946",
+      "eddie-mccreadie-1940",
+      "john-hollins-1946",
+      "john-dempsey-1946",
+      "ron-harris-1944",
+      "tommy-baldwin-1945",
+      "peter-houseman-1945",
+      "peter-osgood-1947",
+      "ian-hutchinson-1948",
+      "charlie-cooke-1942",
+      "marvin-hinton-1940"
+    ],
+    "ground": "stamford-bridge",
+    "notes": "R-182: the XI of the 1970 FA Cup final (the same eleven in the Wembley match and in the Old Trafford replay, with Ron Harris and David Webb swapping places) plus Marvin Hinton, the substitute who came on in both (Dave Sexton; Ron Harris captain). Winners 2-1 after extra time in the replay, 29 April 1970; event fa-1970-cup-final-chelsea-leeds-united."
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "gary-sprake-1945",
+      "paul-madeley-1944",
+      "terry-cooper-1944",
+      "billy-bremner-1942",
+      "jack-charlton-1935",
+      "norman-hunter-1943",
+      "peter-lorimer-1946",
+      "allan-clarke-1946",
+      "mick-jones-1945",
+      "johnny-giles-1940",
+      "eddie-gray-1948",
+      "david-harvey-1948"
+    ],
+    "ground": "elland-road",
+    "notes": "R-182: the men of the 1970 FA Cup final (Don Revie; Billy Bremner captain): Gary Sprake in the Wembley match, David Harvey in the replay. Lost after a 2-2 draw and a 1-2 replay defeat after extra time v Chelsea; event fa-1970-cup-final-chelsea-leeds-united."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "joe-corrigan-1948",
+      "tony-book-1934",
+      "arthur-mann-1948",
+      "mike-doyle-1946",
+      "tommy-booth-1949",
+      "alan-oakes-1942",
+      "george-heslop-1940",
+      "colin-bell-1946",
+      "mike-summerbee-1942",
+      "francis-lee-1944",
+      "glyn-pardoe-1946",
+      "ian-bowyer-1951",
+      "tony-towers-1952",
+      "neil-young-1944"
+    ],
+    "ground": "maine-road",
+    "notes": "R-182: the men of the 1970 League Cup final (Joe Mercer; Tony Book captain; winners 2-1 after extra time v West Bromwich Albion, 7 March 1970) and of the 1970 European Cup Winners' Cup final (winners 2-1 v Gornik Zabrze in Vienna, 29 April 1970; Tony Towers and substitute Ian Bowyer also named); events press-1970-0307-football-league-cup-final-manchester-city-west-bromwich-albion and press-1970-0429-cup-winners-cup-final-manchester-city-gornik-zabrze. Staged club id ardwick = Manchester City."
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "john-osborne-1940",
+      "doug-fraser-1941",
+      "ray-wilson-1934",
+      "tony-brown-1945",
+      "john-talbut-1940",
+      "john-kaye-1940",
+      "len-cantello-1951",
+      "colin-suggett-1948",
+      "jeff-astle-1942",
+      "asa-hartford-1950",
+      "bobby-hope-1943",
+      "dick-krzywicki-1947"
+    ],
+    "ground": "the-hawthorns",
+    "notes": "R-182: the XI of the 1970 League Cup final plus Dick Krzywicki, the substitute who came on (Alan Ashman; Doug Fraser captain). Lost 1-2 after extra time v Manchester City."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "fabio-cudicini-1935",
+      "saul-malatrasi-1938",
+      "angelo-anquilletti-1943",
+      "roberto-rosato-1943",
+      "karl-heinz-schnellinger-1939",
+      "giovanni-lodetti-1942",
+      "gianni-rivera-1943",
+      "romano-fogli-1938",
+      "angelo-sormani-1939",
+      "nestor-combin-1940",
+      "pierino-prati-1946",
+      "giorgio-rognoni-1946",
+      "luigi-maldera-1946"
+    ],
+    "notes": "R-184: men printed in the XI of Intercontinental Cup 1969, first leg (not a full club squad). R-184: men printed in the XI of Intercontinental Cup 1969, second leg (not a full club squad)."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "andres-junquera-real-madrid-1865",
+      "jose-luis-real-madrid-1865",
+      "gregorio-benito-real-madrid-1865",
+      "ignacio-zoco-1939",
+      "manuel-sanchis-1938",
+      "toni-grande-real-madrid-1865",
+      "pirri-madrid-fc-1865",
+      "manuel-velazquez-1943",
+      "amancio-amaro-1939",
+      "ramon-grosso-1943",
+      "paco-gento-1933",
+      "sebastian-fleitas-1947",
+      "juan-planelles-1951"
+    ],
+    "notes": "R-185: XI and substitutes Fleitas and Planelles of the 1970 Copa del Generalisimo final (won 3-1 v Valencia, Camp Nou; manager Miguel Munoz); event press-1970-0628-copa-del-generalisimo-final-real-madrid-valencia. Headings swapped on the page."
+  },
+  {
+    "club": "valencia-cf",
+    "players": [
+      "abelardo-valencia-1865",
+      "tatono-valencia-1865",
+      "anibal-perez-valencia-1865",
+      "juan-sol-valencia-1865",
+      "anton-valencia-1865",
+      "claramunt-i-valencia-1865",
+      "paquito-valencia-1865",
+      "jose-nebot-valencia-1865",
+      "vicente-jara-valencia-1865",
+      "poli-valencia-1865",
+      "fernando-ansola-1940",
+      "jose-ramon-fuertes-valencia-1865"
+    ],
+    "notes": "R-185: XI and substitute Fuertes of the 1970 Copa del Generalisimo final (lost 1-3 to Real Madrid; manager Enrique Buque); event press-1970-0628-copa-del-generalisimo-final-real-madrid-valencia. Headings swapped on the page."
+  }
+]

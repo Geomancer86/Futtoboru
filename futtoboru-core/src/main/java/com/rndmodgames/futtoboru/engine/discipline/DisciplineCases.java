@@ -253,8 +253,10 @@ public final class DisciplineCases {
         switch (a) {
             case FINE -> {
                 Spirits.fine(p);
-                // FIX-LEDGER: the fine is booked as a one-off income (other income), never off the books
-                Shortlists.receive(club, c.getFine(), today);
+                BigDecimal fine = c.getFine() != null ? c.getFine() : BigDecimal.ZERO;
+                // FIX-RED5: booked once as a one-off income line (otherIncome), so the books explain the balance
+                com.rndmodgames.futtoboru.engine.recruitment.Shortlists.receive(club,
+                        fine.multiply(BigDecimal.valueOf(240)).setScale(0, RoundingMode.HALF_UP).intValueExact(), today);
             }
             case LEAVE_OUT -> {
                 p.setSuspendedUntil(nextMatchDay(club, today));

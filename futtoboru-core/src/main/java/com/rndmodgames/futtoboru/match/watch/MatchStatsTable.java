@@ -1,5 +1,8 @@
 package com.rndmodgames.futtoboru.match.watch;
 
+import java.util.ArrayList;
+import java.util.List;
+
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.engine.report.MatchStats;
@@ -9,8 +12,15 @@ import com.rndmodgames.localization.LanguageModLoader;
 /**
  * F-12: the team stats as three columns, home value, label, away value, the larger side in bold ink. Used by the watch
  * screen's half-time and full-time panel (newsprint tokens) and the Match Result screen (text tokens).
+ *
+ * <p>MD-01i: never a bare dash. The rows the match has no count of (every row but the goals and the men hurt on an
+ * instant result) are not printed as dashes; they are named together under the table with "the reporter kept no
+ * count" (no number is drawn for them, pillar 3).
  */
 public final class MatchStatsTable extends VisTable {
+
+    /** name of the "kept no count" line (tests) */
+    public static final String NO_COUNT = "stats-no-count";
 
     /** @param ink colour token of the numbers and names, {@code soft} that of the labels */
     public MatchStatsTable(MatchStats stats, String homeName, String awayName, int year, String ink, String soft) {
@@ -22,7 +32,11 @@ public final class MatchStatsTable extends VisTable {
         add(home).width(UiTheme.size("col.club")).right();
         add().width(UiTheme.size("col.value"));
         add(away).width(UiTheme.size("col.club")).left().row();
+        List<MatchStats.Row> unknown = stats.unknownRows(year);
         for (MatchStats.Row row : MatchStats.rows(year)) {
+            if (unknown.contains(row)) {
+                continue;
+            }
             int h = stats.value(row, true);
             int a = stats.value(row, false);
             boolean percent = row.percent();
@@ -32,10 +46,31 @@ public final class MatchStatsTable extends VisTable {
             add(label).center().width(UiTheme.size("col.value"));
             add(value(a, percent, a > h, ink, soft)).left().row();
         }
+        String note = noCountLine(unknown);
+        if (note != null) {
+            VisLabel l = new VisLabel(note);
+            l.setName(NO_COUNT);
+            l.setWrap(true);
+            l.setColor(UiTheme.color(soft));
+            add(l).colspan(3).growX()
+                    .padTop(UiTheme.space("xs")).row();
+        }
+    }
+
+    /** MD-01i: "Possession, Shots, ...: the reporter kept no count.", null when every row is counted */
+    public static String noCountLine(List<MatchStats.Row> unknown) {
+        if (unknown == null || unknown.isEmpty()) {
+            return null;
+        }
+        List<String> labels = new ArrayList<>();
+        for (MatchStats.Row r : unknown) {
+            labels.add(LanguageModLoader.getValue(r.labelKey()));
+        }
+        return LanguageModLoader.format("stats_no_count", String.join(", ", labels));
     }
 
     private static VisLabel value(int v, boolean percent, boolean leads, String ink, String soft) {
-        String text = v == MatchStats.UNKNOWN ? "—" : percent ? v + "%" : String.valueOf(v);
+        String text = percent ? v + "%" : String.valueOf(v);
         VisLabel l = new VisLabel(text);
         l.setColor(UiTheme.color(leads ? ink : soft));
         if (leads) {

@@ -29,19 +29,58 @@ class MatchHubTests {
     }
 
     @Test
-    void fourStepsInOrderAndTheFirstTwoOpen() {
-        List<StepView> steps = MatchHub.steps(MatchHub.otherSide(null, false), full(), false, "Ross");
+    void fourStepsInOrderAndAllFourOpen() {
+        List<StepView> steps = MatchHub.steps(MatchHub.otherSide(null, false), full(), false, "Ross", false, false,
+                "2-3-5", "dribbling game", null);
         assertEquals(List.of(Step.OTHER_SIDE, Step.TEAM_SHEET, Step.CAPTAIN_ORDERS, Step.WORD_TO_MEN),
                 steps.stream().map(StepView::step).toList());
         for (StepView v : steps) {
-            if (v.step() == Step.TEAM_SHEET || v.step() == Step.OTHER_SIDE) {
-                assertTrue(v.opens());
-                continue;
-            }
-            assertEquals(State.COMING, v.state(), v.step() + " is still coming (MD-01c/d)");
-            assertFalse(v.opens(), "a coming step never opens: disabled with a tooltip");
-            assertTrue(v.lineKey().startsWith("hub_coming_"), v.lineKey());
+            assertTrue(v.opens(), v.step() + " opens (MD-01d: none is still coming)");
+            assertFalse(v.step().coming(), v.step() + " is built");
         }
+    }
+
+    @Test
+    void theWordIsToDoUntilChosenThenDoneWithItsName() {
+        StepView none = MatchHub.word(null);
+        assertEquals(State.TO_DO, none.state());
+        assertEquals("hub_word_none", none.lineKey());
+        StepView said = MatchHub.word(com.rndmodgames.futtoboru.engine.morale.DressingRoomWord.STEADY);
+        assertEquals(State.DONE, said.state());
+        assertEquals("hub_word_said", said.lineKey());
+        assertEquals(List.of("Steady them"), said.args());
+        assertEquals(State.TO_DO, MatchHub.word("shout").state(), "an unknown word is no word");
+    }
+
+    @Test
+    void ordersAreToDoUntilConfirmedThenDone() {
+        StepView todo = MatchHub.orders(full(), false, false, "Ross", "2-3-5", "dribbling game");
+        assertEquals(State.TO_DO, todo.state());
+        assertEquals("hub_orders_to_do", todo.lineKey());
+        assertEquals(List.of("Ross", "2-3-5", "dribbling game"), todo.args());
+        StepView done = MatchHub.orders(full(), true, false, "Ross", "2-3-5", "dribbling game");
+        assertEquals(State.DONE, done.state());
+        assertEquals("hub_orders_done", done.lineKey());
+        assertEquals(State.TO_DO, MatchHub.orders(null, true, false, null, null, null).state(), "nobody named");
+        StepView changed = MatchHub.orders(full(), false, true, "Ross", "2-2-6", "dribbling game");
+        assertEquals(State.TO_DO, changed.state(), "the sheet changed since the orders were given");
+        assertEquals("hub_orders_changed", changed.lineKey());
+        assertEquals(List.of("Ross", "2-2-6", "dribbling game"), changed.args());
+        assertEquals("hub_orders_changed", MatchHub.orders(check(11, 16, List.of(4), false, List.of()), false, true,
+                "Ross", "1-2-7", "x").lineKey(), "any change since: to do, even with a man out of position");
+    }
+
+    @Test
+    void ordersWarnForNoCaptainAShortSideOrAManOutOfPositionEvenWhenConfirmed() {
+        assertEquals("hub_sheet_no_captain",
+                MatchHub.orders(check(11, 16, List.of(), true, List.of()), true, false, null, "", "x").lineKey());
+        assertEquals("hub_sheet_short",
+                MatchHub.orders(check(10, 10, List.of(), false, List.of()), true, false, "R", "", "x").lineKey());
+        assertEquals("hub_sheet_empty",
+                MatchHub.orders(check(9, 16, List.of(), false, List.of()), true, false, "R", "", "x").lineKey());
+        StepView out = MatchHub.orders(check(11, 16, List.of(4), false, List.of()), true, false, "R", "", "x");
+        assertEquals(State.WARNING, out.state());
+        assertEquals("hub_sheet_out_of_position", out.lineKey());
     }
 
     @Test

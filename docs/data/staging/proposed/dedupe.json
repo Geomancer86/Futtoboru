@@ -249,7 +249,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/James_Blessington"
     ],
-    "notes": "R-39: Hibernian 1890-92, loan to Leith Athletic 1891-92, Celtic 1892-98: one man. R-90: same man, James Blessington b. 1874-02-28: the Wikipedia page lists the clubs of both staged ids; the other id reads 1874-02-28 (James).",
+    "notes": "R-39: Hibernian 1890-92, loan to Leith Athletic 1891-92, Celtic 1892-98: one man. R-90: same man, James Blessington b. 1874-02-28: the Wikipedia page lists the clubs of both staged ids; the other id reads 1874-02-28 (James). R-97: same name and the same birth date 1874-02-28 as the dated id james-blessington-1865 (Wikidata Q6129876)",
     "applied": true
   },
   {
@@ -657,7 +657,7 @@
       "https://en.wikipedia.org/wiki/George_Philip_(goalkeeper)",
       "https://londonhearts.com/scores/games/189803051.html"
     ],
-    "notes": "R-66: b. 29 Jul 1878; his page has Hearts 1898-1906 and Dundee only from 1908, so the Dundee 1897-98 line-up of 5 Mar 1898 is not shown on a page (a different George Philip is possible)."
+    "notes": "R-66: b. 29 Jul 1878; his page has Hearts 1898-1906 and Dundee only from 1908, so the Dundee 1897-98 line-up of 5 Mar 1898 is not shown on a page (a different George Philip is possible). R-187: both cite George_Philip_(goalkeeper); seasons overlap at different clubs"
   },
   {
     "keep": "william-blair-1865",
@@ -862,7 +862,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Alex_Raisbeck"
     ],
-    "notes": "R-71: Hibernian, Stoke 1897-98, Liverpool 1898-1909.",
+    "notes": "R-71: Hibernian, Stoke 1897-98, Liverpool 1898-1909. R-97: same name and the same birth date 1878-12-26 as the dated id alex-raisbeck-1865 (Wikidata Q436725)",
     "applied": true
   },
   {
@@ -1706,11 +1706,12 @@
   {
     "keep": "finlay-speedie-1865",
     "drop": "finlay-speedie-1865-2",
-    "confidence": "probable",
+    "confidence": "certain",
     "sources": [
       "https://en.wikipedia.org/wiki/Finlay_Speedie"
     ],
-    "notes": "R-83: Rangers XI of 1904-05 and the Dumbarton XI of 1913-14 (page 191401171) share the full name; Wikipedia page (b. 18 Aug 1880) names Rangers and Newcastle United only, so not certain."
+    "notes": "R-83: Rangers XI of 1904-05 and the Dumbarton XI of 1913-14 (page 191401171) share the full name; Wikipedia page (b. 18 Aug 1880) names Rangers and Newcastle United only, so not certain. R-97: same name and the same birth date 1880-08-18 as the dated id finlay-speedie-1865 (Wikidata Q5450548) R-187: both cite Finlay_Speedie R-190: Page: Dumbarton 1909-15 (Dumbarton XI of 1913-14 fits), Rangers 1900-06, Newcastle 1906-08; same name and birth 18 Aug 1880. R-190: upgraded to certain — R-190: Page: Dumbarton 1909-15 (Dumbarton XI of 1913-14 fits), Rangers 1900-06, Newcastle 1906-08; same name and birth 18 Aug 1880.",
+    "applied": true
   },
   {
     "keep": "enrique-peris-1865",
@@ -2580,5 +2581,4802 @@
     "core": true,
     "sources": [],
     "notes": "R-95: staged placeholder likely the core William Townley (Blackburn; coach in Germany); unconfirmed"
+  },
+  {
+    "keep": "john-auld-1862",
+    "drop": "john-auld-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Auld_(footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1862-01-07 as the dated id john-auld-1862 (Wikidata Q6219753)",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-yates-1865-2",
+    "drop": "jimmy-yates-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Yates"
+    ],
+    "notes": "R-97: same name and the same birth date 1869-11-02 as the dated id jimmy-yates-1865-2 (Wikidata Q10394703)",
+    "applied": true
+  },
+  {
+    "keep": "alf-wood-1865-2",
+    "drop": "alf-wood-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Wood_(footballer,_born_1876)"
+    ],
+    "notes": "R-97: same name and the same birth date 1876-06-30 as the dated id alf-wood-1865-2 (Wikidata Q4721798)",
+    "applied": true
+  },
+  {
+    "keep": "arthur-worrall-1865-2",
+    "drop": "arthur-worrall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Worrall"
+    ],
+    "notes": "R-97: same name and the same birth date 1869-09-08 as the dated id arthur-worrall-1865-2 (Wikidata Q4800751)",
+    "applied": true
+  },
+  {
+    "keep": "joe-cassidy-1872",
+    "drop": "joe-cassidy-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Cassidy_(footballer,_born_1872)"
+    ],
+    "notes": "R-97: same name and the same birth date 1872-07-30 as the dated id joe-cassidy-1872 (Wikidata Q3436414)",
+    "applied": true
+  },
+  {
+    "keep": "joe-cassidy-1872",
+    "drop": "joseph-cassidy-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Cassidy_(footballer,_born_1872)"
+    ],
+    "notes": "R-97: same name and the same birth date 1872-07-30 as the dated id joe-cassidy-1872 (Wikidata Q3436414)",
+    "applied": true
+  },
+  {
+    "keep": "james-logan-1865",
+    "drop": "james-logan-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Logan_(footballer,_born_1870)"
+    ],
+    "notes": "R-97: same name and the same birth date 1870-06-24 as the dated id james-logan-1865 (Wikidata Q16059887)",
+    "applied": true
+  },
+  {
+    "keep": "robert-foyers-1865",
+    "drop": "bob-foyers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Foyers"
+    ],
+    "notes": "R-97: same name and the same birth date 1868-06-22 as the dated id robert-foyers-1865 (Wikidata Q18736909)",
+    "applied": true
+  },
+  {
+    "keep": "archibald-mccall-1865",
+    "drop": "archie-mccall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_McCall"
+    ],
+    "notes": "R-97: same name and the same birth date 1867-05-08 as the dated id archibald-mccall-1865 (Wikidata Q16885550)",
+    "applied": true
+  },
+  {
+    "keep": "john-mcleod-1866",
+    "drop": "john-mcleod-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McLeod_(footballer,_born_1866)"
+    ],
+    "notes": "R-97: same name and the same birth date 1866-03-12 as the dated id john-mcleod-1866 (Wikidata Q15998415)",
+    "applied": true
+  },
+  {
+    "keep": "peter-meehan-1865",
+    "drop": "peter-meehan-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Meehan_(footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1872-02-28 as the dated id peter-meehan-1865 (Wikidata Q7175836)",
+    "applied": true
+  },
+  {
+    "keep": "jack-hillman-1871",
+    "drop": "john-hillman-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Hillman"
+    ],
+    "notes": "R-97: same name and the same birth date 1871-10-30 as the dated id jack-hillman-1871 (Wikidata Q6113105)",
+    "applied": true
+  },
+  {
+    "keep": "tommy-morrison-1865",
+    "drop": "thomas-morrison-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Morrison_(footballer,_born_1874)"
+    ],
+    "notes": "R-97: same name and the same birth date 1874-12-16 as the dated id tommy-morrison-1865 (Wikidata Q7819720)",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-jackson-1865-2",
+    "drop": "james-jackson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Jackson_(footballer,_born_1875)"
+    ],
+    "notes": "R-97: same name and the same birth date 1875-09-15 as the dated id jimmy-jackson-1865-2 (Wikidata Q723521)",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-jackson-1865-2",
+    "drop": "jimmy-jackson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Jackson_(footballer,_born_1875)"
+    ],
+    "notes": "R-97: same name and the same birth date 1875-09-15 as the dated id jimmy-jackson-1865-2 (Wikidata Q723521)",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-jackson-1865-2",
+    "drop": "james-jackson-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Jackson_(footballer,_born_1875)"
+    ],
+    "notes": "R-97: same name and the same birth date 1875-09-15 as the dated id jimmy-jackson-1865-2 (Wikidata Q723521)",
+    "applied": true
+  },
+  {
+    "keep": "robert-glen-1865",
+    "drop": "robert-glen-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Glen"
+    ],
+    "notes": "R-97: same name and the same birth date 1875-01-16 as the dated id robert-glen-1865 (Wikidata Q16839292)",
+    "applied": true
+  },
+  {
+    "keep": "tommy-bowman-1865-2",
+    "drop": "tommy-bowman-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Bowman"
+    ],
+    "notes": "R-97: same name and the same birth date 1873-10-26 as the dated id tommy-bowman-1865-2 (Wikidata Q7819239)",
+    "applied": true
+  },
+  {
+    "keep": "jack-reynolds-1865",
+    "drop": "john-reynolds-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Reynolds_(footballer,_born_1869)"
+    ],
+    "notes": "R-97: same name and the same birth date 1869-02-21 as the dated id jack-reynolds-1865 (Wikidata Q246753)",
+    "applied": true
+  },
+  {
+    "keep": "james-sharp-1865-3",
+    "drop": "james-sharp-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Sharp"
+    ],
+    "notes": "R-97: same name and the same birth date 1880-10-11 as the dated id james-sharp-1865-3 (Wikidata Q10408230)",
+    "applied": true
+  },
+  {
+    "keep": "ronald-orr-1865-2",
+    "drop": "ronald-orr-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ronald_Orr"
+    ],
+    "notes": "R-97: same name and the same birth date 1880-08-06 as the dated id ronald-orr-1865-2 (Wikidata Q7365150)",
+    "applied": true
+  },
+  {
+    "keep": "ronald-orr-1865-2",
+    "drop": "ronald-orr-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ronald_Orr"
+    ],
+    "notes": "R-97: same name and the same birth date 1880-08-06 as the dated id ronald-orr-1865-2 (Wikidata Q7365150)",
+    "applied": true
+  },
+  {
+    "keep": "bob-hill-1865",
+    "drop": "robert-hill-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Hill_(footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1867-07-03 as the dated id bob-hill-1865 (Wikidata Q4932795)",
+    "applied": true
+  },
+  {
+    "keep": "bill-goldie-1865",
+    "drop": "billy-goldie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Goldie"
+    ],
+    "notes": "R-97: same name and the same birth date 1878-01-22 as the dated id bill-goldie-1865 (Wikidata Q8009964)",
+    "applied": true
+  },
+  {
+    "keep": "john-hunter-1865-2",
+    "drop": "john-hunter-1865-5",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Hunter_(footballer,_born_1878)"
+    ],
+    "notes": "R-97: same name and the same birth date 1878-04-06 as the dated id john-hunter-1865-2 (Wikidata Q3181793)",
+    "applied": true
+  },
+  {
+    "keep": "charlie-satterthwaite-1865-2",
+    "drop": "charlie-satterthwaite-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Satterthwaite"
+    ],
+    "notes": "R-97: same name and the same birth date 1877-03-02 as the dated id charlie-satterthwaite-1865-2 (Wikidata Q5085492)",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-lindsay-1865-2",
+    "drop": "jimmy-lindsay-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Lindsay_(footballer,_born_1880)"
+    ],
+    "notes": "R-97: same name and the same birth date 1880-08-28 as the dated id jimmy-lindsay-1865-2 (Wikidata Q6200647)",
+    "applied": true
+  },
+  {
+    "keep": "john-fraser-1865-4",
+    "drop": "john-fraser-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Fraser_(footballer,_born_1876)"
+    ],
+    "notes": "R-97: same name and the same birth date 1876-11-10 as the dated id john-fraser-1865-4 (Wikidata Q6234045)",
+    "applied": true
+  },
+  {
+    "keep": "john-fraser-1865-4",
+    "drop": "john-fraser-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Fraser_(footballer,_born_1876)"
+    ],
+    "notes": "R-97: same name and the same birth date 1876-11-10 as the dated id john-fraser-1865-4 (Wikidata Q6234045)",
+    "applied": true
+  },
+  {
+    "keep": "billy-grassam-1865-2",
+    "drop": "billy-grassam-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Grassam"
+    ],
+    "notes": "R-97: same name and the same birth date 1878-11-20 as the dated id billy-grassam-1865-2 (Wikidata Q863104)",
+    "applied": true
+  },
+  {
+    "keep": "james-reid-1865-3",
+    "drop": "james-reid-1865-5",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Reid_(footballer,_born_1879)"
+    ],
+    "notes": "R-97: same name and the same Wikidata man Q6141948 born 1879-02-20; never in the same season squad",
+    "applied": true
+  },
+  {
+    "keep": "samuel-meston-1865",
+    "drop": "samuel-meston-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samuel_Meston"
+    ],
+    "notes": "R-97: same name and the same birth date 1872-01-16 as the dated id samuel-meston-1865 (Wikidata Q7412180)",
+    "applied": true
+  },
+  {
+    "keep": "john-glover-1865-2",
+    "drop": "john-glover-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Glover_(footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1876-10-28 as the dated id john-glover-1865-2 (Wikidata Q1589513)",
+    "applied": true
+  },
+  {
+    "keep": "andrew-mcguigan-1865",
+    "drop": "andy-mcguigan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_McGuigan"
+    ],
+    "notes": "R-97: same name and the same birth date 1878-02-24 as the dated id andrew-mcguigan-1865 (Wikidata Q2849144)",
+    "applied": true
+  },
+  {
+    "keep": "bill-mccafferty-1865",
+    "drop": "william-mccafferty-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_McCafferty"
+    ],
+    "notes": "R-97: same name and the same birth date 1882-12-09 as the dated id bill-mccafferty-1865 (Wikidata Q4910069)",
+    "applied": true
+  },
+  {
+    "keep": "james-turnbull-1865",
+    "drop": "jimmy-turnbull-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Turnbull"
+    ],
+    "notes": "R-97: same name and the same Wikidata man Q3436786 born 1884-05-23; never in the same season squad",
+    "applied": true
+  },
+  {
+    "keep": "george-bowen-1865-2",
+    "drop": "george-bowen-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Bowen_(footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1875-07-13 as the dated id george-bowen-1865-2 (Wikidata Q5537146)",
+    "applied": true
+  },
+  {
+    "keep": "george-rushton-1865-2",
+    "drop": "george-rushton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Rushton"
+    ],
+    "notes": "R-97: same name and the same birth date 1880-10-07 as the dated id george-rushton-1865-2 (Wikidata Q5544113)",
+    "applied": true
+  },
+  {
+    "keep": "george-reid-1865-2",
+    "drop": "george-reid-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geordie_Reid"
+    ],
+    "notes": "R-97: same name and the same Wikidata man Q20877246 born 1882-01-30; never in the same season squad",
+    "applied": true
+  },
+  {
+    "keep": "james-hartley-1865",
+    "drop": "james-hartley-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hartley"
+    ],
+    "notes": "R-97: same name and the same birth date 1876-10-29 as the dated id james-hartley-1865 (Wikidata Q6200309)",
+    "applied": true
+  },
+  {
+    "keep": "james-hartley-1865",
+    "drop": "james-hartley-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hartley"
+    ],
+    "notes": "R-97: same name and the same birth date 1876-10-29 as the dated id james-hartley-1865 (Wikidata Q6200309)",
+    "applied": true
+  },
+  {
+    "keep": "peter-proudfoot-1865-2",
+    "drop": "peter-proudfoot-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Proudfoot"
+    ],
+    "notes": "R-97: same name and the same birth date 1882-11-25 as the dated id peter-proudfoot-1865-2 (Wikidata Q15996494)",
+    "applied": true
+  },
+  {
+    "keep": "william-duncan-1865",
+    "drop": "william-duncan-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Duncan"
+    ],
+    "notes": "R-97: same name and the same Wikidata man Q4908843 born 1880-03-14; never in the same season squad",
+    "applied": true
+  },
+  {
+    "keep": "charlie-sagar-1865",
+    "drop": "charles-sagar-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Sagar"
+    ],
+    "notes": "R-97: same name and the same birth date 1878-03-28 as the dated id charlie-sagar-1865 (Wikidata Q1811696)",
+    "applied": true
+  },
+  {
+    "keep": "edgar-chadwick-1865",
+    "drop": "edgar-chadwick-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgar_Chadwick"
+    ],
+    "notes": "R-97: same name and the same birth date 1869-06-14 as the dated id edgar-chadwick-1865 (Wikidata Q940333)",
+    "applied": true
+  },
+  {
+    "keep": "jock-drummond-1870",
+    "drop": "john-drummond-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Drummond"
+    ],
+    "notes": "R-97: same name and the same birth date 1870-04-13 as the dated id jock-drummond-1870 (Wikidata Q6207325)",
+    "applied": true
+  },
+  {
+    "keep": "hughie-wilson-1869",
+    "drop": "hugh-wilson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hughie_Wilson"
+    ],
+    "notes": "R-97: same name and the same birth date 1869-03-18 as the dated id hughie-wilson-1869 (Wikidata Q4470054)",
+    "applied": true
+  },
+  {
+    "keep": "peter-boyle-1865-2",
+    "drop": "peter-boyle-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Boyle_(footballer,_born_1876)"
+    ],
+    "notes": "R-97: same name and the same birth date 1876-04-26 as the dated id peter-boyle-1865-2 (Wikidata Q7172913)",
+    "applied": true
+  },
+  {
+    "keep": "billy-mcpherson-1865",
+    "drop": "william-macpherson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_McPherson_(footballer)"
+    ],
+    "notes": "R-97: same name and the same Wikidata man Q4910148 born 1869-11-22; never in the same season squad",
+    "applied": true
+  },
+  {
+    "keep": "thomas-kelso-1882",
+    "drop": "tommy-kelso-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Kelso"
+    ],
+    "notes": "R-97: same name and the same birth date 1882-05-06 as the dated id thomas-kelso-1882 (Wikidata Q7819594)",
+    "applied": true
+  },
+  {
+    "keep": "thomas-kelso-1882",
+    "drop": "thomas-kelso-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Kelso"
+    ],
+    "notes": "R-97: same name and the same birth date 1882-05-06 as the dated id thomas-kelso-1882 (Wikidata Q7819594)",
+    "applied": true
+  },
+  {
+    "keep": "james-croal-1885",
+    "drop": "james-croal-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Croal"
+    ],
+    "notes": "R-97: same name and the same birth date 1885-07-27 as the dated id james-croal-1885 (Wikidata Q6199915)",
+    "applied": true
+  },
+  {
+    "keep": "robert-dalrymple-1865",
+    "drop": "robert-dalrymple-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Dalrymple"
+    ],
+    "notes": "R-97: same name and the same birth date 1880-01-02 as the dated id robert-dalrymple-1865 (Wikidata Q7343368)",
+    "applied": true
+  },
+  {
+    "keep": "hugh-monteith-1865",
+    "drop": "hugh-monteith-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Monteith"
+    ],
+    "notes": "R-97: same name and the same birth date 1874-08-14 as the dated id hugh-monteith-1865 (Wikidata Q5931965)",
+    "applied": true
+  },
+  {
+    "keep": "harry-low-1865",
+    "drop": "henry-low-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Low"
+    ],
+    "notes": "R-97: same name and the same Wikidata man Q5670741 born 1882-08-15; never in the same season squad",
+    "applied": true
+  },
+  {
+    "keep": "alexander-hall-1880",
+    "drop": "alex-hall-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_Hall_(footballer,_born_1880)"
+    ],
+    "notes": "R-97: same name and the same birth date 1880-12-03 as the dated id alexander-hall-1880 (Wikidata Q522801)",
+    "applied": true
+  },
+  {
+    "keep": "alexander-hall-1880",
+    "drop": "alex-hall-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_Hall_(footballer,_born_1880)"
+    ],
+    "notes": "R-97: same name and the same birth date 1880-12-03 as the dated id alexander-hall-1880 (Wikidata Q522801)",
+    "applied": true
+  },
+  {
+    "keep": "david-taylor-1865-2",
+    "drop": "david-taylor-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Taylor_(footballer,_born_1884)"
+    ],
+    "notes": "R-97: same name and the same Wikidata man Q5240293 born 1884-08-05; never in the same season squad",
+    "applied": true
+  },
+  {
+    "keep": "tommy-gracie-1865",
+    "drop": "thomas-gracie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Gracie"
+    ],
+    "notes": "R-97: same name and the same Wikidata man Q3530734 born 1889-06-12; never in the same season squad",
+    "applied": true
+  },
+  {
+    "keep": "tommy-gracie-1865",
+    "drop": "thomas-gracie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Gracie"
+    ],
+    "notes": "R-97: same name and the same Wikidata man Q3530734 born 1889-06-12; never in the same season squad",
+    "applied": true
+  },
+  {
+    "keep": "john-campbell-1865-2",
+    "drop": "john-campbell-1865-5",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1877)"
+    ],
+    "notes": "R-97: same name and the same birth date 1877-10-02 as the dated id john-campbell-1865-2 (Wikidata Q6224997)",
+    "applied": true
+  },
+  {
+    "keep": "daniel-gordon-1865",
+    "drop": "daniel-gordon-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dan_Gordon_(Scottish_footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1881-01-07 as the dated id daniel-gordon-1865 (Wikidata Q5213592)",
+    "applied": true
+  },
+  {
+    "keep": "william-reid-1865-3",
+    "drop": "william-reid-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Reid_(footballer,_born_1884)"
+    ],
+    "notes": "R-97: same name and the same birth date 1884-05-03 as the dated id william-reid-1865-3 (Wikidata Q3569103)",
+    "applied": true
+  },
+  {
+    "keep": "martin-spendiff-1865",
+    "drop": "martin-spendiff-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Spendiff"
+    ],
+    "notes": "R-97: same name and the same birth date 1880-06-24 as the dated id martin-spendiff-1865 (Wikidata Q15996167)",
+    "applied": true
+  },
+  {
+    "keep": "bob-hewitson-1865",
+    "drop": "robert-hewitson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Hewitson"
+    ],
+    "notes": "R-97: same name and the same Wikidata man Q4932783 born 1884-02-26; never in the same season squad",
+    "applied": true
+  },
+  {
+    "keep": "jack-shufflebotham-1865",
+    "drop": "jack-shufflebotham-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Shufflebotham"
+    ],
+    "notes": "R-97: same name and the same birth date 1885-04-11 as the dated id jack-shufflebotham-1865 (Wikidata Q10466211)",
+    "applied": true
+  },
+  {
+    "keep": "arthur-dixon-1865",
+    "drop": "arthur-dixon-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Dixon_(footballer,_born_1879)"
+    ],
+    "notes": "R-97: same name and the same birth date 1879-10-05 as the dated id arthur-dixon-1865 (Wikidata Q4798469)",
+    "applied": true
+  },
+  {
+    "keep": "daniel-steel-1865-2",
+    "drop": "danny-steel-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_Steel"
+    ],
+    "notes": "R-97: same name and the same birth date 1884-05-02 as the dated id daniel-steel-1865-2 (Wikidata Q5220850)",
+    "applied": true
+  },
+  {
+    "keep": "daniel-steel-1865-2",
+    "drop": "daniel-steel-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danny_Steel"
+    ],
+    "notes": "R-97: same name and the same birth date 1884-05-02 as the dated id daniel-steel-1865-2 (Wikidata Q5220850)",
+    "applied": true
+  },
+  {
+    "keep": "william-mccracken-1883",
+    "drop": "billy-mccracken-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_McCracken"
+    ],
+    "notes": "R-97: same name and the same birth date 1883-01-29 as the dated id william-mccracken-1883 (Wikidata Q1997827)",
+    "applied": true
+  },
+  {
+    "keep": "jack-kirwan-1865-2",
+    "drop": "john-kirwan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Kirwan"
+    ],
+    "notes": "R-97: same name and the same birth date 1878-02-09 as the dated id jack-kirwan-1865-2 (Wikidata Q724087)",
+    "applied": true
+  },
+  {
+    "keep": "patrick-travers-1865-2",
+    "drop": "patrick-travers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paddy_Travers"
+    ],
+    "notes": "R-97: same name and the same birth date 1883-05-28 as the dated id patrick-travers-1865-2 (Wikidata Q7123638)",
+    "applied": true
+  },
+  {
+    "keep": "jackie-chalmers-1865",
+    "drop": "john-chalmers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jackie_Chalmers"
+    ],
+    "notes": "R-97: same name and the same birth date 1886-10-16 as the dated id jackie-chalmers-1865 (Wikidata Q6116276)",
+    "applied": true
+  },
+  {
+    "keep": "jackie-chalmers-1865",
+    "drop": "john-chalmers-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jackie_Chalmers"
+    ],
+    "notes": "R-97: same name and the same birth date 1886-10-16 as the dated id jackie-chalmers-1865 (Wikidata Q6116276)",
+    "applied": true
+  },
+  {
+    "keep": "sam-young-1865",
+    "drop": "samuel-young-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samuel_Young_(footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1883-02-14 as the dated id sam-young-1865 (Wikidata Q7412981)",
+    "applied": true
+  },
+  {
+    "keep": "charlie-burgess-1865",
+    "drop": "charlie-burgess-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Burgess"
+    ],
+    "notes": "R-97: same name and the same birth date 1883-12-25 as the dated id charlie-burgess-1865 (Wikidata Q5084623)",
+    "applied": true
+  },
+  {
+    "keep": "dick-allman-1865",
+    "drop": "dick-allman-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Allman"
+    ],
+    "notes": "R-97: same name and the same birth date 1883-04-05 as the dated id dick-allman-1865 (Wikidata Q359762)",
+    "applied": true
+  },
+  {
+    "keep": "doug-macfarlane-1865",
+    "drop": "doug-macfarlane-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doug_MacFarlane"
+    ],
+    "notes": "R-97: same name and the same birth date 1880-08-24 as the dated id doug-macfarlane-1865 (Wikidata Q5300682)",
+    "applied": true
+  },
+  {
+    "keep": "joe-brough-1865",
+    "drop": "joe-brough-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Brough"
+    ],
+    "notes": "R-97: same name and the same birth date 1886-11-09 as the dated id joe-brough-1865 (Wikidata Q6208804)",
+    "applied": true
+  },
+  {
+    "keep": "james-morton-1865-2",
+    "drop": "james-morton-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Morton_(footballer,_born_1885)"
+    ],
+    "notes": "R-97: same name and the same birth date 1885-08-22 as the dated id james-morton-1865-2 (Wikidata Q6140079)",
+    "applied": true
+  },
+  {
+    "keep": "robert-hamilton-1865-2",
+    "drop": "robert-hamilton-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Hamilton_(Scottish_footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1877-05-13 as the dated id robert-hamilton-1865-2 (Wikidata Q3435347)",
+    "applied": true
+  },
+  {
+    "keep": "robert-hamilton-1865-2",
+    "drop": "robert-hamilton-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Hamilton_(Scottish_footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1877-05-13 as the dated id robert-hamilton-1865-2 (Wikidata Q3435347)",
+    "applied": true
+  },
+  {
+    "keep": "archie-devine-1865",
+    "drop": "archibald-devine-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Devine"
+    ],
+    "notes": "R-97: same name and the same birth date 1886-04-02 as the dated id archie-devine-1865 (Wikidata Q4786667)",
+    "applied": true
+  },
+  {
+    "keep": "sam-aitken-1865",
+    "drop": "samuel-aitken-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samuel_Aitken"
+    ],
+    "notes": "R-97: same name and the same birth date 1878-05-19 as the dated id sam-aitken-1865 (Wikidata Q7410735)",
+    "applied": true
+  },
+  {
+    "keep": "archie-kyle-1865",
+    "drop": "archibald-kyle-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Kyle"
+    ],
+    "notes": "R-97: same name and the same birth date 1883-07-13 as the dated id archie-kyle-1865 (Wikidata Q4786722)",
+    "applied": true
+  },
+  {
+    "keep": "archie-kyle-1865",
+    "drop": "archibald-kyle-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Kyle"
+    ],
+    "notes": "R-97: same name and the same birth date 1883-07-13 as the dated id archie-kyle-1865 (Wikidata Q4786722)",
+    "applied": true
+  },
+  {
+    "keep": "george-chapman-1865",
+    "drop": "george-chapman-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Chapman_(footballer,_born_1886)"
+    ],
+    "notes": "R-97: same name and the same birth date 1886-10-23 as the dated id george-chapman-1865 (Wikidata Q5537817)",
+    "applied": true
+  },
+  {
+    "keep": "johnny-may-1865",
+    "drop": "john-may-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878)"
+    ],
+    "notes": "R-97: same name and the same birth date 1878-04-15 as the dated id johnny-may-1865 (Wikidata Q6247300)",
+    "applied": true
+  },
+  {
+    "keep": "charles-ohagan-1881",
+    "drop": "charles-ohagan-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_O%27Hagan"
+    ],
+    "notes": "R-97: same name and the same birth date 1881-07-28 as the dated id charles-ohagan-1881 (Wikidata Q5081309)",
+    "applied": true
+  },
+  {
+    "keep": "george-elmore-1865",
+    "drop": "george-elmore-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Elmore_(footballer)"
+    ],
+    "notes": "R-97: same name and the same Wikidata man Q5538975 born 1880-07; never in the same season squad",
+    "applied": true
+  },
+  {
+    "keep": "bob-mackie-1865",
+    "drop": "robert-mackie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Mackie_(footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1882-08-01 as the dated id bob-mackie-1865 (Wikidata Q16198142)",
+    "applied": true
+  },
+  {
+    "keep": "alex-mutch-1865",
+    "drop": "sandy-mutch-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Mutch"
+    ],
+    "notes": "R-97: same name and the same birth date 1884-12-09 as the dated id alex-mutch-1865 (Wikidata Q7417382)",
+    "applied": true
+  },
+  {
+    "keep": "leigh-roose-1877",
+    "drop": "leigh-richmond-roose-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leigh_Richmond_Roose"
+    ],
+    "notes": "R-97: same name and the same birth date 1877-11-27 as the dated id leigh-roose-1877 (Wikidata Q3830019)",
+    "applied": true
+  },
+  {
+    "keep": "bill-bartlett-1865",
+    "drop": "william-bartlett-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Bartlett_(footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1878-04-13 as the dated id bill-bartlett-1865 (Wikidata Q8005142)",
+    "applied": true
+  },
+  {
+    "keep": "andy-aitken-1865",
+    "drop": "andrew-aitken-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Aitken_(footballer,_born_1877)"
+    ],
+    "notes": "R-97: same name and the same birth date 1877-04-27 as the dated id andy-aitken-1865 (Wikidata Q4760346)",
+    "applied": true
+  },
+  {
+    "keep": "john-rattray-1865",
+    "drop": "john-rattray-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Rattray"
+    ],
+    "notes": "R-97: same name and the same Wikidata man Q6114753 born 1890-10-14; never in the same season squad",
+    "applied": true
+  },
+  {
+    "keep": "samuel-gilligan-1865",
+    "drop": "sammy-gilligan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Gilligan"
+    ],
+    "notes": "R-97: same name and the same birth date 1882-01-18 as the dated id samuel-gilligan-1865 (Wikidata Q7407522)",
+    "applied": true
+  },
+  {
+    "keep": "billy-lacey-1865",
+    "drop": "billy-lacey-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Lacey_(footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1889-09-24 as the dated id billy-lacey-1865 (Wikidata Q4909807)",
+    "applied": true
+  },
+  {
+    "keep": "enoch-west-1865",
+    "drop": "enoch-west-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enoch_West"
+    ],
+    "notes": "R-97: same name and the same birth date 1886-03-31 as the dated id enoch-west-1865 (Wikidata Q2461412)",
+    "applied": true
+  },
+  {
+    "keep": "harry-anderson-1865",
+    "drop": "harry-anderson-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Anderson_(Scottish_footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1888-07-17 as the dated id harry-anderson-1865 (Wikidata Q10413798)",
+    "applied": true
+  },
+  {
+    "keep": "harry-graham-1865",
+    "drop": "harry-graham-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Graham_(footballer)"
+    ],
+    "notes": "R-97: same name and the same birth date 1887-12-16 as the dated id harry-graham-1865 (Wikidata Q5669207)",
+    "applied": true
+  },
+  {
+    "keep": "charlie-thomson-1865",
+    "drop": "charlie-thomson-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Thomson_(footballer,_born_1878)"
+    ],
+    "notes": "R-97: same name and the same birth date 1878-06-12 as the dated id charlie-thomson-1865 (Wikidata Q5075522)",
+    "applied": true
+  },
+  {
+    "keep": "jackie-mordue-1865",
+    "drop": "jackie-mordue-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jackie_Mordue"
+    ],
+    "notes": "R-97: same name and the same birth date 1886-12-13 as the dated id jackie-mordue-1865 (Wikidata Q10430364)",
+    "applied": true
+  },
+  {
+    "keep": "herbert-dainty-1865",
+    "drop": "herbert-dainty-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Dainty"
+    ],
+    "notes": "R-97: same name and the same birth date 1879-02-06 as the dated id herbert-dainty-1865 (Wikidata Q4895030)",
+    "applied": true
+  },
+  {
+    "keep": "william-hogg-1879",
+    "drop": "william-hogg-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Hogg"
+    ],
+    "notes": "R-97: same name and the same birth date 1879-05-29 as the dated id william-hogg-1879 (Wikidata Q4498662)",
+    "applied": true
+  },
+  {
+    "keep": "ted-vizard-1889",
+    "drop": "ted-vizard-1889-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ted_Vizard"
+    ],
+    "notes": "R-110: same name, same birth 1889-06-07 (Wikidata), both Bolton Wanderers/Wales",
+    "applied": true
+  },
+  {
+    "keep": "jack-h-evans-1865",
+    "drop": "jack-evans-1889",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Evans_(footballer,_born_1889)",
+      "https://www.wikidata.org/wiki/Q6112380"
+    ],
+    "notes": "R-110: same name and birth 1889-01-31, Cardiff City and Wales (Welsh archive prints Jack Evans, Cardiff City, 1920)",
+    "applied": true
+  },
+  {
+    "keep": "william-jennings-1865",
+    "drop": "billy-jennings-1893",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Jennings_(Welsh_footballer)"
+    ],
+    "notes": "R-110: same name and birth 1893-02-25 (Wikipedia/Wikidata), Bolton Wanderers and Wales",
+    "applied": true
+  },
+  {
+    "keep": "lot-jones-1882",
+    "drop": "lot-jones-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lot_Jones"
+    ],
+    "notes": "R-110: Lot (William) Jones, Wales and Manchester City; the 1865 id carries b. 1882-06-28, the 1882 id the Home Championship caps; both cite Lot_Jones R-187: William \"Lot\" Jones; both cite the Lot Jones article; Manchester City R-190: Page: William \"Lot\" Jones, Manchester City from Jan 1903 until the war, Wales 20 caps 1905-20; the 1865 id is City under its earlier ground name (ardwick) in the squads. Birth 28 June 1882 (baptism date on the page). R-190: upgraded to certain — R-190: Page: William \"Lot\" Jones, Manchester City from Jan 1903 until the war, Wales 20 caps 1905-20; the 1865 id is City under its earlier ground name (ardwick) in the squads. Birth 28 June 1882 (baptism date on the page).",
+    "applied": true
+  },
+  {
+    "keep": "nilo-murtinho-braga-1903",
+    "drop": "nilo-1903",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q2538934"
+    ],
+    "notes": "R-112: Nilo of Botafogo, born 3 Apr 1903, Brazil 1930 squad; the staged id carries the same birth from Wikidata.",
+    "applied": true
+  },
+  {
+    "keep": "hector-castro-1904",
+    "drop": "hector-castro-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://es.wikipedia.org/wiki/Club_Nacional_de_Football"
+    ],
+    "notes": "R-112: Héctor Castro of Nacional (1925 Europe tour in the placeholder; 1928 Olympic and 1930 World Cup squads, born 29 Nov 1904 per Wikidata and the squads pages).",
+    "applied": true
+  },
+  {
+    "keep": "victor-morales-1905",
+    "drop": "victor-morales-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads",
+      "https://albicelestes.com/1924/argentina-chile"
+    ],
+    "notes": "R-112: the 1865 placeholder is the Chile defender of the 1924 Argentina-Chile match; the 1930 squad has Víctor Morales (Colo-Colo, 8 caps, born 10 May 1905); same name and country, no source links them."
+  },
+  {
+    "keep": "gianpiero-combi-1902",
+    "drop": "giampiero-combi-1902",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gianpiero_Combi"
+    ],
+    "notes": "PM (R-124 flag): same goalkeeper; Wikipedia gives 20 Nov 1902.",
+    "applied": true
+  },
+  {
+    "keep": "iuliu-baratky-1910",
+    "drop": "gyula-baratky-1910",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "PM (R-130 flag): same man, born 14 May 1910; the 1938 XIs use the Romanian id.",
+    "applied": true
+  },
+  {
+    "keep": "manuel-arancibia-1908",
+    "drop": "manuel-arancibia-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `manuel-arancibia-1865`; the new record carries a printed birth (1908-05-25)."
+  },
+  {
+    "keep": "jose-avendano-1912",
+    "drop": "jose-avendano-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `jose-avendano-1865`; the new record carries a printed birth (1912-08-02)."
+  },
+  {
+    "keep": "marino-alcivar-1916",
+    "drop": "marino-alcivar-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `marino-alcivar-1865`; the new record carries a printed birth (1916-05-21)."
+  },
+  {
+    "keep": "cesar-augusto-freire-1911",
+    "drop": "cesar-augusto-freire-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `cesar-augusto-freire-1865`; the new record carries a printed birth (1911-11-18)."
+  },
+  {
+    "keep": "luis-hungria-1915",
+    "drop": "luis-hungria-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `luis-hungria-1865`; the new record carries a printed birth (1915-08-25)."
+  },
+  {
+    "keep": "jose-merino-1915",
+    "drop": "jose-merino-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `jose-merino-1865`; the new record carries a printed birth (1915-04-15)."
+  },
+  {
+    "keep": "alfonso-suarez-rizzo-1913",
+    "drop": "alfonso-suarez-rizzo-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `alfonso-suarez-rizzo-1865`; the new record carries a printed birth (1913-06-24)."
+  },
+  {
+    "keep": "marcial-barrios-1919",
+    "drop": "marcial-barrios-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `marcial-barrios-1865`; the new record carries a printed birth (1919-06-26)."
+  },
+  {
+    "keep": "fernando-bello-1910",
+    "drop": "fernando-bello-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `fernando-bello-1865`; the new record carries a printed birth (1910-11-29)."
+  },
+  {
+    "keep": "jurandir-1913",
+    "drop": "jurandir-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `jurandir-1865`; the new record carries a printed birth (1913-04-26)."
+  },
+  {
+    "keep": "general-viana-1913",
+    "drop": "general-viana-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1945_South_American_Championship_squads"
+    ],
+    "notes": "R-135: same name and country as the 1865 placeholder `general-viana-1865`; the new record carries a printed birth (1913-12-03)."
+  },
+  {
+    "keep": "lele-1918",
+    "drop": "lele-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: same name and country; the new id carries a printed birth, the old one is a 1865 placeholder."
+  },
+  {
+    "keep": "domingo-romo-1917",
+    "drop": "domingo-romo-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946_South_American_Championship_squads"
+    ],
+    "notes": "R-138: same name and country; the new id carries a printed birth, the old one is a 1865 placeholder."
+  },
+  {
+    "keep": "heleno-de-freitas-1920",
+    "drop": "heleno-1920",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heleno_de_Freitas"
+    ],
+    "notes": "PM (R-141 flag): same man, Heleno de Freitas (Botafogo, Brazil), born 1920.",
+    "applied": true
+  },
+  {
+    "keep": "charlie-slade-1865",
+    "drop": "charlie-slade-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5085519",
+      "https://en.wikipedia.org/wiki/Charlie_Slade"
+    ],
+    "notes": "One Wikidata item (b. 1891-01-29, Aston Villa then Huddersfield Town); staged Aston Villa 1913-14 and Huddersfield 1914-15..1921-22 are one career.",
+    "applied": true
+  },
+  {
+    "keep": "willie-wragg-1865",
+    "drop": "willie-wragg-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8021908",
+      "https://en.wikipedia.org/wiki/Willie_Wragg"
+    ],
+    "notes": "One Wikidata item (b. 1875, Nottingham Forest and Birmingham City=Small Heath); staged Forest 1897-98 and Small Heath 1900-01 are one career.",
+    "applied": true
+  },
+  {
+    "keep": "bill-keech-1865",
+    "drop": "bill-keech-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20811103",
+      "https://en.wikipedia.org/wiki/Bill_Keech",
+      "https://www.wikidata.org/wiki/Q8013876",
+      "https://en.wikipedia.org/wiki/William_Keech"
+    ],
+    "notes": "Two Wikidata items (Q20811103 b. 1872-04-30, Q8013876 b. 1872-02-22) list the same clubs, Liverpool and Blackpool among them; staged Liverpool 1895-96 and Blackpool 1897-98 are one career. The two items disagree on the birth day, so no born correction is proposed.",
+    "applied": true
+  },
+  {
+    "keep": "arthur-cartlidge-1865",
+    "drop": "arthur-cartlidge-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4798214",
+      "https://en.wikipedia.org/wiki/Arthur_Cartlidge"
+    ],
+    "notes": "One Wikidata item (b. 1880-06-12, Aston Villa and Stoke City) fits both ids, but the staged seasons overlap (Stoke 1899-1900..1911-12 vs Aston Villa 1908-09..1910-11), so one of the squads is wrong; check the Stoke seasons first."
+  },
+  {
+    "keep": "victor-ugarte-1926",
+    "drop": "victor-agustin-ugarte-1926",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1953_South_American_Championship_squads"
+    ],
+    "notes": "R-156: both ids are Bolivia's Víctor Ugarte, born 5 May 1926 (Bolívar).",
+    "applied": true
+  },
+  {
+    "keep": "jose-carlos-bauer-1925",
+    "drop": "bauer-1925",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1953_South_American_Championship_squads"
+    ],
+    "notes": "R-156: both ids are Brazil's Bauer (José Carlos Bauer), born 21 November 1925, São Paulo FC.",
+    "applied": true
+  },
+  {
+    "keep": "fernando-roldan-1921",
+    "drop": "fernando-roldan-1930",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1952_Panamerican_Championship_squads",
+      "https://en.wikipedia.org/wiki/1953_South_American_Championship_squads"
+    ],
+    "notes": "R-156: Chile's Fernando Roldán of Universidad Católica; the 1952 Panamerican squads page prints 15 October 1921, the 1953 Copa squads page 24 July 1930; probably one man (not checked on a person page)."
+  },
+  {
+    "keep": "dave-mathers-1931",
+    "drop": "david-mathers-1931",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3703257",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "PM (R-171 flag): same Partick Thistle / Scotland 1954 man; birth 23 Oct 1931 (Wikidata) vs 25 Oct (1954 squads page) - kept Wikidata.",
+    "applied": true
+  },
+  {
+    "keep": "omar-sivori-1935",
+    "drop": "sivori-1935",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Omar_S%C3%ADvori"
+    ],
+    "notes": "PM (R-173 flag): same man, born 2 Oct 1935, River Plate to Juventus 1957.",
+    "applied": true
+  },
+  {
+    "keep": "adelardo-rodriguez-1939",
+    "drop": "adelardo-1939",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q354150"
+    ],
+    "notes": "PM (R-179 flag): same Atletico Madrid / Spain man, born 26 Sep 1939.",
+    "applied": true
+  },
+  {
+    "keep": "willie-wallace-1940",
+    "drop": "willie-wallace-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Wallace_(footballer,_born_1940)"
+    ],
+    "notes": "PM (R-183 flag): the Hearts placeholder from R-171 is probably the 1940-born Hearts and Celtic forward; check the Hearts seasons before merging."
+  },
+  {
+    "keep": "paco-gento-1933",
+    "drop": "francisco-gento-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Francisco_Gento"
+    ],
+    "notes": "PM (R-185 flag): Francisco (Paco) Gento, Real Madrid winger, born 1933; the 1865 placeholder is the same man.",
+    "applied": true
+  },
+  {
+    "keep": "john-auld-1862",
+    "drop": "john-auld-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Auld_(footballer)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "R-187: both cite John_Auld_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "matthew-mcqueen-1865",
+    "drop": "matt-mcqueen-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://en.wikipedia.org/wiki/Matt_McQueen"
+    ],
+    "notes": "R-187: both cite Matt_McQueen",
+    "applied": true
+  },
+  {
+    "keep": "andrew-mccreadie-1863",
+    "drop": "andy-mccreadie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_McCreadie"
+    ],
+    "notes": "R-187: both cite Andrew_McCreadie; seasons overlap at different clubs R-190: Page: Andrew Donald McCreadie b. 27 Sep 1863, Sunderland 1894-96 (the Sunderland 1895-96 line-up fits), Rangers 1890-94 and 1896-98. \"Andy\" is not printed but is the plain short form. The keep record lists Rangers 1895-96: the page puts him at Sunderland then, so that squad entry is doubtful. R-190: upgraded to certain — R-190: Page: Andrew Donald McCreadie b. 27 Sep 1863, Sunderland 1894-96 (the Sunderland 1895-96 line-up fits), Rangers 1890-94 and 1896-98. \"Andy\" is not printed but is the plain short form. The keep record lists Rangers 1895-96: the page puts him at Sunderland then, so that squad entry is doubtful.",
+    "applied": true
+  },
+  {
+    "keep": "dennis-hodgetts-1865",
+    "drop": "h-hodgetts-1863",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q377646",
+      "https://en.wikipedia.org/wiki/Dennis_Hodgetts"
+    ],
+    "notes": "R-187: full name H. Dennis Hodgetts (record note); Aston Villa 1891-92 then Small Heath 1896-97; one Wikidata QID",
+    "applied": true
+  },
+  {
+    "keep": "john-curran-1865",
+    "drop": "john-curran-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Curran_(footballer)"
+    ],
+    "notes": "R-187: both cite John_Curran_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "george-evans-1865-2",
+    "drop": "george-evans-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Evans_(footballer,_born_1864)"
+    ],
+    "notes": "R-187: club of one named in other",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-adams-1864",
+    "drop": "james-adams-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Adams_(footballer,_born_1864)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "R-187: both cite James_Adams_(footballer,_born_1864)",
+    "applied": true
+  },
+  {
+    "keep": "andrew-hannah-1864",
+    "drop": "andrew-hannah-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Hannah"
+    ],
+    "notes": "R-187: both cite Andrew_Hannah",
+    "applied": true
+  },
+  {
+    "keep": "john-murray-1865",
+    "drop": "john-murray-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
+    ],
+    "notes": "R-187: club of one named in other",
+    "applied": true
+  },
+  {
+    "keep": "john-madden-1865",
+    "drop": "jake-madden-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jake_Madden",
+      "https://en.wikipedia.org/wiki/Johnny_Madden"
+    ],
+    "notes": "R-187: Celtic's only Madden of the period: the 1892 Scottish Cup final page prints \"Jake Madden\", the Wikipedia article is Johnny Madden (John William, b. 11 Jun 1865, Celtic 1889-97); first names not variants on their face R-190: Wikipedia redirects \"Jake Madden\" to Johnny Madden (John William Madden, b. 11 Jun 1865, Celtic 1889-97, won the 1892 Scottish Cup with Celtic); the staged Jake entries are Celtic 1891-94. R-190: upgraded to certain — R-190: Wikipedia redirects \"Jake Madden\" to Johnny Madden (John William Madden, b. 11 Jun 1865, Celtic 1889-97, won the 1892 Scottish Cup with Celtic); the staged Jake entries are Celtic 1891-94.",
+    "applied": true
+  },
+  {
+    "keep": "jock-smith-1865",
+    "drop": "john-smith-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Smith_(footballer,_born_1865)"
+    ],
+    "notes": "R-187: both cite John_Smith_(footballer,_born_1865)",
+    "applied": true
+  },
+  {
+    "keep": "john-mcnee-1865",
+    "drop": "john-mcnee-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_McNee"
+    ],
+    "notes": "R-187: both cite Jack_McNee",
+    "applied": true
+  },
+  {
+    "keep": "james-boyle-1865",
+    "drop": "james-boyle-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Boyle_(footballer,_born_1866)"
+    ],
+    "notes": "R-187: both cite James_Boyle_(footballer,_born_1866)",
+    "applied": true
+  },
+  {
+    "keep": "david-hannah-1867",
+    "drop": "davy-hannah-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Hannah_(footballer,_born_1867)"
+    ],
+    "notes": "R-187: both cite David_Hannah_(footballer,_born_1867)",
+    "applied": true
+  },
+  {
+    "keep": "bob-hill-1865",
+    "drop": "bob-hill-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Hill_(footballer)"
+    ],
+    "notes": "R-187: both cite Bob_Hill_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "daniel-mcarthur-1865",
+    "drop": "dan-mcarthur-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_McArthur"
+    ],
+    "notes": "R-187: both cite Daniel_McArthur",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-oswald-1868",
+    "drop": "james-oswald-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Oswald"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-oswald-1868",
+    "drop": "james-oswald-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Oswald"
+    ],
+    "notes": "R-187: club of one named in other",
+    "applied": true
+  },
+  {
+    "keep": "duncan-mclean-1868",
+    "drop": "duncan-mclean-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Duncan_McLean_(footballer)",
+      "https://en.wikipedia.org/wiki/Duncan_McLean_(footballer,_born_1868)"
+    ],
+    "notes": "R-187: Duncan McLean: Everton/Liverpool 1890-93 vs St Bernard's 1895-98, same country; no shared source R-190: Page b. 20 Jan 1868: Everton 1890-92, Liverpool 1892-95, St Bernard's 1895-99, Scotland 2 caps 1896-97: one career covers both records. R-190: upgraded to certain — R-190: Page b. 20 Jan 1868: Everton 1890-92, Liverpool 1892-95, St Bernard's 1895-99, Scotland 2 caps 1896-97: one career covers both records.",
+    "applied": true
+  },
+  {
+    "keep": "daniel-bruce-1865",
+    "drop": "dan-bruce-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://en.wikipedia.org/wiki/Daniel_Bruce_(footballer,_born_1868)"
+    ],
+    "notes": "R-187: both cite Daniel_Bruce_(footballer,_born_1868)",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-methven-1868",
+    "drop": "james-methven-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Methven"
+    ],
+    "notes": "R-187: both cite Jimmy_Methven",
+    "applied": true
+  },
+  {
+    "keep": "alan-maxwell-1865",
+    "drop": "allan-maxwell-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_Maxwell"
+    ],
+    "notes": "R-187: Alan/Allan spelling of one name; both cite the Allan Maxwell article; Everton, Stoke, St Bernard's seasons do not overlap",
+    "applied": true
+  },
+  {
+    "keep": "alan-maxwell-1865",
+    "drop": "allan-maxwell-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_Maxwell"
+    ],
+    "notes": "R-187: Alan/Allan spelling of one name; both cite the Allan Maxwell article; Everton, Stoke, St Bernard's seasons do not overlap",
+    "applied": true
+  },
+  {
+    "keep": "david-haddow-1869",
+    "drop": "david-haddow-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Haddow"
+    ],
+    "notes": "R-187: both cite David_Haddow",
+    "applied": true
+  },
+  {
+    "keep": "billy-dunlop-1865-3",
+    "drop": "william-dunlop-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Dunlop_(Sunderland_footballer)"
+    ],
+    "notes": "R-187: both cite Billy_Dunlop_(Sunderland_footballer)",
+    "applied": true
+  },
+  {
+    "keep": "james-cleland-1865-2",
+    "drop": "james-cleland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
+    ],
+    "notes": "R-187: both cite James_Cleland_(footballer); seasons overlap at different clubs R-190: Page b. 7 Oct 1869: Third Lanark 1893-94, St Bernard's 1894-96, Liverpool loan 1895, Abercorn 1896-97. Third Lanark squad year is one season late in staging; one man. R-190: upgraded to certain — R-190: Page b. 7 Oct 1869: Third Lanark 1893-94, St Bernard's 1894-96, Liverpool loan 1895, Abercorn 1896-97. Third Lanark squad year is one season late in staging; one man.",
+    "applied": true
+  },
+  {
+    "keep": "fred-wheldon-1869",
+    "drop": "fred-wheldon-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Wheldon"
+    ],
+    "notes": "R-187: both cite Fred_Wheldon",
+    "applied": true
+  },
+  {
+    "keep": "john-patrick-1865",
+    "drop": "john-patrick-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Patrick_(footballer,_born_1870)"
+    ],
+    "notes": "R-187: both cite John_Patrick_(footballer,_born_1870); seasons overlap at different clubs R-190: Page b. 10 Jan 1870: St Mirren goalkeeper, one Everton league appearance on trial in 1896 (the Everton 1896-97 entry). R-190: upgraded to certain — R-190: Page b. 10 Jan 1870: St Mirren goalkeeper, one Everton league appearance on trial in 1896 (the Everton 1896-97 entry).",
+    "applied": true
+  },
+  {
+    "keep": "ambrose-langley-1870",
+    "drop": "ambrose-langley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ambrose_Langley",
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "notes": "R-187: both cite Ambrose_Langley",
+    "applied": true
+  },
+  {
+    "keep": "charlie-hare-1865-2",
+    "drop": "charlie-hare-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Hare"
+    ],
+    "notes": "R-187: both cite Charlie_Hare",
+    "applied": true
+  },
+  {
+    "keep": "george-anderson-1865",
+    "drop": "geordie-anderson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geordie_Anderson"
+    ],
+    "notes": "R-187: both cite Geordie_Anderson; seasons overlap at different clubs R-190: Page: George Horsley Anderson b. 16 Apr 1870, Leith Athletic 1889-92, Blackburn Rovers 1892-96, 1898-1901; Geordie is the short form of George. R-190: upgraded to certain — R-190: Page: George Horsley Anderson b. 16 Apr 1870, Leith Athletic 1889-92, Blackburn Rovers 1892-96, 1898-1901; Geordie is the short form of George.",
+    "applied": true
+  },
+  {
+    "keep": "james-mcnaught-1870",
+    "drop": "james-mcnaught-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McNaught"
+    ],
+    "notes": "R-187: both cite James_McNaught",
+    "applied": true
+  },
+  {
+    "keep": "sandy-mcmahon-1870",
+    "drop": "alexander-mcmahon-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_McMahon"
+    ],
+    "notes": "R-187: both cite Sandy_McMahon",
+    "applied": true
+  },
+  {
+    "keep": "john-cowan-1865",
+    "drop": "john-cowan-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)"
+    ],
+    "notes": "R-187: both cite John_Cowan_(footballer,_born_1870)",
+    "applied": true
+  },
+  {
+    "keep": "david-willocks-1865",
+    "drop": "david-willocks-1871",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Davie_Willocks"
+    ],
+    "notes": "R-187: both cite Davie_Willocks",
+    "applied": true
+  },
+  {
+    "keep": "john-mcmillan-1865",
+    "drop": "john-mcmillan-1871",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_McMillan",
+      "https://www.wikidata.org/wiki/Q6267262"
+    ],
+    "notes": "R-187: both cite Johnny_McMillan",
+    "applied": true
+  },
+  {
+    "keep": "john-mcmillan-1865",
+    "drop": "johnny-mcmillan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_McMillan",
+      "https://www.wikidata.org/wiki/Q6267262"
+    ],
+    "notes": "R-187: both cite Johnny_McMillan",
+    "applied": true
+  },
+  {
+    "keep": "malcolm-mcvean-1871",
+    "drop": "malcolm-mcvean-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malcolm_McVean"
+    ],
+    "notes": "R-187: both cite Malcolm_McVean",
+    "applied": true
+  },
+  {
+    "keep": "william-sawers-1865",
+    "drop": "william-sawers-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Sawers"
+    ],
+    "notes": "R-187: both cite Bill_Sawers",
+    "applied": true
+  },
+  {
+    "keep": "william-sawers-1865",
+    "drop": "bill-sawers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Sawers"
+    ],
+    "notes": "R-187: both cite Bill_Sawers",
+    "applied": true
+  },
+  {
+    "keep": "alex-leake-1865",
+    "drop": "alex-leake-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Leake"
+    ],
+    "notes": "R-187: both cite Alex_Leake",
+    "applied": true
+  },
+  {
+    "keep": "combe-hall-1865",
+    "drop": "coombe-hall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coombe_Hall"
+    ],
+    "notes": "R-187: both cite Coombe_Hall",
+    "applied": true
+  },
+  {
+    "keep": "jack-hillman-1871",
+    "drop": "john-hillman-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Hillman"
+    ],
+    "notes": "R-187: both cite Jack_Hillman",
+    "applied": true
+  },
+  {
+    "keep": "william-walker-1865",
+    "drop": "william-walker-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Walker_(footballer,_born_1871)"
+    ],
+    "notes": "R-187: both cite William_Walker_(footballer,_born_1871)",
+    "applied": true
+  },
+  {
+    "keep": "daniel-john-ferguson-paton-1865-2",
+    "drop": "daniel-paton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Paton"
+    ],
+    "notes": "R-187: both cite Daniel_Paton",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-crabtree-1871",
+    "drop": "jimmy-crabtree-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Crabtree"
+    ],
+    "notes": "R-187: both cite Jimmy_Crabtree",
+    "applied": true
+  },
+  {
+    "keep": "jack-taylor-1872",
+    "drop": "john-daniel-taylor-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Taylor_(footballer,_born_1872)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "R-187: both cite Jack_Taylor_(footballer,_born_1872)",
+    "applied": true
+  },
+  {
+    "keep": "jack-taylor-1872",
+    "drop": "jack-taylor-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Taylor_(footballer,_born_1872)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "R-187: both cite Jack_Taylor_(footballer,_born_1872)",
+    "applied": true
+  },
+  {
+    "keep": "roddy-mcleod-1865",
+    "drop": "roddy-mcleod-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roddy_McLeod"
+    ],
+    "notes": "R-187: both cite Roddy_McLeod",
+    "applied": true
+  },
+  {
+    "keep": "peter-meehan-1865",
+    "drop": "peter-meehan-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Meehan_(footballer)"
+    ],
+    "notes": "R-187: both cite Peter_Meehan_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "john-pray-1865",
+    "drop": "jack-pray-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Pray"
+    ],
+    "notes": "R-187: both cite Jack_Pray",
+    "applied": true
+  },
+  {
+    "keep": "john-pray-1865",
+    "drop": "jack-pray-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Pray"
+    ],
+    "notes": "R-187: both cite Jack_Pray",
+    "applied": true
+  },
+  {
+    "keep": "robert-stormont-1865",
+    "drop": "robert-stormont-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Stormont"
+    ],
+    "notes": "R-187: both cite Robert_Stormont",
+    "applied": true
+  },
+  {
+    "keep": "john-cameron-1865-5",
+    "drop": "john-cameron-1865-6",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cameron_(footballer,_born_1872)"
+    ],
+    "notes": "R-187: both cite John_Cameron_(footballer,_born_1872)",
+    "applied": true
+  },
+  {
+    "keep": "c-b-fry-1872",
+    "drop": "c-b-fry-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C._B._Fry"
+    ],
+    "notes": "R-187: both cite C._B._Fry",
+    "applied": true
+  },
+  {
+    "keep": "kelly-houlker-1872",
+    "drop": "kelly-houlker-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kelly_Houlker"
+    ],
+    "notes": "R-187: Albert Edward Houlker, known as Kelly; both cite the Kelly Houlker article",
+    "applied": true
+  },
+  {
+    "keep": "joe-cassidy-1872",
+    "drop": "joe-cassidy-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Cassidy_(footballer,_born_1872)"
+    ],
+    "notes": "R-187: both cite Joe_Cassidy_(footballer,_born_1872)",
+    "applied": true
+  },
+  {
+    "keep": "francis-barrett-1865",
+    "drop": "frank-barrett-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Barrett_(footballer)"
+    ],
+    "notes": "R-187: both cite Frank_Barrett_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "john-campbell-1872",
+    "drop": "john-campbell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1871)",
+      "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1872)",
+      "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1877)"
+    ],
+    "notes": "R-187: both cite John_Campbell_(footballer,_born_1872); seasons overlap at different clubs R-190: Page b. 19 Aug 1872: Celtic 1890-95 and 1897-1903, Aston Villa 1895-97 (the Villa 1896-97 entry), Third Lanark 1903-06 (the 1903-05 entries). The keep record lists Rangers 1898-1900: the page names no Rangers spell (the Rangers winger is the man born 1877), so those squad entries are doubtful. R-190: upgraded to certain — R-190: Page b. 19 Aug 1872: Celtic 1890-95 and 1897-1903, Aston Villa 1895-97 (the Villa 1896-97 entry), Third Lanark 1903-06 (the 1903-05 entries). The keep record lists Rangers 1898-1900: the page names no Rangers spell (the Rangers winger is the man born 1877), so those squad entries are doubtful.",
+    "applied": true
+  },
+  {
+    "keep": "sam-meredith-1865",
+    "drop": "samuel-meredith-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Meredith",
+      "https://www.wikidata.org/wiki/Q7407904"
+    ],
+    "notes": "R-187: both cite Sam_Meredith",
+    "applied": true
+  },
+  {
+    "keep": "jack-kirwan-1872",
+    "drop": "jack-kirwan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Kirwan"
+    ],
+    "notes": "R-187: both cite Jack_Kirwan",
+    "applied": true
+  },
+  {
+    "keep": "lewis-vaughan-lodge-1865",
+    "drop": "vaughan-lodge-1872",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6537136",
+      "https://en.wikipedia.org/wiki/Lewis_Vaughan_Lodge",
+      "https://en.wikipedia.org/wiki/Vaughan_Lodge"
+    ],
+    "notes": "R-187: Lewis Vaughan Lodge, known as Vaughan Lodge (first name is the middle name); England, same date; one Wikidata QID",
+    "applied": true
+  },
+  {
+    "keep": "lawrence-bell-1865",
+    "drop": "lawrence-bell-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrence_Bell_(footballer)"
+    ],
+    "notes": "R-187: both cite Lawrence_Bell_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "lawrence-bell-1865",
+    "drop": "lawrence-bell-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrence_Bell_(footballer)"
+    ],
+    "notes": "R-187: both cite Lawrence_Bell_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "walter-wigmore-1865-2",
+    "drop": "walter-wigmore-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Wigmore"
+    ],
+    "notes": "R-187: both cite Walter_Wigmore",
+    "applied": true
+  },
+  {
+    "keep": "hughie-clifford-1873",
+    "drop": "hugh-clifford-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hughie_Clifford"
+    ],
+    "notes": "R-187: both cite Hughie_Clifford",
+    "applied": true
+  },
+  {
+    "keep": "hughie-clifford-1873",
+    "drop": "hughie-clifford-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hughie_Clifford"
+    ],
+    "notes": "R-187: both cite Hughie_Clifford",
+    "applied": true
+  },
+  {
+    "keep": "james-whitehouse-1865",
+    "drop": "jimmy-whitehouse-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Whitehouse_(footballer,_born_1873)"
+    ],
+    "notes": "R-187: both cite Jimmy_Whitehouse_(footballer,_born_1873)",
+    "applied": true
+  },
+  {
+    "keep": "adrian-capes-1865-2",
+    "drop": "adrian-capes-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adrian_Capes"
+    ],
+    "notes": "R-187: both cite Adrian_Capes; seasons overlap at different clubs R-190: Page b. 18 Apr 1873: Burslem Port Vale 1900-05, Stoke 1905-07. R-190: upgraded to certain — R-190: Page b. 18 Apr 1873: Burslem Port Vale 1900-05, Stoke 1905-07.",
+    "applied": true
+  },
+  {
+    "keep": "harry-haynes-1865",
+    "drop": "harry-haynes-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Haynes"
+    ],
+    "notes": "R-187: both cite Harry_Haynes",
+    "applied": true
+  },
+  {
+    "keep": "tommy-davidson-1873",
+    "drop": "tommy-davidson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)"
+    ],
+    "notes": "R-187: both cite Tommy_Davidson_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "peter-durber-1865",
+    "drop": "peter-durber-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Durber"
+    ],
+    "notes": "R-187: both cite Peter_Durber",
+    "applied": true
+  },
+  {
+    "keep": "frank-becton-1873",
+    "drop": "frank-becton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Becton"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "william-orr-1865",
+    "drop": "willie-orr-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Orr"
+    ],
+    "notes": "R-187: both cite Willie_Orr",
+    "applied": true
+  },
+  {
+    "keep": "johnny-walker-1865",
+    "drop": "john-walker-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1873)"
+    ],
+    "notes": "R-187: both cite John_Walker_(footballer,_born_1873); seasons overlap at different clubs R-190: Page \"Johnny Walker\" b. 24 Aug 1873 Shotts, Scottish: Hearts 1893-98, Liverpool 1898-1902 (the Liverpool entries); the drop record's country england is wrong, he is Scottish. R-190: upgraded to certain — R-190: Page \"Johnny Walker\" b. 24 Aug 1873 Shotts, Scottish: Hearts 1893-98, Liverpool 1898-1902 (the Liverpool entries); the drop record's country england is wrong, he is Scottish.",
+    "applied": true
+  },
+  {
+    "keep": "tom-robertson-1865",
+    "drop": "thomas-robertson-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Robertson"
+    ],
+    "notes": "R-187: both cite Tommy_Robertson; seasons overlap at different clubs R-190: Page: Thomas \"Tommy\" Robertson, Hearts 1896-98 and 1902, Dundee 1902-03. The page prints birth 17 Oct 1876; staging has 1873 (corrected in staging_corrections.json). R-190: upgraded to certain — R-190: Page: Thomas \"Tommy\" Robertson, Hearts 1896-98 and 1902, Dundee 1902-03. The page prints birth 17 Oct 1876; staging has 1873 (corrected in staging_corrections.json).",
+    "applied": true
+  },
+  {
+    "keep": "alex-smith-1865-2",
+    "drop": "alex-smith-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Smith_(footballer,_born_1873)"
+    ],
+    "notes": "R-187: both cite Alec_Smith_(footballer,_born_1873)",
+    "applied": true
+  },
+  {
+    "keep": "charlie-williams-1873",
+    "drop": "charlie-williams-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Williams_(footballer,_born_1873)"
+    ],
+    "notes": "R-187: both cite Charlie_Williams_(footballer,_born_1873)",
+    "applied": true
+  },
+  {
+    "keep": "archie-goldie-1865",
+    "drop": "archibald-goldie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Goldie"
+    ],
+    "notes": "R-187: both cite Archie_Goldie",
+    "applied": true
+  },
+  {
+    "keep": "steve-smith-1874",
+    "drop": "steve-smith-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stephen_Smith_(footballer,_born_1874)",
+      "https://en.wikipedia.org/wiki/Steve_Smith_(footballer,_born_1874)"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "hugh-goldie-1865-3",
+    "drop": "hugh-goldie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Goldie_(footballer,_born_1874)"
+    ],
+    "notes": "R-187: both cite Hugh_Goldie_(footballer,_born_1874)",
+    "applied": true
+  },
+  {
+    "keep": "hugh-goldie-1865-3",
+    "drop": "hugh-goldie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Goldie_(footballer,_born_1874)"
+    ],
+    "notes": "R-187: both cite Hugh_Goldie_(footballer,_born_1874)",
+    "applied": true
+  },
+  {
+    "keep": "william-robertson-1865-3",
+    "drop": "william-robertson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Robertson_(footballer,_born_1874)"
+    ],
+    "notes": "R-187: both cite William_Robertson_(footballer,_born_1874)",
+    "applied": true
+  },
+  {
+    "keep": "william-foulke-1874",
+    "drop": "willie-foulke-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Foulke_(footballer)"
+    ],
+    "notes": "R-187: both cite William_Foulke_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "george-baddeley-1865-2",
+    "drop": "george-baddeley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Baddeley",
+      "https://www.wikidata.org/wiki/Q5536594"
+    ],
+    "notes": "R-187: both cite George_Baddeley",
+    "applied": true
+  },
+  {
+    "keep": "tom-wilkes-1874",
+    "drop": "tom-wilkes-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Wilkes_(footballer)"
+    ],
+    "notes": "R-187: both cite Tom_Wilkes_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "bert-banks-1865",
+    "drop": "bert-banks-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Banks"
+    ],
+    "notes": "R-187: both cite Herbert_Banks",
+    "applied": true
+  },
+  {
+    "keep": "billy-george-1865",
+    "drop": "william-george-1874",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_George_(footballer,_born_1874)"
+    ],
+    "notes": "R-187: both cite Billy_George_(footballer,_born_1874)",
+    "applied": true
+  },
+  {
+    "keep": "william-wardrope-1865",
+    "drop": "willie-wardrope-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Wardrope"
+    ],
+    "notes": "R-187: both cite Willie_Wardrope",
+    "applied": true
+  },
+  {
+    "keep": "robert-petrie-1865",
+    "drop": "bob-petrie-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Petrie"
+    ],
+    "notes": "R-187: both cite Bob_Petrie",
+    "applied": true
+  },
+  {
+    "keep": "tommy-morrison-1865",
+    "drop": "tommy-morrison-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Morrison_(footballer,_born_1874)"
+    ],
+    "notes": "R-187: both cite Tommy_Morrison_(footballer,_born_1874)",
+    "applied": true
+  },
+  {
+    "keep": "donald-greenlees-1865",
+    "drop": "don-greenlees-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Greenlees"
+    ],
+    "notes": "R-187: both cite Don_Greenlees",
+    "applied": true
+  },
+  {
+    "keep": "robert-glen-1865-3",
+    "drop": "robert-glen-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Glen"
+    ],
+    "notes": "R-187: both cite Robert_Glen",
+    "applied": true
+  },
+  {
+    "keep": "arthur-capes-1865-2",
+    "drop": "arthur-capes-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Capes",
+      "https://www.wikidata.org/wiki/Q4798198"
+    ],
+    "notes": "R-187: both cite Arthur_Capes",
+    "applied": true
+  },
+  {
+    "keep": "george-dougal-1865",
+    "drop": "george-dougal-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Dougal"
+    ],
+    "notes": "R-187: both cite George_Dougal; seasons overlap at different clubs R-190: Page b. 1 Mar 1875: Hibernian 1896-98, Manchester City 1898-1901 (staged under ardwick). R-190: upgraded to certain — R-190: Page b. 1 Mar 1875: Hibernian 1896-98, Manchester City 1898-1901 (staged under ardwick).",
+    "applied": true
+  },
+  {
+    "keep": "jack-miller-1865",
+    "drop": "jack-miller-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Miller_(footballer)"
+    ],
+    "notes": "R-187: both cite Jack_Miller_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "george-clawley-1865",
+    "drop": "george-clawley-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Clawley"
+    ],
+    "notes": "R-187: both cite George_Clawley",
+    "applied": true
+  },
+  {
+    "keep": "frank-forman-1875",
+    "drop": "frank-forman-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Forman"
+    ],
+    "notes": "R-187: both cite Frank_Forman",
+    "applied": true
+  },
+  {
+    "keep": "alex-gillies-1865",
+    "drop": "alec-gillies-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_Gillies"
+    ],
+    "notes": "R-187: both cite Alec_Gillies",
+    "applied": true
+  },
+  {
+    "keep": "charles-leckie-1865",
+    "drop": "charles-thompson-leckie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Leckie"
+    ],
+    "notes": "R-187: both cite Charles_Leckie; seasons overlap at different clubs R-190: Page: Charles Thomson Leckie b. 12 Jul 1875: Dundee 1898, Derby County 1898-1905. R-190: upgraded to certain — R-190: Page: Charles Thomson Leckie b. 12 Jul 1875: Dundee 1898, Derby County 1898-1905.",
+    "applied": true
+  },
+  {
+    "keep": "billy-leech-1865-2",
+    "drop": "billy-leech-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Leech",
+      "https://www.wikidata.org/wiki/Q4912890"
+    ],
+    "notes": "R-187: both cite Billy_Leech",
+    "applied": true
+  },
+  {
+    "keep": "george-molyneux-1865-2",
+    "drop": "george-molyneux-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Molyneux"
+    ],
+    "notes": "R-187: both cite George_Molyneux",
+    "applied": true
+  },
+  {
+    "keep": "albert-wilkes-1875",
+    "drop": "albert-wilkes-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Wilkes"
+    ],
+    "notes": "R-187: both cite Albert_Wilkes",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-jackson-1865-2",
+    "drop": "james-jackson-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Jackson_(footballer,_born_1875)"
+    ],
+    "notes": "R-187: both cite Jimmy_Jackson_(footballer,_born_1875)",
+    "applied": true
+  },
+  {
+    "keep": "robert-neill-1865",
+    "drop": "bobby-neill-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Neill_(footballer)"
+    ],
+    "notes": "R-187: both cite Bobby_Neill_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "william-m-raisbeck-1865",
+    "drop": "william-raisbeck-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Raisbeck"
+    ],
+    "notes": "R-187: both cite Bill_Raisbeck",
+    "applied": true
+  },
+  {
+    "keep": "william-muir-1865",
+    "drop": "william-muir-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Muir"
+    ],
+    "notes": "R-187: both cite Willie_Muir",
+    "applied": true
+  },
+  {
+    "keep": "jack-peddie-1865",
+    "drop": "john-h-peddie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Peddie"
+    ],
+    "notes": "R-187: both cite Jack_Peddie",
+    "applied": true
+  },
+  {
+    "keep": "len-benbow-1865-2",
+    "drop": "len-benbow-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Len_Benbow",
+      "https://www.wikidata.org/wiki/Q6521678"
+    ],
+    "notes": "R-187: both cite Len_Benbow",
+    "applied": true
+  },
+  {
+    "keep": "george-livingstone-1865",
+    "drop": "george-livingstone-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Livingstone"
+    ],
+    "notes": "R-187: both cite George_Livingstone; seasons overlap at different clubs R-190: Page b. 5 May 1876: Hearts 1896-1900, Celtic 1901-02, Manchester City 1903-06 (ardwick), Rangers 1906-09, Manchester United 1909-15 (staged newton-heath). R-190: upgraded to certain — R-190: Page b. 5 May 1876: Hearts 1896-1900, Celtic 1901-02, Manchester City 1903-06 (ardwick), Rangers 1906-09, Manchester United 1909-15 (staged newton-heath).",
+    "applied": true
+  },
+  {
+    "keep": "alf-wood-1865-2",
+    "drop": "alf-wood-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Wood_(footballer,_born_1876)"
+    ],
+    "notes": "R-187: both cite Alf_Wood_(footballer,_born_1876); seasons overlap at different clubs R-190: Page b. 30 Jun 1876: Burslem Port Vale 1892-95, Stoke 1895-1901, Aston Villa 1901-05. R-190: upgraded to certain — R-190: Page b. 30 Jun 1876: Burslem Port Vale 1892-95, Stoke 1895-1901, Aston Villa 1901-05.",
+    "applied": true
+  },
+  {
+    "keep": "bobby-atherton-1865-2",
+    "drop": "bobby-atherton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Atherton"
+    ],
+    "notes": "R-187: both cite Bobby_Atherton",
+    "applied": true
+  },
+  {
+    "keep": "frank-lloyd-1865-2",
+    "drop": "frank-lloyd-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Lloyd_(footballer,_born_1876)"
+    ],
+    "notes": "R-187: both cite Frank_Lloyd_(footballer,_born_1876); seasons overlap at different clubs R-190: Page b. 18 Sep 1876: Aston Villa 1900-01, Dundee (no years printed). R-190: upgraded to certain — R-190: Page b. 18 Sep 1876: Aston Villa 1900-01, Dundee (no years printed).",
+    "applied": true
+  },
+  {
+    "keep": "william-maxwell-1865-2",
+    "drop": "willie-maxwell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Maxwell_(footballer)"
+    ],
+    "notes": "R-187: both cite William_Maxwell_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "samuel-ashworth-1865",
+    "drop": "sam-ashworth-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7410796",
+      "https://en.wikipedia.org/wiki/Samuel_Ashworth"
+    ],
+    "notes": "R-187: both cite Samuel_Ashworth",
+    "applied": true
+  },
+  {
+    "keep": "samuel-ashworth-1865",
+    "drop": "samuel-ashworth-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7410796",
+      "https://en.wikipedia.org/wiki/Samuel_Ashworth"
+    ],
+    "notes": "R-187: both cite Samuel_Ashworth",
+    "applied": true
+  },
+  {
+    "keep": "arthur-lockett-1865",
+    "drop": "arthur-lockett-1877",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Lockett",
+      "https://www.wikidata.org/wiki/Q4799549"
+    ],
+    "notes": "R-187: both cite Arthur_Lockett",
+    "applied": true
+  },
+  {
+    "keep": "arthur-lockett-1865",
+    "drop": "arthur-lockett-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Lockett"
+    ],
+    "notes": "R-187: both cite Arthur_Lockett",
+    "applied": true
+  },
+  {
+    "keep": "robert-findlay-1865",
+    "drop": "robert-findlay-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Findlay_(footballer)"
+    ],
+    "notes": "R-187: both cite Robert_Findlay_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "william-joyce-1865",
+    "drop": "william-joyce-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Joyce"
+    ],
+    "notes": "R-187: both cite Bill_Joyce",
+    "applied": true
+  },
+  {
+    "keep": "robert-hamilton-1865-2",
+    "drop": "robert-hamilton-1865-5",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Hamilton_(Scottish_footballer)"
+    ],
+    "notes": "R-187: both cite Robert_Hamilton_(Scottish_footballer); seasons overlap at different clubs R-190: Page b. 13 May 1877: Rangers 1897-1906 and 1907-08, Hearts 1908 (the Hearts 1907-08 entry is a season early), Greenock Morton 1908-10, Dundee 1910-13. R-190: upgraded to certain — R-190: Page b. 13 May 1877: Rangers 1897-1906 and 1907-08, Hearts 1908 (the Hearts 1907-08 entry is a season early), Greenock Morton 1908-10, Dundee 1910-13.",
+    "applied": true
+  },
+  {
+    "keep": "herbert-smith-1865",
+    "drop": "herbert-smith-1877",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1908_Summer_Olympics",
+      "https://en.wikipedia.org/wiki/Football_at_the_1908_Summer_Olympics_%E2%80%93_Men's_team_squads",
+      "https://en.wikipedia.org/wiki/Herbert_Smith_(footballer,_born_1877)"
+    ],
+    "notes": "R-187: both cite Herbert_Smith_(footballer,_born_1877)",
+    "applied": true
+  },
+  {
+    "keep": "john-hunter-1865-2",
+    "drop": "john-hunter-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Hunter_(footballer,_born_1878)"
+    ],
+    "notes": "R-187: both cite John_Hunter_(footballer,_born_1878)",
+    "applied": true
+  },
+  {
+    "keep": "john-hunter-1865-2",
+    "drop": "john-hunter-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Hunter_(footballer,_born_1878)"
+    ],
+    "notes": "R-187: both cite John_Hunter_(footballer,_born_1878)",
+    "applied": true
+  },
+  {
+    "keep": "john-may-1878",
+    "drop": "johnny-may-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878)"
+    ],
+    "notes": "R-187: both cite John_May_(footballer,_born_1878)",
+    "applied": true
+  },
+  {
+    "keep": "john-may-1878",
+    "drop": "john-may-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_May_(footballer,_born_1878)"
+    ],
+    "notes": "R-187: both cite John_May_(footballer,_born_1878)",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-quinn-1865",
+    "drop": "james-quinn-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Quinn_(footballer,_born_1878)"
+    ],
+    "notes": "R-187: both cite Jimmy_Quinn_(footballer,_born_1878)",
+    "applied": true
+  },
+  {
+    "keep": "fred-blackburn-1878",
+    "drop": "fred-blackburn-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Blackburn_(footballer)"
+    ],
+    "notes": "R-187: James Thomas Alfred \"Fred\" Blackburn; both cite the Fred Blackburn article; Blackburn Rovers",
+    "applied": true
+  },
+  {
+    "keep": "billy-brawn-1878",
+    "drop": "billy-brawn-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Brawn"
+    ],
+    "notes": "R-187: both cite Billy_Brawn",
+    "applied": true
+  },
+  {
+    "keep": "donald-colman-1865",
+    "drop": "donald-colman-1878",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_Colman"
+    ],
+    "notes": "R-187: both cite Donald_Colman",
+    "applied": true
+  },
+  {
+    "keep": "alex-barrie-1865-2",
+    "drop": "alex-barrie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Barrie"
+    ],
+    "notes": "R-187: both cite Alex_Barrie",
+    "applied": true
+  },
+  {
+    "keep": "billy-garraty-1865",
+    "drop": "billy-garraty-1878",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Garraty"
+    ],
+    "notes": "R-187: both cite Billy_Garraty",
+    "applied": true
+  },
+  {
+    "keep": "bill-porteous-1865",
+    "drop": "willie-porteous-1878",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Porteous"
+    ],
+    "notes": "R-187: both cite Willie_Porteous",
+    "applied": true
+  },
+  {
+    "keep": "charles-webb-1865",
+    "drop": "charles-webb-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Webb_(footballer)"
+    ],
+    "notes": "R-187: both cite Charles_Webb_(footballer); seasons overlap at different clubs R-190: Page b. 4 Mar 1879 Higham Ferrers, England: Dundee 1905-08, Manchester City 1908-09 (staged ardwick), Airdrieonians from 1909. The keep record's Brighton 1910-11 entry is another man (the page hatnote points to Charlie Webb of Brighton) and its country scotland is wrong (corrected). R-190: upgraded to certain — R-190: Page b. 4 Mar 1879 Higham Ferrers, England: Dundee 1905-08, Manchester City 1908-09 (staged ardwick), Airdrieonians from 1909. The keep record's Brighton 1910-11 entry is another man (the page hatnote points to Charlie Webb of Brighton) and its country scotland is wrong (corrected).",
+    "applied": true
+  },
+  {
+    "keep": "john-bowman-1865-3",
+    "drop": "john-bowman-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Bowman_(footballer)",
+      "https://www.wikidata.org/wiki/Q4817141"
+    ],
+    "notes": "R-187: both cite John_Bowman_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "paddy-callaghan-1865",
+    "drop": "patrick-callaghan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paddy_Callaghan",
+      "https://en.wikipedia.org/wiki/Patrick_Callaghan"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "albert-lee-1865",
+    "drop": "bert-lee-1879",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Lee_(footballer)"
+    ],
+    "notes": "R-187: both cite the Bert Lee article; nationality differs (placeholder country is the club's) R-190: Page: Ernest Albert Lee, Bert, b. 19 Aug 1879 Bridport, English: Southampton 1900-06 and 1911-15, Dundee 1906-11 (the Dundee entries), 1 England cap 1904. The merged record is English (country corrected on the keep id). R-190: upgraded to certain — R-190: Page: Ernest Albert Lee, Bert, b. 19 Aug 1879 Bridport, English: Southampton 1900-06 and 1911-15, Dundee 1906-11 (the Dundee entries), 1 England cap 1904. The merged record is English (country corrected on the keep id).",
+    "applied": true
+  },
+  {
+    "keep": "william-mcaulay-1865-2",
+    "drop": "william-mcaulay-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McAulay"
+    ],
+    "notes": "R-187: both cite William_McAulay",
+    "applied": true
+  },
+  {
+    "keep": "william-mcaulay-1865-2",
+    "drop": "willie-mcaulay-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_McAulay"
+    ],
+    "notes": "R-187: both cite William_McAulay",
+    "applied": true
+  },
+  {
+    "keep": "fred-buck-1865-2",
+    "drop": "fred-buck-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Buck",
+      "https://www.wikidata.org/wiki/Q5494710"
+    ],
+    "notes": "R-187: both cite Fred_Buck",
+    "applied": true
+  },
+  {
+    "keep": "mart-watkins-1880",
+    "drop": "walter-martin-watkins-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mart_Watkins"
+    ],
+    "notes": "R-187: both cite Mart_Watkins",
+    "applied": true
+  },
+  {
+    "keep": "bobby-templeton-1865-2",
+    "drop": "robert-templeton-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Templeton_(footballer,_born_1880)"
+    ],
+    "notes": "R-187: both cite Bobby_Templeton_(footballer,_born_1880)",
+    "applied": true
+  },
+  {
+    "keep": "alf-common-1880",
+    "drop": "alf-common-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Common"
+    ],
+    "notes": "R-187: both cite Alf_Common",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-murray-1865-2",
+    "drop": "jimmy-murray-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Murray_(footballer,_born_1880)",
+      "https://www.wikidata.org/wiki/Q6200905"
+    ],
+    "notes": "R-187: both cite Jimmy_Murray_(footballer,_born_1880); seasons overlap at different clubs R-190: Page b. 9 Jun 1880, Scottish: Aston Villa signed Mar 1901, Small Heath Nov 1901 (the two clubs of the staged entries). Country on the keep id should be scotland (corrected). R-190: upgraded to certain — R-190: Page b. 9 Jun 1880, Scottish: Aston Villa signed Mar 1901, Small Heath Nov 1901 (the two clubs of the staged entries). Country on the keep id should be scotland (corrected).",
+    "applied": true
+  },
+  {
+    "keep": "harry-linacre-1880",
+    "drop": "harry-linacre-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Linacre"
+    ],
+    "notes": "R-187: both cite Harry_Linacre",
+    "applied": true
+  },
+  {
+    "keep": "martin-spendiff-1865",
+    "drop": "martin-spendiff-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Spendiff"
+    ],
+    "notes": "R-187: both cite Martin_Spendiff",
+    "applied": true
+  },
+  {
+    "keep": "charlie-morris-1880",
+    "drop": "charlie-morris-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Morris_(footballer)"
+    ],
+    "notes": "R-187: both cite Charlie_Morris_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-bannister-1865",
+    "drop": "jimmy-bannister-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Bannister"
+    ],
+    "notes": "R-187: both cite Jimmy_Bannister",
+    "applied": true
+  },
+  {
+    "keep": "billy-wedlock-1880",
+    "drop": "billy-wedlock-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Wedlock"
+    ],
+    "notes": "R-187: both cite Billy_Wedlock",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-gemmell-1865-2",
+    "drop": "jimmy-gemmell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Gemmell",
+      "https://www.wikidata.org/wiki/Q4135156"
+    ],
+    "notes": "R-187: both cite Jimmy_Gemmell",
+    "applied": true
+  },
+  {
+    "keep": "phil-bratley-1865",
+    "drop": "philip-bratley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Philip_Bratley",
+      "https://www.wikidata.org/wiki/Q7183268"
+    ],
+    "notes": "R-187: both cite Philip_Bratley",
+    "applied": true
+  },
+  {
+    "keep": "william-agnew-1865",
+    "drop": "william-agnew-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Agnew_(footballer)"
+    ],
+    "notes": "R-187: both cite William_Agnew_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "thomas-findlay-1865-2",
+    "drop": "thomas-findlay-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Findlay"
+    ],
+    "notes": "R-187: both cite Tom_Findlay",
+    "applied": true
+  },
+  {
+    "keep": "john-lyall-1881",
+    "drop": "john-lyall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Lyall"
+    ],
+    "notes": "R-187: both cite Jack_Lyall",
+    "applied": true
+  },
+  {
+    "keep": "george-davis-1881",
+    "drop": "george-davis-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Davis_(footballer,_born_1881)"
+    ],
+    "notes": "R-187: both cite George_Davis_(footballer,_born_1881)",
+    "applied": true
+  },
+  {
+    "keep": "charles-ohagan-1881",
+    "drop": "charles-ohagan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_O%27Hagan",
+      "https://en.wikipedia.org/wiki/Charles_O'Hagan"
+    ],
+    "notes": "R-187: placeholder cites the Charles O'Hagan article; same name and exact birth date as the Ireland cap record; Aberdeen 1907-09 and Morton 1910 fit his career",
+    "applied": true
+  },
+  {
+    "keep": "harry-makepeace-1881",
+    "drop": "harry-makepeace-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Makepeace"
+    ],
+    "notes": "R-187: both cite Harry_Makepeace",
+    "applied": true
+  },
+  {
+    "keep": "alex-halkett-1865-2",
+    "drop": "alex-halkett-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Halkett"
+    ],
+    "notes": "R-187: both cite Alex_Halkett",
+    "applied": true
+  },
+  {
+    "keep": "william-lennie-1865-2",
+    "drop": "william-lennie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Lennie"
+    ],
+    "notes": "R-187: both cite Willie_Lennie",
+    "applied": true
+  },
+  {
+    "keep": "thomas-kelso-1882",
+    "drop": "thomas-kelso-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Kelso"
+    ],
+    "notes": "R-187: both cite Tommy_Kelso",
+    "applied": true
+  },
+  {
+    "keep": "william-black-1865",
+    "drop": "william-black-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Black_(footballer)"
+    ],
+    "notes": "R-187: both cite William_Black_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "bert-morley-1882",
+    "drop": "bert-morley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Morley"
+    ],
+    "notes": "R-187: both cite Bert_Morley",
+    "applied": true
+  },
+  {
+    "keep": "george-arthur-bridgett-1882",
+    "drop": "arthur-bridgett-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Bridgett"
+    ],
+    "notes": "R-187: both cite Arthur_Bridgett",
+    "applied": true
+  },
+  {
+    "keep": "alec-mcnair-1865",
+    "drop": "alec-mcnair-1882",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alec_McNair"
+    ],
+    "notes": "R-187: both cite Alec_McNair",
+    "applied": true
+  },
+  {
+    "keep": "tom-coxon-1865-2",
+    "drop": "tom-coxon-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Coxon",
+      "https://www.wikidata.org/wiki/Q10465190"
+    ],
+    "notes": "R-187: both cite Tom_Coxon",
+    "applied": true
+  },
+  {
+    "keep": "jack-hall-1865-2",
+    "drop": "jack-hall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Hall_(footballer,_born_1883)",
+      "https://www.wikidata.org/wiki/Q10407953"
+    ],
+    "notes": "R-187: both cite Jack_Hall_(footballer,_born_1883); seasons overlap at different clubs R-190: Page b. 3 Jul 1883: Stoke 1904-06, Birmingham 1910-15. The page names no Manchester City spell: the keep record's ardwick 1914-15 entry is doubtful. R-190: upgraded to certain — R-190: Page b. 3 Jul 1883: Stoke 1904-06, Birmingham 1910-15. The page names no Manchester City spell: the keep record's ardwick 1914-15 entry is doubtful.",
+    "applied": true
+  },
+  {
+    "keep": "fred-pentland-1865-2",
+    "drop": "fred-pentland-1883",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Pentland"
+    ],
+    "notes": "R-187: both cite Fred_Pentland",
+    "applied": true
+  },
+  {
+    "keep": "fred-pentland-1865-2",
+    "drop": "fred-pentland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Pentland"
+    ],
+    "notes": "R-187: both cite Fred_Pentland",
+    "applied": true
+  },
+  {
+    "keep": "dicky-bond-1883",
+    "drop": "dicky-bond-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dicky_Bond"
+    ],
+    "notes": "R-187: both cite Dicky_Bond",
+    "applied": true
+  },
+  {
+    "keep": "charlie-millington-1865-2",
+    "drop": "charlie-millington-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlie_Millington",
+      "https://www.wikidata.org/wiki/Q5085248"
+    ],
+    "notes": "R-187: both cite Charlie_Millington",
+    "applied": true
+  },
+  {
+    "keep": "willie-reid-1865",
+    "drop": "william-reid-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Reid_(footballer,_born_1884)"
+    ],
+    "notes": "R-187: both cite Willie_Reid_(footballer,_born_1884)",
+    "applied": true
+  },
+  {
+    "keep": "sandy-turnbull-1865-2",
+    "drop": "sandy-turnbull-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandy_Turnbull"
+    ],
+    "notes": "R-187: both cite Sandy_Turnbull",
+    "applied": true
+  },
+  {
+    "keep": "william-cope-1865-2",
+    "drop": "william-cope-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Cope_(footballer)",
+      "https://www.wikidata.org/wiki/Q8007107"
+    ],
+    "notes": "R-187: both cite William_Cope_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "wilf-low-1884",
+    "drop": "wilf-low-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wilf_Low"
+    ],
+    "notes": "R-187: both cite Wilf_Low",
+    "applied": true
+  },
+  {
+    "keep": "george-sinclair-1865-2",
+    "drop": "george-sinclair-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Sinclair_(footballer)"
+    ],
+    "notes": "R-187: both cite George_Sinclair_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "george-robertson-1865-2",
+    "drop": "george-robertson-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Robertson_(footballer,_born_1885)"
+    ],
+    "notes": "R-187: both cite George_Robertson_(footballer,_born_1885); seasons overlap at different clubs R-190: Page b. 7 Mar 1885: Yoker Athletic 1906-10, Motherwell 1910-20, The Wednesday 1920-21. The Motherwell entries and Motherwell/Sheffield Wednesday caps fit one man; the keep record's Clyde and Small Heath entries and the Motherwell seasons before 1910 are not on the page and are doubtful. R-190: upgraded to certain — R-190: Page b. 7 Mar 1885: Yoker Athletic 1906-10, Motherwell 1910-20, The Wednesday 1920-21. The Motherwell entries and Motherwell/Sheffield Wednesday caps fit one man; the keep record's Clyde and Small Heath entries and the Motherwell seasons before 1910 are not on the page and are doubtful.",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-brownlie-1885",
+    "drop": "james-brownlie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Brownlie"
+    ],
+    "notes": "R-187: both cite Jimmy_Brownlie",
+    "applied": true
+  },
+  {
+    "keep": "robert-abbie-orrock-1865",
+    "drop": "bobby-orrock-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Orrock"
+    ],
+    "notes": "R-187: both cite Robert_Orrock",
+    "applied": true
+  },
+  {
+    "keep": "john-kay-mctavish-1865",
+    "drop": "john-mctavish-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McTavish_(footballer,_born_1885)"
+    ],
+    "notes": "R-187: both cite John_McTavish_(footballer,_born_1885)",
+    "applied": true
+  },
+  {
+    "keep": "james-croal-1885",
+    "drop": "james-anderson-croal-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Croal"
+    ],
+    "notes": "R-187: both cite Jimmy_Croal",
+    "applied": true
+  },
+  {
+    "keep": "james-galt-1865",
+    "drop": "james-galt-1885",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Galt"
+    ],
+    "notes": "R-187: both cite Jimmy_Galt",
+    "applied": true
+  },
+  {
+    "keep": "james-morton-1865-2",
+    "drop": "james-morton-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Morton_(footballer,_born_1885)"
+    ],
+    "notes": "R-187: both cite James_Morton_(footballer,_born_1885); seasons overlap at different clubs R-190: Page b. 22 Aug 1885: Hibernian 1906-07, Stoke 1907-08, Tottenham 1908-09, St Bernard's 1909-12. R-190: upgraded to certain — R-190: Page b. 22 Aug 1885: Hibernian 1906-07, Stoke 1907-08, Tottenham 1908-09, St Bernard's 1909-12.",
+    "applied": true
+  },
+  {
+    "keep": "frank-thompson-1885",
+    "drop": "frank-thompson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Thompson_(footballer)"
+    ],
+    "notes": "R-187: both cite Frank_Thompson_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "robert-evans-1865",
+    "drop": "bobby-evans-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Evans_(footballer,_born_1885)",
+      "https://www.wikidata.org/wiki/Q7344132"
+    ],
+    "notes": "R-187: both cite Robert_Evans_(footballer,_born_1885)",
+    "applied": true
+  },
+  {
+    "keep": "alexander-craig-1865",
+    "drop": "alec-craig-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Craig_(footballer)"
+    ],
+    "notes": "R-187: placeholder cites the Alex Craig article; same name and exact birth date as the Ireland cap record; Rangers 1905-08 then Morton 1911-13",
+    "applied": true
+  },
+  {
+    "keep": "archie-devine-1865",
+    "drop": "andrew-devine-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Devine"
+    ],
+    "notes": "R-187: both cite the Archie Devine article, but the cap record is named Andrew; first names differ R-190: Page: Archibald Forbes Devine b. 2 Apr 1886, Hearts 1905-09, Falkirk 1908-10, Bradford City 1910-13; the single Scotland cap (5 Mar 1910 v Wales, for Falkirk) matches the cap record; \"Andrew\" appears only in a citation title ([sic]) from the London Hearts site. R-190: upgraded to certain — R-190: Page: Archibald Forbes Devine b. 2 Apr 1886, Hearts 1905-09, Falkirk 1908-10, Bradford City 1910-13; the single Scotland cap (5 Mar 1910 v Wales, for Falkirk) matches the cap record; \"Andrew\" appears only in a citation title ([sic]) from the London Hearts site.",
+    "applied": true
+  },
+  {
+    "keep": "peter-nellies-1865",
+    "drop": "peter-nellies-1886",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Nellies"
+    ],
+    "notes": "R-187: both cite Peter_Nellies",
+    "applied": true
+  },
+  {
+    "keep": "george-wynn-1865",
+    "drop": "george-a-wynn-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Wynn"
+    ],
+    "notes": "R-187: both cite George_Wynn",
+    "applied": true
+  },
+  {
+    "keep": "joe-walters-1865",
+    "drop": "joey-walters-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Walters_(English_footballer)",
+      "https://www.wikidata.org/wiki/Q27831178"
+    ],
+    "notes": "R-187: both cite Joe_Walters_(English_footballer)",
+    "applied": true
+  },
+  {
+    "keep": "bert-crossthwaite-1865",
+    "drop": "herbert-crossthwaite-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bert_Crossthwaite",
+      "https://www.wikidata.org/wiki/Q4895023"
+    ],
+    "notes": "R-187: both cite Bert_Crossthwaite",
+    "applied": true
+  },
+  {
+    "keep": "willie-mcandrew-1865",
+    "drop": "willie-mcandrew-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_McAndrew"
+    ],
+    "notes": "R-187: both cite Willie_McAndrew; seasons overlap at different clubs R-190: Page b. 3 Sep 1887: Queen's Park 1907-10, Clyde 1910-20. R-190: upgraded to certain — R-190: Page b. 3 Sep 1887: Queen's Park 1907-10, Clyde 1910-20.",
+    "applied": true
+  },
+  {
+    "keep": "harry-graham-1865-3",
+    "drop": "harry-graham-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Graham_(footballer)",
+      "https://www.wikidata.org/wiki/Q5669207"
+    ],
+    "notes": "R-187: both cite Harry_Graham_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "dinny-hannon-1888",
+    "drop": "denis-hannon-1888",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dinny_Hannon",
+      "https://en.wikipedia.org/wiki/Ireland_at_the_1924_Summer_Olympics",
+      "https://www.wikidata.org/wiki/Q5278459"
+    ],
+    "notes": "R-187: Denis/Dinny Hannon: nickname of one name, Ireland, same Wikidata-sourced date",
+    "applied": true
+  },
+  {
+    "keep": "jimmy-blair-1888",
+    "drop": "james-blair-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Blair_(footballer,_born_1888)",
+      "https://www.wikidata.org/wiki/Q10431030"
+    ],
+    "notes": "R-187: placeholder cites the Jimmy Blair (born 1888) article; Clyde 1908-13 then Cardiff 1920s fits one career; same exact birth date",
+    "applied": true
+  },
+  {
+    "keep": "arthur-potts-1865",
+    "drop": "arthur-potts-1888",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915_British_football_match-fixing_scandal",
+      "https://www.wikidata.org/wiki/Q4800010",
+      "https://en.wikipedia.org/wiki/Arthur_Potts_(footballer)"
+    ],
+    "notes": "R-187: both cite Arthur_Potts_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "andrew-mcatee-1888",
+    "drop": "andrew-mcatee-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_McAtee"
+    ],
+    "notes": "R-187: both cite Andrew_McAtee",
+    "applied": true
+  },
+  {
+    "keep": "james-bowie-1865-2",
+    "drop": "james-bowie-1865-3",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Bowie_(footballer)"
+    ],
+    "notes": "R-187: both cite James_Bowie_(footballer); seasons overlap at different clubs R-190: Page b. 9 Jul 1888: Queen's Park, then Rangers from Dec 1910. R-190: upgraded to certain — R-190: Page b. 9 Jul 1888: Queen's Park, then Rangers from Dec 1910.",
+    "applied": true
+  },
+  {
+    "keep": "thomas-logan-1865",
+    "drop": "tommy-logan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Logan"
+    ],
+    "notes": "R-187: both cite Tommy_Logan",
+    "applied": true
+  },
+  {
+    "keep": "bill-hastings-1865-2",
+    "drop": "bill-hastings-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910_FA_Charity_Shield",
+      "https://en.wikipedia.org/wiki/Bill_Hastings_(footballer)",
+      "https://www.wikidata.org/wiki/Q4909346"
+    ],
+    "notes": "R-187: both cite Bill_Hastings_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "george-chaplin-1888",
+    "drop": "george-duncan-chaplin-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Chaplin"
+    ],
+    "notes": "R-187: both cite George_Chaplin",
+    "applied": true
+  },
+  {
+    "keep": "joe-smith-1889-2",
+    "drop": "joe-smith-1889",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Smith_(football_forward,_born_1889)",
+      "https://www.wikidata.org/wiki/Q1051631"
+    ],
+    "notes": "R-187: same name and Wikidata-sourced date (Joe Smith, born Dudley 1889, Bolton Wanderers)",
+    "applied": true
+  },
+  {
+    "keep": "bob-mercer-1889",
+    "drop": "bob-mercer-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Mercer_(footballer)"
+    ],
+    "notes": "R-187: both cite Bob_Mercer_(footballer)",
+    "applied": true
+  },
+  {
+    "keep": "billy-cook-1890",
+    "drop": "bill-cook-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912382",
+      "https://en.wikipedia.org/wiki/Billy_Cook_(footballer,_born_1890)"
+    ],
+    "notes": "R-187: both cite Q4912382",
+    "applied": true
+  },
+  {
+    "keep": "billy-watson-1865",
+    "drop": "billy-watson-1890",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Watson_(footballer,_born_1890)",
+      "https://www.wikidata.org/wiki/Q4913446"
+    ],
+    "notes": "R-187: both cite Billy_Watson_(footballer,_born_1890)",
+    "applied": true
+  },
+  {
+    "keep": "ted-hufton-1865",
+    "drop": "ted-hufton-1892",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q869764",
+      "https://en.wikipedia.org/wiki/Ted_Hufton"
+    ],
+    "notes": "R-187: both cite Ted_Hufton",
+    "applied": true
+  },
+  {
+    "keep": "eduard-bauer-1894",
+    "drop": "edi-bauer-1894",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edi_Bauer",
+      "https://query.wikidata.org/",
+      "https://www.wikidata.org/wiki/Q686732"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "james-low-1894",
+    "drop": "jimmy-low-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Low_(footballer,_born_1894)",
+      "https://www.wikidata.org/wiki/Q16071578"
+    ],
+    "notes": "R-187: placeholder cites the James Low (born 1894) article; same name and exact birth date; Hearts 1912-14 then Newcastle 1923-24 fits one career (nationality on the Wikidata record was defaulted)",
+    "applied": true
+  },
+  {
+    "keep": "juan-pedro-arremon-1899",
+    "drop": "juan-arremon-1899",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1928_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+      "https://www.wikidata.org/wiki/Q2269129"
+    ],
+    "notes": "R-187: Juan/Juan Pedro Arremon: middle name added, Uruguay, same Wikidata-sourced date",
+    "applied": true
+  },
+  {
+    "keep": "fritz-gschweidl-1901",
+    "drop": "friedrich-gschweidl-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fritz_Gschweidl",
+      "https://query.wikidata.org/",
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "willie-macfadyen-1904",
+    "drop": "willie-macfadyen-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3569089",
+      "https://en.wikipedia.org/wiki/Willie_MacFadyen"
+    ],
+    "notes": "R-187: club of one named in other",
+    "applied": true
+  },
+  {
+    "keep": "friedrich-franzl-1865",
+    "drop": "friederich-franzl-1905",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft",
+      "https://www.wikidata.org/wiki/Q695159",
+      "https://de.wikipedia.org/wiki/Friedrich_Franzl"
+    ],
+    "notes": "R-187: Friederich/Friedrich Franzl (spelling), Austria, Wiener Sport-Club 1934 vs Admira 1926-27; same date R-190: de.wikipedia: Friedrich Franzl b. 6 Mar 1905 Vienna, Admira 1923-31, Wiener Sport-Club 1931-37, in the 1934 World Cup squad (other editions spell Friederich). R-190: upgraded to certain — R-190: de.wikipedia: Friedrich Franzl b. 6 Mar 1905 Vienna, Admira 1923-31, Wiener Sport-Club 1931-37, in the 1934 World Cup squad (other editions spell Friederich).",
+    "applied": true
+  },
+  {
+    "keep": "frank-wels-1909-2",
+    "drop": "frank-wels-1909",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q762126",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1936"
+    ],
+    "notes": "R-187: same name (-2 id), same date, Netherlands",
+    "applied": true
+  },
+  {
+    "keep": "johann-pesser-1865",
+    "drop": "hans-pesser-1911",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads",
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft",
+      "https://www.wikidata.org/wiki/Q519087"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "daaf-drok-1914-2",
+    "drop": "daaf-drok-1914",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads",
+      "https://www.wikidata.org/wiki/Q2382275",
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1936"
+    ],
+    "notes": "R-187: same name (-2 id), same date, Netherlands",
+    "applied": true
+  },
+  {
+    "keep": "luis-antonio-mendoza-1914",
+    "drop": "jose-luis-mendoza-1914",
+    "confidence": "rejected",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-187: same club (Emelec), same dates, Ecuador squads 1941/1942; Luis Antonio vs Jose Luis share Luis; not provable from the records PM: rejected — R-190/R-221 found José Luis and Luis Antonio Mendoza are two men in the same 1945 squad."
+  },
+  {
+    "keep": "juan-carvidon-1917",
+    "drop": "juan-jose-carvidon-1917",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "lambertus-de-harder-1920",
+    "drop": "bertus-de-harder-1920",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1951-1952",
+      "https://www.wikidata.org/wiki/Q828691"
+    ],
+    "notes": "R-187: Bertus/Lambertus de Harder: short form of one name, same date (country on the France record is the club career country)",
+    "applied": true
+  },
+  {
+    "keep": "olof-ahlund-1920",
+    "drop": "olle-ahlund-1920",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-187: Olle/Olof Ahlund: short form of one name, Sweden, same date",
+    "applied": true
+  },
+  {
+    "keep": "luis-castro-1921",
+    "drop": "luis-ernesto-castro-1921",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "billy-smyth-1925",
+    "drop": "william-smyth-1925",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q30087011"
+    ],
+    "notes": "R-187: both cite Q30087011",
+    "applied": true
+  },
+  {
+    "keep": "carlos-raffo-1926",
+    "drop": "carlos-alberto-raffo-1926",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "pedro-dellacha-1926",
+    "drop": "pedro-rodolfo-dellacha-1926",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "norman-uprichard-1928",
+    "drop": "norman-uprichard-1928-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q952522"
+    ],
+    "notes": "R-187: both cite Q952522",
+    "applied": true
+  },
+  {
+    "keep": "jim-langley-1929",
+    "drop": "jimmy-langley-1929",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6196299"
+    ],
+    "notes": "R-187: both cite Q6196299",
+    "applied": true
+  },
+  {
+    "keep": "nilton-de-sordi-1931",
+    "drop": "de-sordi-1931",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-187: Nilton de Sordi / De Sordi: short form of one name, Brazil, same date",
+    "applied": true
+  },
+  {
+    "keep": "rogelio-dominguez-1931",
+    "drop": "rogelio-antonio-dominguez-1931",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Intercontinental_1960",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "colon-merizalde-1931",
+    "drop": "antonio-colon-merizalde-1931",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-187: Colon Merizalde / Antonio Colon Merizalde: first name added, Ecuador, same date",
+    "applied": true
+  },
+  {
+    "keep": "osvaldo-cruz-1931",
+    "drop": "osvaldo-hector-cruz-1931",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "achito-vivas-1934",
+    "drop": "adelmo-vivas-1934",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "R-187: Achito may be a nickname of Adelmo; same club (Deportivo Pereira), consecutive squads, Colombia, same date R-190: The 1962 World Cup page prints Achito Vivas and the 1963 South American page prints Adelmo Vivas: both goalkeepers of Deportivo Pereira born 1 Mar 1934, the only Vivas in the Colombia squad of each; Achito as a nickname for Adelmo. R-190: upgraded to certain — R-190: The 1962 World Cup page prints Achito Vivas and the 1963 South American page prints Adelmo Vivas: both goalkeepers of Deportivo Pereira born 1 Mar 1934, the only Vivas in the Colombia squad of each; Achito as a nickname for Adelmo.",
+    "applied": true
+  },
+  {
+    "keep": "nestor-cardoso-1935",
+    "drop": "nestor-lucas-cardoso-1935",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "R-187: same club, no overlap",
+    "applied": true
+  },
+  {
+    "keep": "mikheil-meskhi-1937",
+    "drop": "mikhail-meskhi-1937",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q562659",
+      "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-187: Mikheil/Mikhail Meskhi: transliteration of one name, same date",
+    "applied": true
+  },
+  {
+    "keep": "roy-vernon-1937",
+    "drop": "roy-vernon-1937-2",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q725556",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-187: both cite Q725556",
+    "applied": true
+  },
+  {
+    "keep": "valentin-angelillo-1937",
+    "drop": "antonio-valentin-angelillo-1937",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q599628",
+      "https://en.wikipedia.org/wiki/1957%E2%80%9358_Serie_A"
+    ],
+    "notes": "R-187: Antonio Valentin Angelillo / Valentin Angelillo: first name added, same date",
+    "applied": true
+  },
+  {
+    "keep": "john-crossan-1938",
+    "drop": "johnny-crossan-1938",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3809714",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-187: both cite Q3809714",
+    "applied": true
+  },
+  {
+    "keep": "david-provan-1941",
+    "drop": "dave-provan-1941",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5238733",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-187: both cite Q5238733",
+    "applied": true
+  },
+  {
+    "keep": "keith-pring-1943-2",
+    "drop": "keith-pring-1943",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6384900",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-187: both cite Q6384900",
+    "applied": true
+  },
+  {
+    "keep": "harry-hampton-1865",
+    "drop": "harry-hampton-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Hampton_(footballer,_born_1885)"
+    ],
+    "notes": "R-190: both records are Joseph Harry Hampton (Aston Villa, b. 21 Apr 1885, 4 England caps); -2 carries the same birth and the England caps, -1865 the Villa squads. The Irish man is the new harry-hampton-1888.",
+    "applied": true
+  },
+  {
+    "keep": "pietro-anastasi-1948",
+    "drop": "pietro-anastasi-italy-euro-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pietro_Anastasi"
+    ],
+    "notes": "PM (R-194 flag): Pietro Anastasi, Juventus and Italy forward, born 7 Apr 1948; the Euro placeholder is the same man.",
+    "applied": true
+  },
+  {
+    "keep": "oscar-mas-1946",
+    "drop": "oscar-mas-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oscar_M%C3%A1s"
+    ],
+    "notes": "PM (R-199 flag): same River Plate forward Oscar Más, born 1946.",
+    "applied": true
+  },
+  {
+    "keep": "uli-hoeness-1952",
+    "drop": "uli-hoene-1952",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uli_Hoene%C3%9F"
+    ],
+    "notes": "PM (R-201 flag): Uli Hoeneß, same birth 5 Jan 1952; the second id is a transliteration slip.",
+    "applied": true
+  },
+  {
+    "keep": "dino-zoff-1942",
+    "drop": "dino-zoff-italy-euro-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dino_Zoff"
+    ],
+    "notes": "PM (R-201 flag): Dino Zoff, born 28 Feb 1942; the Euro placeholder is the same man.",
+    "applied": true
+  },
+  {
+    "keep": "jose-pastoriza-1942",
+    "drop": "jose-omar-pastoriza-1942",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Omar_Pastoriza"
+    ],
+    "notes": "R-221: José Omar Pastoriza b. 23 May 1942, Independiente 1966-72; both records same birth date and club (1966 WC squad, 1972 Libertadores final); keep the Wikidata record",
+    "applied": true
+  },
+  {
+    "keep": "leslaw-cmikiewicz-1948",
+    "drop": "lesaw-cmikiewicz-1948",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lesław_Ćmikiewicz"
+    ],
+    "notes": "R-221: Lesław Ćmikiewicz b. 25 Aug 1948, Legia 1970-79, Olympic gold 1972 and 1974 WC; \"Lesaw\" is a misprint of the first name, same birth date, same club (Legia)",
+    "applied": true
+  },
+  {
+    "keep": "igor-belanov-1960",
+    "drop": "ihor-belanov-1960",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q311410"
+    ],
+    "notes": "R-221: Ihor/Igor Belanov, Dynamo Kyiv: 1985-86 Cup Winners Cup final and 1986 WC squad; same birth date, same club; keep the Wikidata record",
+    "applied": true
+  },
+  {
+    "keep": "walter-casagrande-1963",
+    "drop": "casagrande-1963",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1378124"
+    ],
+    "notes": "R-221: Walter Casagrande Jr: Corinthians in the 1986 WC squad, FC Porto 1986-87 (Wikidata club list holds Porto); same birth date; keep the record with the first name",
+    "applied": true
+  },
+  {
+    "keep": "tente-sanchez-1956",
+    "drop": "tente-sanchez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tente_S%C3%A1nchez"
+    ],
+    "notes": "R-221: Barcelona 1976-86 (page); placeholder Barcelona 1978-82, age 22-26",
+    "applied": true
+  },
+  {
+    "keep": "lothar-matthaus-1961",
+    "drop": "lothar-matthaus-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lothar_Matth%C3%A4us"
+    ],
+    "notes": "R-221: Borussia Monchengladbach 1979-84 (page); placeholder Gladbach 1979-80, age 18",
+    "applied": true
+  },
+  {
+    "keep": "aleksandr-zavarov-1961",
+    "drop": "aleksandr-zavarov-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aleksandr_Zavarov"
+    ],
+    "notes": "R-221: Dynamo Kyiv 1983-88 (page); placeholder Dynamo 1985-86",
+    "applied": true
+  },
+  {
+    "keep": "juan-senor-1958",
+    "drop": "juan-senor-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Se%C3%B1or"
+    ],
+    "notes": "R-221: Real Zaragoza 1981-90 (page); placeholder Zaragoza 1985-86",
+    "applied": true
+  },
+  {
+    "keep": "pavel-yakovenko-1964",
+    "drop": "pavel-yakovenko-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pavel_Yakovenko"
+    ],
+    "notes": "R-221: Pavlo Yakovenko, Dynamo Kyiv 1982-93 (page); placeholder Dynamo 1985-86 (Pavel = Russian form)",
+    "applied": true
+  },
+  {
+    "keep": "dani-1951",
+    "drop": "dani-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dani_(footballer,_born_1951)"
+    ],
+    "notes": "R-221: Athletic Bilbao 1972-86 (page); placeholder Athletic 1976-77, age 25",
+    "applied": true
+  },
+  {
+    "keep": "juan-masnik-1943",
+    "drop": "juan-masnik-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Masnik"
+    ],
+    "notes": "R-221: Nacional 1965-67 and 1971-74 (page); placeholder Nacional 1971",
+    "applied": true
+  },
+  {
+    "keep": "mario-soto-1950",
+    "drop": "mario-soto-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Soto_(footballer,_born_1950)"
+    ],
+    "notes": "R-221: Cobreloa 1978-85 (page); placeholder Cobreloa 1981-82, age 31-32",
+    "applied": true
+  },
+  {
+    "keep": "julio-morales-1945",
+    "drop": "julio-morales-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Julio_Morales_(Uruguayan_footballer)"
+    ],
+    "notes": "R-221: Nacional 1965-72 (page); placeholder Nacional 1967 and 1969",
+    "applied": true
+  },
+  {
+    "keep": "jorge-da-silva-1961",
+    "drop": "jorge-da-silva-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jorge_Da_Silva"
+    ],
+    "notes": "R-221: Atletico Madrid 1985-87 (page); placeholder Atletico 1985-86 (country spain = club country)",
+    "applied": true
+  },
+  {
+    "keep": "miguel-angel-1947",
+    "drop": "miguel-angel-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_(footballer,_born_1947)"
+    ],
+    "notes": "R-221: Real Madrid 1967-86 (page); placeholder Madrid 1980-81, age 33",
+    "applied": true
+  },
+  {
+    "keep": "chicao-1949",
+    "drop": "chicao-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chic%C3%A3o_(footballer,_born_1949)"
+    ],
+    "notes": "R-221: page lists Sao Paulo FC (no years, career 1968-85); placeholder Sao Paulo 1974, age 25",
+    "applied": true
+  },
+  {
+    "keep": "maurice-pryce-parry-1877",
+    "drop": "maurice-pryce-parry-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maurice_Parry"
+    ],
+    "notes": "R-221: b. 7 Nov 1877; Partick Thistle 1909-10 (page); placeholder Partick 1909-10, age 32",
+    "applied": true
+  },
+  {
+    "keep": "joe-leiper-1873",
+    "drop": "joe-leiper-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Leiper"
+    ],
+    "notes": "R-221: Hull City 1904 (page); placeholder Hull City 1904-05; dated record Derby/Motherwell are on the same page",
+    "applied": true
+  },
+  {
+    "keep": "james-conlin-1881",
+    "drop": "james-conlin-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Conlin_(footballer)"
+    ],
+    "notes": "R-221: Airdrieonians 1912-13 (page); placeholder Airdrie 1912-13, age 31",
+    "applied": true
+  },
+  {
+    "keep": "herbert-kneeshaw-1883",
+    "drop": "herbert-kneeshaw-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Kneeshaw"
+    ],
+    "notes": "R-221: Bradford City Mar 1907 to Sep 1909 (page); placeholder Bradford City 1907-08, age 24",
+    "applied": true
+  },
+  {
+    "keep": "jack-cock-1893",
+    "drop": "jack-cock-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jack_Cock"
+    ],
+    "notes": "R-221: Huddersfield Town 1914-19 (page); placeholder Huddersfield 1914-15, age 21",
+    "applied": true
+  },
+  {
+    "keep": "manga-1937",
+    "drop": "manga-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manga_(footballer,_born_1937)"
+    ],
+    "notes": "R-221: Nacional 1969-74 (page); placeholder Nacional 1969 and 1971 (manga-1865, Santos 1959, is not him: page has Botafogo 1959-68)",
+    "applied": true
+  },
+  {
+    "keep": "ermindo-onega-1940",
+    "drop": "ermindo-onega-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ermindo_Onega"
+    ],
+    "notes": "R-221: River Plate 1957-68, Penarol 1969-71 (page; curcc = Penarol); placeholder River 1966, curcc 1970",
+    "applied": true
+  },
+  {
+    "keep": "orlando-1935",
+    "drop": "orlando-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Orlando_Pe%C3%A7anha_de_Carvalho"
+    ],
+    "notes": "R-221: Santos 1965-69 (page); placeholder Santos 1965",
+    "applied": true
+  },
+  {
+    "keep": "orlando-1935",
+    "drop": "orlando-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Orlando_Pe%C3%A7anha_de_Carvalho"
+    ],
+    "notes": "R-221: Boca Juniors 1961-65 (page); placeholder Boca 1963, age 28 (the Vasco/Santos dated record is the same Orlando Pecanha)",
+    "applied": true
+  },
+  {
+    "keep": "raul-savoy-1940",
+    "drop": "raul-savoy-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ra%C3%BAl_Savoy"
+    ],
+    "notes": "R-221: Independiente 1963-68 (page); placeholder Independiente 1964-65 (dated record only shows Chacarita 1963)",
+    "applied": true
+  },
+  {
+    "keep": "jorge-solari-1941",
+    "drop": "jorge-solari-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jorge_Solari"
+    ],
+    "notes": "R-221: River Plate 1964-69, Estudiantes 1970 (page); placeholder River 1966 and Estudiantes 1970",
+    "applied": true
+  },
+  {
+    "keep": "archie-robertson-1929",
+    "drop": "archie-robertson-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Robertson_(footballer)"
+    ],
+    "notes": "R-221: Clyde 1947-61 (page); placeholder Clyde 1954-55 and 1957-58",
+    "applied": true
+  },
+  {
+    "keep": "pedro-ochoa-1900",
+    "drop": "pedro-ochoa-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pedro_Ochoa"
+    ],
+    "notes": "R-221: whole club career at Racing 1916-31 (page); placeholder Racing 1927, age 27",
+    "applied": true
+  },
+  {
+    "keep": "jose-urruzmendi-1944",
+    "drop": "jose-urruzmendi-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Urruzmendi"
+    ],
+    "notes": "R-221: Nacional 1964-68 (page); placeholder Nacional 1964 and 1967, age 20 and 23",
+    "applied": true
+  },
+  {
+    "keep": "nelson-diaz-1942",
+    "drop": "nelson-diaz-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nelson_D%C3%ADaz_(footballer)"
+    ],
+    "notes": "R-221: page lists Penarol (curcc) first of his clubs; placeholder and dated record both curcc 1966, same squad",
+    "applied": true
+  },
+  {
+    "keep": "juan-mujica-1943",
+    "drop": "juan-mujica-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Mujica"
+    ],
+    "notes": "R-221: Nacional 1967-71 (page); placeholder Nacional 1967 and 1969",
+    "applied": true
+  },
+  {
+    "keep": "luis-ramos-1939",
+    "drop": "luis-ramos-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luis_Ramos_(Uruguayan_footballer)"
+    ],
+    "notes": "R-221: page lists Nacional (no years); placeholder Nacional 1964, dated Nacional 1966",
+    "applied": true
+  },
+  {
+    "keep": "andy-gray-1955",
+    "drop": "andy-gray-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Gray_(footballer,_born_1955)"
+    ],
+    "notes": "R-221: Dundee United 1973-75 (page); placeholder Dundee United, 1974 Scottish Cup final, age 18; the dated record shows his later clubs",
+    "applied": true
+  },
+  {
+    "keep": "roberto-figueroa-1906",
+    "drop": "roberto-figueroa-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2357471"
+    ],
+    "notes": "R-221: 1927 Copa America top scorer; the placeholder cites Wikidata Q2357471, which prints 20 Mar 1904 and 20 Mar 1906; dated record has 20 Mar 1906 and the 1928 Olympic squad (Wanderers), age 21-22; no club in the placeholder: same man by Wikidata item",
+    "applied": true
+  },
+  {
+    "keep": "lino-nessi-1905",
+    "drop": "lino-nessi-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2697476"
+    ],
+    "notes": "R-221: Paraguay 1926/1929 forward; Wikidata Q2697476 prints 23 Sep 1905 (among two dates); dated record 23 Sep 1905, 1930 WC squad (Libertad); no club in the placeholder: same man by Wikidata item",
+    "applied": true
+  },
+  {
+    "keep": "modesto-denis-1898",
+    "drop": "modesto-denis-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2479930"
+    ],
+    "notes": "R-221: Paraguay XI 1926; Wikidata Q2479930 prints 15 Jun 1898; dated record has 15 Jun 1898; no club in the placeholder: same man by Wikidata item",
+    "applied": true
+  },
+  {
+    "keep": "roberto-ferreiro-1935",
+    "drop": "roberto-ferreiro-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2096033"
+    ],
+    "notes": "R-221: dated record's Wikidata club list holds club-atletico-independiente; placeholder at club-atletico-independiente 1964/1965 (same club, age fits, same first name)",
+    "applied": true
+  },
+  {
+    "keep": "jorge-maldonado-1929",
+    "drop": "jorge-maldonado-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10308171"
+    ],
+    "notes": "R-221: dated record's Wikidata club list holds club-atletico-independiente; placeholder at club-atletico-independiente 1964 (same club, age fits, same first name)",
+    "applied": true
+  },
+  {
+    "keep": "raul-bernao-1941",
+    "drop": "raul-bernao-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q610064"
+    ],
+    "notes": "R-221: dated record's Wikidata club list holds club-atletico-independiente; placeholder at club-atletico-independiente 1964/1965 (same club, age fits, same first name)",
+    "applied": true
+  },
+  {
+    "keep": "mario-rodriguez-1937",
+    "drop": "mario-rodriguez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10326478"
+    ],
+    "notes": "R-221: dated record's Wikidata club list holds club-atletico-independiente; placeholder at club-atletico-independiente 1964 (same club, age fits, same first name)",
+    "applied": true
+  },
+  {
+    "keep": "pedro-prospitti-1941",
+    "drop": "pedro-prospitti-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21208957"
+    ],
+    "notes": "R-221: dated record's Wikidata club list holds club-atletico-independiente; placeholder at club-atletico-independiente 1964 (same club, age fits, same first name)",
+    "applied": true
+  },
+  {
+    "keep": "miguel-mori-1943",
+    "drop": "miguel-mori-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6844684"
+    ],
+    "notes": "R-221: dated record's Wikidata club list holds club-atletico-independiente; placeholder at club-atletico-independiente 1965 (same club, age fits, same first name)",
+    "applied": true
+  },
+  {
+    "keep": "adrian-bumbescu-1960",
+    "drop": "adrian-bumbescu-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q372707"
+    ],
+    "notes": "R-221: dated record's Wikidata club list holds steaua-bucuresti; placeholder at steaua-bucuresti 1986 (same club, age fits, same first name)",
+    "applied": true
+  },
+  {
+    "keep": "ilie-barbulescu-1957",
+    "drop": "ilie-barbulescu-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q162994"
+    ],
+    "notes": "R-221: dated record's Wikidata club list holds steaua-bucuresti; placeholder at steaua-bucuresti 1986 (same club, age fits, same first name)",
+    "applied": true
+  },
+  {
+    "keep": "lucian-balan-1959",
+    "drop": "lucian-balan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q786470"
+    ],
+    "notes": "R-221: dated record's Wikidata club list holds steaua-bucuresti; placeholder at steaua-bucuresti 1986 (same club, age fits, same first name)",
+    "applied": true
+  },
+  {
+    "keep": "mihail-majearu-1960",
+    "drop": "mihail-majearu-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q537451"
+    ],
+    "notes": "R-221: dated record's Wikidata club list holds steaua-bucuresti; placeholder at steaua-bucuresti 1986 (same club, age fits, same first name)",
+    "applied": true
+  },
+  {
+    "keep": "stefan-iovan-1960",
+    "drop": "stefan-iovan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q397112"
+    ],
+    "notes": "R-221: dated record's Wikidata club list holds steaua-bucuresti; placeholder at steaua-bucuresti 1986 (same club, age fits, same first name)",
+    "applied": true
+  },
+  {
+    "keep": "tudorel-stoica-1954",
+    "drop": "tudorel-stoica-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q596952"
+    ],
+    "notes": "R-221: dated record's Wikidata club list holds steaua-bucuresti; placeholder at steaua-bucuresti 1986 (same club, age fits, same first name)",
+    "applied": true
+  },
+  {
+    "keep": "george-stewart-1947",
+    "drop": "george-stewart-1865-4",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5544854"
+    ],
+    "notes": "R-221: Dundee, 1973 League Cup final (age 26); the two Wikidata George Stewarts with Dundee are b. 1927 (age 46, out) and b. 1947 (Q5544854, club list holds Dundee and Hibernian per R-205/R-192); same first name",
+    "applied": true
+  },
+  {
+    "keep": "mart-watkins-1880",
+    "drop": "mart-watkins-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mart_Watkins"
+    ],
+    "notes": "R-221: page Mart_Watkins: Stoke 1900-03, Villa 1903-04, Sunderland 1904-05, Stoke 1907-08; placeholder Stoke 1900-05 fits 1900-03 only (1903-05 entries are another club); not certain because two seasons fall outside"
+  },
+  {
+    "keep": "mart-watkins-1880",
+    "drop": "mart-watkins-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mart_Watkins"
+    ],
+    "notes": "R-221: page: Aston Villa 1903-04 fits the 1903-04 entry; 1904-05 Villa entry is outside (page: Sunderland 1904-05)"
+  },
+  {
+    "keep": "joe-baker-1940",
+    "drop": "joe-baker-1865-2",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Baker"
+    ],
+    "notes": "R-221: Hibernian 1957-58 at age 17, no career page read for the dated man (no squads)"
+  },
+  {
+    "keep": "john-dick-1877",
+    "drop": "john-dick-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Dick_(footballer)"
+    ],
+    "notes": "R-221: Woolwich Arsenal 1903-07 fits John Dick (page says b. 1876, record 1877); the Queens Park 1906-07 entry in the same season is another man"
+  },
+  {
+    "keep": "fede-1912",
+    "drop": "fede-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_de_Espa%C3%B1a_de_F%C3%BAtbol_1935"
+    ],
+    "notes": "R-221: Sevilla 1935 vs dated Sevilla 1934, mononym, no career page"
+  },
+  {
+    "keep": "armando-gonzalez-1924",
+    "drop": "armando-gonzalez-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-221: Guarani 1950 vs dated Guarani 1949, age 26; common name, no career page"
+  },
+  {
+    "keep": "mario-gonzalez-1950",
+    "drop": "mario-gonzalez-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-221: CURCC 1970 vs dated CURCC 1974, age 20; common name"
+  },
+  {
+    "keep": "baldocchi-1946",
+    "drop": "baldocchi-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_Finals"
+    ],
+    "notes": "R-221: Palestra Italia 1968 vs 1970, mononym"
+  },
+  {
+    "keep": "brandao-1911",
+    "drop": "brandao-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+    ],
+    "notes": "R-221: Corinthians 1937 vs dated Corinthians 1938/1942, mononym, age 26"
+  },
+  {
+    "keep": "jau-1909",
+    "drop": "jau-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+    ],
+    "notes": "R-221: Corinthians 1937 vs 1938, mononym"
+  },
+  {
+    "keep": "nariz-1912",
+    "drop": "nariz-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+    ],
+    "notes": "R-221: Botafogo 1937 vs 1938, mononym"
+  },
+  {
+    "keep": "roberto-1912",
+    "drop": "roberto-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1937_South_American_Championship_squads"
+    ],
+    "notes": "R-221: Sao Cristovao 1937 vs 1938, first name only"
+  },
+  {
+    "keep": "nikola-radovic-1933",
+    "drop": "nikola-radovic-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-221: Yugoslavia 1952 Olympic squad, age 19 vs Hajduk in the 1958 WC squad; no club printed for 1952"
+  },
+  {
+    "keep": "george-stewart-1947",
+    "drop": "george-stewart-1865-3",
+    "confidence": "probable",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5544854"
+    ],
+    "notes": "R-221: Dundee 1967 League Cup final, age 20; R-192: two Dundee George Stewarts (b. 1927, b. 1947) not told apart; at 1967 the 1927 man would be 40, so 1947 is the better fit but not proven"
+  },
+  {
+    "keep": "billy-williamson-1952",
+    "drop": "billy-williamson-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Williamson_(footballer)"
+    ],
+    "notes": "R-221: 1976 League Cup final Aberdeen v Celtic; page lists Aberdeen, Dundee United and Dundee for the 1952 man (no years); the placeholder prints no club in the staged record, so not confirmed"
+  },
+  {
+    "keep": "carlos-manuel-1958",
+    "drop": "carlos-manuel-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-221: 1986 WC Portugal XI/substitutes (no club printed in staging, squads page cut off in the fetch); dated record at a Portuguese club, age 20-38, same name and country"
+  },
+  {
+    "keep": "antonio-andre-1957",
+    "drop": "antonio-andre-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-221: 1986 WC Portugal XI/substitutes (no club printed in staging, squads page cut off in the fetch); dated record at a Portuguese club, age 20-38, same name and country"
+  },
+  {
+    "keep": "antonio-sousa-1957",
+    "drop": "antonio-sousa-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-221: 1986 WC Portugal XI/substitutes (no club printed in staging, squads page cut off in the fetch); dated record at a Portuguese club, age 20-38, same name and country"
+  },
+  {
+    "keep": "augusto-inacio-1955",
+    "drop": "augusto-inacio-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-221: 1986 WC Portugal XI/substitutes (no club printed in staging, squads page cut off in the fetch); dated record at a Portuguese club, age 20-38, same name and country"
+  },
+  {
+    "keep": "fernando-gomes-1956",
+    "drop": "fernando-gomes-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-221: 1986 WC Portugal XI/substitutes (no club printed in staging, squads page cut off in the fetch); dated record at a Portuguese club, age 20-38, same name and country"
+  },
+  {
+    "keep": "jaime-magalhaes-1962",
+    "drop": "jaime-magalhaes-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-221: 1986 WC Portugal XI/substitutes (no club printed in staging, squads page cut off in the fetch); dated record at a Portuguese club, age 20-38, same name and country"
+  },
+  {
+    "keep": "jaime-pacheco-1958",
+    "drop": "jaime-pacheco-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-221: 1986 WC Portugal XI/substitutes (no club printed in staging, squads page cut off in the fetch); dated record at a Portuguese club, age 20-38, same name and country"
+  },
+  {
+    "keep": "manuel-bento-1948",
+    "drop": "manuel-bento-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-221: 1986 WC Portugal XI/substitutes (no club printed in staging, squads page cut off in the fetch); dated record at a Portuguese club, age 20-38, same name and country"
+  },
+  {
+    "keep": "paulo-futre-1966",
+    "drop": "paulo-futre-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-221: 1986 WC Portugal XI/substitutes (no club printed in staging, squads page cut off in the fetch); dated record at a Portuguese club, age 20-38, same name and country"
+  },
+  {
+    "keep": "rui-aguas-1960",
+    "drop": "rui-aguas-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-221: 1986 WC Portugal XI/substitutes (no club printed in staging, squads page cut off in the fetch); dated record at a Portuguese club, age 20-38, same name and country"
+  },
+  {
+    "keep": "dan-petrescu-1967",
+    "drop": "dan-petrescu-steaua-bucuresti-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads",
+      "https://en.wikipedia.org/wiki/1989_European_Cup_final"
+    ],
+    "notes": "PM (R-231 fold): same birth date 1967-12-22; Steaua 1989 final, Romania 1994, Chelsea 1998 — one career.",
+    "applied": true
+  },
+  {
+    "keep": "mauricio-serna-1968",
+    "drop": "mauricio-serna-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Mauricio_Serna",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1968-01-22 and a club list holding the club he is staged at in 1995-98 (Nacional); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "victor-aristizabal-1971",
+    "drop": "victor-aristizabal-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/V%C3%ADctor_Aristiz%C3%A1bal",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1971-12-09 and a club list holding the club he is staged at in 1995-98 (Nacional); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "luis-fernando-herrera-1962",
+    "drop": "luis-herrera-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Luis_Herrera_(footballer)",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata 'Luis Herrera' (footballer, Wikipedia 'Luis Herrera (footballer)') b. 1962-06-12 with Atlético Nacional in his club list; the staged dated man Luis Fernando Herrera has the same birth date, but the staged name has a middle name and no page read places him at Nacional in 1995-98: probable."
+  },
+  {
+    "keep": "oscar-cordoba-1970",
+    "drop": "oscar-cordoba-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/%C3%93scar_C%C3%B3rdoba",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata gives two birth dates for the exact label (1970-02-03 and 1970-03-02) and América de Cali in the club list; the staged dated man (R-230 squads page, América de Cali 1994) has 1970-02-03: probable."
+  },
+  {
+    "keep": "hernan-diaz-1965",
+    "drop": "hernan-diaz-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Hern%C3%A1n_D%C3%ADaz",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1965-02-26 and a club list holding the club he is staged at in 1995-98 (River Plate); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "ariel-ortega-1974",
+    "drop": "ariel-ortega-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ariel_Ortega",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1974-03-04 and a club list holding the club he is staged at in 1995-98 (River Plate); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "edwin-van-der-sar-1970",
+    "drop": "edwin-van-der-sar-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Edwin_van_der_Sar",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1970-10-29 and a club list holding the club he is staged at in 1995-98 (Ajax); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "frank-de-boer-1970",
+    "drop": "frank-de-boer-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Frank_de_Boer",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1970-05-15 and a club list holding the club he is staged at in 1995-98 (Ajax); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "ronald-de-boer-1970",
+    "drop": "ronald-de-boer-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ronald_de_Boer",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1970-05-15 and a club list holding the club he is staged at in 1995-98 (Ajax); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "finidi-george-1971",
+    "drop": "finidi-george-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Finidi_George",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1971-04-15 and a club list holding the club he is staged at in 1995-98 (Ajax); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "marc-overmars-1973",
+    "drop": "marc-overmars-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Marc_Overmars",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1973-03-29 and a club list holding the club he is staged at in 1995-98 (Ajax); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "ramon-medina-bello-1966",
+    "drop": "ramon-medina-bello-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Ram%C3%B3n_Medina_Bello",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1966-04-29 and a club list holding the club he is staged at in 1995-98 (River Plate); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "stephane-chapuisat-1969",
+    "drop": "stephane-chapuisat-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/St%C3%A9phane_Chapuisat",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1969-06-28 and a club list holding the club he is staged at in 1995-98 (Dortmund); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
+  },
+  {
+    "keep": "fernando-redondo-1969",
+    "drop": "fernando-redondo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/Fernando_Redondo",
+      "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-235: Wikidata (exact label, footballer) gives birth 1969-06-06 and a club list holding the club he is staged at in 1995-98 (Real Madrid); the staged dated man has the same name and the same birth date (R-230 squads page, club as printed 1994). One career; the R-232 line-up man is the dated man.",
+    "applied": true
   }
 ]
