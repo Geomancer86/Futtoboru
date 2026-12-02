@@ -1,0 +1,364 @@
+[
+  {
+    "id": "press-1895-annbank-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1895-12-01",
+    "effective": "1895-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1895-annbank-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html",
+      "https://en.wikipedia.org/wiki/Scottish_Qualifying_Cup"
+    ],
+    "notes": "R-83: Annbank won the Scottish Qualifying Cup of 1895-96, beating East Stirlingshire in the final (3-1). RSSSF labels the final by one year (1895); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31. Wikipedia: Annbank beat East Stirlingshire at Underwood Park, Paisley."
+  },
+  {
+    "id": "press-1896-kilmarnock-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-12-05",
+    "effective": "1896-12-05",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-kilmarnock-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html",
+      "https://kilmarnockfc.co.uk/news/kilmarnock-in-history-league-elections-and-cupless-final/"
+    ],
+    "notes": "R-83: Kilmarnock won the Scottish Qualifying Cup of 1896-97, beating Motherwell in the final (4-1). RSSSF labels the final by one year (1896); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31. Final of 5 December at Hampden Park, 4,000-5,000 present, per the Kilmarnock club history page (via a search summary; page itself not read)."
+  },
+  {
+    "id": "press-1897-port-glasgow-athletic-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-12-01",
+    "effective": "1897-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-port-glasgow-athletic-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Port Glasgow Athletic won the Scottish Qualifying Cup of 1897-98, beating East Stirlingshire in the final (4-2). RSSSF labels the final by one year (1897); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1898-east-stirlingshire-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-12-01",
+    "effective": "1898-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-east-stirlingshire-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: East Stirlingshire won the Scottish Qualifying Cup of 1898-99, beating Arthurlie in the final (4-1). RSSSF labels the final by one year (1898); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1899-galston-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-12-01",
+    "effective": "1899-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-galston-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Galston won the Scottish Qualifying Cup of 1899-00, beating Arbroath in the final (5-2). RSSSF labels the final by one year (1899); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1900-stenhousemuir-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-12-01",
+    "effective": "1900-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-stenhousemuir-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Stenhousemuir won the Scottish Qualifying Cup of 1900-01, beating East Stirlingshire in the final (3-0). RSSSF labels the final by one year (1900); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1901-stenhousemuir-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-12-01",
+    "effective": "1901-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-stenhousemuir-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Stenhousemuir won the Scottish Qualifying Cup of 1901-02, beating Motherwell in the final (2-1). RSSSF labels the final by one year (1901); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1902-motherwell-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-12-01",
+    "effective": "1902-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-motherwell-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Motherwell won the Scottish Qualifying Cup of 1902-03, beating Stenhousemuir in the final (2-1). RSSSF labels the final by one year (1902); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1903-arbroath-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-12-01",
+    "effective": "1903-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-arbroath-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Arbroath won the Scottish Qualifying Cup of 1903-04, beating Albion Rovers in the final (4-2). RSSSF labels the final by one year (1903); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1904-aberdeen-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-12-01",
+    "effective": "1904-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-aberdeen-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Aberdeen won the Scottish Qualifying Cup of 1904-05, beating Renton in the final (2-0). RSSSF labels the final by one year (1904); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1905-leith-athletic-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-12-01",
+    "effective": "1905-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-leith-athletic-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Leith Athletic won the Scottish Qualifying Cup of 1905-06, beating Beith in the final (2-0). RSSSF labels the final by one year (1905); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1906-raith-rovers-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-12-01",
+    "effective": "1906-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-raith-rovers-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Raith Rovers won the Scottish Qualifying Cup of 1906-07, beating St Bernard's in the final (3-1). RSSSF labels the final by one year (1906); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1907-st-bernards-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-12-01",
+    "effective": "1907-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-st-bernards-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: St Bernard's won the Scottish Qualifying Cup of 1907-08, beating Raith Rovers in the final (3-1). RSSSF labels the final by one year (1907); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1908-vale-of-leven-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-12-01",
+    "effective": "1908-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-vale-of-leven-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Vale of Leven won the Scottish Qualifying Cup of 1908-09, beating Brechin City in the final (5-2). RSSSF labels the final by one year (1908); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1909-leith-athletic-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-12-01",
+    "effective": "1909-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-leith-athletic-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Leith Athletic won the Scottish Qualifying Cup of 1909-10, beating Bathgate in the final (4-0). RSSSF labels the final by one year (1909); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1910-east-stirlingshire-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-12-01",
+    "effective": "1910-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-east-stirlingshire-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: East Stirlingshire won the Scottish Qualifying Cup of 1910-11, beating Johnstone in the final (0-1 and 0-0 (two legs or replay; the page does not say)). RSSSF labels the final by one year (1910); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1911-dunfermline-athletic-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-12-01",
+    "effective": "1911-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-dunfermline-athletic-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Dunfermline Athletic won the Scottish Qualifying Cup of 1911-12, beating Dumbarton in the final (1-0). RSSSF labels the final by one year (1911); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1912-abercorn-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-12-01",
+    "effective": "1912-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-abercorn-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Abercorn won the Scottish Qualifying Cup of 1912-13, beating Arbroath in the final (2-4 and 2-1 (two legs or replay; the page does not say)). RSSSF labels the final by one year (1912); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1913-albion-rovers-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-12-01",
+    "effective": "1913-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-albion-rovers-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: Albion Rovers won the Scottish Qualifying Cup of 1913-14, beating Dundee Hibernian in the final (1-1-3 and 1-1-0 (as printed; the page does not explain the notation)). RSSSF labels the final by one year (1913); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31."
+  },
+  {
+    "id": "press-1914-st-bernards-scottish-qualifying-cup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-12-01",
+    "effective": "1914-12-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-st-bernards-scottish-qualifying-cup",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tabless/scotqualcuphist.html"
+    ],
+    "notes": "R-83: St Bernard's won the Scottish Qualifying Cup of 1914-15, beating Dykehead in the final (2-1-3 and 2-0-0 (as printed; the page does not explain the notation)). RSSSF labels the final by one year (1914); read as the season starting that year (Kilmarnock beat Motherwell on 5 Dec 1896 under the 1896 label; Wikipedia gives Annbank 1895-96). No final date, venue or scorers on the page: the date is a season placeholder (1 December of the start year) and may be months early: the 1913-14 final (Albion Rovers v Dundee Hibernian) was played at Tynecastle in 1914 per R-77. Wikipedia: the competition was one national event until 1930-31. This is the 1914-15 competition, past the 1913-14 end of the Scotland batches."
+  }
+]
