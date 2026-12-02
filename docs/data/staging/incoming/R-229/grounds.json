@@ -1,0 +1,97 @@
+[
+  {
+    "id": "estadio-heriberto-hulse",
+    "name": "Estadio Heriberto Hülse",
+    "description": "Criciúma stadium opened on 16 October 1955; capacity 19,300 (infobox); home of Criciúma Esporte Clube.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Crici%C3%BAma_Esporte_Clube"
+    ],
+    "notes": "R-229: Opening and capacity as printed on the club page; coordinates not read.",
+    "opened": 1955,
+    "capacity": 19300
+  },
+  {
+    "id": "estadio-luciano-zacarias",
+    "name": "Estadio Profesor Luciano Zacarías",
+    "description": "Colegiales ground in Lambaré (Cuatro Mojones), Paraguay; opened 1977; capacity 8,000 (infobox; text 8,000 seated, about 15,000 standing).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Colegiales_(Paraguay)"
+    ],
+    "notes": "R-229: Figures as printed on the club page; coordinates not read.",
+    "opened": 1977,
+    "capacity": 8000
+  },
+  {
+    "id": "estadio-francisco-sanchez-rumoroso",
+    "name": "Estadio Francisco Sánchez Rumoroso",
+    "description": "Coquimbo ground of Coquimbo Unido; capacity 21,000 (infobox) or 18,750 (text); inaugurated in the 1950s (year not printed); remodelled 2008.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Coquimbo_Unido"
+    ],
+    "notes": "R-229: Capacity conflicts on the page; coordinates not read.",
+    "capacity": 21000
+  },
+  {
+    "id": "estadio-ester-roa-rebolledo",
+    "name": "Estadio Municipal Alcaldesa Ester Roa Rebolledo",
+    "description": "Concepción ground (Av. Collao 481) of Deportes Concepción; inaugurated 1962; capacity 33,000 as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportes_Concepci%C3%B3n"
+    ],
+    "notes": "R-229: Coordinates not read.",
+    "opened": 1962,
+    "capacity": 33000
+  },
+  {
+    "id": "estadio-olimpico-ucv",
+    "name": "Estadio Olímpico de la UCV",
+    "description": "Caracas ground of Caracas Fútbol Club; capacity 20,900 (infobox); the opening date conflicts on the page (5 December 1951 in the infobox, 1957 in the text).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Caracas_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-229: No opening year staged because the page contradicts itself; coordinates not read.",
+    "capacity": 20900
+  },
+  {
+    "id": "polideportivo-de-pueblo-nuevo",
+    "name": "Polideportivo de Pueblo Nuevo",
+    "description": "San Cristóbal ground of Deportivo Táchira; capacity 42,000 as printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_T%C3%A1chira_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-229: The infobox opening date (11 January 1974) equals the club founding date, so no opening year is staged; coordinates not read.",
+    "capacity": 42000
+  },
+  {
+    "id": "estadio-guillermo-soto-rosa",
+    "name": "Estadio Guillermo Soto Rosa",
+    "description": "Mérida ground of Universidad de Los Andes FC; opened 5 September 1969; capacity 16,500.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Universidad_de_Los_Andes_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-229: Coordinates not read.",
+    "opened": 1969,
+    "capacity": 16500
+  },
+  {
+    "id": "estadio-pablo-sandiford",
+    "name": "Estadio Pablo Sandiford",
+    "description": "Ground of Valdez Sporting Club (Milagro/Durán, Guayas); capacity 2,000 as printed; opening not printed.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Valdez_Sporting_Club"
+    ],
+    "notes": "R-229: Coordinates not read.",
+    "capacity": 2000
+  },
+  {
+    "id": "estadio-jesus-bermudez",
+    "name": "Estadio Jesús Bermúdez",
+    "description": "Oruro stadium of Club Deportivo San José; opened 7 July 1955 as Estadio Departamental; capacity 33,000.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_San_Jos%C3%A9"
+    ],
+    "notes": "R-229: Coordinates not read.",
+    "opened": 1955,
+    "capacity": 33000
+  }
+]
