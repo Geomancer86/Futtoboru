@@ -1,0 +1,499 @@
+[
+ {
+  "kind": "person",
+  "id": "luis-hurtado-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-04-06",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Luis_Hurtado_(futbolista_espa%C3%B1ol)"
+  ],
+  "notes": "R-87: Luis José Emilio Hurtado Gaminde 'Luisito', born Bilbao; died 11 Jun 1956 Las Arenas; Athletic 1906-24."
+ },
+ {
+  "kind": "person",
+  "id": "luis-hurtado-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "german-echebarria-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1896",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Germ%C3%A1n_Etxebarria"
+  ],
+  "notes": "R-87: Germán Etxebarria Usaola 'Maneras', born Bilbao 1896 (year only); died 2 Jan 1984; Athletic only, 1913-26."
+ },
+ {
+  "kind": "person",
+  "id": "german-echebarria-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "pedro-gibert-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-02-15",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Pedro_Gibert"
+  ],
+  "notes": "R-87: Pere Gibert i Requesens, born Barcelona; died 11 Oct 1966; Español for almost a decade."
+ },
+ {
+  "kind": "person",
+  "id": "pedro-gibert-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "paco-bru-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1885-04-12",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Paco_Bru"
+  ],
+  "notes": "R-87: Francisco Bru Sanz, born Madrid; died 10 Jun 1962 Málaga; Internacional, Barcelona, Español; referee of the 1916-19 finals and Spain's 1920 Olympic coach (en squads page)."
+ },
+ {
+  "kind": "person",
+  "id": "paco-bru-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "santiago-massana-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1889-06-05",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Santiago_Massana"
+  ],
+  "notes": "R-87: Santiago 'Tiago' Massana i Urgellés, born Barcelona; Español captain."
+ },
+ {
+  "kind": "person",
+  "id": "santiago-massana-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "francisco-armet-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1892-11-05",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Francisco_Armet"
+  ],
+  "notes": "R-87: Francesc Armet de Castellví 'Pakán', born Arbúcies; died 23 Mar 1973 Barcelona; Universitary, Barcelona 1912, Español 1913-19."
+ },
+ {
+  "kind": "person",
+  "id": "francisco-armet-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "alberto-machimbarrena-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-03-31",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Alberto_Machimbarrena"
+  ],
+  "notes": "R-87: Alberto Machimbarrena Aguirrebengoa, born San Sebastián; died 19 Jul 1923 Guadarrama; Real Sociedad 1910-22, Madrid 1913-19."
+ },
+ {
+  "kind": "person",
+  "id": "alberto-machimbarrena-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "agustin-eizaguirre-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1897-10-07",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Agust%C3%ADn_Eizaguirre",
+   "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-87: Agustín Eizaguirre Ostolaza, born Zarauz; died 28 Nov 1961; Real Sociedad goalkeeper; Olympic squad 1920."
+ },
+ {
+  "kind": "person",
+  "id": "agustin-eizaguirre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "juan-artola-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1895-11-28",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Juan_Artola",
+   "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+  ],
+  "notes": "R-87: Juan Artola Letamendía, born San Sebastián 28 Nov 1895 (en squads page: 29 Nov); died 1937 in exile; Real Sociedad."
+ },
+ {
+  "kind": "person",
+  "id": "juan-artola-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "domingo-arrillaga-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1890-02-11",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Domingo_Arrillaga"
+  ],
+  "notes": "R-87: Domingo Arrillaga Larrarta, born Éibar; died 22 Feb 1951 Lima."
+ },
+ {
+  "kind": "person",
+  "id": "domingo-arrillaga-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "jose-irizar-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1882-10-05",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Jos%C3%A9_Ir%C3%ADzar"
+  ],
+  "notes": "R-87: José Marcelino Yrízar Urbizu, born Bilbao; died 28 Mar 1935 Barcelona (lead says 23 Mar: conflict)."
+ },
+ {
+  "kind": "person",
+  "id": "jose-irizar-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "manuel-amechazurra-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1888-03-08",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Manuel_Amechazurra"
+  ],
+  "notes": "R-87: Manuel Amechazurra y Guazo, born La Carlota (Philippines); died 13 Feb 1965 Barcelona."
+ },
+ {
+  "kind": "person",
+  "id": "manuel-amechazurra-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "enrique-peris-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-02-27",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Enrique_Peris"
+  ],
+  "notes": "R-87: Enric Peris de Vargas, born Barcelona; died 17 Feb 1953 Barcelona (infobox alternative years 1895 / 1963)."
+ },
+ {
+  "kind": "person",
+  "id": "enrique-peris-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "enric-peris-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1887-02-27",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Enrique_Peris"
+  ],
+  "notes": "R-87: Same man as enrique-peris-1865 (see dedupe)."
+ },
+ {
+  "kind": "person",
+  "id": "enric-peris-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "manuel-carrasco-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1894-01-27",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Football_at_the_1920_Summer_Olympics_%E2%80%93_Men%27s_team_squads",
+   "https://es.wikipedia.org/wiki/Racing_Club_de_Ir%C3%BAn"
+  ],
+  "notes": "R-87: Avito Manuel Carrasco Alonso, Racing de Irún / Real Unión; birth per the en Olympic squads page."
+ },
+ {
+  "kind": "person",
+  "id": "manuel-carrasco-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "arthur-johnson-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1878-08-31",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Arthur_Johnson"
+  ],
+  "notes": "R-87: Arthur Vere Scott Johnson, born Dublin (some sources 1879); died 23 Mar 1929 Wallasey; Madrid's first captain, coach in the 1917-18 XIs."
+ },
+ {
+  "kind": "person",
+  "id": "arthur-johnson-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "aquilino-gomez-acedo-1865",
+  "field": "born",
+  "old": "1865",
+  "new": "1896-01-12",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Aquilino_G%C3%B3mez-Acedo"
+  ],
+  "notes": "R-87: Aquilino Gómez-Acedo Villanueva, born Bilbao; died 9 Jul 1964 Bilbao."
+ },
+ {
+  "kind": "person",
+  "id": "aquilino-gomez-acedo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [],
+  "notes": "R-87: sourced birth"
+ },
+ {
+  "kind": "person",
+  "id": "puig-espanya-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "Joan",
+  "sources": [
+   "https://ca.wikipedia.org/wiki/Futbol_Club_Espanya"
+  ],
+  "notes": "R-87: ca.wikipedia 'Jugadors destacats' of FC Espanya lists Joan Puig (goalkeeper); taken as the 1914 Puig."
+ },
+ {
+  "kind": "person",
+  "id": "prat-espanya-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "Josep",
+  "sources": [
+   "https://ca.wikipedia.org/wiki/Futbol_Club_Espanya"
+  ],
+  "notes": "R-87: ca.wikipedia lists Josep Prats (spelled with s); the es Copa XI prints Prat; taken as the same defender (unsure)."
+ },
+ {
+  "kind": "person",
+  "id": "marine-espanya-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "Enric",
+  "sources": [
+   "https://ca.wikipedia.org/wiki/Futbol_Club_Espanya"
+  ],
+  "notes": "R-87: ca.wikipedia lists Enric Mariné."
+ },
+ {
+  "kind": "person",
+  "id": "casellas-espanya-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "Hermenegild",
+  "sources": [
+   "https://ca.wikipedia.org/wiki/Futbol_Club_Espanya"
+  ],
+  "notes": "R-87: ca.wikipedia lists Hermenegild Casellas."
+ },
+ {
+  "kind": "person",
+  "id": "baro-espanya-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "Antoni",
+  "sources": [
+   "https://ca.wikipedia.org/wiki/Futbol_Club_Espanya"
+  ],
+  "notes": "R-87: ca.wikipedia lists Antoni Baró."
+ },
+ {
+  "kind": "person",
+  "id": "bellavista-espanya-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "Jaume",
+  "sources": [
+   "https://ca.wikipedia.org/wiki/Futbol_Club_Espanya"
+  ],
+  "notes": "R-87: ca.wikipedia lists Jaume Bellavista."
+ },
+ {
+  "kind": "person",
+  "id": "villena-espanya-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "Jaume",
+  "sources": [
+   "https://ca.wikipedia.org/wiki/Futbol_Club_Espanya"
+  ],
+  "notes": "R-87: ca.wikipedia lists Jaume Villena."
+ },
+ {
+  "kind": "person",
+  "id": "ayestaran-racing-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "Juan Saturnino",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Racing_Club_de_Ir%C3%BAn"
+  ],
+  "notes": "R-87: es.wikipedia Racing Club de Irún roster: Juan Saturnino Ayestarán Gabarain (goalkeeper)."
+ },
+ {
+  "kind": "person",
+  "id": "arocena-racing-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "Manuel Anastasio Bernardo",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Racing_Club_de_Ir%C3%BAn"
+  ],
+  "notes": "R-87: es.wikipedia Racing Club de Irún roster: Manuel Anastasio Bernardo Arocena Echegaray; probably the Manuel Arocena of Ciclista 1909 (manuel-arocena-1865), not merged."
+ },
+ {
+  "kind": "person",
+  "id": "boada-racing-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "Gonzalo",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Racing_Club_de_Ir%C3%BAn"
+  ],
+  "notes": "R-87: es.wikipedia Racing Club de Irún roster: Gonzalo Boada Ezpeleta."
+ },
+ {
+  "kind": "person",
+  "id": "retegui-racing-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "Manuel Francisco",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Racing_Club_de_Ir%C3%BAn"
+  ],
+  "notes": "R-87: es.wikipedia Racing Club de Irún roster: Manuel Francisco Retegui Arratibel."
+ },
+ {
+  "kind": "person",
+  "id": "inarra-racing-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "José María Ángel",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Racing_Club_de_Ir%C3%BAn"
+  ],
+  "notes": "R-87: es.wikipedia Racing Club de Irún roster: José María Ángel Iñarra Monserrat."
+ },
+ {
+  "kind": "person",
+  "id": "echart-racing-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "Félix",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Racing_Club_de_Ir%C3%BAn"
+  ],
+  "notes": "R-87: es.wikipedia Racing Club de Irún roster: Félix Echart Epelde."
+ },
+ {
+  "kind": "person",
+  "id": "san-bartolome-racing-1865",
+  "field": "firstName",
+  "old": "",
+  "new": "Manuel",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Racing_Club_de_Ir%C3%BAn"
+  ],
+  "notes": "R-87: es.wikipedia Racing Club de Irún roster: Manuel San Bartolomé (no second surname)."
+ }
+]
