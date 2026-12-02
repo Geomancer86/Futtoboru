@@ -150,4 +150,42 @@ class FixtureOfferSaveTests {
         assertNull(back.getExpectedGate());
         assertTrue(loaded.getGame().getFixtureOffers().isEmpty());
     }
+
+    @Test
+    void counterFieldsRoundTripAndAnOldOfferLoads() throws IOException {
+        SaveGame game = fixtureGame();
+        Club home = game.getAllClubs().get(0);
+        Club away = other(game, home);
+        Match m = friendly(game, home, away);
+        FixtureOffer offer = new FixtureOffer();
+        offer.setMatchId(m.getId());
+        offer.setFromClubId(home.getId());
+        offer.setToClubId(away.getId());
+        offer.setTerms(new FriendlyTerms(100, 30));
+        offer.setCounterTerms(new FriendlyTerms(150, 40));
+        offer.setCounterGround(true);
+        offer.setCounterSent(LocalDateTime.of(1888, 9, 4, 0, 0));
+        offer.setCounterState(FixtureOffer.COUNTER_REFUSED);
+        offer.setCounterReason("fixture_counter_refused_travel");
+        game.getFixtureOffers().add(offer);
+        FixtureOffer plain = new FixtureOffer();
+        plain.setMatchId(m.getId() + 1);
+        plain.setFromClubId(away.getId());
+        plain.setToClubId(home.getId());
+        game.getFixtureOffers().add(plain);
+
+        SaveGame again = SaveCodec.decode(SaveCodec.encode(game, "FC-01d", LocalDateTime.of(2026, 12, 1, 12, 0)))
+                .getGame();
+        FixtureOffer o = again.getFixtureOffers().get(0);
+        assertEquals(150, o.getCounterTerms().getGuaranteeShillings());
+        assertEquals(40, o.getCounterTerms().getSharePercent());
+        assertTrue(o.isCounterGround());
+        assertEquals(offer.getCounterSent(), o.getCounterSent());
+        assertEquals(FixtureOffer.COUNTER_REFUSED, o.getCounterState());
+        assertEquals("fixture_counter_refused_travel", o.getCounterReason());
+        FixtureOffer p = again.getFixtureOffers().get(1);
+        assertNull(p.getCounterTerms());
+        assertNull(p.getCounterState());
+        assertTrue(!p.isCounterGround() && !p.isCounterPending());
+    }
 }

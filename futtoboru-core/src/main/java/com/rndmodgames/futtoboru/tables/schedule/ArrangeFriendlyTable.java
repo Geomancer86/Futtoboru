@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.schedule;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -39,6 +40,12 @@ public class ArrangeFriendlyTable extends VisTable {
     private final VisLabel selectedDateLabel = new VisLabel();
     private final VisSelectBox<String> groundSelectBox = new VisSelectBox<>();
     private final VisSelectBox<String> opponentSelectBox = new VisSelectBox<>();
+    /** FC-01d: the club's open Saturdays and the filter of the opponent list */
+    private final VisSelectBox<String> openSelectBox = new VisSelectBox<>();
+    private final VisSelectBox<String> filterSelectBox = new VisSelectBox<>();
+    /** The Saturdays behind the open select box (index 0 is "Choose a Saturday") */
+    private final List<LocalDate> openDays = new ArrayList<>();
+    private boolean refreshing;
     private final VisLabel statusLabel = new VisLabel();
     /** FC-01c: what the fixture should bring at the gate, once the day and the ground are known */
     private final VisLabel expectedLabel = new VisLabel("", UiTheme.style("label.small"));
@@ -60,6 +67,35 @@ public class ArrangeFriendlyTable extends VisTable {
         this.add(fieldLabel("friendly_date")).left().width(UiTheme.size("col.number"));
         selectedDateLabel.setWrap(true);
         this.add(selectedDateLabel).left().growX().minWidth(UiTheme.space("none"));
+
+        this.row();
+        this.add(fieldLabel("friendly_open_label")).left().width(UiTheme.size("col.number"));
+        this.add(openSelectBox).growX().minWidth(UiTheme.space("none"));
+        openSelectBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                int i = openSelectBox.getSelectedIndex();
+                if (!refreshing && i > 0 && i <= openDays.size()) {
+                    selectedDate = openDays.get(i - 1).atTime(FriendlyArranger.KICK_OFF_HOUR, 0);
+                    selectedDateLabel.setText(FriendlyArranger.formatDate(selectedDate));
+                    updateSendButton();
+                }
+            }
+        });
+
+        filterSelectBox.setItems(text("friendly_filter_all"), text("friendly_filter_league"),
+                text("friendly_filter_region"));
+        this.row();
+        this.add(fieldLabel("friendly_filter_label")).left().width(UiTheme.size("col.number"));
+        this.add(filterSelectBox).growX().minWidth(UiTheme.space("none"));
+        filterSelectBox.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (!refreshing) {
+                    updateDynamicComponents();
+                }
+            }
+        });
 
         groundSelectBox.setItems(text("friendly_ground_home"), text("friendly_ground_away"));
         this.row();
@@ -184,21 +220,43 @@ public class ArrangeFriendlyTable extends VisTable {
         selectedDateLabel.setText(selectedDate != null ? FriendlyArranger.formatDate(selectedDate)
                 : text("select_a_date"));
 
+        refreshing = true;
         Club kept = selectedOpponent();
         opponents.clear();
         opponents.add(null);
         List<String> names = new ArrayList<>();
         names.add(text("friendly_choose_opponent"));
+        openDays.clear();
+        List<String> days = new ArrayList<>();
+        days.add(text("friendly_open_choose"));
         if (currentClub != null && game.getSession().getGame() != null) {
-            for (Club club : new FriendlyArranger(game).possibleOpponents(currentClub)) {
-                opponents.add(club);
-                names.add(club.getName());
+            FriendlyChoices.Filter filter = FriendlyChoices.Filter.values()[Math.max(filterSelectBox.getSelectedIndex(), 0)];
+            for (FriendlyChoices.Opponent o : FriendlyChoices.opponents(currentClub,
+                    new FriendlyArranger(game).possibleOpponents(currentClub), filter)) {
+                opponents.add(o.club());
+                names.add(describe(o));
+            }
+            openDays.addAll(FriendlyChoices.openSaturdays(currentClub, game.getSession().getGame().getGameDate().toLocalDate()));
+            for (LocalDate day : openDays) {
+                days.add(FriendlyArranger.formatDate(day.atTime(FriendlyArranger.KICK_OFF_HOUR, 0)));
             }
         }
         opponentSelectBox.setItems(names.toArray(new String[0]));
         int index = kept != null ? opponents.indexOf(kept) : 0;
         opponentSelectBox.setSelectedIndex(Math.max(index, 0));
+        openSelectBox.setItems(days.toArray(new String[0]));
+        int open = selectedDate != null ? openDays.indexOf(selectedDate.toLocalDate()) + 1 : 0;
+        openSelectBox.setSelectedIndex(Math.max(open, 0));
+        refreshing = false;
         updateSendButton();
+    }
+
+    /** "Bootle (First Division, Liverpool)": the club, its league and its region. */
+    private static String describe(FriendlyChoices.Opponent o) {
+        String league = o.club().getCurrentLeague() != null ? o.club().getCurrentLeague().getName() : null;
+        String extra = league != null && o.region() != null ? league + ", " + o.region()
+                : league != null ? league : o.region();
+        return extra != null ? o.club().getName() + " (" + extra + ")" : o.club().getName();
     }
 
     private static String text(String key) {
