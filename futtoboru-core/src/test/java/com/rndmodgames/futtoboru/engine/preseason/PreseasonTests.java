@@ -143,6 +143,25 @@ class PreseasonTests extends BaseTest {
     }
 
     @Test
+    void aSquadVisitDoesNotDoTheTeamSheetItemOpeningTheTeamSheetDoes() {
+        passUntil(start.toLocalDate().plusDays(3));
+        game.getPreseason().visit(GameScreenId.MAIN_SQUAD.id()); // the register letter's button
+        passUntil(firstMatch.toLocalDate().minusDays(9));
+        assertTrue(game.getPreseason().getCleared().contains("register"), "the Squad visit does the register item");
+        Message teamsheet = letters("PRESEASON_TEAMSHEET").get(0);
+        assertFalse(teamsheet.getIsRead(), "the team-sheet item is still open after a Squad visit");
+        assertFalse(game.getPreseason().getCleared().contains("teamsheet"));
+        assertTrue(Preseason.opensTeamSheet(teamsheet.getMessageType()), "its button opens the Team Sheet tab");
+        Preseason.teamSheetOpened(game);
+        passDay();
+        assertTrue(teamsheet.getIsRead(), "opening the team sheet does it");
+        assertTrue(game.getPreseason().getCleared().contains("teamsheet"));
+        SaveGame again = SaveCodec.decode(SaveCodec.encode(game, "Team sheet", LocalDateTime.of(2000, 1, 1, 0, 0)))
+                .getGame();
+        assertTrue(again.getPreseason().isTeamSheetOpened(), "saved with the game");
+    }
+
+    @Test
     void anItemClearsWhenItsActionIsDoneAndIsNotSentWhenDoneBeforehand() {
         passUntil(start.toLocalDate().plusDays(3));
         Message register = items().get(0);

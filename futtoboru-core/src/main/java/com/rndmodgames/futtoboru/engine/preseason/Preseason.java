@@ -71,7 +71,8 @@ public final class Preseason {
             new Item("friendlies", 5, GameScreenId.SCHEDULE, c -> friendlies(c.club()) >= FRIENDLIES_ASKED),
             new Item("candidates", 8, GameScreenId.CANDIDATES,
                     c -> c.visited(GameScreenId.CANDIDATES) || c.visited(GameScreenId.SHORTLIST)),
-            new Item("teamsheet", -10, GameScreenId.MAIN_SQUAD, c -> c.visited(GameScreenId.MAIN_SQUAD)),
+            // RET-02a: done only when the team sheet itself was opened, not by a visit to the Squad
+            new Item("teamsheet", -10, GameScreenId.MAIN_SQUAD, c -> c.game().getPreseason().isTeamSheetOpened()),
             new Item("reminder", -REMINDER_DAYS, GameScreenId.SCHEDULE, c -> false));
 
 
@@ -254,6 +255,18 @@ public final class Preseason {
             }
         }
         return null;
+    }
+
+    /** RET-02a: the team-sheet item's button opens the Squad on its Team Sheet tab, not on the players list */
+    public static boolean opensTeamSheet(String messageType) {
+        return (MSG_PREFIX + "TEAMSHEET").equals(messageType);
+    }
+
+    /** RET-02a: the player opened his club's team sheet; the team-sheet item is done */
+    public static void teamSheetOpened(SaveGame game) {
+        if (game != null) {
+            game.getPreseason().setTeamSheetOpened(true);
+        }
     }
 
     // ------------------------------------------------------------------------------------------ what happened

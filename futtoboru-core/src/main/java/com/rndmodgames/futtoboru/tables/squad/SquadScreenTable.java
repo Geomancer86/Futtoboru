@@ -17,6 +17,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.contracts.RetainedListState;
+import com.rndmodgames.futtoboru.engine.preseason.Preseason;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -195,6 +196,9 @@ public class SquadScreenTable extends VisTable{
         if (teamSheetTab.isChecked()) {
             if (displayedClub != null) {
                 boolean own = TeamSheets.isManaged(displayedClub, game.getSession().getGame());
+                if (own) {
+                    Preseason.teamSheetOpened(game.getSession().getGame()); // RET-02a: the August item is done
+                }
                 teamSheetEditor.show(displayedClub, own ? TeamSheets.standing(displayedClub) : TeamSheets.peek(displayedClub), own, null);
             }
             contentCell.setActor(teamSheetScrollPane);
