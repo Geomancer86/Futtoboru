@@ -7616,7 +7616,8 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/AS_Vita_Club",
-        "https://en.wikipedia.org/wiki/1973_African_Cup_of_Champions_Clubs"
+        "https://en.wikipedia.org/wiki/1973_African_Cup_of_Champions_Clubs",
+        "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
       ]
     },
     "cara-brazzaville": {
@@ -7686,6 +7687,56 @@
       "sources": [
         "https://en.wikipedia.org/wiki/C.F._Monterrey",
         "https://en.wikipedia.org/wiki/1973%E2%80%9374_Mexican_Primera_Divisi%C3%B3n_season"
+      ]
+    },
+    "tp-mazembe": {
+      "hook": "The Benedictine school club of Lubumbashi that won the African Cup of Champions Clubs in 1967 and 1968.",
+      "history": [
+        "TP Mazembe was founded on 28 November 1939 in Elisabethville, now Lubumbashi, by Benedictine monks of the Institut Saint-Boniface, first as FC Saint-Georges, then Saint Paul FC and FC Englebert after a tyre-company sponsor. It added 'Tout Puissant' to its name after winning the 1966 league without a defeat in a treble with the Coupe du Congo and the Katanga Cup, and won the African Cup of Champions Clubs in 1967 and 1968. Seven of its men were in the Zaire squad of the 1974 World Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/TP_Mazembe",
+        "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+      ]
+    },
+    "stal-mielec": {
+      "hook": "The aircraft-works club of Mielec that won the Polish title in 1972-73.",
+      "history": [
+        "Stal Mielec was founded on 10 April 1939 in Mielec as Klub Sportowy PZL Mielec, one of the first two clubs of the PZL aircraft works. It won the Ekstraklasa in 1972-73 and finished second in 1974-75, playing at the Stadion Stali, finished in 1953. Three of its men, Kasperczak, Lato and Domarski, were in the Poland squad of the 1974 World Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stal_Mielec",
+        "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+      ]
+    },
+    "carl-zeiss-jena": {
+      "hook": "The Zeiss optics works club of Jena, East German champions in 1963, 1968 and 1970.",
+      "history": [
+        "FC Carl Zeiss Jena was founded on 13 May 1903 by workers of the Carl Zeiss optics factory in Jena. After 1945 it ran under many East German names, among them SG Carl Zeiss Jena, BSG Motor Jena and SC Motor Jena, and was re-founded as FC Carl Zeiss Jena in 1966. It won the East German league in 1963, 1968 and 1970 and the cup in 1960, 1972 and 1974, and played at the Ernst-Abbe-Sportfeld. Seven of its men were in the East Germany squad of the 1974 World Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Carl_Zeiss_Jena",
+        "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+      ]
+    },
+    "athletic-club-de-madrid": {
+      "hook": "The Madrid club that lost the 1974 European Cup final to Bayern Munich.",
+      "history": [
+        "Atlético Madrid was founded on 26 April 1903 in Madrid by three Basque students as a branch of Athletic Club. It took the name Club Atlético de Madrid in 1946-47, won the Spanish league in 1940, 1941, 1950, 1951, 1966, 1970 and 1973 and the Cup Winners' Cup in 1962, and played at the Vicente Calderón, opened in 1966. In 1974 it lost the European Cup final to Bayern Munich at the Heysel Stadium, 1-1 and then 0-4 in the replay. Two of its men, Ayala and Heredia, were in the Argentina squad of the 1974 World Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
+        "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+      ]
+    },
+    "magdeburg": {
+      "hook": "The Magdeburg football club that won the Cup Winners' Cup in 1974.",
+      "history": [
+        "1. FC Magdeburg was founded on 21 December 1965 when the football department of SC Magdeburg became a club of its own. It won the East German league in 1971-72, 1973-74 and 1974-75 and the cup in 1968-69 and 1972-73, and in 1973-74 beat AC Milan 2-0 in the final of the European Cup Winners' Cup at De Kuip in Rotterdam, the biggest success in its history. It played at the Ernst-Grube-Stadion. Four of its men, among them Jürgen Sparwasser, were in the East Germany squad of the 1974 World Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1._FC_Magdeburg",
+        "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
       ]
     }
   },

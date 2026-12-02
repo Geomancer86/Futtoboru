@@ -7008,7 +7008,8 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/AS_Vita_Club",
-        "https://en.wikipedia.org/wiki/1973_African_Cup_of_Champions_Clubs"
+        "https://en.wikipedia.org/wiki/1973_African_Cup_of_Champions_Clubs",
+        "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
       ]
     },
     "cara-brazzaville": {
@@ -7078,6 +7079,56 @@
       "sources": [
         "https://en.wikipedia.org/wiki/C.F._Monterrey",
         "https://en.wikipedia.org/wiki/1973%E2%80%9374_Mexican_Primera_Divisi%C3%B3n_season"
+      ]
+    },
+    "tp-mazembe": {
+      "hook": "El club de los monjes benedictinos de Lubumbashi que ganó la Copa de Clubes Campeones de África en 1967 y 1968.",
+      "history": [
+        "El TP Mazembe se fundó el 28 de noviembre de 1939 en Elisabethville, hoy Lubumbashi, por monjes benedictinos del Institut Saint-Boniface, primero como FC Saint-Georges y luego como Saint Paul FC y FC Englebert, por una empresa de neumáticos que lo patrocinaba. Añadió «Tout Puissant» a su nombre tras ganar la liga de 1966 sin perder, en un triplete con la Copa del Congo y la Copa de Katanga, y ganó la Copa de Clubes Campeones de África en 1967 y 1968. Siete de sus hombres estuvieron en la plantilla de Zaire del Mundial de 1974."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/TP_Mazembe",
+        "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+      ]
+    },
+    "stal-mielec": {
+      "hook": "El club de la fábrica de aviones de Mielec que ganó la liga polaca en 1972-73.",
+      "history": [
+        "El Stal Mielec se fundó el 10 de abril de 1939 en Mielec como Klub Sportowy PZL Mielec, uno de los dos primeros clubes de la fábrica de aviones PZL. Ganó la Ekstraklasa en 1972-73 y fue segundo en 1974-75, y jugaba en el Stadion Stali, terminado en 1953. Tres de sus hombres, Kasperczak, Lato y Domarski, estuvieron en la plantilla de Polonia del Mundial de 1974."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stal_Mielec",
+        "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+      ]
+    },
+    "carl-zeiss-jena": {
+      "hook": "El club de la fábrica de óptica Zeiss de Jena, campeón de Alemania Oriental en 1963, 1968 y 1970.",
+      "history": [
+        "El FC Carl Zeiss Jena se fundó el 13 de mayo de 1903 por obreros de la fábrica de óptica Carl Zeiss de Jena. Después de 1945 usó varios nombres de la Alemania Oriental, entre ellos SG Carl Zeiss Jena, BSG Motor Jena y SC Motor Jena, y se refundó como FC Carl Zeiss Jena en 1966. Ganó la liga de Alemania Oriental en 1963, 1968 y 1970 y la copa en 1960, 1972 y 1974, y jugaba en el Ernst-Abbe-Sportfeld. Siete de sus hombres estuvieron en la plantilla de Alemania Oriental del Mundial de 1974."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Carl_Zeiss_Jena",
+        "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+      ]
+    },
+    "athletic-club-de-madrid": {
+      "hook": "El club madrileño que perdió la final de la Copa de Europa de 1974 ante el Bayern de Múnich.",
+      "history": [
+        "El Atlético de Madrid se fundó el 26 de abril de 1903 en Madrid por tres estudiantes vascos como sucursal del Athletic Club. Tomó el nombre de Club Atlético de Madrid en 1946-47, ganó la liga española en 1940, 1941, 1950, 1951, 1966, 1970 y 1973 y la Recopa en 1962, y jugaba en el Vicente Calderón, abierto en 1966. En 1974 perdió la final de la Copa de Europa ante el Bayern de Múnich en el Heysel, 1-1 y luego 0-4 en la repetición. Dos de sus hombres, Ayala y Heredia, estuvieron en la plantilla de Argentina del Mundial de 1974."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
+        "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+      ]
+    },
+    "magdeburg": {
+      "hook": "El club de fútbol de Magdeburgo que ganó la Recopa en 1974.",
+      "history": [
+        "El 1. FC Magdeburg se fundó el 21 de diciembre de 1965, cuando la sección de fútbol del SC Magdeburg se hizo club propio. Ganó la liga de Alemania Oriental en 1971-72, 1973-74 y 1974-75 y la copa en 1968-69 y 1972-73, y en 1973-74 venció al AC Milan por 2-0 en la final de la Recopa de Europa en De Kuip, Róterdam, el mayor éxito de su historia. Jugaba en el Ernst-Grube-Stadion. Cuatro de sus hombres, entre ellos Jürgen Sparwasser, estuvieron en la plantilla de Alemania Oriental del Mundial de 1974."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1._FC_Magdeburg",
+        "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
       ]
     }
   },

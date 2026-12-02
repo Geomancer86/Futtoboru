@@ -49,3 +49,53 @@ Puerto Rico, Hong Kong and South Vietnam have no core country and are left out o
 1. Club records (en + es) for the other unstaged 1974 squad clubs: Violette, Racing Club Haitien, Aigle Noir, Gwardia Warszawa, Odra Opole, Lokomotive Leipzig, Dynamo Dresden, Hansa Rostock, the Australian clubs (St George-Budapest, Marconi, Safeway, Hakoah), Zeljeznicar, Velez Mostar, Olimpija Ljubljana, Twente, Hammarby, Oesters, Atvidaberg, Las Palmas, Levante, Sporting CP, Sao Paulo, Atletico Mineiro (all with 1974 men in the squads page).
 2. 1974-75 European club season and the 1974-75 English First Division.
 3. 1978 World Cup qualifiers and finals in the same model.
+
+## Fold (R-195, 2026-12-02)
+- `incoming/R-195/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 1 differing, 0 squads unioned
+- `era/events.json`: 251 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 220 new, 0 identical, 34 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1974/squads.json`: 84 new, 0 identical, 1 differing, 1 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 6 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `as-vita-club` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `waldir-peres-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `carlos-caszely-1950` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sergio-ahumada-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `leonardo-veliz-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `rafael-gonzalez-1950` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alfonso-lara-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mario-galindo-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `guillermo-paez-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `adolfo-nef-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jurgen-pommerenke-1953` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jurgen-sparwasser-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wolfgang-seguin-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `martin-hoffmann-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `paul-breitner-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hans-georg-schwarzenbeck-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jupp-kapellmann-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arie-haan-1948` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ruud-krol-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `johan-neeskens-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `johnny-rep-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `conny-torstensson-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `luis-garisto-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `zbigniew-gut-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jerzy-gorgon-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `kazimierz-deyna-1947` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `zygmunt-maszczyk-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `robert-gadocha-1946` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `romeo-benetti-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `giuseppe-sabadini-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mauro-bellugi-1950` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ruben-ayala-1950` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `agustin-balbuena-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ramon-heredia-1951` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `francisco-sa-1945` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1974/squads.json: `club-atletico-independiente` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `as-vita-club` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `as-vita-club` differs (the longer text kept, sources unioned)

@@ -3653,9 +3653,11 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Deutsche_Bank_Park",
       "https://en.wikipedia.org/wiki/1925_German_football_championship",
-      "https://en.wikipedia.org/wiki/1926_German_football_championship"
+      "https://en.wikipedia.org/wiki/1926_German_football_championship",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_Group_2"
     ],
-    "notes": "Capacity 35,000 as at opening per the Deutsche Bank Park page (finals drew 40,000 per the season pages). Architect of the original stadium not named. Coordinates 50.0681, 8.6458."
+    "notes": "Capacity 35,000 as at opening per the Deutsche Bank Park page (finals drew 40,000 per the season pages). Architect of the original stadium not named. Coordinates 50.0681, 8.6458. R-195: 1974 World Cup matches: Brazil 0-0 Yugoslavia 13 June (62,000); Scotland 0-0 Brazil 18 June (62,000); Scotland 1-1 Yugoslavia 22 June (56,000); Poland 2-1 Yugoslavia 30 June (58,000); Poland 0-1 West Germany 3 July (62,000, kick-off 16:35 after heavy rain). The 1974 capacity in the tournament page's venue table is 62,200."
   },
   {
     "id": "deutsches-stadion-berlin",
@@ -4030,9 +4032,11 @@
     "description": "Berlin Olympic stadium built 1934-36 by Werner March, officially opened with the Games on 1 August 1936 (capacity reached 110,000 per the stadium page; 100,000 on the football page); hosted the 1936 Olympic football semi-finals, the bronze match and the final.",
     "sources": [
       "https://en.wikipedia.org/wiki/Olympiastadion_(Berlin)",
-      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_Group_1"
     ],
-    "notes": "The stadium page does not itself name the football matches; the football page lists the semi-finals (10 and 11 August), the bronze match (13 August) and the final (15 August) here. No coordinates read.",
+    "notes": "The stadium page does not itself name the football matches; the football page lists the semi-finals (10 and 11 August), the bronze match (13 August) and the final (15 August) here. No coordinates read. R-195: 1974 World Cup matches (West Berlin): West Germany 1-0 Chile 14 June (81,100); Chile 1-1 East Germany 18 June (28,300); Australia 0-0 Chile 22 June (17,400). The 1974 capacity in the tournament page's venue table is 86,000.",
     "opened": 1936,
     "capacity": 110000
   },
@@ -5589,5 +5593,90 @@
       "https://en.wikipedia.org/wiki/1971_Intercontinental_Cup"
     ],
     "notes": "R-193: capacity 35,000 is the page's 'about 35,000' for the old stadium; the page gives no seasonal capacity for 1971. The page lists the 1971 European Cup Winners' Cup final replay (1-1, 19 May 1971, Real Madrid v Chelsea) as held here. Only the first 100,000 characters of the page were read."
+  },
+  {
+    "id": "olympiastadion-munich",
+    "name": "Olympiastadion (Munich)",
+    "description": "Munich stadium built for the 1972 Summer Olympics and host of the 1974 World Cup final (West Germany 2-1 Netherlands, 7 July 1974) and one of the Group 4 stages.",
+    "ownedByClub": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olympiastadion_(Munich)",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup"
+    ],
+    "notes": "R-195: opened 26 May 1972; architects Frei Otto, Guenter Behnisch and Leonhardt, Andrae und Partner; designed for 90,000, reduced to 70,824 during the Olympic Games; owner the City of Munich, operated by Olympiapark Muenchen GmbH; tenants Bayern Munich and 1860 Munich 1972-2005; coordinates 48 deg 10'23\" N, 11 deg 32'48\" E. 1974 World Cup matches (7): Italy 3-1 Haiti 15 June (53,000); Haiti 0-7 Poland 19 June (25,300); Argentina 4-1 Haiti 23 June (25,900); Brazil 0-1 Poland third place 6 July (77,100); final 7 July (78,200 on the final page, 75,200 on the stadium page). Capacity: the 1974 figure from the tournament page's venue table (matched to the city by the table's order, which Hanover's own page confirms at 60,400).",
+    "capacity": 77573,
+    "opened": 1972
+  },
+  {
+    "id": "westfalenstadion-dortmund",
+    "name": "Westfalenstadion (Dortmund)",
+    "description": "Dortmund stadium opened on 2 April 1974 as a World Cup venue; home of Borussia Dortmund from 1974 (Signal Iduna Park since 2005).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Westfalenstadion",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup"
+    ],
+    "notes": "R-195: opened 2 April 1974; architect Planungsgruppe Drahtler (infobox, citation needed); original maximum capacity 54,000 on the stadium page (53,872 in its capacity history for 1974-1992); tenant Borussia Dortmund from 1974; coordinates 51 deg 29'33\" N, 7 deg 27'6\" E. 1974 World Cup matches (4): Zaire 0-2 Scotland 14 June (27,000 on the group page, 25,000 on the stadium page, 25,800 on londonhearts); Netherlands 0-0 Sweden 19 June (53,700); Bulgaria 1-4 Netherlands 23 June (53,300; 52,100 on the stadium page); Netherlands 2-0 Brazil 3 July (53,700; 52,500 on the stadium page). Capacity: the 1974 figure from the tournament page's venue table (matched to the city by the table's order, which Hanover's own page confirms at 60,400).",
+    "capacity": 53600,
+    "opened": 1974
+  },
+  {
+    "id": "volksparkstadion-hamburg",
+    "name": "Volksparkstadion (Hamburg)",
+    "description": "Hamburg stadium opened on 12 July 1953 (rebuilt 1951-53), home of Hamburger SV, host of East Germany 1-0 West Germany on 22 June 1974.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Volksparkstadion",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup"
+    ],
+    "notes": "R-195: opened 12 July 1953 after rebuilding between 1951 and 1953; tenant Hamburger SV from 1953; coordinates 53 deg 35'14\" N, 9 deg 53'55\" E; later names AOL Arena 2001-07, HSH Nordbank Arena 2007-10, Imtech Arena 2010-15. 1974 World Cup matches (3): East Germany 2-0 Australia 14 June (17,000); Australia 0-3 West Germany 18 June (53,300); East Germany 1-0 West Germany 22 June (60,200). Capacity: the 1974 figure from the tournament page's venue table (matched to the city by the table's order, which Hanover's own page confirms at 60,400).",
+    "capacity": 61300,
+    "opened": 1953
+  },
+  {
+    "id": "neckarstadion-stuttgart",
+    "name": "Neckarstadion (Stuttgart)",
+    "description": "Stuttgart stadium (Neckarstadion 1949-1993, later Gottlieb-Daimler-Stadion and MHPArena), home of VfB Stuttgart, host of four 1974 World Cup matches.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neckarstadion",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup"
+    ],
+    "notes": "R-195: opened 23 July 1933 (as the Adolf-Hitler-Kampfbahn; named Neckarstadion 1949-93); tenant VfB Stuttgart from 1933; coordinates 48 deg 47'32\" N, 9 deg 13'55\" E. 1974 World Cup matches (4): Poland 3-2 Argentina 15 June (32,700); Argentina 1-1 Italy 19 June (70,100); Poland 2-1 Italy 23 June (70,100); Sweden 0-1 Poland 26 June (44,955). Capacity: the 1974 figure from the tournament page's venue table (matched to the city by the table's order, which Hanover's own page confirms at 60,400).",
+    "capacity": 72200,
+    "opened": 1933
+  },
+  {
+    "id": "parkstadion-gelsenkirchen",
+    "name": "Parkstadion (Gelsenkirchen)",
+    "description": "Gelsenkirchen stadium opened in 1973 for Schalke 04 and used for five 1974 World Cup matches; closed in 2001 (2008 on its infobox) and now partly demolished.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parkstadion",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup"
+    ],
+    "notes": "R-195: groundbreaking 29 August 1969, opened 4 August 1973; tenant FC Schalke 04 1973-2001; last competitive match 19 May 2001 (the infobox says closed 2008); coordinates 51 deg 33'33\" N, 7 deg 04'00\" E; capacity on the stadium page 62,004 for league matches. 1974 World Cup matches (5): Yugoslavia 9-0 Zaire 18 June (31,700); Zaire 0-3 Brazil 22 June (36,200); Netherlands 4-0 Argentina 26 June (56,548); East Germany 0-2 Netherlands 30 June (68,348); Argentina 1-1 East Germany 3 July (54,254). Capacity: the 1974 figure from the tournament page's venue table (matched to the city by the table's order, which Hanover's own page confirms at 60,400).",
+    "capacity": 72000,
+    "opened": 1973
+  },
+  {
+    "id": "rheinstadion-duesseldorf",
+    "name": "Rheinstadion (Duesseldorf)",
+    "description": "Duesseldorf stadium, rebuilt for 1974 and used by Fortuna Duesseldorf; host of five 1974 World Cup matches; demolished in 2002.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rheinstadion",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup"
+    ],
+    "notes": "R-195: opened September 1925 on the infobox (1926 in the text), renovated in 1974 (architects Friedrich Tamms and Erwin Beyer); tenant Fortuna Duesseldorf 1974-2002 (also 1953-70 per the text); closed 22 June 2002 and demolished in 2002 (6 November on the infobox); coordinates 51 deg 15'37\" N, 6 deg 44'03\" E. 1974 World Cup matches (5): Sweden 0-0 Bulgaria 15 June (23,800); Sweden 3-0 Uruguay 23 June (28,300); Yugoslavia 0-2 West Germany 26 June (67,385); West Germany 4-2 Sweden 30 June (67,800); Sweden 2-1 Yugoslavia 3 July (41,300). Capacity: the 1974 figure from the tournament page's venue table (matched to the city by the table's order, which Hanover's own page confirms at 60,400).",
+    "capacity": 70100,
+    "opened": 1925
+  },
+  {
+    "id": "niedersachsenstadion-hanover",
+    "name": "Niedersachsenstadion (Hanover)",
+    "description": "Hanover stadium opened on 26 September 1954 (AWD-Arena 2002-13, Heinz-von-Heiden-Arena since 2022), home of Hannover 96; host of four 1974 World Cup matches.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heinz_von_Heiden_Arena",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup"
+    ],
+    "notes": "R-195: opened 26 September 1954; capacity 60,400 in 1974 after seating was raised for the World Cup (stadium page); tenant Hannover 96 from 1959; coordinates 52 deg 21'36\" N, 9 deg 43'52\" E. 1974 World Cup matches (4): Uruguay 0-2 Netherlands 15 June (55,100; 53,000 on the stadium page); Bulgaria 1-1 Uruguay 19 June (13,400; 12,000 on the stadium page); Brazil 1-0 East Germany 26 June (59,863; 58,463); Argentina 1-2 Brazil 30 June (39,400; 38,000).",
+    "capacity": 60400,
+    "opened": 1954
   }
 ]

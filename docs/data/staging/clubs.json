@@ -5474,9 +5474,10 @@
     "country": "spain",
     "origin": "other",
     "sources": [
-      "https://en.wikipedia.org/wiki/Real_Madrid_CF"
+      "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
-    "notes": "Grew out of Sky Football (1897), dissidents forming a club renamed Madrid Football Club in 1901; officially founded 6 March 1902 under a board led by Juan Padrós (Julián Palacios recognised as first president). White shirts after the English Corinthians. Presidents: Juan Padrós 1902-04, Carlos Padrós 1904-08, Adolfo Meléndez from 1908. Copa del Rey 1905, 1906, 1907, 1908; finalist 1903. Signed the Spanish federation founding agreement 4 January 1909 (Madrid page). Campo de O'Donnell from 1912. 'Real' only after 1920."
+    "notes": "Grew out of Sky Football (1897), dissidents forming a club renamed Madrid Football Club in 1901; officially founded 6 March 1902 under a board led by Juan Padrós (Julián Palacios recognised as first president). White shirts after the English Corinthians. Presidents: Juan Padrós 1902-04, Carlos Padrós 1904-08, Adolfo Meléndez from 1908. Copa del Rey 1905, 1906, 1907, 1908; finalist 1903. Signed the Spanish federation founding agreement 4 January 1909 (Madrid page). Campo de O'Donnell from 1912. 'Real' only after 1920. R-195: founded 6 March 1902 in Madrid as Madrid Football Club; King Alfonso XIII granted the 'Real' title in 1920; president Santiago Bernabeu from 1943; at the Bernabeu since 1947; European Cups 1956 to 1960 and 1966. Supplied one man to the West Germany squad of 1974 (Netzer). PM: merged parallel-lane duplicate `real-madrid`."
   },
   {
     "id": "real-sociedad",
@@ -8206,9 +8207,10 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid",
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid"
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
-    "notes": "R-108: founded 26 April 1903 as Athletic Club Sucursal de Madrid, a branch of Athletic Club founded by three Basque students; independent of the Bilbao club from 1921 (en.wikipedia); first official title the Campeonato Regional Centro, 23 January 1921; Copa del Rey finalist 1921 (lost to its parent club) and 1926 (lost to Barcelona after extra time, coach Fred Pentland); Metropolitano from 13 May 1923; Vince Hayes the first professional coach in May 1923; invited in 1928 to the first Primera División and finished sixth in 1929. The future Atlético de Madrid."
+    "notes": "R-108: founded 26 April 1903 as Athletic Club Sucursal de Madrid, a branch of Athletic Club founded by three Basque students; independent of the Bilbao club from 1921 (en.wikipedia); first official title the Campeonato Regional Centro, 23 January 1921; Copa del Rey finalist 1921 (lost to its parent club) and 1926 (lost to Barcelona after extra time, coach Fred Pentland); Metropolitano from 13 May 1923; Vince Hayes the first professional coach in May 1923; invited in 1928 to the first Primera División and finished sixth in 1929. The future Atlético de Madrid. R-195: founded 26 April 1903 in Madrid by three Basque students as Athletic Club Sucursal de Madrid; later Athletic Aviacion de Madrid (1939), Atletico Aviacion (1940) and Club Atletico de Madrid from 1946-47; league titles 1940, 1941, 1950, 1951, 1966, 1970, 1973; Cup Winners' Cup 1962 (3-0 v Fiorentina in a replay); lost the 1974 European Cup final to Bayern Munich at the Heysel Stadium (1-1 after extra time, 0-4 in the replay two days later; the page gives no date); home Vicente Calderon (opened 2 October 1966). Supplied two men to the Argentina squad of 1974 (Ayala, Heredia). PM: merged parallel-lane duplicate `atletico-madrid`."
   },
   {
     "id": "cd-europa",
@@ -12665,9 +12667,12 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/1974_European_Cup_Winners%27_Cup_final",
-      "https://query.wikidata.org/sparql"
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/1._FC_Magdeburg",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
-    "notes": "R-194: East German club (staged under germany: the pack has no East Germany record), winners of the 1973-74 Cup Winners' Cup (2-0 v Milan, Rotterdam, 8 May 1974; manager Heinz Krugel). Founding date not on the pages read."
+    "notes": "R-194: East German club (staged under germany: the pack has no East Germany record), winners of the 1973-74 Cup Winners' Cup (2-0 v Milan, Rotterdam, 8 May 1974; manager Heinz Krugel). Founding date not on the pages read. R-195: founded 21 December 1965 in Magdeburg as a football-only club split from SC Magdeburg; DDR-Oberliga titles 1971-72, 1973-74 and 1974-75; FDGB-Pokal 1968-69 and 1972-73; European Cup Winners' Cup 1973-74, beating AC Milan 2-0 in the final at De Kuip, Rotterdam (the date is not on the page), called the biggest success in club history; home Ernst-Grube-Stadion. Supplied four men to the East Germany squad of 1974 (Pommerenke, Sparwasser, Seguin, Hoffmann). PM: merged parallel-lane duplicate `1-fc-magdeburg`.",
+    "founded": 1965
   },
   {
     "id": "dallas-tornado",
@@ -12743,9 +12748,11 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/AS_Vita_Club",
-      "https://en.wikipedia.org/wiki/1973_African_Cup_of_Champions_Clubs"
+      "https://en.wikipedia.org/wiki/1973_African_Cup_of_Champions_Clubs",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
-    "notes": "R-196: Founded 1 January 1935 in Kinshasa by Honore Essabe under the name Renaissance (page); Stade Tata Raphael, capacity 60,000 as printed; Linafoot 1970-73, 1975, 1977; Coupe du Congo 1971-73, 1975, 1977; African Cup of Champions Clubs 1973 (5-4 on aggregate over Asante Kotoko). Colours not named in the text."
+    "notes": "R-196: Founded 1 January 1935 in Kinshasa by Honore Essabe under the name Renaissance (page); Stade Tata Raphael, capacity 60,000 as printed; Linafoot 1970-73, 1975, 1977; Coupe du Congo 1971-73, 1975, 1977; African Cup of Champions Clubs 1973 (5-4 on aggregate over Asante Kotoko). Colours not named in the text. R-195: founded 1 January 1935 in Kinshasa by Honore Essabe (rue Usoke 73) as Renaissance; Diables Rouges 1939, Victoria Club 1942, Vita Club 1971; African Cup of Champions Clubs 1973; league titles 1970 to 1973 and Coupe du Congo 1971 to 1973; home Stade Tata Raphael (60,000 on the page). Supplied eight men to the Zaire squad of 1974.",
+    "fullName": "Association Sportive Vita Club"
   },
   {
     "id": "cara-brazzaville",
@@ -12815,5 +12822,44 @@
       "https://en.wikipedia.org/wiki/C.F._Monterrey"
     ],
     "notes": "R-196: Founded 28 June 1945 (page); played at the Estadio Universitario 1973-1980 (capacity 38,000 as printed); white and blue; 1972-73 tied fifth with Veracruz and Guadalajara on 32 points (the page); lost the 1973-74 playoff semi-final to Atletico Espanol 5-6 on aggregate."
+  },
+  {
+    "id": "tp-mazembe",
+    "name": "TP Mazembe",
+    "fullName": "Tout Puissant Mazembe",
+    "founded": 1939,
+    "country": "democratic-republic-of-the-congo",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/TP_Mazembe",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-195: founded 28 November 1939 in Elisabethville (now Lubumbashi), Katanga, by Benedictine monks who ran the Institut Saint-Boniface school, as FC Saint-Georges (a school Scout troop); Saint Paul FC 1944, then FC Englebert (a tyre-company sponsor); 'Tout Puissant' was added after the first league title in 1966, won without a defeat in a treble with the Coupe du Congo and the Katanga Cup; African Cup of Champions Clubs 1967 and 1968; league titles 1966, 1967, 1969; home Stade TP Mazembe (18,500 now). Supplied seven men to the Zaire squad of 1974."
+  },
+  {
+    "id": "stal-mielec",
+    "name": "Stal Mielec",
+    "fullName": "FKS Stal Mielec",
+    "founded": 1939,
+    "country": "poland",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stal_Mielec",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-195: founded 10 April 1939 in Mielec as Klub Sportowy PZL Mielec, one of the first two clubs of the PZL Mielec aircraft factory; Ekstraklasa champions 1972-73 (and 1975-76), runners-up 1974-75; home Stadion Stali Mielec (finished 1953). Supplied three men to the Poland squad of 1974 (Kasperczak, Lato, Domarski)."
+  },
+  {
+    "id": "carl-zeiss-jena",
+    "name": "FC Carl Zeiss Jena",
+    "fullName": "Fussballclub Carl Zeiss Jena e.V.",
+    "founded": 1903,
+    "country": "germany",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Carl_Zeiss_Jena",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-195: founded 13 May 1903 in Jena by workers of the Carl Zeiss optics factory as the Fussball-Club der Firma Carl Zeiss; later SG Ernst Abbe Jena (1946), SG Carl Zeiss Jena (1949), BSG Motor Jena (1951), SC Motor Jena (1954) and FC Carl Zeiss Jena from 1966 when re-founded; DDR-Oberliga titles 1963, 1968, 1970; FDGB-Pokal 1960, 1972, 1974; home Ernst-Abbe-Sportfeld. Supplied seven men to the East Germany squad of 1974."
   }
 ]
