@@ -47,6 +47,7 @@ public final class ViewFrame implements FrameContext {
     private Surface surface = Surface.DRY;
     private double tickSeconds = 1.0 / 30;
     private int crowdSize = DEFAULT_CROWD;
+    private int crowdCapacity;
     private double crowdMood;
     private CrowdSystem crowd;
     private final GoalMoment moment = new GoalMoment();
@@ -157,6 +158,15 @@ public final class ViewFrame implements FrameContext {
 
     public void setCrowdSize(int crowdSize) {
         this.crowdSize = Math.max(0, crowdSize);
+    }
+
+    /** The ground's capacity (E-21-CROWD): the crowd fills as {@link #crowdSize()} over it; 0 = unknown. */
+    public int crowdCapacity() {
+        return crowdCapacity;
+    }
+
+    public void setCrowdCapacity(int crowdCapacity) {
+        this.crowdCapacity = Math.max(0, crowdCapacity);
     }
 
     /**

@@ -67,6 +67,9 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     static final double NEAR_SHARE = 0.55;
     /** How far past each goal line the banks run. */
     static final double END_M = 14;
+    /** Banks behind the goals (E-21-CROWD): first and last row behind the goal line, metres. */
+    static final double GOAL_FRONT_M = 2.7;
+    static final double GOAL_BACK_M = 9.3;
 
     protected final ViewFrame view;
     private final boolean near;
@@ -82,6 +85,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     private int[] choices = new int[0];
     private int count;
     private int builtSize = -1;
+    private int builtCapacity = -1;
     private PitchGeometry builtPitch;
     private int builtMagnification = -1;
     private double builtViewScale = -1;
@@ -206,19 +210,24 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     private void build() {
         PitchGeometry pitch = view.pitch();
         int size = view.crowdSize();
-        if (size == builtSize && pitch == builtPitch) {
+        int cap = view.crowdCapacity();
+        if (size == builtSize && cap == builtCapacity && pitch == builtPitch) {
             return;
         }
         builtSize = size;
+        builtCapacity = cap;
         builtPitch = pitch;
         builtMagnification = -1;
-        double share = Math.min(1.0, size / (double) CAPACITY) * (near ? NEAR_SHARE : 1);
+        double share = CrowdLayout.standFill(near ? CrowdLayout.NEAR : CrowdLayout.MAIN, size, cap);
+        double endShare = near ? 0 : CrowdLayout.standFill(CrowdLayout.END, size, cap);
         Random rng = view.cosmetic();
         double hl = pitch.halfLength() + END_M;
         double hw = pitch.halfWidth();
         int places = (int) Math.ceil(2 * hl / PLACE_M);
         int rows = near ? NEAR_ROWS : (int) Math.floor((FAR_BACK_M - FAR_FRONT_M) / ROW_M) + 1;
-        int capacity = places * rows;
+        int endRows = near ? 0 : (int) Math.floor(2 * hw / ROW_M) + 1;
+        int endPlaces = (int) Math.floor((GOAL_BACK_M - GOAL_FRONT_M) / PLACE_M) + 1;
+        int capacity = places * rows + endRows * endPlaces * 2;
         ensure(capacity);
         count = 0;
         // far to near (descending y): the far bank from its back row, the near line from the touchline outward
@@ -243,6 +252,34 @@ public class CrowdPass extends EntitySystem implements DrawPass {
                 thresholds[count] = threshold;
                 rolls[count] = roll;
                 count++;
+            }
+        }
+        // behind both goals, back to front by ground line (after the far bank, which lies further back)
+        double hlGoal = pitch.halfLength();
+        for (int r = 0; r < endRows; r++) {
+            double y = hw - r * ROW_M;
+            double offset = (r & 1) * PLACE_M * 0.5;
+            for (int side = 0; side < 2; side++) {
+                double dir = side == 0 ? -1 : 1;
+                for (int k = 0; k < endPlaces; k++) {
+                    double fill = rng.nextDouble();
+                    double jx = (rng.nextDouble() - 0.5) * PLACE_M * 0.6;
+                    double jy = (rng.nextDouble() - 0.5) * ROW_M * 0.3;
+                    int look = rng.nextInt(LOOKS);
+                    float phase = rng.nextFloat();
+                    float threshold = 0.15f + 0.7f * rng.nextFloat();
+                    float roll = rng.nextFloat();
+                    if (fill >= endShare) {
+                        continue;
+                    }
+                    xs[count] = (float) (dir * (hlGoal + GOAL_BACK_M - k * PLACE_M - offset) + jx);
+                    ys[count] = (float) (y + jy);
+                    looks[count] = (byte) look;
+                    phases[count] = phase;
+                    thresholds[count] = threshold;
+                    rolls[count] = roll;
+                    count++;
+                }
             }
         }
     }
@@ -323,6 +360,11 @@ public class CrowdPass extends EntitySystem implements DrawPass {
     /** Figures in view in the last frame in a mood ({@link #CALM} .. {@link #ENCROACH}). */
     public int moodCount(int mood) {
         return moodCounts[mood];
+    }
+
+    /** Position along the pitch of figure {@code i}. */
+    public float figureX(int i) {
+        return xs[i];
     }
 
     /** Ground line of figure {@code i}. */
