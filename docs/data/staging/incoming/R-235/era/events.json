@@ -1,0 +1,94 @@
+[
+  {
+    "id": "press-19951231-chile-chilean-primera-division-1995-universidad-de-chile-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1995-12-31",
+    "effective": "1995-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19951231-chile-chilean-primera-division-1995-universidad-de-chile-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1995"
+    ],
+    "notes": "R-235: Chilean Primera División 1995: champion Universidad de Chile (9th title), runner-up Universidad Católica (as printed on the es season page; 1 April to 17 December 1995 in the infobox, the last round 3 December and the promotion play-off ending 16 December, so the end date is a year-end placeholder here). Top scorer: Gabriel Caballero (Deportes Antofagasta) in the infobox, Aníbal González (Palestino) also with 18 goals. Liguilla de Promoción (two legs, no table): Cobresal 1-0 Huachipato (9 December), Huachipato 3-1 Cobresal (16 December), 3-2 on aggregate for Huachipato; Unión San Felipe 2-2 Regional Atacama (9 December), Regional Atacama 1-1 Unión San Felipe (16 December), 3-3, Regional Atacama kept its place on the away-goals rule. Primera División 1995, 30 rounds (columns: team, played, W-D-L, GF:GA, points): 1. Universidad de Chile 30 18-8-4 64:30 62; 2. Universidad Católica 30 17-9-4 50:22 60; 3. Colo-Colo 30 15-7-8 61:35 52; 4. Deportes Temuco 30 12-9-9 49:34 45; 5. Cobreloa 30 11-11-8 49:40 44; 6. O'Higgins 30 10-12-8 52:41 42; 7. Coquimbo Unido 30 11-9-10 47:40 42; 8. Deportes Antofagasta 30 12-6-12 44:49 42; 9. Unión Española 30 11-7-12 45:47 40; 10. Palestino 30 11-5-14 45:49 38; 11. Provincial Osorno 30 9-11-10 34:49 38; 12. Deportes Concepción 30 8-10-12 38:44 34; 13. Regional Atacama 30 7-9-14 35:65 30; 14. Huachipato 30 6-11-13 40:55 29; 15. Deportes La Serena 30 7-8-15 35:60 29; 16. Everton 30 7-4-19 30:58 25 [checked in code: W+D+L=P, points=3W+D and sum GF=sum GA all hold]. Liguilla Pre-Libertadores 1995 (columns: team, played, W-D-L, GF:GA, points): 1. Universidad Católica 3 3-0-0 5:2 9; 2. Colo-Colo 3 1-1-1 4:2 4; 3. Deportes Temuco 3 1-1-1 3:3 4; 4. Cobreloa 3 0-0-3 3:8 0 [checked in code: W+D+L=P, points=3W+D and sum GF=sum GA all hold]."
+  },
+  {
+    "id": "press-19951231-colombia-colombian-categoria-primera-a-1995-junior-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1995-12-31",
+    "effective": "1995-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19951231-colombia-colombian-categoria-primera-a-1995-junior-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1995"
+    ],
+    "notes": "R-235: Colombian Categoría Primera A 1995: champion Junior, runner-up América de Cali (as printed on the es season page, which prints a single 16-team, 30-round table and no play-off or final); top scorer Iván René Valenciano (Junior), 24 goals; Cúcuta Deportivo relegated to Primera B. The page footnote on Cortuluá reads \"Se le dedujeron dos puntos\". Categoría Primera A 1995, 30 rounds (columns: team, played, W-D-L, GF:GA, points): 1. Junior 30 18-8-4 66:37 62; 2. América de Cali 30 17-9-4 56:32 60; 3. Atlético Nacional 30 12-12-6 48:37 48; 4. Deportivo Cali 30 11-14-5 54:42 47; 5. Santa Fe 30 11-12-7 40:29 45; 6. Deportivo Pereira 30 13-4-13 52:46 43; 7. Independiente Medellín 30 11-10-9 48:43 43; 8. Once Caldas 30 11-9-10 37:33 42; 9. Deportes Tolima 30 10-10-10 41:44 40; 10. Deportes Quindío 30 9-10-11 35:40 37; 11. Cortuluá 30 10-7-13 38:45 35; 12. Envigado 30 8-8-14 36:50 32; 13. Unión Magdalena 30 8-7-15 26:42 31; 14. Millonarios 30 5-13-12 40:53 28; 15. Atlético Huila 30 6-8-16 34:56 26; 16. Cúcuta Deportivo 30 5-9-16 25:47 24 [checked in code, flags (kept as printed): Cortuluá: points printed 35, 3W+D=37 (page footnote: two points deducted)]."
+  },
+  {
+    "id": "press-19951231-ecuador-campeonato-ecuatoriano-de-futbol-serie-a-1995-barcelona-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1995-12-31",
+    "effective": "1995-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "ecuador"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19951231-ecuador-campeonato-ecuatoriano-de-futbol-serie-a-1995-barcelona-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1995"
+    ],
+    "notes": "R-235: Ecuadorian Serie A 1995: champion Barcelona (12th title), runner-up Espoli (as printed on the es season page; only the first 100,000 of 134,195 characters were read, so the Finalización group B, both hexagonals, the final matches' dates and the cumulative table are not staged). The text says Barcelona won the final 2-0 in Guayaquil and 1-0 in Quito (3-0 on aggregate), no dates printed. Delfín and 9 de Octubre relegated; top scorer Manuel Uquillas (Barcelona), 24 goals. Delfín were penalised 5 points in the Apertura second stage for fielding a suspended player. Torneo Apertura, first stage (22 matches) (columns: team, played, W-D-L, GF:GA, points): 1. Espoli 22 15-3-4 37:21 48; 2. LDU Quito 22 14-5-3 45:16 47; 3. Barcelona 22 12-7-3 45:15 43; 4. Green Cross 22 13-3-6 32:23 42; 5. Emelec 22 11-7-4 38:24 40; 6. Aucas 22 8-8-6 29:24 32; 7. Deportivo Quito 22 7-4-11 26:30 25; 8. LDU Portoviejo 22 7-4-11 27:34 25; 9. El Nacional 22 5-8-9 30:26 23; 10. Olmedo 22 4-6-12 22:43 18; 11. Delfín 22 5-1-16 26:67 16; 12. 9 de Octubre 22 2-2-18 17:51 8 [checked in code: W+D+L=P, points=3W+D and sum GF=sum GA all hold]. Torneo Apertura, second stage, Pre-Libertadores quadrangular (columns: team, played, W-D-L, GF:GA, points): 1. Barcelona 6 5-1-0 16:2 16; 2. Espoli 6 2-1-3 6:9 7; 3. Green Cross 6 2-1-3 4:13 7; 4. LDU Quito 6 1-1-4 7:9 4 [checked in code: W+D+L=P, points=3W+D and sum GF=sum GA all hold]. Torneo Apertura, second stage, quadrangular B (columns: team, played, W-D-L, GF:GA, points): 1. El Nacional 6 4-2-0 12:1 14; 2. Emelec 6 3-1-2 11:7 10; 3. Deportivo Quito 6 0-3-3 4:10 3; 4. Delfín 6 1-2-3 2:11 0 [checked in code, flags (kept as printed): Delfín: points printed 0, 3W+D=5 (printed with a 5-point penalty)]. Torneo Apertura, second stage, quadrangular C (columns: team, played, W-D-L, GF:GA, points): 1. LDU Portoviejo 6 3-2-1 10:8 11; 2. Olmedo 6 1-5-0 9:7 8; 3. Aucas 6 1-3-2 7:8 6; 4. 9 de Octubre 6 0-4-2 6:9 4 [checked in code: W+D+L=P, points=3W+D and sum GF=sum GA all hold]. Torneo Finalización, first stage, Group A (columns: team, played, W-D-L, GF:GA, points): 1. Barcelona 10 5-3-2 18:7 18; 2. LDU Quito 10 5-3-2 20:13 18; 3. El Nacional 10 5-3-2 10:8 18; 4. Green Cross 10 3-6-1 11:9 15; 5. Deportivo Quito 10 2-2-6 6:11 8; 6. Delfín 10 1-1-8 3:20 4 [checked in code: W+D+L=P, points=3W+D and sum GF=sum GA all hold]."
+  },
+  {
+    "id": "press-19951231-paraguay-paraguayan-primera-division-1995-olimpia-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1995-12-31",
+    "effective": "1995-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19951231-paraguay-paraguayan-primera-division-1995-olimpia-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1995"
+    ],
+    "notes": "R-235: Paraguayan Primera División 1995: champion Olimpia (the page's 34th title), runner-up Cerro Porteño (as printed on the es season page; no top scorer printed). Play-off bracket as printed, the score columns unlabelled: semi-final Guaraní 0 0 0 v Olimpia 1 3 4, semi-final Cerro Porteño 3 2 5 v Nacional 2 1 3, final Olimpia 2 0 2 (8) v Cerro Porteño 1 1 2 (7). Torneo Metropolitano groups (3 matches each) print bonus points (2+2, 0.5+0, 1.5+1.5 and so on) and fractional points: Group A Olimpia 11, Nacional 6.5, Humaitá 2, Libertad 1; Group B Cerro Porteño 10, Guaraní 5, Sol de América 4.5, Sportivo Luqueño 2. First phase (12 rounds) (columns: team, played, W-D-L, GF:GA, points): 1. Olimpia 12 8-3-1 18:4 27; 2. Cerro Porteño 12 7-3-2 18:10 24; 3. Sportivo Luqueño 12 5-5-2 18:13 20; 4. Nacional 12 4-6-2 11:7 18; 5. Humaitá 12 4-5-3 15:13 17; 6. Libertad 12 3-5-4 14:17 14; 7. Colegiales 12 1-10-1 11:10 13; 8. San Lorenzo 12 3-4-5 13:19 13; 9. Sol de América 12 2-6-4 16:18 12; 10. Guaraní 12 2-6-4 9:11 12; 11. Cerro Corá 12 3-3-6 10:15 12; 12. Presidente Hayes 12 2-5-5 12:20 11; 13. Sport Colombia 12 2-3-7 10:18 9 [checked in code: W+D+L=P, points=3W+D and sum GF=sum GA all hold]. Second phase (12 rounds) (columns: team, played, W-D-L, GF:GA, points): 1. Olimpia 12 7-5-0 18:6 26; 2. Cerro Porteño 12 7-3-2 26:9 24; 3. Guaraní 12 6-4-2 20:14 22; 4. Sol de América 12 5-5-2 16:12 20; 5. Humaitá 12 4-5-3 17:14 17; 6. Colegiales 12 3-6-3 15:14 15; 7. Libertad 12 3-5-4 9:10 14; 8. Sport Colombia 12 3-5-4 16:18 14; 9. Sportivo Luqueño 12 2-8-2 9:10 14; 10. San Lorenzo 12 2-4-6 15:24 10; 11. Presidente Hayes 12 1-6-5 9:15 9; 12. Nacional 12 1-6-5 10:24 9; 13. Cerro Corá 12 1-4-7 5:15 7 [checked in code: W+D+L=P, points=3W+D and sum GF=sum GA all hold]. Cumulative table (relegation) (columns: team, played, W-D-L, GF:GA, points): 1. Olimpia 24 15-8-1 36:10 53; 2. Cerro Porteño 24 14-6-4 44:19 48; 3. Humaitá 24 8-10-6 32:27 34; 4. Guaraní 24 8-10-6 29:25 34; 5. Sportivo Luqueño 24 7-13-4 27:23 34; 6. Sol de América 24 7-11-6 32:30 32; 7. Colegiales 24 4-16-4 26:24 28; 8. Libertad 24 6-10-8 23:27 28; 9. Nacional 24 5-12-7 21:31 27; 10. Sport Colombia 24 5-8-11 26:36 23; 11. San Lorenzo 24 5-8-11 28:43 23; 12. Presidente Hayes 24 3-11-10 21:35 20; 13. Cerro Corá 24 4-7-13 15:30 19 [checked in code: W+D+L=P, points=3W+D and sum GF=sum GA all hold]."
+  }
+]
