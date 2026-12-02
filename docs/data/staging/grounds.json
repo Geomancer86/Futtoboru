@@ -3932,5 +3932,125 @@
       "https://en.wikipedia.org/wiki/Aldershot_F.C."
     ],
     "notes": "R-119: the page gives no opening date or coordinates for the ground (the 7,100 capacity printed on the Aldershot Town page applies to the present club), so none is recorded."
+  },
+  {
+    "id": "stadio-nazionale-pnf-rome",
+    "name": "Stadio Nazionale PNF (Rome)",
+    "description": "Rome stadium of the Partito Nazionale Fascista era (the old Stadio Nazionale of 10 June 1911), home of Lazio 1931-53 and Roma 1940-53; owned by the city of Rome; venue of Italy 7-1 United States (27 May 1934), Czechoslovakia 3-1 Germany (semi-final) and the final, Italy 2-1 Czechoslovakia (10 June 1934).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stadio_Nazionale_PNF",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup"
+    ],
+    "notes": "Capacity 47,300 on the 1934 World Cup page (the stadium page gives the figure without a year). Closed 1953, demolished 1957 and replaced by Stadio Flaminio. No coordinates read.",
+    "opened": 1911,
+    "capacity": 47300
+  },
+  {
+    "id": "stadio-san-siro-milan",
+    "name": "Stadio San Siro (Milan)",
+    "description": "Milan stadium opened 19 September 1926 (Inter 6-3 Milan before 35,000), owned by AC Milan 1926-35; venue of Switzerland 3-2 Netherlands, Germany 2-1 Sweden and Italy 1-0 Austria (semi-final) in 1934; renamed for Giuseppe Meazza in March 1980.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Siro",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup"
+    ],
+    "notes": "Capacity 55,000 on the 1934 World Cup page; the stadium page gives no 1934 capacity. Inter moved in only in 1947. No coordinates read.",
+    "opened": 1926,
+    "capacity": 55000
+  },
+  {
+    "id": "stadio-littoriale-bologna",
+    "name": "Stadio Littoriale (Bologna)",
+    "description": "Bologna stadium opened in 1927 as Stadio Littoriale (architect Giulio Ulisse Arata), home of Bologna FC; Stadio Comunale 1945-83, later Renato Dall'Ara; venue of Sweden 3-2 Argentina and Austria 2-1 Hungary in 1934.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stadio_Renato_Dall%27Ara",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup"
+    ],
+    "notes": "Capacity 50,100 on the 1934 World Cup page; the stadium page gives only the present 36,532. No coordinates read.",
+    "opened": 1927,
+    "capacity": 50100
+  },
+  {
+    "id": "stadio-giovanni-berta-florence",
+    "name": "Stadio Giovanni Berta (Florence)",
+    "description": "Florence stadium of Fiorentina, opened 13 September 1931 (Fiorentina 1-0 Admira Wien), architect Pier Luigi Nervi, finished 1932; renamed Artemio Franchi in 1991; venue of Germany 5-2 Belgium, Italy 1-1 Spain and the replay Italy 1-0 Spain in 1934.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stadio_Artemio_Franchi_(Florence)",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup"
+    ],
+    "notes": "Capacity 47,290 on the 1934 World Cup page; the stadium page itself prints 47,282 in the text and 24,786 in the infobox for today. No coordinates read.",
+    "opened": 1931,
+    "capacity": 47290
+  },
+  {
+    "id": "stadio-giorgio-ascarelli-naples",
+    "name": "Stadio Giorgio Ascarelli (Naples)",
+    "description": "Naples stadium (opened 16 February 1930 as Stadio Vesuvio, wooden stands, about 20,000; renamed for the Napoli president Giorgio Ascarelli; rebuilt in concrete in 1934 for about 40,000 and renamed Stadio Partenopeo by the Fascist party); venue of Hungary 4-2 Egypt and the third-place match Germany 3-2 Austria in 1934; destroyed in the 1942 bombing.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stadio_Giorgio_Ascarelli",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup"
+    ],
+    "notes": "Napoli (founded 1926) used it 1930-33 and 1934-42. Capacity 40,000 on both pages for 1934. No coordinates read.",
+    "opened": 1930,
+    "capacity": 40000
+  },
+  {
+    "id": "stadio-benito-mussolini-turin",
+    "name": "Stadio Benito Mussolini (Turin)",
+    "description": "Turin municipal stadium inaugurated 14 May 1933 (architect Raffaello Fagnoni), home of Juventus 1933-90; later Stadio Comunale, Olimpico, Olimpico Grande Torino; venue of Austria 3-2 France and Czechoslovakia 3-2 Switzerland in 1934.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stadio_Benito_Mussolini",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup"
+    ],
+    "notes": "Capacity 28,140 on the 1934 World Cup page; the stadium page says it held 65,000 standing before the 2006 renovation (no year). No coordinates read.",
+    "opened": 1933,
+    "capacity": 28140
+  },
+  {
+    "id": "stadio-littorio-trieste",
+    "name": "Stadio Littorio (Trieste)",
+    "description": "Trieste stadium opened in 1932 as Stadio Littorio, home of Triestina; Stadio di Valmaura 1943, Giuseppe Grezar since 1967; venue of Czechoslovakia 2-1 Romania in 1934.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stadio_Giuseppe_Grezar",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup"
+    ],
+    "notes": "Capacity 8,000 (the stadium page gives no year; the World Cup page lists 8,000). No coordinates read.",
+    "opened": 1932,
+    "capacity": 8000
+  },
+  {
+    "id": "olympiastadion-berlin",
+    "name": "Olympiastadion (Berlin)",
+    "description": "Berlin Olympic stadium built 1934-36 by Werner March, officially opened with the Games on 1 August 1936 (capacity reached 110,000 per the stadium page; 100,000 on the football page); hosted the 1936 Olympic football semi-finals, the bronze match and the final.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olympiastadion_(Berlin)",
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "The stadium page does not itself name the football matches; the football page lists the semi-finals (10 and 11 August), the bronze match (13 August) and the final (15 August) here. No coordinates read.",
+    "opened": 1936,
+    "capacity": 110000
+  },
+  {
+    "id": "poststadion-berlin",
+    "name": "Poststadion (Berlin)",
+    "description": "Berlin stadium in Moabit opened 28 May 1929 for the Reichspost sports club (architect Georg Demmler); held up to 45,000 (Germany 3-3 England, 10 May 1930); staged 1936 Olympic first-round and quarter-final matches including Norway 2-0 Germany before 55,000 on 7 August 1936.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Poststadion",
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "Present capacity 10,000. Hosted the German final of 1934 after the Deutsches Stadion closed (Schalke 2-1 Nürnberg). No coordinates read.",
+    "opened": 1929,
+    "capacity": 45000
+  },
+  {
+    "id": "mommsenstadion-berlin",
+    "name": "Mommsenstadion (Berlin)",
+    "description": "Berlin stadium in Westend opened 17 August 1930, replacing the SCC Berlin ground; 1936 Olympic matches Norway 4-0 Turkey, Austria 3-1 Egypt, Great Britain 2-0 China and Italy 8-0 Japan; later home of Tennis Borussia Berlin (from 1945).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mommsenstadion",
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "Capacity 15,005 (13,200 standing) today; the DFB caps football crowds at 11,500. No coordinates read.",
+    "opened": 1930,
+    "capacity": 15005
   }
 ]

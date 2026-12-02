@@ -51720,5 +51720,989 @@
       "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
     ],
     "notes": "R-119: Newport County, which had not been re-elected after 1930-31, were back in the Third Division South for 1932-33 alongside Aldershot (the Newport page: \"elected back into the Football League the next year\"; no date or vote count on the page). They finished 21st with 29 points in 1932-33, 18th in 1933-34 and bottom (25 points, 112 goals against) in 1934-35, when they were re-elected. Month only, a placeholder."
+  },
+  {
+    "id": "press-1934-0527-world-cup-spain-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-27",
+    "effective": "1934-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0527-world-cup-spain-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Round of 16, 27 May 1934, 16:00 local: Spain 3-1 Brazil at Stadio Marassi (Stadio Luigi Ferraris), Genoa. Referee Alfred Birlem (Germany); assistant referees Ettore Carminati (Italy), Mihály Ivanicsics (Hungary); attendance 21,000. Scorers: Spain: Iraragorri 18 (pen.), 25; Lángara 29. Brazil: Leônidas 55. Spain XI (manager Amadeo García, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Ricardo Zamora (c); Ciriaco; Jacinto Quincoces; Leonardo Cilaurren; José Muguerza; Martín Marculeta; Lafuente; José Iraragorri; Simón Lecue; Guillermo Gorostiza; Isidro Lángara. Brazil XI (manager Luiz Vinhaes): Pedrosa; Sylvio Hoffmann; Luiz Luz; Tinoco; Martim (c); Canalli; Luisinho; Waldemar de Brito; Leônidas; Patesko; Armandinho. XI labels assigned by manager and squad (the page mislabels some blocks). The ground is the staged Marassi (Stadio Luigi Ferraris); the Genoa stadium page says its capacity was expanded to 30,000 for the 1934 World Cup (the World Cup page lists 36,703)."
+  },
+  {
+    "id": "press-1934-0527-world-cup-hungary-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-27",
+    "effective": "1934-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0527-world-cup-hungary-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Round of 16, 27 May 1934, 16:00 local: Hungary 4-2 Egypt at Stadio Giorgio Ascarelli (Naples), Naples. Referee Rinaldo Barlassina (Italy); assistant referees Generoso Dattilo (Italy), Otello Sassi (Italy); attendance 9,000. Scorers: Hungary: Teleki 11; Toldi 31, 61; Vincze 53. Egypt: Fawzi 35, 39. Hungary XI (manager Ödön Nádas, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Antal Szabó; Gyula Futó; László Sternberg (c); István Palotás; György Szűcs; Gyula Lázár; Imre Markos; Jenő Vincze; Géza Toldi; Gábor P. Szabó; Pál Teleki. Egypt XI (manager James McCrae): Mustafa Mansour; Ali El-Kaf; Hamidu; Hassan El-Far; Ismail Rafaat; Hassan Raghab; Mohamed Latif; Abdulrahman Fawzi; Mostafa Taha; Mohammed Hassan; Mahmoud Mokhtar (c). XI labels assigned by manager and squad (the page mislabels some blocks). The page prints the Egyptian left-back as Ibrahim Abdel Hamidu Sharli (squad table: Hamidu, no birth)."
+  },
+  {
+    "id": "press-1934-0527-world-cup-switzerland-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-27",
+    "effective": "1934-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0527-world-cup-switzerland-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Round of 16, 27 May 1934, 16:00 local: Switzerland 3-2 Netherlands at Stadio San Siro (Milan), Milan. Referee Ivan Eklind (Sweden); assistant referees Alois Beranek (Austria), Ferruccio Bonivento (Italy); attendance 33,000. Scorers: Switzerland: Kielholz 7, 43; Abegglen 66. Netherlands: Smit 29; Vente 69. Switzerland XI (manager Heinrich Müller, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Frank Séchehaye; Severino Minelli (c); Walter Weiler; Albert Guinchard; Fernand Jaccard; Ernst Hufschmid; Willy von Känel; Raymond Passello; André Abegglen; Joseph Bossi; Leopold Kielholz. Netherlands XI (manager Bob Glendenning): Gejus van der Meulen; Mauk Weber; Sjef van Run; Henk Pellikaan; Wim Anderiesen; Puck van Heel (c); Frank Wels; Leen Vente; Kick Smit; Joop van Nellen; Beb Bakhuys. XI labels assigned by manager and squad (the page mislabels some blocks)."
+  },
+  {
+    "id": "press-1934-0527-world-cup-italy-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-27",
+    "effective": "1934-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0527-world-cup-italy-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Round of 16, 27 May 1934, 16:00 local: Italy 7-1 United States at Stadio Nazionale PNF (Rome), Rome. Referee René Mercet (Switzerland); assistant referees Pedro Escartín (Spain), Bohumil Ženíšek (Czechoslovakia); attendance 25,000. Scorers: Italy: Schiavio 18, 29, 64; Orsi 20, 69; Ferrari 63; Meazza 90. United States: Donelli 57. Italy XI (manager Vittorio Pozzo, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Gianpiero Combi; Virginio Rosetta (c); Luigi Allemandi; Mario Pizziolo; Luis Monti; Luigi Bertolini; Anfilogino Guarisi; Giuseppe Meazza; Giovanni Ferrari; Raimundo Orsi; Angelo Schiavio. United States XI (manager David Gould): Julius Hjulian; Ed Czerkiewicz; George Moorhouse (c); Peter Pietras; Billy Gonsalves; Francis Ryan; Willie McLean; Werner Nilsen; Tom Florie; Walter Dick; Aldo Donelli. XI labels assigned by manager and squad (the page mislabels some blocks). The United States had qualified three days earlier by beating Mexico 4-2 in Rome (24 May 1934)."
+  },
+  {
+    "id": "press-1934-0527-world-cup-czech-republic-romania",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-27",
+    "effective": "1934-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0527-world-cup-czech-republic-romania",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Round of 16, 27 May 1934, 16:00 local: Czechoslovakia 2-1 Romania at Stadio Littorio (Trieste), Trieste. Referee John Langenus (Belgium); assistant referees Giuseppe Scarpi (Italy), Raffaele Scorzoni (Italy); attendance 9,000. Scorers: Czechoslovakia: Puč 50; Nejedlý 67. Romania: Dobay 11. Czechoslovakia XI (manager Karel Petrů, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): František Plánička (c); Ladislav Ženíšek; Josef Čtyřoký; Josef Košťálek; Štefan Čambal; Rudolf Krčil; František Junek; Josef Silný; Oldřich Nejedlý; Antonín Puč; Jiří Sobotka. Romania XI (manager Josef Uridil and Costel Rădulescu): Vilmos Zombori; Emerich Vogl (c); Gheorghe Albu; Vasile Deheleanu; Rudolf Kotormány; József Moravetz; Silviu Bindea; Nicolae Kovács; Iuliu Bodola; Ștefan Dobay; Grațian Sepi. XI labels assigned by manager and squad (the page mislabels some blocks). Czechoslovakia is staged as czech-republic (core has no Czechoslovakia; schema proposal 8)."
+  },
+  {
+    "id": "press-1934-0527-world-cup-sweden-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-27",
+    "effective": "1934-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0527-world-cup-sweden-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Round of 16, 27 May 1934, 16:00 local: Sweden 3-2 Argentina at Stadio Littoriale (Bologna), Bologna. Referee Eugen Braun (Austria); assistant referees Albino Carraro (Italy), Giuseppe Turbiani (Italy); attendance 14,000. Scorers: Sweden: Jonasson 9, 67; Kroon 79. Argentina: Belis 4; Galateo 48. Sweden XI (manager József Nagy, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Anders Rydberg; Nils Axelsson; Sven Andersson; Rune Carlsson; Nils Rosén (c); Ernst Andersson; Gösta Dunker; Ragnar Gustavsson; Tore Keller; Knut Kroon; Sven Jonasson. Argentina XI (manager Felipe Pascucci): Héctor Freschi; Juan Pedevilla; Ernesto Belis; José Nehin; Constantino Urbieta Sosa; Arcadio López; Francisco Rúa; Federico Wilde; Alberto Galateo; Roberto Irañeta; Alfredo Devincenzi (c). XI labels assigned by manager and squad (the page mislabels some blocks)."
+  },
+  {
+    "id": "press-1934-0527-world-cup-austria-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-27",
+    "effective": "1934-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0527-world-cup-austria-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Round of 16, 27 May 1934, 16:00 local: Austria 3-2 a.e.t. France at Stadio Benito Mussolini (Turin), Turin. Referee Johannes van Moorsel (Netherlands); assistant referees Camillo Caironi (Italy), Louis Baert (Belgium); attendance 16,000. Scorers: Austria: Sindelar 44; Schall 93; Bican 109. France: Nicolas 18; Verriest 116 (pen.). Austria XI (manager Hugo Meisl, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Peter Platzer; Franz Cisar; Karl Sesta; Franz Wagner; Josef Smistik (c); Johann Urbanek; Karl Zischek; Josef Bican; Anton Schall; Rudolf Viertl; Matthias Sindelar. France XI (manager George Kimpton): Alex Thépot; Jacques Mairesse; Étienne Mattler; Edmond Delfour; Georges Verriest (c); Noël Liétaer; Fritz Keller; Joseph Alcazar; Roger Rio; Alfred Aston; Jean Nicolas. XI labels assigned by manager and squad (the page mislabels some blocks)."
+  },
+  {
+    "id": "press-1934-0527-world-cup-germany-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-27",
+    "effective": "1934-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0527-world-cup-germany-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Round of 16, 27 May 1934, 16:00 local: Germany 5-2 Belgium at Stadio Giovanni Berta (Florence), Florence. Referee Francesco Mattea (Italy); assistant referees Ermenegildo Melandri (Italy), Jacques Baert (France); attendance 8,000. Scorers: Germany: Kobierski 25; Siffling 49; Conen 66, 70, 87. Belgium: Voorhoof 29, 43. Germany XI (manager Otto Nerz, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Willibald Kreß; Sigmund Haringer; Hans Schwartz; Paul Janes; Fritz Szepan (c); Paul Zielinski; Ernst Lehner; Karl Hohmann; Otto Siffling; Stanislaus Kobierski; Edmund Conen. Belgium XI (manager Hector Goetinck): André Vandewyer; Philibert Smellinckx; Constant Joacim; Frans Peeraer; Félix Welkenhuysen (c); Jean Claessens; François Devries; Bernard Voorhoof; Laurent Grimmonprez; Albert Heremans; Jean Capelle. XI labels assigned by manager and squad (the page mislabels some blocks)."
+  },
+  {
+    "id": "press-1934-0531-world-cup-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-31",
+    "effective": "1934-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0531-world-cup-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Quarter-final, 31 May 1934, 16:30 local: Austria 2-1 Hungary at Stadio Littoriale (Bologna), Bologna. Referee Francesco Mattea (Italy); assistant referees not printed on the page read; attendance 23,000. Scorers: Austria: Horvath 8; Zischek 51. Hungary: Sárosi 60 (pen.). Austria XI (manager Hugo Meisl, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Peter Platzer; Franz Cisar; Karl Sesta; Franz Wagner; Josef Smistik (c); Johann Urbanek; Karl Zischek; Josef Bican; Johann Horvath; Rudolf Viertl; Matthias Sindelar. Hungary XI (manager Ödön Nádas): Antal Szabó; József Vágó; László Sternberg (c); István Palotás; György Szűcs; Antal Szalay; Imre Markos; István Avar; Géza Toldi; Tibor Kemény; György Sárosi. XI labels assigned by manager and squad (the page mislabels some blocks). Assistant referees not printed on the page read. The Hungary XI is assembled from two page chunks (goalkeeper and right-back from the first, the rest from the second)."
+  },
+  {
+    "id": "press-1934-0531-world-cup-italy-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-31",
+    "effective": "1934-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0531-world-cup-italy-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Quarter-final, 31 May 1934, 16:30 local: Italy 1-1 a.e.t. Spain at Stadio Giovanni Berta (Florence), Florence. Referee Louis Baert (Belgium); assistant referees Pedro Escartín (Spain), Alfred Birlem (Germany); attendance 35,000. Scorers: Italy: Ferrari 44. Spain: Regueiro 30. Italy XI (manager Vittorio Pozzo, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Gianpiero Combi (c); Eraldo Monzeglio; Luigi Allemandi; Mario Pizziolo; Luis Monti; Armando Castellazzi; Enrique Guaita; Giuseppe Meazza; Giovanni Ferrari; Raimundo Orsi; Angelo Schiavio. Spain XI (manager Amadeo García): Ricardo Zamora (c); Ciriaco; Jacinto Quincoces; Leonardo Cilaurren; José Muguerza; Fede; Lafuente; José Iraragorri; Luis Regueiro; Guillermo Gorostiza; Isidro Lángara. XI labels assigned by manager and squad (the page mislabels some blocks). Drawn after extra time; replayed the next day."
+  },
+  {
+    "id": "press-1934-0531-world-cup-germany-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-31",
+    "effective": "1934-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0531-world-cup-germany-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Quarter-final, 31 May 1934, 16:30 local: Germany 2-1 Sweden at Stadio San Siro (Milan), Milan. Referee Rinaldo Barlassina (Italy); assistant referees René Mercet (Switzerland), Johannes van Moorsel (Netherlands); attendance 3,000. Scorers: Germany: Hohmann 60, 63. Sweden: Dunker 82. Germany XI (manager Otto Nerz, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Willibald Kreß; Sigmund Haringer; Willy Busch; Rudolf Gramlich; Fritz Szepan (c); Paul Zielinski; Ernst Lehner; Karl Hohmann; Otto Siffling; Stanislaus Kobierski; Edmund Conen. Sweden XI (manager József Nagy): Anders Rydberg; Nils Axelsson; Sven Andersson; Rune Carlsson; Nils Rosén (c); Ernst Andersson; Gösta Dunker; Ragnar Gustavsson; Tore Keller; Knut Kroon; Sven Jonasson. XI labels assigned by manager and squad (the page mislabels some blocks)."
+  },
+  {
+    "id": "press-1934-0531-world-cup-czech-republic-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-31",
+    "effective": "1934-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0531-world-cup-czech-republic-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Quarter-final, 31 May 1934, 16:30 local: Czechoslovakia 3-2 Switzerland at Stadio Benito Mussolini (Turin), Turin. Referee Alois Beranek (Austria); assistant referees Youssuf Mohamed (Egypt), Jacques Baert (France); attendance 12,000. Scorers: Czechoslovakia: Svoboda 24; Sobotka 49; Nejedlý 82. Switzerland: Kielholz 18; Jäggi 78. Czechoslovakia XI (manager Karel Petrů, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): František Plánička (c); Ladislav Ženíšek; Josef Čtyřoký; Josef Košťálek; Štefan Čambal; Rudolf Krčil; František Junek; František Svoboda; Oldřich Nejedlý; Antonín Puč; Jiří Sobotka. Switzerland XI (manager Heinrich Müller): Frank Séchehaye; Severino Minelli (c); Walter Weiler; Albert Guinchard; Fernand Jaccard; Ernst Hufschmid; Willy von Känel; Willy Jäggi; André Abegglen; Alfred Jäck; Leopold Kielholz. XI labels assigned by manager and squad (the page mislabels some blocks). Czechoslovakia is staged as czech-republic (core has no Czechoslovakia; schema proposal 8)."
+  },
+  {
+    "id": "press-1934-0601-world-cup-italy-spain-replay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-06-01",
+    "effective": "1934-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0601-world-cup-italy-spain-replay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Quarter-final replay, 1 June 1934, 16:30 local: Italy 1-0 Spain at Stadio Giovanni Berta (Florence), Florence. Referee René Mercet (Switzerland); assistant referees Bohumil Ženíšek (Czechoslovakia), Mihály Ivanicsics (Hungary); attendance 43,000. Scorers: Italy: Meazza 11. Italy XI (manager Vittorio Pozzo, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Gianpiero Combi (c); Eraldo Monzeglio; Luigi Allemandi; Attilio Ferraris; Luis Monti; Luigi Bertolini; Enrique Guaita; Giuseppe Meazza; Attilio Demaria; Raimundo Orsi; Felice Borel. Spain XI (manager Amadeo García): Juan José Nogués; Ramón Zabalo; Jacinto Quincoces (c); Leonardo Cilaurren; José Muguerza; Simón Lecue; Martí Ventolrà; Luis Regueiro; Chacho; Crisant Bosch; Campanal I. XI labels assigned by manager and squad (the page mislabels some blocks). Italy made four changes and Spain seven from the first match (Zamora, injured, replaced by Nogués). Replay of the 1-1 draw of 31 May."
+  },
+  {
+    "id": "press-1934-0603-world-cup-italy-austria-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-06-03",
+    "effective": "1934-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0603-world-cup-italy-austria-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Semi-final, 3 June 1934, 16:30 local: Italy 1-0 Austria at Stadio San Siro (Milan), Milan. Referee Ivan Eklind (Sweden); assistant referees Louis Baert (Belgium), Bohumil Ženíšek (Czechoslovakia); attendance 35,000. Scorers: Italy: Guaita 19. Italy XI (manager Vittorio Pozzo, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Gianpiero Combi (c); Eraldo Monzeglio; Luigi Allemandi; Attilio Ferraris; Luis Monti; Luigi Bertolini; Enrique Guaita; Giuseppe Meazza; Giovanni Ferrari; Raimundo Orsi; Angelo Schiavio. Austria XI (manager Hugo Meisl): Peter Platzer; Franz Cisar; Karl Sesta; Franz Wagner; Josef Smistik (c); Johann Urbanek; Karl Zischek; Josef Bican; Anton Schall; Rudolf Viertl; Matthias Sindelar. XI labels assigned by manager and squad (the page mislabels some blocks). Enrique Guaita, Argentine-born, scored the only goal."
+  },
+  {
+    "id": "press-1934-0603-world-cup-czech-republic-germany-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-06-03",
+    "effective": "1934-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0603-world-cup-czech-republic-germany-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Semi-final, 3 June 1934, 16:30 local: Czechoslovakia 3-1 Germany at Stadio Nazionale PNF (Rome), Rome. Referee Rinaldo Barlassina (Italy); assistant referees Alois Beranek (Austria), Pedro Escartín (Spain); attendance 15,000. Scorers: Czechoslovakia: Nejedlý 21, 69, 80. Germany: Noack 62. Czechoslovakia XI (manager Karel Petrů, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): František Plánička (c); Jaroslav Burgr; Josef Čtyřoký; Josef Košťálek; Štefan Čambal; Rudolf Krčil; František Junek; František Svoboda; Oldřich Nejedlý; Antonín Puč; Jiří Sobotka. Germany XI (manager Otto Nerz): Willibald Kreß; Willy Busch; Sigmund Haringer; Paul Zielinski; Fritz Szepan (c); Jakob Bender; Ernst Lehner; Otto Siffling; Rudolf Noack; Stanislaus Kobierski; Edmund Conen. XI labels assigned by manager and squad (the page mislabels some blocks). Czechoslovakia is staged as czech-republic (core has no Czechoslovakia; schema proposal 8)."
+  },
+  {
+    "id": "press-1934-0607-world-cup-germany-austria-third-place",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-06-07",
+    "effective": "1934-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0607-world-cup-germany-austria-third-place",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Third-place match, 7 June 1934, 18:00 local: Germany 3-2 Austria at Stadio Giorgio Ascarelli (Naples), Naples. Referee Albino Carraro (Italy); assistant referees Camillo Caironi (Italy), Pedro Escartín (Spain); attendance 7,000. Scorers: Germany: Lehner 1, 42; Conen 27. Austria: Horvath 28; Sesta 54. Germany XI (manager Otto Nerz, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Hans Jakob; Paul Janes; Willy Busch; Paul Zielinski; Reinhold Münzenberg; Jakob Bender; Ernst Lehner; Otto Siffling; Fritz Szepan (c); Matthias Heidemann; Edmund Conen. Austria XI (manager Hugo Meisl): Peter Platzer; Franz Cisar; Karl Sesta; Franz Wagner; Josef Smistik (c); Johann Urbanek; Karl Zischek; Georg Braun; Johann Horvath; Rudolf Viertl; Josef Bican. XI labels assigned by manager and squad (the page mislabels some blocks). Germany won the bronze medal; the Naples stadium had been renamed Stadio Partenopeo by the Fascist party in 1934 (removing the name of the Napoli club president Giorgio Ascarelli, because of his Jewish heritage, per the stadium page)."
+  },
+  {
+    "id": "press-1934-0610-world-cup-italy-czech-republic-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-06-10",
+    "effective": "1934-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0610-world-cup-italy-czech-republic-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-120: 1934 FIFA World Cup, Final, 10 June 1934, 15:30 local: Italy 2-1 a.e.t. Czechoslovakia at Stadio Nazionale PNF (Rome), Rome. Referee Ivan Eklind (Sweden); assistant referees Louis Baert (Belgium), Mihály Ivanicsics (Hungary); attendance 55,000. Scorers: Czechoslovakia: Puč 71. Italy: Orsi 81, Schiavio 95. Czechoslovakia led 1-0 until the 81st minute; Italy won in extra time. Italy XI (manager Vittorio Pozzo, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Gianpiero Combi (c); Eraldo Monzeglio; Luigi Allemandi; Attilio Ferraris; Luis Monti; Luigi Bertolini; Enrique Guaita; Giuseppe Meazza; Giovanni Ferrari; Raimundo Orsi; Angelo Schiavio. Czechoslovakia XI (manager Karel Petrů): František Plánička (c); Ladislav Ženíšek; Josef Čtyřoký; Josef Košťálek; Štefan Čambal; Rudolf Krčil; František Junek; František Svoboda; Oldřich Nejedlý; Antonín Puč; Jiří Sobotka. XI labels assigned by manager and squad (the page mislabels some blocks). Czechoslovakia is staged as czech-republic (core has no Czechoslovakia; schema proposal 8). Italy won the World Cup at home. The oriundi Monti, Orsi, Guaita (and Demaría and Guarisi in the squad) played for Italy."
+  },
+  {
+    "id": "press-1932-1009-fifa-awards-1934-world-cup-to-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1932-10-09",
+    "effective": "1932-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1932-1009-fifa-awards-1934-world-cup-to-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-120: FIFA chose Italy to host the second World Cup at a meeting in Stockholm on 9 October 1932; the page calls it an executive-committee decision rather than a congress vote (the committee met eight times over the process). Italy was preferred to Sweden; the Italian government assigned a budget of 3.5 million lire. Eight cities and eight grounds were used: Bologna (Littoriale), Florence (Giovanni Berta), Genoa (Luigi Ferraris), Milan (San Siro), Naples (Giorgio Ascarelli), Rome (Nazionale PNF), Trieste (Littorio), Turin (Benito Mussolini)."
+  },
+  {
+    "id": "press-1933-0611-world-cup-qualifying-begins-uruguay-boycott",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1933-06-11",
+    "effective": "1933-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "uruguay",
+        "sweden",
+        "argentina",
+        "brazil",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1933-0611-world-cup-qualifying-begins-uruguay-boycott",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_qualification",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup"
+    ],
+    "notes": "R-120: Qualifying for the 1934 World Cup began with Sweden 6-2 Estonia in Stockholm on 11 June 1933. 32 teams entered (a 16-team finals); Italy, as host, still had to qualify, the only host in World Cup history to do so. Uruguay, the 1930 champion, refused to defend its title (many European nations had skipped the 1930 tournament in Uruguay). Chile, Peru and Turkey withdrew before qualifying began, which gave Argentina and Brazil byes into the finals; Greece, Bulgaria and Poland withdrew part-way. The 16 finalists: Sweden, Spain, Italy, Hungary, Austria, Czechoslovakia, Switzerland, Romania, Netherlands, Belgium, Germany, France, Brazil, Argentina, Egypt, United States. Notable ties: Spain 9-0 Portugal (Madrid, 11 March 1934) and 2-1 in Lisbon (18 March); Italy 4-0 Greece (Milan, 25 March 1934), Greece declined the return; Irish Free State 4-4 Belgium (Dublin, 25 February 1934), Belgium through on goal average; Egypt 7-1 and 4-1 against Mandatory Palestine (11-2 aggregate); Germany 9-1 Luxembourg and France 6-1 Luxembourg (March-April 1934); last qualifier United States 4-2 Mexico in Rome on 24 May 1934, three days before the finals because the US entry came late. Czechoslovakia is staged as czech-republic."
+  },
+  {
+    "id": "press-1934-0610-world-cup-italy-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-06-10",
+    "effective": "1934-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "czech-republic",
+        "germany",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0610-world-cup-italy-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_knockout_stage"
+    ],
+    "notes": "R-120: Second FIFA World Cup, Italy, 27 May - 10 June 1934: 16 teams in a straight knock-out (round of 16 on 27 May, quarter-finals 31 May, one replay, semi-finals 3 June, third place 7 June, final 10 June), 17 matches in eight cities. Italy beat Czechoslovakia 2-1 after extra time in the final at the Stadio Nazionale PNF, Rome (Puč 71 for Czechoslovakia, Orsi 81 and Schiavio 95), before 55,000; coach Vittorio Pozzo. Germany beat Austria 3-2 for third place. Italy needed a replay to beat Spain (1-1 a.e.t. on 31 May, 1-0 on 1 June). Italy's side included the Argentine-born oriundi Luis Monti, Raimundo Orsi, Enrique Guaita and Attilio Demaría. Political context: the tournament was staged under Mussolini's Fascist government, and the page reports later allegations (presented as allegations, not established fact) that the regime influenced referees. Uruguay (holders) and the British Home Nations did not take part."
+  },
+  {
+    "id": "press-1934-0524-world-cup-qualifier-united-states-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-05-24",
+    "effective": "1934-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states",
+        "mexico",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1934-0524-world-cup-qualifier-united-states-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-120: The last World Cup qualifier, United States 4-2 Mexico, played in Rome on 24 May 1934, three days before the finals began, because the US entry was submitted late; the winner went straight into the round of 16 against Italy (27 May). Source qualifying page (match details not read beyond the score)."
+  },
+  {
+    "id": "press-1936-0803-olympics-football-italy-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-03",
+    "effective": "1936-08-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0803-olympics-football-italy-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, First round, 3 August 1936: Italy 1-0 United States at Poststadion (Berlin), Berlin. Referee Carl Weingartner (Germany); attendance 9,000. Scorers: Italy: Frossi 58. The page gives no line-ups for this match. The page notes an Italian player-protest incident involving referee Weingartner, which allowed Piccini to stay on the pitch."
+  },
+  {
+    "id": "press-1936-0803-olympics-football-norway-turkey",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-03",
+    "effective": "1936-08-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0803-olympics-football-norway-turkey",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, First round, 3 August 1936: Norway 4-0 Turkey at Mommsenstadion (Berlin), Berlin. Referee Giuseppe Scarpi (Italy); attendance 8,000. Scorers: Norway: Martinsen 30, 70; Brustad 53; Kvammen 80. The page gives no line-ups for this match."
+  },
+  {
+    "id": "press-1936-0804-olympics-football-japan-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-04",
+    "effective": "1936-08-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0804-olympics-football-japan-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, First round, 4 August 1936: Japan 3-2 Sweden at Stadion am Gesundbrunnen (Hertha-BSC-Platz), Berlin. Referee Wilhelm Peters (Germany); attendance 5,000. Scorers: Japan: Kawamoto 49, Ukon 62, Matsunaga 85. Sweden: Persson 24, 37. The page gives no line-ups for this match. Japan came from 0-2 down."
+  },
+  {
+    "id": "press-1936-0804-olympics-football-germany-luxembourg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-04",
+    "effective": "1936-08-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0804-olympics-football-germany-luxembourg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, First round, 4 August 1936: Germany 9-0 Luxembourg at Poststadion (Berlin), Berlin. Referee Pál von Hertzka (Hungary); attendance 12,000. Scorers: Germany: Urban 16, 54, 75; Simetsreiter 32, 48, 74; Gauchel 49, 89; Elbern 76. The page gives no line-ups for this match."
+  },
+  {
+    "id": "press-1936-0805-olympics-football-poland-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-05",
+    "effective": "1936-08-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0805-olympics-football-poland-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, First round, 5 August 1936: Poland 3-0 Hungary at Poststadion (Berlin), Berlin. Referee Raffaele Scorzoni (Italy); attendance 5,000. Scorers: Poland: Gad 12, 27; Wodarz 88. The page gives no line-ups for this match."
+  },
+  {
+    "id": "press-1936-0805-olympics-football-austria-egypt",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-05",
+    "effective": "1936-08-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0805-olympics-football-austria-egypt",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, First round, 5 August 1936: Austria 3-1 Egypt at Mommsenstadion (Berlin), Berlin. Referee Arthur James Jewell (Great Britain); attendance 6,000. Scorers: Austria: Steinmetz 4, 65; Laudon 7. Egypt: Sakr 85. The page gives no line-ups for this match."
+  },
+  {
+    "id": "press-1936-0806-olympics-football-peru-finland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-06",
+    "effective": "1936-08-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "finland",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0806-olympics-football-peru-finland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, First round, 6 August 1936: Peru 7-3 Finland at Stadion am Gesundbrunnen (Hertha-BSC-Platz), Berlin. Referee Rinaldo Barlassina (Italy); attendance 2,500. Scorers: Peru: Fernández 17, 33, 47, 49, 70; Villanueva 21, 67. Finland: Kanerva 42 (pen.), Grönlund 75, Larvo 80. The page gives no line-ups for this match."
+  },
+  {
+    "id": "press-1936-0806-olympics-football-england-china",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-06",
+    "effective": "1936-08-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0806-olympics-football-england-china",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, First round, 6 August 1936: Great Britain 2-0 China at Mommsenstadion (Berlin), Berlin. Referee Helmut Fink (Germany); attendance 8,000. Scorers: Great Britain: Dodds 55; Finch 65. The page gives no line-ups for this match. Great Britain is entered under England in the scope (no Great Britain country exists)."
+  },
+  {
+    "id": "press-1936-0807-olympics-football-italy-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-07",
+    "effective": "1936-08-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0807-olympics-football-italy-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, Quarter-final, 7 August 1936: Italy 8-0 Japan at Mommsenstadion (Berlin), Berlin. Referee Otto Ohlsson (Sweden); attendance 8,000. Scorers: Italy: Frossi 14, 75, 80; Biagi 32, 57, 81, 82; Cappelli 89. The page gives no line-ups for this match."
+  },
+  {
+    "id": "press-1936-0807-olympics-football-germany-norway",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-07",
+    "effective": "1936-08-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0807-olympics-football-germany-norway",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, Quarter-final, 7 August 1936: Germany 0-2 Norway at Poststadion (Berlin), Berlin. Referee Arthur Willoughby Barton (Great Britain); attendance 55,000. Scorers: Norway: Isaksen 7, 83. The page gives no line-ups for this match. Hitler and other Nazi leaders attended (Poststadion page); coach Otto Nerz was dismissed afterwards and replaced by Sepp Herberger."
+  },
+  {
+    "id": "press-1936-0808-olympics-football-poland-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-08",
+    "effective": "1936-08-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0808-olympics-football-poland-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, Quarter-final, 8 August 1936: Poland 5-4 Great Britain at Poststadion (Berlin), Berlin. Referee Rudolf Eklow (Sweden); attendance 6,000. Scorers: Poland: Gad 33; Wodarz 43, 48, 53; Piec 56. Great Britain: Clements 26; Shearer 71; Joy 78, 80. The page gives no line-ups for this match. Bernard Joy scored twice for Great Britain. Great Britain is entered under England in the scope."
+  },
+  {
+    "id": "press-1936-0808-olympics-football-peru-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-08",
+    "effective": "1936-08-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0808-olympics-football-peru-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, Quarter-final, 8 August 1936: Peru 4-2 a.e.t. (later annulled) Austria at Stadion am Gesundbrunnen (Hertha-BSC-Platz), Berlin. Referee Thoralf Kristiansen (Norway); attendance 5,000. Scorers: Austria: Werginz 23; Steinmetz 37. Peru: Alcalde 75; Villanueva 81, 117; Fernández 119. Level at 2-2 after 90 minutes by the goal times. The page gives no line-ups for this match. The page also says Peru \"scored\" five goals in extra time, three disallowed, and won 4-2 (its table lists four Peru goals, so the page is not consistent). The match was annulled and awarded to Austria: see the separate walkover event."
+  },
+  {
+    "id": "press-1936-0810-olympics-football-norway-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-10",
+    "effective": "1936-08-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0810-olympics-football-norway-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, Semi-final, 10 August 1936: Norway 1-2 a.e.t. Italy at Olympiastadion (Berlin), Berlin. Referee Pál von Hertzka (Hungary); attendance 95,000. Scorers: Norway: Brustad 58. Italy: Negro 15, Frossi 96. The page gives no line-ups for this match. The prose on the page conflicts with the match box on scorers; the match box is used."
+  },
+  {
+    "id": "press-1936-0811-olympics-football-austria-poland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-11",
+    "effective": "1936-08-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0811-olympics-football-austria-poland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, Semi-final, 11 August 1936: Austria 3-1 Poland at Olympiastadion (Berlin), Berlin. Referee Arthur Willoughby Barton (Great Britain); attendance 82,000. Scorers: Austria: Kainberger 14, Laudon 55, Mandl 88. Poland: Gad 73. The page gives no line-ups for this match. The page also cites an Austrian report of about 90,000; its prose and match box differ on scorer numbers (match box used)."
+  },
+  {
+    "id": "press-1936-0813-olympics-football-norway-poland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-13",
+    "effective": "1936-08-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0813-olympics-football-norway-poland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, Bronze-medal match, 13 August 1936: Norway 3-2 Poland at Olympiastadion (Berlin), Berlin. Referee Alfred Birlem (Germany); attendance 95,000. Scorers: Norway: Brustad 15, 21, 84. Poland: Wodarz 5, Peterek 24 (pen.). The page gives no line-ups for this match. Norway won bronze; Poland finished fourth."
+  },
+  {
+    "id": "press-1936-0815-olympics-football-italy-austria-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-15",
+    "effective": "1936-08-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0815-olympics-football-italy-austria-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics",
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football, gold-medal match, 15 August 1936, 16:00, Olympiastadion: Italy 2-1 Austria after extra time (Frossi 70 and 92 for Italy; Kainberger 79 for Austria, the goal is debated: some Austrian papers credited Fuchsberger with Kainberger assisting). Referee Peco Bauwens (Germany); attendance 85,000. Italy XI (manager Vittorio Pozzo, order GK, RB, LB, RH, CH, LH, OR, IR, CF, IL, OL as printed): Bruno Venturini; Alfredo Foni; Pietro Rava; Giuseppe Baldo; Achille Piccini; Ugo Locatelli; Annibale Frossi; Libero Marchini; Sergio Bertoni; Carlo Biagi; Francesco Gabriotti. Austria XI (manager Jimmy Hogan): Eduard Kainberger; Ernst Künz; Martin Kargl; Anton Krenn; Karl Wahlmüller; Max Hofmeister; Walter Werginz; Adolf Laudon; Klement Steinmetz; Karl Kainberger; Franz Fuchsberger."
+  },
+  {
+    "id": "press-1936-0811-olympics-football-peru-austria-walkover",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-10",
+    "effective": "1936-08-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "austria",
+        "colombia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0811-olympics-football-peru-austria-walkover",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: The Peru-Austria affair. Peru beat Austria 4-2 after extra time in the quarter-final of 8 August 1936 (level 2-2 after 90 minutes by the goal times; the page also says Peru \"scored\" five goals in extra time, three disallowed, which does not match its match table). Austria demanded a rematch on the grounds that Peruvian fans had stormed the field (a spectator was said to hold a revolver). The page says the Olympic Committee and FIFA sided with the Austrians; the replay was scheduled behind closed doors for 10 August and rescheduled for 11 August (the date used here; the decision date is not given). Peru \"attempted to go to the assigned meeting but were delayed by a German parade\", its defence was never heard, and the match is recorded as a walkover for Austria. In protest the complete Olympic delegations of Peru and Colombia left Germany; Argentina, Chile, Uruguay and Mexico voiced solidarity and protests followed in Peru. What exactly happened remains unclear. Austria went on to beat Poland 3-1 in the semi-final and lost the final to Italy."
+  },
+  {
+    "id": "press-1936-0815-olympics-football-italy-gold",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-08-15",
+    "effective": "1936-08-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "austria",
+        "norway",
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1936-0815-olympics-football-italy-gold",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+    ],
+    "notes": "R-120: 1936 Berlin Olympic football tournament, 3-15 August 1936: 16 teams in a single-elimination bracket (first round, quarter-finals, semi-finals, bronze match, final), 16 matches and 78 goals before 507,469 spectators in four Berlin grounds (Olympiastadion, Poststadion, Hertha-BSC-Platz and Mommsenstadion). Medals: Italy gold, Austria silver, Norway bronze, Poland fourth. Italy won every match (1-0 United States, 8-0 Japan, 2-1 a.e.t. Norway, 2-1 a.e.t. Austria); coach Vittorio Pozzo, who had won the 1934 World Cup. France and the Dutch federation did not send teams (the page attributes this to disputes over amateur rules)."
   }
 ]

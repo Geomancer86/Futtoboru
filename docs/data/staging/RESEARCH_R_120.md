@@ -27,3 +27,15 @@ Every 1934 match carries both XIs (page order GK, RB, LB, RH, CH, LH, OR, IR, IL
 1. Clubs for the 1934/1936 men: Roma, Fiorentina, Napoli, Servette, Zamalek, Al Ahly, Ripensia Timisoara, Sport Boys, Lyn, Ruch Chorzow.
 2. 1938 World Cup (France) with the same method (Italy's second title, Pozzo, Leonidas).
 3. 1936 Olympic line-ups for the earlier rounds (Poland v Great Britain 5-4, Peru 7-3 Finland) via Polish/Norwegian Wikipedia pages.
+
+## Fold (R-120, 2026-12-02)
+- `incoming/R-120/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 39 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 394 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1934/squads.json`: 50 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1936/squads.json`: 17 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
