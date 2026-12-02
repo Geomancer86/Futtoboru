@@ -46,6 +46,7 @@ public class PreferencesManager {
 	public static final String GAME_STOP_PREF = "game.stop.";
 	/** MD-02c: the match feed level, "KEY", "EXTENDED" (default) or "FULL" (MatchEventLevel names) */
 	public static final String GAME_FEED_LEVEL_PREF = "game.feed_level";
+	public static final String GAME_LABEL_MODE_PREF = "game.label_mode";
 
 	// SOUND SETTINGS
 	public static final String SETTINGS_MASTER_SOUND_LEVEL_PREF = "settings.master_sound_level";
@@ -251,6 +252,19 @@ public class PreferencesManager {
 
 		com.rndmodgames.futtoboru.system.GameOptions.setFeedLevel(level);
 		updateUserPreference(GAME_FEED_LEVEL_PREF, com.rndmodgames.futtoboru.system.GameOptions.feedLevel().name());
+	}
+
+	/** MD-02b: the saved name-label mode of the watched match; BALL when none or unknown */
+	public com.rndmodgames.futtoboru.match.ecs.view.LabelPass.Mode getLabelMode() {
+
+		return com.rndmodgames.futtoboru.match.ecs.view.LabelPass.Mode.parse(prefs.getString(GAME_LABEL_MODE_PREF, null));
+	}
+
+	/** MD-02b: saves the name-label mode and applies it at once */
+	public void updateLabelMode(com.rndmodgames.futtoboru.match.ecs.view.LabelPass.Mode mode) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setLabelMode(mode);
+		updateUserPreference(GAME_LABEL_MODE_PREF, com.rndmodgames.futtoboru.system.GameOptions.labelMode().name());
 	}
 
 	/**

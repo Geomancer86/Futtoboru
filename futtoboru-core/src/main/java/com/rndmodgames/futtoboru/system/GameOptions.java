@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.Signings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel;
+import com.rndmodgames.futtoboru.match.ecs.view.LabelPass;
 
 /**
  * DESK-01d: the player's gameplay options, global (not per save, like the other settings): which kinds of letter stop
@@ -39,7 +40,19 @@ public final class GameOptions {
     public static final MatchEventLevel DEFAULT_FEED_LEVEL = MatchEventLevel.EXTENDED;
     private static MatchEventLevel feedLevel = DEFAULT_FEED_LEVEL;
 
+    /** MD-02b: which name labels the watched match shows; the ball carrier by default */
+    private static LabelPass.Mode labelMode = LabelPass.Mode.BALL;
+
     private GameOptions() {
+    }
+
+    public static LabelPass.Mode labelMode() {
+        return labelMode;
+    }
+
+    /** MD-02b: null keeps the default */
+    public static void setLabelMode(LabelPass.Mode mode) {
+        labelMode = mode == null ? LabelPass.Mode.BALL : mode;
     }
 
     public static boolean showFigures() {
@@ -131,6 +144,7 @@ public final class GameOptions {
         }
         showFigures = preferences.getShowFigures();
         feedLevel = preferences.getFeedLevel();
+        labelMode = preferences.getLabelMode();
         for (StopRule rule : StopRule.values()) {
             setStop(rule, preferences.getStopRule(rule.id()));
         }
@@ -140,6 +154,7 @@ public final class GameOptions {
     public static void reset() {
         showFigures = false;
         feedLevel = DEFAULT_FEED_LEVEL;
+        labelMode = LabelPass.Mode.BALL;
         STOPS.addAll(EnumSet.allOf(StopRule.class));
     }
 }

@@ -42,6 +42,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams;
 import com.rndmodgames.futtoboru.match.ecs.view.ActorLabels;
 import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
+import com.rndmodgames.futtoboru.match.ecs.view.LabelPass;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
 import com.rndmodgames.futtoboru.match.ecs.view.PitchArt;
 import com.rndmodgames.futtoboru.match.ecs.view.PreMatchScene;
@@ -51,7 +52,6 @@ import com.rndmodgames.futtoboru.match.ecs.view.ViewerClock;
 import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
-import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
 import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -137,6 +137,8 @@ public final class MatchWatchView {
     /** MD-02e: whether the match was paused before the live stats opened (closing them gives that back) */
     private boolean pausedBeforeStats;
     private final VisTextButton statsButton;
+    /** MD-02b: cycles the name labels (key L) */
+    private final VisTextButton labelsButton = new VisTextButton("");
     /** MD-02c: the feed level buttons key / extended / full, in MatchEventLevel order */
     private final java.util.List<VisTextButton> feedButtons = new java.util.ArrayList<>();
     /** MD-02a: the scoreboard strip over the pitch */
@@ -181,8 +183,10 @@ public final class MatchWatchView {
         PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
         frame = new ViewFrame(GraphicsQuality.load());
         frame.setPitch(pitch, PitchArt.Style.of1888(), fixture.matchKey().hashCode());
-        frame.setSprites(new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, homeClub.getDataId(),
-                awayClub.getDataId()));
+        IndexActorSprites sprites = new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, homeClub.getDataId(),
+                awayClub.getDataId());
+        frame.setSprites(sprites);
+        frame.setLabelMode(GameOptions.labelMode());
         batch = new SpriteBatch(4000);
         frame.setBatch(batch);
         viewer = new MatchViewer(live.world(), frame, new ViewerClock(live.world().tickSeconds()), this::step);
@@ -197,9 +201,9 @@ public final class MatchWatchView {
         statsButton = new VisTextButton(LanguageModLoader.getValue("watch_stats"));
         scroll = new VisScrollPane(lines);
         stage.addActor(buildLayout());
-        java.time.LocalDate day = match.getMatchDateTime() == null ? null : match.getMatchDateTime().toLocalDate();
-        scoreboard = new Scoreboard(homeClub.getName(), MatchPreviewScreenTable.kitColour(homeClub, day),
-                awayClub.getName(), MatchPreviewScreenTable.kitColour(awayClub, day));
+        // MD-02b: the chips show the shirts the pitch draws, after the kit-clash rule
+        scoreboard = new Scoreboard(homeClub.getName(), Scoreboard.chipColour(sprites.shirtColour(0)),
+                awayClub.getName(), Scoreboard.chipColour(sprites.shirtColour(1)));
         stage.addActor(scoreboard);
         buildBanner();
         intro = buildIntro(game);
@@ -427,6 +431,28 @@ public final class MatchWatchView {
         Log.info(Log.UI_MATCH, "MatchWatchView", "feed level " + text.level());
     }
 
+    /** MD-02b: the name labels on the pitch, ball carrier / every man / none (key L); remembered in the game options. */
+    void cycleLabels() {
+        LabelPass.Mode mode = frame.labelMode().next();
+        frame.setLabelMode(mode);
+        labelsButton.setText(labelsText(mode));
+        if (preferences != null) {
+            preferences.updateLabelMode(mode);
+        } else {
+            GameOptions.setLabelMode(mode);
+        }
+        Log.info(Log.UI_MATCH, "MatchWatchView", "labels " + mode);
+    }
+
+    /** "Names: ball (L)" */
+    static String labelsText(LabelPass.Mode mode) {
+        return LanguageModLoader.getValue(switch (mode) {
+            case ALL -> "watch_labels_all";
+            case OFF -> "watch_labels_off";
+            default -> "watch_labels_ball";
+        });
+    }
+
     /** F-01: the manager's orders for his side: shape, style and an instruction; they bite at the next dead ball. */
     private VisTable orders() {
         VisTable t = new VisTable(true);
@@ -518,6 +544,14 @@ public final class MatchWatchView {
             }
         });
         controls.add(statsButton).colspan(4).growX().row();
+        labelsButton.setText(labelsText(frame.labelMode()));
+        labelsButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                cycleLabels();
+            }
+        });
+        controls.add(labelsButton).colspan(4).growX().row();
         controls.add(skipButton).colspan(4).growX().row();
         resultButton.setVisible(false);
         resultButton.addListener(new ChangeListener() {
@@ -742,6 +776,9 @@ public final class MatchWatchView {
                     return true;
                 case Input.Keys.S:
                     toggleStats();
+                    return true;
+                case Input.Keys.L:
+                    cycleLabels();
                     return true;
                 case Input.Keys.ESCAPE:
                     if (viewer.replaying()) {

@@ -53,6 +53,10 @@ public final class ViewFrame implements FrameContext {
     private final PoseCues cues = new PoseCues();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
     private ActorLabels.Names names;
+    private LabelPass.Mode labelMode = LabelPass.Mode.BALL;
+    /** side colours when the sprites know no shirt (placeholders, the debug viewer) */
+    static final int FALLBACK_HOME = KitColours.NEUTRAL_LIGHT;
+    static final int FALLBACK_AWAY = 0x963430;
     private PreMatchScene intro;
     private double pointerX = Double.NaN;
     private double pointerY = Double.NaN;
@@ -201,6 +205,24 @@ public final class ViewFrame implements FrameContext {
 
     public void setNames(ActorLabels.Names names) {
         this.names = names;
+    }
+
+    /** MD-02b: which surname labels show (the ball carrier by default). */
+    public LabelPass.Mode labelMode() {
+        return labelMode;
+    }
+
+    public void setLabelMode(LabelPass.Mode mode) {
+        this.labelMode = mode == null ? LabelPass.Mode.BALL : mode;
+    }
+
+    /**
+     * MD-02b: the colour (0xRRGGBB) of a side on the pitch, team 0 home and 1 away: the shirt the sprites draw after
+     * the clash rule, or a fixed pair of fallbacks (cream and red) when the sprites do not know it.
+     */
+    public int sideColour(int team) {
+        int c = sprites.shirtColour(team);
+        return c >= 0 ? c : (team == 0 ? FALLBACK_HOME : FALLBACK_AWAY);
     }
 
     /** The pointer over the view, art pixels (origin bottom left); NaN when it is not over it. */

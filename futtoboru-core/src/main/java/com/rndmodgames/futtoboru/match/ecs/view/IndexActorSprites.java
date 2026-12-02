@@ -28,7 +28,8 @@ import com.rndmodgames.futtoboru.ui.gfx.atlas.RuntimeAtlas;
  * <li><b>Direction</b> ({@link #direction(double)}): from the body's facing, else the motion, else toward the ball;
  * 8 directions, 0 = S (camera).</li>
  * <li><b>Kits</b>: one sheet per side from the match's clubs ({@link SpriteIndex#resolveKit}: a missing kit falls back
- * to another club's, never the same as the other side's).</li>
+ * to another club's, never the same as the other side's). MD-02b: when the two shirts clash ({@link KitColours}) the
+ * visitors wear their change sheet, or their own with the shirt recoloured to a neutral at load.</li>
  * <li><b>Mud</b>: the overlay over every player frame, alpha from the pitch wetness ({@link #mudAlpha}).</li>
  * <li><b>Ball</b> (BA2): {@code high} above {@link #HIGH_BALL_M}, wetness variant from the ball's water share
  * ({@link #ballWetness}), lace spin phase advanced by roll distance and spin; drawn from the small 1x frames in the
@@ -67,6 +68,8 @@ public final class IndexActorSprites implements ActorSprites {
     private final String season;
     private final String homeClub;
     private final String awayClub;
+    /** MD-02b: the resolved kits (clash rule), shared with the scoreboard chips and the ground marks */
+    private final KitColours.Resolution kits;
 
     /** Loaded sheets by scale (index 1 and 2). */
     private final Loaded[] home = new Loaded[3];
@@ -98,8 +101,9 @@ public final class IndexActorSprites implements ActorSprites {
     public IndexActorSprites(SpriteIndex index, String season, String homeClub, String awayClub) {
         this.index = index;
         this.season = season;
-        this.homeClub = index.resolveKit(season, homeClub, null);
-        this.awayClub = index.resolveKit(season, awayClub, this.homeClub);
+        this.kits = KitColours.resolve(index, season, homeClub, awayClub);
+        this.homeClub = kits.homeClub();
+        this.awayClub = kits.awayClub();
         if (this.homeClub == null || this.awayClub == null) {
             throw new IllegalArgumentException("no kit sheets for season " + season + " in " + SpriteIndex.PATH);
         }
@@ -115,7 +119,8 @@ public final class IndexActorSprites implements ActorSprites {
         }
         for (int s = 1; s <= 2; s++) {
             home[s] = load(atlas, index.kit(season, homeClub, s));
-            away[s] = load(atlas, index.kit(season, awayClub, s));
+            away[s] = load(atlas, awaySheet(s),
+                    kits.awayChange() == KitColours.Change.NEUTRAL ? kits.neutral() : -1);
             mud[s] = load(atlas, index.ofKind("overlay", s));
             for (String kind : new String[] { "officials", "people", "ball", "crowd", "touchline" }) {
                 byKind.computeIfAbsent(kind, k -> new Loaded[3])[s] = load(atlas, index.ofKind(kind, s));
@@ -129,12 +134,45 @@ public final class IndexActorSprites implements ActorSprites {
     }
 
     private Loaded load(RuntimeAtlas atlas, SpriteIndex.Sheet sheet) {
+        return load(atlas, sheet, -1);
+    }
+
+    /** The away side's sheet at a scale: its change kit when the clash rule chose it, else its own. */
+    SpriteIndex.Sheet awaySheet(int scale) {
+        if (kits.awayChange() == KitColours.Change.CHANGE_KIT) {
+            SpriteIndex.Sheet change = index.changeKit(season, awayClub, scale);
+            if (change != null) {
+                return change;
+            }
+        }
+        return index.kit(season, awayClub, scale);
+    }
+
+    /** Every pixel of an uploaded sheet through {@link KitColours#recolour} (MD-02b neutral change). */
+    private static void recolour(Pixmap pixmap, java.util.List<Integer> from, int to) {
+        pixmap.setBlending(Pixmap.Blending.None);
+        for (int y = 0; y < pixmap.getHeight(); y++) {
+            for (int x = 0; x < pixmap.getWidth(); x++) {
+                int px = pixmap.getPixel(x, y);
+                int out = KitColours.recolour(px, from, to);
+                if (out != px) {
+                    pixmap.drawPixel(x, y, out);
+                }
+            }
+        }
+    }
+
+    /** @param neutral the shirt colour to recolour the sheet's shirt to, -1 to keep it */
+    private Loaded load(RuntimeAtlas atlas, SpriteIndex.Sheet sheet, int neutral) {
         if (sheet == null) {
             return null;
         }
         byte[] png = SpriteIndex.resource(ART_ROOT + sheet.file());
         Pixmap pixmap = new Pixmap(png, 0, png.length);
         try {
+            if (neutral >= 0) {
+                recolour(pixmap, sheet.colours(), neutral);
+            }
             SpriteIndex.Layout layout = index.layout(sheet.layout());
             Loaded out = new Loaded(sheet.scale());
             for (Map.Entry<String, int[]> e : layout.regions().entrySet()) {
@@ -437,6 +475,16 @@ public final class IndexActorSprites implements ActorSprites {
 
     public String homeClub() {
         return homeClub;
+    }
+
+    /** MD-02b: the resolved kits of the match (clash rule). */
+    public KitColours.Resolution kits() {
+        return kits;
+    }
+
+    @Override
+    public int shirtColour(int team) {
+        return team == 0 ? kits.homeShirt() : kits.awayShirt();
     }
 
     public String awayClub() {

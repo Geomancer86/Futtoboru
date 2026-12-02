@@ -14,6 +14,7 @@ import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
 import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
+import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.ui.gfx.TickGate;
 
 /**
@@ -80,6 +81,16 @@ public final class MarksPass extends EntitySystem implements DrawPass {
     private double matchSeconds;
     private int cellsDrawn;
 
+    /** MD-02b side marks: width across (m) and alpha of the ground spot under each man. */
+    static final double SIDE_MARK_M = 1.0;
+    static final float SIDE_MARK_ALPHA = 0.7f;
+    private final ComponentMapper<BodyComponent> bodies = ComponentMapper.getFor(BodyComponent.class);
+    private double[] sideX = new double[32];
+    private double[] sideY = new double[32];
+    private int[] sideRgb = new int[32];
+    private boolean[] sideKeeper = new boolean[32];
+    private int sideCount;
+
     public MarksPass(ViewFrame view, InterpolationPass interpolation) {
         super(SystemPriority.DRAW_MARKS);
         this.view = view;
@@ -95,6 +106,10 @@ public final class MarksPass extends EntitySystem implements DrawPass {
     @Override
     public void draw(FrameContext frame) {
         cellsDrawn = 0;
+        collectSideMarks();
+        if (view.draws()) {
+            renderSideMarks();
+        }
         if (!view.quality().on(MODULE)) {
             return;
         }
@@ -277,6 +292,79 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         }
         ViewColors.white(batch);
         batch.end();
+    }
+
+    /**
+     * MD-02b: one ground mark per man in his side's colour ({@link ViewFrame#sideColour}), the keeper's a ring (an
+     * inner spot in the neutral that stands out from his side's colour). Drawn in every quality: it is how the eye
+     * tells the sides apart. Fills the marks also headless (tests).
+     */
+    public void collectSideMarks() {
+        sideCount = 0;
+        for (int i = 0; i < interpolation.size(); i++) {
+            ViewTransform t = interpolation.get(i);
+            IdentityComponent id = ids.get(t.entity);
+            if (id == null || (id.role != SpawnRole.HOME_PLAYER && id.role != SpawnRole.AWAY_PLAYER)) {
+                continue;
+            }
+            BodyComponent body = bodies.get(t.entity);
+            if (sideCount == sideX.length) {
+                int n = sideCount * 2;
+                sideX = Arrays.copyOf(sideX, n);
+                sideY = Arrays.copyOf(sideY, n);
+                sideRgb = Arrays.copyOf(sideRgb, n);
+                sideKeeper = Arrays.copyOf(sideKeeper, n);
+            }
+            int team = id.role == SpawnRole.HOME_PLAYER ? 0 : 1;
+            sideX[sideCount] = t.x;
+            sideY[sideCount] = t.y;
+            sideRgb[sideCount] = view.sideColour(team);
+            sideKeeper[sideCount] = body != null && body.slot == 0;
+            sideCount++;
+        }
+    }
+
+    private void renderSideMarks() {
+        if (sideCount == 0) {
+            return;
+        }
+        ViewCamera cam = view.viewCamera();
+        TextureRegion ellipse = view.art().ellipse();
+        Batch batch = view.batch();
+        batch.begin();
+        for (int i = 0; i < sideCount; i++) {
+            double scale = cam.scale(sideY[i]);
+            double flat = cam.height() / cam.depth(sideY[i]);
+            float w = (float) Math.max(2, Math.round(SIDE_MARK_M * scale));
+            float h = (float) Math.max(1, Math.round(SIDE_MARK_M * scale * flat));
+            float sx = (float) Math.round(cam.screenX(sideX[i], sideY[i]) - w / 2);
+            float sy = (float) Math.round(cam.screenY(sideY[i], 0) - h / 2);
+            ViewColors.set(batch, sideRgb[i], SIDE_MARK_ALPHA);
+            batch.draw(ellipse, sx, sy, w, h);
+            if (sideKeeper[i]) {
+                float iw = Math.max(1, Math.round(w * 0.55f));
+                float ih = Math.max(1, Math.round(h * 0.55f));
+                ViewColors.set(batch, KitColours.neutral(sideRgb[i]), SIDE_MARK_ALPHA);
+                batch.draw(ellipse, sx + (w - iw) / 2, sy + (h - ih) / 2, iw, ih);
+            }
+        }
+        ViewColors.white(batch);
+        batch.end();
+    }
+
+    /** Side marks collected in the last frame. */
+    public int sideMarks() {
+        return sideCount;
+    }
+
+    /** Colour (0xRRGGBB) of side mark {@code i}. */
+    public int sideMarkColour(int i) {
+        return sideRgb[i];
+    }
+
+    /** Whether side mark {@code i} is a keeper's (the ring). */
+    public boolean sideMarkKeeper(int i) {
+        return sideKeeper[i];
     }
 
     /** Wear 0..1 of the cell holding ground point (x, y); 0 outside the grid. */

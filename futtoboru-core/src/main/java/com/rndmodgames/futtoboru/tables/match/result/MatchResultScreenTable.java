@@ -241,15 +241,17 @@ public class MatchResultScreenTable extends VisTable {
         card.setBackground(CompetitionUi.card());
         card.pad(UiTheme.space("md"));
         VisTable scoreTable = new VisTable();
+        // MD-02b: both chips after the kit-clash rule, as the pitch drew them
+        com.badlogic.gdx.graphics.Color[] chips = MatchPreviewScreenTable.kitColours(homeClub, awayClub, day);
         VisLabel homeLabel = CompetitionUi.title(homeClub.getName());
         homeLabel.setAlignment(Align.right);
         homeLabel.setEllipsis(true);
         scoreTable.add(homeLabel).width(UiTheme.size("col.club")).right();
-        scoreTable.add(swatch(MatchPreviewScreenTable.kitColour(homeClub, day))).size(UiTheme.size("preview.chip")).padLeft(UiTheme.space("xs"));
+        scoreTable.add(swatch(chips[0])).size(UiTheme.size("preview.chip")).padLeft(UiTheme.space("xs"));
         VisLabel scoreLabel = new VisLabel(homeGoals + " - " + awayGoals, Align.center);
         scoreLabel.setFontScale(UiTheme.fontScale("display"));
         scoreTable.add(scoreLabel).width(UiTheme.size("col.long")).center();
-        scoreTable.add(swatch(MatchPreviewScreenTable.kitColour(awayClub, day))).size(UiTheme.size("preview.chip")).padRight(UiTheme.space("xs"));
+        scoreTable.add(swatch(chips[1])).size(UiTheme.size("preview.chip")).padRight(UiTheme.space("xs"));
         VisLabel awayLabel = CompetitionUi.title(awayClub.getName());
         awayLabel.setEllipsis(true);
         scoreTable.add(awayLabel).width(UiTheme.size("col.club")).left();

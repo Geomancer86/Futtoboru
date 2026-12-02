@@ -84,6 +84,19 @@ public final class Scoreboard extends VisTable {
         return kit != null ? kit.cpy() : UiTheme.color(NO_KIT);
     }
 
+    /**
+     * MD-02b: a chip colour from a shirt the pitch draws (0xRRGGBB, after the kit-clash rule, see
+     * {@code KitColours}), so chip and pitch always agree; the neutral grey when unknown (negative).
+     */
+    public static Color chipColour(int rgb) {
+        Color c = UiTheme.color(NO_KIT);
+        if (rgb >= 0) {
+            Color.rgb888ToColor(c, rgb);
+            c.a = 1f;
+        }
+        return c;
+    }
+
     private VisLabel name(String text, int align) {
         VisLabel label = new VisLabel(text == null ? "" : text);
         label.setColor(UiTheme.color(INK));

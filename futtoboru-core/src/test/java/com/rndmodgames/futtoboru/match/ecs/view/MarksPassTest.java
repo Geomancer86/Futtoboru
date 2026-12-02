@@ -101,6 +101,21 @@ class MarksPassTest {
     }
 
     @Test
+    void sideMarksTakeTheSidesColourAndRingTheKeeper() {
+        Entity away = w.spawn(SpawnRole.AWAY_PLAYER);
+        away.add(new BodyComponent(Team.AWAY, 3, 0.4, 75, 5, 5, 0));
+        frame.setSprites(new IndexActorSprites(SpriteIndex.load(), "1888-89", "preston-north-end", "accrington"));
+        step(0, 0);
+        marks.collectSideMarks();
+        assertEquals(2, marks.sideMarks());
+        for (int i = 0; i < marks.sideMarks(); i++) {
+            boolean keeper = marks.sideMarkKeeper(i);
+            // the home body is slot 0 (keeper), the away one slot 3
+            assertEquals(keeper ? 0xE8E4D6 : 0xA82C28, marks.sideMarkColour(i));
+        }
+    }
+
+    @Test
     void moduleOffDrawsNothing() {
         frame.setWetness(PitchConditions.RAIN);
         frame.quality().switches().setMaster(false);
