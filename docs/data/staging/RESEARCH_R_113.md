@@ -41,3 +41,45 @@ es Wikipedia 1930 and 1931 pages: the 1930 championship was the fourth and last 
 1. 1931 professional Argentina: the Liga Argentina clubs, strike, first transfers (ties to R-103 clubs), and the 1930 World Cup lane's Argentina and Uruguay men (R-112 owns the stagings).
 2. Brazil 1926-30 detail: Paulista APEA/LAF XIs and squads (Palestra Itália, Corinthians, Paulistano), the Carioca 1927-30 seasons by another path, Brazil's absence from the Copa América (CBD/Paulista dispute) and Friedenreich.
 3. Uruguay and Paraguay club histories 1926-30 (Peñarol, Nacional men; Libertad, Nacional of Asunción), the Copa Aldao and Copa Newton/Lipton finals 1926-29 listed on albicelestes.
+
+## Fold (R-113, 2026-12-02)
+- `incoming/R-113/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 58 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 16 new, 0 identical, 28 differing, 0 squads unioned
+- `seasons/1926/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1929/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `roberto-cherro-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `segundo-luna-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alfredo-carricaberry-1900` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `angel-bossio-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `adolfo-zumelzu-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `juan-evaristo-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mario-evaristo-1908` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `manuel-ferreira-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `carlos-peucelle-1908` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `raimundo-orsi-1901` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fernando-paternoster-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alberto-chividini-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `rodolfo-orlandini-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `octavio-diaz-1900` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `feliciano-perducca-1901` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `luis-monti-1901` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `rene-borjas-1897` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `lorenzo-fernandez-1900` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `miguel-capuccini-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alvaro-gestido-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `conduelo-piriz-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `emilio-recoba-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alejandro-villanueva-1908` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jorge-sarmiento-1900` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `guillermo-subiabre-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `guillermo-saavedra-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `aurelio-gonzalez-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `diogenes-dominguez-1902` differs from the top-level record (top-level kept, sources/notes merged)

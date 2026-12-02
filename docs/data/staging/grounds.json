@@ -3745,5 +3745,78 @@
       "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup"
     ],
     "notes": "R-112: inaugurated 6 November 1921 with Peñarol 1-1 River Plate (Argentina). Capacity about 10,000 (disputed; maximum recorded 15,000). Demolished in the 1930s (infobox 1940; streets laid over the pitch in 1937). Two 1930 World Cup matches: France-Mexico (13 July, Lucien Laurent scored the first World Cup goal) and Romania-Peru (14 July). Peñarol is staged as curcc."
+  },
+  {
+    "id": "estadio-sao-januario",
+    "name": "São Januário",
+    "opened": 1927,
+    "ownedByClub": true,
+    "description": "Vasco da Gama's own ground on the Chácara de São Januário, once granted by Dom Pedro I to the Marquesa de Santos; opened 21 April 1927 after ten months' building paid by the club's 'Campanha dos Dez Mil', then called the largest sports ground in the Americas; floodlit from 1929.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Club_de_Regatas_Vasco_da_Gama"
+    ],
+    "notes": "Capacity, coordinates and architect are not on the club page."
+  },
+  {
+    "id": "estadio-pablo-comelli",
+    "name": "Estadio Pablo Comelli",
+    "opened": 1926,
+    "capacity": 18000,
+    "description": "Ground of Talleres (Remedios de Escalada), corner of Pedro Timote and Manuel Castro in Remedios de Escalada, Lanús; nicknamed 'El Templo'.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Remedios_de_Escalada)"
+    ],
+    "notes": "Opening year and capacity from the infobox; no coordinates on the page; being remodelled."
+  },
+  {
+    "id": "campos-de-sports-de-nunoa",
+    "name": "Campos de Sports de Ñuñoa",
+    "capacity": 27000,
+    "description": "Santiago de Chile ground that hosted all ten matches of the 1926 Copa América (12 Oct to 3 Nov 1926).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1926"
+    ],
+    "notes": "Capacity as printed on the tournament page; owner and opening year not read."
+  },
+  {
+    "id": "estadio-nacional-lima-1927",
+    "name": "Estadio Nacional (Lima)",
+    "capacity": 40000,
+    "description": "Lima ground that hosted all six matches of the 1927 Copa América (30 Oct to 27 Nov 1927).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1927"
+    ],
+    "notes": "Capacity as printed on the tournament page (40,000); opening year not read."
+  },
+  {
+    "id": "estadio-alvear-y-tagle",
+    "name": "Estadio de Alvear y Tagle",
+    "capacity": 40000,
+    "description": "Buenos Aires ground that hosted two matches of the 1929 Copa América (Paraguay 3-0 Uruguay, 1 Nov 1929, 40,000 present; Uruguay 4-1 Peru, 11 Nov).",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1929"
+    ],
+    "notes": "Capacity from the tournament page; owner and opening year not read."
+  },
+  {
+    "id": "estadio-el-gasometro",
+    "name": "Estadio El Gasómetro",
+    "capacity": 75000,
+    "description": "Buenos Aires ground (albicelestes: San Lorenzo) of three Argentina matches at the 1929 Copa América, including Argentina 2-0 Uruguay before 60,000 on 17 Nov 1929.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1929",
+      "https://albicelestes.com/1929/argentina-uruguay-3"
+    ],
+    "notes": "Capacity from the tournament page; opening year not read."
+  },
+  {
+    "id": "estadio-la-visera-independiente",
+    "name": "La Visera (Independiente)",
+    "capacity": 53000,
+    "description": "Ground of Independiente in Avellaneda; hosted Paraguay 5-0 Peru (16 Nov 1929, 8,000 present) at the 1929 Copa América.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1929"
+    ],
+    "notes": "Capacity from the tournament page; opening year not read."
   }
 ]

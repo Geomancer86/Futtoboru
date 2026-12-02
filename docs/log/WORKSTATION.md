@@ -419,3 +419,4 @@
 - 2026-12-02 · CLAIM · ws/STARS-01 (D46).
 - 2026-12-02 · MERGE · R-112 @ 729a80f5, folded (2 merges) · 1928 Olympics + 1930 World Cup; schema proposal 8 (historical countries: Yugoslavia staged as serbia); validate 0 errors. CLAIM R-115 Germany 1926-33.
 - 2026-12-02 · MERGE · R-114 @ fef3ced3, folded · Scotland 1925-30 + Wembley Wizards; validate 0 errors. CLAIM R-116 England 1929-32. Queued R-117.
+- 2026-12-02 · MERGE · R-113 @ 70d096a6, folded · South America 1926-30; merged 3 duplicate clubs (parallel R-112); validate 0 errors. CLAIM R-118 South America 1931-35.
