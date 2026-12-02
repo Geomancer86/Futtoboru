@@ -107088,5 +107088,517 @@
       "https://en.wikipedia.org/wiki/Mexico_national_football_team_results"
     ],
     "notes": "R-152: Mexico 2-1 Costa Rica, 1938 Central American and Caribbean Games, Panama City. No line-ups."
+  },
+  {
+    "id": "press-19211203-egyptian-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-12-03",
+    "effective": "1921-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19211203-egyptian-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Egyptian_Football_Association"
+    ],
+    "notes": "R-155: The Egyptian Football Association was founded on 3 December 1921 with Jaafar Wali Pasha as president of its first management committee; it joined FIFA in 1923 (page). Football had come to Egypt in 1882; the first competition was the Sultan Hussein Cup, given by Sultan Hussein Kamel. The 1919 revolution against the British occupation encouraged efforts to Egyptianise football."
+  },
+  {
+    "id": "press-19350601-egypt-cup-finals-1922-1935",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1935-06-01",
+    "effective": "1935-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19350601-egypt-cup-finals-1922-1935",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Egypt_Cup"
+    ],
+    "notes": "R-155: Egypt Cup finals, first edition 1921-22 (the page gives the cup as founded 1921, after the EFA, with no day): 1921-22 Zamalek 5-0 Ittihad Alexandria; 1922-23 Tersana 1-0 El Sekka El Hadid; 1923-24 Al Ahly 0-0, 4-1 replay v El Sekka El Hadid; 1924-25 Al Ahly 1-1, 3-0 replay v Ittihad Alexandria; 1925-26 Ittihad Alexandria 2-2, 3-2 replay v Al Ahly; 1926-27 Al Ahly 5-0 Al-Masry; 1927-28 Al Ahly 1-0 Zamalek; 1928-29 Tersana 2-2 aet, 1-0 replay v Ittihad Alexandria; 1929-30 Al Ahly 2-0 Ittihad Alexandria; 1930-31 Al Ahly 4-1 Zamalek; 1931-32 Zamalek 2-1 Al Ahly; 1932-33 El Olympi 3-1 Al Ahly; 1933-34 El Olympi 1-0 aet Zamalek; 1934-35 Zamalek 3-0 Al Ahly (the page text gives 10 May 1935). The table gives no venues or dates. Season placeholders."
+  },
+  {
+    "id": "press-19500601-egypt-cup-finals-1936-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-01",
+    "effective": "1950-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19500601-egypt-cup-finals-1936-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Egypt_Cup"
+    ],
+    "notes": "R-155: Egypt Cup finals 1935-36 to 1949-50: 1935-36 Ittihad Alexandria 3-1 El Sekka El Hadid; 1936-37 Al Ahly 3-2 El Sekka El Hadid; 1937-38 Zamalek 1-1 aet, 1-0 replay v Al Ahly; 1938-39 Al Teram 1-1 aet, 2-0 replay v Cairo Police; 1939-40 Al Ahly 3-1 Al Teram; 1940-41 Zamalek 5-0 Cairo Police; 1941-42 Al Ahly 3-0 Zamalek; 1942-43 not played, title shared by Al Ahly and Zamalek; 1943-44 Zamalek 6-0 Al Ahly; 1944-45 Al Ahly 3-2 Al-Masry; 1945-46 Al Ahly 3-0 El Sekka El Hadid; 1946-47 Al Ahly 2-1 Al-Masry; 1947-48 Ittihad Alexandria 2-1 Zamalek; 1948-49 Al Ahly 3-1 aet Zamalek; 1949-50 Al Ahly 6-0 Tersana. Totals after 1949-50 on the page: Al Ahly 15, Zamalek 7 (shared 1942-43 counted by both). Season placeholders."
+  },
+  {
+    "id": "press-19480601-cairo-league-champions-1923-1948",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-06-01",
+    "effective": "1948-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19480601-cairo-league-champions-1923-1948",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cairo_League"
+    ],
+    "notes": "R-155: Cairo League, organised by the Egyptian FA from 1922 as regional leagues (the page counts 8 clubs in the infobox, 'over six' in the text; it gives winners only): 1922-23 Zamalek; 1923-24 Sekka; 1924-25 Al Ahly; 1925-26 Sekka; 1926-27 Al Ahly; 1927-28 Al Ahly; 1928-29 Zamalek; 1929-30 Zamalek; 1930-31 Al Ahly; 1931-32 Zamalek; 1932-33 Tersana; 1933-34 Zamalek; 1934-35 to 1938-39 Al Ahly (five in a row); 1939-40 Zamalek; 1940-41 Zamalek; 1941-42 Al Ahly; 1942-43 Al Ahly; 1943-44 Zamalek; 1944-45 Zamalek; 1945-46 Al Ahly; 1946-47 Zamalek; 1947-48 Al Ahly. The league ran until 1958. Season placeholders."
+  },
+  {
+    "id": "press-19490601-egyptian-premier-league-first-season",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-06-01",
+    "effective": "1949-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "egypt"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19490601-egyptian-premier-league-first-season",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Egyptian_Premier_League"
+    ],
+    "notes": "R-155: The Egyptian Premier League's first season, 1948-49: champion Al Ahly (the first of its league titles, and the page lists Al Ahly as champion in 1948-49, 1949-50 and 1950-51); top scorer Ad-Diba with 15 goals, listed with Ittihad Alexandria. The page gives no runner-up or club count for that season (read: first 100,000 of 185,580 characters). Season placeholder."
+  },
+  {
+    "id": "press-19060709-south-africa-south-america-tour",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-07-09",
+    "effective": "1906-07-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-africa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19060709-south-africa-south-america-tour",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Africa_national_soccer_team",
+      "https://en.wikipedia.org/wiki/Football_in_South_Africa"
+    ],
+    "notes": "R-155: A South African team toured South America in 1906. Its first international was a 1-0 win over Argentina in Buenos Aires on 9 July 1906. The pages count 11 or 12 matches, 11 won, 60 goals for and 7 against; the only defeat was 0-1 to Alumni on 24 June, avenged 2-0 on 22 July. Opponents included Belgrano, a Rosario combination, Estudiantes and Quilmes. The Football in South Africa page says a planned Argentine tournament with Fulham as a guest was never held."
+  },
+  {
+    "id": "press-19361231-south-africa-football-associations-1903-1936",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1936-12-31",
+    "effective": "1936-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "south-africa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19361231-south-africa-football-associations-1903-1936",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_in_South_Africa",
+      "https://en.wikipedia.org/wiki/South_African_Football_Association"
+    ],
+    "notes": "R-155: Associations of South African football as printed: the all-white South African Football Association (1892, FIFA 1910 per its page, left FIFA 1924, back 1952); the South African Indian Football Association 1903; the Durban and District African Football Association 1907, the first black association; the South African Bantu Football Association 1933; the South African Coloured Football Association 1936. The Natal Football Association dates from 1882. Colonial and segregated context, stated neutrally. (The staged 1909 FIFA event gives 1909; this page prints 1910.)"
+  },
+  {
+    "id": "press-19200717-england-v-south-africa-cape-town",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-07-17",
+    "effective": "1920-07-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-africa",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19200717-england-v-south-africa-cape-town",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Africa_national_soccer_team"
+    ],
+    "notes": "R-155: Cape Town, 17 July 1920: South Africa lost 1-9 to England, listed on the page as South Africa's biggest defeat. The page gives no line-ups or scorers (read: first 100,000 of 303,930 characters)."
+  },
+  {
+    "id": "press-19500601-durand-cup-winners-1892-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-01",
+    "effective": "1950-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19500601-durand-cup-winners-1892-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup"
+    ],
+    "notes": "R-155: Durand Cup (Shimla from 1888, Henry Mortimer Durand), winners as printed, regiment sides throughout: 1892 Argyll and Sutherland Highlanders 3-0; 1893 Highland Light Infantry 2-1; 1894 Royal Scots Fusiliers 1-0; 1895 and 1896 Somerset Light Infantry (6-1 v Black Watch in 1896); 1897 Black Watch 4-0 after a goalless draw v Shimla Rifles; 1898 North Staffordshire; 1899 Yorkshire Regiment; 1900 South Wales Borderers; 1901 South Staffordshire; 1902 Hampshire; 1903 Royal Irish Rifles; 1904 North Staffordshire; 1905 Royal Dragoons; 1906 Cameronians; 1907 Royal Welch Fusiliers; 1908 Lancashire Fusiliers; 1909 King's Regiment; 1910 Royal Scots; 1911 Black Watch; 1912 Royal Scots; 1913 Lancashire Fusiliers; 1920 Black Watch 2-1 Cameronians; 1921 Worcestershire; 1922 Lancashire Fusiliers; 1923 Cheshire; 1924 Worcestershire; 1925 Sherwood Foresters; 1926 Durham Light Infantry; 1927 York and Lancaster; 1928 Sherwood Foresters 4-2; 1929 York and Lancaster 3-1 East Yorkshire; 1931 Devonshire; 1932 King's Shropshire LI; 1934 Royal Corps of Signals; 1935 Border Regiment; 1936 Argyll and Sutherland; 1937 Border Regiment; 1938 South Wales Borderers 1-0 Northwestern Railway Loco (Lahore); 1940 Mohammedan SC 2-1 Royal Warwickshire (New Delhi, the first Indian club winner on this list); 1950 Hyderabad City Police 2-2, 1-0 v Mohun Bagan. Not held 1914-19 and 1939, 1941-49; 1930 and 1933 winners not clear on the page (Royal Leicestershire listed). The page's early rows are unevenly formatted, so a side may be the runner-up. Season placeholders."
+  },
+  {
+    "id": "press-19101231-ifa-shield-winners-1893-1910",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-12-31",
+    "effective": "1910-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19101231-ifa-shield-winners-1893-1910",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-155: IFA Shield (from 1893, the year the Indian Football Association was founded; third-oldest tournament in India), as printed: 1893 Royal Irish Rifles 1-0 W.D.R.A.; 1895 Royal Welch Fusiliers; 1896 Calcutta 3-0; 1897 Dalhousie 4-0; 1898 Gloucestershire; 1899 South Lancashire; 1900 Calcutta; 1901 Royal Irish Rifles; 1902 93rd Highlanders; 1903 Calcutta 2-1 KOSB after two draws; 1905 Dalhousie 4-3 Calcutta; 1906 Calcutta; 1907 Highland Light Infantry; 1908 Gordon Highlanders 2-0 Calcutta Customs. Winners of 1894, 1904, 1909 and 1910 are blank on the page. Season placeholders."
+  },
+  {
+    "id": "press-19110729-mohun-bagan-ifa-shield",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-07-29",
+    "effective": "1911-07-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19110729-mohun-bagan-ifa-shield",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohun_Bagan_AC",
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-155: Mohun Bagan beat the East Yorkshire Regiment 2-1 in the IFA Shield final of 29 July 1911, called historic on the club page (since 2001 29 July is Mohun Bagan Day). Mohun Bagan, founded 15 August 1889, played at the Maidan; the pages give no scorers, venue or attendance. A colonial-era side beaten by a regiment side: the context is stated once and neutrally."
+  },
+  {
+    "id": "press-19500602-ifa-shield-winners-1912-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-02",
+    "effective": "1950-06-02",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19500602-ifa-shield-winners-1912-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/IFA_Shield"
+    ],
+    "notes": "R-155: IFA Shield 1912-1950 as printed: 1912 Royal Irish Rifles; 1914 King's Own Royal Regiment; 1915 Calcutta; 1916 North Staffordshire; 1917 10th Middlesex; 1918 Training Reserve Battalion; 1919 1st Brecknockshire; 1920 Black Watch; 1921 3rd Brecknockshire; 1922 Calcutta; 1925 2nd Royal Scots Fusiliers 5-1 Cheshire; 1926 Sherwood Foresters; 1929 Royal Ulster Rifles; 1930 Seaforth Highlanders; 1931 Highland Light Infantry; 1932 Essex; 1933 Duke of Cornwall's LI; 1934 void (KRRC and Durham LI drew 2-2); 1935 East Yorkshire 1-0; 1936 Mohammedan 2-1 Calcutta after two 0-0 draws; 1937 6th Fire Brigade 4-1 Police; 1938 East Yorkshire 2-0 Mohammedan; 1939 Police 2-1 Calcutta Customs; 1940 Aryan 4-1 Mohun Bagan; 1941 Mohammedan 2-0 KOSB; 1943 East Bengal 3-0 Police; 1944 Eastern Bengal Railway 1-0 East Bengal; 1945 East Bengal 1-0 Mohun Bagan; 1946 not held; 1947 Mohun Bagan 1-0 East Bengal; 1949 East Bengal 2-0 Mohun Bagan. Winner blank on the page for 1913, 1923, 1924, 1927, 1928, 1942, 1948 and 1950. Season placeholders."
+  },
+  {
+    "id": "press-19370623-aiff-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1937-06-23",
+    "effective": "1937-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "india"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19370623-aiff-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/All_India_Football_Federation"
+    ],
+    "notes": "R-155: The All India Football Federation was founded on 23 June 1937 when representatives of nine regional associations met at Army Headquarters in Shimla; first president Brigadier V.H.B. Majendie, first secretary Major A.C. Wilson (both of the Army). FIFA affiliation 1948, the year of the national side's first Olympics."
+  },
+  {
+    "id": "press-19210910-japan-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-09-10",
+    "effective": "1921-09-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19210910-japan-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Japan_Football_Association"
+    ],
+    "notes": "R-155: The Greater Japan Football Association (Dai-Nippon Shukyu Kyokai) was founded on 10 September 1921 with Jikichi Imamura as first president (1921-33); FIFA 17 May 1929; renamed Japan Football Association in 1945."
+  },
+  {
+    "id": "press-19500603-emperors-cup-finals-1921-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-03",
+    "effective": "1950-06-03",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19500603-emperors-cup-finals-1921-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emperor%27s_Cup"
+    ],
+    "notes": "R-155: All Japan Championship (Emperor's Cup) from 1921; the page prints winners only and no scores, so runners-up here are read from its runners-up-years column and are derived. 1921 Tokyo Shukyu-dan (Mikage Shukyu-dan); 1922 Nagoya Shukyu-dan; 1923 Astra Club; 1924 and 1925 Rijo Shukyu; 1927 Kobe-Ichi Junior High School Club; 1928 Waseda WMW; 1929 and 1930 Kwangaku Club; 1931 Imperial University of Tokyo LB; 1932 Keio Club; 1933 Tokyo Old Boys; 1935 Kyungsung FC; 1936 Keio BRB; 1937 Keio University; 1938 Waseda University; 1939 and 1940 Keio BRB; 1946 University of Tokyo LB; 1949 University of Tokyo LB; 1950 All Kwangaku. No final listed 1926, 1934, 1941-45, 1947-48. The trophy was given to the JFA by the English FA in 1919 (page). Season placeholders."
+  },
+  {
+    "id": "press-19050601-istanbul-league-first-season",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-06-01",
+    "effective": "1905-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19050601-istanbul-league-first-season",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+    ],
+    "notes": "R-155: The Constantinople Football Association League, founded in 1904 by James La Fontaine and Henry Pears, played its first season 1904-05 with Moda, HMS Imogene, Elpis and Cadi-Keuy (Kadikoy); HMS Imogene won, Moda second. Matches were on Sundays. The page calls it the first football organisation in the Ottoman Empire. The Friday League (founded 1915, or 1912 per the history section) replaced the Sunday league. Season placeholder."
+  },
+  {
+    "id": "press-19230601-istanbul-league-champions-1905-1923",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1923-06-01",
+    "effective": "1923-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19230601-istanbul-league-champions-1905-1923",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+    ],
+    "notes": "R-155: Istanbul league champions (runner-up): 1905-06 Cadi-Keuy (HMS Imogene); 1906-07 Cadi-Keuy (Moda); 1907-08 Moda (Cadi-Keuy); 1908-09, 1909-10 and 1910-11 Galatasaray (Moda, Strugglers, Progress); 1911-12 Fenerbahce (Rumblers); 1912-13 not completed (Balkan Wars); 1913-14 Fenerbahce (Altinordu); 1914-15 Galatasaray and Fenerbahce in two separate leagues; 1915-16 Galatasaray (Fenerbahce); 1916-17 and 1917-18 Altinordu; 1918-19 not completed; 1919-20 cancelled; 1920-21 Fenerbahce (Galatasaray); 1921-22 Galatasaray (Fenerbahce); 1922-23 Fenerbahce (Altinordu). Season placeholders."
+  },
+  {
+    "id": "press-19510601-istanbul-league-champions-1924-1951",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1951-06-01",
+    "effective": "1951-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19510601-istanbul-league-champions-1924-1951",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Istanbul_Football_League"
+    ],
+    "notes": "R-155: Istanbul league champions (runner-up): 1923-24 Besiktas (Galatasaray); 1924-25, 1925-26 and 1926-27 Galatasaray; 1927-28 cancelled (Olympics); 1928-29 Galatasaray; 1929-30 Fenerbahce; 1930-31 Galatasaray; 1931-32 Istanbulspor; 1932-33 Fenerbahce (Besiktas); 1933-34 Besiktas; 1934-35, 1935-36 and 1936-37 Fenerbahce; 1937-38 Gunes; 1938-39 to 1942-43 Besiktas (five in a row); 1943-44 Fenerbahce; 1944-45 and 1945-46 Besiktas; 1946-47 and 1947-48 Fenerbahce; 1948-49 Galatasaray; 1949-50 and 1950-51 Besiktas. The table prints the runner-up of the 1923-24 Besiktas title as Galatasaray; the Besiktas page dates that title with a first championship of the season. Season placeholders."
+  },
+  {
+    "id": "press-19510602-turkish-football-championship-1924-1951",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1951-06-02",
+    "effective": "1951-06-02",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19510602-turkish-football-championship-1924-1951",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turkish_Football_Championship"
+    ],
+    "notes": "R-155: Turkish Football Championship, the first nationwide competition, run by the Turkish football federation (then Futbol Hey'et-i Muttehidesi), champion (runner-up): 1924 Harbiye / Harp Okulu (Bahriye); 1925-26 not held; 1927 Muhafizgucu (Altinordu); 1928-31 not held; 1932 Istanbulspor (Altinordu); 1933 Fenerbahce (Izmirspor); 1934 Besiktas (Altay; the Besiktas page gives 3-1 on 29 October); 1935 Fenerbahce (Altinordu); 1936-39 not held (National League); 1940 Eskisehir Demirspor (Fenerbahce); 1941 Genclerbirligi (Besiktas); 1942 Harp Okulu (Goztepe); 1943 not held; 1944 Fenerbahce (Harp Okulu); 1945 Harp Okulu; 1946 Genclerbirligi (Besiktas); 1947 Ankara Demirspor (Fenerbahce); 1948 not held; 1949 Ankaragucu (Galatasaray); 1950 Goztepe (Genclerbirligi); 1951 Besiktas (Altay). No scores or dates on the page. Season placeholders."
+  },
+  {
+    "id": "press-19500604-turkish-national-division-1937-1950",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-06-04",
+    "effective": "1950-06-04",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19500604-turkish-national-division-1937-1950",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turkish_National_Division"
+    ],
+    "notes": "R-155: Milli Kume (National Division), the first national league, began in March 1937 with eight clubs (top four of Istanbul, top two each of Ankara and Izmir), 14 games, 3 points for a win and 2 for a draw. Champions (runner-up): 1937 Fenerbahce (Galatasaray); 1938 Gunes (Besiktas); 1939 Galatasaray (Ankara Demirspor); 1940 Fenerbahce (Galatasaray); 1941 Besiktas (Galatasaray); 1942 not held; 1943 Fenerbahce (Galatasaray); 1944 Besiktas (Fenerbahce); 1945 and 1946 Fenerbahce (Besiktas); 1947 Besiktas (Fenerbahce); 1948 and 1949 not held (Olympics, Mediterranean Cup); 1950 Fenerbahce (Galatasaray). The Fenerbahce page lists national-division titles 1937, 1940, 1943, 1945, 1946 and 1950 (same); the Besiktas page lists 1944 and 1947 (same). Season placeholders."
+  },
+  {
+    "id": "press-19280814-palestine-fa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-08-14",
+    "effective": "1928-08-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "palestine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19280814-palestine-fa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Israel_Football_Association"
+    ],
+    "notes": "R-155: The Palestine (Eretz Israel) Football Association was founded on 14 August 1928 in Mandatory Palestine and joined FIFA in 1929; it took the name Israel Football Association after 1948. (The page says Palestine Football Association; the Eretz Israel name is on the Palestine League page.) The country slug israel is used; palestine is also listed for the Mandate territory."
+  },
+  {
+    "id": "press-19470601-palestine-league-champions-1928-1947",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1947-06-01",
+    "effective": "1947-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel",
+        "palestine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-19470601-palestine-league-champions-1928-1947",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Palestine_League"
+    ],
+    "notes": "R-155: Palestine League (Eretz Israel FA, from 1928) champions as printed: 1928 Maccabi Hasmonean Jerusalem; 1931-32 British Police; 1932-33 none; 1933-34 Hapoel Tel Aviv; 1934-35 Hapoel Tel Aviv; 1935-36 and 1936-37 Maccabi Tel Aviv; 1937-38 Hapoel Tel Aviv; 1938-39 regional leagues only; 1939-40 Hapoel Tel Aviv; 1940-41 not held; 1941-42 Maccabi Tel Aviv; 1942-43 not finished; 1943-44 Hapoel Tel Aviv; 1944-46 no national championship; 1946-47 Maccabi Tel Aviv. The 1933-34, 1937-38, 1946-47 and 1931-32 winners also won the People's Cup (now the State Cup). League football in the new State began in 1949-50 as Liga Alef (the page prints no champion; 1950-51 was never played). Season placeholders."
   }
 ]

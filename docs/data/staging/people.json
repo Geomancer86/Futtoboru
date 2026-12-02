@@ -165978,5 +165978,70 @@
       "https://en.wikipedia.org/wiki/1948_CCCF_Championship"
     ],
     "notes": "R-152: Costa Rica forward, CCCF Championship top scorer 1948 (11 goals) and the all-time leader (11 goals on the CCCF page, which calls him Jamie Meza and also credits him with top scorer of 1946); the one Wikidata item found for 'Jaime Meza' (born 1926-01-06, Cartago) lists no club, so it is not taken; birth year is the 1865 placeholder."
+  },
+  {
+    "id": "hussein-hegazi-1889",
+    "firstName": "Hussein",
+    "lastName": "Hegazi",
+    "born": "1889-09-14",
+    "country": "egypt",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hussein_Hegazi",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-155: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; born in Cairo (page); Dulwich Hamlet 1911-14, Fulham 1911, Sekka 1914-15, Al Ahly 1915-19 and 1924-28, Zamalek 1919-24 and 1928-31; known as the father of Egyptian football."
+  },
+  {
+    "id": "zeki-riza-sporel-1898",
+    "firstName": "Zeki Rıza",
+    "lastName": "Sporel",
+    "born": "1898-02-28",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zeki_R%C4%B1za_Sporel",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-155: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; born in Istanbul (page); Fenerbahce 1915-34, 470 goals in 352 matches, scored in Turkey's first international in 1923."
+  },
+  {
+    "id": "shigeyoshi-suzuki-1902",
+    "firstName": "Shigeyoshi",
+    "lastName": "Suzuki",
+    "born": "1902-10-13",
+    "country": "japan",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shigeyoshi_Suzuki",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-155: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; born in Fukushima Prefecture (page); Waseda University side 1923-26, captained Japan on his 1927 debut, coached Japan to the 1936 Olympics."
+  },
+  {
+    "id": "sailen-manna-1924",
+    "firstName": "Sailen",
+    "lastName": "Manna",
+    "born": "1924-09-01",
+    "country": "india",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sailen_Manna",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-155: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; born in Howrah (page); Mohun Bagan 1942-60 (captain 1950-55), India at the 1948 Olympics."
+  },
+  {
+    "id": "ali-sami-yen-1886",
+    "firstName": "Ali Sami",
+    "lastName": "Yen",
+    "born": "1886-05-20",
+    "country": "turkey",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ali_Sami_Yen",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-155: birth date from Wikidata (SPARQL, exact English label and footballer occupation) with an en Wikipedia article; first president of Galatasaray and member No. 1 (club page)."
   }
 ]

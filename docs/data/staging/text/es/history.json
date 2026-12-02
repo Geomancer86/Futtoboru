@@ -5935,6 +5935,36 @@
       "sources": [
         "https://en.wikipedia.org/wiki/L.D._Alajuelense"
       ]
+    },
+    "galatasaray-sk": {
+      "hook": "El club escolar de Estambul que ganó las primeras ligas de la ciudad desde 1908-09.",
+      "history": [
+        "El Galatasaray fue fundado en octubre de 1905 por estudiantes del Liceo de Galatasaray en Estambul, con Ali Sami Yen como primer presidente, y ganó su primer título de liga en 1908-09.",
+        "Ganó la Liga de Estambul once veces antes de 1950 y la División Nacional de 1939, y jugó en Papazın Çayırı y después en el Estadio de Taksim."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Galatasaray_S.K._(football)"
+      ]
+    },
+    "fenerbahce-sk": {
+      "hook": "El club de Kadıköy fundado en 1907 que ganó la primera División Nacional en 1937.",
+      "history": [
+        "El Fenerbahçe se fundó oficialmente el 3 de mayo de 1907 en Kadıköy como Phener-Bagtche, con Ziya Songülen como primer presidente.",
+        "Ganó la Liga de Estambul en 1911-12 invicto y de nuevo en 1913-14 y 1914-15, y la primera División Nacional en 1937."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fenerbah%C3%A7e_S.K._(football)"
+      ]
+    },
+    "besiktas-jk": {
+      "hook": "La sociedad gimnástica de Estambul que empezó a jugar al fútbol en 1911 y ganó el campeonato turco de 1934.",
+      "history": [
+        "El Beşiktaş nace de una sociedad gimnástica de 1903 y empezó a jugar al fútbol en agosto de 1911.",
+        "Ganó la Liga de Estambul en 1923-24 y 1933-34, cinco veces seguidas de 1938-39 a 1942-43, y el campeonato turco de 1934 (3-1 al Altay)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Be%C5%9Fikta%C5%9F_J.K."
+      ]
     }
   },
   "person": {
@@ -6357,6 +6387,36 @@
         "https://www.wikidata.org/wiki/Q2799405",
         "https://en.wikipedia.org/wiki/American_Soccer_League_(1921%E2%80%931933)",
         "https://en.wikipedia.org/wiki/Fall_River_F.C."
+      ]
+    },
+    "hussein-hegazi-1889": {
+      "bio": "Nacido en El Cairo el 14 de septiembre de 1889, Hegazi jugó en Inglaterra en el Dulwich Hamlet y el Fulham, y después en el Sekka, el Al Ahly y el Zamalek, y es llamado el padre del fútbol egipcio. Murió en El Cairo el 8 de octubre de 1961.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hussein_Hegazi"
+      ]
+    },
+    "zeki-riza-sporel-1898": {
+      "bio": "Nacido en Estambul el 28 de febrero de 1898, Sporel pasó toda su carrera en el Fenerbahçe (1915-34), con 470 goles en 352 partidos, y marcó en el primer partido internacional de Turquía en 1923.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zeki_R%C4%B1za_Sporel"
+      ]
+    },
+    "shigeyoshi-suzuki-1902": {
+      "bio": "Nacido en la prefectura de Fukushima el 13 de octubre de 1902, Suzuki fundó los equipos de fútbol de Waseda, fue capitán de Japón en su debut de 1927 y dirigió a la selección que fue a los Juegos de Berlín de 1936.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shigeyoshi_Suzuki"
+      ]
+    },
+    "sailen-manna-1924": {
+      "bio": "Nacido en Howrah el 1 de septiembre de 1924, Manna defendió al Mohun Bagan de 1942 a 1960, como capitán de 1950 a 1955, y jugó con la India en los Juegos de 1948.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sailen_Manna"
+      ]
+    },
+    "ali-sami-yen-1886": {
+      "bio": "Nacido el 20 de mayo de 1886, Ali Sami Yen era alumno del Liceo de Galatasaray, primer presidente del Galatasaray y su socio número 1 en la fundación de 1905.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ali_Sami_Yen"
       ]
     }
   }
