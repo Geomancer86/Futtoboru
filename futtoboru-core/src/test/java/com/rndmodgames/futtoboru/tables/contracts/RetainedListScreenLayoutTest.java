@@ -1,0 +1,334 @@
+package com.rndmodgames.futtoboru.tables.contracts;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.lang.reflect.Proxy;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.graphics.GL20;
+import com.badlogic.gdx.graphics.g2d.Batch;
+import com.badlogic.gdx.math.Vector2;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.EventListener;
+import com.badlogic.gdx.scenes.scene2d.Group;
+import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.ui.Button;
+import com.badlogic.gdx.scenes.scene2d.ui.Label;
+import com.badlogic.gdx.scenes.scene2d.ui.Table;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.badlogic.gdx.scenes.scene2d.utils.Layout;
+import com.badlogic.gdx.utils.viewport.ScreenViewport;
+import com.kotcrab.vis.ui.VisUI;
+import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.engine.EngineTestWorld;
+import com.rndmodgames.futtoboru.engine.contracts.FollowAdviceTests;
+import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * RET-02c, headless (a no-op GL and batch): the retained list in its open (20 April) and closed (1 March) states, in
+ * the game's content panel (the stage less the menu column and the gaps) at 1280x720 and 2560x1440 (UI scale 1 and
+ * 2). Every row fits inside the panel, nothing reaches past an edge, every button has a listener; the open list shows
+ * the advice part and the two bulk presses (which draft the undecided men and say so), the closed register the
+ * trainer's word only.
+ */
+class RetainedListScreenLayoutTest extends BaseTest {
+
+    private static final float EPS = 0.5f;
+    /** width, height, UI scale */
+    private static final float[][] SIZES = { { 1280, 720, 1 }, { 2560, 1440, 2 }, { 2560, 1440, 1 } };
+
+    private static boolean loadedVisUi;
+
+    private EngineTestWorld world;
+    private Club mine;
+
+    @BeforeAll
+    static void noOpGl() {
+        GL20 gl = (GL20) Proxy.newProxyInstance(GL20.class.getClassLoader(), new Class<?>[] { GL20.class },
+                (proxy, method, args) -> defaultOf(method.getReturnType()));
+        Gdx.gl = gl;
+        Gdx.gl20 = gl;
+        if (!VisUI.isLoaded()) {
+            VisUI.load(Gdx.files.internal("skin/tixel.json"));
+            loadedVisUi = true;
+        }
+    }
+
+    @AfterAll
+    static void dropGl() {
+        if (loadedVisUi) {
+            VisUI.dispose(false);
+        }
+        Gdx.gl = null;
+        Gdx.gl20 = null;
+    }
+
+    private static Object defaultOf(Class<?> type) {
+        if (type == boolean.class) {
+            return false;
+        }
+        if (type == int.class) {
+            return 0;
+        }
+        if (type == float.class) {
+            return 0f;
+        }
+        if (type == long.class) {
+            return 0L;
+        }
+        if (type == double.class) {
+            return 0d;
+        }
+        if (type == String.class) {
+            return "";
+        }
+        return null;
+    }
+
+    @BeforeEach
+    void world() {
+        application.setSeed(1888L);
+        world = new EngineTestWorld(application, 4);
+        mine = world.club(0);
+        FollowAdviceTests.squad(world, mine, 24);
+        Person owner = new Person();
+        owner.setId(world.game.getIdAllocator().nextId());
+        owner.setCurrentClubId(mine.getId());
+        world.game.setOwner(owner);
+        world.game.setContractsSeason(1888);
+    }
+
+    private RetainedListScreenTable screen(Stage stage, float[] size) {
+        ScreenViewport viewport = (ScreenViewport) stage.getViewport();
+        viewport.setUnitsPerPixel(1f / size[2]);
+        viewport.update((int) size[0], (int) size[1], true);
+        RetainedListScreenTable screen = new RetainedListScreenTable(application);
+        screen.setCurrentClub(mine);
+        screen.updateDynamicComponents();
+        // the game's content panel: the stage less the menu column and the window gaps
+        float gap = UiTheme.size("game.gap");
+        Table root = new Table();
+        root.setFillParent(true);
+        root.add(screen).grow().pad(gap).padLeft(UiTheme.size("game.nav.w") + 3 * gap);
+        stage.addActor(root);
+        settle(stage);
+        return screen;
+    }
+
+    private static Stage stage() {
+        Batch batch = (Batch) Proxy.newProxyInstance(Batch.class.getClassLoader(), new Class<?>[] { Batch.class },
+                (proxy, method, args) -> defaultOf(method.getReturnType()));
+        return new Stage(new ScreenViewport(), batch);
+    }
+
+    private static void settle(Stage stage) {
+        for (int i = 0; i < 4; i++) { // wrapped labels ask for their height once they know their width
+            validate(stage.getRoot());
+        }
+    }
+
+    @Test
+    void theOpenListShowsTheAdviceAndFitsAtBothSizes() {
+        world.game.setGameDate(LocalDateTime.of(1889, 4, 20, 12, 0));
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                RetainedListScreenTable screen = screen(stage, size);
+                String where = "open " + (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                assertFits(stage, screen, where);
+                assertEveryButtonListens(screen, where);
+                List<Actor> advice = named(screen, "advice");
+                assertEquals(24, advice.size(), where + ": an advice part on each man");
+                assertTrue(text(screen).contains(LanguageModLoader.getValue("retained_voice_trainer")), where);
+                assertTrue(text(screen).contains(LanguageModLoader.getValue("retained_voice_committee")), where);
+                assertFalse(collect(screen, StarRating.class).isEmpty(), where + ": the trainer's stars");
+                assertNotNull(screen.findActor("follow-trainer"), where);
+                assertNotNull(screen.findActor("follow-committee"), where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    @Test
+    void theDisagreementIsMarked() {
+        world.game.setGameDate(LocalDateTime.of(1889, 4, 20, 12, 0));
+        Stage stage = stage();
+        try {
+            RetainedListScreenTable screen = screen(stage, SIZES[0]);
+            int disagree = 0;
+            for (com.rndmodgames.futtoboru.engine.contracts.RetainedAdvice.Advice a : com.rndmodgames.futtoboru.engine.contracts.RetainedAdvice
+                    .forClub(world.game, com.rndmodgames.futtoboru.game.Futtoboru.randomOf(application), mine, 1888,
+                            world.game.getGameDate().toLocalDate())) {
+                disagree += a.disagree() ? 1 : 0;
+            }
+            assertTrue(disagree > 0, "the squad has men they disagree on");
+            assertEquals(disagree, named(screen, "advice-disagree").size());
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    @Test
+    void theBulkPressDraftsTheUndecidedMenAndSaysSo() {
+        world.game.setGameDate(LocalDateTime.of(1889, 4, 20, 12, 0));
+        Stage stage = stage();
+        try {
+            RetainedListScreenTable screen = screen(stage, SIZES[0]);
+            VisTextButton follow = screen.findActor("follow-committee");
+            follow.toggle(); // what a click does: fires the change
+            for (PlayerContract c : mine.getPlayerContracts()) {
+                assertNotNull(c.getRetain(), "every man decided");
+                assertNull(c.getOfferSentDate(), "nothing sent");
+            }
+            assertTrue(screen.statusText().startsWith(LanguageModLoader.getValue("retained_follow_as_committee")),
+                    screen.statusText());
+            ((VisTextButton) screen.findActor("follow-trainer")).toggle();
+            assertEquals(LanguageModLoader.getValue("retained_follow_none"), screen.statusText());
+            settle(stage);
+            assertFits(stage, screen, "after the bulk presses");
+        } finally {
+            stage.dispose();
+        }
+    }
+
+    @Test
+    void theClosedRegisterShowsTheTrainersWordOnlyAndFits() {
+        world.game.setGameDate(LocalDateTime.of(1889, 3, 1, 12, 0));
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                RetainedListScreenTable screen = screen(stage, size);
+                String where = "closed " + (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                assertFits(stage, screen, where);
+                assertEveryButtonListens(screen, where);
+                assertEquals(24, named(screen, "trainer-word").size(), where + ": the trainer's word on each man");
+                assertTrue(named(screen, "advice").isEmpty(), where + ": no committee advice when closed");
+                assertNull(screen.findActor("follow-trainer"), where + ": no bulk press when closed");
+                assertFalse(text(screen).contains(LanguageModLoader.getValue("retained_voice_committee")), where);
+                assertFalse(collect(screen, Button.class).stream().anyMatch(b -> b.isVisible()),
+                        where + ": no button on the register");
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    // --------------------------------------------------------------------------------------------- checks
+
+    /** the screen and every visible actor in it lie inside the content panel and the stage */
+    private static void assertFits(Stage stage, RetainedListScreenTable screen, String where) {
+        float[] panel = bounds(screen);
+        assertTrue(panel[2] <= stage.getWidth() + EPS && panel[0] >= -EPS, where + ": the screen past the stage");
+        assertTrue(panel[1] >= -EPS && panel[3] <= stage.getHeight() + EPS,
+                where + ": the screen past the stage top or bottom " + java.util.Arrays.toString(panel));
+        List<Actor> all = new ArrayList<>();
+        collect(screen, Actor.class).forEach(all::add);
+        for (Actor a : all) {
+            if (!a.isVisible() || a.getWidth() <= 0) {
+                continue;
+            }
+            float[] b = bounds(a);
+            assertTrue(b[0] >= panel[0] - EPS && b[2] <= panel[2] + EPS,
+                    where + ": " + describe(a) + " spans " + b[0] + ".." + b[2] + " outside the panel " + panel[0]
+                            + ".." + panel[2]);
+        }
+        // the rows: wider than the panel would mean a sideways overflow
+        for (Actor a : named(screen, "advice")) {
+            assertTrue(((Layout) a).getPrefWidth() <= screen.getWidth() + EPS,
+                    where + ": an advice part wants " + ((Layout) a).getPrefWidth() + " of " + screen.getWidth());
+        }
+    }
+
+    private static void assertEveryButtonListens(Group root, String where) {
+        List<Button> buttons = collect(root, Button.class);
+        for (Button b : buttons) {
+            boolean listens = false;
+            for (EventListener l : b.getListeners()) {
+                listens |= l instanceof ChangeListener;
+            }
+            assertTrue(listens, where + ": a button with no listener: " + describe(b));
+        }
+    }
+
+    private static String describe(Actor a) {
+        if (a instanceof com.badlogic.gdx.scenes.scene2d.ui.TextButton) {
+            return "button '" + ((com.badlogic.gdx.scenes.scene2d.ui.TextButton) a).getText() + "'";
+        }
+        if (a instanceof Label) {
+            return "label '" + ((Label) a).getText() + "'";
+        }
+        return a.getClass().getSimpleName() + (a.getName() != null ? " " + a.getName() : "");
+    }
+
+    private static String text(Group root) {
+        StringBuilder sb = new StringBuilder();
+        for (Label l : collect(root, Label.class)) {
+            sb.append(l.getText()).append('\n');
+        }
+        return sb.toString();
+    }
+
+    private static List<Actor> named(Group root, String name) {
+        List<Actor> out = new ArrayList<>();
+        for (Actor a : collect(root, Actor.class)) {
+            if (name.equals(a.getName())) {
+                out.add(a);
+            }
+        }
+        return out;
+    }
+
+    private static <T> List<T> collect(Actor actor, Class<T> type) {
+        List<T> out = new ArrayList<>();
+        collect(actor, type, out);
+        return out;
+    }
+
+    private static <T> void collect(Actor actor, Class<T> type, List<T> out) {
+        if (type.isInstance(actor)) {
+            out.add(type.cast(actor));
+        }
+        if (actor instanceof Group) {
+            for (Actor child : ((Group) actor).getChildren()) {
+                collect(child, type, out);
+            }
+        }
+    }
+
+    /** left, bottom, right, top in stage coordinates */
+    private static float[] bounds(Actor actor) {
+        Vector2 low = actor.localToStageCoordinates(new Vector2(0, 0));
+        Vector2 high = actor.localToStageCoordinates(new Vector2(actor.getWidth(), actor.getHeight()));
+        return new float[] { low.x, low.y, high.x, high.y };
+    }
+
+    private static void validate(Actor actor) {
+        if (actor instanceof Layout) {
+            ((Layout) actor).validate();
+        }
+        if (actor instanceof Group) {
+            for (Actor child : ((Group) actor).getChildren()) {
+                validate(child);
+            }
+        }
+    }
+}
