@@ -226,6 +226,9 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.recruitment.Offer> offers = new ArrayList<>();
     /** R-07: the registrations of men signed by R-07 (engine/recruitment/Registrations). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.recruitment.Registration> registrations = new ArrayList<>();
+    /** DIS-01: discipline cases of every club (engine/discipline/DisciplineCases). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.DisciplineCase> disciplineCases = new ArrayList<>();
+
     /** R-07: close-season approaches to the player's men (engine/recruitment/Poaching). Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.recruitment.Approach> approaches = new ArrayList<>();
     /** AGM-01a: the annual meeting of each club each season, the facts as they were (optional, saveVersion 3). */
@@ -496,6 +499,14 @@ public class SaveGame implements Serializable {
 
     public void setProposedSignings(com.rndmodgames.futtoboru.data.SigningProposal proposedSignings) {
         this.proposedSignings = proposedSignings;
+    }
+
+    /** @return the discipline cases (never null) */
+    public List<com.rndmodgames.futtoboru.data.DisciplineCase> getDisciplineCases() {
+        if (disciplineCases == null) {
+            disciplineCases = new ArrayList<>();
+        }
+        return disciplineCases;
     }
 
     /** @return the close-season approaches (never null) */

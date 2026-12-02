@@ -299,6 +299,9 @@ public final class PlayerBot {
             } else if (type.equals(com.rndmodgames.futtoboru.engine.contracts.ContractManager.MESSAGE_SIGNING_PROPOSAL)) {
                 decide("signings");
                 engine().getContractManager().answerProposal(null, false); // BUG-12: sign the men proposed
+            } else if (type.equals(com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.MSG_CASE)) {
+                decide("discipline");
+                answerDiscipline(g, m); // DIS-01: accept, fine or leave out, by the AI secretaries' own function
             } else if (type.equals(FriendlyArranger.MESSAGE_INVITATION) && m.getActionData() instanceof Number) {
                 answerFixtureOffer(((Number) m.getActionData()).longValue()); // FC-01a: Accept / Decline
             } else if (type.startsWith("RECRUIT_")) {
@@ -309,6 +312,16 @@ public final class PlayerBot {
             if (loop.size() == eventsBefore) {
                 info("letter"); // asks for nothing
             }
+        }
+    }
+
+    /** DIS-01: the letter's three buttons; the bot picks what {@code DisciplineCases.advise} would. */
+    void answerDiscipline(SaveGame g, Message m) {
+        var c = com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.ofLetter(g, m);
+        if (c != null && c.isOpen()) {
+            com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.answer(g, c,
+                    com.rndmodgames.futtoboru.engine.discipline.DisciplineCases.advise(g, c, dice("discipline")),
+                    g.getGameDate(), engine().getMessageManager());
         }
     }
 

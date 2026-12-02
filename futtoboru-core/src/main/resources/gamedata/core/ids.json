@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1097,
+  "next": 1112,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1080,6 +1080,23 @@
       "fine": 1094,
       "long-injury-days": 1095,
       "long-injury": 1096
+    },
+    "discipline-rule": {
+      "man-week-rate": 1097,
+      "low-spirits-weight": 1098,
+      "low-spirits-below": 1099,
+      "first-month-days": 1100,
+      "reply-days": 1101,
+      "fine-min": 1102,
+      "fine-max": 1103,
+      "fine-step": 1104,
+      "repeat-days": 1105,
+      "accept-gain": 1106,
+      "out-spirits": 1107,
+      "lenient": 1108,
+      "kind-absence": 1109,
+      "kind-late-train": 1110,
+      "kind-drink": 1111
     },
     "pool-region": {
       "lancashire": 1005,
