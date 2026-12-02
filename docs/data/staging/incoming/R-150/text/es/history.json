@@ -1,0 +1,70 @@
+{
+ "club": {
+  "budapest-honved": {
+   "hook": "El club de Budapest del Equipo de Oro, nacido como Kispesti AC.",
+   "history": [
+    "Fundado el 3 de agosto de 1909 en Kispest como Kispesti AC, pasó a llamarse Kispest FC en 1926, de nuevo Kispesti AC en 1944 y Honvéd SE en 1949, el club del ejército con el que Ferenc Puskás, Sándor Kocsis, József Bozsik, Zoltán Czibor y Gyula Grosics lograron los títulos de liga de 1949-50, 1950, 1952, 1954 y 1955.",
+    "Seis jugadores del Honvéd ganaron con Hungría el oro olímpico de Helsinki en 1952."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Budapest_Honv%C3%A9d_FC",
+    "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+   ]
+  },
+  "dinamo-zagreb": {
+   "hook": "El club de Zagreb fundado en junio de 1945 sobre las ruinas del Građanski, campeón yugoslavo en 1948.",
+   "history": [
+    "El FD Dinamo se fundó en Zagreb el 9 de junio de 1945, después de que las autoridades disolvieran el Građanski, cuyos colores y aficionados heredó. Fue subcampeón de la primera liga yugoslava en 1946-47 y ganó el título en 1947-48, cinco puntos por delante del Hajduk y del Partizan.",
+    "Jugadores de Zagreb formaron parte de las selecciones yugoslavas de plata de los torneos olímpicos de 1948 y 1952."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/GNK_Dinamo_Zagreb",
+    "https://en.wikipedia.org/wiki/Football_at_the_1948_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+   ]
+  },
+  "cska-moscow": {
+   "hook": "El club del ejército soviético (CDKA, luego CDSA), cuyos jugadores formaron la selección de la URSS en los Juegos de 1952.",
+   "history": [
+    "La sección de fútbol se organizó en 1911 dentro de una sociedad moscovita de esquí y, como CDKA desde 1928 y CDSA desde 1951, ganó la liga soviética en 1946, 1947, 1948, 1950 y 1951.",
+    "Sus jugadores formaron el núcleo de la URSS que empató 5-5 con Yugoslavia y perdió la repetición 3-1 en Helsinki en julio de 1952; el club abandonó después la liga tras tres partidos de la nueva temporada y quedó disuelto hasta su restablecimiento en 1954."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/PFC_CSKA_Moscow",
+    "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+   ]
+  },
+  "dynamo-moscow": {
+   "hook": "El club moscovita que recorrió Gran Bretaña invicto en 1945.",
+   "history": [
+    "Fundado en 1923 bajo el Ministerio del Interior, el Dinamo fue el primer club soviético que viajó a Occidente en 1945: empató 3-3 con el Chelsea, ganó 10-1 al Cardiff City y 4-3 al Arsenal en White Hart Lane entre la niebla, y empató 2-2 con el Rangers.",
+    "Ganó la liga soviética en 1936, 1937, 1940 y 1945; Beskov, Tenyagin, Trofimov y Zyablikov, de la plantilla olímpica de 1952, eran jugadores suyos."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Dynamo_Moscow",
+    "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+   ]
+  },
+  "spartak-moscow": {
+   "hook": "El club de los hermanos Starostin, campeón soviético en 1952 y 1953.",
+   "history": [
+    "El Spartak nació de una sociedad gimnástica moscovita (con fútbol desde 1897), se llamó Krásnaya Presnia en 1923 y adoptó el nombre de Spartak en 1935 con Nikolái Starostin y sus hermanos.",
+    "Ganó la liga soviética en 1936, 1938, 1939, 1952 y 1953; Anatoli Ilyin e Igor Netto eran sus jugadores en la plantilla olímpica de 1952."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Spartak_Moscow",
+    "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+   ]
+  },
+  "csepel-sc": {
+   "hook": "El club de la isla de Budapest, campeón de Hungría en 1942, 1943 y 1948.",
+   "history": [
+    "Fundado el 27 de enero de 1912 en Csepel, el distrito XXI de Budapest, como club de gimnasia, ganó su primera liga en 1941-42 como Weisz Manfréd FC Csepel y de nuevo en 1942-43 y 1947-48 (como Csepeli MTK).",
+    "De 1950 a 1955 jugó como Csepeli Vasas; Zoltán Czibor, medallista de oro en 1952, salió del club."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Csepel_SC",
+    "https://en.wikipedia.org/wiki/Football_at_the_1952_Summer_Olympics_%E2%80%93_Men%27s_team_squads"
+   ]
+  }
+ }
+}
