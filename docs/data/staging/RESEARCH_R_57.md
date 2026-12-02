@@ -25,3 +25,22 @@ No scorers or line-ups for league matches 1907-14 (pages give scores only). Exet
 1. Brazil 1915-1919 (Paulista, Carioca, Copa Roca 1916, first Sudamericano, Palestra and Corinthians squads).
 2. Exeter City 1914 South America tour (results, Exeter men) from an Exeter source.
 3. Gambeta's 2013 USP thesis or press archives for 1907-14 line-ups.
+
+## Fold (R-57, 2026-12-01)
+- `incoming/R-57/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 19 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 26 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1907/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1908/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1909/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1910/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1911/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1912/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1913/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1914/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `text/pt/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

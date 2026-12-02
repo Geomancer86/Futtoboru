@@ -374,9 +374,12 @@
     "description": "Velódromo de São Paulo (Velódromo Paulista), Rua da Consolação, between Martinho Prado and Olinda streets, on land of Veridiana Prado. Built 1891-92 as a cycling track, opened 21 June 1896; the football field opened 18 Oct 1901 (1-1, São Paulo v Rio selections). Main venue of the first Paulista leagues; Paulistano's home. Sold on Veridiana Prado's death (1910), expropriated 1915 for Rua Nestor Pestana, demolished 1916.",
     "sources": [
       "https://pt.wikipedia.org/wiki/Vel%C3%B3dromo_Paulistano",
-      "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Paulistano"
+      "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Paulistano",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1907",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1911",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(APEA)"
     ],
-    "notes": "Capacity about 2,000, later 5,000 (undated). Used as Internacional's home in 1902 per the league page.",
+    "notes": "Capacity about 2,000, later 5,000 (undated). Used as Internacional's home in 1902 per the league page. R-57: all 29 matches of 1907, 23 of 24 in 1911, all of 1912, all APEA 1913-14 matches were played there; heirs announced its sale on 11 Jul 1910 and Paulistano kept the lease to the end of 1915.",
     "capacity": 2000
   },
   {
@@ -395,9 +398,12 @@
     "description": "Parque Antarctica Paulista, São Paulo; named as the 1902 ground of Mackenzie and Germânia and the site of the 25 Oct 1903 playoff (SPAC 2-1 Paulistano).",
     "sources": [
       "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902",
-      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903"
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1903",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(LPF)",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909",
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_Sociedade_Esportiva_Palmeiras"
     ],
-    "notes": "Location and capacity not read."
+    "notes": "Location and capacity not read. R-57: all matches of the 1913 and 1914 LPF championships were played there (Corinthians clinched the 1914 title there, 8 Nov); the 1909 playoff Athletica 2-1 Paulistano was there (5 Dec 1909). Palestra Itália bought the park's land (150,000 m2) from Companhia Antarctica Paulista on 26 Apr 1920."
   },
   {
     "id": "varzea-do-carmo-sao-paulo",
@@ -415,9 +421,12 @@
     "description": "Fluminense's ground in Laranjeiras, Rio de Janeiro (Rua Guanabara, now Rua Pinheiro Machado), on the site of today's Estádio Manoel Schwartz. First major match 14 Aug 1904 v Paulistano with a small wooden stand and paid admission; Eduardo Guinle paid for Rio's first football grandstand in 1905. Used by Paysandu 1906-14 and for the 1906 league matches.",
     "sources": [
       "https://pt.wikipedia.org/wiki/Est%C3%A1dio_das_Laranjeiras",
-      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906"
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+      "https://pt.wikipedia.org/wiki/Brasil_2%E2%80%930_Exeter_City_(1914)",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1908",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1911"
     ],
-    "notes": "Capacity not sourced for this period. The 1919 concrete stadium held 18,000. The Fluminense page says the club played at Laranjeiras from 1904."
+    "notes": "Capacity not sourced for this period. The 1919 concrete stadium held 18,000. The Fluminense page says the club played at Laranjeiras from 1904. R-57: hosted Brazil 2-0 Exeter City on 21 Jul 1914 (the national team's first match, called Estádio das Laranjeiras on the match pages), Fluminense-Paysandu's invitation; used for the Carioca matches of 1908-12 (opener Paissandu 1-10 Fluminense, 3 May 1908; clincher 2-0 v America 1911)."
   },
   {
     "id": "campo-da-rua-paysandu-flamengo",
@@ -1565,5 +1574,41 @@
       "https://en.wikipedia.org/wiki/Freebooters_F.C."
     ],
     "notes": "Year is the club's founding. No capacity found."
+  },
+  {
+    "id": "estadio-general-severiano-rio",
+    "name": "Estádio General Severiano",
+    "opened": 1913,
+    "ownedByClub": true,
+    "description": "Botafogo's ground in the Botafogo district of Rio de Janeiro, next to the club's seat in Rua General Severiano. The field was built in 1912 and opened on 13 May 1913 with Botafogo 1-0 Flamengo in the Carioca (3,000 present, first goal by Mimi Sodré). Rebuilt in concrete in 1938. Flamengo clinched its first Carioca title there on 15 Nov 1914 (2-1 v Fluminense).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Est%C3%A1dio_General_Severiano",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1914"
+    ],
+    "notes": "R-57: capacity 20,000 (record, 1948) is a later figure, not staged for 1913. Owned by the club per the page; no rent."
+  },
+  {
+    "id": "chacara-da-floresta-ponte-grande-sao-paulo",
+    "name": "Chácara da Floresta (Ponte Grande)",
+    "opened": 1914,
+    "ownedByClub": false,
+    "description": "Field in the Chácara da Floresta near Ponte Grande, São Paulo, the home listed for Associação Atlética São Bento (founded 1914, Estádio da Ponte Grande) and, after Avenida Angélica, for Athletica das Palmeiras. Corinthians leased land at Ponte Grande in 1916 (stadium inaugurated 17 Mar 1918).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_S%C3%A3o_Bento_(S%C3%A3o_Paulo)",
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_das_Palmeiras",
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_Sport_Club_Corinthians_Paulista"
+    ],
+    "notes": "R-57: opening year 1914 is a placeholder (first use by São Bento); the Palmeiras article gives no date for its move there. Capacity and rent not found."
+  },
+  {
+    "id": "campo-do-lenheiro-sao-paulo",
+    "name": "Campo do Lenheiro",
+    "opened": 1910,
+    "ownedByClub": false,
+    "description": "Várzea field in São Paulo where Corinthians won its first home match, 2-0 v Estrela Polar on 14 Sep 1910 (first goal by Luiz Fabbi).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_Sport_Club_Corinthians_Paulista"
+    ],
+    "notes": "R-57: location within the city not given by the page; opening year is the first recorded Corinthians use."
   }
 ]

@@ -292,3 +292,4 @@
 - 2026-12-01 · MERGE · R-55 @ 0762f181 (season 1894-95) and R-56 @ 707363ff (Ireland 1888-1900), folded; validate_staging 0 errors. CLAIM R-58 era rules 1892-1900, R-59 Hearts 1901-04.
 - 2026-12-01 · MERGE · R-58 @ 834ce5c6, folded · era rules 1892-1900 + designer timeline (docs/data/staging/proposed/rules_timeline_R-58.md). CLAIM R-60 `ws/R-R-60` season 1895-96.
 - 2026-12-01 · NOTE · for BOOK3PRO · R-58 research: core era/baseline.json has `rules.directFreeKicks=false` at 1888, but the 1896 IFAB law banning goals scored direct from a free kick implies they counted before 1896 (sources in docs/data/staging/RESEARCH_R_58.md). Engine is frozen this season; please judge for the January rules work.
+- 2026-12-01 · MERGE · R-57 @ becccc44, folded (8 corrections) · Brazil 1907-14; validate_staging 0 errors. CLAIM R-61 Home Championship 1893-1900. Queued R-62..R-64.

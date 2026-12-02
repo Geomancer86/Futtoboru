@@ -6,5 +6,26 @@
       "alberto-cantury-1865"
     ],
     "notes": "Top scorer of the 1908 league (11 goals) for Nacional (es 1908 page); no line-up. (The es Bristol page also lists Cantury among its notable players, without years.)"
+  },
+  {
+    "club": "internacional-sao-paulo",
+    "players": [
+      "leo-internacional-1865"
+    ],
+    "notes": "R-57: Léo, joint top scorer of the 1908 Paulista (7 goals)."
+  },
+  {
+    "club": "clube-athletico-paulistano",
+    "players": [
+      "peres-paulistano-1865"
+    ],
+    "notes": "R-57: Peres, joint top scorer (7) of the 1908 Paulista (Paulistano champion)."
+  },
+  {
+    "club": "fluminense-football-club",
+    "players": [
+      "edwin-cox-1865"
+    ],
+    "notes": "R-57: Edwin Cox, top scorer of the 1908 Carioca (12 goals)."
   }
 ]

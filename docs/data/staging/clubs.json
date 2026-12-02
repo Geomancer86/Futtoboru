@@ -3855,5 +3855,247 @@
       "https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_League"
     ],
     "notes": "British Army regimental side; replaced the North Staffordshire Regiment in the 1899-1900 Irish League (7 games, 5 points) and resigned when the regiment was posted to South Africa for the Boer War; no home ground. No founding date."
+  },
+  {
+    "id": "clube-de-regatas-do-flamengo",
+    "name": "Flamengo",
+    "fullName": "Clube de Regatas do Flamengo",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Clube_de_Regatas_do_Flamengo",
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_Clube_de_Regatas_do_Flamengo",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1912_(LMSA)",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1914"
+    ],
+    "notes": "R-57: rowing club founded 17 Nov 1895 in the Flamengo district, Rio. Football (land sports) began after a 1911 split at Fluminense (Oswaldo Gomes and several first-team men left); club assembly of 8 Nov 1911 approved Alberto Borgerth's proposal for a land-sports department, rejecting the alternatives of joining Botafogo or reinforcing Paysandu. Trained at Praia do Russel; first match 3 May 1912 at América's ground, 16-2 v Mangueira (some sources 15-2), referee Belfort Duarte. 1912: second in the LMSA first-division table (22 points, 65-16) in its first Carioca season (the Flamengo article says it won the 2.º Quadro; the LMSA page lists eight clubs in one table: conflict kept). 1913: joint second (22 points). 1914: first Carioca title (19 points of 12 games), clinched 15 Nov 1914 (2-1 v Fluminense at General Severiano), 'cobra coral' shirt. Founders' names not on the page.",
+    "founded": 1895
+  },
+  {
+    "id": "sport-club-corinthians-paulista",
+    "name": "Corinthians (São Paulo)",
+    "fullName": "Sport Club Corinthians Paulista",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Sport_Club_Corinthians_Paulista",
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_do_Sport_Club_Corinthians_Paulista",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(LPF)",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(LPF)"
+    ],
+    "notes": "R-57: founded 1 Sep 1910 about 8.30 pm under a gas lamp at Rua Cônego Martins and Rua José Paulino, Bom Retiro, by Joaquim Ambrósio, Antônio Pereira, Rafael Perrone, Anselmo Correia and Carlos Silva (George Campbell also present); first president Miguel Bataglia (provisional), Alexandre Magnani from 15 Sep 1910 to Sep 1914. Name proposed by Joaquim Ambrósio after the English Corinthian side that toured Rio and São Paulo in Aug-Sep 1910 (6-0 Atlética das Palmeiras 31 Aug, 8-1 Paulistano 2 Sep, 9-2 SPAC 4 Sep). First match 10 Sep 1910 lost 0-1 to União Lapa; first home match 14 Sep 1910, 2-0 v Estrela Polar at the Lenheiro field (Luiz Fabbi scored the first goal). Admitted to the LPF after wins over Minas Gerais (1-0, 23 Mar 1913) and São Paulo (4-0); first LPF match 20 Apr 1913, lost 1-3 to Germânia; 1913 fourth. 1914 LPF champions with 10 wins from 10 (37-9), title secured 8 Nov 1914 (4-0 Campos Elíseos at Parque Antarctica), top scorer Neco 12. Not the English Corinthians (staged separately as 'corinthians').",
+    "founded": 1910
+  },
+  {
+    "id": "palestra-italia-sao-paulo",
+    "name": "Palestra Itália",
+    "fullName": "Società Sportiva Palestra Itália",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras",
+      "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_Sociedade_Esportiva_Palmeiras"
+    ],
+    "notes": "R-57: later Palmeiras (renamed 1942). Founded 26 Aug 1914 in São Paulo by Italian immigrants at the Palacete Baruel (Salão Alhambra, near Praça da Sé) after a first meeting on 19 Aug: Luigi Cervo, Luigi Marzo, Vincenzo Ragognetti, Ezequiel Simone (first president, 19 days), Francisco Camargo elected director, Delfo Betti among the founders. Inspired by Pro Vercelli and Torino's tours; minutes in Italian. Inaugural ball 9 Jan 1915; first match 24 Jan 1915, 2-0 v Savoia of Sorocaba (Bianco, Alegretti). Trained on a rented field in Vila Mariana; bought the Parque Antarctica land on 26 Apr 1920. It did not play in the 1914 Paulista leagues. Distinct from Athletica das Palmeiras, whose name Palmeiras later honoured.",
+    "founded": 1914
+  },
+  {
+    "id": "sport-club-americano-sao-paulo",
+    "name": "Americano",
+    "fullName": "Sport Club Americano",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Sport_Club_Americano_(S%C3%A3o_Paulo)",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1907",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(LPF)"
+    ],
+    "notes": "R-57: founded 21 May 1903 in Santos by Sizino Patuska, Américo Martins, Antonio Pinto, Manuel Paixão, A. Munhoz and Armando Paixão (named after Américo Martins dos Santos); green-and-yellow vertical stripes; Santos ground at Rua Visconde do Embaré / Praça dos Andradas. Invited in 1907 in Mackenzie's place and runner-up (joint second, 11 points) in its first Paulista; moved its seat to São Paulo (the article gives both 1908 and 1911). Champion 1912 (unbeaten, 18 points) and 1913 (LPF); beat Botafogo 3-0 in the 1912 Rio-São Paulo cup. In 1914 most players went to the new AA São Bento and the club fielded no team. Ex-members helped found Santos FC; Patuska was Santos's first president. Page flagged as lacking reliable sources.",
+    "founded": 1903
+  },
+  {
+    "id": "associacao-atletica-sao-bento-sao-paulo",
+    "name": "São Bento",
+    "fullName": "Associação Atlética São Bento",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_S%C3%A3o_Bento_(S%C3%A3o_Paulo)",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(APEA)"
+    ],
+    "notes": "R-57: founded 1914 by Padre Katon, a teacher at the Ginásio São Bento, at Largo São Bento; blue and white; ground Ponte Grande (Chácara da Floresta). Most of Americano's players moved to it. Won the 1914 APEA Paulista in its first year (15 points, 7-1-2, 21-16), deciding it on the last day with a 2-1 win over Paulistano (the club article's own title table does not list 1914). Sylvio Lagreca played for it in the July 1914 Brazil XI.",
+    "founded": 1914
+  },
+  {
+    "id": "club-athletico-ypiranga-sao-paulo",
+    "name": "Ypiranga (São Paulo)",
+    "fullName": "Club Athletico Ypiranga",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Clube_Atl%C3%A9tico_Ypiranga",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1910",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(APEA)"
+    ],
+    "notes": "R-57: founded 10 Jun 1906 in São Paulo; ground Rua Thabor and the Várzea do Carmo; black-striped kit. Entered the first division in 1910 after winning a qualifying tournament to replace the expelled Internacional (sixth, 4 points); Friedenreich was on loan that year and in 1914 was the APEA top scorer with 12 playing for Ypiranga. Fourth in 1914 APEA (11 points). The article names no founders.",
+    "founded": 1906
+  },
+  {
+    "id": "associacao-atletica-campos-eliseos-sao-paulo",
+    "name": "Campos Elíseos",
+    "fullName": "Associação Atlética Campos Elíseos",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Atl%C3%A9tica_Campos_El%C3%ADseos",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(LPF)"
+    ],
+    "notes": "R-57: founded 1912 from the city's várzea, named after the Campos Elíseos district; red and white. Runner-up in the 1914 LPF Paulista (11 points, 5-1-4, 16-24) behind Corinthians. The club article gives no founders or ground and is tagged as lacking reliable sources.",
+    "founded": 1912
+  },
+  {
+    "id": "santos-futebol-clube",
+    "name": "Santos",
+    "fullName": "Santos Futebol Clube",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Cronologia_da_hist%C3%B3ria_do_futebol_no_Brasil",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(LPF)",
+      "https://pt.wikipedia.org/wiki/Sport_Club_Americano_(S%C3%A3o_Paulo)"
+    ],
+    "notes": "R-57: founded 14 Apr 1912 (chronology page); ex-members of Americano and Internacional de Santos helped found it. Played the 1913 LPF (debut) and withdrew after its 7 Sep match v Americano (4 games, 2 points, 10-22). Table-only record.",
+    "founded": 1912
+  },
+  {
+    "id": "internacional-de-santos",
+    "name": "Internacional de Santos",
+    "fullName": "Sport Club Internacional (Santos)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1907",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908",
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909"
+    ],
+    "notes": "R-57: Santos side that joined the Liga Paulista in 1907 (with Americano, the first clubs from outside the capital): sixth of six in 1907 (4 points) and 1908 (0 points, four walkovers lost; three 1908 home games at Santos were the first official matches outside the capital), left after 1909. Ex-members helped found Santos FC. Table-only record."
+  },
+  {
+    "id": "scottish-wanderers-sao-paulo",
+    "name": "Scottish Wanderers",
+    "fullName": "Scottish Wanderers",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(APEA)"
+    ],
+    "notes": "R-57: fifth of six in the 1914 APEA Paulista (5 points, 2-1-7, 13-23). No article, founding year or ground found. Table-only record."
+  },
+  {
+    "id": "hydecroft-jundiai",
+    "name": "Hydecroft",
+    "fullName": "Hydecroft (Jundiaí)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(LPF)"
+    ],
+    "notes": "R-57: Jundiaí club, the first side from the interior to play with capital clubs (1914 LPF); withdrew after eight games (5 points on the table, its games annulled for ranking). Table-only record."
+  },
+  {
+    "id": "minas-gerais-sao-paulo",
+    "name": "Minas Gerais",
+    "fullName": "Minas Gerais (São Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(LPF)"
+    ],
+    "notes": "R-57: fourth in the 1914 LPF Paulista (6 points, 2-2-6, 9-18); beaten 0-1 by Corinthians on 23 Mar 1913 in the trial that led to Corinthians's admission. Table-only record."
+  },
+  {
+    "id": "luzitano-sao-paulo",
+    "name": "Luzitano",
+    "fullName": "Luzitano (São Paulo)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1914_(LPF)"
+    ],
+    "notes": "R-57: fifth in the 1914 LPF Paulista (5 points, 2-1-7, 7-19). Table-only record."
+  },
+  {
+    "id": "riachuelo-rio",
+    "name": "Riachuelo",
+    "fullName": "Riachuelo (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1908",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1909",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1910"
+    ],
+    "notes": "R-57: Riachuelo district side, founder of the LMSA (29 Feb 1908). Sixth with no points in 1908 (withdrew after three games, the rest walkover defeats), fourth in 1909 (7 points) and in 1910 (6 points). Fell out of the table after 1911. Table-only record."
+  },
+  {
+    "id": "haddock-lobo-rio",
+    "name": "Haddock Lobo",
+    "fullName": "Haddock Lobo (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1909",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1910"
+    ],
+    "notes": "R-57: Tijuca club in the LMSA 1909 (fifth, 4 points) and 1910 (sixth, 2 points). Table-only record."
+  },
+  {
+    "id": "mangueira-rio",
+    "name": "Mangueira",
+    "fullName": "Sport Club Mangueira",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1909",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1912_(LMSA)",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1913"
+    ],
+    "notes": "R-57: lost 0-24 to Botafogo on 30 May 1909 (the largest rout in Carioca and Brazilian football, per the page); last in 1909 (1 point) and in 1912 (3 points) and 1913 (6 points, 9 played). Opening-day opponent of Flamengo, 3 May 1912 (2-16). Table-only record."
+  },
+  {
+    "id": "sao-cristovao-rio",
+    "name": "São Cristóvão",
+    "fullName": "São Cristóvão Athletic Club",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1912_(LMSA)",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1913",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1914"
+    ],
+    "notes": "R-57: LMSA club from 1912 (joint sixth, 5 points), 1913 sixth (12 points), 1914 sixth (5 points, 1-3-8; lost 2-8 to Fluminense on 1 Nov 1914). Home at the Campo do São Cristóvão. Table-only record."
+  },
+  {
+    "id": "cattete-rio",
+    "name": "Cattete",
+    "fullName": "Cattete (Rio de Janeiro)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1912_(AFRJ)"
+    ],
+    "notes": "R-57: Catete club in the 1912 AFRJ (Botafogo's breakaway league), fifth of six with 6 points. Table-only record."
+  },
+  {
+    "id": "petropolitano-petropolis",
+    "name": "Petropolitano",
+    "fullName": "Petropolitano (Petrópolis)",
+    "country": "brazil",
+    "origin": "other",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1912_(AFRJ)"
+    ],
+    "notes": "R-57: Petrópolis side listed among the seven AFRJ 1912 entrants but absent from the final table (only recorded result a walkover on 14 Jul 1912). Table-only record."
   }
 ]
