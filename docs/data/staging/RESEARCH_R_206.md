@@ -27,3 +27,38 @@ Group-match dates and venues of the Libertadores 1979-82 (no dates on the en pag
 1. Group-match dates, scorers and venues for the Libertadores 1979-82 from es pages, and the Copa América 1979 squads page.
 2. Peru, Paraguay and Bolivia 1979-82 season tables; Ecuador 1982 final stage; Brasileiro 1979-82 phase groups.
 3. South America 1983-86 (Libertadores 1983-86, Intercontinental Cups 1983-86, Copa América 1983).
+
+## Fold (R-206, 2026-12-02)
+- `incoming/R-206/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 90 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 99 new, 0 identical, 21 differing, 0 squads unioned
+- `seasons/1979/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1980/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1981/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1982/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `alan-hansen-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `allan-evans-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `anders-ljungberg-1947` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bruce-grobbelaar-1957` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `claes-malmberg-1952` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `david-needham-1949` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gary-shaw-1961` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gary-williams-1960` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jan-olov-kindvall-1960` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `kent-jonsson-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mark-lawrenson-1957` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mats-arvidsson-1958` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `peter-ward-1955` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `robert-prytz-1960` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ronnie-whelan-1961` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sammy-lee-1959` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `steve-ogrizovic-1957` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-andersson-1950` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-hansson-1956` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tony-morley-1954` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tore-cervin-1950` differs from the top-level record (top-level kept, sources/notes merged)
