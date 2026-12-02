@@ -382,7 +382,9 @@ public class MainGameMenuTable extends VisTable {
             // PT1-03: full width when the window has room, narrower (long names end in "...") before the top bar
             // runs past the window at 1280x720
             float wide = UiTheme.size("col.club");
-            float narrow = UiTheme.size("col.long");
+            // PT-FIX-SQUASH: on a match day the bar's buttons are wider (Preview + Play and continue); the facts give
+            // way first, or the bar asked for more than the window and pushed the whole screen out of it
+            float narrow = UiTheme.size("col.mid");
             facts.add(balanceLabel).right().prefWidth(wide).minWidth(narrow).row();
             facts.add(fixtureLabel).right().prefWidth(wide).minWidth(narrow);
         }

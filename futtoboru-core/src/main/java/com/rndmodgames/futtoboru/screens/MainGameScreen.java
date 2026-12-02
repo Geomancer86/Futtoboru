@@ -94,7 +94,7 @@ public class MainGameScreen implements Screen {
         }
 
         //
-        gameWindowTable.add(mainGameMenu).colspan(2).growX().top().padBottom(UiTheme.size("game.gap"));
+        gameWindowTable.add(mainGameMenu).colspan(2).growX().minWidth(UiTheme.space("none")).top() /* PT-FIX-SQUASH: the bar never widens the window's columns */.padBottom(UiTheme.size("game.gap"));
         gameWindowTable.row();
 
         // Takes care of Buttons Menu Dynamically
