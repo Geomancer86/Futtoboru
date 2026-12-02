@@ -1,0 +1,53 @@
+[
+  {
+    "id": "harry-millar-1873",
+    "firstName": "Harry",
+    "lastName": "Millar",
+    "born": "1873-08-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Millar_(footballer)",
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-46: Bury 1894-98 (list, page). Born Paisley."
+  },
+  {
+    "id": "joe-clegg-1869",
+    "firstName": "Joseph",
+    "lastName": "Clegg",
+    "born": "1869-05-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Clegg",
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-46: Bury 1894-99 (list, page). Born Burnley."
+  },
+  {
+    "id": "tommy-davidson-1873",
+    "firstName": "Thomas",
+    "lastName": "Davidson",
+    "born": "1873-04-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Davidson_(footballer)",
+      "https://en.wikipedia.org/wiki/List_of_Bury_F.C._players"
+    ],
+    "notes": "R-46: Bury 1894-1900 (list, page). Born West Calder."
+  },
+  {
+    "id": "joe-taylor-1865",
+    "firstName": "Joe",
+    "lastName": "Taylor",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Burnley_F.C._players"
+    ],
+    "notes": "R-46: Burnley 1893-1907 per the list (352 apps); no player page found, birth unknown (1865 placeholder, Burnley precedent)."
+  }
+]
