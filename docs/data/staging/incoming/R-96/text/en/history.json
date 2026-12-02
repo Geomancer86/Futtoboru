@@ -1,0 +1,111 @@
+{
+ "club": {
+  "hbs-craeyenhout": {
+   "hook": "The Hague school club that won two Dutch titles before the war.",
+   "history": [
+    "Houdt Braef Stant began on 7 October 1893 as a school football club in The Hague, founded by three schoolboys, and played on the Malieveld until the state banned football there in 1898; after a merger with HBS Hector it moved to the Beeklaan, the Valkenboslaan in 1900 and Houtrust in 1910.",
+    "It won the Dutch championship in 1903-04, beating Velocitas and PW in the final round, and again in 1905-06 (7-4 over PW), and took the KNVB Cup in 1900-01; the all-black shirt of 1905 gave it the nickname Crows."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/HBS_Craeyenhout"
+   ]
+  },
+  "quick-den-haag": {
+   "hook": "The Hague club that took the title in 1908.",
+   "history": [
+    "Quick was founded on 1 March 1896 in The Hague as a football and cricket club. In 1907-08 it topped the West with 29 points and beat U.D. of the East 4-1 in a replay after two level legs.",
+    "It added three KNVB Cups, two of them won by the reserve side, and remained a cricket club too."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quick_Den_Haag",
+    "https://en.wikipedia.org/wiki/1907%E2%80%9308_Netherlands_Football_League_Championship"
+   ]
+  },
+  "go-ahead-deventer": {
+   "hook": "Deventer's Be Quick, renamed Go Ahead in 1905.",
+   "history": [
+    "The Hollander brothers founded Be Quick in Deventer on 2 December 1902; at the Dutch association's request it became Go Ahead in 1905 to avoid confusion with another club of the same name.",
+    "It began in the Tweede Klasse, reached the Eastern Eerste Klasse in 1911 and won its first national title in 1916-17."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Go_Ahead_Eagles"
+   ]
+  },
+  "ajax-amsterdam": {
+   "hook": "Amsterdam club founded in 1900 that reached the top flight in 1911.",
+   "history": [
+    "Ajax was founded in Amsterdam on 18 March 1900. Its first years are thinly documented; the 1902-08 tables call it Ajax Sportman Combinatie.",
+    "Promoted to the Eerste Klasse in 1911 under the English manager Jack Kirwan, it moved to the new wooden stadium and took the white shirt with a red vertical stripe because Sparta already wore its colours."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/AFC_Ajax",
+    "https://en.wikipedia.org/wiki/1911%E2%80%9312_Netherlands_Football_League_Championship"
+   ]
+  },
+  "feyenoord": {
+   "hook": "Rotterdam club born as Wilhelmina in 1908.",
+   "history": [
+    "Wilhelmina was founded on 19 July 1908 in the pub De Vereeniging in the Feijenoord district of Rotterdam, became Hillesluise Football Club and RVV Celeritas, and in 1912, promoted to the national association, took the name SC Feijenoord and its red-and-white shirt.",
+    "It reached the top flight and the Kromme Zandweg ground only in 1917."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Feyenoord"
+   ]
+  },
+  "union-saint-gilloise": {
+   "hook": "Brussels club that won seven Belgian titles before 1914.",
+   "history": [
+    "Union Saint-Gilloise was founded on 1 November 1897 in Saint-Gilles, Brussels, and won its first Belgian title in 1903-04, taking four in a row to 1906-07, then 1908-09, 1909-10 and 1912-13.",
+    "In 1904 six of its men played in Belgium's first official international, the 3-3 with France at the Vivier d'Oie; it also won the Coupe Van der Straeten Ponthoz in 1905 and the 1914 Belgian Cup final."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise",
+    "https://en.wikipedia.org/wiki/1903%E2%80%9304_Belgian_First_Division"
+   ]
+  },
+  "daring-club-de-bruxelles": {
+   "hook": "Brussels club that won the 1912 and 1914 titles.",
+   "history": [
+    "Daring Club was founded in 1895 and registered second with the Belgian association, but joined the league only in 1903.",
+    "It won the championship in 1911-12 with 38 points, lost the 1912-13 play-off to Union Saint-Gilloise 2-0, and took the 1913-14 title with 36 points from 22 games, three clear of Union."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Daring_Club_de_Bruxelles",
+    "https://en.wikipedia.org/wiki/1913%E2%80%9314_Belgian_First_Division"
+   ]
+  },
+  "cercle-brugge": {
+   "hook": "Bruges school-leavers' club, Belgian champion in 1911.",
+   "history": [
+    "Former pupils of the Saint Francis Xavier Institute founded Cercle Sportif Brugeois on 9 April 1899, with football, cricket, tennis, running and cycling; it moved from Sint-Michiels to a pitch at Sint-Andries in 1900 and joined the Belgian association that year.",
+    "In 1910-11 it won its first league title by a point over its city rival FC Brugeois, the matter settled on the last day after a 1-1 draw between them."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cercle_Brugge_K.S.V.",
+    "https://en.wikipedia.org/wiki/1910%E2%80%9311_Belgian_First_Division"
+   ]
+  },
+  "beerschot-ac": {
+   "hook": "Antwerp club of the Kiel that hosted Belgium v Netherlands.",
+   "history": [
+    "Beerschot was founded in 1899 at the Kiel on Antwerp's southern edge; in 1900 players left Antwerp FC to join it, and in 1900-01 it finished second in the league behind Racing by one point.",
+    "Its ground staged the Coupe Vanden Abeele matches against the Netherlands from 1905 to 1914, in front of crowds that grew from 800 to 20,000."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beerschot_AC",
+    "https://en.wikipedia.org/wiki/1900%E2%80%9301_Belgian_First_Division"
+   ]
+  },
+  "standard-liege": {
+   "hook": "Liège school club named after a Paris side.",
+   "history": [
+    "Pupils of the Collège Saint-Servais founded Standard in September 1898, naming it after Standard Athletic Club of Paris; it played at Cointe and Grivegnée and settled at Sclessin in 1909.",
+    "It entered the first division in 1909, finished fifth in 1909-10, and went down in 1913-14 after losing a test match to La Gantoise."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge"
+   ]
+  }
+ },
+ "person": {}
+}
