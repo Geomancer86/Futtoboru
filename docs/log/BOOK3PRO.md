@@ -177,3 +177,5 @@
 - 2026-12-01 · CLAIM · FC-01c.
 - 2026-12-01 · MERGE · D36-8b @ 2b9ec998 · Match Preview warns of the committee's change on the player's sheet (line + marked row); letter after kick-off (no reply); TeamSheets.committeeChangeFor = same stream, stores nothing; D37-5: no change in the first 30 days after the League opening (rule new-season-days, id 1083, placeholder). CommitteeNightLetterTests; no re-pins; GameplayMidTests green on the merged tree.
 - 2026-12-01 · CLAIM · FC-01b.
+- 2026-12-01 · MERGE · FC-01c @ 88970674 · FixtureOfferSaveTests (friendlyTerms, expectedGate, fixtureOffers round-trip; old save loads). Gate book: Match.expectedGate (GateBook forecast from the gate model, fixed at agreement, placeholder), 'Expected gate £a to £b' in the offer letter and the arrange panel, Gate book card on Schedule (expected / taken / paid / net); AI the same. GateBookTests; no re-pins; GameplayMidTests green on the merged tree. PM added the Spanish accent.
+- 2026-12-01 · CLAIM · GATE-01.
