@@ -14654,5 +14654,60 @@
       "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Zulia_F%C3%BAtbol_Club"
     ],
     "notes": "R-235: founded 1996 in Maracaibo by Ing. Marcelo Bortolussi after acquiring the rights of Unicol FC of Lagunillas (day and place of founding not printed); colours not printed; nickname Gallo. Ground Estadio José Encarnación Romero (opened 17 August 1968; the capacity is printed as \"40 8000\", not staged). Debut in the 1996-97 Apertura (2-1 over Táchira), won it and lost the final to Caracas; champion 1997-98 under Ratomir Dujkovic after beating Estudiantes de Mérida in the decider; gave up the top-flight place to Universidad de Los Andes FC for 1998-99. The page does not print Libertadores appearances."
+  },
+  {
+    "id": "dc-united",
+    "name": "D.C. United",
+    "fullName": "D.C. United",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/D.C._United"
+    ],
+    "notes": "R-237: MLS club of Washington, D.C.; MLS Cup 1996 and 1997 winners, 1998 finalists (R-237). Played most matches at Robert F. Kennedy Memorial Stadium 1996-2017 (capacity not printed on the page read)."
+  },
+  {
+    "id": "chicago-fire-mls",
+    "name": "Chicago Fire",
+    "fullName": "Chicago Fire Soccer Club",
+    "country": "united-states",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chicago_Fire_FC"
+    ],
+    "notes": "R-237: MLS expansion club of 1998; won MLS Cup and the U.S. Open Cup in its first season (R-237). Played at Soldier Field (61,500 per the page infobox)."
+  },
+  {
+    "id": "jubilo-iwata",
+    "name": "Jubilo Iwata",
+    "fullName": "Jubilo Iwata",
+    "country": "japan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jubilo_Iwata"
+    ],
+    "notes": "R-237: Iwata, Shizuoka club; J.League champions 1997 (R-237). Yamaha Stadium, capacity 15,165 as printed."
+  },
+  {
+    "id": "orlando-pirates",
+    "name": "Orlando Pirates",
+    "fullName": "Orlando Pirates Football Club",
+    "country": "south-africa",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Orlando_Pirates_F.C."
+    ],
+    "notes": "R-237: Soweto club; African Cup of Champions Clubs winners 1995 (R-237). Ground printed as Orlando Amstel Arena (37,313 in the infobox) while the text says Orlando Stadium."
+  },
+  {
+    "id": "asec-mimosas",
+    "name": "ASEC Mimosas",
+    "fullName": "ASEC Mimosas",
+    "country": "ivory-coast",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASEC_Mimosas"
+    ],
+    "notes": "R-237: Abidjan club; finalist in 1995 and CAF Champions League winners 1998 (R-237). Robert Champroux Stadium, capacity 10,000 as printed."
   }
 ]

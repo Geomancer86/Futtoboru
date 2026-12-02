@@ -9150,6 +9150,56 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Atl%C3%A9tico_Zulia_F%C3%BAtbol_Club"
       ]
+    },
+    "dc-united": {
+      "hook": "Awarded to Washington, D.C. by MLS on 15 June 1994; first match 6 April 1996, a 0-1 loss at San Jose Clash.",
+      "history": [
+        "D.C. United was selected by Major League Soccer for Washington, D.C. on 15 June 1994. Bruce Arena was hired as its first coach before the 1996 season, and its first match was a 0-1 loss to the San Jose Clash on 6 April 1996.",
+        "It won MLS Cup in 1996 and 1997 and the U.S. Open Cup in 1996, and took the Supporters' Shield in 1997. It reached MLS Cup again in 1998 but lost to the Chicago Fire. Black and white were its primary colours, with red secondary. It played most matches at Robert F. Kennedy Memorial Stadium from 1996 to 2017."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/D.C._United"
+      ]
+    },
+    "chicago-fire-mls": {
+      "hook": "Founded 8 October 1997; first season 1998 under Bob Bradley; MLS Cup and U.S. Open Cup double in 1998.",
+      "history": [
+        "Chicago Fire Soccer Club was founded on 8 October 1997 and began play in 1998 as one of the first MLS expansion teams, coached by Bob Bradley. It played at Soldier Field.",
+        "In that first season it completed the double of MLS Cup (2-0 against D.C. United at the Rose Bowl on 25 October 1998) and the U.S. Open Cup. The page read does not state the club's original colours."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chicago_Fire_FC"
+      ]
+    },
+    "jubilo-iwata": {
+      "hook": "Company team of Yamaha Motor from April 1972 (Yamaha Motor S.C.); in J1 from 1994, not a founder member of the J.League.",
+      "history": [
+        "Jubilo Iwata began in April 1972 as the company team of Yamaha Motor Corporation, named Yamaha Motor S.C., in Iwata, Shizuoka Prefecture. It was promoted to J1 for 1994 and was not a founder member of the J.League.",
+        "It won its first J.League title in 1997 by beating Kashima Antlers 4-2 on aggregate in the Suntory Championship, and lost the 1998 Championship to the same side. It plays at Yamaha Stadium (capacity 15,165 as printed)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jubilo_Iwata"
+      ]
+    },
+    "orlando-pirates": {
+      "hook": "Founded 1937 in Orlando East, Soweto, as Orlando Boys Club; African Champions Cup winners in 1995.",
+      "history": [
+        "Orlando Pirates was founded in 1937 in Orlando East, Soweto, as Orlando Boys Club. Its nicknames include The Sea Robbers, Bucs and Buccaneers.",
+        "In 1995 it won the African Cup of Champions Clubs, beating ASEC Mimosas 3-2 on aggregate in the final (2-2 at the FNB Stadium, Johannesburg, on 2 December and 1-0 in Abidjan on 16 December). The page gives its ground as Orlando Amstel Arena (capacity 37,313) in the infobox but Orlando Stadium in the text."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Orlando_Pirates_F.C."
+      ]
+    },
+    "asec-mimosas": {
+      "hook": "Founded 29 April 1948 in Abidjan by businessmen from West Africa, Lebanon and France; yellow and black.",
+      "history": [
+        "ASEC Mimosas was founded on 29 April 1948 in Abidjan by a group of businessmen from West Africa, Lebanon and France; the club comes from Sol-beni in Abidjan-M'pouto. Its colours are yellow and black and its nicknames are Les Mimos and Les Jaunes et Noirs.",
+        "It lost the 1995 African Cup of Champions Clubs final to Orlando Pirates and won the 1998 CAF Champions League, beating Dynamos Harare 4-2 on aggregate. It plays at Robert Champroux Stadium (capacity 10,000 as printed)."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/ASEC_Mimosas"
+      ]
     }
   },
   "person": {

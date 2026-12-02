@@ -31,3 +31,26 @@ en.wikipedia pages for each tournament/season named above, MLS Cup 1996/97/98 pa
 1. Club pages and en + es histories for the clubs listed above (Wikipedia club pages), then Wikidata births for the MLS Cup and Olympic-final men.
 2. Emperor's Cup 1994-98, K League season tables, Turkish Cup, Israeli State Cup, CAF/Asian Cup Winners' Cups.
 3. AFCON 1996/98, Asian Cup 1996 and Gold Cup squads pages for births.
+
+## Fold (R-237, 2026-12-02)
+- `incoming/R-237/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 295 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 31 new, 0 identical, 14 differing, 0 squads unioned
+- `text/en/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `uche-okechukwu-1967` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `emmanuel-amunike-1970` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jay-jay-okocha-1973` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `victor-ikpeba-1973` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `daniel-amokachi-1972` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sunday-oliseh-1974` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jose-chamot-1969` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `javier-zanetti-1973` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roberto-sensini-1966` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `diego-simeone-1970` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ariel-ortega-1974` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jaime-moreno-1974` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `marco-etcheverry-1970` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `carlos-valderrama-1961` differs from the top-level record (top-level kept, sources/notes merged)
