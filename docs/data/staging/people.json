@@ -95338,5 +95338,1269 @@
       "https://en.wikipedia.org/wiki/St_James%27s_Gate_F.C."
     ],
     "notes": "Dr John Lumsden, Guinness brewery medical officer, prime mover of St James's Gate F.C. (1902). Wikidata Q6245525 'John Lumsden, Irish physician' b. 1869-11-14 is probably him but was not tied to a Wikipedia article here, so not used."
+  },
+  {
+    "id": "philipp-nauss-1881",
+    "firstName": "Philipp",
+    "lastName": "Nauß",
+    "born": "1881-12-03",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2087084",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1881-12-03 in Vienna per Wikidata (Q2087084); matched by exact name and footballer occupation, club not checked. Goalkeeper, Austria XI of 12 Oct 1902."
+  },
+  {
+    "id": "wilhelm-eipeldauer-1885",
+    "firstName": "Wilhelm",
+    "lastName": "Eipeldauer",
+    "born": "1885-04-26",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q15695907",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1885-04-26 per Wikidata (Q15695907); matched by exact name and footballer occupation, club not checked. Back, Austria XI of 12 Oct 1902."
+  },
+  {
+    "id": "emil-wachuda-1882",
+    "firstName": "Emil",
+    "lastName": "Wachuda",
+    "born": "1882-04-16",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28857076",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1882-04-16 in Vienna per Wikidata (Q28857076); matched by exact name and footballer occupation, club not checked. Back and captain, Austria XI of 12 Oct 1902."
+  },
+  {
+    "id": "felix-hultel-1884",
+    "firstName": "Felix",
+    "lastName": "Hültel",
+    "born": "1884-05-18",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28801752",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1884-05-18 in Vienna per Wikidata (Q28801752); matched by exact name and footballer occupation, club not checked. Half-back, Austria XI of 12 Oct 1902."
+  },
+  {
+    "id": "dominik-blassy-1883",
+    "firstName": "Dominik",
+    "lastName": "Blässy",
+    "born": "1883-11-03",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28668821",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1883-11-03 in Vienna per Wikidata (Q28668821); matched by exact name and footballer occupation, club not checked. Centre-half, Austria XI of 12 Oct 1902."
+  },
+  {
+    "id": "raimund-mossmer-1882",
+    "firstName": "Raimund",
+    "lastName": "Mössmer",
+    "born": "1882-04-07",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q29636098",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1882-04-07 per Wikidata (Q29636098); matched by exact name and footballer occupation, club not checked. Half-back, Austria XI of 12 Oct 1902."
+  },
+  {
+    "id": "hugo-wiesner-1883",
+    "firstName": "Hugo",
+    "lastName": "Wiesner",
+    "born": "1883-09-11",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q117441899",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1883-09-11 per Wikidata (Q117441899); matched by exact name and footballer occupation, club not checked. Forward, Austria XI of 12 Oct 1902."
+  },
+  {
+    "id": "gustav-huber-1881",
+    "firstName": "Gustav",
+    "lastName": "Huber",
+    "born": "1881-06-30",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28668826",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1881-06-30 in Austria per Wikidata (Q28668826); matched by exact name and footballer occupation, club not checked. Forward, Austria XI of 12 Oct 1902; scored the 34th-minute goal."
+  },
+  {
+    "id": "jan-studnicka-1883",
+    "firstName": "Jan",
+    "lastName": "Studnicka",
+    "born": "1883-10-12",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q88020",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1883-10-12 in Vienna per Wikidata (Q88020); matched by exact name and footballer occupation, club not checked. Forward, Austria XI of 12 Oct 1902 (hat-trick); Austria scorer in matches to 1914 (Johann Studnicka in German)."
+  },
+  {
+    "id": "josef-taurer-1883",
+    "firstName": "Josef",
+    "lastName": "Taurer",
+    "born": "1883-11-16",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1705877",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1883-11-16 in Vienna per Wikidata (Q1705877); matched by exact name and footballer occupation, club not checked. Forward of Wiener AC; scored Austria's first international goal (5th minute) on 12 Oct 1902 and the winner of the 1901 Challenge Cup final per the RSSSF page (Taurer)."
+  },
+  {
+    "id": "gyula-badonyi-1882",
+    "firstName": "Gyula",
+    "lastName": "Bádonyi",
+    "born": "1882-09-17",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q852695",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1882-09-17 in Szerencs per Wikidata (Q852695); matched by exact name and footballer occupation, club not checked. Goalkeeper, Hungary XI of 12 Oct 1902."
+  },
+  {
+    "id": "jozsef-beran-1883",
+    "firstName": "József",
+    "lastName": "Berán",
+    "born": "1883",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q793911",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1883 in Budapest per Wikidata (Q793911); matched by exact name and footballer occupation, club not checked. Back, Hungary XI of 12 Oct 1902. Wikidata gives 1883-01-01 (year only)."
+  },
+  {
+    "id": "emil-gabrovitz-1875",
+    "firstName": "Emil",
+    "lastName": "Gabrovitz",
+    "born": "1875",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1007218",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1875 in Budapest per Wikidata (Q1007218); matched by exact name and footballer occupation, club not checked. Back, Hungary XI of 12 Oct 1902. Wikidata gives 1875-01-01 (year only)."
+  },
+  {
+    "id": "jozsef-koltai-1882",
+    "firstName": "József",
+    "lastName": "Koltai",
+    "born": "1882-02-07",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1115742",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1882-02-07 in Budapest per Wikidata (Q1115742); matched by exact name and footballer occupation, club not checked. Half-back, Hungary XI of 12 Oct 1902."
+  },
+  {
+    "id": "istvan-buda-1884",
+    "firstName": "István",
+    "lastName": "Buda",
+    "born": "1884-02-03",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q850760",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1884-02-03 in Budapest per Wikidata (Q850760); matched by exact name and footballer occupation, club not checked. Forward, Hungary XI of 12 Oct 1902; scored for Hungary on 11 Jun 1903."
+  },
+  {
+    "id": "bertalan-steiner-1881",
+    "firstName": "Bertalan",
+    "lastName": "Steiner",
+    "born": "1881-10-20",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1291478",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1881-10-20 per Wikidata (Q1291478); matched by exact name and footballer occupation, club not checked. Forward, Hungary XI of 12 Oct 1902."
+  },
+  {
+    "id": "jozsef-pokorny-1882",
+    "firstName": "József",
+    "lastName": "Pokorny",
+    "born": "1882-07-17",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q662466",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1882-07-17 in Budapest per Wikidata (Q662466); matched by exact name and footballer occupation, club not checked. Forward, Hungary XI of 12 Oct 1902; scored in 1903 and 1904 (a hat-trick in 1903)."
+  },
+  {
+    "id": "karoly-olah-1884",
+    "firstName": "Károly",
+    "lastName": "Oláh",
+    "born": "1884-09-06",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1224464",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1884-09-06 per Wikidata (Q1224464); matched by exact name and footballer occupation, club not checked. Forward, Hungary XI of 12 Oct 1902. Two Wikidata items carry the name; the one born 1884 is used (the other was born 1923)."
+  },
+  {
+    "id": "gaspar-borbas-1884",
+    "firstName": "Gáspár",
+    "lastName": "Borbás",
+    "born": "1884-07-26",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q368783",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1884-07-26 in Budapest per Wikidata (Q368783); matched by exact name and footballer occupation, club not checked. Hungary scorer v Austria 1903-1909 (Borbás on the results page)."
+  },
+  {
+    "id": "imre-schlosser-1889",
+    "firstName": "Imre",
+    "lastName": "Schlosser",
+    "born": "1889-10-11",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q464646",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1889-10-11 in Budapest per Wikidata (Q464646); matched by exact name and footballer occupation, club not checked. Hungary scorer 1906-1914 (Schlosser on the results page); hat-tricks v France, Italy, Switzerland in 1911."
+  },
+  {
+    "id": "jeno-karoly-1886",
+    "firstName": "Jenő",
+    "lastName": "Károly",
+    "born": "1886-01-15",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1060075",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1886-01-15 in Kaposvár per Wikidata (Q1060075); matched by exact name and footballer occupation, club not checked. Hungary scorer 1904-1908 (Károly on the results page)."
+  },
+  {
+    "id": "sandor-bodnar-1890",
+    "firstName": "Sándor",
+    "lastName": "Bodnár",
+    "born": "1890-06-16",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q832964",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1890-06-16 in Budapest per Wikidata (Q832964); matched by exact name and footballer occupation, club not checked. Hungary scorer 1910-1914 (Bodnár on the results page)."
+  },
+  {
+    "id": "karoly-korody-1887",
+    "firstName": "Károly",
+    "lastName": "Koródy",
+    "born": "1887-10-21",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1119374",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1887-10-21 per Wikidata (Q1119374); matched by exact name and footballer occupation, club not checked. Hungary scorer 1908-1911 (Koródy on the results page)."
+  },
+  {
+    "id": "ferenc-molnar-1884",
+    "firstName": "Ferenc",
+    "lastName": "Molnár",
+    "born": "1884-11-28",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1178597",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1884-11-28 in Budapest per Wikidata (Q1178597); matched by exact name and footballer occupation, club not checked. Hungary scorer in 1906-1907 (Molnár on the results page; the name is common, assigned to the only Wikidata Hungary-team footballer of the name)."
+  },
+  {
+    "id": "ferenc-weisz-1885",
+    "firstName": "Ferenc",
+    "lastName": "Weisz",
+    "born": "1885-02-23",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1416084",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1885-02-23 in Solt per Wikidata (Q1416084); matched by exact name and footballer occupation, club not checked. Hungary scorer 1907-1910 (Weisz on the results page; assigned to the only Wikidata Hungary-team footballer of the name)."
+  },
+  {
+    "id": "gyula-biro-1890",
+    "firstName": "Gyula",
+    "lastName": "Bíró",
+    "born": "1890-05-10",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q584087",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1890-05-10 in Budapest per Wikidata (Q584087); matched by exact name and footballer occupation, club not checked. Hungary scorer 1909-1913 (Bíró on the results page)."
+  },
+  {
+    "id": "imre-payer-1888",
+    "firstName": "Imre",
+    "lastName": "Payer",
+    "born": "1888-06-01",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1471933",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1888-06-01 in Sopron per Wikidata (Q1471933); matched by exact name and footballer occupation, club not checked. Hungary scorer v France 31 May 1914 and Sweden 19 Jun 1914 (Payer on the results page)."
+  },
+  {
+    "id": "istvan-toth-1891",
+    "firstName": "István",
+    "lastName": "Tóth",
+    "born": "1891-07-28",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q558351",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1891-07-28 in Budapest per Wikidata (Q558351); matched by exact name and footballer occupation, club not checked. Hungary scorer 1912-1914 (Tóth on the results page; common name, assigned to the only Wikidata Hungary-team footballer of the name)."
+  },
+  {
+    "id": "gyorgy-hlavay-1888",
+    "firstName": "György",
+    "lastName": "Hlavay",
+    "born": "1888-01-04",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1037116",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1888-01-04 in Budapest per Wikidata (Q1037116); matched by exact name and footballer occupation, club not checked. Hungary scorer v Austria 26 Oct 1913 (Hlavay)."
+  },
+  {
+    "id": "sandor-brody-1884",
+    "firstName": "Sándor",
+    "lastName": "Bródy",
+    "born": "1884-05-16",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q850457",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Born 1884-05-16 in Sekule per Wikidata (Q850457); matched by exact name and footballer occupation, club not checked. Hungary scorer v Russia 14 Jul 1912 (Bródy on the results page)."
+  },
+  {
+    "id": "ludwig-hussak-1883",
+    "firstName": "Ludwig",
+    "lastName": "Hussak",
+    "born": "1883-07-31",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q162788",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1883-07-31 in Vienna per Wikidata (Q162788); matched by exact name and footballer occupation, club not checked. Austria scorer 1906-1912 (Hussak)."
+  },
+  {
+    "id": "richard-kohn-1888",
+    "firstName": "Richard",
+    "lastName": "Kohn",
+    "born": "1888-09-27",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q78788",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1888-09-27 in Vienna per Wikidata (Q78788); matched by exact name and footballer occupation, club not checked. Austria scorer v Hungary 3 May 1908 and Italy 22 Dec 1912 (Kohn)."
+  },
+  {
+    "id": "leopold-neubauer-1889",
+    "firstName": "Leopold",
+    "lastName": "Neubauer",
+    "born": "1889-10-15",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1819781",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1889-10-15 in Vienna per Wikidata (Q1819781); matched by exact name and footballer occupation, club not checked. Austria scorer 1909-1912 (Neubauer)."
+  },
+  {
+    "id": "karl-schrenk-1889",
+    "firstName": "Karl",
+    "lastName": "Schrenk",
+    "born": "1889-02-20",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3193466",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1889-02-20 in Rudolfsheim per Wikidata (Q3193466); matched by exact name and footballer occupation, club not checked. Austria scorer v Hungary 30 May 1909 (Schrenk)."
+  },
+  {
+    "id": "robert-merz-1887",
+    "firstName": "Robert",
+    "lastName": "Merz",
+    "born": "1887-11-25",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q328443",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1887-11-25 in Vienna per Wikidata (Q328443); matched by exact name and footballer occupation, club not checked. Austria scorer 1911-1913 (Merz)."
+  },
+  {
+    "id": "johann-schwarz-1890",
+    "firstName": "Johann",
+    "lastName": "Schwarz",
+    "born": "1890",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6216245",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1890 per Wikidata (Q6216245); matched by exact name and footballer occupation, club not checked. Austria scorer v Hungary 26 Oct 1913 (Schwarz). Wikidata gives 1890-01-01 (year only)."
+  },
+  {
+    "id": "jakob-swatosch-1891",
+    "firstName": "Jakob",
+    "lastName": "Swatosch",
+    "born": "1891-04-19",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16658143",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1891-04-19 in Vienna per Wikidata (Q16658143); matched by exact name and footballer occupation, club not checked. Austria scorer v Hungary 4 Oct 1914 (Swatosch)."
+  },
+  {
+    "id": "ladislaus-kurpiel-1883",
+    "firstName": "Ladislaus",
+    "lastName": "Kurpiel",
+    "born": "1883-11-13",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1799988",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1883-11-13 in Prague per Wikidata (Q1799988); matched by exact name and footballer occupation, club not checked. Forward of DFC Prag fielded by Austria v Hungary on 1 Nov 1908 (RSSSF: first match announced as Austria v Hungary). Wikidata gives Prague or Lviv as the birthplace."
+  },
+  {
+    "id": "richard-kuthan-1891",
+    "firstName": "Richard",
+    "lastName": "Kuthan",
+    "born": "1891-07-03",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q327975",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1891-07-03 in Vienna per Wikidata (Q327975); matched by exact name and footballer occupation, club not checked. Rapid forward (1911-1926 per the Rapid page); Austria scorer v Italy 22 Dec 1912 and v Hungary 8 Nov 1914."
+  },
+  {
+    "id": "robert-cimera-1887",
+    "firstName": "Robert",
+    "lastName": "Cimera",
+    "born": "1887-09-17",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q872958",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1887-09-17 in Vienna per Wikidata (Q872958); matched by exact name and footballer occupation, club not checked. Austria scorer v Germany 29 Jun 1912 (Cimera)."
+  },
+  {
+    "id": "leopold-grundwald-1891",
+    "firstName": "Leopold",
+    "lastName": "Grundwald",
+    "born": "1891-10-28",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1819673",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1891-10-28 in Vienna per Wikidata (Q1819673); matched by exact name and footballer occupation, club not checked. Austria scorer v Italy 3 Jul 1912 (Grundwald)."
+  },
+  {
+    "id": "viktor-muller-1886",
+    "firstName": "Viktor",
+    "lastName": "Müller",
+    "born": "1886-12-12",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4011652",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Born 1886-12-12 per Wikidata (Q4011652); matched by exact name and footballer occupation, club not checked. Austria scorer v Netherlands and Italy at the 1912 Olympics (Müller; common name, assigned to the Wikidata Austria-team footballer)."
+  },
+  {
+    "id": "richard-vesely-1881",
+    "firstName": "Richard",
+    "lastName": "Veselý",
+    "born": "1881-09-18",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3934888",
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Born 1881-09-18 in Prague per Wikidata (Q3934888); matched by exact name and footballer occupation, club not checked. Slavia back, Bohemia at Roubaix 1911 (final and semi-final)."
+  },
+  {
+    "id": "emanuel-benda-1884",
+    "firstName": "Emanuel",
+    "lastName": "Benda",
+    "born": "1884-02-02",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q659188",
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Born 1884-02-02 in Pardubice per Wikidata (Q659188); matched by exact name and footballer occupation, club not checked. Slavia half-back, Bohemia at Roubaix 1911."
+  },
+  {
+    "id": "frantisek-rosmaisl-1884",
+    "firstName": "František",
+    "lastName": "Rosmaisl",
+    "born": "1884-04-25",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3752098",
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Born 1884-04-25 in Uhlířské Janovice per Wikidata (Q3752098); matched by exact name and footballer occupation, club not checked. Slavia centre-half, Bohemia at Roubaix 1911."
+  },
+  {
+    "id": "vaclav-pilat-1888",
+    "firstName": "Václav",
+    "lastName": "Pilát",
+    "born": "1888-05-06",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q11985780",
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Born 1888-05-06 in Prague per Wikidata (Q11985780); matched by exact name and footballer occupation, club not checked. Slavia forward, Bohemia squad at Roubaix 1911 (a Wikidata namesake was born 1889 in Ploskovice; the 1888 one matches the squads page)."
+  },
+  {
+    "id": "josef-belka-1886",
+    "firstName": "Josef",
+    "lastName": "Bělka",
+    "born": "1886-02-20",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q731763",
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Born 1886-02-20 in Nehvizdy per Wikidata (Q731763); matched by exact name and footballer occupation, club not checked. Sparta forward, joint top scorer of the Roubaix 1911 tournament (2 goals); 4 Bohemia caps before it."
+  },
+  {
+    "id": "jan-kosek-1884",
+    "firstName": "Jan",
+    "lastName": "Košek",
+    "born": "1884-07-28",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3806902",
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Born 1884-07-28 in Turnov per Wikidata (Q3806902); matched by exact name and footballer occupation, club not checked. Slavia forward, scored the 70th-minute goal in the Roubaix final 1911; joint top scorer. The squads page gives 18 Jul 1884, Wikidata 28 Jul."
+  },
+  {
+    "id": "miroslav-siroky-1885",
+    "firstName": "Miroslav",
+    "lastName": "Široký",
+    "born": "1885-01-21",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3858925",
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Born 1885-01-21 in Prague per Wikidata (Q3858925); matched by exact name and footballer occupation, club not checked. Slavia winger, Bohemia at Roubaix 1911."
+  },
+  {
+    "id": "ladislav-medek-1889",
+    "firstName": "Ladislav",
+    "lastName": "Medek",
+    "born": "1889",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q15208405",
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Born 1889 in Železný Brod per Wikidata (Q15208405); matched by exact name and footballer occupation, club not checked. Slavia forward, Bohemia at Roubaix 1911. Wikidata gives 1889-10-17, the squads page \"0 December 1889\": year only stored."
+  },
+  {
+    "id": "miroslav-hajny-1886",
+    "firstName": "Miroslav",
+    "lastName": "Hajný",
+    "born": "1886-01-03",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18346832",
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Born 1886-01-03 in Beroun per Wikidata (Q18346832); matched by exact name and footballer occupation, club not checked. SK Smíchov back, Bohemia at Roubaix 1911; matched by name only (Wikidata item with the name born 1886 in Beroun)."
+  },
+  {
+    "id": "engelbert-schrammel-1865",
+    "firstName": "Engelbert",
+    "lastName": "Schrammel",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Engelbert_Schrammel"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Forward, Austria XI of 12 Oct 1902. A Wikidata item exists (Q28857075) but carries no birth date."
+  },
+  {
+    "id": "imre-pozsonyi-1865",
+    "firstName": "Imre",
+    "lastName": "Pozsonyi",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oosthongres.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Centre-half, Hungary XI of 12 Oct 1902. Not matched on Wikidata (the footballer item with this name is born 1930; \"Jesza Poszony\", b. 1882, may be the same man but is unproved)."
+  },
+  {
+    "id": "jeno-bayer-1865",
+    "firstName": "Jenő",
+    "lastName": "Bayer",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oosthongres.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Half-back, Hungary XI of 12 Oct 1902. Not matched on Wikidata (the item with this name is born 1932)."
+  },
+  {
+    "id": "karel-pimmer-1865",
+    "firstName": "Karel",
+    "lastName": "Pimmer",
+    "born": "1865",
+    "country": "czech-republic",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Slavia goalkeeper of Bohemia at Roubaix 1911 (saved a penalty in the final). No birth date on the squads page."
+  },
+  {
+    "id": "karel-kovarovic-1865",
+    "firstName": "Karel",
+    "lastName": "Kovařovic",
+    "born": "1865",
+    "country": "czech-republic",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Slavia half-back, Bohemia at Roubaix 1911 (L'Auto line-up). Several Wikidata namesakes; none proved."
+  },
+  {
+    "id": "rudolf-holy-1865",
+    "firstName": "Rudolf",
+    "lastName": "Holý",
+    "born": "1865",
+    "country": "czech-republic",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Slavia half-back/forward, Bohemia at Roubaix 1911 (Bor 57 line-up). Wikidata namesakes were born 1921 and 1930, not this man."
+  },
+  {
+    "id": "otakar-bohata-1865",
+    "firstName": "Otakar",
+    "lastName": "Bohata",
+    "born": "1865",
+    "country": "czech-republic",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament_squads"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Slavia winger, scored in the Roubaix 1911 final (73rd minute; \"Otto Bohata\" on the tournament page). No birth date found."
+  },
+  {
+    "id": "karel-freja-1865",
+    "firstName": "Karel",
+    "lastName": "Freja",
+    "born": "1865",
+    "country": "czech-republic",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czech_Football_Association",
+      "https://en.wikipedia.org/wiki/SK_Slavia_Prague"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Slavia captain in the first match of 25 Mar 1896 and first president of the Bohemian Football Union 1901-1903. No birth date found."
+  },
+  {
+    "id": "mollisch-1865",
+    "firstName": "?",
+    "lastName": "Mollisch",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Vienna); first name unknown."
+  },
+  {
+    "id": "alfred-1865",
+    "firstName": "Alfred",
+    "lastName": "?",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Vienna); first name unknown (the page prints only a given name)."
+  },
+  {
+    "id": "nicholson-1865",
+    "firstName": "?",
+    "lastName": "Nicholson",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Vienna); first name unknown."
+  },
+  {
+    "id": "o-hofer-1865",
+    "firstName": "?",
+    "lastName": "O'Hofer",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Vienna); first name unknown."
+  },
+  {
+    "id": "anlauf-1865",
+    "firstName": "?",
+    "lastName": "Anlauf",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Vienna); first name unknown."
+  },
+  {
+    "id": "niedl-1865",
+    "firstName": "?",
+    "lastName": "Niedl",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Vienna); first name unknown."
+  },
+  {
+    "id": "retzbach-1865",
+    "firstName": "?",
+    "lastName": "Retzbach",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Vienna); first name unknown."
+  },
+  {
+    "id": "schonpflug-1865",
+    "firstName": "?",
+    "lastName": "Schönpflug",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Vienna); first name unknown."
+  },
+  {
+    "id": "eckstein-1865",
+    "firstName": "?",
+    "lastName": "Eckstein",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Vienna); first name unknown."
+  },
+  {
+    "id": "hans-1865",
+    "firstName": "Hans",
+    "lastName": "?",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Vienna); first name unknown (the page prints only a given name)."
+  },
+  {
+    "id": "soldat-1865",
+    "firstName": "?",
+    "lastName": "Soldat",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Vienna); first name unknown."
+  },
+  {
+    "id": "w-zander-1865",
+    "firstName": "W.",
+    "lastName": "Zander",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Victoria); first name unknown."
+  },
+  {
+    "id": "grossmann-1865",
+    "firstName": "?",
+    "lastName": "Grossmann",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Victoria); first name unknown."
+  },
+  {
+    "id": "sauer-1865",
+    "firstName": "?",
+    "lastName": "Sauer",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Victoria); first name unknown."
+  },
+  {
+    "id": "wurth-1865",
+    "firstName": "?",
+    "lastName": "Würth",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Victoria); first name unknown."
+  },
+  {
+    "id": "gross-1865",
+    "firstName": "?",
+    "lastName": "Gross",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Victoria); first name unknown."
+  },
+  {
+    "id": "albala-1865",
+    "firstName": "?",
+    "lastName": "Albala",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Victoria); first name unknown."
+  },
+  {
+    "id": "siems-1865",
+    "firstName": "?",
+    "lastName": "Siems",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Victoria); first name unknown."
+  },
+  {
+    "id": "sohr-ii-1865",
+    "firstName": "?",
+    "lastName": "Sohr II",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Victoria); first name unknown."
+  },
+  {
+    "id": "sohr-i-1865",
+    "firstName": "?",
+    "lastName": "Sohr I",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Victoria); first name unknown."
+  },
+  {
+    "id": "e-zander-1865",
+    "firstName": "E.",
+    "lastName": "Zander",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Victoria); first name unknown."
+  },
+  {
+    "id": "geiringer-1865",
+    "firstName": "?",
+    "lastName": "Geiringer",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1898-99 Challenge Cup final (Victoria); first name unknown."
+  },
+  {
+    "id": "singer-1865",
+    "firstName": "?",
+    "lastName": "Singer",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (Cricketer); first name unknown."
+  },
+  {
+    "id": "mac-john-1865",
+    "firstName": "?",
+    "lastName": "Mac John",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (Cricketer); first name unknown."
+  },
+  {
+    "id": "relee-1865",
+    "firstName": "?",
+    "lastName": "Relee",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (Cricketer); first name unknown."
+  },
+  {
+    "id": "friedl-1865",
+    "firstName": "?",
+    "lastName": "Friedl",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (Cricketer); first name unknown."
+  },
+  {
+    "id": "redfern-1865",
+    "firstName": "?",
+    "lastName": "Redfern",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (Cricketer); first name unknown."
+  },
+  {
+    "id": "charley-1865",
+    "firstName": "Charley",
+    "lastName": "?",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (Cricketer); first name unknown (the page prints only a given name)."
+  },
+  {
+    "id": "konig-1865",
+    "firstName": "?",
+    "lastName": "König",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (Cricketer); first name unknown."
+  },
+  {
+    "id": "huttl-1865",
+    "firstName": "?",
+    "lastName": "Hüttl",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (Cricketer); first name unknown."
+  },
+  {
+    "id": "schonewolf-1865",
+    "firstName": "?",
+    "lastName": "Schönewolf",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (Cricketer); first name unknown."
+  },
+  {
+    "id": "bugno-1865",
+    "firstName": "?",
+    "lastName": "Bugno",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (Cricketer); first name unknown."
+  },
+  {
+    "id": "erni-1865",
+    "firstName": "?",
+    "lastName": "Erni",
+    "born": "1865",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (Cricketer); first name unknown."
+  },
+  {
+    "id": "harsavy-1865",
+    "firstName": "?",
+    "lastName": "Harsavy",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (BTC); first name unknown."
+  },
+  {
+    "id": "lucius-1865",
+    "firstName": "?",
+    "lastName": "Lucius",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (BTC); first name unknown."
+  },
+  {
+    "id": "cservanka-1865",
+    "firstName": "?",
+    "lastName": "Cservanka",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (BTC); first name unknown."
+  },
+  {
+    "id": "ordody-1865",
+    "firstName": "?",
+    "lastName": "Ordody",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (BTC); first name unknown."
+  },
+  {
+    "id": "scrobak-1865",
+    "firstName": "?",
+    "lastName": "Scrobak",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (BTC); first name unknown."
+  },
+  {
+    "id": "roca-1865",
+    "firstName": "?",
+    "lastName": "Roca",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (BTC); first name unknown."
+  },
+  {
+    "id": "mano-1865",
+    "firstName": "?",
+    "lastName": "Mano",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (BTC); first name unknown."
+  },
+  {
+    "id": "guttmann-1865",
+    "firstName": "?",
+    "lastName": "Guttmann",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (BTC); first name unknown."
+  },
+  {
+    "id": "minden-1865",
+    "firstName": "?",
+    "lastName": "Minden",
+    "born": "1865",
+    "country": "hungary",
+    "confidence": "placeholder",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (BTC); first name unknown."
   }
 ]

@@ -3501,6 +3501,117 @@
       "sources": [
         "https://en.wikipedia.org/wiki/1903%E2%80%9304_Irish_League"
       ]
+    },
+    "sk-rapid-wien": {
+      "hook": "A workers' club from the western suburbs of Vienna that won the first two Austrian championships.",
+      "history": [
+        "Rapid began in 1897 as the Erster Wiener Arbeiter-Fußball-Club, a football side for working men, and took the name Sportklub Rapid on 8 January 1899, copying Berlin's Rapide. Its early colours were red and blue; from 1904 it played in green and white.",
+        "In the Challenge Cup the young club was hammered by the Cricketers, 11-0 in 1899 and 5-0 in 1905. When Austria opened its first national league in 1911-12 Rapid won it by a single point over Wiener Sportclub, and in 1912-13 they went the whole season unbeaten with 33 points from 18 games. In 1913-14 they finished level on points with Wiener AF but lost the title on wins. Strikers Richard Kuthan and Edi Bauer, both signed in 1911, scored well over 250 goals between them for the club."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SK_Rapid_Wien",
+        "https://en.wikipedia.org/wiki/1911%E2%80%9312_Austrian_football_championship",
+        "https://en.wikipedia.org/wiki/1912%E2%80%9313_Austrian_football_championship",
+        "https://rsssf.org/tableso/oost-habs-challenge.html"
+      ]
+    },
+    "wiener-ac": {
+      "hook": "The Prater club that won three Challenge Cups and lent its ground to the first Austria v Hungary match.",
+      "history": [
+        "The football section of the Wiener Athletiksport Club was founded on 14 October 1897. By 1904 it had won the Challenge Cup and the Wiener Tagblatt-Pokal three times each: the cup in 1901 against Slavia Prague (Taurer scored the only goal), in 1903 by walkover against Prague's ČAFC, and in 1904 by 7-0 over Vienna Cricket, which ended the rule that the cup went to a club winning three years in a row.",
+        "Its ground, the WAC-Platz in the Prater, saw Austria beat Hungary 5-0 on 12 October 1902 in the first official international between two continental teams. In September 1910 most of the first team left to found Wiener AF. WAC played in the first national league from 1911-12 (fourth, then fifth, then third) and won the Austrian championship in 1914-15."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wiener_AC",
+        "https://en.wikipedia.org/wiki/1902_Austria_v_Hungary_football_match",
+        "https://rsssf.org/tableso/oost-habs-challenge.html"
+      ]
+    },
+    "wiener-sport-club": {
+      "hook": "A multi-sport club from Dornbach that won two Challenge Cups and chased Rapid for the first league title.",
+      "history": [
+        "Wiener Sport-Club was founded on 24 February 1883 as a multi-sport club; its football team dates from 1907 and its Dornbach ground, the Sport-Club-Platz, from 1904, making it Austria's oldest football field still in use. The Challenge Cup page credits it with the 1904-05 cup (RSSSF names the winner \"Wiener SV\") and with the last cup of all, in 1910-11: a 3-1 win over Simmering in the Austrian final and a 3-0 win over Ferencváros at the Hohe Warte on 24 September 1911.",
+        "In the first national league, 1911-12, Wiener Sportclub finished one point behind Rapid."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wiener_Sport-Club",
+        "https://rsssf.org/tableso/oost-habs-challenge.html"
+      ]
+    },
+    "fk-austria-wien": {
+      "hook": "Vienna's amateur club of 1911, born from the Cricketers and later renamed Austria Wien.",
+      "history": [
+        "The club traces its roots to Wiener Cricketer, founded in Vienna on 20 October 1910, and became the Wiener Amateur-SV in December 1910; the Wikipedia infobox gives 15 March 1911 as its founding date. It entered the new national league as SV Amateure and finished eighth in 1911-12, fourth in 1912-13 and fifth in 1913-14.",
+        "It took the name Fußballklub Austria Wien on 28 November 1926."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Austria_Wien",
+        "https://en.wikipedia.org/wiki/1912%E2%80%9313_Austrian_football_championship"
+      ]
+    },
+    "hakoah-vienna": {
+      "hook": "A Zionist sports club founded in Vienna in 1909 whose name means \"the strength\".",
+      "history": [
+        "Hakoah was founded in Vienna in 1909 by the Zionists Fritz Löhner-Beda, a cabaret librettist, and the dentist Ignaz Herman Körner, with Arthur Baar credited with the football club. Inspired by Max Nordau's call for a \"muscular Judaism\", it chose the Hebrew word for strength as its name. In its first year it ran fencing, football, hockey, athletics, wrestling and swimming sections.",
+        "It was not in the top league of 1911-14; its great football years came after the war."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hakoah_Vienna"
+      ]
+    },
+    "wiener-af": {
+      "hook": "A club formed in 1910 by the breakaway first team of Wiener AC, champions of Austria in 1914.",
+      "history": [
+        "In September 1910 most of the Wiener AC first team left the club and founded Wiener AF, the Wiener Associations-Fußball-Club. Third in the first national league of 1911-12 (29 points) and second in 1912-13 (26), it won the 1913-14 championship on 27 points, level with Rapid but with more wins."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wiener_AC",
+        "https://en.wikipedia.org/wiki/1913%E2%80%9314_Austrian_football_championship"
+      ]
+    },
+    "slavia-prague": {
+      "hook": "Founded by medical students in 1892, the Prague club that turned to football in 1896 and met Sparta four days later.",
+      "history": [
+        "Slavia began on 2 November 1892 as a literary and cycling club of medical students in Vinohrady, was refounded in 1895 and added football in 1896. Its first match, on 25 March 1896, was a 5-0 win over AC Prague under captain Karel Freja; four days later a 0-0 with Sparta began the great Prague rivalry.",
+        "Slavia reached the Challenge Cup final of 1900-01 (lost 0-1 to Wiener AC) and walked off at 3-3 against Vienna Cricket in the 1901-02 semi-final. The Scottish coach John Madden arrived in 1905. In May 1911 nine Slavia men were in the Bohemian side that won the Roubaix tournament, beating England's amateurs 2-1 in the final."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SK_Slavia_Prague",
+        "https://rsssf.org/tableso/oost-habs-challenge.html",
+        "https://rsssf.org/tablesx/xporoobeke1911.html"
+      ]
+    },
+    "sparta-prague": {
+      "hook": "A Vinohrady club founded in 1893 by the Rudl brothers, rival of Slavia.",
+      "history": [
+        "Sparta was founded on 16 November 1893 as Athletic Club Královské Vinohrady by a group of young men around the brothers Václav, Bohumil and Rudolf Rudl, and became AC Sparta in 1894. Early shirts were black with a large S, then black and white striped; in 1906 president Dr Petřík brought a set of red shirts from Woolwich Arsenal, and red has been the colour since.",
+        "Sparta won the Bohemian part of the 1903-04 Challenge Cup (a 4-4 draw and a 4-0 replay against ČAFC), but the final tournament was never played, and it withdrew before the 1904-05 semi-final. Its forward Josef Bělka scored twice for Bohemia at Roubaix in 1911."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AC_Sparta_Prague",
+        "https://rsssf.org/tableso/oost-habs-challenge.html"
+      ]
+    },
+    "magyar-ac": {
+      "hook": "A Margaret Island athletic club that ran Ferencváros and MTK close in the early Budapest leagues.",
+      "history": [
+        "Magyar AC (Magyar Atlétikai Club) played on Margaret Island, in the Budapest river. It joined the league in 1903 (seventh) and reached the Challenge Cup final of 1904-05, beating Magyar Úszó Egylet 3-0 in the Hungarian final before losing 1-2 to Wiener SV in Vienna on 12 June 1905. In 1906-07 it finished second, level on 22 points with MTK, having scored 78 goals in 14 games; in 1907-08 it was third with 83 goals."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Magyar_AC",
+        "https://en.wikipedia.org/wiki/1906%E2%80%9307_Nemzeti_Bajnoks%C3%A1g_I",
+        "https://rsssf.org/tableso/oost-habs-challenge.html"
+      ]
+    },
+    "ujpest-fc": {
+      "hook": "Founded in 1885 outside Budapest, it played its first top-flight season in 1905.",
+      "history": [
+        "Újpest FC was founded on 16 June 1885 as Újpesti Torna Egylet, in a town that was not yet part of Budapest. It won the second division in 1904 and played its first top-flight season in 1905, finishing fourth. Its home from 1903 to 1921 was the Népsziget; the Megyeri út stadium opened in 1922. Relegated after 1910-11, it won the second division again in 1911-12 and was back in the first by 1912-13."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/%C3%9Ajpest_FC",
+        "https://en.wikipedia.org/wiki/1912%E2%80%9313_Nemzeti_Bajnoks%C3%A1g_I"
+      ]
     }
   },
   "person": {

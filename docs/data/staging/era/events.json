@@ -30822,9 +30822,10 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911"
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1911",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
     ],
-    "notes": "R-100: France 0-3 Hungary: friendly at Charentonneau, Maisons-Alfort. Hungary: Schlosser-Lakatos 3 (10', 30', 49'). Referee Charles Barette. No XI for this match on the page. Hungary's first match against France."
+    "notes": "R-100: France 0-3 Hungary: friendly at Charentonneau, Maisons-Alfort. Hungary: Schlosser-Lakatos 3 (10', 30', 49'). Referee Charles Barette. No XI for this match on the page. Hungary's first match against France. France 0-3 Hungary (Stade Charentonneau, Maisons-Alfort, friendly). Schlosser 10', 30', 49' (hat-trick)."
   },
   {
     "id": "press-1911-0323-france-england-amateurs",
@@ -31134,9 +31135,10 @@
     },
     "confidence": "unverified",
     "sources": [
-      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
+      "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
     ],
-    "notes": "R-100: Hungary 5-1 France: friendly at the Route d'Üllői stadium, Budapest (14,000 present). Hungary: Bodnár 3 (35', 77', 85'), Payer 60', Pataki 75'; France: Brouzes 1'. Referee Heinrich Retschury. No XI for this match on the page. France's last match before the war."
+    "notes": "R-100: Hungary 5-1 France: friendly at the Route d'Üllői stadium, Budapest (14,000 present). Hungary: Bodnár 3 (35', 77', 85'), Payer 60', Pataki 75'; France: Brouzes 1'. Referee Heinrich Retschury. No XI for this match on the page. France's last match before the war. Hungary 5-1 France (Budapest, Wagner Trophy per the Hungary page). Bodnár 20', 81', 87', Payer 59' (pen), Pataki 76' for Hungary; Brouzes 1'."
   },
   {
     "id": "press-1901-irish-league-1900-01",
@@ -32408,5 +32410,2395 @@
       "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
     ],
     "notes": "The Football Association of Ireland was founded in Dublin on 2 Sep 1921 (Leinster FA and the new League of Ireland); first president Robert Richey, first general secretary Jack Ryder (1921-35). FIFA admitted it in 1923 as the Football Association of the Irish Free State; the FAI name returned in 1936."
+  },
+  {
+    "id": "press-1897-challenge-cup-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-01-01",
+    "effective": "1897-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-challenge-cup-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "John Gramlick of the Vienna Cricket and Football Club founds the Challenge Cup, a knockout trophy open to all clubs of the Habsburg monarchy but in practice contested by Vienna, Budapest and Prague clubs (the English Wikipedia page says it was conceived in Budapest and Prague). Winning it three years running was to win the cup outright; in 1903 it became a permanent challenge trophy. It ended in 1911 and is the forerunner of the Viennese cup (1918) and the Mitropa Cup (1927). Austrian clubs won 9 finals, Hungarian 1."
+  },
+  {
+    "id": "press-1897-1121-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-11-21",
+    "effective": "1897-11-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-1121-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "First Challenge Cup final, Forstwiese, Prater: Vienna Cricket and Football Club 7-0 FC 98 (four clubs entered: Cricketer, FC 98, Training, Vienna). Semi-finals 14-15 Nov: FC 98 5-0 Training, Cricketer 3-2 Vienna. Scorers named on the RSSSF page include Blakely (two, one a penalty), Gandon, Nash and Shire; the page summary is incomplete."
+  },
+  {
+    "id": "press-1899-0305-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-03-05",
+    "effective": "1899-03-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-0305-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "1898-99 final, Jesuitenwiese, Prater: First Vienna 4-1 Viktoria (half-time 2-1; Soldat scored first). Five clubs entered; semi-finals Vienna 1-0 Cricketer (27 Nov) and Viktoria 3-1 FC 98 (4 Dec). XIs on the RSSSF page (surnames only): Vienna Mollisch, Alfred, Nicholson, O'Hofer, Anlauf, Niedl, Retzbach, Schönpflug, Eckstein, Hans, Soldat; Victoria W. Zander, Grossmann, Sauer, Würth, Gross, Albala, Siems, Sohr II, Sohr I, E. Zander, Geiringer."
+  },
+  {
+    "id": "press-1900-0311-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-03-11",
+    "effective": "1900-03-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-0311-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "1899-1900 final: First Vienna 2-0 Vienna Cricket and Football Club (Eipel, Albert; half-time 2-0). Seven clubs entered; Cricketer beat Rapid 11-0 in round one (26 Nov 1899)."
+  },
+  {
+    "id": "press-1901-0421-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-04-21",
+    "effective": "1901-04-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-0421-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "1900-01 final, WAC-Platz, Vienna: Wiener AC 1-0 Slavia Prague (Taurer, first half). Six clubs from Vienna and Prague; Slavia beat ČAFC 13-1 in the Bohemian final (21 Oct 1900), WAC beat Cricketer 5-3 in the Austrian semi-final (10 Mar 1901). First Prague club in the final."
+  },
+  {
+    "id": "press-1902-0518-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-05-18",
+    "effective": "1902-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-0518-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "1901-02 final: Vienna Cricket and Football Club 2-1 BTC Budapest (half-time 1-1); ten clubs from Vienna, Baden, Prague and Budapest entered. Cricketer reached the final when Slavia walked off at 3-3 in the semi-final (8 May); BTC beat Ferencváros 5-1 (27 Apr). XIs (surnames): Cricketer Singer, Mac John, Relee, Friedl, Redfern, Charley, König, Hüttl, Schönewolf, Bugno, Erni; BTC Badonyi, Harsavy, Lucius, Cservanka, Ordody, Scrobak, Buda, Roca, Mano, Guttmann, Minden."
+  },
+  {
+    "id": "press-1903-0329-challenge-cup-austrian-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-03-29",
+    "effective": "1903-03-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-0329-challenge-cup-austrian-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "1902-03 Austrian final: Wiener AC 2-1 Vienna Cricket and Football Club. Twelve clubs entered; Ferencváros won the Hungarian final 1-0 over 33 FC (16 Nov 1902) and lost 1-5 to WAC in the final tournament (3 May 1903)."
+  },
+  {
+    "id": "press-1903-0524-challenge-cup-walkover",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-05-24",
+    "effective": "1903-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-0524-challenge-cup-walkover",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "Wiener AC are awarded the 1902-03 Challenge Cup final by walkover against ČAFC Královské Vinohrady (Prague), who did not play (RSSSF: \"WAC w/o CAFC\")."
+  },
+  {
+    "id": "press-1904-0410-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-04-10",
+    "effective": "1904-04-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-0410-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "1903-04 final: Wiener AC 7-0 Vienna Cricket and Football Club, the third win in a row that was to give WAC the cup before the rule changed in 1903 to a permanent challenge trophy. Sparta Prague won the Bohemian tournament (CAFC 4-4, 0-4 replay on 24 Apr 1904) but the final tournament never took place."
+  },
+  {
+    "id": "press-1905-0612-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-06-12",
+    "effective": "1905-06-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-0612-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "1904-05 final, Cricketplatz Vorgartenstraße: Wiener SV (Wikipedia: Wiener Sport-Club) 2-1 Magyar AC Budapest. MAC beat Magyar UE 3-0 in the Hungarian final (11 Apr 1905) and went through the semi-final when Sparta Prague withdrew; the cup was not held 1905-08."
+  },
+  {
+    "id": "press-1909-0613-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-06-13",
+    "effective": "1909-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-0613-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "1908-09 final, Hohe Warte, Vienna: Ferencváros 2-1 Wiener Sport-Club, the only Hungarian winner. Wiener AC was barred; Ferencváros had won a Hungarian Easter tournament (10-12 Apr 1909: MTK, BTC, VfB Leipzig and Ferencváros). The cup was not held in 1909-10 (a listed BTC 2-1 WSC final is unverified)."
+  },
+  {
+    "id": "press-1911-0629-challenge-cup-austrian-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-06-29",
+    "effective": "1911-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0629-challenge-cup-austrian-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "1910-11 Austrian final: Wiener Sport-Club 3-1 Simmeringer SC (Hertha beaten 4-2 by Simmering in the semi-final replay, 11 Jun). WSC beat DSV Troppau 14-0 in the Bohemian \"Eventualmatch\" (21 May 1911)."
+  },
+  {
+    "id": "press-1911-0924-challenge-cup-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-09-24",
+    "effective": "1911-09-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0924-challenge-cup-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tableso/oost-habs-challenge.html",
+      "https://en.wikipedia.org/wiki/Challenge_Cup_(Austria-Hungary)"
+    ],
+    "notes": "Last Challenge Cup final, Hohe Warte, Vienna: Wiener Sport-Club 3-0 Ferencváros (the Hungarian final, 3-1 v Nemzeti SC on 26 Mar 1911, is not confirmed as a Challenge Cup match). WSC kept the cup."
+  },
+  {
+    "id": "press-1897-wac-football-section",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1897-10-14",
+    "effective": "1897-10-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1897-wac-football-section",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wiener_AC"
+    ],
+    "notes": "Football section of Wiener AC founded (the club page says the athletic club itself was established in 1900)."
+  },
+  {
+    "id": "press-1899-rapid-named",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1899-01-08",
+    "effective": "1899-01-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1899-rapid-named",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SK_Rapid_Wien"
+    ],
+    "notes": "The Erster Wiener Arbeiter-Fußball-Club (founded 1897) takes the name Sportklub Rapid, after Berlin's Rapide; the page credits Wilhelm Goldschmidt."
+  },
+  {
+    "id": "press-1907-wiener-sportclub-football",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-01-01",
+    "effective": "1907-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-wiener-sportclub-football",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wiener_Sport-Club"
+    ],
+    "notes": "Wiener Sport-Club (founded 24 Feb 1883 as a multi-sport club; its Dornbach ground dates from 1904) is given as starting football in 1907 on its Wikipedia page."
+  },
+  {
+    "id": "press-1909-hakoah-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-01-01",
+    "effective": "1909-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-hakoah-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hakoah_Vienna"
+    ],
+    "notes": "Hakoah Wien founded in Vienna by the Zionists Fritz Löhner(-Beda) and Ignaz Herman Körner (Arthur Baar for the football club), a \"muscular Judaism\" sports club whose first sports included football."
+  },
+  {
+    "id": "press-1910-wiener-af-split",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-09-01",
+    "effective": "1910-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-wiener-af-split",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wiener_AC"
+    ],
+    "notes": "Most of the Wiener AC first team leaves in Sep 1910 and founds Wiener AF (Wiener Associations-Fußball-Club), champions of 1913-14."
+  },
+  {
+    "id": "press-1910-wiener-cricketer-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-10-20",
+    "effective": "1910-10-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-wiener-cricketer-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Austria_Wien"
+    ],
+    "notes": "Wiener Cricketer founded in Vienna; renamed Wiener Amateur-SV in Dec 1910 and counted as formed on 15 Mar 1911 (infobox); later Austria Wien."
+  },
+  {
+    "id": "press-1911-first-austrian-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-09-01",
+    "effective": "1911-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-first-austrian-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Austrian_football_championship",
+      "https://en.wikipedia.org/wiki/Football_in_Austria"
+    ],
+    "notes": "First national league in Austria (the 1. Klasse of the Lower Austrian association): 11 Vienna clubs, home and away, 20 matches each, 110 matches and 521 goals; Vienna Cricket and Football Club finished last (2 points) and went down. Before it Vienna's cup competitions were the Challenge Cup and the Neues Wiener Tagblatt-Pokal (from 1900)."
+  },
+  {
+    "id": "press-1912-rapid-first-austrian-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-06-01",
+    "effective": "1912-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-rapid-first-austrian-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Austrian_football_championship",
+      "https://en.wikipedia.org/wiki/SK_Rapid_Wien"
+    ],
+    "notes": "Rapid win the first Austrian championship 1911-12: 31 points (15-1-4, 64-31) one ahead of Wiener Sport-Club 30, Wiener AF 29, Wiener AC 25, Simmering 21, First Vienna 20, Floridsdorfer AC 19, Amateure 15, Hertha 14, Rudolfshügel 14, Cricketer 2. Hertha v First Vienna ended 3-4 but was awarded 4-3 because First Vienna fielded an ineligible man. Exact final date not read; June is a placeholder."
+  },
+  {
+    "id": "press-1913-rapid-second-austrian-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-06-01",
+    "effective": "1913-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-rapid-second-austrian-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Austrian_football_championship"
+    ],
+    "notes": "Rapid win 1912-13 unbeaten: 33 points (15-3-0, 59-17), seven ahead of Wiener AF 26, then Wiener Sport-Club 21, Amateure 19, Wiener AC 19, Simmering 15, Rudolfshügel 15, First Vienna 13, Floridsdorfer AC 13, Hertha 6; ten clubs, 90 matches, 346 goals. Final date not read; June is a placeholder."
+  },
+  {
+    "id": "press-1914-wiener-af-austrian-title",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-06-01",
+    "effective": "1914-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-wiener-af-austrian-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Austrian_football_championship"
+    ],
+    "notes": "Wiener AF win 1913-14 on 27 points (12-3-3, 54-34), level with Rapid (11-5-2, 51-26) but with more wins; then Wiener AC 23, Wiener Sportclub 22, Amateure 17, Simmering 16, Rudolfshügel 16, Floridsdorfer AC 13, Hertha 11, First Vienna 8 (relegated). 90 matches, 373 goals. Final date not read; June is a placeholder."
+  },
+  {
+    "id": "press-1902-hungarian-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-01-01",
+    "effective": "1902-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-hungarian-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "BTC win the second Hungarian championship (15 points, 7-1-0, 31-4; Budapest clubs only, five teams, 8 matches each). Ferencváros 9 (4-1-3), 33 FC 9, Budapesti SC 4, Magyar Úszó Egylet 3 (some of its games were rated 0-0 and awarded to opponents). Budapesti SC relegated to NB II. "
+  },
+  {
+    "id": "press-1903-hungarian-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-01-01",
+    "effective": "1903-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-hungarian-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Ferencváros win the first of their titles in an eight-club league: 21 points (10-1-3, 51-11) ahead of BTC 19, MTK 18, Postás 17, 33 FC 15, Magyar Úszó Egylet 11, Magyar AC 9, Törekvés 2 (14 matches each). "
+  },
+  {
+    "id": "press-1904-hungarian-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-01-01",
+    "effective": "1904-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-hungarian-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "MTK win the 1904 championship with nine clubs: 25 points (11-3-2, 28-13) ahead of Ferencváros 24, BTC 22, Magyar Úszó Egylet 16, Postás 14, Magyar AC 14, Műegyetem 13, 33 FC 12, Fővárosi TC 4 (16 matches each; MTK and BTC had the same goal ratio). "
+  },
+  {
+    "id": "press-1905-hungarian-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-01-01",
+    "effective": "1905-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-hungarian-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Ferencváros are champions on 26 points (11-4-1, 54-12), level with unbeaten Postás (26, 15 matches), whose title was withdrawn about half a year after the last match in a bribery scandal (Fővárosi TC also played only 15). Then MTK 23, Újpest 18, Magyar AC 17, Fővárosi 12, 33 FC 12; Magyar Úszó Egylet 6 and Műegyetem 2 relegated to NB II. "
+  },
+  {
+    "id": "press-1906-07-hungarian-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-06-01",
+    "effective": "1907-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-07-hungarian-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1906%E2%80%9307_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Ferencváros win 1906-07 with 24 points (11-2-1, 70-20) from eight clubs: Magyar AC 22 (78-15), MTK 22, Budapesti AK 14, Typographia 9, Újpest 8, Fővárosi TC 7, 33 FC 6 (14 matches each). End date not read; June is a placeholder."
+  },
+  {
+    "id": "press-1907-08-hungarian-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-06-01",
+    "effective": "1908-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-08-hungarian-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "MTK win 1907-08 unbeaten: 28 points (12-4-0, 45-15) of nine clubs, ahead of Ferencváros 25, Magyar AC 24 (83 goals), Újpest 18, Törekvés 14, BTC 13, Fővárosi 10, Budapesti AK 10, Typographia 2. End date not read; June is a placeholder."
+  },
+  {
+    "id": "press-1908-09-hungarian-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-06-01",
+    "effective": "1909-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-09-hungarian-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1908%E2%80%9309_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Ferencváros win 1908-09 on 28 points (14-0-2, 69-21) from Magyar AC 22, BTC 21, MTK 20, Fővárosi/Terézvárosi 18, Budapesti AK 14, Törekvés 11, Újpest 8, Typographia 2. End date not read; June is a placeholder."
+  },
+  {
+    "id": "press-1909-10-hungarian-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-06-01",
+    "effective": "1910-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-10-hungarian-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Ferencváros win 1909-10 on 27 points (13-1-2, 52-17), ahead of MTK 25, Nemzeti SC 18, Budapesti AK 16, BTC 14, Terézvárosi 14, Újpest 13, Törekvés 10, Magyar AC 7. End date not read; June is a placeholder."
+  },
+  {
+    "id": "press-1910-11-hungarian-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-06-01",
+    "effective": "1911-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-11-hungarian-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Ferencváros win 1910-11 on 32 points (16-0-2, 77-19) from ten clubs: MTK 24, Törekvés 22, Budapesti AK 21, BTC 18, Magyar AC 17, Terézvárosi 13, Nemzeti SC 12, 33 FC 11 (two points deducted), Újpest 8 (relegated). End date not read; June is a placeholder."
+  },
+  {
+    "id": "press-1911-12-hungarian-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-06-01",
+    "effective": "1912-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-12-hungarian-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Ferencváros win 1911-12 on 30 points (14-2-2, 74-17): MTK 22, Budapesti AK 20, Magyar AC 19, Terézvárosi 17, Törekvés 16, Nemzeti SC 16, BTC 15, 33 FC 13, III. Kerületi TUE 12. End date not read; June is a placeholder."
+  },
+  {
+    "id": "press-1912-13-hungarian-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-06-01",
+    "effective": "1913-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-13-hungarian-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Ferencváros win 1912-13 on 33 points (16-1-1, 77-13): MTK 26, BTC 24, Magyar AC 24, 33 FC 19, Budapesti AK 18, Törekvés 14, Újpest 12, Nemzeti SC 6, Terézvárosi 4. End date not read; June is a placeholder."
+  },
+  {
+    "id": "press-1913-14-hungarian-championship",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-06-01",
+    "effective": "1914-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-14-hungarian-championship",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1913%E2%80%9314_Nemzeti_Bajnoks%C3%A1g_I",
+      "https://en.wikipedia.org/wiki/Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "MTK win 1913-14 unbeaten on 33 points (15-3-0, 56-12), ahead of Ferencváros 27, Törekvés 23, BTC 22, Magyar AC 18, 33 FC 15, Újpest 12, Budapesti AK 11, III. Kerületi TUE 10, Nemzeti SC 9. The 1914-15 season was cancelled; war championships ran from 1916."
+  },
+  {
+    "id": "press-1896-0325-slavia-first-match",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1896-03-25",
+    "effective": "1896-03-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1896-0325-slavia-first-match",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SK_Slavia_Prague"
+    ],
+    "notes": "Slavia's first football match: 5-0 v AC Prague, captain Karel Freja; four days later a 0-0 with Sparta started the rivalry."
+  },
+  {
+    "id": "press-1901-1019-bohemian-football-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-10-19",
+    "effective": "1901-10-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-1019-bohemian-football-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Czech_Football_Association",
+      "https://en.wikipedia.org/wiki/Bohemia_national_football_team"
+    ],
+    "notes": "The Bohemian Football Union (Český svaz footballový, ČSF) is founded in Prague; first president Karel Freja (1901-1903). Its national team dates from the same day on the Wikipedia page. Bohemia joined FIFA in 1907 (listed 1907-1908)."
+  },
+  {
+    "id": "press-1909-uiafa-founded",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-03-01",
+    "effective": "1909-03-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "france",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-uiafa-founded",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesx/xporoobeke1911.html",
+      "https://en.wikipedia.org/wiki/Bohemia_national_football_team"
+    ],
+    "notes": "The Union Internationale Amateur de Football Association (UIAFA) is founded in Paris in Mar 1909 by the English Amateur FA, the Bohemian ČSF and the French USFSA; first president Victor E. Schneider of Geneva. Belgium and Spain joined in 1910; the body was dead by 1912-13."
+  },
+  {
+    "id": "press-1911-0528-roubaix-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-05-28",
+    "effective": "1911-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0528-roubaix-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesx/xporoobeke1911.html",
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament"
+    ],
+    "notes": "Roubaix 1911, semi-final: France \"A\" (USFSA) 1-4 Bohemia (ČSF), half-time 1-4, attendance 4,000, referee W. A. Gardner. Bohemia: Pimmer; Veselý, Hajný; Kovařovic, Rosmaisl, Benda; Bohata, Medek, Bělka, Košek, Široký (L'Auto line-up; Bor 57 has Holý for Kovařovic and Pilát for Medek). Scorers Bělka, Košek, Medek and one more; France: Chandelier. Bohemia also played in Brussels (25 May, \"Slavia\" 6-1 F.B.S.A.), Colombes (4 Jun, \"Praha\" 5-0 USFSA Paris) and Rouen (6 Jun, \"Slavia\" 6-3)."
+  },
+  {
+    "id": "press-1911-0529-roubaix-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-05-29",
+    "effective": "1911-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0529-roubaix-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://rsssf.org/tablesx/xporoobeke1911.html",
+      "https://en.wikipedia.org/wiki/1911_UIAFA_European_Football_Tournament"
+    ],
+    "notes": "Roubaix 1911, final, Stade de l'Exposition: Bohemia (ČSF) 2-1 AFA England, half-time 0-0, attendance 3,000, referee A. Collier. England scored at 60'; Košek (70') and Bohata (73') for Bohemia (French papers credited Bělka with both); goalkeeper Pimmer saved a penalty at 83'. Coach John Madden of Slavia. The Grand Tournoi Européen was organised by Racing Club de Roubaix with the USFSA, not by the UIAFA, and is sometimes called the first European championship; RSSSF calls that label absurd. The 25 May semi-final: USFSA \"Nord\" 1-2 AFA."
+  },
+  {
+    "id": "press-1902-1012-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-10-12",
+    "effective": "1902-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-1012-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902_Austria_v_Hungary_football_match",
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Austria 5-0 Hungary (WAC-Platz, Vienna, friendly, 500 spectators, referee Roland Shires (England)). First official match of both national teams (the first between two non-British European teams; city selections of Vienna and Budapest). Scorers Taurer 5', Studnicka 10' and 34' (page marks the minute uncertain), Huber, Studnicka completing a hat-trick; half-time 3-0. Austria: Nauß; Eipeldauer, Wachuda (capt); Hültel, Blässy, Mössmer; Wiesner, Huber, Schrammel, Studnicka, Taurer. Hungary: Bádonyi; Berán, Gabrovitz; Koltai, Pozsonyi, Bayer; Buda, Steiner, Pokorny, Hajós (capt), Oláh. The English Wikipedia match page names the Uccle stadium in one section by mistake; the infobox and text say the Wiener AC ground."
+  },
+  {
+    "id": "press-1903-0611-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-06-11",
+    "effective": "1903-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-0611-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 3-2 Austria (Margaret Island, Budapest, friendly). Pokorny 24', 65', Buda 52' for Hungary; Pulchert 60', Studnicka 70' for Austria; half-time 1-0."
+  },
+  {
+    "id": "press-1903-1011-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-10-11",
+    "effective": "1903-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-1011-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 4-2 Hungary (WAC-Platz, Vienna, friendly). Studnicka 24', 57', 72', Huber 64' for Austria; Borbás 18', 82' for Hungary; half-time 1-1."
+  },
+  {
+    "id": "press-1904-0602-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-06-02",
+    "effective": "1904-06-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-0602-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 3-0 Austria (Millenáris Sporttelep, Budapest, friendly). Pokorny 25', Koch 58', Borbás 81'; half-time 1-0."
+  },
+  {
+    "id": "press-1904-1009-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-10-09",
+    "effective": "1904-10-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-1009-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 5-4 Hungary (Cricketer-Platz, Vienna, friendly). Stansfield 23', 53', 83', 84', Bugno 27' for Austria; Károly 4', Pokorny 30' (pen), 41', Borbás 67' for Hungary; half-time 2-3."
+  },
+  {
+    "id": "press-1905-0409-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-04-09",
+    "effective": "1905-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-0409-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 0-0 Austria (Millenáris Sporttelep, Budapest, friendly). Goalless; half-time 0-0."
+  },
+  {
+    "id": "press-1906-1104-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-11-04",
+    "effective": "1906-11-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-1104-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 3-1 Austria (Millenáris Sporttelep, Budapest). Molnár 26', Schlosser 55', Károly 65' for Hungary; Hussak 75' (pen) for Austria; half-time 1-0. The Wikipedia rivalry page lists no competition or venue."
+  },
+  {
+    "id": "press-1907-0505-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-05-05",
+    "effective": "1907-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-0505-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 3-1 Hungary (Rapid-Platz, Rudolfsheim, Vienna, friendly). Dünnmann 54', Schediwy 62', Wolf 86' for Austria; Károly 87'."
+  },
+  {
+    "id": "press-1907-1103-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-11-03",
+    "effective": "1907-11-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-1103-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 4-1 Austria (Millenáris Sporttelep, Budapest, friendly). Borbás 11', 37', Vladar (own goal) 18', Károly 47' (pen) for Hungary; Dünnmann 80'; half-time 3-0."
+  },
+  {
+    "id": "press-1908-0503-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-05-03",
+    "effective": "1908-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0503-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 4-0 Hungary (Hohe Warte, Vienna, friendly). Andres 9', Kubik 22', Hussak 71', Kohn 84'; half-time 2-0."
+  },
+  {
+    "id": "press-1908-1101-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-11-01",
+    "effective": "1908-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-1101-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 5-3 Austria (Millenáris Sporttelep, Budapest, friendly). Kaltenbrunner (own goal) 3', Krempels 17', 59', Schlosser 44', Koródy 70' for Hungary; Fischera 12', 79', Studnicka 23' for Austria; half-time 3-2. RSSSF: the first match officially announced as Austria v Hungary; Austria fielded Kurpiel of DFC Prag."
+  },
+  {
+    "id": "press-1909-0502-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-05-02",
+    "effective": "1909-05-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-0502-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 3-4 Hungary (Cricketer-Platz, Vienna, friendly). Neubauer 9', 57', Schmieger 20' for Austria; Schlosser 35', 54' (pen), 73' (pen), Bíró 37' for Hungary; half-time 2-2. RSSSF: Hungary's first away win in the fixture."
+  },
+  {
+    "id": "press-1909-0530-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-05-30",
+    "effective": "1909-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-0530-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 1-1 Austria (Millenáris Sporttelep, Budapest, friendly). Borbás 2' for Hungary; Schrenk 17' for Austria; half-time 1-1."
+  },
+  {
+    "id": "press-1909-1107-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-11-07",
+    "effective": "1909-11-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-1107-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 2-2 Austria (Millenáris Sporttelep, Budapest). Schlosser 6', 48' for Hungary; Schmieger 5', 62' for Austria; half-time 1-1. The rivalry page dates it 11 Nov; RSSSF and the Hungary results page 7 Nov."
+  },
+  {
+    "id": "press-1910-0501-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-05-01",
+    "effective": "1910-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-0501-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 2-1 Hungary (Hohe Warte, Vienna, friendly). Fischera 2', Hussak 33' for Austria; Dobó 8' for Hungary; half-time 2-1."
+  },
+  {
+    "id": "press-1910-1106-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1910-11-06",
+    "effective": "1910-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1910-1106-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 3-0 Austria (Millenáris Sporttelep, Budapest, friendly). Koródy 27', 77', Bodnár 82'; half-time 1-0."
+  },
+  {
+    "id": "press-1911-0507-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-05-07",
+    "effective": "1911-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0507-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 3-1 Hungary (Hohe Warte, Vienna, friendly). Hussak 36', Merz 38', 79' for Austria; Bodnár 20'; half-time 2-1. The Austria results page dates it 1 May; RSSSF and Hungary page 7 May."
+  },
+  {
+    "id": "press-1911-1105-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-11-05",
+    "effective": "1911-11-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-1105-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 2-0 Austria (Üllői úti Stadion, Budapest, Wagner Trophy per the Hungary page). Bodnár 30' (pen), Koródy 53'; half-time 1-0."
+  },
+  {
+    "id": "press-1912-0505-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-05-05",
+    "effective": "1912-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0505-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 1-1 Hungary (Hohe Warte, Vienna, Wagner Trophy). Fischera 87' for Austria; Bodnár 20' for Hungary; half-time 0-1."
+  },
+  {
+    "id": "press-1912-0705-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-07-05",
+    "effective": "1912-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0705-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 3-0 Austria (Råsunda, Solna (Stockholm), Olympic consolation final). Schlosser 32', Pataki 72', Bodnár 73'; half-time 1-0."
+  },
+  {
+    "id": "press-1912-1103-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-11-03",
+    "effective": "1912-11-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-1103-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 4-0 Austria (Üllői úti Stadion, Budapest, Wagner Trophy). Schlosser 21', 80', Bodnár 34', Pataki 65'; half-time 2-0."
+  },
+  {
+    "id": "press-1913-0427-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-04-27",
+    "effective": "1913-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0427-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 1-4 Hungary (WAC-Platz, Vienna, Wagner Trophy). Studnicka 62' for Austria; Tóth 25', Bíró 71', Pataki 75', 77'; half-time 0-1."
+  },
+  {
+    "id": "press-1913-1026-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-10-26",
+    "effective": "1913-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-1026-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 4-3 Austria (Hungária körúti stadion, Budapest, Wagner Trophy). Kertész 4', 25', Hlavay 40', Pataki 68' for Hungary; Schwarz 28', Merz 80', Dittrich 84' (pen) for Austria; half-time 3-1."
+  },
+  {
+    "id": "press-1914-0503-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-05-03",
+    "effective": "1914-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-0503-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 2-0 Hungary (WAC-Platz, Vienna, Wagner Trophy). Fischera 19', 34'; half-time 2-0."
+  },
+  {
+    "id": "press-1914-1004-hungary-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-10-04",
+    "effective": "1914-10-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-1004-hungary-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Hungary 2-2 Austria (Üllői úti Stadion, Budapest, friendly). Pótz-Nagy 54', Schlosser 72' for Hungary; Studnicka 36', Swatosch 45' for Austria; half-time 0-2."
+  },
+  {
+    "id": "press-1914-1108-austria-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-11-08",
+    "effective": "1914-11-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-1108-austria-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria%E2%80%93Hungary_football_rivalry",
+      "https://rsssf.org/tableso/oosthongres.html",
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 1-2 Hungary (Vienna, friendly). Kuthan 68' for Austria; Konrád 59', Bodnár 87' for Hungary; half-time 0-0. After the outbreak of the First World War."
+  },
+  {
+    "id": "press-1903-0405-hungary-bohemia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-04-05",
+    "effective": "1903-04-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-0405-hungary-bohemia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)",
+      "https://en.wikipedia.org/wiki/Bohemia_national_football_team"
+    ],
+    "notes": "Hungary 2-1 Bohemia (Millenáris Sporttelep, Budapest). Borbás 16', Minder 78' for Hungary; Rezek 9' for Bohemia. Bohemia's first international and the second official international in continental Europe. The Bohemia national-team page also lists a 4-4 draw at Prague on 7 Oct 1903; the Hungary results page puts that match on 7 Oct 1906."
+  },
+  {
+    "id": "press-1906-0401-hungary-bohemia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-04-01",
+    "effective": "1906-04-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-0401-hungary-bohemia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Hungary 1-1 Bohemia (Millenáris Sporttelep, Budapest). Károly 80' for Hungary; Valášek 56' for Bohemia."
+  },
+  {
+    "id": "press-1906-1007-bohemia-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-10-07",
+    "effective": "1906-10-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-1007-bohemia-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Bohemia 4-4 Hungary (Stadion Slavie, Prague). Starý 22', 83', Baumruk 65', Košek 88' for Bohemia; Horváth 33', 86', Károly 59', Molnár 61' for Hungary."
+  },
+  {
+    "id": "press-1907-0407-hungary-bohemia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-04-07",
+    "effective": "1907-04-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-0407-hungary-bohemia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Hungary 5-2 Bohemia (Millenáris Sporttelep, Budapest). Horváth 21', 74', 85', Borbás 57', Molnár 82' (pen) for Hungary; Pelikán 9', Jelínek 29' for Bohemia."
+  },
+  {
+    "id": "press-1907-1006-bohemia-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1907-10-06",
+    "effective": "1907-10-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1907-1006-bohemia-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Bohemia 5-3 Hungary (Stadion Slavie, Prague). Košek 15', 35', 86', Bělka 62', 88' for Bohemia (Bohemia's only win over Hungary); Gorszky 4', Szednicsek 16', Weisz 25' for Hungary."
+  },
+  {
+    "id": "press-1908-0405-hungary-bohemia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-04-05",
+    "effective": "1908-04-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0405-hungary-bohemia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Hungary 5-2 Bohemia (Millenáris Sporttelep, Budapest). Schlosser 1', 73', Károly 75', 86' (pen), 87' for Hungary; Bělka 48', 74' for Bohemia."
+  },
+  {
+    "id": "press-1908-0613-bohemia-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-06-13",
+    "effective": "1908-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0613-bohemia-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bohemia_national_football_team"
+    ],
+    "notes": "Bohemia 0-4 England (Prague (England amateur tour)). The last match on the Bohemia national-team page (the team is dated 1906-1908 on Wikidata); no scorers or venue name given there."
+  },
+  {
+    "id": "press-1908-0606-austria-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-06-06",
+    "effective": "1908-06-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0606-austria-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 1-6 England (Cricketer-Platz, Vienna, friendly). Schmieger 55' for Austria; Windridge 21', 38', Woodward 40', Hilsdon 57', 70', Bridgett 85'. England's first continental tour match."
+  },
+  {
+    "id": "press-1908-0608-austria-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-06-08",
+    "effective": "1908-06-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0608-austria-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 1-11 England (Hohe Warte, Vienna, friendly). Hirschl 78' for Austria; Woodward 4', 41', 55', 84', Windridge 6', Rutherford 15' (pen), Bradshaw 19', 72', 85', Warren 66', Bridgett 73' for England. Austria's record defeat."
+  },
+  {
+    "id": "press-1908-0610-hungary-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1908-06-10",
+    "effective": "1908-06-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1908-0610-hungary-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Hungary 0-7 England (Millenáris Sporttelep, Budapest, friendly). Woodward 13', Hilsdon 28', 48', 71', 88', Windridge 30', Rutherford 38' for England."
+  },
+  {
+    "id": "press-1909-0529-hungary-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-05-29",
+    "effective": "1909-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-0529-hungary-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Hungary 2-4 England (Millenáris Sporttelep, Budapest, friendly). Késmárky 44', Grósz 72' for Hungary; Bridgett 5', Woodward 39', Fleming 42', Weinber (own goal) 79' for England."
+  },
+  {
+    "id": "press-1909-0531-hungary-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-05-31",
+    "effective": "1909-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-0531-hungary-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Hungary 2-8 England (Millenáris Sporttelep, Budapest, friendly). Schlosser 47', Mészáros 78' for Hungary; Fleming 3', 44', Woodward 12', 36', 55', 58', Holley 17', 89' for England."
+  },
+  {
+    "id": "press-1909-0601-austria-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1909-06-01",
+    "effective": "1909-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1909-0601-austria-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 1-8 England (Hohe Warte, Vienna, friendly). Neubauer for Austria; the page lists only four England scorers (Woodward, Halse, Holley, Warren) for eight goals."
+  },
+  {
+    "id": "press-1911-0106-italy-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-01-06",
+    "effective": "1911-01-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0106-italy-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Italy 0-1 Hungary (Arena Civica, Milan, friendly). Schlosser 22'."
+  },
+  {
+    "id": "press-1911-0108-switzerland-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-01-08",
+    "effective": "1911-01-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-0108-switzerland-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Switzerland 2-0 Hungary (Vélodrome Hardau, Zürich, friendly). Collet 54', Wyss 71'."
+  },
+  {
+    "id": "press-1911-1029-hungary-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1911-10-29",
+    "effective": "1911-10-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1911-1029-hungary-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Hungary 9-0 Switzerland (Budapest, friendly). Bíró 1', Koródy 5', 26', Schlosser 18', 56', 62', 79', 83', 85' (six goals for Schlosser)."
+  },
+  {
+    "id": "press-1912-0620-sweden-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-06-20",
+    "effective": "1912-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0620-sweden-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Sweden 2-2 Hungary (Gothenburg, friendly). Bergström 8', Svensson 46' for Sweden; Bodnár 37', Pataki 58' for Hungary."
+  },
+  {
+    "id": "press-1912-0623-norway-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-06-23",
+    "effective": "1912-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0623-norway-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Norway 0-6 Hungary (Oslo, friendly). Schlosser 10', 89', Bodnár 49', 71', 73', Tóth 31'."
+  },
+  {
+    "id": "press-1912-0630-gb-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-06-30",
+    "effective": "1912-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "hungary",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0630-gb-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Great Britain 7-0 Hungary (Stockholm, Olympic first round). Walden 21', 23', 49', 53', 55', 85', Woodward 45' for Great Britain."
+  },
+  {
+    "id": "press-1912-0630-netherlands-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-06-30",
+    "effective": "1912-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands",
+        "austria",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0630-netherlands-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Netherlands 3-1 Austria (Råsunda, Stockholm, Olympic second round). Bouvy 8', ten Cate 12', Vos 30' for the Netherlands; Müller 41' for Austria."
+  },
+  {
+    "id": "press-1912-0701-austria-norway",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-07-01",
+    "effective": "1912-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "norway",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0701-austria-norway",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 1-0 Norway (Tranebergs, Stockholm, Olympic consolation first round). Neubauer 2'."
+  },
+  {
+    "id": "press-1912-0703-austria-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-07-03",
+    "effective": "1912-07-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "italy",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0703-austria-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 5-1 Italy (Olympic Stadium, Stockholm, Olympic consolation semi-final). Müller 2', Grundwald 40', 89', Hussak 49', Studnicka 65' for Austria; Berardo 81' for Italy."
+  },
+  {
+    "id": "press-1912-0712-russia-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-07-12",
+    "effective": "1912-07-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0712-russia-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Russia 0-9 Hungary (Moscow, friendly). Pataki 9', 44', 49', 75' (pen), Schlosser 40', 58', Kertész 47', 54', 84'."
+  },
+  {
+    "id": "press-1912-0714-russia-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-07-14",
+    "effective": "1912-07-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-0714-russia-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Russia 0-12 Hungary (Moscow, friendly). Kertész 17', 36', 64', Schlosser 39', 50', 69', 71', 90', Pataki 65', 73', Tóth 79', Bródy 86'. Hungary's record win."
+  },
+  {
+    "id": "press-1912-1222-italy-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1912-12-22",
+    "effective": "1912-12-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1912-1222-italy-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)",
+      "https://en.wikipedia.org/wiki/Austria_national_football_team"
+    ],
+    "notes": "Italy 1-3 Austria (Genoa, friendly). Sardi 9' for Italy; Schmieger 19', Kuthan 54', Kohn 79' for Austria. Hugo Meisl had taken over the Austrian team on 22 Dec 1912 (Austria page: first listed coach, to 3 Oct 1914)."
+  },
+  {
+    "id": "press-1913-0518-hungary-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-05-18",
+    "effective": "1913-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0518-hungary-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Hungary 2-0 Sweden (Budapest, friendly). Pataki 87', Schlosser 89'."
+  },
+  {
+    "id": "press-1913-0615-austria-italy",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1913-06-15",
+    "effective": "1913-06-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1913-0615-austria-italy",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Austria 2-0 Italy (WAC-Platz, Vienna, friendly). Brandstätter 36', 87'."
+  },
+  {
+    "id": "press-1914-0111-italy-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-01-11",
+    "effective": "1914-01-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-0111-italy-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_national_football_team_results_(1902%E2%80%931929)"
+    ],
+    "notes": "Italy 0-0 Austria (Milan, friendly). Goalless."
+  },
+  {
+    "id": "press-1914-0619-sweden-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-06-19",
+    "effective": "1914-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-0619-sweden-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Sweden 1-5 Hungary (Solna, friendly). Ansen for Sweden; Payer 21', Tóth 25', Borisz 44', Rácz 60', Schlosser 87'."
+  },
+  {
+    "id": "press-1914-0621-sweden-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1914-06-21",
+    "effective": "1914-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1914-0621-sweden-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungary_national_football_team_results_(1902%E2%80%931919)"
+    ],
+    "notes": "Sweden 1-1 Hungary (Solna, friendly). Börjesson 50' for Sweden; Schlosser 30'."
   }
 ]

@@ -536,5 +536,39 @@
     ],
     "ground": "bramall-lane",
     "notes": "R-69: the Sheffield United XI of the 1899 FA Cup final (15 April 1899; captain Ernest Needham, secretary John Nicholson); not a full squad; no nationality on the page. Not copied from another season: only men the page places in 1898-99. Reused ids (same club already had the man): ernest-needham-1873, harry-thickett-1865, jack-almond-1865, peter-boyle-1865-2, tommy-morren-1865, walter-bennett-1865, william-foulke-1874. Sources: https://en.wikipedia.org/wiki/1899_FA_Cup_final"
+  },
+  {
+    "club": "first-vienna-fc",
+    "players": [
+      "mollisch-1865",
+      "alfred-1865",
+      "nicholson-1865",
+      "o-hofer-1865",
+      "anlauf-1865",
+      "niedl-1865",
+      "retzbach-1865",
+      "schonpflug-1865",
+      "eckstein-1865",
+      "hans-1865",
+      "soldat-1865"
+    ],
+    "notes": "XI of the 5 Mar 1899, First Vienna 4-1 Viktoria Challenge Cup final (Vienna), names as printed by RSSSF (surnames only; some may be initials or nicknames). Eleven men of the final only, not a season squad."
+  },
+  {
+    "club": "ac-viktoria-wien",
+    "players": [
+      "w-zander-1865",
+      "grossmann-1865",
+      "sauer-1865",
+      "wurth-1865",
+      "gross-1865",
+      "albala-1865",
+      "siems-1865",
+      "sohr-ii-1865",
+      "sohr-i-1865",
+      "e-zander-1865",
+      "geiringer-1865"
+    ],
+    "notes": "XI of the 5 Mar 1899, First Vienna 4-1 Viktoria Challenge Cup final (Victoria), names as printed by RSSSF (surnames only; some may be initials or nicknames). Eleven men of the final only, not a season squad."
   }
 ]

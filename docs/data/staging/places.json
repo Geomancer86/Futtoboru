@@ -4473,11 +4473,17 @@
     "country": "france",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q34001"
+      "https://www.wikidata.org/wiki/Q34001",
+      "https://en.wikipedia.org/wiki/Roubaix",
+      "https://rsssf.org/tablesx/xporoobeke1911.html"
     ],
-    "notes": "R-100: RC Roubaix (five USFSA titles 1902-08). No census figure for 1901/1911 on Wikidata.",
+    "notes": "R-100: RC Roubaix (five USFSA titles 1902-08). No census figure for 1901/1911 on Wikidata. Textile city in the Nord; the Racing Club de Roubaix's Stade de l'Exposition hosted the 1911 Grand Tournoi Européen (25-29 May 1911). 1901 census 124,365 (Wikipedia).",
     "lat": 50.69,
-    "lon": 3.181667
+    "lon": 3.181667,
+    "population": {
+      "count": 124365,
+      "year": 1901
+    }
   },
   {
     "id": "tourcoing",
@@ -4750,5 +4756,19 @@
     "notes": "R-100: FC Paris ground, 1904 Dewar final (Standard AC 2-1 RC France). No census figure on Wikidata.",
     "lat": 48.821389,
     "lon": 2.472778
+  },
+  {
+    "id": "prague",
+    "name": "Prague",
+    "kind": "city",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prague",
+      "https://en.wikipedia.org/wiki/SK_Slavia_Prague"
+    ],
+    "notes": "Capital of Bohemia; Slavia (Vinohrady, 1892), Sparta (Vinohrady, 1893), the Bohemian Football Union (19 Oct 1901). Coordinates from the Wikipedia header; the 1890/1900 census figures were not read.",
+    "lat": 50.0875,
+    "lon": 14.42139
   }
 ]

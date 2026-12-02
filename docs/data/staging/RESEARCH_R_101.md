@@ -32,3 +32,20 @@ Sources (normal fetch only, no blocks met): English Wikipedia (Challenge Cup (Au
 1. Austrian and Hungarian club squads 1911-14: German/Hungarian-language sources (de.wikipedia season pages for Rapid, WAC, WAF; hu.wikipedia NB I season pages, MTK/FTC histories) for XIs and births of the champions.
 2. Bohemia 1908-1914 and the Czech league: Bohemian Football Union championship 1912-14 (Slavia 1913), Slavia/Sparta squads and Madden, Czech Wikipedia match pages for Bohemia 1903-08 XIs and scorers' full names.
 3. Vienna and Budapest 1900-1911 pre-league football: Wiener Tagblatt-Pokal, Vienna championship (Niederösterreichische), Hungarian second division and cup, Üllői út (FTC 1911), Hohe Warte, Pfarrwiese grounds with openings and capacities.
+
+## Fold (R-101, 2026-12-02)
+- `incoming/R-101/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 96 new, 0 identical, 2 differing, 0 squads unioned
+- `grounds.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 101 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 1 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1898-99/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1901-02/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - era/events.json: `press-1911-0101-france-hungary` differs from the top-level record (top-level kept, sources/notes merged)
+  - era/events.json: `press-1914-0531-hungary-france` differs from the top-level record (top-level kept, sources/notes merged)
+  - places.json: `roubaix` differs from the top-level record (top-level kept, sources/notes merged)
