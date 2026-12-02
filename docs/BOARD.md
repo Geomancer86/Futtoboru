@@ -12,7 +12,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS lane A: WHY-01a → WHY-01b → R-07f → RET-01 → FIN-02 (chunk 5; WHY-01a = one-day touch of `engine/committee`, records BOOK3PRO's `committee_mover_debt`) | WORKSTATION | `ws/LANE-A3` | 2026-12-02 |
 | WS lane B: QOL-01 → DESK-02 → QOL-06 → QOL-05 + Space = Continue, Play match and continue, Space skips the ticker (chunk 8 + DESK-01d/CMP-01 leftovers) | WORKSTATION | `ws/LANE-B3` | 2026-12-02 |
 | GATE-01 the price at the gate (SEASON-DEC card; R-FUT-D25 = A; FC-01c merged) | BOOK3PRO | `b3/GATE-01` | 2026-12-01 |
-| FC-01b counter the terms of a fixture offer (SEASON-DEC card) | BOOK3PRO | `b3/FC-01b` | 2026-12-01 |
+| FC-01d open Saturdays and likely opponents (+ save round-trip for FC-01b counter fields) | BOOK3PRO | `b3/FC-01d` | 2026-12-01 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)

@@ -179,3 +179,5 @@
 - 2026-12-01 · CLAIM · FC-01b.
 - 2026-12-01 · MERGE · FC-01c @ 88970674 · FixtureOfferSaveTests (friendlyTerms, expectedGate, fixtureOffers round-trip; old save loads). Gate book: Match.expectedGate (GateBook forecast from the gate model, fixed at agreement, placeholder), 'Expected gate £a to £b' in the offer letter and the arrange panel, Gate book card on Schedule (expected / taken / paid / net); AI the same. GateBookTests; no re-pins; GameplayMidTests green on the merged tree. PM added the Spanish accent.
 - 2026-12-01 · CLAIM · GATE-01.
+- 2026-12-01 · MERGE · FC-01b @ 1bdab2e0 · Counter on offer letters (better terms ×1.2/×0.8, or their ground when we visit), one per offer, answer next day by letter (fair 0.7-1.3 of the visitors' figures agreed, else refused with a reason; ground 40%; placeholders); FixtureOffers.resolveCounter the one rule, AI clubs counter each other the same way; own proposals carry terms. Code conflict with FC-01c in FriendlyArranger.propose resolved keeping both (terms, then GateBook.fix). PM added Spanish accents. FixtureCounterTests; no re-pins; GameplayMidTests + 12 named green on the merged tree.
+- 2026-12-01 · CLAIM · FC-01d.
