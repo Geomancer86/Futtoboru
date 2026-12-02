@@ -1,0 +1,14 @@
+[
+  {
+    "kind": "person",
+    "id": "leonidas-1913",
+    "field": "born",
+    "old": "1913-11-06",
+    "new": "1913-09-06",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Le%C3%B4nidas_da_Silva",
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-130: R-120 took 6 November 1913 from the 1934 squads page; the 1938 squads page and his own article both print 6 September 1913."
+  }
+]
