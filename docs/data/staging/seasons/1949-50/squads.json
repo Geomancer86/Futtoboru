@@ -34,5 +34,73 @@
     ],
     "ground": "anfield",
     "notes": "R-136: The XI of the 1950 FA Cup final only (marked); runners-up; manager George Kay; Phil Taylor captain; 8th in the First Division (48 points). Bob Paisley was left out."
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "amedeo-amadei-1921",
+      "aldo-campatelli-1919",
+      "osvaldo-fattori-1922",
+      "attilio-giovannini-1924",
+      "benito-lorenzi-1925"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "carlo-annovazzi-1925",
+      "omero-tognon-1924"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "us-triestina",
+    "players": [
+      "ivano-blason-1923"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "giampiero-boniperti-1928",
+      "giacomo-mari-1924",
+      "ermes-muccinelli-1927",
+      "carlo-parola-1921"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "torino-fc",
+    "players": [
+      "riccardo-carapellese-1922",
+      "giuseppe-moro-1921"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "lazio",
+    "players": [
+      "zeffiro-furiassi-1923",
+      "leandro-remondini-1917",
+      "lucidio-sentimenti-1920"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "augusto-magli-1923",
+      "egisto-pandolfini-1926"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "bologna-fc-1909",
+    "players": [
+      "gino-cappello-1920"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
   }
 ]

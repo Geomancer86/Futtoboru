@@ -6,5 +6,39 @@
     ],
     "ground": "san-mames-1913",
     "notes": "R-133: men the 1939-40 page names for this club (top scorers, as printed); not a squad list. Source: https://en.wikipedia.org/wiki/1939%E2%80%9340_La_Liga"
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "luigi-griffanti-1917",
+      "giorgio-da-costa-1920",
+      "carlo-piccardi-1919",
+      "giuseppe-bigogno-1909",
+      "mario-celoria-1911",
+      "giacinto-ellena-1914",
+      "arrigo-morselli-1911",
+      "gipo-poggi-1865",
+      "giuseppe-baldini-1922",
+      "romeo-menti-1919",
+      "giuliano-tagliasacchi-1914"
+    ],
+    "notes": "R-140: the XI printed for Fiorentina in the 1940 Coppa Italia final, 15 June 1940 (assigned by the scorer Celoria; see the event). Not the whole squad."
+  },
+  {
+    "club": "genoa-cfc",
+    "players": [
+      "carlo-ceresoli-1910",
+      "michele-borelli-1909",
+      "sergio-marchi-1920",
+      "giorgio-michelini-1917",
+      "vittorio-sardelli-1918",
+      "mario-genta-1912",
+      "giacomo-neri-1916",
+      "bruno-arcari-1915",
+      "sergio-bertoni-1915",
+      "elisio-gabardo-1911",
+      "tomas-garibaldi-1914"
+    ],
+    "notes": "R-140: the XI printed for Genova 1893 in the 1940 Coppa Italia final, 15 June 1940 (the other list on the page; see the event). Not the whole squad."
   }
 ]

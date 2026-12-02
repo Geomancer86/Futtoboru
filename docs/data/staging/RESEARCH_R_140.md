@@ -30,3 +30,17 @@ Every row: W+D+L = P and 2W+D = Pts, points non-increasing; goals for = goals ag
 1. Torino 1946-48 line-ups from match reports (Italian pages per season: "Torino Football Club 1946-1947" etc.) and the Primavera side of May 1949.
 2. Italy national team 1939-50 line-ups from the Italian federation or it.wikipedia per-match pages; the 1948 Olympic squad.
 3. Serie A 1950-51 to 1953-54 and the clubs missing a record (Atalanta, Como, Padova, Pro Patria, Palermo, Lucchese).
+
+## Fold (R-140, 2026-12-02)
+- `incoming/R-140/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 49 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 61 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1939-40/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1942-43/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1946-47/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1948-49/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1949-50/squads.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

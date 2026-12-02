@@ -34,5 +34,22 @@
     ],
     "ground": "turf-moor",
     "notes": "R-136: 1947 FA Cup final runners-up; manager Cliff Britton; Alan Brown captain; 2nd in the Second Division (58 points, promoted)."
+  },
+  {
+    "club": "torino-fc",
+    "ground": "stadio-filadelfia-turin",
+    "players": [
+      "aldo-ballarin-1922",
+      "virgilio-maroso-1925",
+      "mario-rigamonti-1922",
+      "giuseppe-grezar-1918",
+      "eusebio-castigliano-1921",
+      "romeo-menti-1919",
+      "valentino-mazzola-1919",
+      "pietro-ferraris-1912",
+      "ezio-loik-1919",
+      "guglielmo-gabetto-1916"
+    ],
+    "notes": "R-140: the ten Torino men the Grande Torino page lists as fielded by Italy v Hungary on 11 May 1947 (3-2, Turin). Not the whole squad; Sentimenti (Juventus) was the eleventh. The 1946-47 title side; Mazzola top scorer with 29."
   }
 ]

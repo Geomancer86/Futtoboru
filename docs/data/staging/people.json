@@ -147437,5 +147437,737 @@
     ],
     "notes": "R-138: Attacker of Vasco da Gama's 1947-48 side. Wikidata birth 1926-01-28; Vasco da Gama is in his club list.",
     "knownAs": "Maneca"
+  },
+  {
+    "id": "valerio-bacigalupo-1924",
+    "firstName": "Valerio",
+    "lastName": "Bacigalupo",
+    "born": "1924-02-12",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valerio_Bacigalupo"
+    ],
+    "notes": "R-140: Torino goalkeeper, killed at Superga 4 May 1949; birth 12 Feb 1924, Vado Ligure, from his en.wikipedia page (Wikidata SPARQL also lists 12 Mar 1924; the article date is staged). Savona 1942-43, Genoa 1944, Torino 1945-49, 5 caps for Italy 1947-49."
+  },
+  {
+    "id": "aldo-ballarin-1922",
+    "firstName": "Aldo",
+    "lastName": "Ballarin",
+    "born": "1922-01-10",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aldo_Ballarin"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Chioggia; Torino, Triestina, Venezia, Rovigo, Italy. Killed at Superga 4 May 1949."
+  },
+  {
+    "id": "dino-ballarin-1923",
+    "firstName": "Dino",
+    "lastName": "Ballarin",
+    "born": "1923-09-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dino_Ballarin"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Chioggia; Torino, Triestina and Veneto clubs. Killed at Superga 4 May 1949 (the Superga page lists him as a goalkeeper, the Italian page too)."
+  },
+  {
+    "id": "emile-bongiorni-1921",
+    "firstName": "Émile",
+    "lastName": "Bongiorni",
+    "born": "1921-03-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%89mile_Bongiorni"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Boulogne-Billancourt; played for France and Torino. Killed at Superga 4 May 1949. Nationality staged france (played for the French national side)."
+  },
+  {
+    "id": "eusebio-castigliano-1921",
+    "firstName": "Eusebio",
+    "lastName": "Castigliano",
+    "born": "1921-02-09",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eusebio_Castigliano"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Vercelli; Pro Vercelli, Spezia, Biellese, Torino, Italy. Killed at Superga 4 May 1949."
+  },
+  {
+    "id": "rubens-fadini-1927",
+    "firstName": "Rubens",
+    "lastName": "Fadini",
+    "born": "1927-06-10",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rubens_Fadini"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Jolanda di Savoia; Torino and Gallaratese. Killed at Superga 4 May 1949 aged 21."
+  },
+  {
+    "id": "guglielmo-gabetto-1916",
+    "firstName": "Guglielmo",
+    "lastName": "Gabetto",
+    "born": "1916-02-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guglielmo_Gabetto"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Turin; Juventus then Torino; Italy. Killed at Superga 4 May 1949."
+  },
+  {
+    "id": "ruggero-grava-1922",
+    "firstName": "Ruggero",
+    "lastName": "Grava",
+    "born": "1922-04-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roger_Grava"
+    ],
+    "notes": "R-140: birth 26 Apr 1922, Claut, from his en.wikipedia page (printed as Roger Grava): Amiens 1942-43, Nancy 1943, Bordeaux 1943-45, Roubaix-Tourcoing 1945-48, Torino 1948-49. Killed at Superga 4 May 1949. Wikidata SPARQL by exact label found no row."
+  },
+  {
+    "id": "giuseppe-grezar-1918",
+    "firstName": "Giuseppe",
+    "lastName": "Grezar",
+    "born": "1918-11-25",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giuseppe_Grezar"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Trieste; Triestina then Torino; Italy. Killed at Superga 4 May 1949."
+  },
+  {
+    "id": "ezio-loik-1919",
+    "firstName": "Ezio",
+    "lastName": "Loik",
+    "born": "1919-09-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ezio_Loik"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Fiume (Rijeka); Milan, Fiumana, Venezia, Torino; Italy. Killed at Superga 4 May 1949."
+  },
+  {
+    "id": "virgilio-maroso-1925",
+    "firstName": "Virgilio",
+    "lastName": "Maroso",
+    "born": "1925-06-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Virgilio_Maroso"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Marostica; Alessandria, Torino; Italy. Killed at Superga 4 May 1949."
+  },
+  {
+    "id": "danilo-martelli-1923",
+    "firstName": "Danilo",
+    "lastName": "Martelli",
+    "born": "1923-05-27",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Danilo_Martelli"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Castellucchio; Brescia then Torino. Killed at Superga 4 May 1949."
+  },
+  {
+    "id": "valentino-mazzola-1919",
+    "firstName": "Valentino",
+    "lastName": "Mazzola",
+    "born": "1919-01-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valentino_Mazzola"
+    ],
+    "notes": "R-140: born 26 Jan 1919, Cassano d'Adda (his en.wikipedia page; Wikidata SPARQL lists both 26 and 29 Jan 1919, the article date is staged). Venezia 1939-42, Torino 1942-49 (195 apps, 118 goals), 12 Italy caps, captain 1947-49; top scorer of Serie A 1946-47 with 29. Killed at Superga 4 May 1949 aged 30. Married Emilia Ranaldi 15 Mar 1942 (sons Sandro, born 1942, and Ferruccio, born 1945) and, 20 Apr 1949, Giuseppina Cutrone."
+  },
+  {
+    "id": "romeo-menti-1919",
+    "firstName": "Romeo",
+    "lastName": "Menti",
+    "born": "1919-09-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Romeo_Menti"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Vicenza; Vicenza, Fiorentina, Torino (and Juventus, Milan per the list); Italy. Killed at Superga 4 May 1949."
+  },
+  {
+    "id": "piero-operto-1926",
+    "firstName": "Piero",
+    "lastName": "Operto",
+    "born": "1926-12-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Piero_Operto"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Turin; Torino and Casale. Killed at Superga 4 May 1949 aged 22."
+  },
+  {
+    "id": "franco-ossola-1921",
+    "firstName": "Franco",
+    "lastName": "Ossola",
+    "born": "1921-08-23",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Franco_Ossola"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Varese; Varese then Torino (debut 4 Feb 1940 per the Grande Torino page). Killed at Superga 4 May 1949."
+  },
+  {
+    "id": "mario-rigamonti-1922",
+    "firstName": "Mario",
+    "lastName": "Rigamonti",
+    "born": "1922-12-17",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Rigamonti"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Brescia; Brescia, Lecco, Torino; Italy. Killed at Superga 4 May 1949."
+  },
+  {
+    "id": "julius-schubert-1922",
+    "firstName": "Július",
+    "lastName": "Schubert",
+    "born": "1922-12-12",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/J%C3%BAlius_Schubert"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Budapest, Slovak; Slovan Bratislava, Torino; played for Czechoslovakia (staged czech-republic, the pack convention for Czechoslovakia). Killed at Superga 4 May 1949."
+  },
+  {
+    "id": "lucidio-sentimenti-1920",
+    "firstName": "Lucidio",
+    "lastName": "Sentimenti",
+    "born": "1920-07-01",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucidio_Sentimenti"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Bomporto; Juventus, Lazio, Torino, Modena, Vicenza; Italy goalkeeper (also printed 1 Jul 1920 on the 1950 World Cup squads page)."
+  },
+  {
+    "id": "ferruccio-novo-1897",
+    "firstName": "Ferruccio",
+    "lastName": "Novo",
+    "born": "1897-03-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ferruccio_Novo"
+    ],
+    "notes": "R-140: born 22 Mar 1897, Turin; died 8 Apr 1974, Laigueglia; played his whole career for Torino; Torino president from 1939 (infobox 1939-1953); chairman of the Italy technical commission 1949-50 and head coach at the 1950 World Cup."
+  },
+  {
+    "id": "erno-egri-erbstein-1898",
+    "firstName": "Ernő",
+    "lastName": "Egri Erbstein",
+    "born": "1898-05-13",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ern%C5%91_Egri_Erbstein"
+    ],
+    "notes": "R-140: born 13 May 1898, Nagyvarad (Oradea), Austria-Hungary; died 4 May 1949, Superga. Torino manager 1938-39 and technical director 1946-49 (co-managed 1948-49 with Lievesley). Played for Budapesti AK, Hakoah Arad, Olympia Fiume, Vicenza, Husos. The Grande Torino page says he worked incognito under the racial laws."
+  },
+  {
+    "id": "leslie-lievesley-1911",
+    "firstName": "Leslie",
+    "lastName": "Lievesley",
+    "born": "1911-06-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leslie_Lievesley"
+    ],
+    "notes": "R-140: born 23 Jun 1911, Staveley, Derbyshire; died 4 May 1949, Superga. Played for Rossington Colliery, Doncaster Rovers, Manchester United 1931-32, Chesterfield, Torquay United, Crystal Palace; Torino youth coach 1947-48, first-team coach 1948-49, coach of Italy at the 1948 Olympics."
+  },
+  {
+    "id": "luigi-griffanti-1917",
+    "firstName": "Luigi",
+    "lastName": "Griffanti",
+    "born": "1917-04-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luigi_Griffanti"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Turbigo; Inter, Fiorentina, Torino, Venezia, Italy."
+  },
+  {
+    "id": "giorgio-da-costa-1920",
+    "firstName": "Giorgio",
+    "lastName": "Da Costa",
+    "born": "1920-10-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giorgio_Da_Costa"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Florence; Fiorentina, Siena, Forli."
+  },
+  {
+    "id": "carlo-piccardi-1919",
+    "firstName": "Carlo",
+    "lastName": "Piccardi",
+    "born": "1919-10-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlo_Piccardi"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Florence; Milan, Fiorentina, Atalanta."
+  },
+  {
+    "id": "giuseppe-bigogno-1909",
+    "firstName": "Giuseppe",
+    "lastName": "Bigogno",
+    "born": "1909-07-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giuseppe_Bigogno"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Albizzate; Fiorentina, Genoa, Legnano."
+  },
+  {
+    "id": "mario-celoria-1911",
+    "firstName": "Mario",
+    "lastName": "Celoria",
+    "born": "1911-08-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_Celoria"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Alessandria; Fiorentina, Alessandria, Biellese, Casale, Sampierdarenese."
+  },
+  {
+    "id": "giacinto-ellena-1914",
+    "firstName": "Giacinto",
+    "lastName": "Ellena",
+    "born": "1914-11-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giacinto_Ellena"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Turin; Milan, Fiorentina, Torino, Cesena, Alessandria, Legnano; named on the Grande Torino page as a Torino man and, with Janni and Sperone, as a helper of Novo in building the side."
+  },
+  {
+    "id": "arrigo-morselli-1911",
+    "firstName": "Arrigo",
+    "lastName": "Morselli",
+    "born": "1911-06-05",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arrigo_Morselli"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Modena; Milan, Fiorentina, Genoa, Brescia, Modena."
+  },
+  {
+    "id": "gipo-poggi-1865",
+    "firstName": "Gipo",
+    "lastName": "Poggi",
+    "born": "1865",
+    "country": "italy",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1940_Coppa_Italia_final"
+    ],
+    "notes": "R-140: printed Gipo Poggi in the 1940 Coppa Italia final line-up (midfielder). No birth read (his en.wikipedia page and a Wikidata row were not found), 1865 placeholder."
+  },
+  {
+    "id": "giuseppe-baldini-1922",
+    "firstName": "Giuseppe",
+    "lastName": "Baldini",
+    "born": "1922-03-11",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giuseppe_Baldini"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Russi; Inter, Sampdoria, Fiorentina, Genoa, Italy."
+  },
+  {
+    "id": "giuliano-tagliasacchi-1914",
+    "firstName": "Giuliano",
+    "lastName": "Tagliasacchi",
+    "born": "1914-02-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giuliano_Tagliasacchi"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Monsummano Terme; Fiorentina, Triestina, Como."
+  },
+  {
+    "id": "michele-borelli-1909",
+    "firstName": "Michele",
+    "lastName": "Borelli",
+    "born": "1909",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michele_Borelli"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) (printed 1 Jan 1909, the day-month is a Wikidata year-precision default, staged as the year only); born Alessandria; Genoa, Alessandria, Sampierdarenese, Ivrea."
+  },
+  {
+    "id": "sergio-marchi-1920",
+    "firstName": "Sergio",
+    "lastName": "Marchi",
+    "born": "1920-05-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sergio_Marchi"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Pisa; Inter, Genoa, Milan, Pisa, Gimnasia La Plata, Italy. Wikidata lists two men of the name, an Argentine born 1960; the Pisa-born man matches Genoa and Italy."
+  },
+  {
+    "id": "giorgio-michelini-1917",
+    "firstName": "Giorgio",
+    "lastName": "Michelini",
+    "born": "1917-01-18",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giorgio_Michelini"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Genoa; Fiorentina, Genoa, Brescia, Spezia, Cremonese."
+  },
+  {
+    "id": "vittorio-sardelli-1918",
+    "firstName": "Vittorio",
+    "lastName": "Sardelli",
+    "born": "1918-06-10",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vittorio_Sardelli"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Borgo Val di Taro; Genoa, Italy, Izola."
+  },
+  {
+    "id": "giacomo-neri-1916",
+    "firstName": "Giacomo",
+    "lastName": "Neri",
+    "born": "1916",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giacomo_Neri"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) (printed 1 Jan 1916, a year-precision default, staged as the year only); born Faenza; Inter, Juventus, Genoa, Pescara, Italy, Rimini, Livorno, Neuchatel Xamax. Not Ettore Neri (`ettore-neri-1896`)."
+  },
+  {
+    "id": "bruno-arcari-1915",
+    "firstName": "Bruno",
+    "lastName": "Arcari",
+    "born": "1915-11-15",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruno_Arcari_(footballer)"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Casalpusterlengo; Milan, Bologna, Genoa, Brescia, Livorno, Italy."
+  },
+  {
+    "id": "elisio-gabardo-1911",
+    "firstName": "Elisio",
+    "lastName": "Gabardo",
+    "born": "1911-07-01",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elisio_Gabardo"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Curitiba; Milan, Genoa, Palmeiras, Fluminense, Sampierdarenese. Printed in the line-up as Brazilian."
+  },
+  {
+    "id": "tomas-garibaldi-1914",
+    "firstName": "Tomás",
+    "lastName": "Garibaldi",
+    "born": "1914-04-08",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom%C3%A1s_Garibaldi"
+    ],
+    "notes": "R-140: Born date from the Wikidata SPARQL endpoint (query.wikidata.org, exact English label, club list matches) for this man; born Buenos Aires; Genoa, Boca Juniors, Talleres de Remedios de Escalada. Printed in the line-up as Argentine."
+  },
+  {
+    "id": "amedeo-amadei-1921",
+    "firstName": "Amedeo",
+    "lastName": "Amadei",
+    "born": "1921-07-26",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (FW, 6 caps at the time, club Internazionale); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "carlo-annovazzi-1925",
+    "firstName": "Carlo",
+    "lastName": "Annovazzi",
+    "born": "1925-05-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (DF, 10 caps at the time, club Milan); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "ivano-blason-1923",
+    "firstName": "Ivano",
+    "lastName": "Blason",
+    "born": "1923-05-24",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (DF, 0 caps at the time, club Triestina); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "giampiero-boniperti-1928",
+    "firstName": "Giampiero",
+    "lastName": "Boniperti",
+    "born": "1928-07-04",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (FW, 6 caps at the time, club Juventus); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "aldo-campatelli-1919",
+    "firstName": "Aldo",
+    "lastName": "Campatelli",
+    "born": "1919-04-07",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (FW, 6 caps at the time, club Internazionale); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "gino-cappello-1920",
+    "firstName": "Gino",
+    "lastName": "Cappello",
+    "born": "1920-06-02",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (FW, 3 caps at the time, club Bologna); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "emilio-caprile-1928",
+    "firstName": "Emilio",
+    "lastName": "Caprile",
+    "born": "1928-09-30",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (FW, 2 caps at the time, club Atalanta); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "riccardo-carapellese-1922",
+    "firstName": "Riccardo",
+    "lastName": "Carapellese",
+    "born": "1922-07-01",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (FW (captain), 11 caps at the time, club Torino); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "giuseppe-casari-1922",
+    "firstName": "Giuseppe",
+    "lastName": "Casari",
+    "born": "1922-04-10",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (GK, 2 caps at the time, club Atalanta); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "osvaldo-fattori-1922",
+    "firstName": "Osvaldo",
+    "lastName": "Fattori",
+    "born": "1922-06-22",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (DF, 3 caps at the time, club Internazionale); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "zeffiro-furiassi-1923",
+    "firstName": "Zeffiro",
+    "lastName": "Furiassi",
+    "born": "1923-01-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (DF, 0 caps at the time, club Lazio); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "attilio-giovannini-1924",
+    "firstName": "Attilio",
+    "lastName": "Giovannini",
+    "born": "1924-07-30",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (DF, 4 caps at the time, club Internazionale); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "benito-lorenzi-1925",
+    "firstName": "Benito",
+    "lastName": "Lorenzi",
+    "born": "1925-12-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (FW, 5 caps at the time, club Internazionale); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "augusto-magli-1923",
+    "firstName": "Augusto",
+    "lastName": "Magli",
+    "born": "1923-03-09",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (MF, 0 caps at the time, club Fiorentina); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "giacomo-mari-1924",
+    "firstName": "Giacomo",
+    "lastName": "Mari",
+    "born": "1924-10-17",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (MF, 3 caps at the time, club Juventus); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "giuseppe-moro-1921",
+    "firstName": "Giuseppe",
+    "lastName": "Moro",
+    "born": "1921-01-16",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (GK, 2 caps at the time, club Torino); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "ermes-muccinelli-1927",
+    "firstName": "Ermes",
+    "lastName": "Muccinelli",
+    "born": "1927-07-28",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (FW, 2 caps at the time, club Juventus); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "egisto-pandolfini-1926",
+    "firstName": "Egisto",
+    "lastName": "Pandolfini",
+    "born": "1926-02-19",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (FW, 0 caps at the time, club Fiorentina); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "carlo-parola-1921",
+    "firstName": "Carlo",
+    "lastName": "Parola",
+    "born": "1921-09-20",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (MF, 9 caps at the time, club Juventus); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "leandro-remondini-1917",
+    "firstName": "Leandro",
+    "lastName": "Remondini",
+    "born": "1917-11-17",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (MF, 0 caps at the time, club Lazio); birth as printed on the squads page (birth place not printed)."
+  },
+  {
+    "id": "omero-tognon-1924",
+    "firstName": "Omero",
+    "lastName": "Tognon",
+    "born": "1924-03-03",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-140: Italy 1950 World Cup squad (MF, 4 caps at the time, club Milan); birth as printed on the squads page (birth place not printed)."
   }
 ]
