@@ -1,0 +1,100 @@
+{
+  "club": {
+    "hamburger-sv": {
+      "hook": "The merger club that won the first of its German titles in 1923.",
+      "history": [
+        "Hamburger SV was formed on 2 June 1919 when SC Germania (1887), Hamburger SC 1888 and FC Falke Eppendorf, all weakened by the war, merged.",
+        "In 1922 it met 1. FC Nürnberg in the German final: the match in Berlin was abandoned after 189 minutes in darkness and the replay in Leipzig after Nürnberg had been reduced to seven men. The title was first given to Hamburg, which refused it, so there was no champion that year. In 1923 HSV beat Union Oberschöneweide 3-0 in Berlin to win its first title, and it lost the 1924 final to Nürnberg."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hamburger_SV",
+        "https://en.wikipedia.org/wiki/1922_German_football_championship",
+        "https://en.wikipedia.org/wiki/1923_German_football_championship"
+      ]
+    },
+    "fc-bayern-muenchen": {
+      "hook": "Eleven men who left a gymnastics club to play football in 1900.",
+      "history": [
+        "FC Bayern München was founded on 27 February 1900 by eleven members, led by Franz John, who left the gymnastics club MTV 1879 after its football department was refused entry to the German Football Association.",
+        "It won the Bavarian Kreisliga in 1910-11 and again in 1914, had more than 700 members by 1920, the most of any Munich club, and won its first Southern German championship in 1926."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Bayern_Munich"
+      ]
+    },
+    "borussia-dortmund": {
+      "hook": "Founded in a pub room in a quarrel with the priest.",
+      "history": [
+        "Borussia Dortmund was founded on 19 December 1909 by young men who had played for the Catholic Trinity Youth under the local priest and wanted to be independent. They met in a room of the pub Zum Wildschütz while Father Dewald was kept out at the door.",
+        "The name came from a Dortmund brewery's Borussia beer. The club first wore black and yellow stripes in 1913 and had only modest success in local leagues until the 1920s."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Borussia_Dortmund"
+      ]
+    },
+    "fc-schalke-04": {
+      "hook": "A schoolboys' club of 1904 that became the miners' club.",
+      "history": [
+        "Westfalia Schalke was founded on 4 May 1904 by high school students in red and yellow. It could not join the regional association and played among the 'wild' clubs, merged with the Schalker Turnverein 1877 in 1912, regained independence in 1915 and reunited with the gymnasts in 1919.",
+        "In 1924 the footballers left again, took the name FC Schalke 04 and adopted blue and white. They became the leading local side in 1925, playing the short passing game later called the Schalker Kreisel."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Schalke_04"
+      ]
+    },
+    "eintracht-frankfurt": {
+      "hook": "Two clubs of 1899 and a gymnastics club made one.",
+      "history": [
+        "Frankfurt's Victoria and Kickers clubs were both founded in 1899 and merged in May 1911 as Frankfurter FV, which won three Nordkreis titles in 1912-14.",
+        "In 1920 it joined the Turngemeinde von 1861 to form TuS Eintracht Frankfurt, won the Nordmain Kreisliga in 1919-20 and 1920-21 and has played at the Waldstadion since 1925."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eintracht_Frankfurt"
+      ]
+    },
+    "fsv-frankfurt": {
+      "hook": "The Frankfurt club that lost the 1925 final in extra time.",
+      "history": [
+        "FSV Frankfurt was founded on 20 August 1899 and won the Main Bezirksliga in 1924, 1925 and 1926.",
+        "In the 1925 German championship it beat Hamburger SV and Hertha BSC, both after extra time, then lost the final 1-0 to 1. FC Nürnberg at the Waldstadion, Ludwig Wieder scoring in the 108th minute."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FSV_Frankfurt",
+        "https://en.wikipedia.org/wiki/1925_German_football_championship"
+      ]
+    },
+    "sc-union-oberschoeneweide": {
+      "hook": "The Berlin works-district club that lost the 1923 final.",
+      "history": [
+        "The club that became SC Union Oberschöneweide grew from FC Olympia Oberschöneweide of 1906 and won the Berlin championship in 1920.",
+        "In the 1923 German championship it drew 0-0 and then beat Arminia Bielefeld 2-1, beat Fürth 2-1 in the semi-final and lost the final 3-0 to Hamburger SV at the Deutsches Stadion in front of 64,000."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SC_Union_06_Berlin",
+        "https://en.wikipedia.org/wiki/1923_German_football_championship"
+      ]
+    },
+    "bfc-vorwaerts-90": {
+      "hook": "The Berlin champion beaten 5-0 in the 1921 final.",
+      "history": [
+        "BFC Vorwärts 90 won the Brandenburg title in 1921 and in the German championship beat SC Stettin 2-1 and Duisburger SpV 2-1.",
+        "In the final at Düsseldorf on 12 June 1921 it lost 5-0 to 1. FC Nürnberg, who scored three goals through Luitpold Popp and two through Heinrich Träg."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1921_German_football_championship"
+      ]
+    },
+    "fc-wacker-muenchen": {
+      "hook": "The Munich club that was Southern champion in 1922.",
+      "history": [
+        "FC Wacker München traces back to FC Isaria München of 1903 in Laim. It became independent as FC Wacker in 1917 and won the Kreisliga Südbayern in 1921 and 1922.",
+        "In 1922 it won the Southern German championship, beat Arminia Bielefeld 5-0 in the national quarter-finals and lost 4-0 to Hamburger SV in the semi-final."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Wacker_M%C3%BCnchen",
+        "https://en.wikipedia.org/wiki/1922_German_football_championship"
+      ]
+    }
+  },
+  "person": {}
+}
