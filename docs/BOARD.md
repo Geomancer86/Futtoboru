@@ -14,7 +14,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS lane (D45): MD-02f watched-match stats: passes, pass %, fair charges (tally from action records; saved form T2) — PT1-12 | WORKSTATION | `ws/MD-02f` | 2026-12-02 |
 | WS fix: PT1-13 Continue hangs with no busy indicator | WORKSTATION | `ws/PT1-13-busy` | 2026-12-02 |
 | WS test: TEST-01 headless screen sweep: every in-game screen built at 1280x720 and 2560x1440 on a seeded game, no exception, nothing past an edge (D46) | WORKSTATION | `ws/TEST-01-sweep` | 2026-12-02 |
-| COM-01 a motion put to the committee, one a month; the vote shown by name (PARITY_GAPS_PLAN; ahead of a played season, placeholders) | BOOK3PRO | `b3/COM-01` | 2026-12-02 |
+| GATE-02a AI clubs raise and lower gate prices; holiday and cup prices (no season tickets: D25 keeps them out) (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/GATE-02a` | 2026-12-02 |
 | MOR-02 the unhappy man asks for his release or goes home, with his reason; answer by letter (PARITY_GAPS_PLAN) | BOOK3PRO | `b3/MOR-02` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 
