@@ -259,7 +259,17 @@ public final class Shortlists {
         if (club == null || pence <= 0) {
             return;
         }
-        BigDecimal money = pounds(pence);
+        receive(club, pounds(pence), now);
+    }
+
+    /**
+     * FIX-LEDGER: the same one-off income in pounds (a fine a man pays the club, DIS-01), booked as
+     * {@code otherIncome} on a {@link #ONE_OFF} record so the balance change is explained by the books.
+     */
+    public static void receive(Club club, BigDecimal money, LocalDateTime now) {
+        if (club == null || money == null || money.signum() <= 0) {
+            return;
+        }
         ClubExpenses e = new ClubExpenses(club.getId(), now, now, ONE_OFF);
         e.setOtherIncome(money);
         e.calculateTotal();

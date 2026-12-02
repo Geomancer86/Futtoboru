@@ -109,6 +109,8 @@ public class FinancesScreenTable extends VisTable {
         // BUG-09: the prize money and the members' subscriptions (season)
         plainRow(ledger, "finances_income_prize", club.getSeasonPrizeIncome());
         plainRow(ledger, "finances_income_subscriptions", seasonSubscriptions(club));
+        // FIX-LEDGER: one-off income (fines paid by the men, fees repaid, fees received)
+        plainRow(ledger, "finances_income_other", seasonOtherIncome(club));
         totalRow(ledger, LanguageModLoader.getValue("finances_total_income"), Money.format(club.getSeasonIncome()),
                 null, 3);
         this.add(ledger).left().pad(gap).row();
@@ -310,6 +312,18 @@ public class FinancesScreenTable extends VisTable {
         for (ClubExpenses e : club.getExpensesHistory()) {
             if (e != null && e.getPeriodStart() != null && !e.getPeriodStart().isBefore(seasonStart)) {
                 sum = sum.add(e.getSubscriptions());
+            }
+        }
+        return sum;
+    }
+
+    /** FIX-LEDGER: the season's one-off income (fines, retaining fees repaid, transfer fees), from the books */
+    private BigDecimal seasonOtherIncome(Club club) {
+        LocalDateTime seasonStart = getCurrentSeasonStart();
+        BigDecimal sum = BigDecimal.ZERO;
+        for (ClubExpenses e : club.getExpensesHistory()) {
+            if (e != null && e.getPeriodStart() != null && !e.getPeriodStart().isBefore(seasonStart)) {
+                sum = sum.add(e.getOtherIncome());
             }
         }
         return sum;

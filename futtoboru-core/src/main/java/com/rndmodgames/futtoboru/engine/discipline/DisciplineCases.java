@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.engine.morale.Spirits;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -252,10 +253,8 @@ public final class DisciplineCases {
         switch (a) {
             case FINE -> {
                 Spirits.fine(p);
-                BigDecimal fine = c.getFine() != null ? c.getFine() : BigDecimal.ZERO;
-                club.setClubBalance(club.getClubBalance().add(fine));
-                club.setSeasonIncome(club.getSeasonIncome().add(fine));
-                club.setMonthIncome(club.getMonthIncome().add(fine));
+                // FIX-LEDGER: the fine is booked as a one-off income (other income), never off the books
+                Shortlists.receive(club, c.getFine(), today);
             }
             case LEAVE_OUT -> {
                 p.setSuspendedUntil(nextMatchDay(club, today));
