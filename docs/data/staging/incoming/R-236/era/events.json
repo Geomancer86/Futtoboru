@@ -2887,5 +2887,649 @@
    "https://en.wikipedia.org/wiki/UEFA_Euro_1996"
   ],
   "notes": "R-236: UEFA Euro 1996 semi-final: France 0-0 Czech Republic after extra time, the Czech Republic won 6-5 on penalties (26 June 1996, Old Trafford, Manchester, 43,877; referee Leslie Mottram). No goals. The other semi-final (Germany v England) is not staged here. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1995-0604-serie-a-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-04",
+  "effective": "1995-06-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0604-serie-a-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Serie_A"
+  ],
+  "notes": "R-236: Serie A 1994-95 final table (pos club P W D L GF GA Pts), as printed: 1 Juventus 34 23 4 7 59 32 73; 2 Parma 34 18 9 7 51 31 63; 3 Lazio 34 19 6 9 69 34 63; 4 Milan 34 17 9 8 53 32 60; 5 Roma 34 16 11 7 46 25 59; 6 Internazionale 34 14 10 10 39 34 52; 7 Napoli 34 13 12 9 40 45 51; 8 Sampdoria 34 13 11 10 51 37 50; 9 Cagliari 34 13 10 11 40 39 49; 10 Fiorentina 34 12 11 11 61 57 47; 11 Torino 34 12 9 13 44 48 45; 12 Bari 34 12 8 14 40 43 44; 13 Cremonese 34 11 8 15 35 38 41; 14 Padova 34 12 4 18 37 58 40; 15 Genoa 34 10 10 14 34 49 40; 16 Foggia 34 8 10 16 32 50 34; 17 Reggiana 34 4 6 24 24 56 18; 18 Brescia 34 2 6 26 18 65 12. Champions Juventus (their 23rd title); Genoa, Foggia, Reggiana and Brescia relegated; top scorer Gabriel Batistuta (Fiorentina), 26 goals; the first Serie A season with three points for a win; Padova and Genoa finished level on 40 points and Padova won the relegation play-off 5-4 on penalties after a 1-1 draw (as printed). Season end 1995-06-04. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0512-serie-a-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-05-12",
+  "effective": "1996-05-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0512-serie-a-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Serie_A"
+  ],
+  "notes": "R-236: Serie A 1995-96 final table (pos club P W D L GF GA Pts), as printed: 1 Milan 34 21 10 3 60 24 73; 2 Juventus 34 19 8 7 58 35 65; 3 Lazio 34 17 8 9 66 38 59; 4 Fiorentina 34 17 8 9 53 41 59; 5 Roma 34 16 10 8 51 34 58; 6 Parma 34 16 10 8 44 31 58; 7 Internazionale 34 15 9 10 51 30 54; 8 Sampdoria 34 14 10 10 59 47 52; 9 Vicenza 34 13 10 11 36 37 49; 10 Cagliari 34 11 8 15 34 47 41; 11 Udinese 34 11 8 15 41 49 41; 12 Napoli 34 10 11 13 28 41 41; 13 Atalanta 34 11 6 17 38 50 39; 14 Piacenza 34 9 10 15 31 48 37; 15 Bari 34 8 8 18 49 71 32; 16 Torino 34 6 11 17 28 46 29; 17 Cremonese 34 5 12 17 37 57 27; 18 Padova 34 7 3 24 41 79 24. Champions Milan (their 15th title); Bari, Torino, Cremonese and Padova relegated; top scorers Igor Protti (Bari) and Giuseppe Signori (Lazio), 24 goals each. Season end 1996-05-12. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0601-serie-a-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-01",
+  "effective": "1997-06-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0601-serie-a-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Serie_A"
+  ],
+  "notes": "R-236: Serie A 1996-97 final table (pos club P W D L GF GA Pts), as printed: 1 Juventus 34 17 14 3 51 24 65; 2 Parma 34 18 9 7 41 26 63; 3 Internazionale 34 15 14 5 51 35 59; 4 Lazio 34 15 10 9 54 37 55; 5 Udinese 34 15 9 10 53 41 54; 6 Sampdoria 34 14 11 9 60 46 53; 7 Bologna 34 13 10 11 50 44 49; 8 Vicenza 34 12 11 11 43 38 47; 9 Fiorentina 34 10 15 9 46 41 45; 10 Atalanta 34 11 11 12 44 46 44; 11 Milan 34 11 10 13 43 45 43; 12 Roma 34 10 11 13 46 47 41; 13 Napoli 34 9 14 11 38 45 41; 14 Piacenza 34 7 16 11 29 45 37; 15 Cagliari 34 9 10 15 45 55 37; 16 Perugia 34 10 7 17 48 62 37; 17 Hellas Verona 34 6 9 19 38 64 27; 18 Reggiana 34 2 13 19 28 67 19. Champions Juventus (their 24th title, coach Marcello Lippi); Cagliari, Perugia, Hellas Verona and Reggiana relegated; top scorer Filippo Inzaghi (Atalanta), 24 goals. Season end 1997-06-01. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1998-0516-serie-a-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-05-16",
+  "effective": "1998-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "italy"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0516-serie-a-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Serie_A"
+  ],
+  "notes": "R-236: Serie A 1997-98 final table (pos club P W D L GF GA Pts), as printed: 1 Juventus 34 21 11 2 67 28 74; 2 Internazionale 34 21 6 7 62 27 69; 3 Udinese 34 19 7 8 62 40 64; 4 Roma 34 16 11 7 67 42 59; 5 Fiorentina 34 15 12 7 65 36 57; 6 Parma 34 15 12 7 55 39 57; 7 Lazio 34 16 8 10 53 30 56; 8 Bologna 34 12 12 10 55 46 48; 9 Sampdoria 34 13 9 12 52 55 48; 10 Milan 34 11 11 12 37 43 44; 11 Bari 34 10 8 16 30 45 38; 12 Piacenza 34 7 16 11 29 38 37; 13 Empoli 34 10 7 17 50 58 37; 14 Vicenza 34 9 9 16 36 61 36; 15 Brescia 34 9 8 17 45 63 35; 16 Atalanta 34 7 11 16 25 48 32; 17 Lecce 34 6 8 20 32 72 26; 18 Napoli 34 2 8 24 25 76 14. Champions Juventus (their 25th title); Brescia, Atalanta, Lecce and Napoli relegated; top scorer Oliver Bierhoff (Udinese), 27 goals. Season end 1998-05-16. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1995-0618-la-liga-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-18",
+  "effective": "1995-06-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0618-la-liga-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_La_Liga"
+  ],
+  "notes": "R-236: La Liga 1994-95 final table (pos club P W D L GF GA Pts), as printed: 1 Real Madrid 38 23 9 6 76 29 55; 2 Deportivo La Coruña 38 20 11 7 68 32 51; 3 Real Betis 38 15 16 7 46 25 46; 4 Barcelona 38 18 10 10 60 45 46; 5 Sevilla 38 16 11 11 55 41 43; 6 Espanyol 38 14 15 9 51 35 43; 7 Zaragoza 38 18 7 13 56 51 43; 8 Athletic Bilbao 38 16 10 12 39 42 42; 9 Oviedo 38 13 13 12 45 42 39; 10 Valencia 38 13 12 13 53 48 38; 11 Real Sociedad 38 12 14 12 56 44 38; 12 Racing Santander 38 13 10 15 42 47 36; 13 Celta Vigo 38 11 14 13 36 48 36; 14 Atlético Madrid 38 13 9 16 56 54 35; 15 Tenerife 38 13 9 16 57 57 35; 16 Compostela 38 11 12 15 44 56 34; 17 Albacete 38 10 14 14 44 61 34; 18 Sporting Gijón 38 8 12 18 42 67 28; 19 Valladolid 38 8 9 21 25 63 25; 20 Logroñés 38 2 9 27 15 79 13. Champions Real Madrid (their 26th title); Logrones relegated; top scorer Ivan Zamorano (Real Madrid), 28 goals; the last season with two points for a win. Season end 1995-06-18. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0526-la-liga-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-05-26",
+  "effective": "1996-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0526-la-liga-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_La_Liga"
+  ],
+  "notes": "R-236: La Liga 1995-96 final table (pos club P W D L GF GA Pts), as printed: 1 Atlético Madrid 42 26 9 7 75 32 87; 2 Valencia 42 26 5 11 77 51 83; 3 Barcelona 42 22 14 6 72 39 80; 4 Espanyol 42 20 14 8 63 36 74; 5 Tenerife 42 20 12 10 69 54 72; 6 Real Madrid 42 20 10 12 75 51 70; 7 Real Sociedad 42 17 12 13 62 53 63; 8 Real Betis 42 16 14 12 61 54 62; 9 Deportivo La Coruña 42 16 13 13 63 44 61; 10 Compostela 42 17 8 17 47 54 59; 11 Celta Vigo 42 12 16 14 49 51 52; 12 Sevilla 42 11 15 16 43 55 48; 13 Zaragoza 42 11 15 16 51 59 48; 14 Oviedo 42 12 12 18 48 67 48; 15 Athletic Bilbao 42 11 15 16 44 55 48; 16 Valladolid 42 11 14 17 57 62 47; 17 Racing Santander 42 11 14 17 47 69 47; 18 Sporting Gijón 42 13 7 22 51 60 46; 19 Rayo Vallecano 42 12 8 22 47 75 44; 20 Albacete 42 10 12 20 55 81 42; 21 Mérida 42 10 12 20 37 62 42; 22 Salamanca 42 8 9 25 53 82 33. Champions Atletico Madrid (their 9th title, the double with the Copa del Rey); Albacete, Merida and Salamanca relegated; top scorer Juan Antonio Pizzi (Tenerife), 31 goals; three points for a win from this season; the page mentions Sevilla and Celta relegated administratively for unpaid federation fees and then readmitted. Season end 1996-05-26. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0623-la-liga-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-23",
+  "effective": "1997-06-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0623-la-liga-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_La_Liga"
+  ],
+  "notes": "R-236: La Liga 1996-97 final table (pos club P W D L GF GA Pts), as printed: 1 Real Madrid 42 27 11 4 85 36 92; 2 Barcelona 42 28 6 8 102 48 90; 3 Deportivo La Coruña 42 21 14 7 57 30 77; 4 Real Betis 42 21 14 7 81 46 77; 5 Atlético Madrid 42 20 11 11 76 64 71; 6 Athletic Bilbao 42 16 16 10 72 57 64; 7 Valladolid 42 18 10 14 57 46 64; 8 Real Sociedad 42 18 9 15 50 47 63; 9 Tenerife 42 15 11 16 69 57 56; 10 Valencia 42 15 11 16 63 59 56; 11 Compostela 42 13 14 15 52 65 53; 12 Espanyol 42 14 9 19 51 57 51; 13 Racing Santander 42 11 17 14 52 54 50; 14 Zaragoza 42 12 14 16 58 66 50; 15 Sporting Gijón 42 13 11 18 45 63 50; 16 Celta Vigo 42 12 13 17 51 54 49; 17 Oviedo 42 12 12 18 49 65 48; 18 Rayo Vallecano 42 13 6 23 43 62 45; 19 Extremadura 42 11 11 20 35 64 44; 20 Sevilla 42 12 7 23 50 69 43; 21 Hércules 42 12 5 25 40 77 41; 22 Logroñés 42 9 6 27 33 85 33. Champions Real Madrid (their 27th title); Rayo Vallecano (lost the relegation play-off, played 25 and 29 June 1997), Extremadura, Sevilla, Hercules and Logrones relegated; top scorer Ronaldo (Barcelona), 34 goals; ties ordered by head-to-head results. Season end 1997-06-23. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1998-0516-la-liga-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-05-16",
+  "effective": "1998-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "spain"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0516-la-liga-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_La_Liga"
+  ],
+  "notes": "R-236: La Liga 1997-98 final table (pos club P W D L GF GA Pts), as printed: 1 Barcelona 38 23 5 10 78 56 74; 2 Athletic Bilbao 38 17 14 7 52 42 65; 3 Real Sociedad 38 16 15 7 60 37 63; 4 Real Madrid 38 17 12 9 63 45 63; 5 Mallorca 38 16 12 10 55 39 60; 6 Celta Vigo 38 17 9 12 54 47 60; 7 Atlético Madrid 38 16 12 10 79 56 60; 8 Real Betis 38 17 8 13 49 50 59; 9 Valencia 38 16 7 15 58 52 55; 10 Espanyol 38 12 17 9 44 31 53; 11 Valladolid 38 13 11 14 36 47 50; 12 Deportivo La Coruña 38 12 13 13 44 46 49; 13 Zaragoza 38 12 12 14 45 53 48; 14 Racing Santander 38 12 9 17 46 55 45; 15 Salamanca 38 12 9 17 46 46 45; 16 Tenerife 38 11 12 15 44 57 45; 17 Compostela 38 11 11 16 56 66 44; 18 Oviedo 38 9 13 16 36 51 40; 19 Mérida 38 9 12 17 33 53 39; 20 Sporting Gijón 38 2 7 29 31 80 13. Champions Barcelona (their 15th title); Compostela (relegation play-off), Merida and Sporting Gijon relegated; top scorer Christian Vieri (Atletico Madrid), 24 goals. Season end 1998-05-16. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1995-0617-bundesliga-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-06-17",
+  "effective": "1995-06-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0617-bundesliga-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Bundesliga"
+  ],
+  "notes": "R-236: Bundesliga 1994-95 final table (pos club P W D L GF GA Pts), as printed: 1 Borussia Dortmund 34 20 9 5 67 33 49; 2 Werder Bremen 34 20 8 6 70 39 48; 3 SC Freiburg 34 20 6 8 66 44 46; 4 1. FC Kaiserslautern 34 17 12 5 58 41 46; 5 Borussia Mönchengladbach 34 17 9 8 66 41 43; 6 Bayern Munich 34 15 13 6 55 41 43; 7 Bayer Leverkusen 34 13 10 11 62 51 36; 8 Karlsruher SC 34 11 14 9 51 47 36; 9 Eintracht Frankfurt 34 12 9 13 41 49 33; 10 1. FC Köln 34 11 10 13 54 54 32; 11 Schalke 04 34 10 11 13 48 54 31; 12 VfB Stuttgart 34 10 10 14 52 66 30; 13 Hamburger SV 34 10 9 15 43 50 29; 14 1860 Munich 34 8 11 15 41 57 27; 15 Bayer 05 Uerdingen 34 7 11 16 37 52 25; 16 VfL Bochum 34 9 4 21 43 67 22; 17 MSV Duisburg 34 6 8 20 31 64 20; 18 Dynamo Dresden 34 4 8 22 33 68 16. Champions Borussia Dortmund; VfL Bochum, MSV Duisburg and Dynamo Dresden relegated; top scorers Mario Basler and Heiko Herrlich, 20 goals each; two points for a win, the last season of that rule; the page notes the Eintracht Frankfurt v Bayern Munich match (2-5) was awarded 2-0 to Frankfurt. Season end 1995-06-17. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0518-bundesliga-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-05-18",
+  "effective": "1996-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0518-bundesliga-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Bundesliga"
+  ],
+  "notes": "R-236: Bundesliga 1995-96 final table (pos club P W D L GF GA Pts), as printed: 1 Borussia Dortmund 34 19 11 4 76 38 68; 2 Bayern Munich 34 19 5 10 66 46 62; 3 Schalke 04 34 14 14 6 45 36 56; 4 Borussia Mönchengladbach 34 15 8 11 52 51 53; 5 Hamburger SV 34 12 14 8 52 47 50; 6 Hansa Rostock 34 13 10 11 47 43 49; 7 Karlsruher SC 34 12 12 10 53 47 48; 8 1860 Munich 34 11 12 11 52 46 45; 9 Werder Bremen 34 10 14 10 39 42 44; 10 VfB Stuttgart 34 10 13 11 59 62 43; 11 SC Freiburg 34 11 9 14 30 41 42; 12 1. FC Köln 34 9 13 12 33 35 40; 13 Fortuna Düsseldorf 34 8 16 10 40 47 40; 14 Bayer Leverkusen 34 8 14 12 37 38 38; 15 FC St. Pauli 34 9 11 14 43 51 38; 16 1. FC Kaiserslautern 34 6 18 10 31 37 36; 17 Eintracht Frankfurt 34 7 11 16 43 68 32; 18 KFC Uerdingen 05 34 5 11 18 33 56 26. Champions Borussia Dortmund; 1. FC Kaiserslautern, Eintracht Frankfurt and KFC Uerdingen 05 relegated; top scorer Fredi Bobic (VfB Stuttgart), 17 goals; the first Bundesliga season with three points for a win. Season end 1996-05-18. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0531-bundesliga-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-05-31",
+  "effective": "1997-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0531-bundesliga-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Bundesliga"
+  ],
+  "notes": "R-236: Bundesliga 1996-97 final table (pos club P W D L GF GA Pts), as printed: 1 Bayern Munich 34 20 11 3 68 34 71; 2 Bayer Leverkusen 34 21 6 7 69 41 69; 3 Borussia Dortmund 34 19 6 9 63 41 63; 4 VfB Stuttgart 34 18 7 9 78 40 61; 5 VfL Bochum 34 14 11 9 54 51 53; 6 Karlsruher SC 34 13 10 11 55 44 49; 7 1860 Munich 34 13 10 11 56 56 49; 8 Werder Bremen 34 14 6 14 53 52 48; 9 MSV Duisburg 34 12 9 13 44 49 45; 10 1. FC Köln 34 13 5 16 62 62 44; 11 Borussia Mönchengladbach 34 12 7 15 46 48 43; 12 Schalke 04 34 11 10 13 35 40 43; 13 Hamburger SV 34 10 11 13 46 60 41; 14 Arminia Bielefeld 34 11 7 16 46 54 40; 15 Hansa Rostock 34 11 7 16 35 46 40; 16 Fortuna Düsseldorf 34 9 6 19 26 57 33; 17 SC Freiburg 34 8 5 21 43 67 29; 18 FC St. Pauli 34 7 6 21 32 69 27. Champions Bayern Munich (their 13th Bundesliga title, 14th German title); Fortuna Dusseldorf, SC Freiburg and FC St. Pauli relegated; top scorer Ulf Kirsten (Bayer Leverkusen), 22 goals. Season end 1997-05-31. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1998-0509-bundesliga-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-05-09",
+  "effective": "1998-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "germany"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0509-bundesliga-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Bundesliga"
+  ],
+  "notes": "R-236: Bundesliga 1997-98 final table (pos club P W D L GF GA Pts), as printed: 1 1. FC Kaiserslautern 34 19 11 4 63 39 68; 2 Bayern Munich 34 19 9 6 69 37 66; 3 Bayer Leverkusen 34 14 13 7 66 39 55; 4 VfB Stuttgart 34 14 10 10 55 49 52; 5 Schalke 04 34 13 13 8 38 32 52; 6 Hansa Rostock 34 14 9 11 54 46 51; 7 Werder Bremen 34 14 8 12 43 47 50; 8 MSV Duisburg 34 11 11 12 43 44 44; 9 Hamburger SV 34 11 11 12 38 46 44; 10 Borussia Dortmund 34 11 10 13 57 55 43; 11 Hertha BSC 34 12 7 15 41 53 43; 12 VfL Bochum 34 11 8 15 41 49 41; 13 1860 Munich 34 11 8 15 43 54 41; 14 VfL Wolfsburg 34 11 6 17 38 54 39; 15 Borussia Mönchengladbach 34 9 11 14 54 59 38; 16 Karlsruher SC 34 9 11 14 48 60 38; 17 1. FC Köln 34 10 6 18 49 64 36; 18 Arminia Bielefeld 34 8 8 18 43 56 32. Champions 1. FC Kaiserslautern (as a newly promoted side); Karlsruher SC, 1. FC Koln and Arminia Bielefeld relegated; top scorer Ulf Kirsten (Bayer Leverkusen), 22 goals. Season end 1998-05-09. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1995-0531-division-1-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-05-31",
+  "effective": "1995-05-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0531-division-1-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_French_Division_1"
+  ],
+  "notes": "R-236: Division 1 1994-95 final table (pos club P W D L GF GA Pts), as printed: 1 Nantes 38 21 16 1 71 34 79; 2 Lyon 38 19 12 7 56 38 69; 3 Paris Saint-Germain 38 20 7 11 58 41 67; 4 Auxerre 38 15 17 6 59 34 62; 5 Lens 38 15 14 9 48 44 59; 6 Monaco 38 15 12 11 60 39 57; 7 Bordeaux 38 16 9 13 52 47 57; 8 Metz 38 16 8 14 50 44 56; 9 Cannes 38 15 8 15 56 48 53; 10 Strasbourg 38 13 12 13 43 43 51; 11 Martigues 38 13 12 13 37 49 51; 12 Le Havre 38 12 13 13 46 49 49; 13 Rennes 38 12 12 14 53 55 48; 14 Lille 38 13 9 16 29 44 48; 15 Bastia 38 11 11 16 44 56 44; 16 Nice 38 11 10 17 39 52 43; 17 Montpellier 38 9 14 15 38 53 41; 18 Saint-Étienne 38 9 11 18 45 55 38; 19 Caen 38 10 6 22 38 58 36; 20 Sochaux 38 6 5 27 29 68 23. Champions Nantes (their 7th title, one defeat); Caen and Sochaux relegated (Saint-Etienne, 18th, was reprieved as the page says); top scorer Patrice Loko (Nantes), 22 goals; three points for a win (the figures show it). Season end 1995-05-31. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0518-division-1-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-05-18",
+  "effective": "1996-05-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0518-division-1-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_French_Division_1"
+  ],
+  "notes": "R-236: Division 1 1995-96 final table (pos club P W D L GF GA Pts), as printed: 1 Auxerre 38 22 6 10 66 30 72; 2 Paris Saint-Germain 38 19 11 8 65 36 68; 3 Monaco 38 19 11 8 64 39 68; 4 Metz 38 18 11 9 42 30 65; 5 Lens 38 16 15 7 45 31 63; 6 Montpellier 38 17 9 12 51 40 60; 7 Nantes 38 14 13 11 44 42 55; 8 Rennes 38 13 15 10 44 41 54; 9 Strasbourg 38 14 12 12 46 44 54; 10 Guingamp 38 13 14 11 34 33 53; 11 Lyon 38 10 18 10 41 41 48; 12 Nice 38 12 9 17 37 44 45; 13 Le Havre 38 11 12 15 33 45 45; 14 Cannes 38 12 8 18 45 51 44; 15 Bastia 38 12 8 18 45 55 44; 16 Bordeaux 38 11 9 18 44 52 42; 17 Lille 38 9 12 17 27 50 39; 18 Gueugnon 38 8 14 16 27 46 38; 19 Saint-Étienne 38 6 16 16 36 59 34; 20 Martigues 38 9 7 22 31 58 34. Champions Auxerre; Gueugnon, Saint-Etienne and Martigues relegated; top scorer Sonny Anderson (Monaco), 21 goals. Season end 1996-05-18. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0524-division-1-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-05-24",
+  "effective": "1997-05-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0524-division-1-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_French_Division_1"
+  ],
+  "notes": "R-236: Division 1 1996-97 final table (pos club P W D L GF GA Pts), as printed: 1 Monaco 38 23 10 5 69 30 79; 2 Paris Saint-Germain 38 18 13 7 57 31 67; 3 Nantes 38 16 16 6 61 32 64; 4 Bordeaux 38 16 15 7 59 42 63; 5 Metz 38 17 11 10 40 30 62; 6 Auxerre 38 17 10 11 49 32 61; 7 Bastia 38 17 10 11 54 47 61; 8 Lyon 38 16 12 10 59 50 60; 9 Strasbourg 38 19 3 16 52 49 60; 10 Montpellier 38 12 15 11 40 40 51; 11 Marseille 38 12 13 13 43 48 49; 12 Guingamp 38 11 13 14 32 36 46; 13 Lens 38 12 9 17 40 52 45; 14 Le Havre 38 10 13 15 34 43 43; 15 Cannes 38 9 14 15 25 41 41; 16 Rennes 38 10 10 18 40 58 40; 17 Caen 38 7 16 15 35 46 37; 18 Nancy 38 9 10 19 33 51 37; 19 Lille 38 8 11 19 32 58 35; 20 Nice 38 5 8 25 30 68 23. Champions Monaco (their 6th title); Caen, Nancy, Lille and Nice relegated; top scorer Stephane Guivarc'h (Rennes), 22 goals. Season end 1997-05-24. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1998-0509-division-1-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-05-09",
+  "effective": "1998-05-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "france"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0509-division-1-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_French_Division_1"
+  ],
+  "notes": "R-236: Division 1 1997-98 final table (pos club P W D L GF GA Pts), as printed: 1 Lens 34 21 5 8 55 30 68; 2 Metz 34 20 8 6 48 28 68; 3 Monaco 34 18 5 11 51 33 59; 4 Marseille 34 16 9 9 47 27 57; 5 Bordeaux 34 15 11 8 49 41 56; 6 Lyon 34 16 5 13 39 37 53; 7 Auxerre 34 14 9 11 55 45 51; 8 Paris Saint-Germain 34 14 8 12 43 35 50; 9 Bastia 34 13 11 10 36 31 50; 10 Le Havre 34 10 14 10 38 35 44; 11 Nantes 34 11 8 15 35 41 41; 12 Montpellier 34 10 11 13 32 42 41; 13 Strasbourg 34 9 10 15 39 43 37; 14 Rennes 34 9 9 16 36 48 36; 15 Toulouse 34 9 9 16 26 46 36; 16 Guingamp 34 9 8 17 30 42 35; 17 Châteauroux 34 8 7 19 31 59 31; 18 Cannes 34 7 7 20 32 59 28. Champions Lens (their first title), level with Metz on 68 points; Guingamp, Chateauroux and Cannes relegated; top scorer Stephane Guivarc'h (Auxerre), 21 goals; 34-match season (18 clubs). Season end 1998-05-09. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1995-0531-eredivisie-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-05-31",
+  "effective": "1995-05-31",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0531-eredivisie-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Eredivisie"
+  ],
+  "notes": "R-236: Eredivisie 1994-95 final table (pos club P W D L GF GA Pts), as printed: 1 Ajax 34 27 7 0 106 28 61; 2 Roda JC 34 22 10 2 70 28 54; 3 PSV 34 20 7 7 85 46 47; 4 Feyenoord 34 19 5 10 66 56 43; 5 FC Twente 34 17 8 9 66 50 42; 6 Vitesse Arnhem 34 14 12 8 55 44 40; 7 Willem II 34 13 8 13 44 48 34; 8 RKC Waalwijk 34 11 11 12 46 49 33; 9 sc Heerenveen 34 12 6 16 47 60 30; 10 NAC Breda 34 11 7 16 54 60 29; 11 FC Volendam 34 8 13 13 37 55 29; 12 FC Utrecht 34 8 11 15 43 60 27; 13 FC Groningen 34 8 10 16 49 64 26; 14 Sparta Rotterdam 34 8 10 16 42 58 26; 15 NEC 34 9 7 18 48 60 25; 16 MVV 34 7 9 18 41 71 23; 17 Go Ahead Eagles 34 7 9 18 42 77 23; 18 Dordrecht'90 34 5 10 19 40 67 20. Champions Ajax (their 25th title), unbeaten in the league; MVV and Dordrecht'90 relegated; top scorer Ronaldo (PSV), 30 goals; two points for a win, the last season of that rule; the season-end date is not printed. Season end 1995-05-31 (month only). Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0505-eredivisie-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-05-05",
+  "effective": "1996-05-05",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0505-eredivisie-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Eredivisie"
+  ],
+  "notes": "R-236: Eredivisie 1995-96 final table (pos club P W D L GF GA Pts), as printed: 1 Ajax 34 26 5 3 97 24 83; 2 PSV 34 24 5 5 97 25 77; 3 Feyenoord 34 18 9 7 66 36 63; 4 Roda JC 34 15 12 7 51 35 57; 5 Vitesse Arnhem 34 15 8 11 48 44 53; 6 Sparta Rotterdam 34 14 11 9 53 53 53; 7 sc Heerenveen 34 14 11 9 66 68 53; 8 NAC Breda 34 14 10 10 58 44 52; 9 FC Groningen 34 12 13 9 48 45 49; 10 FC Twente 34 14 6 14 46 55 48; 11 RKC Waalwijk 34 11 11 12 44 44 44; 12 Willem II 34 9 12 13 53 59 39; 13 Fortuna Sittard 34 6 13 15 27 54 31; 14 De Graafschap 34 6 11 17 37 66 29; 15 FC Utrecht 34 6 10 18 27 59 28; 16 FC Volendam 34 6 9 19 29 65 27; 17 NEC 34 6 7 21 33 73 25; 18 Go Ahead Eagles 34 5 7 22 40 71 22. Champions Ajax (their 26th title); Go Ahead Eagles relegated; top scorer Luc Nilis (PSV), 21 goals; three points for a win from this season. Season end 1996-05-05. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0601-eredivisie-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-01",
+  "effective": "1997-06-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0601-eredivisie-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Eredivisie"
+  ],
+  "notes": "R-236: Eredivisie 1996-97 final table (pos club P W D L GF GA Pts), as printed: 1 PSV 34 24 5 5 90 26 77; 2 Feyenoord 34 22 7 5 67 34 73; 3 FC Twente 34 20 5 9 60 33 65; 4 Ajax 34 17 10 7 55 31 61; 5 Vitesse 34 15 10 9 53 41 55; 6 Roda JC 34 16 7 11 56 47 55; 7 SC Heerenveen 34 13 11 10 58 47 50; 8 De Graafschap 34 13 6 15 52 55 45; 9 NAC 34 10 10 14 41 54 40; 10 FC Groningen 34 9 12 13 43 56 39; 11 Fortuna Sittard 34 9 12 13 36 52 39; 12 FC Utrecht 34 8 14 12 42 52 38; 13 Sparta 34 11 5 18 40 56 38; 14 FC Volendam 34 9 11 14 36 55 38; 15 Willem II 34 9 8 17 34 51 35; 16 RKC Waalwijk 34 9 7 18 39 61 34; 17 NEC 34 7 11 16 35 61 32; 18 AZ 34 6 7 21 27 52 25. Champions PSV (their 14th title); AZ relegated; top scorer Luc Nilis, 21 goals. Season end 1997-06-01. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1998-0510-eredivisie-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-05-10",
+  "effective": "1998-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "netherlands"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0510-eredivisie-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Eredivisie"
+  ],
+  "notes": "R-236: Eredivisie 1997-98 final table (pos club P W D L GF GA Pts), as printed: 1 Ajax 34 29 2 3 112 22 89; 2 PSV 34 21 9 4 95 44 72; 3 Vitesse Arnhem 34 21 7 6 85 48 70; 4 Feyenoord 34 18 7 9 62 40 61; 5 Willem II 34 17 4 13 66 58 55; 6 SC Heerenveen 34 16 7 11 56 59 55; 7 Fortuna Sittard 34 14 6 14 51 53 48; 8 NEC 34 14 2 18 40 57 44; 9 FC Twente 34 11 10 13 41 42 43; 10 FC Utrecht 34 13 4 17 56 64 43; 11 De Graafschap 34 11 9 14 45 49 42; 12 NAC 34 12 6 16 41 49 42; 13 Sparta Rotterdam 34 10 11 13 50 59 41; 14 Roda JC 34 10 8 16 44 45 38; 15 MVV 34 9 5 20 35 75 32; 16 RKC Waalwijk 34 8 7 19 48 71 31; 17 FC Groningen 34 7 10 17 42 65 31; 18 FC Volendam 34 5 6 23 33 102 21. Champions Ajax (their 27th title); FC Groningen and FC Volendam relegated; top scorer Nikos Machlas, 34 goals. Season end 1998-05-10. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1995-0528-primeira-divisao-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-05-28",
+  "effective": "1995-05-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0528-primeira-divisao-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Primeira_Divis%C3%A3o"
+  ],
+  "notes": "R-236: Primeira Divisao 1994-95 final table (pos club P W D L GF GA Pts), as printed: 1 Porto 34 29 4 1 73 15 62; 2 Sporting CP 34 23 9 2 59 21 55; 3 Benfica 34 21 5 8 61 28 47; 4 Vitória de Guimarães 34 16 10 8 54 43 42; 5 Farense 34 16 5 13 44 38 37; 6 União de Leiria 34 13 10 11 41 44 36; 7 Marítimo 34 12 11 11 41 45 35; 8 Tirsense 34 14 6 14 35 34 34; 9 Boavista 34 12 8 14 40 49 32; 10 Braga 34 11 10 13 34 42 32; 11 Salgueiros 34 11 7 16 43 50 29; 12 Belenenses 34 10 7 17 30 39 27; 13 Gil Vicente 34 7 13 14 30 40 27; 14 Chaves 34 10 7 17 33 49 27; 15 Estrela da Amadora 34 6 14 14 27 40 26; 16 União da Madeira 34 7 10 17 30 54 24; 17 Beira-Mar 34 8 5 21 33 54 21; 18 Vitória de Setúbal 34 3 13 18 25 45 19. Champions Porto; Uniao da Madeira, Beira-Mar and Vitoria de Setubal relegated; top scorer Hassan (Farense), 21 goals; two points for a win, the last season of that rule. Season end 1995-05-28. Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against): DEFECTS left as printed: GF!=GA. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0512-primeira-divisao-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-05-12",
+  "effective": "1996-05-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0512-primeira-divisao-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Primeira_Divis%C3%A3o"
+  ],
+  "notes": "R-236: Primeira Divisao 1995-96 final table (pos club P W D L GF GA Pts), as printed: 1 Porto 34 26 6 2 84 20 84; 2 Benfica 34 22 7 5 56 25 73; 3 Sporting CP 34 19 10 5 69 27 67; 4 Boavista 34 19 8 7 59 28 65; 5 Vitória de Guimarães 34 19 5 10 55 39 62; 6 Belenenses 34 14 9 11 53 33 51; 7 União de Leiria 34 14 5 15 38 50 47; 8 Braga 34 12 9 13 44 47 45; 9 Marítimo 34 12 7 15 39 53 43; 10 Farense 34 10 6 18 36 45 36; 11 Gil Vicente 34 9 9 16 31 49 36; 12 Salgueiros 34 7 15 12 39 49 36; 13 Estrela da Amadora 34 7 14 13 35 50 35; 14 Leça 34 9 7 18 29 55 34; 15 Chaves 34 9 7 18 38 56 34; 16 Felgueiras 34 8 9 17 29 47 33; 17 Campomaiorense 34 10 3 21 32 69 33; 18 Tirsense 34 7 10 17 30 53 31. Champions Porto; Felgueiras, Campomaiorense and Tirsense relegated; top scorer Domingos (Porto), 25 goals; three points for a win from this season. Season end 1996-05-12. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): DEFECTS left as printed: GF!=GA. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0615-primeira-divisao-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-06-15",
+  "effective": "1997-06-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0615-primeira-divisao-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Primeira_Divis%C3%A3o"
+  ],
+  "notes": "R-236: Primeira Divisao 1996-97 final table (pos club P W D L GF GA Pts), as printed: 1 Porto 34 27 4 3 80 24 85; 2 Sporting CP 34 22 6 6 55 19 72; 3 Benfica 34 17 7 10 49 30 58; 4 Braga 34 15 10 9 39 40 55; 5 Vitória de Guimarães 34 15 8 11 51 46 53; 6 Salgueiros 34 14 10 10 49 48 52; 7 Boavista 34 12 13 9 62 39 49; 8 Marítimo 34 13 8 13 39 38 47; 9 Estrela da Amadora 34 12 11 11 39 38 47; 10 Chaves 34 12 10 12 39 45 46; 11 Farense 34 10 12 12 34 34 42; 12 Vitória de Setúbal 34 10 10 14 38 42 40; 13 Belenenses 34 10 10 14 37 50 40; 14 Leça 34 9 9 16 33 42 36; 15 Rio Ave 34 8 11 15 35 42 35; 16 Espinho 34 9 6 19 27 56 33; 17 União de Leiria 34 8 6 20 25 53 30; 18 Gil Vicente 34 4 7 23 29 74 19. Champions Porto; Espinho, Uniao de Leiria and Gil Vicente relegated; top scorer Mario Jardel, 30 goals. Season end 1997-06-15. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1998-0517-primeira-divisao-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-05-17",
+  "effective": "1998-05-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0517-primeira-divisao-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Primeira_Divis%C3%A3o"
+  ],
+  "notes": "R-236: Primeira Divisao 1997-98 final table (pos club P W D L GF GA Pts), as printed: 1 Porto 34 24 5 5 75 38 77; 2 Benfica 34 20 8 6 62 29 68; 3 Vitória de Guimarães 34 17 8 9 42 25 59; 4 Sporting CP 34 15 11 8 45 33 56; 5 Marítimo 34 16 8 10 44 35 56; 6 Boavista 34 15 10 9 54 31 55; 7 Estrela da Amadora 34 14 8 12 42 41 50; 8 Salgueiros 34 13 10 11 48 44 49; 9 Rio Ave 34 12 10 12 43 43 46; 10 Braga 34 11 12 11 48 49 45; 11 Campomaiorense 34 11 7 16 53 58 40; 12 Leça 34 10 8 16 29 52 38; 13 Vitória de Setúbal 34 10 7 17 38 43 37; 14 Farense 34 8 13 13 41 50 37; 15 Académica 34 8 12 14 27 41 36; 16 Chaves 34 10 5 19 31 55 35; 17 Varzim 34 6 11 17 26 51 29; 18 Belenenses 34 5 9 20 22 52 24. Champions Porto (their 17th title); Leca (the table notes it was demoted administratively), Varzim and Belenenses relegated; top scorer Mario Jardel (Porto), 26 goals. Season end 1998-05-17. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1995-0531-belgian-first-division-1994-95-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1995-05-31",
+  "effective": "1995-05-31",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1995-0531-belgian-first-division-1994-95-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1994%E2%80%9395_Belgian_First_Division"
+  ],
+  "notes": "R-236: Belgian First Division 1994-95 final table (pos club P W D L GF GA Pts), as printed: 1 Anderlecht 34 23 6 5 80 31 52; 2 Standard Liège 34 21 9 4 52 23 51; 3 Club Brugge 34 21 7 6 68 31 49; 4 Eendracht Aalst 34 14 11 9 63 57 39; 5 Lierse 34 14 9 11 52 52 37; 6 Germinal Beerschot 34 12 13 9 57 39 37; 7 Lommel 34 13 9 12 44 41 35; 8 Sint-Truidense 34 11 13 10 34 35 35; 9 Seraing 34 12 10 12 53 45 34; 10 Beveren 34 10 12 12 40 46 32; 11 Mechelen 34 11 9 14 41 46 31; 12 Molenbeek 34 10 11 13 34 41 31; 13 Charleroi 34 10 11 13 33 43 31; 14 Gent 34 11 8 15 41 53 30; 15 Cercle Brugge 34 9 10 15 43 52 28; 16 Royal Antwerp 34 8 8 18 40 56 24; 17 Oostende 34 5 9 20 34 81 19; 18 RFC de Liège 34 5 7 22 35 72 17. Champions Anderlecht; Oostende and RFC de Liege relegated; top scorer Aurelio Vidmar (Standard Liege), 22 goals; two points for a win, the last season of that rule; the season-end date is not stated. Season end 1995-05-31 (month only). Table checked in code (W+D+L = games, points = 2W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1996-0531-belgian-first-division-1995-96-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1996-05-31",
+  "effective": "1996-05-31",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1996-0531-belgian-first-division-1995-96-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1995%E2%80%9396_Belgian_First_Division"
+  ],
+  "notes": "R-236: Belgian First Division 1995-96 final table (pos club P W D L GF GA Pts), as printed: 1 Club Brugge 34 25 6 3 83 30 81; 2 Anderlecht 34 22 5 7 83 37 71; 3 Germinal Ekeren 34 15 8 11 53 37 53; 4 Molenbeek 34 13 14 7 43 29 53; 5 Lierse 34 14 10 10 54 45 52; 6 Standard Liège 34 13 12 9 51 46 51; 7 Charleroi 34 13 11 10 59 53 50; 8 Cercle Brugge 34 13 10 11 51 47 49; 9 Lommel 34 14 6 14 40 45 48; 10 Mechelen 34 12 8 14 40 46 44; 11 Harelbeke 34 13 4 17 40 48 43; 12 Eendracht Aalst 34 11 9 14 51 58 42; 13 Royal Antwerp 34 11 9 14 38 46 42; 14 Gent 34 10 11 13 39 49 41; 15 Sint-Truiden 34 11 7 16 42 60 40; 16 Seraing 34 8 5 21 35 75 29; 17 Beveren 34 6 9 19 38 57 27; 18 Waregem 34 4 9 21 30 70 21. Champions Club Brugge; Seraing, Beveren and Waregem relegated; top scorer Mario Stanic (Club Brugge), 20 goals; the season-end date is not printed; three points for a win (the totals show it). Season end 1996-05-31 (month only). Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): DEFECTS left as printed: GF!=GA, W!=L. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1997-0531-belgian-first-division-1996-97-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1997-05-31",
+  "effective": "1997-05-31",
+  "dateCertainty": "month",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1997-0531-belgian-first-division-1996-97-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1996%E2%80%9397_Belgian_First_Division"
+  ],
+  "notes": "R-236: Belgian First Division 1996-97 final table (pos club P W D L GF GA Pts), as printed: 1 Lierse 34 21 10 3 70 38 73; 2 Club Brugge 34 22 5 7 69 34 71; 3 Mouscron 34 17 10 7 60 38 61; 4 Anderlecht 34 16 10 8 59 36 58; 5 Lommel 34 16 9 9 50 48 57; 6 Royal Antwerp 34 16 5 13 51 49 53; 7 Standard Liège 34 16 2 16 55 55 50; 8 Genk 34 13 9 12 49 43 48; 9 Zuid-West-Vlaanderen 34 12 11 11 50 42 47; 10 Germinal Beerschot 34 13 7 14 56 57 46; 11 Sint-Truidense 34 10 9 15 46 56 39; 12 Lokeren 34 10 8 16 41 57 38; 13 Charleroi 34 10 7 17 44 58 37; 14 Gent 34 10 6 18 44 58 36; 15 Eendracht Aalst 34 8 12 14 44 55 36; 16 Molenbeek 34 8 11 15 32 43 35; 17 Mechelen 34 7 10 17 33 55 31; 18 Cercle Brugge 34 6 9 19 36 67 27. Champions Lierse; Mechelen and Cercle Brugge relegated; top scorer and season-end date not printed. Season end 1997-05-31 (month only). Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+ },
+ {
+  "id": "press-1998-0510-belgian-first-division-1997-98-table",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1998-05-10",
+  "effective": "1998-05-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1998-0510-belgian-first-division-1997-98-table",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1997%E2%80%9398_Belgian_First_Division"
+  ],
+  "notes": "R-236: Belgian First Division 1997-98 final table (pos club P W D L GF GA Pts), as printed: 1 Club Brugge 34 26 6 2 78 29 84; 2 Genk 34 20 6 8 65 40 66; 3 Germinal Beerschot 34 17 7 10 60 48 58; 4 Anderlecht 34 16 9 9 53 37 57; 5 Harelbeke 34 15 10 9 50 31 55; 6 Lokeren 34 16 4 14 68 68 52; 7 Lierse 34 14 8 12 54 45 50; 8 Gent 34 11 14 9 50 44 47; 9 Standard Liège 34 11 10 13 53 50 43; 10 Mouscron 34 11 8 15 39 45 41; 11 Lommel 34 10 11 13 46 50 41; 12 Westerlo 34 9 14 11 52 56 41; 13 Charleroi 34 9 12 13 46 57 39; 14 Sint-Truidense 34 8 13 13 32 45 37; 15 Eendracht Aalst 34 9 9 16 51 66 36; 16 Beveren 34 7 11 16 30 48 32; 17 Molenbeek 34 8 7 19 39 74 31; 18 Royal Antwerp 34 6 7 21 38 71 25. Champions Club Brugge; Molenbeek and Royal Antwerp relegated; top scorer Branko Strupar (Racing Genk), 22 goals. Season end 1998-05-10. Table checked in code (W+D+L = games, points = 3W+D, points in order, wins = losses, goals for = goals against): no defects. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
  }
 ]
