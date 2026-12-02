@@ -242,6 +242,27 @@ public class ContractManager {
         c.setOfferSentDate(null);
     }
 
+    /**
+     * RET-02c: "Follow the trainer" / "Follow the committee" on the open list: every undecided man of the club gets
+     * that voice's choice as a draft (nothing is sent). Nothing changes outside 16-30 April.
+     *
+     * @param trainer true = the trainer's advice, false = the committee's (its 1 May decision)
+     * @return the men it retained and let go
+     */
+    public FollowAdvice.Result followAdvice(Club club, boolean trainer) {
+        SaveGame g = game();
+        if (club == null || g == null || !isRetainedListOpen()) {
+            return new FollowAdvice.Result(List.of(), List.of());
+        }
+        int season = runningSeason(g);
+        LocalDate day = g.getGameDate().toLocalDate();
+        if (!trainer) {
+            return FollowAdvice.applyCommittee(CommitteeView.of(g, random(), club, endingOf(club, season), season, day));
+        }
+        return FollowAdvice.apply(RetainedAdvice.forClub(g, random(), club, season, day), true,
+                bandOf(club, season + 1), day);
+    }
+
     /** @return true when the terms are with the man and he has not answered yet */
     public static boolean isSentAndWaiting(PlayerContract c) {
         return c.getOfferSentDate() != null && c.getAnswer() == null;

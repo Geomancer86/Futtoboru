@@ -5,7 +5,9 @@ import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
+import java.util.IdentityHashMap;
 import java.util.List;
+import java.util.Map;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.Actor;
@@ -22,10 +24,17 @@ import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ContractType;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.engine.contracts.AdviceWords;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.contracts.FollowAdvice;
+import com.rndmodgames.futtoboru.engine.contracts.RetainedAdvice;
 import com.rndmodgames.futtoboru.engine.contracts.RetainedListState;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
+import com.rndmodgames.futtoboru.engine.recruitment.Perception;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
 import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -41,6 +50,10 @@ import com.rndmodgames.localization.LanguageModLoader;
  * sends them; each man answers by letter the next day, and a man who declined can be offered more until 30 April.
  * Undecided men are decided by the committee at the 1 May rollover ({@link ContractManager}). Outside 16-30 April
  * (RET-02a, {@link RetainedListState}) the screen is "The men on our books": a banner and a read-only register.
+ * RET-02c: under each man, what the trainer and the committee advise and why ({@link RetainedAdvice}, in words by
+ * {@link AdviceWords}), marked where they disagree; the trainer's word on his quality in words and stars (D46); and
+ * the two bulk presses "Follow the trainer" / "Follow the committee" ({@link FollowAdvice}). The closed register shows
+ * the trainer's word only.
  */
 public class RetainedListScreenTable extends VisTable {
 
@@ -49,6 +62,11 @@ public class RetainedListScreenTable extends VisTable {
     private Club currentClub;
     private final VisTable rows = new VisTable(true);
     private final VisLabel statusLabel = new VisLabel();
+    /** RET-02c: the advice on each man of the list, by contract, for the build under way */
+    private final Map<PlayerContract, RetainedAdvice.Advice> advice = new IdentityHashMap<>();
+    private ClubJudges judges;
+    /** the advice reasons a voice shows (the design: one or two) */
+    static final int REASONS_SHOWN = 2;
 
     public RetainedListScreenTable(Game parent) {
         super(true);
@@ -77,6 +95,7 @@ public class RetainedListScreenTable extends VisTable {
         }
         int season = manager.runningSeason(save);
         RetainedListState listState = manager.retainedListState();
+        readAdvice(save, season);
         if (!listState.offersActions()) {
             buildRegister(manager, save, season, listState); // RET-02a: no control that cannot press
             return;
@@ -106,6 +125,8 @@ public class RetainedListScreenTable extends VisTable {
                 Money.format(ContractTerms.wageBill(currentClub, false)),
                 Money.format(ContractTerms.wageBill(currentClub, true))))).left().row();
 
+        this.add(bulkBar(manager)).left().row();
+
         buildRows(manager, open);
         VisScrollPane scroll = UiScroll.vertical(rows);
         scroll.setFadeScrollBars(false);
@@ -125,7 +146,8 @@ public class RetainedListScreenTable extends VisTable {
         });
         VisTable bottom = new VisTable(true);
         bottom.add(send).left();
-        bottom.add(statusLabel).left();
+        statusLabel.setWrap(true);
+        bottom.add(statusLabel).left().width(UiTheme.size("text.wrap"));
         this.add(bottom).left().row();
         this.align(Align.top);
     }
@@ -164,7 +186,7 @@ public class RetainedListScreenTable extends VisTable {
 
         rows.clear();
         String[] headers = { "contracts_col_name", "contracts_col_position", "contracts_col_age", "contracts_col_type",
-                "contracts_col_now", "retained_col_year_cost", "retained_col_until" };
+                "contracts_col_now", "retained_col_year_cost", "retained_col_until", "retained_col_trainer" };
         for (String h : headers) {
             rows.add(new VisLabel(text(h))).left();
         }
@@ -187,6 +209,7 @@ public class RetainedListScreenTable extends VisTable {
             rows.add(new VisLabel(Money.format(RetainedListState.yearCost(c)))).left();
             rows.add(new VisLabel(c.getEndDate() != null ? ContractManager.formatDate(c.getEndDate().toLocalDate())
                     : end)).left();
+            rows.add(trainerWord(p, advice.get(c))).left(); // RET-02c: the trainer's word only
             rows.row();
         }
         VisScrollPane scroll = UiScroll.vertical(rows);
@@ -230,7 +253,12 @@ public class RetainedListScreenTable extends VisTable {
             if (p == null) {
                 continue;
             }
-            addRow(manager, p, c, open, asking(manager, p));
+            BigDecimal asks = asking(manager, p);
+            addRow(manager, p, c, open, asks);
+            RetainedAdvice.Advice a = advice.get(c);
+            if (a != null) {
+                rows.add(adviceCell(p, a, asks)).colspan(headers.length).left().padBottom(UiTheme.space("sm")).row();
+            }
         }
     }
 
@@ -339,6 +367,153 @@ public class RetainedListScreenTable extends VisTable {
                 : c.getAnswer() == PlayerContract.Answer.DECLINED ? "state.negative" : "text.secondary"));
         rows.add(replyLabel).left();
         rows.row();
+    }
+
+    // ------------------------------------------------------------------------------------------ RET-02c advice
+
+    /** Reads the advice on the club's ending men once per build (no draw: the same forks the 1 May rule uses) */
+    private void readAdvice(SaveGame save, int season) {
+        advice.clear();
+        judges = null;
+        if (save.getGameDate() == null) {
+            return;
+        }
+        RandomSource root = Futtoboru.randomOf(game);
+        if (root == null) {
+            return;
+        }
+        for (RetainedAdvice.Advice a : RetainedAdvice.forClub(save, root, currentClub, season,
+                save.getGameDate().toLocalDate())) {
+            advice.put(a.contract(), a);
+        }
+        judges = ClubJudges.of(save, currentClub, root);
+    }
+
+    /** The two bulk presses: each fills every undecided man from one voice, drafts only, and says what changed */
+    private VisTable bulkBar(ContractManager manager) {
+        VisTable bar = new VisTable(true);
+        bar.add(followButton(manager, true, "retained_follow_trainer")).left();
+        bar.add(followButton(manager, false, "retained_follow_committee")).left();
+        VisLabel note = new VisLabel(text("retained_follow_hint"));
+        note.setColor(UiTheme.color("text.muted"));
+        bar.add(note).left();
+        return bar;
+    }
+
+    private VisTextButton followButton(ContractManager manager, boolean trainer, String key) {
+        VisTextButton button = new VisTextButton(text(key));
+        button.setName(trainer ? "follow-trainer" : "follow-committee");
+        button.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                FollowAdvice.Result result = manager.followAdvice(currentClub, trainer);
+                updateDynamicComponents();
+                statusLabel.setColor(UiTheme.color(result.changed() > 0 ? "state.positive" : "text.secondary"));
+                statusLabel.setText(followText(trainer, result));
+            }
+        });
+        return button;
+    }
+
+    /** The status line after a bulk press */
+    String statusText() {
+        return statusLabel.getText().toString();
+    }
+
+    /** "As the trainer advises: kept Holmes, Ross; let go Brown." or "Nobody is undecided: nothing changed." */
+    public static String followText(boolean trainer, FollowAdvice.Result result) {
+        if (result.changed() == 0) {
+            return text("retained_follow_none");
+        }
+        return LanguageModLoader.format("retained_follow_done",
+                text(trainer ? "retained_follow_as_trainer" : "retained_follow_as_committee"), names(result.kept()),
+                names(result.letGo()));
+    }
+
+    private static String names(List<Player> men) {
+        if (men.isEmpty()) {
+            return text("retained_follow_nobody");
+        }
+        StringBuilder sb = new StringBuilder();
+        for (Player p : men) {
+            if (sb.length() > 0) {
+                sb.append(text("retained_follow_comma"));
+            }
+            sb.append(p.getPerson() != null ? p.getPerson().getLastname() : "");
+        }
+        return sb.toString();
+    }
+
+    /**
+     * The advice part of a man's row: "Trainer:" his quality word and stars (D46: as precise as the trainer's eye),
+     * then his verdict and reasons; "Committee:" its verdict and reasons; a mark when they disagree.
+     */
+    private VisTable adviceCell(Player p, RetainedAdvice.Advice a, BigDecimal asks) {
+        LocalDate today = game.getSession().getGame().getGameDate().toLocalDate();
+        RetainedAdvice.TrainerFacts facts = RetainedAdvice.trainerFacts(currentClub, p, today);
+        VisTable cell = new VisTable();
+        cell.setName("advice");
+        float gap = UiTheme.space("xs");
+        cell.add(com.rndmodgames.futtoboru.tables.player.Cards.dim(text("retained_voice_trainer"))).left()
+                .width(UiTheme.size("col.long")).padRight(gap);
+        Perception.Range quality = judges != null ? judges.quality(p) : Perception.UNSEEN;
+        cell.add(qualityWord(quality)).left().padRight(gap);
+        cell.add(PerceptionCard.stars(quality)).left().padRight(gap);
+        cell.add(wrapped(AdviceWords.advice(a.trainer(), REASONS_SHOWN, facts, asks), verdictColour(a.trainer())))
+                .left().width(UiTheme.size("text.wrap"));
+        cell.row();
+        cell.add(com.rndmodgames.futtoboru.tables.player.Cards.dim(text("retained_voice_committee"))).left()
+                .width(UiTheme.size("col.long")).padRight(gap);
+        cell.add().colspan(2);
+        cell.add(wrapped(AdviceWords.advice(a.committee(), REASONS_SHOWN, facts, asks), verdictColour(a.committee())))
+                .left().width(UiTheme.size("text.wrap"));
+        cell.row();
+        if (a.disagree()) {
+            VisLabel mark = new VisLabel(text("retained_advice_disagree"));
+            mark.setName("advice-disagree");
+            mark.setColor(UiTheme.color("state.warning"));
+            cell.add(mark).colspan(4).left();
+            cell.row();
+        }
+        return cell;
+    }
+
+    /** The register's column: the trainer's quality word, his stars and his verdict in a word ("good, keep") */
+    private VisTable trainerWord(Player p, RetainedAdvice.Advice a) {
+        VisTable t = new VisTable();
+        t.setName("trainer-word");
+        float gap = UiTheme.space("xs");
+        Perception.Range quality = judges != null ? judges.quality(p) : Perception.UNSEEN;
+        t.add(qualityWord(quality)).left().padRight(gap);
+        t.add(PerceptionCard.stars(quality)).left().padRight(gap);
+        if (a != null) {
+            VisLabel verdict = new VisLabel(AdviceWords.verdict(a.trainer().verdict(), a.trainer().wage()));
+            verdict.setColor(UiTheme.color(verdictColour(a.trainer())));
+            t.add(verdict).left();
+        }
+        return t;
+    }
+
+    /** D46: the quality word in strong type ("good"), or "no opinion" muted */
+    private static VisLabel qualityWord(Perception.Range r) {
+        if (r == null || !r.seen()) {
+            VisLabel none = new VisLabel(text("perceive_no_opinion"));
+            none.setColor(UiTheme.color("text.muted"));
+            return none;
+        }
+        return PerceptionCard.strong(text(Perception.bandKey(r)));
+    }
+
+    private static String verdictColour(RetainedAdvice.Voice v) {
+        return v.verdict() == RetainedAdvice.Verdict.LET_GO ? "state.negative"
+                : v.verdict() == RetainedAdvice.Verdict.KEEP ? "state.positive" : "text.secondary";
+    }
+
+    private static VisLabel wrapped(String line, String colour) {
+        VisLabel label = new VisLabel(line);
+        label.setWrap(true);
+        label.setColor(UiTheme.color(colour));
+        return label;
     }
 
     /** A button listener that runs the change and redraws the list */

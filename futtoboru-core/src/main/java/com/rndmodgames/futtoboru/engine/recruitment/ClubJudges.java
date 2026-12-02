@@ -174,6 +174,38 @@ public final class ClubJudges {
         return consensus;
     }
 
+    /**
+     * RET-02c (D46): the trainer's (else the club's) view of the man as one range over the attributes of his ability,
+     * for a quality word and stars: the mean bounds and estimate of those seen, so a poor trainer's range is wide
+     * (vaguer stars), never a wrong number. Unseen when none was seen. Reads the ranges only (no new draw).
+     */
+    public Range quality(Player p) {
+        if (p == null) {
+            return Perception.UNSEEN;
+        }
+        Map<Attr, Range> ranges = view(p, true);
+        List<String> ids = Perception.isKeeper(p) ? KEEPER : OUTFIELD;
+        double lo = 0;
+        double hi = 0;
+        double centre = 0;
+        int n = 0;
+        for (Map.Entry<Attr, Range> e : ranges.entrySet()) {
+            Range r = e.getValue();
+            if (ids.contains(e.getKey().id()) && r != null && r.seen()) {
+                lo += r.lo();
+                hi += r.hi();
+                centre += r.centre();
+                n++;
+            }
+        }
+        if (n == 0) {
+            return Perception.UNSEEN;
+        }
+        float l = (float) (lo / n);
+        float h = (float) (hi / n);
+        return new Range(l, h, Math.max(l, Math.min(h, (float) (centre / n))), true);
+    }
+
     /** @return the trainer's (else the club's) estimate of the man on the 0-1 ability scale, for signings */
     public double ability(Player p) {
         if (p == null) {
