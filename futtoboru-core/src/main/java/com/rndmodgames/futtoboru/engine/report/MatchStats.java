@@ -8,9 +8,16 @@ import java.util.List;
 
 import com.badlogic.ashley.core.Entity;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
+import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
+import com.rndmodgames.futtoboru.match.ecs.action.ActionRecord;
+import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
+import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
+import com.rndmodgames.futtoboru.match.ecs.body.ContactRecord;
+import com.rndmodgames.futtoboru.match.ecs.body.ContactSystem;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
 import com.rndmodgames.futtoboru.match.ecs.laws.LawRecord;
@@ -29,9 +36,16 @@ public final class MatchStats {
     /** One line of the stats; {@code fromYear} is the first season it exists in (corners 1872). */
     public enum Row {
         POSSESSION("stats_possession", 0), GOALS("stats_goals", 0), SHOTS("stats_shots", 0),
-        ON_TARGET("stats_on_target", 0), CORNERS("stats_corners", 1872), FREE_KICKS("stats_free_kicks", 0),
-        FOULS("stats_fouls", 0), CHARGES("stats_charges", 0), OFFSIDES("stats_offsides", 0), SAVES("stats_saves", 0),
+        ON_TARGET("stats_on_target", 0), PASSES("stats_passes", 0), PASSES_FOUND("stats_passes_found", 0),
+        PASS_PERCENT("stats_pass_percent", 0), CORNERS("stats_corners", 1872), FREE_KICKS("stats_free_kicks", 0),
+        FOULS("stats_fouls", 0), FAIR_CHARGES("stats_fair_charges", 0), CHARGES("stats_charges", 0),
+        TACKLES("stats_tackles", 0), OFFSIDES("stats_offsides", 0), SAVES("stats_saves", 0),
         INJURIES("stats_injuries", 0);
+
+        /** @return true when the value is a percent */
+        public boolean percent() {
+            return this == POSSESSION || this == PASS_PERCENT;
+        }
 
         private final String labelKey;
         private final int fromYear;
@@ -79,32 +93,47 @@ public final class MatchStats {
         return value(Row.SHOTS, true) == UNKNOWN;
     }
 
-    private static final String FORMAT = "T1:";
+    /** The rows of the first saved form, in its order (F-12). */
+    private static final Row[] T1_ROWS = { Row.POSSESSION, Row.GOALS, Row.SHOTS, Row.ON_TARGET, Row.CORNERS,
+            Row.FREE_KICKS, Row.FOULS, Row.CHARGES, Row.OFFSIDES, Row.SAVES, Row.INJURIES };
+    /** MD-02f: the rows of {@code T2:}, in its order: those of {@code T1:} then passes and charges. Never reorder. */
+    private static final Row[] T2_ROWS = { Row.POSSESSION, Row.GOALS, Row.SHOTS, Row.ON_TARGET, Row.CORNERS,
+            Row.FREE_KICKS, Row.FOULS, Row.CHARGES, Row.OFFSIDES, Row.SAVES, Row.INJURIES, Row.PASSES,
+            Row.PASSES_FOUND, Row.PASS_PERCENT, Row.FAIR_CHARGES, Row.TACKLES };
+    private static final String T1 = "T1:";
+    private static final String T2 = "T2:";
 
-    /** The saved form: {@code "T1:"} and the home then away values of every row, comma separated. */
+    /** The saved form: {@code "T2:"} and the home then away values of every row of {@code T2:}, comma separated. */
     public String encode() {
-        StringBuilder sb = new StringBuilder(FORMAT);
+        StringBuilder sb = new StringBuilder(T2);
         for (int side = 0; side < 2; side++) {
-            for (int v : values[side]) {
-                sb.append(sb.length() > FORMAT.length() ? "," : "").append(v);
+            for (Row r : T2_ROWS) {
+                sb.append(sb.length() > T2.length() ? "," : "").append(values[side][r.ordinal()]);
             }
         }
         return sb.toString();
     }
 
-    /** @return the stats of a saved form, null when it is not one this version reads */
+    /**
+     * @return the stats of a saved form ({@code T2:}, or the older {@code T1:} whose missing rows stay unknown), null
+     *         when it is not one this version reads
+     */
     public static MatchStats decode(String saved) {
-        if (saved == null || !saved.startsWith(FORMAT)) {
+        if (saved == null) {
             return null;
         }
-        String[] parts = saved.substring(FORMAT.length()).split(",");
-        if (parts.length != 2 * Row.values().length) {
+        Row[] order = saved.startsWith(T2) ? T2_ROWS : saved.startsWith(T1) ? T1_ROWS : null;
+        if (order == null) {
+            return null;
+        }
+        String[] parts = saved.substring(T2.length()).split(",");
+        if (parts.length != 2 * order.length) {
             return null;
         }
         MatchStats s = new MatchStats();
         try {
             for (int i = 0; i < parts.length; i++) {
-                s.values[i / Row.values().length][i % Row.values().length] = Integer.parseInt(parts[i].trim());
+                s.values[i / order.length][order[i % order.length].ordinal()] = Integer.parseInt(parts[i].trim());
             }
         } catch (NumberFormatException e) {
             return null;
@@ -215,6 +244,12 @@ public final class MatchStats {
         if (tally != null) {
             s.set(Row.FREE_KICKS, tally.freeKicks[0], tally.freeKicks[1]);
             s.set(Row.CORNERS, tally.corners[0], tally.corners[1]);
+            s.set(Row.PASSES, tally.passes[0], tally.passes[1]);
+            s.set(Row.PASSES_FOUND, tally.passesFound[0], tally.passesFound[1]);
+            s.set(Row.PASS_PERCENT, percent(tally.passesFound[0], tally.passes[0]),
+                    percent(tally.passesFound[1], tally.passes[1]));
+            s.set(Row.FAIR_CHARGES, tally.fairCharges[0], tally.fairCharges[1]);
+            s.set(Row.TACKLES, tally.tackles[0], tally.tackles[1]);
             held = tally.possessionTicks;
         } else {
             s.set(Row.FREE_KICKS, free[0], free[1]);
@@ -222,6 +257,11 @@ public final class MatchStats {
         int home = share(held[0], held[1]);
         s.set(Row.POSSESSION, home, 100 - home);
         return s;
+    }
+
+    /** {@code part} as a percent of {@code whole}, {@link #UNKNOWN} when there is no whole. */
+    static int percent(int part, int whole) {
+        return whole <= 0 ? UNKNOWN : (int) Math.round(100.0 * part / whole);
     }
 
     /** Home's percent of the ball-control time, 50 when none yet; the away share is 100 minus it. */
@@ -232,14 +272,39 @@ public final class MatchStats {
 
     /**
      * What a running match adds to its event log: ticks the ball was last played by each side (ball-control time),
-     * corners and free kicks won. Call {@link #afterTick} after every tick played.
+     * corners and free kicks won, and (MD-02f) from the action and contact records: passes and the passes that found
+     * a man of the same side, fair charges and balls won off a dribbler. Call {@link #afterTick} after every tick
+     * played. It only reads the world; it never changes a simulated bit.
      */
     public static final class Tally {
+        /** A ball taken off a man within this many ticks of his dribbling touch is a tackle won (placeholder, D30). */
+        static final long TACKLE_WINDOW_TICKS = 30;
+        /**
+         * The passer meeting the ball again within this many ticks means it never left his reach (a seeded match
+         * shows the AI kicking again 1 to 3 ticks after a pass): the earlier kick is not a pass on its own.
+         */
+        static final long REKICK_TICKS = 5;
+
         final long[] possessionTicks = new long[2];
         final int[] corners = new int[2];
         final int[] freeKicks = new int[2];
+        final int[] passes = new int[2];
+        final int[] passesFound = new int[2];
+        final int[] fairCharges = new int[2];
+        final int[] tackles = new int[2];
         private final PossessionComponent possession;
         private final LawsSystem laws;
+        private final ActionSystem actions;
+        private final ContactSystem contacts;
+        /** {@code Team.ordinal()} by creation index, -1 = not a player. */
+        private final int[] teamOf;
+        /** The pass in flight: its side and passer, -1 = none. */
+        private int passTeam = -1;
+        private int passer = -1;
+        private long passTick;
+        /** The last dribbling touch: its side and tick, -1 = none. */
+        private int dribbleTeam = -1;
+        private long dribbleTick;
 
         public Tally(MatchWorld world) {
             Entity ball = null;
@@ -248,28 +313,120 @@ public final class MatchStats {
             }
             possession = ball == null ? null : ball.getComponent(PossessionComponent.class);
             laws = world.engine().getSystem(LawsSystem.class);
+            actions = world.engine().getSystem(ActionSystem.class);
+            contacts = world.engine().getSystem(ContactSystem.class);
+            int n = 0;
+            for (Entity e : world.engine().getEntitiesFor(Families.all(IdentityComponent.class))) {
+                n = Math.max(n, e.getComponent(IdentityComponent.class).index + 1);
+            }
+            teamOf = new int[n];
+            Arrays.fill(teamOf, -1);
+            for (Entity e : world.engine().getEntitiesFor(Families.all(BodyComponent.class, IdentityComponent.class))) {
+                teamOf[e.getComponent(IdentityComponent.class).index] = e.getComponent(BodyComponent.class).team
+                        .ordinal();
+            }
+        }
+
+        /** A tally fed by hand (tests): {@code teamOf} maps creation indices to sides. */
+        Tally(int[] teamOf) {
+            possession = null;
+            laws = null;
+            actions = null;
+            contacts = null;
+            this.teamOf = teamOf.clone();
         }
 
         public void afterTick() {
             if (possession != null && possession.lastTouchTeam >= 0 && possession.lastTouchTeam < 2) {
                 possessionTicks[possession.lastTouchTeam]++;
             }
-            if (laws == null) {
+            if (actions != null) {
+                for (int k = 0, n = actions.recordCount(); k < n; k++) {
+                    action(actions.record(k));
+                }
+            }
+            if (contacts != null) {
+                for (int k = 0, n = contacts.contactCount(); k < n; k++) {
+                    contact(contacts.contact(k));
+                }
+            }
+            if (laws != null) {
+                for (int k = 0, n = laws.recordCount(); k < n; k++) {
+                    law(laws.record(k));
+                }
+            }
+        }
+
+        /** One ball action: settles the pass in flight, starts a new one, counts a ball won off a dribbler. */
+        void action(ActionRecord r) {
+            if (r.outcome == ActionRecord.RELEASED_CARRY_LIMIT || r.outcome == ActionRecord.DROPPED_KNOCKED_DOWN
+                    || r.team < 0 || r.team > 1) {
                 return;
             }
-            for (int k = 0, n = laws.recordCount(); k < n; k++) {
-                LawRecord r = laws.record(k);
-                if (r.restartTeam < 0 || r.restartTeam > 1) {
-                    continue;
-                }
-                if (r.type == LawRecord.OUT_OF_PLAY && r.restartType == RestartType.CORNER_KICK.ordinal()) {
-                    corners[r.restartTeam]++;
-                } else if (r.restartType == RestartType.FREE_KICK.ordinal() && r.given
-                        && (r.type == LawRecord.FOUL || r.type == LawRecord.HANDBALL
-                                || r.type == LawRecord.CARRYING || r.type == LawRecord.OFFSIDE)) {
-                    freeKicks[r.restartTeam]++;
-                }
+            if (passTeam >= 0 && r.actor == passer && r.tick - passTick <= REKICK_TICKS) {
+                passes[passTeam]--; // the ball never left his feet: his next action is what he did with it
+                passTeam = -1;
             }
+            if (passTeam >= 0) {
+                if (r.actor != passer && r.team == passTeam) {
+                    passesFound[passTeam]++;
+                }
+                passTeam = -1; // found a man, cut out by the other side, or played again by the passer himself
+            }
+            if (dribbleTeam >= 0 && r.team != dribbleTeam && !r.handled
+                    && r.tick - dribbleTick <= TACKLE_WINDOW_TICKS) {
+                tackles[r.team]++;
+            }
+            if (r.outcome == ActionRecord.KICKED && (r.intent == ActionIntent.PASS || r.intent == ActionIntent.CROSS)) {
+                passes[r.team]++;
+                passTeam = r.team;
+                passer = r.actor;
+                passTick = r.tick;
+            }
+            if (r.intent == ActionIntent.DRIBBLE_TOUCH && !r.handled) {
+                dribbleTeam = r.team;
+                dribbleTick = r.tick;
+            } else {
+                dribbleTeam = -1;
+            }
+        }
+
+        /** One body impact: a shoulder put in that the laws of the day allow is a fair charge. */
+        void contact(ContactRecord c) {
+            int ta = team(c.a);
+            int tb = team(c.b);
+            if (ta < 0 || tb < 0 || ta == tb) {
+                return;
+            }
+            if (c.aCharged && !(c.bHitFromBehind || (c.bKeeper && c.keeperProtected))) {
+                fairCharges[ta]++;
+            }
+            if (c.bCharged && !(c.aHitFromBehind || (c.aKeeper && c.keeperProtected))) {
+                fairCharges[tb]++;
+            }
+        }
+
+        /** One decision of the laws: corners and free kicks won; a stoppage ends the pass in flight unfound. */
+        void law(LawRecord r) {
+            if (r.type != LawRecord.RESTART_TAKEN && (r.restartType >= 0 || r.type == LawRecord.HALF_TIME
+                    || r.type == LawRecord.FULL_TIME)) {
+                passTeam = -1;
+                dribbleTeam = -1;
+            }
+            if (r.restartTeam < 0 || r.restartTeam > 1) {
+                return;
+            }
+            if (r.type == LawRecord.OUT_OF_PLAY && r.restartType == RestartType.CORNER_KICK.ordinal()) {
+                corners[r.restartTeam]++;
+            } else if (r.restartType == RestartType.FREE_KICK.ordinal() && r.given
+                    && (r.type == LawRecord.FOUL || r.type == LawRecord.HANDBALL
+                            || r.type == LawRecord.CARRYING || r.type == LawRecord.OFFSIDE)) {
+                freeKicks[r.restartTeam]++;
+            }
+        }
+
+        private int team(int index) {
+            return index >= 0 && index < teamOf.length ? teamOf[index] : -1;
         }
     }
 }
