@@ -1,0 +1,704 @@
+[
+  {
+    "id": "colin-calderwood-1965",
+    "firstName": "Colin",
+    "lastName": "Calderwood",
+    "born": "1965-01-20",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q513921",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1965-01-20 from Wikidata Q513921 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Tottenham Hotspur 1995,1996."
+  },
+  {
+    "id": "rob-mckinnon-1966",
+    "firstName": "Rob",
+    "lastName": "McKinnon",
+    "born": "1966-07-31",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3434207",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1966-07-31 from Wikidata Q3434207 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Motherwell 1995."
+  },
+  {
+    "id": "brian-martin-1963",
+    "firstName": "Brian",
+    "lastName": "Martin",
+    "born": "1963-02-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2924950",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1963-02-24 from Wikidata Q2924950 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Motherwell 1995."
+  },
+  {
+    "id": "paul-bernard-1972",
+    "firstName": "Paul",
+    "lastName": "Bernard",
+    "born": "1972-12-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3370623",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1972-12-30 from Wikidata Q3370623 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Oldham Athletic 1995."
+  },
+  {
+    "id": "stevie-crawford-1974",
+    "firstName": "Stevie",
+    "lastName": "Crawford",
+    "born": "1974-01-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3498532",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1974-01-09 from Wikidata Q3498532 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Raith Rovers 1995."
+  },
+  {
+    "id": "tosh-mckinlay-1964",
+    "firstName": "Tosh",
+    "lastName": "McKinlay",
+    "born": "1964-12-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2441702",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1964-12-03 from Wikidata Q2441702 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Celtic 1995,1996,1997."
+  },
+  {
+    "id": "brian-oneil-1972",
+    "firstName": "Brian",
+    "lastName": "O'Neil",
+    "born": "1972-09-06",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q912880",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1972-09-06 from Wikidata Q912880 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Celtic 1996."
+  },
+  {
+    "id": "neil-sullivan-1970",
+    "firstName": "Neil",
+    "lastName": "Sullivan",
+    "born": "1970-02-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2361704",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1970-02-24 from Wikidata Q2361704 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Wimbledon 1997."
+  },
+  {
+    "id": "david-weir-1970",
+    "firstName": "David",
+    "lastName": "Weir",
+    "born": "1970-05-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q464467",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1970-05-10 from Wikidata Q464467 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Heart of Midlothian 1997,1998."
+  },
+  {
+    "id": "brian-mcallister-1970",
+    "firstName": "Brian",
+    "lastName": "McAllister",
+    "born": "1970-11-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2398985",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1970-11-30 from Wikidata Q2398985 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Wimbledon 1997."
+  },
+  {
+    "id": "simon-donnelly-1974",
+    "firstName": "Simon",
+    "lastName": "Donnelly",
+    "born": "1974-12-01",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q537581",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1974-12-01 from Wikidata Q537581 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Celtic 1995,1997."
+  },
+  {
+    "id": "david-hopkin-1970",
+    "firstName": "David",
+    "lastName": "Hopkin",
+    "born": "1970-08-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q679285",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1970-08-21 from Wikidata Q679285 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Leeds United 1997."
+  },
+  {
+    "id": "pat-bonner-1865",
+    "firstName": "Pat",
+    "lastName": "Bonner",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.wikidata.org/wiki/Special:Search",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: named in a staged R-234 line-up (Celtic 1995); no exact-label Wikidata match (the man is known as Packie Bonner), so no birth: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "mark-mcnally-1971",
+    "firstName": "Mark",
+    "lastName": "McNally",
+    "born": "1971-03-10",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6768835",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1971-03-10 from Wikidata Q6768835 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Celtic 1995."
+  },
+  {
+    "id": "brian-mclaughlin-1865",
+    "firstName": "Brian",
+    "lastName": "McLaughlin",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.wikidata.org/wiki/Special:Search",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: named in a staged R-234 line-up (Celtic 1995); two Wikidata men of this name (b. 1974 and 1954) both list Celtic; not told apart, so no birth: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "jimmy-sandison-1965",
+    "firstName": "Jimmy",
+    "lastName": "Sandison",
+    "born": "1965-06-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1948000",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1965-06-22 from Wikidata Q1948000 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Airdrieonians 1995."
+  },
+  {
+    "id": "graham-hay-1965",
+    "firstName": "Graham",
+    "lastName": "Hay",
+    "born": "1965-11-27",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20676931",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1965-11-27 from Wikidata Q20676931 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Airdrieonians 1995."
+  },
+  {
+    "id": "paul-harvey-1865",
+    "firstName": "Paul",
+    "lastName": "Harvey",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.wikidata.org/wiki/Special:Search",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: named in a staged R-234 line-up (Airdrieonians 1995); the exact-label Wikidata man (b. 1968) has no Airdrieonians in his club list, so no birth: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "steve-cooper-1964",
+    "firstName": "Steve",
+    "lastName": "Cooper",
+    "born": "1964-06-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10412754",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1964-06-22 from Wikidata Q10412754 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Airdrieonians 1995."
+  },
+  {
+    "id": "jim-mcintyre-1972",
+    "firstName": "Jim",
+    "lastName": "McIntyre",
+    "born": "1972-05-24",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10379491",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1972-05-24 from Wikidata Q10379491 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Airdrieonians 1995; Kilmarnock 1997."
+  },
+  {
+    "id": "tony-smith-1973",
+    "firstName": "Tony",
+    "lastName": "Smith",
+    "born": "1973-10-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7823445",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1973-10-28 from Wikidata Q7823445 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Airdrieonians 1995."
+  },
+  {
+    "id": "gary-locke-1975",
+    "firstName": "Gary",
+    "lastName": "Locke",
+    "born": "1975-06-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2828986",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1975-06-16 from Wikidata Q2828986 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Heart of Midlothian 1996."
+  },
+  {
+    "id": "paul-ritchie-1975",
+    "firstName": "Paul",
+    "lastName": "Ritchie",
+    "born": "1975-08-21",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7153246",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1975-08-21 from Wikidata Q7153246 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Heart of Midlothian 1996,1998."
+  },
+  {
+    "id": "allan-mcmanus-1974",
+    "firstName": "Allan",
+    "lastName": "McManus",
+    "born": "1974-11-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4730853",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1974-11-17 from Wikidata Q4730853 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Heart of Midlothian 1996."
+  },
+  {
+    "id": "allan-johnston-1973",
+    "firstName": "Allan",
+    "lastName": "Johnston",
+    "born": "1973-12-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2837725",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1973-12-14 from Wikidata Q2837725 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Heart of Midlothian 1996."
+  },
+  {
+    "id": "neil-pointon-1964",
+    "firstName": "Neil",
+    "lastName": "Pointon",
+    "born": "1964-11-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q946394",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1964-11-28 from Wikidata Q946394 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Heart of Midlothian 1996."
+  },
+  {
+    "id": "myles-hogarth-1975",
+    "firstName": "Myles",
+    "lastName": "Hogarth",
+    "born": "1975-03-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10398439",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1975-03-30 from Wikidata Q10398439 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Heart of Midlothian 1996."
+  },
+  {
+    "id": "gus-macpherson-1968",
+    "firstName": "Gus",
+    "lastName": "MacPherson",
+    "born": "1968-10-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5620729",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1968-10-11 from Wikidata Q5620729 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Kilmarnock 1997."
+  },
+  {
+    "id": "dylan-kerr-1967",
+    "firstName": "Dylan",
+    "lastName": "Kerr",
+    "born": "1967-01-14",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5318734",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1967-01-14 from Wikidata Q5318734 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Kilmarnock 1997."
+  },
+  {
+    "id": "ray-montgomerie-1961",
+    "firstName": "Ray",
+    "lastName": "Montgomerie",
+    "born": "1961-04-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7297855",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1961-04-17 from Wikidata Q7297855 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Kilmarnock 1997."
+  },
+  {
+    "id": "kevin-mcgowne-1969",
+    "firstName": "Kevin",
+    "lastName": "McGowne",
+    "born": "1969-12-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6396928",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1969-12-16 from Wikidata Q6396928 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Kilmarnock 1997."
+  },
+  {
+    "id": "mark-reilly-1969",
+    "firstName": "Mark",
+    "lastName": "Reilly",
+    "born": "1969-03-30",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10466506",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1969-03-30 from Wikidata Q10466506 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Kilmarnock 1997."
+  },
+  {
+    "id": "david-bagan-1977",
+    "firstName": "David",
+    "lastName": "Bagan",
+    "born": "1977-04-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2405049",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1977-04-26 from Wikidata Q2405049 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Kilmarnock 1997."
+  },
+  {
+    "id": "alex-burke-1977",
+    "firstName": "Alex",
+    "lastName": "Burke",
+    "born": "1977-11-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4716760",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1977-11-11 from Wikidata Q4716760 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Kilmarnock 1997."
+  },
+  {
+    "id": "gary-holt-1973",
+    "firstName": "Gary",
+    "lastName": "Holt",
+    "born": "1973-03-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3098571",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1973-03-09 from Wikidata Q3098571 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Kilmarnock 1997."
+  },
+  {
+    "id": "ally-mitchell-1968",
+    "firstName": "Ally",
+    "lastName": "Mitchell",
+    "born": "1968-02-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4733427",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1968-02-03 from Wikidata Q4733427 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Kilmarnock 1997."
+  },
+  {
+    "id": "john-henry-1971",
+    "firstName": "John",
+    "lastName": "Henry",
+    "born": "1971-12-31",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6238707",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1971-12-31 from Wikidata Q6238707 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Kilmarnock 1997."
+  },
+  {
+    "id": "tom-brown-1865",
+    "firstName": "Tom",
+    "lastName": "Brown",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.wikidata.org/wiki/Special:Search",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: named in a staged R-234 line-up (Kilmarnock 1997); the exact-label Wikidata man (b. 1968) has no Kilmarnock in his club list, so no birth: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "craig-nelson-1971",
+    "firstName": "Craig",
+    "lastName": "Nelson",
+    "born": "1971-05-28",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5181270",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1971-05-28 from Wikidata Q5181270 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Falkirk 1997."
+  },
+  {
+    "id": "jamie-mcgowan-1970",
+    "firstName": "Jamie",
+    "lastName": "McGowan",
+    "born": "1970-12-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6147211",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1970-12-05 from Wikidata Q6147211 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Falkirk 1997."
+  },
+  {
+    "id": "andy-seaton-1977",
+    "firstName": "Andy",
+    "lastName": "Seaton",
+    "born": "1977-09-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4761302",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1977-09-16 from Wikidata Q4761302 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Falkirk 1997."
+  },
+  {
+    "id": "neil-oliver-1967",
+    "firstName": "Neil",
+    "lastName": "Oliver",
+    "born": "1967-04-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6989113",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1967-04-11 from Wikidata Q6989113 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Falkirk 1997."
+  },
+  {
+    "id": "kevin-james-1975",
+    "firstName": "Kevin",
+    "lastName": "James",
+    "born": "1975-12-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6396597",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1975-12-03 from Wikidata Q6396597 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Falkirk 1997."
+  },
+  {
+    "id": "scott-mackenzie-1970",
+    "firstName": "Scott",
+    "lastName": "MacKenzie",
+    "born": "1970-07-07",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7436747",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1970-07-07 from Wikidata Q7436747 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Falkirk 1997."
+  },
+  {
+    "id": "david-hagen-1973",
+    "firstName": "David",
+    "lastName": "Hagen",
+    "born": "1973-05-05",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5234599",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1973-05-05 from Wikidata Q5234599 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Falkirk 1997."
+  },
+  {
+    "id": "scott-crabbe-1968",
+    "firstName": "Scott",
+    "lastName": "Crabbe",
+    "born": "1968-08-12",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7436186",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1968-08-12 from Wikidata Q7436186 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Falkirk 1997."
+  },
+  {
+    "id": "paul-mcgrillen-1971",
+    "firstName": "Paul",
+    "lastName": "McGrillen",
+    "born": "1971-08-19",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7152361",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1971-08-19 from Wikidata Q7152361 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Falkirk 1997."
+  },
+  {
+    "id": "paul-mathers-1970",
+    "firstName": "Paul",
+    "lastName": "Mathers",
+    "born": "1970-01-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7152270",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1970-01-17 from Wikidata Q7152270 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Falkirk 1997."
+  },
+  {
+    "id": "albert-craig-1962",
+    "firstName": "Albert",
+    "lastName": "Craig",
+    "born": "1962-01-03",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4709980",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1962-01-03 from Wikidata Q4709980 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Falkirk 1997."
+  },
+  {
+    "id": "gary-naysmith-1978",
+    "firstName": "Gary",
+    "lastName": "Naysmith",
+    "born": "1978-11-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q603933",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1978-11-16 from Wikidata Q603933 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Heart of Midlothian 1998."
+  },
+  {
+    "id": "neil-mccann-1974",
+    "firstName": "Neil",
+    "lastName": "McCann",
+    "born": "1974-08-11",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q352812",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1974-08-11 from Wikidata Q352812 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Heart of Midlothian 1998."
+  },
+  {
+    "id": "colin-cameron-1972",
+    "firstName": "Colin",
+    "lastName": "Cameron",
+    "born": "1972-10-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q452418",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1972-10-23 from Wikidata Q452418 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Heart of Midlothian 1998."
+  },
+  {
+    "id": "grant-murray-1975",
+    "firstName": "Grant",
+    "lastName": "Murray",
+    "born": "1975-08-29",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3775763",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1975-08-29 from Wikidata Q3775763 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Heart of Midlothian 1998."
+  },
+  {
+    "id": "jim-hamilton-1976",
+    "firstName": "Jim",
+    "lastName": "Hamilton",
+    "born": "1976-02-09",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8991847",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-234: birth 1976-02-09 from Wikidata Q8991847 (SPARQL, exact English label, footballer, a club of a staged R-234 line-up in his Wikidata club list). Country = the nation of his club (nationality not read). Seen at: Heart of Midlothian 1998."
+  }
+]
