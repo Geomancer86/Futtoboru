@@ -1,0 +1,552 @@
+[
+  {
+    "kind": "person",
+    "id": "bill-cook-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1890-03-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912382",
+      "https://en.wikipedia.org/wiki/Billy_Cook_(footballer,_born_1890)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "bill-cook-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912382",
+      "https://en.wikipedia.org/wiki/Billy_Cook_(footballer,_born_1890)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "bill-taylor-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1886",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4911112",
+      "https://en.wikipedia.org/wiki/Bill_Taylor_(footballer,_born_1886)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "bill-taylor-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4911112",
+      "https://en.wikipedia.org/wiki/Bill_Taylor_(footballer,_born_1886)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "david-davies-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1888-10-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10517262",
+      "https://en.wikipedia.org/wiki/David_Davies_(footballer,_born_1888)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "david-davies-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10517262",
+      "https://en.wikipedia.org/wiki/David_Davies_(footballer,_born_1888)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "frank-barson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-04-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1386222",
+      "https://en.wikipedia.org/wiki/Frank_Barson"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "frank-barson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1386222",
+      "https://en.wikipedia.org/wiki/Frank_Barson"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "harold-leese-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1886",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5670537",
+      "https://en.wikipedia.org/wiki/Harry_Leese"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "harold-leese-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5670537",
+      "https://en.wikipedia.org/wiki/Harry_Leese"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-burton-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1885-07-31",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6224051",
+      "https://en.wikipedia.org/wiki/John_Burton_(footballer,_born_1885)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-burton-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6224051",
+      "https://en.wikipedia.org/wiki/John_Burton_(footballer,_born_1885)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-doughty-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1865-10",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4155304",
+      "https://en.wikipedia.org/wiki/Jack_Doughty"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-doughty-1865",
+    "field": "confidence",
+    "old": "unverified",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4155304",
+      "https://en.wikipedia.org/wiki/Jack_Doughty"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-jones-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-10-24",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6113362",
+      "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1874)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-jones-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6113362",
+      "https://en.wikipedia.org/wiki/Jack_Jones_(footballer,_born_1874)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "james-macauley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1889-11-24",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6138673",
+      "https://en.wikipedia.org/wiki/James_Macauley"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "james-macauley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6138673",
+      "https://en.wikipedia.org/wiki/James_Macauley"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-birch-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1888",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6129795",
+      "https://en.wikipedia.org/wiki/James_Birch_(footballer)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-birch-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6129795",
+      "https://en.wikipedia.org/wiki/James_Birch_(footballer)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-moore-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-09-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10429230",
+      "https://en.wikipedia.org/wiki/James_Moore_(footballer,_born_1891)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-moore-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10429230",
+      "https://en.wikipedia.org/wiki/James_Moore_(footballer,_born_1891)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-simmons-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1889-06-27",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10420411",
+      "https://en.wikipedia.org/wiki/Jim_Simmons_(footballer)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-simmons-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10420411",
+      "https://en.wikipedia.org/wiki/Jim_Simmons_(footballer)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "joe-bache-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-02-08",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2314274",
+      "https://en.wikipedia.org/wiki/Joe_Bache"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "joe-bache-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2314274",
+      "https://en.wikipedia.org/wiki/Joe_Bache"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "joe-jones-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1887-01-09",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6210576",
+      "https://en.wikipedia.org/wiki/Joe_Jones_(footballer)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "joe-jones-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6210576",
+      "https://en.wikipedia.org/wiki/Joe_Jones_(footballer)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "joe-kitchen-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1890-06-20",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6284624",
+      "https://en.wikipedia.org/wiki/Joseph_Kitchen"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "joe-kitchen-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6284624",
+      "https://en.wikipedia.org/wiki/Joseph_Kitchen"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "john-mcmillan-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-02-16",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6267262",
+      "https://en.wikipedia.org/wiki/Johnny_McMillan"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "john-mcmillan-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6267262",
+      "https://en.wikipedia.org/wiki/Johnny_McMillan"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "joseph-cooper-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1865",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6209233",
+      "https://en.wikipedia.org/wiki/Joe_Cooper_(footballer,_born_1865)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "joseph-cooper-1865",
+    "field": "confidence",
+    "old": "unverified",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6209233",
+      "https://en.wikipedia.org/wiki/Joe_Cooper_(footballer,_born_1865)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "joseph-kinloch-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1864-01",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6210694",
+      "https://en.wikipedia.org/wiki/Joe_Kinloch"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "joseph-kinloch-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6210694",
+      "https://en.wikipedia.org/wiki/Joe_Kinloch"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "phil-bratley-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-12-26",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7183268",
+      "https://en.wikipedia.org/wiki/Philip_Bratley"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "phil-bratley-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7183268",
+      "https://en.wikipedia.org/wiki/Philip_Bratley"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "sam-meredith-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1872-09-05",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7407904",
+      "https://en.wikipedia.org/wiki/Sam_Meredith"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "sam-meredith-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7407904",
+      "https://en.wikipedia.org/wiki/Sam_Meredith"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "tommy-clay-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1892-11-19",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7788455",
+      "https://en.wikipedia.org/wiki/Thomas_Clay"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "tommy-clay-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7788455",
+      "https://en.wikipedia.org/wiki/Thomas_Clay"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "william-williams-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-01-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4911378",
+      "https://en.wikipedia.org/wiki/Bill_Williams_(1900s_footballer)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "william-williams-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4911378",
+      "https://en.wikipedia.org/wiki/Bill_Williams_(1900s_footballer)"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "charlie-slade-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1891-01-29",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5085519",
+      "https://en.wikipedia.org/wiki/Charlie_Slade"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "charlie-slade-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5085519",
+      "https://en.wikipedia.org/wiki/Charlie_Slade"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "willie-wragg-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1875",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8021908",
+      "https://en.wikipedia.org/wiki/Willie_Wragg"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "willie-wragg-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8021908",
+      "https://en.wikipedia.org/wiki/Willie_Wragg"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "arthur-cartlidge-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1880-06-12",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4798214",
+      "https://en.wikipedia.org/wiki/Arthur_Cartlidge"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "arthur-cartlidge-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4798214",
+      "https://en.wikipedia.org/wiki/Arthur_Cartlidge"
+    ]
+  }
+]
