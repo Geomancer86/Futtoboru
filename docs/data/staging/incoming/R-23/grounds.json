@@ -1,0 +1,87 @@
+[
+  {
+    "id": "hampden-park-1884",
+    "name": "Hampden Park (second)",
+    "opened": 1884,
+    "ownedByClub": false,
+    "description": "Queen's Park's second Hampden, about 150 yards from the first, opened in October 1884 (first match a goalless draw with Dumbarton on 18 October 1884, watched by 7,000) when the Cathcart District Railway planned a line through the first ground's terrace. Leased, not owned; the club owned the pavilion and fittings. Used until 1903, then taken over by Third Lanark as New Cathkin Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cathkin_Park",
+      "https://en.wikipedia.org/wiki/Hampden_Park"
+    ],
+    "notes": "R-23: landlord and rent not named; the club's landlords refused more land in the late 1890s. Capacity not staged: Wikipedia's 50,000 and record 51,518 (undated) belong to the ground's later life. Distinct from cathkin-park-old (Third Lanark's ground 500 yards north)."
+  },
+  {
+    "id": "celtic-park-1892",
+    "name": "Celtic Park (new)",
+    "opened": 1892,
+    "capacity": 40000,
+    "ownedByClub": false,
+    "description": "Celtic's second ground at Janefield Street, Parkhead, a disused brickyard about 200 yards from the first, opened 20 August 1892 against Renton and nicknamed Paradise. The first terracing held about 40,000; a pavilion and seated stand stood on the north side with running and cycling tracks round the pitch.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Celtic_Park"
+    ],
+    "notes": "R-23: capacity 'approximately 40,000' for the initial terracing. 45,107 watched Scotland v England in 1894 (record gate receipts); Britain's first press box was built in 1894; the club bought the site in 1897 (Wikipedia gives the price as 100,000 pounds), so ownedByClub false for 1892-97 (landlord not named). Rent not given."
+  },
+  {
+    "id": "love-street",
+    "name": "Love Street",
+    "opened": 1894,
+    "ownedByClub": true,
+    "description": "St Mirren's ground in Paisley from 1894, a former brickworks rented first on a ten-year lease, small, poorly drained and without grass. First home match a 3-0 defeat to Celtic on 8 September 1894. The original grandstand seated about 1,000, with a pavilion behind one goal.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Love_Street_(stadium)"
+    ],
+    "notes": "R-23: landowner Mr Fullerton first asked a high price, later 3,900 pounds, and the club bought it (ownedByClub true after the purchase, date not given; the ground was registered as Fullerton Park in its first season). Capacity in the 1890s not given; the page's 'almost 50,000' and record 47,438 are later. Replaced west-march."
+  },
+  {
+    "id": "the-oval-belfast",
+    "name": "The Oval",
+    "opened": 1892,
+    "description": "Glentoran's ground in east Belfast from 1892, after Westbourne (1886-92) and Ormeau Park (1882-86). First laid out at Dee Street; the pitch was turned 90 degrees in 1903.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Oval_(Belfast)"
+    ],
+    "notes": "R-23: capacity, landlord and rent in 1892 not given (modern infobox 26,556 total is not staged; record 35,000 in 1966). Later owner Glentoran Recreation Co Ltd."
+  },
+  {
+    "id": "sincil-bank",
+    "name": "Sincil Bank",
+    "opened": 1895,
+    "description": "Lincoln City's ground from 1895 (built 1894), after John O'Gaunt's (1884-95). Outside the 1888-93 window but staged as the destination of the O'Gaunt's move.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank"
+    ],
+    "notes": "R-23: capacity 11,400 is modern and not staged. Club owned it later, sold it to the council in 1982 for 225,000 pounds on a 125-year lease and bought it back in 2000. No 1890s landlord or rent found."
+  },
+  {
+    "id": "new-logie-green",
+    "name": "New Logie Green",
+    "opened": 1889,
+    "description": "Edinburgh ground St Bernard's moved to in 1889 (from Powderhall, 1883-89), which Hearts and Hibernian had also used.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Bernard%27s_F.C."
+    ],
+    "notes": "R-23: Wikipedia gives no capacity, landlord or rent. St Bernard's were back at the Royal Gymnasium by 1901."
+  },
+  {
+    "id": "westbourne-belfast",
+    "name": "Westbourne",
+    "opened": 1886,
+    "description": "Glentoran's ground in Ballymacarrett, east Belfast, 1886-92, before the Oval.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Oval_(Belfast)"
+    ],
+    "notes": "R-23: no capacity, landlord or rent given."
+  },
+  {
+    "id": "gresty-road-1897",
+    "name": "Gresty Road (original)",
+    "opened": 1897,
+    "description": "Crewe Alexandra's ground from 1897, east of the present Gresty Road site; demolished in 1906 for new railway lines. Outside 1888-93; staged as the destination after the Alexandra Recreation Ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gresty_Road"
+    ],
+    "notes": "R-23: capacity, landlord and rent not given. The present Gresty Road opened 1906 (10,153 all-seated today)."
+  }
+]
