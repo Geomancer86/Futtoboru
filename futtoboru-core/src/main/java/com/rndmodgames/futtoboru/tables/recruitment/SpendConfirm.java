@@ -63,6 +63,14 @@ public final class SpendConfirm {
                 LanguageModLoader.getValue("training_trainer_dismiss_yes"), action);
     }
 
+    /** SQD-02: "Raise X to 40s a week (was 30s)?" then {@code action} on Yes. */
+    public static void betterTerms(Stage stage, String man, int oldPence, int newPence, Runnable action) {
+        ask(stage, LanguageModLoader.getValue("terms_title"),
+                LanguageModLoader.format("terms_text", man, Money.format(Shortlists.pounds(newPence)),
+                        Money.format(Shortlists.pounds(oldPence))),
+                LanguageModLoader.getValue("terms_yes"), action);
+    }
+
     /** "Withdraw the offer to X?" then {@code action} on Yes (R-07w). */
     public static void withdraw(Stage stage, String man, Runnable action) {
         ask(stage, LanguageModLoader.getValue("offer_withdraw_title"),

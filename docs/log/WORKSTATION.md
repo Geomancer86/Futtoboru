@@ -326,3 +326,10 @@
 - 2026-12-02 · DECISION · D45 full engine push (producer): D40-2/D41-3 freeze lifted; ECS, viewer, calibration (CAL-01) and instant-result changes allowed toward E-06; instant result stays default until the producer flips it.
 - 2026-12-02 · MERGE · PT1-help @ 327f085c → 201fba8c · PT1-06 help line per setting; PT1-04 candidates' area words strong + 1-5 stars (spread follows the observer's range, `PerceptionStars`). Bundle conflict resolved by union; guards green. Round-2 fixes all merged.
 - 2026-12-02 · CLAIM · ws/CAL-01b, ws/MD-02-viewer1 (D45), ws/RET-02a.
+- 2026-12-02 · BUG · found in the sitting-1c launch log: every generated player is aged 20 at a new game (also in the 4fdd58f6 log); PersonGenerator draws 16-45, so something later overrides or misreads. CLAIM ws/FIX-AGES (Opus).
+- 2026-12-02 · MERGE · R-81 @ d2e693dd, folded (318 corrections, 1 merge) · English births; validate 0 errors. CLAIM R-83 Hearts 1904-14.
+- 2026-12-02 · MERGE · R-79 @ 24582af6, folded (105 corrections, 9 merges) · Home Championship 1906-14: British internationals complete 1888-1914; validate 0 errors. CLAIM R-84 Spain 2. Queued R-85, R-86.
+- 2026-12-02 · MERGE · R-82 @ a7393cdb, folded (9 corrections) · seasons 1903-05; validate 0 errors. NOTE: lane used curl only to probe ~80 Wikipedia URLs for existence (no content used); brief already says fetch tool only. CLAIM R-85 identity fixes + births.
+- 2026-12-02 · MERGE · RET-02a @ 6c0468e9 · retained list closed/settled = read-only register "The men on our books" (banner, no controls outside 16-30 April; answers PT1-10 as met), `RetainedListState`, Squad button "Engagements" / "Retained list (N to decide)", pre-season register letter → Squad; team-sheet item now done only by opening the team sheet (found in lane). Clean merge.
+- 2026-12-02 · MERGE · MD-02-viewer1 @ f9915fc1 · watch screen: `ui/Scoreboard` strip over the pitch (kit chips, score, half/minute), feed Key/Extended/Full switch (GameOptions `game.feed_level`), stats panel any time (S, pauses). Viewer only, no result change. Bundle conflict with BOOK3PRO's develop resolved by union; guards green.
+- 2026-12-02 · CLAIM · ws/RET-02b, ws/MD-02b.

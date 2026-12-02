@@ -216,6 +216,13 @@ public final class AnnualMeeting {
                 r.setVotesFor(vote.getVotes().get(at));
             }
         }
+        if (club.getSupporters() != null) { // FAN-01: the supporters are heard
+            r.setSupportersMood(club.getSupporters().getMood());
+            for (com.rndmodgames.futtoboru.data.CommitteeMover c
+                    : com.rndmodgames.futtoboru.engine.fans.Supporters.told(club.getSupporters(), 2)) {
+                r.getSupportersCauses().add(c.getCause());
+            }
+        }
         r.setSecretaryId(committee.getSecretaryId());
         r.setReengaged(reengages(committee.getSecretaryId(), committee.getConfidence(), lostPlace(vote, club.getId())));
         return r;

@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -162,6 +163,15 @@ public class ContractManager {
         LocalDate today = g.getGameDate().toLocalDate();
         return !today.isBefore(ContractCalendar.retainedListOpens(running))
                 && !today.isAfter(ContractCalendar.seasonEnd(running).toLocalDate());
+    }
+
+    /** RET-02a: the list's state today (closed, open, settled); closed without a game */
+    public RetainedListState retainedListState() {
+        SaveGame g = game();
+        if (g == null || g.getGameDate() == null) {
+            return RetainedListState.CLOSED;
+        }
+        return RetainedListState.of(runningSeason(g), g.getGameDate().toLocalDate());
     }
 
     // ------------------------------------------------------------------------------------------- the manager
@@ -419,7 +429,7 @@ public class ContractManager {
 
     /**
      * A committee's retained list for the men it has not decided (all of them at an AI club): it keeps its best men
-     * (ability, ties by id) up to its band's squad size, but lets veterans and, on a seeded whim, a few others outside
+     * (its judges' estimate of their ability, SCT-03; ties by id) up to its band's squad size, but lets veterans and, on a seeded whim, a few others outside
      * its best eleven go; the retained get about their asking wage and keep summer pay if they had it.
      */
     void committeeDecides(Club club, List<PlayerContract> ending, int season, LocalDate day) {
@@ -431,7 +441,9 @@ public class ContractManager {
                 ranked.add(p);
             }
         }
-        ranked.sort(Comparator.comparingDouble((Player p) -> -ContractTerms.ability(p))
+        // SCT-03: ranked by what its own judges make of each man (the club view), not by the truth
+        ClubJudges judges = ClubJudges.of(game(), club, random());
+        ranked.sort(Comparator.comparingDouble((Player p) -> -judges.clubAbility(p))
                 .thenComparing(ContractManager::idOf, Comparator.nullsLast(Comparator.naturalOrder())));
         List<PlayerContract> decided = new ArrayList<>();
         for (int i = 0; i < ranked.size(); i++) {
@@ -562,9 +574,10 @@ public class ContractManager {
             }
             ContractBand band = bandOf(club, season);
             int locals = 0;
+            ClubJudges judges = ClubJudges.of(g, club, random());
             for (int guard = 0; guard < MAX_SIGNINGS && needsMen(club, band); guard++) {
                 Position.Line line = shortLine(club.getPlayers());
-                Player p = bestFreeAgent(g, line, club, releasedBy);
+                Player p = bestFreeAgent(g, line, club, releasedBy, judges);
                 if (p != null) {
                     removeSame(g.getFreeAgents(), p);
                 } else {
@@ -590,9 +603,10 @@ public class ContractManager {
         List<Player> men = new ArrayList<>();
         List<String> lines = new ArrayList<>();
         int locals = 0;
+        ClubJudges judges = ClubJudges.of(g, club, random());
         for (int guard = 0; guard < MAX_SIGNINGS && needsMen(club, band); guard++) {
             Position.Line line = shortLine(club.getPlayers());
-            Player p = bestFreeAgent(g, line, club, releasedBy);
+            Player p = bestFreeAgent(g, line, club, releasedBy, judges);
             if (p != null) {
                 removeSame(g.getFreeAgents(), p);
             } else {
@@ -692,8 +706,12 @@ public class ContractManager {
         return null;
     }
 
-    /** The best free agent (ability, then id) of {@code line}, or of any line when null; null when there is none */
-    private static Player bestFreeAgent(SaveGame g, Position.Line line, Club club, java.util.Map<Player, Club> releasedBy) {
+    /**
+     * The best free agent (by the club's judges' estimate of his ability, SCT-03; then id) of {@code line}, or of any
+     * line when null; null when there is none
+     */
+    private static Player bestFreeAgent(SaveGame g, Position.Line line, Club club,
+            java.util.Map<Player, Club> releasedBy, ClubJudges judges) {
         Player best = null;
         for (Player p : g.getFreeAgents()) {
             if (p == null || p.getPerson() == null || releasedBy.get(p) == club || (line != null
@@ -704,8 +722,8 @@ public class ContractManager {
             boolean fit = Availability.isAvailable(p);
             boolean bestFit = best != null && Availability.isAvailable(best);
             if (best == null || (fit && !bestFit) || (fit == bestFit
-                    && (ContractTerms.ability(p) > ContractTerms.ability(best)
-                    || (ContractTerms.ability(p) == ContractTerms.ability(best) && idOf(p) < idOf(best))))) {
+                    && (judges.ability(p) > judges.ability(best)
+                    || (judges.ability(p) == judges.ability(best) && idOf(p) < idOf(best))))) {
                 best = p;
             }
         }

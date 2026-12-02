@@ -180,7 +180,9 @@ public final class TrainerHiring {
             return new Outcome(Result.NOT_AVAILABLE, null);
         }
         int ask = s.getAsks().get(s.getApplicants().indexOf(personId));
-        Committee.WageDecision vote = Committee.approveWage(game, club, Shortlists.pounds(ask));
+        // FIX-STOKE-2's means cap is the players' professional bill: a trainer is staff (paid as ExpenseCalculator's
+        // staff wages are), so the vote is on the committee's band alone, not on the club's means
+        Committee.WageDecision vote = Committee.approveWage(club, Shortlists.pounds(ask));
         if (!vote.approved()) {
             s.getVoted().add(personId);
             return new Outcome(Result.VOTED_DOWN, vote);

@@ -30,6 +30,8 @@ public final class AnnualMeetingPage {
     public final Integer targetPosition;
     public final String vote;
     public final Integer votesFor;
+    /** FAN-01: what the supporters said at the meeting, one line; null when the record has none (an older save). */
+    public final String supporters;
     /** The place the committee would ask of the club next season (read now, set when the season is drawn up), or null. */
     public final Integer nextTarget;
     /** The committee offers new terms. */
@@ -55,6 +57,9 @@ public final class AnnualMeetingPage {
         this.targetPosition = r.getTargetPosition();
         this.vote = r.getVote();
         this.votesFor = r.getVotesFor();
+        this.supporters = r.getSupportersMood() != null
+                ? com.rndmodgames.futtoboru.engine.fans.Supporters.line(r.getSupportersMood(), r.getSupportersCauses())
+                : null;
         this.nextTarget = club != null ? CommitteeManager.nextTargetPosition(game, club, r.getPlace()) : null;
         this.termsOffered = r.isReengaged();
         this.settled = r.isDecided();

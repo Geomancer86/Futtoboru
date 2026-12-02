@@ -35,6 +35,7 @@ import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.match.ecs.pitch.PitchGeometry;
@@ -47,8 +48,11 @@ import com.rndmodgames.futtoboru.match.ecs.view.PreMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.ReplayBuffer;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewerClock;
+import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
+import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
+import com.rndmodgames.futtoboru.ui.Scoreboard;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
@@ -60,7 +64,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  * the {@link FuttoboruGameEngine.WatchSession}'s, ticked by the engine's own step ({@code Live.tick}); the draw passes
  * only read it. Controls: pause, 1x/2x/4x, "Skip to result" (the rest is played at once over the frozen pitch, with
  * a "playing the rest" line) and, at full time,
- * "Match result". Keys: {@code SPACE} pause, {@code 1}/{@code 2}/{@code 4} speed, {@code ESC} skip.
+ * "Match result"; the feed level (key / extended / full, MD-02c) and the stats at any moment (MD-02e). A scoreboard
+ * strip sits over the pitch (MD-02a). Keys: {@code SPACE} pause, {@code 1}/{@code 2}/{@code 4} speed, {@code S} stats,
+ * {@code ESC} skip.
  *
  * <p>Owned by the game screen, which draws it in place of its own stage while it is {@link #active()}; call every
  * method on the render thread.
@@ -69,7 +75,8 @@ public final class MatchWatchView {
 
     /** Real time one frame may spend playing the rest of the match when skipping, seconds. */
     static final double SKIP_BUDGET_SECONDS = 0.025;
-    private static final int MAX_LINES = 120;
+    /** events the reporter has a line for, kept at every level so a switch of the feed level reprints them */
+    private static final int MAX_LINES = 400;
     private static final double[] SPEEDS = { 1, 2, 4 };
 
     private final FuttoboruGameEngine.WatchSession session;
@@ -80,6 +87,8 @@ public final class MatchWatchView {
     private final Club awayClub;
     private final MatchTickerText text;
     private final java.util.function.IntFunction<String> surnameOf;
+    /** saves the feed level the player picks (null in a game without preferences) */
+    private final com.rndmodgames.PreferencesManager preferences;
 
     private final Stage stage;
     private final SpriteBatch batch;
@@ -116,9 +125,22 @@ public final class MatchWatchView {
     private final VisTextButton resultButton;
     private final VisTextButton replayButton;
     private final MatchStats.Tally tally;
-    /** F-12: the half-time / full-time stats panel over the pitch. */
+    /** F-12: the half-time / full-time stats panel over the pitch; MD-02e: also at any moment. */
     private final VisTable statsPanel = new VisTable();
-    private boolean statsFullTime;
+
+    /** what the stats panel shows now: the break, full time, or the match so far (MD-02e) */
+    enum StatsMode {
+        HALF_TIME, FULL_TIME, LIVE
+    }
+
+    private StatsMode statsMode = StatsMode.LIVE;
+    /** MD-02e: whether the match was paused before the live stats opened (closing them gives that back) */
+    private boolean pausedBeforeStats;
+    private final VisTextButton statsButton;
+    /** MD-02c: the feed level buttons key / extended / full, in MatchEventLevel order */
+    private final java.util.List<VisTextButton> feedButtons = new java.util.ArrayList<>();
+    /** MD-02a: the scoreboard strip over the pitch */
+    private final Scoreboard scoreboard;
     private boolean halfTimeShown;
     private boolean fullTimeShown;
     private final java.util.ArrayDeque<MatchEvent> printed = new java.util.ArrayDeque<>();
@@ -152,6 +174,8 @@ public final class MatchWatchView {
         this.surnameOf = ref -> MatchEvents.surname(game.getCurrentGame(), match, ref);
         this.text = new MatchTickerText(homeClub.getName(), awayClub.getName(),
                 ref -> MatchEvents.surname(game.getCurrentGame(), match, ref));
+        this.text.setLevel(GameOptions.feedLevel());
+        this.preferences = game.preferences;
 
         // the viewer: the engine's own world, the engine's own tick
         PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
@@ -170,8 +194,13 @@ public final class MatchWatchView {
         resultButton = new VisTextButton(LanguageModLoader.getValue("watch_continue"));
         replayButton = new VisTextButton(LanguageModLoader.getValue("watch_replay"));
         replayButton.setDisabled(true);
+        statsButton = new VisTextButton(LanguageModLoader.getValue("watch_stats"));
         scroll = new VisScrollPane(lines);
         stage.addActor(buildLayout());
+        java.time.LocalDate day = match.getMatchDateTime() == null ? null : match.getMatchDateTime().toLocalDate();
+        scoreboard = new Scoreboard(homeClub.getName(), MatchPreviewScreenTable.kitColour(homeClub, day),
+                awayClub.getName(), MatchPreviewScreenTable.kitColour(awayClub, day));
+        stage.addActor(scoreboard);
         buildBanner();
         intro = buildIntro(game);
         statsPanel.setVisible(false);
@@ -321,6 +350,7 @@ public final class MatchWatchView {
         column.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
         // U-20 lane C: the orders and the controls sit in a dock; on a front-end theme it takes the theme's panel and
         // the theme's buttons and fonts (dressed every frame in render), the newsprint ticker above stays as it is
+        dock.add(feed()).growX().padBottom(UiTheme.space("xs")).row();
         dock.add(orders()).growX().row();
         boolean themed = themedDock();
         if (themed) {
@@ -348,6 +378,53 @@ public final class MatchWatchView {
         } catch (RuntimeException noTheme) {
             return false;
         }
+    }
+
+    /** MD-02c: the feed level switch, key / extended / full; the choice is remembered in the game options. */
+    private VisTable feed() {
+        VisTable t = new VisTable(true);
+        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_feed"));
+        title.setColor(UiTheme.color(themedDock() ? "text.secondary" : "ticker.ink"));
+        t.add(title).left();
+        ButtonGroup<VisTextButton> group = new ButtonGroup<>();
+        for (MatchEventLevel level : MatchEventLevel.values()) {
+            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(feedKey(level)), UiTheme.style("button.toggle"));
+            b.setProgrammaticChangeEvents(false);
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (b.isChecked()) {
+                        setFeedLevel(level);
+                    }
+                }
+            });
+            group.add(b);
+            feedButtons.add(b);
+            t.add(b).growX();
+        }
+        feedButtons.get(text.level().ordinal()).setChecked(true);
+        return t;
+    }
+
+    /** "watch_feed_key", "watch_feed_extended", "watch_feed_full" */
+    static String feedKey(MatchEventLevel level) {
+        return "watch_feed_" + level.name().toLowerCase(java.util.Locale.ROOT);
+    }
+
+    /** MD-02c: the feed prints this level from now on, the lines already given reprinted; saved for the next match. */
+    public void setFeedLevel(MatchEventLevel level) {
+        text.setLevel(level);
+        VisTextButton b = feedButtons.get(text.level().ordinal());
+        if (!b.isChecked()) {
+            b.setChecked(true);
+        }
+        if (preferences != null) {
+            preferences.updateFeedLevel(text.level());
+        } else {
+            GameOptions.setFeedLevel(text.level());
+        }
+        rebuildLines();
+        Log.info(Log.UI_MATCH, "MatchWatchView", "feed level " + text.level());
     }
 
     /** F-01: the manager's orders for his side: shape, style and an instruction; they bite at the next dead ball. */
@@ -434,6 +511,13 @@ public final class MatchWatchView {
             }
         });
         controls.add(replayButton).colspan(4).growX().row();
+        statsButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                toggleStats();
+            }
+        });
+        controls.add(statsButton).colspan(4).growX().row();
         controls.add(skipButton).colspan(4).growX().row();
         resultButton.setVisible(false);
         resultButton.addListener(new ChangeListener() {
@@ -545,9 +629,13 @@ public final class MatchWatchView {
         skipIntro();
         skipping = true;
         stopReplay();
+        if (statsPanel.isVisible() && statsMode == StatsMode.LIVE) {
+            statsPanel.setVisible(false);
+        }
         viewer.setPaused(false);
         skipButton.setDisabled(true);
         pauseButton.setDisabled(true);
+        statsButton.setDisabled(true);
     }
 
     /** Shows the clip of the last goal (the button, key R); while it plays, ends it. */
@@ -628,7 +716,8 @@ public final class MatchWatchView {
                     return true;
                 }
                 if (statsPanel.isVisible()) {
-                    if (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER) {
+                    if (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER
+                            || (keycode == Input.Keys.S || keycode == Input.Keys.ESCAPE) && statsMode == StatsMode.LIVE) {
                         closeStats();
                     }
                     return true;
@@ -650,6 +739,9 @@ public final class MatchWatchView {
                     return true;
                 case Input.Keys.R:
                     toggleReplay();
+                    return true;
+                case Input.Keys.S:
+                    toggleStats();
                     return true;
                 case Input.Keys.ESCAPE:
                     if (viewer.replaying()) {
@@ -724,6 +816,7 @@ public final class MatchWatchView {
         layoutSkipLine();
         layoutIntro();
         layoutStats();
+        layoutScoreboard();
         dressDock();
         stage.getViewport().apply(true);
         stage.act(delta);
@@ -782,14 +875,14 @@ public final class MatchWatchView {
             }
             if (e.type() == MatchEventType.HALF_TIME && !halfTimeShown && !skipping) {
                 halfTimeShown = true;
-                showStats(false);
+                showStats(StatsMode.HALF_TIME);
             }
             if (e.type() == MatchEventType.GOAL || e.type() == MatchEventType.DISPUTED_GOAL) {
                 autoReplayTick = e.tick() + 2L * 30;
             }
-            if (text.shows(e)) {
+            if (text.speaks(e)) { // kept at every level; rebuildLines prints those of the chosen one
                 printed.addFirst(e);
-                added = true;
+                added = added || text.shows(e);
             }
         }
         while (printed.size() > MAX_LINES) {
@@ -803,24 +896,77 @@ public final class MatchWatchView {
             resultButton.setVisible(true);
             skipButton.setVisible(false);
             pauseButton.setDisabled(true);
+            statsButton.setDisabled(true);
         }
         if (live.finished() && !fullTimeShown) {
             fullTimeShown = true;
-            showStats(true);
+            showStats(StatsMode.FULL_TIME);
         }
     }
 
-    // ---- F-12: stats at half-time and full time ---------------------------------------------------------------------
+    // ---- F-12: stats at half-time and full time; MD-02e: at any moment ----------------------------------------------
 
-    private void showStats(boolean fullTime) {
-        statsFullTime = fullTime;
+    /**
+     * MD-02e: opens the stats of the match so far (the button, key S) and pauses the match; again, closes them and
+     * gives back the pause state. Not before kick-off, while skipping, or once the match is over (full time has its own).
+     */
+    public void toggleStats() {
+        if (statsPanel.isVisible()) {
+            if (statsMode == StatsMode.LIVE) {
+                closeStats();
+            }
+            return;
+        }
+        if (!canOpenLiveStats(intro.active(), skipping, live.finished())) {
+            return;
+        }
+        pausedBeforeStats = viewer.paused();
+        showStats(StatsMode.LIVE);
+    }
+
+    /** MD-02e: the live stats open once the pre-match scene is over, unless skipping or after full time. */
+    static boolean canOpenLiveStats(boolean introActive, boolean skipping, boolean finished) {
+        return !introActive && !skipping && !finished;
+    }
+
+    /** MD-02e: the panel's title key for each mode */
+    static String statsTitleKey(StatsMode mode) {
+        switch (mode) {
+            case HALF_TIME:
+                return "watch_half_time";
+            case FULL_TIME:
+                return "watch_full_time";
+            default:
+                return "watch_stats_now";
+        }
+    }
+
+    /** MD-02e: the panel's closing button key for each mode */
+    static String statsCloseKey(StatsMode mode) {
+        switch (mode) {
+            case HALF_TIME:
+                return "watch_second_half";
+            case FULL_TIME:
+                return "watch_continue";
+            default:
+                return "watch_stats_close";
+        }
+    }
+
+    public boolean statsShown() {
+        return statsPanel.isVisible();
+    }
+
+    private void showStats(StatsMode mode) {
+        statsMode = mode;
+        boolean fullTime = mode == StatsMode.FULL_TIME;
         if (!fullTime) {
             setPaused(true);
         }
         statsPanel.clear();
         statsPanel.setBackground(tinted("ticker.paper"));
         statsPanel.pad(UiTheme.space("md"));
-        VisLabel title = new VisLabel(LanguageModLoader.getValue(fullTime ? "watch_full_time" : "watch_half_time"));
+        VisLabel title = new VisLabel(LanguageModLoader.getValue(statsTitleKey(mode)));
         title.setFontScale(UiTheme.fontScale("heading"));
         title.setColor(UiTheme.color("ticker.ink"));
         VisLabel score = new VisLabel(homeClub.getName() + " " + live.homeGoals() + " - " + live.awayGoals() + " "
@@ -836,10 +982,10 @@ public final class MatchWatchView {
                 awayClub.getName(), year, "ticker.ink", "ticker.ink.soft")).row();
         statsPanel.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).padTop(UiTheme.space("xs"))
                 .padBottom(UiTheme.space("xs")).row();
-        if (!fullTime && !session.readOnly()) {
+        if (mode == StatsMode.HALF_TIME && !session.readOnly()) {
             statsPanel.add(teamTalks()).growX().padBottom(UiTheme.space("xs")).row();
         }
-        VisTextButton go = new VisTextButton(LanguageModLoader.getValue(fullTime ? "watch_continue" : "watch_second_half"));
+        VisTextButton go = new VisTextButton(LanguageModLoader.getValue(statsCloseKey(mode)));
         go.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -852,7 +998,7 @@ public final class MatchWatchView {
         }
         statsPanel.setVisible(true);
         statsPanel.pack();
-        Log.info(Log.UI_MATCH, "MatchWatchView", (fullTime ? "full time" : "half time") + " stats shown");
+        Log.info(Log.UI_MATCH, "MatchWatchView", mode + " stats shown");
     }
 
     /** F-16: the half-time team talk, one choice (default: say nothing); it bites from the second half. */
@@ -903,10 +1049,10 @@ public final class MatchWatchView {
 
     private void closeStats() {
         statsPanel.setVisible(false);
-        if (statsFullTime) {
+        if (statsMode == StatsMode.FULL_TIME) {
             finish();
         } else {
-            setPaused(false);
+            setPaused(statsMode == StatsMode.LIVE && pausedBeforeStats);
         }
     }
 
@@ -926,14 +1072,40 @@ public final class MatchWatchView {
         scoreLabel.setText(homeClub.getName() + " " + live.homeGoals() + " - " + live.awayGoals() + " "
                 + awayClub.getName());
         MatchEventLog log = live.events();
-        minuteLabel.setText(viewer.replaying() ? LanguageModLoader.getValue("watch_replay_tag") : live.finished() ? LanguageModLoader.getValue("watch_full_time")
-                : LanguageModLoader.format("match_goal_minute", log.minuteOf(live.world().tickCount())));
+        int minute = log.minuteOf(live.world().tickCount());
+        String replayTag = LanguageModLoader.getValue("watch_replay_tag");
+        minuteLabel.setText(viewer.replaying() ? replayTag : live.finished() ? LanguageModLoader.getValue("watch_full_time")
+                : LanguageModLoader.format("match_goal_minute", minute));
+        scoreboard.set(live.homeGoals(), live.awayGoals(),
+                viewer.replaying() ? replayTag : Scoreboard.clockText(minute, live.inSecondHalf(), live.finished()));
+    }
+
+    /** MD-02a: the strip centred at the top of the pitch, left of the ticker column. */
+    private void layoutScoreboard() {
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        scoreboard.pack();
+        scoreboard.setPosition(Math.round(scoreboardX(worldW, scoreboard.getWidth())),
+                Math.round(worldH - scoreboard.getHeight() - UiTheme.space("sm")));
+    }
+
+    /** MD-02a: the room over the pitch (the window left of the ticker column), in UI units. */
+    static float pitchWidth(float worldW) {
+        return Math.max(0f, worldW - UiTheme.size("ticker.w"));
+    }
+
+    /** MD-02a: the strip's left edge, centred over the pitch, never off its left side. */
+    static float scoreboardX(float worldW, float stripW) {
+        return Math.max(0f, (pitchWidth(worldW) - stripW) / 2f);
     }
 
     private void rebuildLines() {
         lines.clearChildren();
         float lineW = UiTheme.size("ticker.line.w");
         for (MatchEvent e : printed) {
+            if (!text.shows(e)) {
+                continue;
+            }
             boolean strong = MatchTickerText.emphasised(e);
             VisLabel minute = new VisLabel(e.minute() + "'");
             minute.setColor(UiTheme.color("ticker.ink.soft"));

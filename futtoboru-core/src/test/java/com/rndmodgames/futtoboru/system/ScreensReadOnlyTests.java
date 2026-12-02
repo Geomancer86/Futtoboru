@@ -106,6 +106,19 @@ class ScreensReadOnlyTests extends BaseTest {
         assertEquals(before, GameFingerprint.of(game).toString());
     }
 
+    /** FAN-01: the supporters' line on the Committee screen and in the paper reads the mood and stores nothing. */
+    @Test
+    void supportersLine() {
+        application.setSeed(1888L);
+        SaveGame game = NewGameFixture.newGame(application);
+        Club club = game.getCurrentClub();
+        com.rndmodgames.futtoboru.engine.fans.Supporters.of(club).addCauses(java.util.List.of(
+                new com.rndmodgames.futtoboru.data.CommitteeMover(game.getGameDate(), "win", true, 4, null)));
+        String before = GameFingerprint.of(game).toString();
+        assertNotNull(com.rndmodgames.futtoboru.engine.fans.Supporters.line(club.getSupporters(), 3));
+        assertEquals(before, GameFingerprint.of(game).toString());
+    }
+
     /** AGM-01b: the annual meeting screen reads its page (and the committee's view of next season) and stores nothing. */
     @Test
     void annualMeetingPage() {

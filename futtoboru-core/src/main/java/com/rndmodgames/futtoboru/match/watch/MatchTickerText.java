@@ -12,10 +12,12 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel;
  */
 public final class MatchTickerText {
 
-    /** The ticker shows these levels: key events and the extended ones (shots, saves, fouls given, knocks). */
-    public static final MatchEventLevel LEVEL = MatchEventLevel.EXTENDED;
+    /** The level the ticker starts at: key events and the extended ones (shots, saves, fouls given, knocks). */
+    public static final MatchEventLevel DEFAULT_LEVEL = MatchEventLevel.EXTENDED;
 
     private final Commentary commentary;
+    /** MD-02c: the level the player chose (key / extended / full) */
+    private MatchEventLevel level = DEFAULT_LEVEL;
 
     /**
      * @param surname the surname of the man a player ref names, null when unknown
@@ -24,9 +26,28 @@ public final class MatchTickerText {
         this.commentary = new Commentary(homeName, awayName, surname);
     }
 
-    /** True when the ticker prints this event. */
+    /** True when the ticker prints this event at its level. */
     public boolean shows(MatchEvent e) {
-        return e.shownAt(LEVEL) && line(e) != null;
+        return passes(level, e) && line(e) != null;
+    }
+
+    /** MD-02c: true when the reporter has a line for this event at some level (the ticker keeps it for a switch). */
+    public boolean speaks(MatchEvent e) {
+        return line(e) != null;
+    }
+
+    /** MD-02c: the level filter, pure: an event passes when its level shows under {@code filter} (null: default). */
+    public static boolean passes(MatchEventLevel filter, MatchEvent e) {
+        return e != null && e.shownAt(filter == null ? DEFAULT_LEVEL : filter);
+    }
+
+    public MatchEventLevel level() {
+        return level;
+    }
+
+    /** MD-02c: the level the ticker prints from now on (null: the default) */
+    public void setLevel(MatchEventLevel level) {
+        this.level = level == null ? DEFAULT_LEVEL : level;
     }
 
     /** The line for an event, or null when the ticker has nothing to say of it (F-13: the reporter, {@link Commentary}). */

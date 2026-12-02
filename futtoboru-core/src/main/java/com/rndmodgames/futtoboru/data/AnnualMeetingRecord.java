@@ -45,6 +45,10 @@ public class AnnualMeetingRecord implements Serializable {
     private String vote = VOTE_NONE;
     private Integer votesFor;
 
+    /** FAN-01: the supporters' mood at the meeting (0..100) and its heaviest causes (names); null in older saves. */
+    private Integer supportersMood;
+    private List<String> supportersCauses = new ArrayList<>();
+
     private Long secretaryId;
     /**
      * An AI club: the secretary was re-engaged (true) or dismissed (false), by the same rule as the player's offer. The
@@ -392,6 +396,21 @@ public class AnnualMeetingRecord implements Serializable {
 
     public void setVote(String vote) {
         this.vote = vote;
+    }
+
+    public Integer getSupportersMood() {
+        return supportersMood;
+    }
+
+    public void setSupportersMood(Integer supportersMood) {
+        this.supportersMood = supportersMood;
+    }
+
+    public List<String> getSupportersCauses() {
+        if (supportersCauses == null) {
+            supportersCauses = new ArrayList<>();
+        }
+        return supportersCauses;
     }
 
     public Integer getVotesFor() {

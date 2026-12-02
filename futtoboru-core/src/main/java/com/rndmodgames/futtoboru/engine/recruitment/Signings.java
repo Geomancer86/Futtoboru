@@ -408,6 +408,7 @@ public final class Signings {
             withdrawStale(game, now);
             WatchTrips.daily(game, now, root);
             aiOffers(game, now, root);
+            BetterTerms.aiDaily(game, now, root); // SQD-02 (D31)
         }
     }
 
@@ -536,7 +537,7 @@ public final class Signings {
     /**
      * Each Monday an AI club below its band's minimum squad plus {@link #AI_OVER_MINIMUM} (at most its squad size)
      * and with no offer out puts terms to the best man of its list
-     * (by ability; one who asked for more gets what he asked, within {@link #AI_STRETCH} of the band): professional
+     * (by its trainer's estimate of his ability, SCT-03; one who asked for more gets what he asked, within {@link #AI_STRETCH} of the band): professional
      * at what he would want (by the band's share of professionals, summer pay by its share, a job found at a club
      * outside the League), else amateur.
      */
@@ -553,6 +554,8 @@ public final class Signings {
                 continue;
             }
             Player best = null;
+            double bestAbility = 0;
+            ClubJudges judges = ClubJudges.of(game, club, root); // SCT-03: its own judges' estimates, not the truth
             for (ShortlistEntry e : Shortlists.listed(game, club)) {
                 Player p = Shortlists.man(game, e.getPlayer());
                 if (p == null || p.getPerson() == null || (p.getPerson().getBirthDate() != null
@@ -563,15 +566,16 @@ public final class Signings {
                 if (last != null && !Offer.ASKED.equals(last.getStatus())) {
                     continue; // he refused, or the committee would not pay him
                 }
-                if (best == null || ContractTerms.ability(p) > ContractTerms.ability(best)
-                        || (ContractTerms.ability(p) == ContractTerms.ability(best) && p.getId() < best.getId())) {
+                double ability = judges.ability(p);
+                if (best == null || ability > bestAbility || (ability == bestAbility && p.getId() < best.getId())) {
                     best = p;
+                    bestAbility = ability;
                 }
             }
             if (best == null) {
                 continue;
             }
-            if (WatchTrips.trainerWatches(game, club, best, now, root)) {
+            if (WatchTrips.trainerWatches(game, club, best, now, root, judges)) {
                 continue; // SCT-01 (D31): the trainer goes to see his first choice; the offer follows his report
             }
             RandomSource rng = root.fork("recruit:ai-sign:" + club.getId() + ":" + day);
