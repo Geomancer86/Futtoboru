@@ -308,19 +308,36 @@ public class MainMenuManager {
         setActiveMainScreen(GameScreenId.SEASON_PAGE);
     }
 
-    /** A menu entry was picked: its screen starts a new Back history. */
+    /**
+     * A menu entry was picked: its screen starts a new Back history. PT1-05: on match day, once the preview was
+     * opened, it stays one Back away until the match is played (pre-match actions are not lost).
+     */
     public void openMenuEntry(GameScreenId screen) {
-        history.reset(screen);
+        if (matchPreviewPending()) {
+            history.resetKeeping(screen, GameScreenId.MATCH_PREVIEW);
+        } else {
+            history.reset(screen);
+        }
         if (screen == GameScreenId.MAIN_SQUAD && squadScreenTable != null) {
             squadScreenTable.showPlayers(); // G-01: the menu entry opens on the players list
         }
         setActiveMainScreen(screen);
     }
 
+    /** PT1-05: true on match day while the player's match is still to be played */
+    private boolean matchPreviewPending() {
+        com.rndmodgames.futtoboru.engine.FuttoboruGameEngine engine = gameRef == null ? null
+                : ((com.rndmodgames.futtoboru.game.Futtoboru) gameRef).getGameEngine();
+        return engine != null
+                && engine.getNextGameAction() == com.rndmodgames.futtoboru.engine.FuttoboruGameEngine.MATCH_PREVIEW_ACTION;
+    }
+
     /** G-01: the Squad screen on its Team Sheet tab. */
     public void openTeamSheet() {
         if (navigation.current() == GameScreenId.MATCH_PREVIEW) {
             // BUG-03: from a preview the Team sheet is a step forward, so Back returns to that same preview
+            // (PT1-05: even when the Squad came before the preview)
+            history.push(GameScreenId.MAIN_SQUAD);
             setActiveMainScreen(GameScreenId.MAIN_SQUAD);
             if (navigation.current() == GameScreenId.MAIN_SQUAD) {
                 squadScreenTable.showTeamSheet();

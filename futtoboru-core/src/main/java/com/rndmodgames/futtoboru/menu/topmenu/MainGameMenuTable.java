@@ -70,6 +70,8 @@ public class MainGameMenuTable extends VisTable {
     VisTextButton continueToEventButton = new VisTextButton(LanguageModLoader.getValue("continue_to_event"));
     VisTextButton matchPreviewButton = new VisTextButton(LanguageModLoader.getValue("match_preview"));
     VisTextButton matchResultButton = new VisTextButton(LanguageModLoader.getValue("match_result"));
+    /** PT1-05: "Match preview" beside Match Result on match day, so the preview is reachable from any screen */
+    VisTextButton previewAgainButton = new VisTextButton(LanguageModLoader.getValue("match_preview"));
     /** DESK-01d: match day in one press: the match is played, the day goes on and the result is told by the ticker */
     VisTextButton playAndContinueButton = new VisTextButton(LanguageModLoader.getValue("play_match_and_continue"));
     VisTextButton drawButton = new VisTextButton(LanguageModLoader.getValue("mandatory_draw"));  // Mandatory draw button
@@ -201,7 +203,14 @@ public class MainGameMenuTable extends VisTable {
                 matchPreview();
             }
         });
-        
+        // PT1-05: on match day, after the preview, the preview stays one click away beside Match Result
+        previewAgainButton.addListener(new ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                matchPreview();
+            }
+        });
+
         playAndContinueButton.addListener(new ClickListener() {
             @Override
             public void clicked(InputEvent event, float x, float y) {
@@ -288,6 +297,7 @@ public class MainGameMenuTable extends VisTable {
         skin.primary(continueGameButton);
         skin.primary(matchPreviewButton);
         skin.primary(matchResultButton);
+        skin.quiet(previewAgainButton);
         skin.quiet(playAndContinueButton);
         skin.primary(drawButton);
         skin.dressGame(this);
@@ -749,12 +759,10 @@ public class MainGameMenuTable extends VisTable {
         
         mainMenuManager.setActiveMainScreen(GameScreenId.MATCH_PREVIEW);
         
-        /**
-         * TODO: RESET BUTTON TO MATCH RESULT
-         *  - If the player goes back to any other screen, the BUTTON should be reset back to MATCH PREVIEW because
-         *      there is no other way to go to the screen for now, no buttons to get there clicking on a match list
-         */
+        // PT1-05: Match Result is the main action now; "Match preview" stays beside it, so leaving the preview for
+        // the team sheet, the squad or any menu never loses the way back before the match is played
         mainButtonContainer.clear();
+        mainButtonContainer.add(previewAgainButton);
         mainButtonContainer.add(matchResultButton);
     }
     
