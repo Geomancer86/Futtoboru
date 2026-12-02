@@ -18781,5 +18781,29 @@
     ],
     "notes": "R-55: born year sourced.",
     "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "ballynafeigh",
+    "field": "lat",
+    "old": null,
+    "new": 54.5832,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ballynafeigh"
+    ],
+    "notes": "Wikipedia coordinates (of the south Belfast electoral district, approximate for the Ulster Cricket Ground area)",
+    "applied": true
+  },
+  {
+    "kind": "place",
+    "id": "ballynafeigh",
+    "field": "lon",
+    "old": null,
+    "new": -5.9338,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ballynafeigh"
+    ],
+    "notes": "Wikipedia coordinates (district, approximate)",
+    "applied": true
   }
 ]

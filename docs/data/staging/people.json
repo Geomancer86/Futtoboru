@@ -38898,5 +38898,56 @@
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newton_Heath_F.C._season"
     ],
     "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Goalscorer named in the match tables only (the page has no squad table, positions or apps). "
+  },
+  {
+    "id": "john-mcalery-1848",
+    "firstName": "John McCredy",
+    "lastName": "McAlery",
+    "born": "1848-11-29",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_McAlery"
+    ],
+    "notes": "Non-player. Born 29 November 1848 in Rathfriland, Co. Down (some sources 1849), died 3 December 1925 in Belfast. Helped form Cliftonville Cricket Club (1870, treasurer), founded Cliftonville Association Football Club (advertised 20 September 1879), captain and full-back, organised the Queen's Hotel meeting of 18 November 1880 that formed the IFA, its secretary 1880-88; refereed internationals until 1887."
+  },
+  {
+    "id": "charles-vane-tempest-stewart-1852",
+    "firstName": "Charles",
+    "lastName": "Vane-Tempest-Stewart",
+    "born": "1852-07-16",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Vane-Tempest-Stewart,_6th_Marquess_of_Londonderry",
+      "https://en.wikipedia.org/wiki/Irish_Football_Association"
+    ],
+    "notes": "Non-player. 6th Marquess of Londonderry, born 16 July 1852 in London, died 8 February 1915 at Wynyard Park. IFA president 1889-1909 per the IFA page (his own page only tags him as a former IFA president)."
+  },
+  {
+    "id": "lord-spencer-chichester-1865",
+    "firstName": "Spencer",
+    "lastName": "Chichester",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Football_Association"
+    ],
+    "notes": "Non-player. Lord Spencer Chichester, IFA president 1880-89 per the IFA page. Birth unknown (1865 placeholder); the Wikipedia page of that name is the MP of 1775-1819, who cannot be the same man."
+  },
+  {
+    "id": "m-mcneice-1865",
+    "firstName": "M.",
+    "lastName": "McNeice",
+    "knownAs": "M. McNeice",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cliftonville_F.C.",
+      "https://en.wikipedia.org/wiki/Irish_Football_League"
+    ],
+    "notes": "Non-player. M. McNeice of Cliftonville, first president of the Irish Football League (founded 14 March 1890) per the Cliftonville page; first name not given."
   }
 ]

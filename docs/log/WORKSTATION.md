@@ -289,3 +289,4 @@
 - 2026-12-01 · MERGE · R-52 @ f0f21de5, folded · Uruguay 4; R-48's Spanish histories replaced with the corrected texts; validate_staging 0 errors. CLAIM R-55 `ws/R-R-55` season 1894-95.
 - 2026-12-01 · MERGE · R-53 @ 0346d5b3, folded (41 corrections, McVicker merge) · validate_staging 0 errors. CLAIM R-56 `ws/R-R-56` Ireland 1888-1900.
 - 2026-12-01 · MERGE · R-54 @ 9c3233a1, folded (10 corrections) · season 1893-94; validate_staging 0 errors. CLAIM R-57 `ws/R-R-57` Brazil 1907-14.
+- 2026-12-01 · MERGE · R-55 @ 0762f181 (season 1894-95) and R-56 @ 707363ff (Ireland 1888-1900), folded; validate_staging 0 errors. CLAIM R-58 era rules 1892-1900, R-59 Hearts 1901-04.

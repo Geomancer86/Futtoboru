@@ -1358,7 +1358,9 @@
       "https://en.wikipedia.org/wiki/Ballynafeigh"
     ],
     "notes": "South Belfast district; Ulster FC. No population (1881/1891 census not reached); no lat/lon.",
-    "country": "ireland"
+    "country": "ireland",
+    "lat": 54.5832,
+    "lon": -5.9338
   },
   {
     "id": "ligoniel",
@@ -3264,5 +3266,75 @@
     "notes": "R-55: south London district beside the Crystal Palace site (staged ground crystal-palace-ground), venue of the FA Cup finals 1895-1914. No 1891 population found (page gives only the 2011 figure).",
     "lat": 51.4254,
     "lon": -0.0544
+  },
+  {
+    "id": "ringsend",
+    "name": "Ringsend",
+    "kind": "district",
+    "area": "leinster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ringsend"
+    ],
+    "notes": "Southside inner suburb of Dublin on the south bank of the Liffey; Shelbourne formed there in 1895. No 1891 population on the page.",
+    "lat": 53.34194,
+    "lon": -6.22639
+  },
+  {
+    "id": "sandymount",
+    "name": "Sandymount",
+    "kind": "district",
+    "area": "leinster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandymount"
+    ],
+    "notes": "Seaside residential suburb of south Dublin; Freebooters' ground. No 1891 population on the page.",
+    "lat": 53.33056,
+    "lon": -6.215
+  },
+  {
+    "id": "glasnevin",
+    "name": "Glasnevin",
+    "kind": "district",
+    "area": "leinster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasnevin"
+    ],
+    "notes": "Northern Dublin suburb on the Tolka; Bohemians' Whitehall Farm 1895-96. No 1891 population (1,001 in the 1830s only).",
+    "lat": 53.371859,
+    "lon": -6.267357
+  },
+  {
+    "id": "phibsborough",
+    "name": "Phibsborough",
+    "kind": "district",
+    "area": "leinster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dalymount_Park"
+    ],
+    "notes": "North Dublin district of Dalymount Park (from 1901); coordinates are those of the stadium page. No population.",
+    "lat": 53.36167,
+    "lon": -6.275
+  },
+  {
+    "id": "jones-road-dublin",
+    "name": "Jones Road",
+    "kind": "district",
+    "area": "leinster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Croke_Park"
+    ],
+    "notes": "Dublin sports-ground district, later Croke Park; Bohemians 1893-95. Coordinates of Croke Park.",
+    "lat": 53.3608,
+    "lon": -6.2511
   }
 ]

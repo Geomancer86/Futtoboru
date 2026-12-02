@@ -45,3 +45,15 @@ Full goal columns (GF-GA) are on the season pages cited by each champion event. 
 1. Irish internationals 1893-1900 (Home Championship XIs via englandfootballonline / welshsoccerarchive pages, like R-11) with their Linfield/Distillery/Glentoran/Cliftonville clubs for squads 1892-1900.
 2. Belfast Charity Cup and Leinster Senior Cup winners, Irish Intermediate/Junior Cup, FAI-era Dublin grounds (Shelbourne Park, Whitehall Farm).
 3. Wikipedia player pages of Linfield/Distillery/Cliftonville/Glentoran men (Bob Milne, Olphie Stanfield, Jack Peden) for births and clubs.
+
+## Fold (R-56, 2026-12-01)
+- `incoming/R-56/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `clubs.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 25 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/officials.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
