@@ -952,3 +952,14 @@ def test_training_checks(pack):
     assert "`swimming`" in out
     assert "days: must be from 1 to 7" in out
     assert "costPence: must be at least 1" in out
+
+
+def test_economy_admission_steps_are_sourced_prices_and_must_be_positive(pack):
+    rows = json.loads(ROOT.joinpath(*ECONOMY).read_text(encoding="utf-8"))
+    for e in rows:
+        assert e["admissionSteps"] == [2, 3, 4, 6]  # 2d fenced ground, Bolton 3d and 6d, Burnley 4d (GROUNDS_1888-89.md)
+
+    def bad(d):
+        d[0]["admissionSteps"] = [2, 0]
+    edit(pack.joinpath(*ECONOMY), bad)
+    assert "`admissionSteps` has 0, not above 0" in errors(pack)

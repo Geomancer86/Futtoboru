@@ -40,7 +40,7 @@ public final class GateBook {
 
     /** One line of the book. {@code taken}, {@code visitors} and {@code net} are null until the match is played. */
     public record Row(Long matchId, LocalDateTime date, String opponent, boolean home, ExpectedGate expected,
-            BigDecimal taken, BigDecimal visitors, BigDecimal net) {
+            BigDecimal taken, BigDecimal visitors, BigDecimal net, BigDecimal charged) {
 
         public boolean played() {
             return net != null;
@@ -69,23 +69,19 @@ public final class GateBook {
         ClubEconomy economy = ClubEconomies.of(game, home, day);
         boolean friendly = FriendlyArranger.isFriendly(match);
         int capacity = ground.getCapacity();
-        int maxPerDay = capacity / 7;
-        int minPerDay = 20;
         int ceiling = capacity;
-        if (friendly) {
-            double crowd = economy.getFriendlyCrowd();
-            maxPerDay = (int) (maxPerDay * crowd);
-            minPerDay = 5;
-            if (economy.getFriendlyCrowdMax() > 0) {
-                ceiling = Math.min(ceiling, economy.getFriendlyCrowdMax());
-            }
-            minPerDay = Math.max((int) (minPerDay * crowd), 1);
+        // the sale a day: the model's share of the ground, a friendly's own share, the crowd's answer to the price (GATE-01)
+        double share = (friendly ? economy.getFriendlyCrowd() : 1.0) * GatePrice.crowd(game, home, match, economy);
+        int maxPerDay = (int) ((capacity / 7) * share);
+        int minPerDay = Math.max((int) ((friendly ? 5 : 20) * share), 1);
+        if (friendly && economy.getFriendlyCrowdMax() > 0) {
+            ceiling = Math.min(ceiling, economy.getFriendlyCrowdMax());
         }
         maxPerDay = Math.max(1, Math.min(maxPerDay, ceiling));
         minPerDay = Math.min(Math.max(minPerDay, 1), maxPerDay);
         long until = Math.max(0, ChronoUnit.DAYS.between(today != null ? today : day, day));
         int days = (int) Math.min(SELLING_DAYS, until + 1);
-        BigDecimal admission = economy.admission(match.getMatchType());
+        BigDecimal admission = ClubEconomy.pounds(GatePrice.pence(home, economy, match.getMatchType()));
         int least = Math.min(ceiling, days * minPerDay);
         int most = Math.min(ceiling, days * maxPerDay);
         return new ExpectedGate(pounds(admission, least), pounds(admission, most));
@@ -137,6 +133,31 @@ public final class GateBook {
         return forecast(game, probe, game.getGameDate() != null ? game.getGameDate().toLocalDate() : null);
     }
 
+    /**
+     * GATE-01: what a full week of sale should bring for a home match of {@code matchType} at the price the club
+     * charges now, for the price panel beside each step. The next home match of that kind names the opponent (the
+     * fixture's pull); without one the fixture is an average one. Nothing is stored.
+     */
+    public static ExpectedGate forecastKind(SaveGame game, Club home, int matchType) {
+        if (game == null || home == null || game.getGameDate() == null) {
+            return null;
+        }
+        LocalDate today = game.getGameDate().toLocalDate();
+        Match probe = new Match();
+        probe.setMatchType(matchType);
+        probe.setHomeClubId(home.getId());
+        probe.setMatchDateTime(today.plusDays(SELLING_DAYS - 1).atTime(FriendlyArranger.KICK_OFF_HOUR, 0));
+        for (Match m : home.getScheduledMatches()) {
+            if (m != null && m.getMatchType() != null && m.getMatchType() == matchType
+                    && home.getId().equals(m.getHomeClubId()) && m.getMatchDateTime() != null
+                    && !m.getMatchDateTime().toLocalDate().isBefore(today)) {
+                probe.setAwayClubId(m.getAwayClubId());
+                break;
+            }
+        }
+        return forecast(game, probe, today);
+    }
+
     /** The club's gate book: its friendlies, played or agreed, newest first. */
     public static Page of(SaveGame game, Club club) {
         List<Row> rows = new ArrayList<>();
@@ -161,6 +182,7 @@ public final class GateBook {
             BigDecimal visitors = null;
             BigDecimal taken = null;
             BigDecimal net = null;
+            BigDecimal charged = m.getAdmissionCharged();
             if (played) {
                 BigDecimal gate = m.getMatchRevenue() != null ? m.getMatchRevenue() : BigDecimal.ZERO;
                 BigDecimal paid = m.getGuarantee() != null ? m.getGuarantee() : BigDecimal.ZERO;
@@ -169,7 +191,7 @@ public final class GateBook {
                 net = home ? gate.subtract(paid) : paid;
             }
             rows.add(new Row(m.getId(), m.getMatchDateTime(), other != null ? other.getName() : "", home,
-                    m.getExpectedGate(), taken, visitors, net));
+                    m.getExpectedGate(), taken, visitors, net, charged));
         }
         rows.sort(Comparator.comparing(Row::date).reversed());
         return new Page(rows.size() > MAX_ROWS ? new ArrayList<>(rows.subList(0, MAX_ROWS)) : rows);

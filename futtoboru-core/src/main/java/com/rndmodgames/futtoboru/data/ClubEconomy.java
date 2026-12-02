@@ -31,6 +31,7 @@ public class ClubEconomy {
     private double friendlyGuarantee;
     private double friendlyGateShare;
     private String confidence;
+    private double[] admissionSteps = { 2, 3, 4, 6 };
 
     /**
      * The built-in economy of a game without game data (unit tests that build their own clubs): the figures the game
@@ -68,6 +69,35 @@ public class ClubEconomy {
         } else if (matchType != null && matchType == Match.CUP_MATCH) {
             pence = cupAdmissionPence;
         }
+        return BigDecimal.valueOf(pence).divide(PENCE_PER_POUND, 11, RoundingMode.HALF_UP);
+    }
+
+    /** GATE-01: the admissions, in pence, a club may choose (sourced: 2d once fenced, Bolton 3d and 6d, Burnley 4d), ascending */
+    public double[] getAdmissionSteps() {
+        return admissionSteps.clone();
+    }
+
+    public void setAdmissionSteps(double[] steps) {
+        if (steps != null && steps.length > 0) {
+            double[] sorted = steps.clone();
+            java.util.Arrays.sort(sorted);
+            this.admissionSteps = sorted;
+        }
+    }
+
+    /** The data price for {@code matchType}, in pence */
+    public double admissionPence(Integer matchType) {
+        if (matchType != null && matchType == Match.LEAGUE_MATCH) {
+            return leagueAdmissionPence;
+        }
+        if (matchType != null && matchType == Match.CUP_MATCH) {
+            return cupAdmissionPence;
+        }
+        return friendlyAdmissionPence;
+    }
+
+    /** pence as pounds (240 pence to the pound) */
+    public static BigDecimal pounds(double pence) {
         return BigDecimal.valueOf(pence).divide(PENCE_PER_POUND, 11, RoundingMode.HALF_UP);
     }
 

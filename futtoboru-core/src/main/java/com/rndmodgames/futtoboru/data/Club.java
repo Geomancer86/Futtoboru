@@ -156,6 +156,9 @@ public class Club implements Serializable {
      * 
      * Track club performance across all competitions
      */
+    /** GATE-01: the admission chosen for each kind of home match; null until the club chooses (older saves, AI clubs). */
+    private AdmissionChoice admissionChoice;
+
     private Integer matchesPlayed = 0;
     private Integer matchesWon = 0;
     private Integer matchesDrawn = 0;
@@ -174,6 +177,14 @@ public class Club implements Serializable {
     public Club(String name) {
         
         this.name = name;
+    }
+
+    public AdmissionChoice getAdmissionChoice() {
+        return admissionChoice;
+    }
+
+    public void setAdmissionChoice(AdmissionChoice admissionChoice) {
+        this.admissionChoice = admissionChoice;
     }
 
     public Long getId() {
