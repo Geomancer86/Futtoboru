@@ -987,5 +987,525 @@
    "https://en.wikipedia.org/wiki/1974_Mestaruussarja"
   ],
   "notes": "R-197 (en.wikipedia): Finnish Mestaruussarja 1974. Champions KuPS Kuopio; Kuusysi Lahti and IKissat Tampere relegated; top scorer not on the page. Both MiPK Mikkeli and MP Mikkeli are printed as separate clubs. Final table (pos club W-D-L GF-GA points; checked in code before writing: W+D+L = games for every row, points formula (2-1-0, Greece 1970-73 3-2-1) with the printed deductions, points in order, wins = losses, goals for = goals against): 1 KuPS Kuopio 13-7-2 62-30 33; 2 Reipas Lahti 14-2-6 49-26 30; 3 HJK Helsinki 12-4-6 43-27 28; 4 MiPK Mikkeli 10-6-6 29-27 26; 5 KPT Kuopio 9-4-9 30-30 22; 6 TPS Turku 9-3-10 34-31 21; 7 OTP Oulu 7-6-9 29-34 20; 8 Haka Valkeakoski 6-8-8 34-40 20; 9 KPV Kokkola 7-6-9 24-38 20; 10 MP Mikkeli 7-5-10 24-36 19; 11 Kuusysi Lahti 4-7-11 22-41 15; 12 IKissat Tampere 3-4-15 26-46 10. Date: season end (day not printed). Scores and table read through a page summary of the fetch tool."
+ },
+ {
+  "id": "press-1971-0516-belgian-cup-final-beerschot-sint-truiden",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1971-05-16",
+  "effective": "1971-05-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1971-0516-belgian-cup-final-beerschot-sint-truiden",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1970-1971"
+  ],
+  "notes": "R-197 (fr.wikipedia Coupe de Belgique 1970-1971): Belgian Cup final 1970-71, 16 May 1971, 16:00, Heysel (King Baudouin Stadium), Brussels, attendance 37,715, referee Jef Hannet: Beerschot 2-1 Sint-Truiden after extra time. Goals: Herman Houben 26', Arto Tolsa 112' (Beerschot); Eddy Lievens 55' (Sint-Truiden). The page does not label the two line-ups; they are assigned from scorers and the score. Beerschot (coach Andras Beres): Helmut Brosch, Julien Van Opdorp, Bob Dalving, Guillaume Raskin, Yves Bare, Herman Houben, Jan Verheyen (captain), Jean-Pierre Kasprzak (off 111'), Chris Stroybant, Arto Tolsa, Lothar Emmerich; substitute Ivan De Ferm (111'). Sint-Truiden (coach Jean Claes): Mathieu Brands, Gustaaf Henderix, Jean-Pierre Buntinx, Gustaaf Van Houdt, Kamiel Menten (off 91'), Antoine Celis, Robert Jeuris, Eddy Lievens, Eddy Koens, Odilon Polleunis, Michel Vanderloop (off 100'); substitutes Roger Appeltans (91'), Karl-Heinz Wissmann (100')."
+ },
+ {
+  "id": "press-1972-0528-belgian-cup-final-anderlecht-standard-liege",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1972-05-28",
+  "effective": "1972-05-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1972-0528-belgian-cup-final-anderlecht-standard-liege",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1971-1972"
+  ],
+  "notes": "R-197 (fr.wikipedia Coupe de Belgique 1971-1972): Belgian Cup final 1971-72, 28 May 1972, 16:00, Heysel, Brussels, attendance 51,303, referee Vital Loraux: Anderlecht 1-0 Standard Liege. Goal: Paul Van Himst 23'. Anderlecht (coach Georg Kessler): Jan Ruiter, Georges Heylens, Jos Volders, Gilbert Van Binst, Hugo Broos, Jean Dockx, Jan Verheyen, Inge Ejderstedt, Jan Mulder, Paul Van Himst (captain), Rob Rensenbrink; no substitutes. Standard (coach Rene Hauss): Christian Piot, Jacky Beurlet, Jean Thissen, Leon Dolmans, Nico Dewalque (off 26'), Louis Pilot, Leon Semmeling, Tommy Svensson (off 57'), Ludovit Cvetler, Roger Henrotay, Silvester Takac; substitutes Leon Jeck (26'), Bengt Johansson (57'). The last 20,225 characters of the page were not read."
+ },
+ {
+  "id": "press-1973-0527-belgian-cup-final-anderlecht-standard-liege",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1973-05-27",
+  "effective": "1973-05-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1973-0527-belgian-cup-final-anderlecht-standard-liege",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1972-1973"
+  ],
+  "notes": "R-197 (fr.wikipedia Coupe de Belgique 1972-1973): Belgian Cup final 1972-73, 27 May 1973, 16:00, Heysel, Brussels, attendance 43,900, referee Vital Loraux: Anderlecht 2-1 Standard Liege. Goals: Attila Ladinsky 9' and 55' (Anderlecht); Wolfgang John 75' (penalty, Standard). Anderlecht (coach Hippolyte Van den Bosch): Jan Ruiter, Georges Heylens (off 3'), Camille Delvigne, Gilbert Van Binst, Hugo Broos, Jean Dockx, Jan Verheyen, Inge Ejderstedt, Attila Ladinsky, Paul Van Himst (captain), Rob Rensenbrink; substitute Francois Van der Elst (3'). Standard (coach Vlatko Markovic; the line-up came from a later part of the page and is assigned by structure): Christian Piot (captain), Eric Gerets, Jean Thissen, Leon Dolmans, Jacky Beurlet, Nico Dewalque, Dzemaludin Musovic, Tommy Svensson, Wolfgang John, Gilbert Govaert (off 60'), Silvester Takac; substitutes Roger Henrotay (60'), Leon Jeck (85')."
+ },
+ {
+  "id": "press-1974-0526-belgian-cup-final-tongeren-waregem",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1974-05-26",
+  "effective": "1974-05-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "belgium"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1974-0526-belgian-cup-final-tongeren-waregem",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1973-1974"
+  ],
+  "notes": "R-197 (fr.wikipedia Coupe de Belgique 1973-1974): Belgian Cup final 1973-74, 26 May 1974, 16:00, Heysel, Brussels, attendance 30,700, referee Alfred Delcourt: Tongeren 1-4 Waregem. Goals: Jos Daerden 21' (Tongeren; the narrative says about 20'); Aad Koudijzer 32' and 40' (penalty), Alex Saelen 67', Herve Delesie 87' (Waregem). Tongeren (coach Franz Korver): Victor Gerardu, Auguste Geossens, Jean-Pierre Buntinx, Marcel Collas, Johnny Crossan, Jos Daerden, Guido Palmers, Jean Sente (captain), Berto Bosch, Yvan Hoste, Francois Ensink; substitute Remi Vanheusden (minute not printed). Waregem (coach Hans Croon; a late part of the page, the line-up names the scorers Koudijzer, Saelen, Delesie and goalkeeper Philippe Mesmaekers, so it is assigned to Waregem): Philippe Mesmaekers, Jacky Vergote, Alex Saelen, Luc Millecamps, Norbert Deviaene, Johnny Bogaert (captain), Marc Millecamps, Eduardo Giba, Nico Veeken, Aad Koudijzer, Herve Delesie; no substitutes printed."
+ },
+ {
+  "id": "press-1971-0627-taca-de-portugal-final-sporting-benfica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1971-06-27",
+  "effective": "1971-06-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1971-0627-taca-de-portugal-final-sporting-benfica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+  ],
+  "notes": "R-197 (en.wikipedia Taca de Portugal, list of finals): 1970-71 final, 27 June 1971: Sporting CP 4-1 Benfica. The list page prints no venue, attendance, scorers or line-ups; the pt.wikipedia season pages returned 404 (line-ups not found)."
+ },
+ {
+  "id": "press-1972-0604-taca-de-portugal-final-benfica-sporting",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1972-06-04",
+  "effective": "1972-06-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1972-0604-taca-de-portugal-final-benfica-sporting",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+  ],
+  "notes": "R-197 (en.wikipedia Taca de Portugal, list of finals): 1971-72 final, 4 June 1972: Benfica 3-2 Sporting CP after extra time. The list page prints no venue, attendance, scorers or line-ups."
+ },
+ {
+  "id": "press-1973-0617-taca-de-portugal-final-sporting-vitoria-setubal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1973-06-17",
+  "effective": "1973-06-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1973-0617-taca-de-portugal-final-sporting-vitoria-setubal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+  ],
+  "notes": "R-197 (en.wikipedia Taca de Portugal, list of finals): 1972-73 final, 17 June 1973: Sporting CP 3-2 Vitoria de Setubal. The list page prints no venue, attendance, scorers or line-ups."
+ },
+ {
+  "id": "press-1974-0609-taca-de-portugal-final-sporting-benfica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1974-06-09",
+  "effective": "1974-06-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "portugal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1974-0609-taca-de-portugal-final-sporting-benfica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal"
+  ],
+  "notes": "R-197 (en.wikipedia Taca de Portugal, list of finals): 1973-74 final, 9 June 1974: Sporting CP 2-1 Benfica after extra time. The list page prints no venue, attendance, scorers or line-ups. (The page text was read to 100,000 of 167,626 characters.)"
+ },
+ {
+  "id": "press-1970-0916-cup-winners-cup-1970-71-r1-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1970-09-16",
+  "effective": "1970-09-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1970-0916-cup-winners-cup-1970-71-r1-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1970%E2%80%9371_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia European Cup Winners' Cup 1970-71): first round, ties of clubs outside the British Isles and Ireland; first legs 16 September 1970. Format 'club A v club B: agg (leg 1 home v away score; leg 2 home v away score, date)'. Offenbach v Club Brugge: 2-3 (Offenbach 2-1 Brugge, Kremers 48' pen and 67', Lambert 33'; Brugge 2-0 Offenbach, 30 Sep); Zuerich v IB Akureyri: 14-1 (Zuerich 7-1, Stierli 1', Martinelli 34', Volkert 44' 49' 62', Kuenzli 51' 69', Arnason 71' for IB; second leg 22 Sep, played at St. Gallen, 7-0 for Zuerich); CSKA Sofia v Haka: 11-1 (9-0, Yakimov 7' 30' 64', Nikodimov 15' pen and 37', Asikainen 43' own goal, Zhekov 61' 81', Marashliev 77'; Haka 1-2 CSKA, 30 Sep); Goeztepe v Union Luxembourg: 5-1 (5-0, Oeznur 18' 26' 57', Guezelirmak 21', Nielsen 90'; Union 1-0 Goeztepe, 23 Sep); AaB v Gornik Zabrze: 1-9 (0-1, Lubanski 28'; Gornik 8-1, 30 Sep); Gottwaldov v PSV: 2-2, PSV through on away goals (2-1, Urban 2', Nehoda 53', Devrindt 88'; PSV 1-0, 30 Sep); Karpaty Lviv v Steaua Bucuresti: 3-4 (0-1, Tataru 88'; Steaua 3-3, 30 Sep); Olimpija Ljubljana v Benfica: 2-9 (1-1, Pejovic 53', Eusebio 30'; Benfica 8-1, 30 Sep); Vorwaerts Berlin v Bologna: 1-1, Vorwaerts through on away goals (0-0; Bologna 1-1 after extra time, 30 Sep); Stroemsgodset v Nantes: 3-7 (0-5; Nantes 2-3, 30 Sep); Hibernians (Malta) v Real Madrid: 0-5 (0-0; Real 5-0, 30 Sep); Wacker Innsbruck v Partizani (Albania): 5-3 (3-2; Partizani 1-2, 30 Sep). Ties with English, Scottish, Welsh and Irish clubs (Aris-Chelsea, Aberdeen-Honved, Man City-Linfield, Cardiff-Pezoporikos) are left to other lanes. Scores read through a page summary; the page text was read to 100,000 of 245,026 characters in the first read."
+ },
+ {
+  "id": "press-1970-1021-cup-winners-cup-1970-71-r2-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1970-10-21",
+  "effective": "1970-10-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1970-1021-cup-winners-cup-1970-71-r2-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1970%E2%80%9371_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia European Cup Winners' Cup 1970-71): second round, ties of clubs outside the British Isles and Ireland; first legs 21 October, second legs 4 November 1970. Club Brugge v Zuerich: 4-3 (Brugge 2-0, Rensenbrink 18', Carteus 38'; Zuerich 3-2 Brugge, Axelsson own goal 21', Gruenig 55', Kuenzli 83'; Carteus 4', Rensenbrink 74'); Goeztepe v Gornik Zabrze: 0-4 (0-1, Lubanski 28'; Gornik 3-0, Lubanski 28' 33', Banas 30'); PSV v Steaua Bucuresti: 7-0 (4-0, Veenstra 32', Devrindt 67' 87', Mulders 68'; Steaua 0-3 PSV, Veenstra 45' 53', van der Kuijlen 79'); Benfica v Vorwaerts Berlin: 2-2, Vorwaerts through 5-3 on penalties (Benfica 2-0, Eusebio 3', Diamantino Costa 66'; Vorwaerts 2-0 after extra time, Wruck 25', Fraessdorf 67'); Real Madrid v Wacker Innsbruck: 2-1 (Real 0-1, Grausam 1'; Wacker 0-2 Real, Grande 76', Bueno 83'). British ties left out (CSKA Sofia-Chelsea, Honved-Man City, Cardiff-Nantes)."
+ },
+ {
+  "id": "press-1971-0310-cup-winners-cup-1970-71-qf-sf-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1971-03-10",
+  "effective": "1971-03-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1971-0310-cup-winners-cup-1970-71-qf-sf-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1970%E2%80%9371_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia European Cup Winners' Cup 1970-71): quarter-final PSV v Vorwaerts Berlin: 2-1 (PSV 2-0, 10 March 1971, Devrindt 47', van den Dungen 80'; Vorwaerts 1-0 PSV, 24 March 1971, Fraessdorf 17'). Semi-final PSV v Real Madrid: Real Madrid through 2-1 on aggregate (legs 0-0 and 1-2, PSV score first; first-leg details, dates and second-leg scorers were not in the part of the page read, April 1971). The other quarter-finals and semi-final involve Chelsea, Man City, Cardiff (left to other lanes)."
+ },
+ {
+  "id": "press-1971-0915-cup-winners-cup-1971-72-r1-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1971-09-15",
+  "effective": "1971-09-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1971-0915-cup-winners-cup-1971-72-r1-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1971%E2%80%9372_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia European Cup Winners' Cup 1971-72): first round, ties of clubs outside the British Isles and Ireland (first legs 14-16 and 23 September, second legs 29-30 September 1971). Hibernians (Malta) v Steaua Bucuresti: 0-1 (0-0, 14 Sep; Steaua 1-0, Caruana own goal 9'); Skoda Plzen v Bayern Muenchen: 1-7 (0-1, Suehnholz 76'; Bayern 6-1, G. Mueller 1' 75', Hoffmann 50' 70', Krauthausen 15', Roth 88'; Bican 5' for Plzen); Dinamo Tirana v Austria Wien: 1-2 (1-1, Ceco 70' pen, Dirnberger 64'; Austria 1-0, Riedl 22'); Sporting CP v Lyn: 7-0 (4-0, Yazalde 8', Lourenco 20' 90', Marinho 88'; Lyn 0-3 Sporting, Yazalde 35' 70', Dinis 42'); Zaglebie Sosnowiec v Atvidaberg: 4-5 (3-4, Jarosik 15', Gzel 50', Galeczka 82'; Sandberg 30' pen and 47', Torstensson 62', Edstroem 71'; Atvidaberg 1-1, Ljungberg 15', Jarosik 7'); Beerschot v Anorthosis Famagusta: 8-0 (7-0, 23 Sep, Tolsa 8' 29', Van Opdorp 21', Suykerbuyck 60', Mertakkas own goal 74', Claessen 76', Mallants 87'; second leg 1-0 to Beerschot, Kasprzak 90' pen, played in Antwerp); Levski-Spartak v Sparta Rotterdam: 1-3 (1-1, Panov 40', Bosveld 81'; Sparta 2-0, Kristensen 5', Kowalik 49'); Komloi Banyasz v Red Star Belgrade: 4-8 (2-7, Juhasz 14', Horvath 44'; Karasi 19', Filipovic 33' 53' 58' 71', Antonijevic 41', Krivokuca 62'; Red Star 1-2, Acimovic 25'; Juhasz 35', Bencsik 60'); Mikkelin Palloilijat v Eskisehirspor: 0-4 (0-0; Eskisehirspor 4-0, Heper 8' 15' 40' 80'); Olympiacos v Dynamo Moscow: 2-3 (0-2, Kozlov 83' 87'; Dynamo 2-1, 30 Sep, Triantafyllos 6' for Olympiacos). Left out: Distillery-Barcelona, Servette-Liverpool, Limerick-Torino, Rennes-Rangers, Jeunesse Hautcharage-Chelsea, BFC Dynamo-Cardiff. Read through a page summary; the page was read to 100,000 of 181,790 characters."
+ },
+ {
+  "id": "press-1971-1020-cup-winners-cup-1971-72-r2-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1971-10-20",
+  "effective": "1971-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1971-1020-cup-winners-cup-1971-72-r2-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1971%E2%80%9372_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia European Cup Winners' Cup 1971-72): second round, ties of clubs outside the British Isles and Ireland (first legs 20 October, second legs 3 November 1971). Barcelona v Steaua Bucuresti: 1-3 (Barcelona 0-1, Nastase 12'; Steaua 2-1 Barcelona, Nastase 53' pen and 60', Asensi 50'); Torino v Austria Wien: 1-0 (1-0, Agroppi 81'; Austria 0-0 Torino); Beerschot v BFC Dynamo: 2-6 (1-3, Antwerp, Suykerbuyck 62'; Schuetze 60', Johannsen 80', Rohde 89'; BFC 3-1, East Berlin, Johannsen 25', Labes 75', Becker 85'; Kasprzak 76'); Sparta Rotterdam v Red Star Belgrade: 2-3 (1-1; Sparta 1-2 Red Star; dates and scorers not printed); Eskisehirspor v Dynamo Moscow: 0-2 (0-1, 0-1 as printed; dates and scorers not printed). British ties left out. Read through a page summary."
+ },
+ {
+  "id": "press-1972-0308-cup-winners-cup-1971-72-qf-sf-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1972-03-08",
+  "effective": "1972-03-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1972-0308-cup-winners-cup-1971-72-qf-sf-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1971%E2%80%9372_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia European Cup Winners' Cup 1971-72): quarter-finals (8 and 22 March 1972): Steaua Bucuresti v Bayern Muenchen: 1-1, Bayern through on away goals (1-1, Tataru 17', G. Mueller 70'; Bayern 0-0 Steaua, Munich); Atvidaberg v BFC Dynamo: 2-4 (0-2 in Solna, Netz 36' 58'; BFC 2-2, East Berlin, Schulenberg 11', Netz 38'; Wallinder 29', Sandberg 31'); Red Star Belgrade v Dynamo Moscow: 2-3 (1-2; 1-1; dates and scorers not printed). Semi-final (5 and 20 April 1972): BFC Dynamo v Dynamo Moscow: 2-2, Dynamo Moscow through 4-1 on penalties (BFC 1-1, East Berlin, Johannsen 83' pen, Yevriuzhikin 54'; second leg 1-1 after extra time at the Druzhba Stadium, Lviv, neutral, Yevriuzhikin 58', Netz 37'). The semi-final Bayern-Rangers is left to other lanes. Read through a page summary."
+ },
+ {
+  "id": "press-1972-0906-cup-winners-cup-1972-73-r1-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1972-09-06",
+  "effective": "1972-09-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1972-0906-cup-winners-cup-1972-73-r1-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1972%E2%80%9373_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia European Cup Winners' Cup 1972-73): first round, ties of clubs outside the British Isles and Ireland (the page's score table does not label home sides; legs shown as printed, team 1 first). Bastia v Atletico Madrid: 1-2 (0-0; 1-2); Spartak Moscow v FC Den Haag: 1-0 (1-0; 0-0); Vikingur v Legia Warszawa: 0-11 (0-2; 0-9); Red Boys Differdange v Milan: 1-7 (1-4, 6 Sep 1972, Klein 90'; Prati 5' 10', Turone 19', Chiarugi 83'; 0-3, 27 Sep, Chiarugi 4' 66', Benetti 33'); Schalke 04 v Slavia Sofia: 5-2 (2-1; 3-1); Floriana v Ferencvaros: 1-6 (1-0; 0-6); Standard Liege v Sparta Praha: 3-4 (1-0; 2-4); Carl Zeiss Jena v MP Mikkeli: 8-4 (6-1; 2-3); Rapid Wien v PAOK: 2-2, Rapid through on away goals (0-0; 2-2); Rapid Bucuresti v Landskrona: 3-1 (3-0, 13 Sep, Marin 43' 70', Nasturescu 82'; 0-1, 27 Sep, Lindgren 32'); Fremad Amager v Besa Kavaje: 1-1, Besa through on away goals (1-1; 0-0); Hajduk Split v Fredrikstad: 2-0 (1-0, 13 Sep, Nadoveza 19'; 1-0, 27 Sep, Nadoveza 25'). Left out: Pezoporikos-Cork Hibernians, Ankaragucu-Leeds, Sporting-Hibernian, Zuerich-Wrexham. Read through a page summary; no dates or scorers for most ties."
+ },
+ {
+  "id": "press-1972-1025-cup-winners-cup-1972-73-r2-qf-sf-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1972-10-25",
+  "effective": "1972-10-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1972-1025-cup-winners-cup-1972-73-r2-qf-sf-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1972%E2%80%9373_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia European Cup Winners' Cup 1972-73): second round (25 October and 8 November 1972): Atletico Madrid v Spartak Moscow: 5-5, Spartak through on away goals (3-4; 2-1); Legia Warszawa v Milan: 2-3 (1-1, Deyna 79', Golin 75'; 1-2 after extra time, Zignoli 10', Chiarugi 118'; Pieszko 44'); Ferencvaros v Sparta Praha: 3-4 (2-0; 1-4); Rapid Wien v Rapid Bucuresti: 2-4 (1-1, Gallos 10', Neagu 66'; 1-3, Krankl 40' own goal, Boc 75', Petreanu 85', Hof 50'). Quarter-finals (7 and 21 March 1973): Spartak Moscow v Milan: 1-2 (0-1, Benetti 62'; 1-1, Bigon 2', Piskaryov 7'); Schalke 04 v Sparta Praha: 2-4 (Schalke 2-1, Ehmke 41', Ruessmann 44', Barton 21'; Sparta 3-0 Schalke, Jurkanin among the scorers, minutes cut). Semi-final (11 and 25 April 1973): Milan v Sparta Praha: 2-0 (Milan 1-0, San Siro, Chiarugi 68'; Sparta 0-1 Milan, Letna, Chiarugi 74'); a text line printed 'Slavia Prague won 4-2' for the quarter-final, the report link says Sparta. Excluded: Cork Hibernians-Schalke, Jena-Leeds, Hibernian-Besa, Wrexham-Hajduk, Leeds-Rapid Bucuresti, Hibernian-Hajduk. Read through a page summary."
+ },
+ {
+  "id": "press-1973-0919-cup-winners-cup-1973-74-r1-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1973-09-19",
+  "effective": "1973-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1973-0919-cup-winners-cup-1973-74-r1-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1973%E2%80%9374_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia European Cup Winners' Cup 1973-74): first round, ties of clubs outside the British Isles and Ireland (first legs 19 September, second legs 3 October 1973 unless stated; Albania did not play). Anderlecht v Zuerich: 3-3, Zuerich through on away goals (3-2, Rensenbrink 46' 49' 52'; Stierli 21', Katic 29'; Zuerich 1-0, Rutschmann 29' pen); Pezoporikos Larnaca v Malmoe FF: 0-11 (0-0; Malmoe 11-0, Cervin 9' 15' 33' 89', Kristensson 10', Olsberg 13', Andersson 35', Larsson 50', Tapper 61' 74' 76'); NAC Breda v Magdeburg: 0-2 (0-0; Magdeburg 2-0, Tyll 59', Hoffmann 62'); Beroe Stara Zagora v Fola Esch: 11-1 (13 and 22 Sep; 7-0, Bonchev 1' 26' 68', Stoyanov 24', Petkov 43' 50' 80'; Fola 1-4 Beroe, Melde 89'; Petkov 10', Belchev 50', Todorov 60' pen, Kirov 68'; the page puts the second leg at Stara Zagora although Fola is listed first); Torpedo Moscow v Athletic Bilbao: 0-2 (0-0; Athletic 2-0, Astrain 30', Lasa 49'); Milan v Dinamo Zagreb: 4-1 (3-1, Bigon 10' 53', Chiarugi 16'; Lalic 70'; Dinamo 1-0 Milan, Chiarugi 7' as printed); Randers Freja v Rapid Wien: 1-2 (0-0; Rapid 2-1, Krankl 14', Lorenz 57'; Lykke 60'); Reipas Lahti v Lyon: 0-2 (0-0; Lyon 2-0, Di Nallo 30' 67'); Legia Warszawa v PAOK: 1-2 (1-1, Pieszko 56', Terzanidis 47'; PAOK 1-0, Paridis 80'); Gzira United v Brann: 0-9 (0-2, Blindheim 23' 89' pen; Brann 7-0, Hauge 4', Osland 47', Espeseth 50' 84', Blindheim 57', Oeyasaeter 75', Larsen 89'); IB Vestmannaeyja v Borussia Moenchengladbach: 1-16 (0-7, 20 Sep, Heynckes 8' 56' 75', Kulik 39' 48', own goals Sigurgeirsson 37' and Finnbogason 62'; Gladbach 9-1, Wimmer 3' 56', Simonsen 28' 33' 68', Koeppel 34' 39', Rupp 81', own goal Valtysson 23'; Oskarsson 65'). Left out: Vasas-Sunderland, Cardiff-Sporting, Banik Ostrava-Cork Hibernians, Chimia-Glentoran, Ankaragucu-Rangers. Read through a page summary; Gladbach-Vestmannaeyjar tie as printed."
+ },
+ {
+  "id": "press-1973-1023-cup-winners-cup-1973-74-r2-qf-sf-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1973-10-23",
+  "effective": "1973-10-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1973-1023-cup-winners-cup-1973-74-r2-qf-sf-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1973%E2%80%9374_European_Cup_Winners%27_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia European Cup Winners' Cup 1973-74): second round (23-24 October and 4-7 November 1973): Zuerich v Malmoe FF: 1-1, Zuerich through on away goals (0-0; 1-1, Malmberg 23', Katic 68'); Banik Ostrava v Magdeburg: 2-3 (2-0, Albrecht 16', Klement 68'; Magdeburg 3-0 after extra time, Abraham 30' pen, Hoffmann 84', Sparwasser 104'); Beroe Stara Zagora v Athletic Bilbao: 3-1 (3-0, Dimitrov 26', Jelev 56', Bonchev 80'; Athletic 1-0, Lasa 30'); Milan v Rapid Wien: 2-0 (0-0; Milan 2-0 at Vienna as printed, scorers at 26' and 41', names not read); Lyon v PAOK: 3-7 (3-3, Lacombe 10', Di Nallo 51', Ravier 67'; Aslanidis 45', Terzanidis 50', Sarafis 81'; PAOK 4-0, 7 Nov, Paridis 26' 61', Aslanidis 38' pen, Terzanidis 83'). Quarter-finals (6, 13 and 20 March 1974): Sporting CP v Zuerich: 4-1 (3-0, Nelson 55', Marinho 57', Yazalde 80'; 1-1, Botteron 7', Baltasar 18'); Magdeburg v Beroe: 3-1 (2-0, Hermann 70', Mewes 73'; 1-1, Vutov 72' pen, Hermann 81'); Milan v PAOK: 5-2 (3-0, 13 Mar, Bigon 13', Benetti 38', Chiarugi 86'; 2-2, Sarafis 29' 72', Bigon 54', Tresoldi 78'). Semi-finals (10 and 24 April 1974): Magdeburg v Sporting CP: 3-2 (1-1 in Lisbon, Sparwasser 62', Manaca 76'; Magdeburg 2-1, Pommerenke 9', Sparwasser 70', Marinho 78'); Milan v Borussia Moenchengladbach: 2-1 (Milan 2-0, Bigon 18', Chiarugi 52'; Gladbach 1-0 in Duesseldorf, Sabadini own goal 23'). Glentoran-Gladbach and ties with Sunderland and Rangers left to other lanes. Read through a page summary; the final (Magdeburg-Milan) is staged."
+ },
+ {
+  "id": "press-1970-0916-fairs-cup-1970-71-r1-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1970-09-16",
+  "effective": "1970-09-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1970-0916-fairs-cup-1970-71-r1-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1970%E2%80%9371_Inter-Cities_Fairs_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia 1970-71 Inter-Cities Fairs Cup): first round, 22 ties of clubs outside the British Isles and Ireland (first legs 2-23 September, second legs 8-30 September 1970; format 'team 1 v team 2: agg (leg 1 home team 1; leg 2 home team 2)'). Ilves-Kissat v Sturm Graz: 4-5 (4-2; 0-3); Wiener Sportclub v Beveren: 0-5 (0-2; 0-3); B 1901 v Hertha BSC: 3-8 (2-4; 1-4, Hertha 4-1 on 30 Sep, Horr 81', Brungs 55' 80', Gergely 87', Rasmussen 31'); Spartak Trnava v Marseille: 2-2, Trnava through 4-3 on penalties (2-0; 0-2 after extra time); Ruch Chorzow v Fiorentina: 1-3 (1-1; Fiorentina 2-0, 30 Sep, Chiarugi 42', Mariani 47'); Koeln v Sedan: 5-2 (5-1; Sedan 1-0, Dellamore 87' pen); Universitatea Craiova v Pecsi Dozsa: 2-4 (2-1; Pecsi 3-0, Kocsis 16' 25', Mate 22'); GKS Katowice v Barcelona: 2-4 (0-1; Barcelona 3-2 on 23 Sep, Pujol 50', Marti Filosia 59', Rexach 82'; Rother 9', Nowok 41' pen); Juventus v US Rumelange: 11-0 (7-0; 4-0, Novellini 30' 44' 87', Landini 37'); Barreirense v Dinamo Zagreb: 3-6 (2-0; Zagreb 6-1, Novak 50' 55' 70' 84', Lalic 72' 75'; Campora 38'); La Gantoise v Hamburger SV: 1-8 (0-1 on 2 Sep, Nogly 25'; Hamburg 7-1 on 15 Sep, Doerfel 3' 22' 59' 61', Hoenig 26', Zaczyk 57' pen, Volkert 84'; Benedito 89'); Sevilla v Eskisehirspor: 2-3 (1-0 on 5 Sep, Matute 61'; Eskisehirspor 3-1 on 16 Sep, Fethi 80' 82' 90', Acosta 79'); AEK Athens v Twente: 0-4 (0-1 on 2 Sep, R. van de Kerkhof 12'; Twente 3-0 on 8 Sep, Pahlplatz 37' 50', R. van de Kerkhof 43'); Vitoria Guimaraes v Angouleme: 4-3 (3-0; Angouleme 3-1, Castellan 25' 39', Gallice 67'; Ademir Silva 51'); Dinamo Bucuresti v PAOK: 5-1 (5-0; PAOK 1-0, Koudas 80'); Sparta Rotterdam v IA Akranes: 15-0 (6-0 on 23 Sep; 9-0 on 29 Sep, Klijnjan 24' 31' 74', Kristensen 29', Kowalik 32' 61' 65', van der Veen 34', Venneker 82'); Sparta Praha v Athletic Bilbao: 3-1 (2-0; 1-1, Uriarte 65' pen, Chovanec 53'); Partizan v Dynamo Dresden: 0-6 (0-0; 0-6); AB v Sliema Wanderers: 10-2 (7-0; 3-2); Zeljeznicar v Anderlecht: 7-9 (3-4 on 2 Sep, Osim 4', Sprecko 58', Mujkic 59'; Puis 34' 82', Mulder 60', Van Binst 89'; Anderlecht 5-4 on 16 Sep, Ejderstedt 11' 61' 75', Van Himst 23', Puis 55'; Bukal 20' 25', Sprecko 36' 60'); Lausanne v Vitoria Setubal: 1-4 (0-2; Setubal 2-1, Jose Maria 21' 45', Dufour 40'); Hajduk Split v Slavia Sofia: 3-1 (3-0; 0-1). Left out: Lazio-Arsenal, Cork Hibernians-Valencia, Inter-Newcastle, Hibernian-Malmoe, Liverpool-Ferencvaros, Bayern-Rangers, Botev Plovdiv-Coventry, Coleraine-Kilmarnock, Sarpsborg-Leeds, Dundee United-Grasshoppers. Read through page summaries (a first-leg line 'Barcelona 1-0 Katowice' in one summary contradicts the table; kept Katowice 0-1 Barcelona)."
+ },
+ {
+  "id": "press-1970-1021-fairs-cup-1970-71-r2-qf-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1970-10-21",
+  "effective": "1970-10-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1970-1021-fairs-cup-1970-71-r2-qf-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1970%E2%80%9371_Inter-Cities_Fairs_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia 1970-71 Inter-Cities Fairs Cup): second round, third round and quarter-final ties between clubs outside the British Isles and Ireland, as far as the part of the page read (characters 100,000 to 200,000 of 288,127; the semi-finals and most of the quarter-finals were not read). Second round (October-November 1970): Valencia v Beveren: 1-2 (Valencia 0-1, 22 Oct, De Raeymaeker 77'; Beveren 1-1, 4 Nov, De Raeymaeker 60', Forment 84'); Hertha BSC v Spartak Trnava: 1-3 (1-0; Hertha 1-3 Trnava as printed, dates not printed); Fiorentina v Koeln: 1-3 (1-2, 20 Oct, Mariani 20', Flohe 25' 46'; Koeln 1-0, 3 Nov, Biskup 33' pen); Barcelona v Juventus: 2-4 (1-2, 20 Oct, Marcial 74', Haller 12', Bettega 55'; Juventus 2-1, 4 Nov, Bettega 5', Capello 23', Pujol 83'); Dinamo Zagreb v Hamburger SV: 4-1 (4-0; 0-1 as printed); Eskisehirspor v Twente: 4-8 (3-2, 28 Oct, Guengoerdue 40', Heper 44' 90', Pahlplatz 71', W. van de Kerkhof 86'; Twente 6-1, 4 Nov, Jeuring 2' 12' 60', R. van de Kerkhof 44', Streuer 85', Nagy 88', Heper 26'); AB v Anderlecht: 1-7 (1-3; 0-4); Vitoria Setubal v Hajduk Split: 3-2 (2-0, 21 Oct, Jose Maria 59', Boljat own goal 82'; Hajduk 2-1, 4 Nov, Nadoveza 63', Buljan 72', Jose Maria 23'). Third round: Spartak Trnava v Koeln: 0-4 (Trnava 0-1 on 25 Nov, Dobias own goal 8'; Trnava 0-3 as printed); Pecsi Dozsa v Juventus: 0-3 (0-1 on 3 Dec, Causio 31'; Juventus 2-0 on 16 Dec, Anastasi 85' 87'); Dinamo Zagreb v Twente: 2-3 (2-2 on 9 Dec, Gucmirtl 17' 36', Pahlplatz 37', R. van de Kerkhof 89'; Twente 1-0 on 16 Dec, Jeuring 21'); Bayern Muenchen v Sparta Rotterdam: 5-2 (2-1 on 25 Nov, Schneider 56', G. Mueller 88', Heijerman 16'; Sparta 1-3 Bayern on 9 Dec, Kristensen 32', Mueller 23' 40' 66'); Anderlecht v Vitoria Setubal: 3-4 after extra time (2-1 on 9 Dec, Ejderstedt 9', Mulder 66', Wagner Canotilho 32'; Setubal 3-1 aet on 23 Dec, Guerreiro 24' 120', Baptista 70', Desanghere 52'). Quarter-final: Juventus v Twente: 4-2 (2-0 on 27 Jan 1971; Twente 2-2 after extra time as printed). Read through a page summary."
+ },
+ {
+  "id": "press-1971-0914-uefa-cup-1971-72-r1-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1971-09-14",
+  "effective": "1971-09-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1971-0914-uefa-cup-1971-72-r1-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1971%E2%80%9372_UEFA_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia 1971-72 UEFA Cup): first round, 23 ties of clubs outside the British Isles and Ireland (first legs 14-15 September, second legs 28-30 September 1971; format 'team 1 v team 2: agg (leg 1 home team 1; leg 2 home team 2)'). Rapid Wien v Vllaznia: walkover for Rapid (Vllaznia withdrew; both legs, 14 Sep and 6 Oct, not played); Fenerbahce v Ferencvaros: 2-4 (1-1, Mumcu 59', Ku 82'; Ferencvaros 3-1, Branikovits 20' 65' 78', Birand 88'); ADO Den Haag v Aris Bonnevoie: 7-2 (5-0, Kila 43' 81', Roggeveen 48', Couperus 52', Mansveld 72' pen; Aris 2-2, Mousel 51', Da Silva 57', Mansveld 8', Roggeveen 61'); Vitoria Setubal v Nimes: 2-2, Setubal through on away goals (1-0, Torres 5' pen; Nimes 2-1, Machado 58' own goal, Adams 89', Torres 24'); Carl Zeiss Jena v Lokomotiv Plovdiv: 4-3 (3-0, Ducke 20' pen, Vogel 45' 79' pen; Plovdiv 3-1, Ankov 40', Bonev 63' 66', Scheitler 34'); UTA Arad v Austria Salzburg: 5-4 (4-1, Kun 33', Broshovschi 45', Both 56', Domide 70', Ritter 47'; Salzburg 3-1, Domide 28', Hirnschrodt 57', Kibler 80' pen, Stadler 88'); OFK Beograd v Djurgarden: 6-3 (4-1, Zec 9', Lukic 21', Santrac 55', Mesanovic 70', Rehnberg 77'; Djurgarden 2-2, Rehnberg 20', Sjoberg 85', Zec 44', Mitrovic 61'); Marsa v Juventus: 0-11 (0-6, Haller 32' 60', Causio 54', Novellini 63', Capello 69', Cuccureddu 88'; Juventus 5-0, Novellini 18' 32' 90', Haller 45', Furino 63'); Zaglebie Walbrzych v Teplice: 4-2 (1-0, Galas 39'; Teplice 2-3, Stratil 70', Smetana 75', Kwiatkowski 65' 78', Augustyniak 73'); Spartak Moscow v Kosice: 3-2 (2-0, Silagadze 24' pen, Egorovich 49'; Kosice 2-1, Svajlen 51' pen, Halas 84', Stovcik 6' own goal); Zeljeznicar v Club Brugge: 4-3 (3-0, Sprecko 36', Katalinski 40', Bukal 57'; Brugge 3-1, Carteus 25' 85', Derakovic 10'); Dinamo Zagreb v Botev Vratsa: 8-2 (6-1 on 15 Sep, Miljkovic 4' 10', Vabec 14' 80', Lalic 37', Rora 67', Iordanov 87' for Botev; Botev 1-2 on 29 Sep, Toshkov 1', Renic 1', Senzen 50'); Hertha BSC v Elfsborg: 7-2 (3-1 on 15 Sep, Hermandung 35', Varga 44', Steffenhagen 68', Roekaas 53'; Elfsborg 1-4 on 29 Sep, Sundh 59', Horr 43' 81', Steffenhagen 77', Gutzeit 83'); Rosenborg v HIFK: 4-0 (3-0 on 15 Sep, Moerkved 11', Hanssen 50', Meirik 79'; HIFK 0-1, Moerkved 18'); Basel v Real Madrid: 2-4 (1-2 on 15 Sep, Hasler 32', Aguilar 33', Santillana 75'; Real 2-1 on 29 Sep, Aguilar 48', Santillana 78', Siegenthaler 57'); Chemie Halle v PSV: 0-0, PSV through (first leg 0-0 on 15 Sep; second leg cancelled, Chemie withdrew after a hotel fire in Eindhoven killed one of its players); Saint-Etienne v Koeln: 2-3 (1-1 on 15 Sep, Sarramagna 85', Simmet 80'; Koeln 2-1 on 28 Sep, Simmet 46', Glowacz 62', Revelli 75'); Lugano v Legia Warszawa: 1-3 (1-3 on 15 Sep, Luttrop 83' pen, Cmikiewicz 20', Stachurski 61', Nowak 88'; Legia 0-0 on 29 Sep); Napoli v Rapid Bucuresti: 1-2 (1-0 on 15 Sep, Lupescu own goal 75'; Rapid 2-0 on 30 Sep, Dumitru 26', Ene 34'); Bologna v Anderlecht: 3-1 (1-1 on 15 Sep, Perani 26', Van Himst 60'; Anderlecht 0-2 on 28 Sep, Savoldi 10', Rizzo 85'); Porto v Nantes: 1-3 (0-2; 1-1); Atletico Madrid v Panionios: 2-2, Panionios through on away goals (2-1; Panionios 1-0); Milan v Akritas: 7-0 (4-0; 0-3). Left out: all ties with English, Scottish and Irish clubs. The page read runs to 200,000 of 255,333 characters; later rounds not read. Read through page summaries (the summary text for Dynamo Zagreb v Botev Vratsa second-leg scorers is as printed)."
+ },
+ {
+  "id": "press-1972-0913-uefa-cup-1972-73-r1-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1972-09-13",
+  "effective": "1972-09-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1972-0913-uefa-cup-1972-73-r1-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1972%E2%80%9373_UEFA_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia 1972-73 UEFA Cup): first round, ties of clubs outside the British Isles and Ireland (first legs 13 September, second legs 26-28 September 1972 unless stated; format 'team 1 v team 2: agg (leg 1 at team 1; leg 2 at team 2)'; where the page summary printed no home side the legs are in printed order). UTA Arad v Norrkoeping: 1-4 (1-2; 0-2; Brosovschi 26' for UTA; Kindvall and Wendt scored for Norrkoeping, minutes as printed 47', 6', 60', 37'); Universitatea Cluj v Levski-Spartak: 5-6 (4-1; 1-5 after extra time on 4 Oct); AEK Athens v Salgotarjan: 4-2 (3-1; 1-1); Beroe Stara Zagora v Austria Wien: 10-1 (7-0; 3-1); Dinamo Tbilisi v Twente: 3-4 (3-2; 0-2); Slovan Bratislava v Vojvodina: 8-2 (6-0; 2-1); Ruch Chorzow v Fenerbahce: 3-1 (3-0; 0-1); Dynamo Dresden v VOEST Linz: 4-2 (2-0; 2-2); Red Star Belgrade v Lausanne: 7-4 (5-1; 2-3); Dukla Praha v OFK Beograd: 3-5 (2-2; 1-3); Viking v IBV Vestmannaeyjar: 1-0 (1-0; 0-0); Atvidaberg v Club Brugge: 5-6 (3-5; 1-2); Frem v Sochaux: 5-2 (Sochaux 1-3 at Montbeliard, Lechantre 7', Mortensen 39', Ahlberg 54', Moerk 62'; Frem 2-1 on 27 Sep, Madsen 15', Moerk 68', Perrin 86'); Angers v BFC Dynamo: 2-3 (1-1 on 13 Sep, Lemee 46', Johannsen 77' pen; BFC 2-1 on 27 Sep, Schulenberg 28', Schuetze 55', Lassallette 50'); Feyenoord v Rumelange: 21-0 (9-0 on 13 Sep, Jansen 10', van Hanegem 12' 62', Ressel 17', Kristensen 36', Hasil 47', De Jong 60' 75', Ladinszky 66'; Rumelange 0-12 on 27 Sep, Ladinszky 6' 62' 81', Schneider 9', De Jong 10' 31' 44', Hasil 25' 76', van Hanegem 52', Schoenmaker 56' 88'); Nimes v Grasshoppers: 2-4 (1-2 on 13 Sep, Dell'Oste 30', Mueller 28', Winiger 67'; Grasshoppers 2-1 on 26 Sep, Mueller 19', Citherlet 37' pen, Adams 49'); Torino v Las Palmas: 2-4 (2-0 on 13 Sep, Toschi 11' 44'; Las Palmas 4-0 on 27 Sep, Soto 5' 47', German 39' 72'); Inter v Valletta: 7-1 (6-1 on 13 Sep, Boninsegna 11' pen 29' 45' 65', Massa 23', Bedin 33', Borg 34'; Valletta 0-1, Massa 23'); Vitoria Setubal v Zaglebie Sosnowiec: 6-2 (6-1 on 13 Sep, Duda 12' 54', Quinta Arcanjo 37', Joao 53' 70', Guerreiro 75', Jarosik 85'; Zaglebie 1-0 on 28 Sep); EPA Larnaca v Ararat Yerevan: 0-2 (0-1; 0-1); Eskisehirspor v Fiorentina: 1-5 (1-2; 0-3); Olympiacos v Cagliari: 3-1 (2-1; 1-0); Racing White v CUF Barreiro: 0-3 (0-1; 0-2); Porto v Barcelona: 4-1 (3-1; 1-0); Hvidovre v HIFK Helsinki: walkover for Hvidovre (HIFK withdrew). Left out: ties with Liverpool, Tottenham, Partick Thistle, Manchester City, Stoke City, Aberdeen, Bohemians-Koeln (Irish) and Lyn. The page's per-match section was read to 200,000 of 253,854 characters; later rounds not read; read through page summaries."
+ },
+ {
+  "id": "press-1973-0919-uefa-cup-1973-74-r1-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1973-09-19",
+  "effective": "1973-09-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1973-0919-uefa-cup-1973-74-r1-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1973%E2%80%9374_UEFA_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia 1973-74 UEFA Cup): first round, 23 ties of clubs outside the British Isles and Ireland (first legs 19 September, second legs 3 October 1973 unless stated; format 'team 1 v team 2: agg (leg 1 at team 1; leg 2 at team 2)'). Fredrikstad v Dynamo Kyiv: 0-5 (0-1, Kondratov 6'; Kyiv 4-0, Troshkin 15', Kolotov 35', Buryak 51', Blokhin 90'); Ruch Chorzow v Wuppertaler SV: 8-6 (4-1, Bula 8', Marx 48', Herisz 74', Maszczyk 79', Koehle 70' pen; Wuppertal 5-4, Stoeckl 32', Cremer 41' 73', Proepper 50', Reichert 85', Benigier 8', Kopicera 37', Marx 40', Bula 62'); B 1903 v AIK: 3-2 (2-1, Nielsen 24', Thorn 40', Zetterlund 37'; AIK 1-1, Aaslund 50', Kristensen 70'); Carl Zeiss Jena v Mikkelin Palloilijat: 6-0 (3-0, Bransch 26', Schlutter 40', Scheitler 52'; MP 0-3, Irmscher 30', Ducke 35' 76'); Oester v Feyenoord: 2-5 (1-3, Svensson 3', van Hanegem 46' 74', Wery 89'; Feyenoord 2-1, Kristensen 14', De Jong 60', Kluft 84'); Nice v Barcelona: 3-2 (3-0, van Dijk 4', Molitor 66' 79'; Barcelona 2-0, Sotil 21', Juanito 62'); Fortuna Duesseldorf v Naestved: 3-2 (1-0, Hesse 52'; Naestved 2-2 on 3 Oct, Seel 30', Herzog 70', Olsen 50', Ottosen 89'); Espanyol v Molenbeek: 2-4 (0-3, Koens 19', Polleunis 38', Teugels 84'; Molenbeek 1-2, Polleunis 11', Amiano 15', Solsona 79'); Union Luxembourg v Marseille: 1-12 (0-5 on 18 Sep, Hardt own goal 10', Kuszowski 15' 30' 58', Buigues 71'; Marseille 7-1, Magnusson 16', Skoblar 19' 36' 39', Kuszowski 55', Bracci 60' pen, Tresor 72', Hoffmann 61' pen); Vitoria Setubal v Beerschot: 4-0 (2-0 on 12 Sep, Torres 30' 39'; second leg 2-0 on 26 Sep, Jose Maria 20', Machado 68'); Lazio v Sion: 4-3 (3-0, Chinaglia 2' 22' pen 38' pen; Sion 3-1, Isoz 14' 90', Barberis 57', Garlaschelli 10'); Sliema Wanderers v Lokomotiv Plovdiv: 0-3 (0-2 on 22 Sep, Vasilev 5', Camilleri own goal 23'; Lokomotiv 1-0 on 2 Oct, Vasilev 22'); Fiorentina v Universitatea Craiova: 0-1 (0-0; Craiova 1-0, Oblemenco 90'); Ferencvaros v Gwardia Warszawa: 1-3 (0-1, Szymczak 40'; Gwardia 2-1, Wisniewski 32' pen, Szymczak 39', Mate 89'); VfB Stuttgart v Olympiakos Nicosia: 13-0 (9-0 on 17 Sep; Olympiakos 0-4 on 19 Sep, Ohlicher 11', Martin 36', Mueller 59', Ettmayer 67'); Tatran Presov v Velez Mostar: 5-3 (4-2, Turcanyi 20', Novak 24', Sobota 38', Cabala 65', Kvesic 5' 65'; Velez 1-1, Colic 77', Sobota 34'); Dinamo Tbilisi v Slavia Sofia: 4-3 (4-1, G. Nodia 5', Gavasheli 37', L. Nodia 53', Machaidze 84', Zhelyazkov 88'; Slavia 2-0, Krastev 49', Grigorov 63'; one summary printed the aggregate 5-3); Panathinaikos v OFK Beograd: 2-2, OFK through on away goals (1-2, Antoniadis 58' pen, Bajic 35', Lukic 89'; OFK 0-1, De Melo 21'); Admira/Wacker v Inter: 2-2, Admira through on away goals (1-0, Swojanowsky 7'; Inter 2-1 after extra time, Moro 55', Boninsegna 92', Kaltenbrunner 96'); Fenerbahce v Arges Pitesti: 6-2 (5-1, Turan 43' 46' 68', Arpacioglu 49', Kaplakaslan 63', Rosu 30'; Arges 1-1, Dobrin 13' pen, Turan 30'); VSS Kosice v Honved: 3-5 (1-0, Pollak 82'; Honved 5-2, Pinter 1' 19', Bortak own goal 60', Fule 65', Szucs 75', Pollak 12', Stafura 28'); Torino v Lokomotive Leipzig: 2-4 (1-2, Bui 50', Loewe 66', Koeditz 77'; Leipzig 2-1, Lisiewicz 8', Matoul 45' pen, Sala 55'); Eskisehirspor v Koeln: 0-2 (0-0; Koeln 2-0, Lauscher 38', Loehr 47'); Panachaiki v GAK: 3-1 (2-1 on 20 Sep, Michalopoulos 16', Spentzopoulos 41', Koleznik 30'; GAK 0-1, Spentzopoulos 46'). Left out: Stroemsgodset-Leeds, Hibernian-Keflavik, Grasshoppers-Tottenham, Aberdeen-Finn Harps, Dundee-Twente, Belenenses-Wolves, Ipswich-Real Madrid, Ards-Standard. Read through page summaries."
+ },
+ {
+  "id": "press-1973-1024-uefa-cup-1973-74-r2-continental-ties",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "1973-10-24",
+  "effective": "1973-10-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": []
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1973-1024-uefa-cup-1973-74-r2-continental-ties",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1973%E2%80%9374_UEFA_Cup"
+  ],
+  "notes": "R-197 (en.wikipedia 1973-74 UEFA Cup): second round, ties of clubs outside the British Isles and Ireland, as far as the part of the page read (characters 100,000 to 300,000; quarter-finals and semi-finals not read; the page's second-round list may be incomplete). First legs 24 October (Setubal 16 Oct, Marseille 23 Oct), second legs 6-7 November 1973. Admira/Wacker v Fortuna Duesseldorf: 2-4 (2-1, Kaltenbrunner 67' 78', Budde 26'; Duesseldorf 3-0, Brei 10' 17', Geye 25'); Dinamo Tbilisi v OFK Beograd: 8-1 (3-0, Kipiani 26', G. Nodia 35', L. Nodia 60'; OFK 1-5, Stojanovic 85' pen, Chelidze 7', G. Nodia 17', Kipiani 35' 62', Tsereteli 72'); Nice v Fenerbahce: 4-2 (4-0, Molitor 33' 41' 78' 84'; Fenerbahce 2-0, Arpacioglu 44' 60' pen); Panachaiki v Twente: 1-8 (1-1, Davourlis 16' pen, Thijssen 24'; Twente 7-0, Pahlplatz 52' 60' 61' 68', Zuidema 64', Van der Vall 70' pen, Van Ierssel 72'); Vitoria Setubal v Molenbeek: 2-2, Setubal through on away goals (1-0, Belmondo 60'; Molenbeek 2-1, Depireux 20', Veenstra 77', Belmondo 89'); Marseille v Koeln: 2-6 (2-0, Lopez 68', Kuszowski 74'; Koeln 6-0, Flohe 7', Mueller 10' 37', Overath 40' pen, Loehr 47' 55'); Dynamo Kyiv v B 1903: 3-1 (1-0, Buryak 67'; B 1903 1-2, Kristensen 80', Kolotov 51', Troshkin 68'); Lokomotiv Plovdiv v Honved: 5-7 (3-4, Bosakov 39', Ivanov 39', Bonev 90', Kozma 18' 26', Kocsis 44', Pal 63'; Honved 3-2, Kozma 43' 64', Pinter 54', Ivanov 69', Vasilev 89'); Ruch Chorzow v Carl Zeiss Jena: 3-1 (3-0, Benigier 38', Kopicera 64', Bula 80'; Jena 1-0, Bransch 72'); VfB Stuttgart v Tatran Presov: 8-4 (3-1, Mueller 48', Brenninger 62', Ohlicher 83', Skorupa 26'; Tatran 3-5 after extra time, Turcanyi 33' pen 74', Skorupa 66', Ohlicher 40' 117', Handschuh 95' 115', Turcanyi own goal 110'); Feyenoord v Gwardia Warszawa: 3-2 (3-1, Schoenmaker 60' 87', De Jong 72', Szymczak 35'; Gwardia 1-0, Szymczak 42'); Standard Liege v Universitatea Craiova: 3-1 as printed (Liege 2-0, Bukal 21' 65' pen; second leg 1-1 per a summary table). Read through a page summary."
  }
 ]
