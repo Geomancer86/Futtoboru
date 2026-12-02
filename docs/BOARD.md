@@ -20,6 +20,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | CRAM-MONEY (producer: ship now): £sd money display format (Period default £sd; Settings row + GameFormat); internal money value unchanged so EconomySeasonTests stay green, per ERA_ECONOMY_MONEY | WORKSTATION | `ws/CRAM-MONEY` | 2026-12-02 |
 | CRAM-INFLATION (producer: ship now, defaults A): inflation World option Off/Reduced/Historical (default Historical, ~1-3%/yr) + small annual finance drift; keep/repin EconomySeasonTests, per ERA_ECONOMY_MONEY | WORKSTATION | `ws/CRAM-INFLATION` | 2026-12-02 |
 | CRAM-AUDIO-TEST (producer-designed): in-game Sound test panel in the Match settings tab — a small match-engine-styled window that plays candidate samples + the matching sprite animation, for auditioning; NO match-wide audio until approved, per MATCH_AUDIO_GRAPHICS | WORKSTATION | `ws/CRAM-AUDIO-TEST` | 2026-12-02 |
+| CRAM-POLISH: three loose ends — inflation drift on wages/rent/gates (keep EconomySeasonTests green), £sd salary input parsing, FIGURES mode = number not stars | WORKSTATION | `ws/CRAM-POLISH` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

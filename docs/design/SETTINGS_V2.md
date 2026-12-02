@@ -136,8 +136,12 @@ whether stars and/or figures accompany the words. Colour-blind-safe star colours
 full institution-trajectory backing. These are big and are staged behind sourced packs and the engine work (D45).
 
 ## 8. Open questions for the producer
-1. Default **Realism preset** = Historical (my recommendation) or Balanced (gentler pace)?
-2. Is **Guided (plausible history)** acceptable at all given pillar 2, even as a labelled off-by-default option — or
-   does the vision forbid it outright (then drop that mode and keep Faithful/Random only)?
-3. **Match engine** row under Match (my recommendation) or keep under Gameplay?
+
+**Resolved (producer, 2026-12-02, ROADMAP D48):**
+1. Default **Realism preset = Historical**.
+2. **Guided (plausible history) is allowed** — as a labelled option, off at New Game, that only leans AI off-pitch
+   choices and never touches a played match; **post-1.0** (see WORLD_DIVERGENCE DIV-D2).
+3. **Match engine** row lives **under Match** (shipped, CRAM-MATCH-UI).
+
+**Still open:**
 4. How far to take the **commodity/macro economy** — flavour only, or a real driver of club finance? (Scope/phase.)

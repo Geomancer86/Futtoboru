@@ -411,7 +411,7 @@ cheap and make every bug report reproducible; B and D are the big, optional buil
 | # | Question | Recommended |
 |---|---|---|
 | DIV-D1 | Is "Real start, free world" as defined in sections 2 and 6 (inputs and structure follow the packs; outcomes never do) the meaning of pillar 2? | Yes. No VISION change; add a pointer to this page. |
-| DIV-D2 | May "Guided by the record" exist at all? It needs VISION's Never ("No scripted history") and D17 to say: "except as a labelled option, off at New Game, that leans AI off-pitch choices and never touches a match or the player's club". | Yes, post-1.0 only, with the six limits of section 5 as written. If no: drop B; nothing else in this page changes. |
+| DIV-D2 | May "Guided by the record" exist at all? It needs VISION's Never ("No scripted history") and D17 to say: "except as a labelled option, off at New Game, that leans AI off-pitch choices and never touches a match or the player's club". | **ANSWERED (producer, 2026-12-02, ROADMAP D48): Yes** — allowed as a labelled option, off at New Game, post-1.0, with the six limits of section 5 as written. The VISION "Never" is amended to carry this exception. |
 | DIV-D3 | Default for newcomers in world A: real men where recorded, or invented only? | Real men where recorded (a birth is an input, a career is not), with the option to switch. |
 | DIV-D4 | The December slice: DIV-01 and DIV-02 now, DIV-03 if a lane is free? | Yes; they change no behaviour and no golden. |
 | DIV-D5 | Invented records in saves: optional fields or a `SAVE_VERSION` step? (BOOK3PRO owns the loader.) | Decide when DIV-07 is claimed; this page only requires "in full, never regenerated". |
