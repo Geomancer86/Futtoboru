@@ -1,0 +1,23 @@
+[
+  {
+    "club": "ac-milan",
+    "players": [
+      "gunnar-nordahl-1921"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Nordahl 26 goals (top scorer)); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1952%E2%80%9353_Serie_A, https://en.wikipedia.org/wiki/1952%E2%80%9353_La_Liga"
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "john-hansen-1924"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (J. Hansen 22 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1952%E2%80%9353_Serie_A, https://en.wikipedia.org/wiki/1952%E2%80%9353_La_Liga"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "telmo-zarra-1921"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Zarra 24 goals (top scorer of La Liga; club printed Atlético Bilbao)); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1952%E2%80%9353_Serie_A, https://en.wikipedia.org/wiki/1952%E2%80%9353_La_Liga"
+  }
+]
