@@ -73381,5 +73381,477 @@
     ],
     "notes": "R-132: Austria XI, scorers, crowd, referee and coach added from the austriasoccer.at match page.",
     "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-0619-sweden-hungary",
+    "field": "notes",
+    "old": "Sweden 1-5 Hungary (Solna, friendly). Ansen for Sweden; Payer 21', Tóth 25', Borisz 44', Rácz 60', Schlosser 87'.",
+    "new": "Sweden 1-5 Hungary (Solna, friendly). Ansen for Sweden; Payer 21', Tóth 25', Borisz 44', Rácz 60', Schlosser 87'. | R-137 (hu.wikipedia year page): International (friendly): Sweden 1-5 Hungary (page order), Råsunda, Stockholm, 1914-06-19. Attendance 6000; referee Albert Meerum Terwogt (NED). Scorers (as printed, minutes): SWE: Ansén 71'. HUN: Payer 21'; Tóth-Potya 33'; Borisz 44'; Rácz 60'; Schlosser 87'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1914-ben"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-0621-sweden-hungary",
+    "field": "notes",
+    "old": "Sweden 1-1 Hungary (Solna, friendly). Börjesson 50' for Sweden; Schlosser 30'.",
+    "new": "Sweden 1-1 Hungary (Solna, friendly). Börjesson 50' for Sweden; Schlosser 30'. | R-137 (hu.wikipedia year page): International (friendly): Sweden 1-1 Hungary (page order), Råsunda, Stockholm, 1914-06-21. Attendance 5000; referee Albert Meerum Terwogt (NED). Scorers (as printed, minutes): SWE: E. Börjesson 50'. HUN: Schlosser 30'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1914-ben"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1920-10-24-germany-hungary",
+    "field": "notes",
+    "old": "Germany v Hungary, Berlin (Deutsches Stadion), 1-0 (Jäger 22 pen.), 55,000, referee Jacques Hirrlé (Switzerland). First win after nine defeats and a draw. Germany's XI as printed on the source page (match squad, positions not recorded): Lohrmann, Popp, Riegel, Georg Schneider, Forell, Krause, Mohns, Tewes, Harder, Jäger, Fiederer. Men: theodor-lohrmann-1898, luitpold-popp-1893, carl-riegel-1897, georg-schneider-1892, paul-forell-1892, walter-krause-1896, arthur-mohns-1896, karl-tewes-1886, otto-harder-1892, adolf-jager-1889, leopold-fiederer-1897.",
+    "new": "Germany v Hungary, Berlin (Deutsches Stadion), 1-0 (Jäger 22 pen.), 55,000, referee Jacques Hirrlé (Switzerland). First win after nine defeats and a draw. Germany's XI as printed on the source page (match squad, positions not recorded): Lohrmann, Popp, Riegel, Georg Schneider, Forell, Krause, Mohns, Tewes, Harder, Jäger, Fiederer. Men: theodor-lohrmann-1898, luitpold-popp-1893, carl-riegel-1897, georg-schneider-1892, paul-forell-1892, walter-krause-1896, arthur-mohns-1896, karl-tewes-1886, otto-harder-1892, adolf-jager-1889, leopold-fiederer-1897. | R-137 (hu.wikipedia year page): International (friendly): Germany 1-0 Hungary (page order), Deutsches Stadion, Berlin, 1920-10-24. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 55000; referee Jacques Hirrle (SUI). Scorers (as printed, minutes): GER: Jäger 22' (pen.). The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1920-ban"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1922-07-02-germany-hungary",
+    "field": "notes",
+    "old": "Germany v Hungary, Bochum (Stadion an der Castroper Straße), 0-0, 35,000, referee Heinrich Retschury (Austria). First goalless match. Germany's XI as printed on the source page (match squad, positions not recorded): Lohrmann, Henry Müller, Mohns, Hans Schmidt, Tewes, Franz, Jäger, Strobel, Träg, Franz Esser, Karl Flink. Men: theodor-lohrmann-1898, henry-muller-1896, arthur-mohns-1896, hans-schmidt-1893, karl-tewes-1886, andreas-franz-1897, adolf-jager-1889, wolfgang-strobel-1896, heinrich-trag-1893, franz-esser-1900, karl-flink-1895.",
+    "new": "Germany v Hungary, Bochum (Stadion an der Castroper Straße), 0-0, 35,000, referee Heinrich Retschury (Austria). First goalless match. Germany's XI as printed on the source page (match squad, positions not recorded): Lohrmann, Henry Müller, Mohns, Hans Schmidt, Tewes, Franz, Jäger, Strobel, Träg, Franz Esser, Karl Flink. Men: theodor-lohrmann-1898, henry-muller-1896, arthur-mohns-1896, hans-schmidt-1893, karl-tewes-1886, andreas-franz-1897, adolf-jager-1889, wolfgang-strobel-1896, heinrich-trag-1893, franz-esser-1900, karl-flink-1895. | R-137 (hu.wikipedia year page): International (friendly): Germany 0-0 Hungary (page order), Bochumer Stadion, Bochum, 1922-07-02. Bracketed score on the page (read as half-time, page order) 0-0. Attendance 40000; referee Heinrich Retschury (AUT). The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1922-ben"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1923-0304-italy-hungary",
+    "field": "notes",
+    "old": "Italy 0-0 Hungary, friendly, Stadio Marassi, Genoa.",
+    "new": "Italy 0-0 Hungary, friendly, Stadio Marassi, Genoa. | R-137 (hu.wikipedia year page): International (friendly): Italy 0-0 Hungary (page order), Marassi-stadion, Genoa, 1923-03-04. Bracketed score on the page (read as half-time, page order) 0-0. Attendance 20000; referee John Forster (SUI). The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1923-ban"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1924-0406-hungary-italy",
+    "field": "notes",
+    "old": "Hungary 7-1 Italy, friendly, Budapest (Luigi Cevenini 76' pen).",
+    "new": "Hungary 7-1 Italy, friendly, Budapest (Luigi Cevenini 76' pen). | R-137 (hu.wikipedia year page): International (friendly): Hungary 7-1 Italy (page order), MTK-pálya, Budapest, 1924-04-06. Bracketed score on the page (read as half-time, page order) 2-0. Attendance 40000; referee Max Seemann (AUT). Scorers (as printed, minutes): HUN: Braun 17', 42' (pen.), Eisenhoffer 49', Molnár 59', 60', 69', Opata 70'. ITA: Cevenini III 76' (pen.). The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1924-ben"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1925-0118-italy-hungary",
+    "field": "notes",
+    "old": "Italy 1-2 Hungary, friendly, Viale Lombardia, Milan (Conti 17').",
+    "new": "Italy 1-2 Hungary, friendly, Viale Lombardia, Milan (Conti 17'). | R-137 (hu.wikipedia year page): International (friendly): Italy 1-2 Hungary (page order), Campo Milan, Milan, 1925-01-18. Bracketed score on the page (read as half-time, page order) 1-1. Attendance 18000; referee Marcel Slawick (FRA). Scorers (as printed, minutes): ITA: L. Conti 17'. HUN: Spitz 27', Takács 76'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1925-ben"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1925-1004-spain-hungary",
+    "field": "notes",
+    "old": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Ferencváros (Budapest): Hungary 0-1 Spain (Carmelo 52').",
+    "new": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Ferencváros (Budapest): Hungary 0-1 Spain (Carmelo 52'). | R-137 (hu.wikipedia year page): International (friendly): Hungary 0-1 Spain (page order), FTC-pálya (Albert Flórián Stadion), Budapest, 1925-10-04. Bracketed score on the page (read as half-time, page order) 0-0. Attendance 40000; referee Erwin Braun (AUT). Scorers (as printed, minutes): ESP: G. Carmelo 52'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1925-ben"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1925-1108-hungary-italy",
+    "field": "notes",
+    "old": "Hungary 1-1 Italy, friendly, Ulloi ut, Budapest (Della Valle 21').",
+    "new": "Hungary 1-1 Italy, friendly, Ulloi ut, Budapest (Della Valle 21'). | R-137 (hu.wikipedia year page): International (friendly): Hungary 1-1 Italy (page order), FTC-pálya (Albert Flórián Stadion), Budapest, 1925-11-08. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 20000; referee Marcel Slawick (FRA). Scorers (as printed, minutes): HUN: Molnár 75'. ITA: Della Valle 20'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1925-ben"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1926-1219-spain-hungary",
+    "field": "notes",
+    "old": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Campo de Coia (Vigo): Spain 4-2 Hungary (Errazquin 12', 87', Goiburu 17', Carmelo 66'; Opata 36', Braun 84').",
+    "new": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Campo de Coia (Vigo): Spain 4-2 Hungary (Errazquin 12', 87', Goiburu 17', Carmelo 66'; Opata 36', Braun 84'). | R-137 (hu.wikipedia year page): International (friendly): Spain 4-2 Hungary (page order), Vigo, 1926-12-19. Bracketed score on the page (read as half-time, page order) 2-1. Attendance 15000; referee Albert Prince-Cox (ENG). Scorers (as printed, minutes): ESP: Errazquin 12', 87', Guigura 17', Borsányi 66' (own goal, as printed). HUN: Opata 36', Braun 84'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1926-ban"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1930-09-28-germany-hungary",
+    "field": "notes",
+    "old": "Germany v Hungary, Dresden (Stadion am Ostragehege), Germany 5-3 Hungary (half-time 0-3). Scorers: R. Hofmann 59, L. Hofmann 61 and 86, Ludwig 73, Lachner 78 - Takács 29, 35 and 40. Germany's XI as printed on the source page (match squad, positions not recorded; coach Otto Nerz): Willibald Kreß, Franz Schütz, Konrad Heidkamp, Theodor Burkhardt, Ernst Albrecht, Heinrich Hergert, Ludwig Leinberger, Ludwig Lachner, Ludwig Hofmann, Richard Hofmann, Johannes Ludwig. Germany came back from 0-3 at half-time. Men: willibald-kress-1906, franz-schutz-1900, konrad-heidkamp-1905, theodor-burkhardt-1905, ernst-albrecht-1907, heinrich-hergert-1904, ludwig-leinberger-1903, ludwig-lachner-1910, ludwig-hofmann-1900, richard-hofmann-1906, johannes-ludwig-1903.",
+    "new": "Germany v Hungary, Dresden (Stadion am Ostragehege), Germany 5-3 Hungary (half-time 0-3). Scorers: R. Hofmann 59, L. Hofmann 61 and 86, Ludwig 73, Lachner 78 - Takács 29, 35 and 40. Germany's XI as printed on the source page (match squad, positions not recorded; coach Otto Nerz): Willibald Kreß, Franz Schütz, Konrad Heidkamp, Theodor Burkhardt, Ernst Albrecht, Heinrich Hergert, Ludwig Leinberger, Ludwig Lachner, Ludwig Hofmann, Richard Hofmann, Johannes Ludwig. Germany came back from 0-3 at half-time. Men: willibald-kress-1906, franz-schutz-1900, konrad-heidkamp-1905, theodor-burkhardt-1905, ernst-albrecht-1907, heinrich-hergert-1904, ludwig-leinberger-1903, ludwig-lachner-1910, ludwig-hofmann-1900, richard-hofmann-1906, johannes-ludwig-1903. | R-137 (hu.wikipedia year page): International (friendly): Germany 5-3 Hungary (page order), Ostragehege, Dresden, 1930-09-28. Bracketed score on the page (read as half-time, page order) 0-3. Attendance 42000; referee Lauritz Andersen (DEN). Scorers (as printed, minutes): GER: R. Hofmann 59', L. Hofmann 63', 85', Ludwig 72', Lachner 77'. HUN: Takács II 29', 35', 40'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1930-ban"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1932-10-30-hungary-germany",
+    "field": "notes",
+    "old": "Hungary v Germany, Budapest (MTK-Stadion), Hungary 2-1 Germany (half-time 1-0). Scorers: Déri 11, Turay 80 - Malik 71. Germany's XI as printed on the source page (match squad, positions not recorded; coach Otto Nerz): Hans Jakob, Josef Wendl, Lorenz Huber, Paul Janes, Ernst Albrecht, Georg Knöpfle, Ludwig Lachner, Ludwig Leinberger, Richard Hofmann, Stanislaus Kobierski, Richard Malik. Karl Joppich on for Leinberger (28). The eleven are the Kader im Spiel list with Joppich entered as the substitute. Men: hans-jakob-1893, josef-wendl-1906, lorenz-huber-1906, paul-janes-1912, ernst-albrecht-1907, georg-knopfle-1904, ludwig-lachner-1910, ludwig-leinberger-1903, richard-hofmann-1906, stanislaus-kobierski-1910, richard-malik-1909.",
+    "new": "Hungary v Germany, Budapest (MTK-Stadion), Hungary 2-1 Germany (half-time 1-0). Scorers: Déri 11, Turay 80 - Malik 71. Germany's XI as printed on the source page (match squad, positions not recorded; coach Otto Nerz): Hans Jakob, Josef Wendl, Lorenz Huber, Paul Janes, Ernst Albrecht, Georg Knöpfle, Ludwig Lachner, Ludwig Leinberger, Richard Hofmann, Stanislaus Kobierski, Richard Malik. Karl Joppich on for Leinberger (28). The eleven are the Kader im Spiel list with Joppich entered as the substitute. Men: hans-jakob-1893, josef-wendl-1906, lorenz-huber-1906, paul-janes-1912, ernst-albrecht-1907, georg-knopfle-1904, ludwig-lachner-1910, ludwig-leinberger-1903, richard-hofmann-1906, stanislaus-kobierski-1910, richard-malik-1909. | R-137 (hu.wikipedia year page): International (friendly): Hungary 2-1 Germany (page order), MTK-pálya, Budapest, 1932-10-30. Bracketed score on the page (read as half-time, page order) 1-1. Attendance 15000; referee Albino Carraro (ITA). Scorers (as printed, minutes): HUN: Déri 11', Turay 80'. GER: Malik 78'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1932-ben"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1934-0527-world-cup-hungary-egypt",
+    "field": "notes",
+    "old": "R-120: 1934 FIFA World Cup, Round of 16, 27 May 1934, 16:00 local: Hungary 4-2 Egypt at Stadio Giorgio Ascarelli (Naples), Naples. Referee Rinaldo Barlassina (Italy); assistant referees Generoso Dattilo (Italy), Otello Sassi (Italy); attendance 9,000. Scorers: Hungary: Teleki 11; Toldi 31, 61; Vincze 53. Egypt: Fawzi 35, 39. Hungary XI (manager Ödön Nádas, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Antal Szabó; Gyula Futó; László Sternberg (c); István Palotás; György Szűcs; Gyula Lázár; Imre Markos; Jenő Vincze; Géza Toldi; Gábor P. Szabó; Pál Teleki. Egypt XI (manager James McCrae): Mustafa Mansour; Ali El-Kaf; Hamidu; Hassan El-Far; Ismail Rafaat; Hassan Raghab; Mohamed Latif; Abdulrahman Fawzi; Mostafa Taha; Mohammed Hassan; Mahmoud Mokhtar (c). XI labels assigned by manager and squad (the page mislabels some blocks). The page prints the Egyptian left-back as Ibrahim Abdel Hamidu Sharli (squad table: Hamidu, no birth).",
+    "new": "R-120: 1934 FIFA World Cup, Round of 16, 27 May 1934, 16:00 local: Hungary 4-2 Egypt at Stadio Giorgio Ascarelli (Naples), Naples. Referee Rinaldo Barlassina (Italy); assistant referees Generoso Dattilo (Italy), Otello Sassi (Italy); attendance 9,000. Scorers: Hungary: Teleki 11; Toldi 31, 61; Vincze 53. Egypt: Fawzi 35, 39. Hungary XI (manager Ödön Nádas, order GK, RB, LB, RH, CH, LH, OR, IR, IL, OL, CF): Antal Szabó; Gyula Futó; László Sternberg (c); István Palotás; György Szűcs; Gyula Lázár; Imre Markos; Jenő Vincze; Géza Toldi; Gábor P. Szabó; Pál Teleki. Egypt XI (manager James McCrae): Mustafa Mansour; Ali El-Kaf; Hamidu; Hassan El-Far; Ismail Rafaat; Hassan Raghab; Mohamed Latif; Abdulrahman Fawzi; Mostafa Taha; Mohammed Hassan; Mahmoud Mokhtar (c). XI labels assigned by manager and squad (the page mislabels some blocks). The page prints the Egyptian left-back as Ibrahim Abdel Hamidu Sharli (squad table: Hamidu, no birth). | R-137 (hu.wikipedia year page): 1934 World Cup, round of 16: Hungary 4-2 Egypt (page order), Naples, 1934-05-27. Bracketed score on the page (read as half-time, page order) 2-2. Attendance 8000; referee Rinaldo Barlassina (ITA). Scorers (as printed, minutes): HUN: Teleki 11', Toldi 30', 61', Vincze 54'. EGY: Muktar 35', Fausi 39'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1934-ben"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1935-0519-france-v-hungary",
+    "field": "notes",
+    "old": "R-123: France 2-0 Hungary, Colombes (friendly). Roger Courtois 37', 72'. France line-up not printable per match on the year page (squad table with minutes only), so none staged.",
+    "new": "R-123: France 2-0 Hungary, Colombes (friendly). Roger Courtois 37', 72'. France line-up not printable per match on the year page (squad table with minutes only), so none staged. | R-137 (hu.wikipedia year page): International (friendly): France 2-0 Hungary (page order), Paris, 1935-05-19. Bracketed score on the page (read as half-time, page order) 1-0. Attendance 25000; referee Walter Lewington (ENG). Scorers (as printed, minutes): FRA: Courtois 37', 70'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1935-ben"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1936-0503-hungary-v-ireland",
+    "field": "notes",
+    "old": "R-125: Friendly: Hungary 3-3 Ireland, Hungaria Uti Stadium, Budapest, attendance 15,000, referee Bruell (Czechoslovakia). Scorers: Hungary: Sarosi 7', 48' (pen.), Sas 75'. Ireland: Dunne 12', O'Reilly 19', Dunne or Madden 68' (sources differ). The page marks the third Irish goal as Dunne or Madden (sources differ). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland`.",
+    "new": "R-125: Friendly: Hungary 3-3 Ireland, Hungaria Uti Stadium, Budapest, attendance 15,000, referee Bruell (Czechoslovakia). Scorers: Hungary: Sarosi 7', 48' (pen.), Sas 75'. Ireland: Dunne 12', O'Reilly 19', Dunne or Madden 68' (sources differ). The page marks the third Irish goal as Dunne or Madden (sources differ). Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland`. | R-137 (hu.wikipedia year page): International (friendly): Hungary 3-3 Ireland (page order), MTK-pálya, Budapest, 1936-05-03. Bracketed score on the page (read as half-time, page order) 1-2. Attendance 15000; referee Julius Brüll (TCH). Scorers (as printed, minutes): HUN: Sárosi 6', 47' (pen.), Sas 73'. IRL: Dunne 11', 68', Madden 20'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1936-ban"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1936-1202-england-v-hungary",
+    "field": "notes",
+    "old": "R-121: England v Hungary, 1936-12-02, Highbury, London: England 6-2 (England first), attendance 36,000. England scorers and opponent: Brook 25', Drake 32', 43' and 80', Britton 52', Carter 87' (Hungary: Vincze 29', Cseh 48'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 6-2 HUNGARY; referee LeClercq (France)): George Tweedy (Grimsby Town); George Male (Arsenal, captain); Ted Catlin (Sheffield Wednesday); Cliff Britton (Everton); Alfred Young (Huddersfield Town); Errington Keen (Derby County); Samuel Crooks (Derby County); Ray Bowden (Arsenal); Ted Drake (Arsenal); Horatio Carter (Sunderland); Eric Brook (Manchester City).",
+    "new": "R-121: England v Hungary, 1936-12-02, Highbury, London: England 6-2 (England first), attendance 36,000. England scorers and opponent: Brook 25', Drake 32', 43' and 80', Britton 52', Carter 87' (Hungary: Vincze 29', Cseh 48'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). | R-128: England XI (RSSSF eng-intres30.html, read through the fetch tool's page summary; names and clubs as printed there; ENGLAND 6-2 HUNGARY; referee LeClercq (France)): George Tweedy (Grimsby Town); George Male (Arsenal, captain); Ted Catlin (Sheffield Wednesday); Cliff Britton (Everton); Alfred Young (Huddersfield Town); Errington Keen (Derby County); Samuel Crooks (Derby County); Ray Bowden (Arsenal); Ted Drake (Arsenal); Horatio Carter (Sunderland); Eric Brook (Manchester City). | R-137 (hu.wikipedia year page): International (friendly): England 6-2 Hungary (page order), London, 1936-12-02. Bracketed score on the page (read as half-time, page order) 3-1. Attendance 36000; referee Lucien Leclercq (FRA). Scorers (as printed, minutes): ENG: Brook 25', Drake 34', 39', 66', Britton 53', Carter 89'. HUN: Cseh II 26', Vincze 50'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1936-ban"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1936-1206-ireland-v-hungary",
+    "field": "notes",
+    "old": "R-125: Friendly: Ireland 2-3 Hungary, Dalymount Park, Dublin, attendance 27,000, referee Nattrass (England). Scorers: Ireland: Fallon 20', Davis 72' (pen.). Hungary: Titkos 37', Cseh 38', Toldi 48'. Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland`.",
+    "new": "R-125: Friendly: Ireland 2-3 Hungary, Dalymount Park, Dublin, attendance 27,000, referee Nattrass (England). Scorers: Ireland: Fallon 20', Davis 72' (pen.). Hungary: Titkos 37', Cseh 38', Toldi 48'. Ireland here is the Irish Free State (26 counties) for the League of Ireland and the FAI and Northern Ireland for the Irish League and the IFA; both are staged with country `ireland`. | R-137 (hu.wikipedia year page): International (friendly): Ireland 2-3 Hungary (page order), Dublin, 1936-12-06. Bracketed score on the page (read as half-time, page order) 1-2. Attendance 30000; referee Harold Nattrass (ENG). Scorers (as printed, minutes): IRL: Fallon 21', Davis 72' (pen.). HUN: Titkos 37', Cseh II 38', Toldi 48'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1936-ban"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1938-0605-world-cup-hungary-dutch-east-indies",
+    "field": "notes",
+    "old": "R-130: 1938 FIFA World Cup, Round of 16, 5 June 1938: Hungary 6-0 Dutch East Indies at Vélodrome Municipal (Reims). Referee Roger Conrié (France); assistant referees Charles de la Salle (France), Karl Weingärtner (Germany); attendance 9,000. Scorers: Hungary: Kohut 13, Toldi 15, G. Sárosi 25 and 89, Zsengellér 30 and 76. Hungary XI (manager Károly Dietz and Alfréd Schaffer; page order goalkeeper, two backs, three half-backs, five forwards): József Háda; Lajos Korányi; Sándor Bíró; Gyula Lázár; József Turay; István Balogh; Ferenc Sas; Gyula Zsengellér; György Sárosi; Géza Toldi; Vilmos Kohut. Dutch East Indies XI (manager Johan Mastenbroek): Tan Mo Heng; Jack Samuels; Frans G. Hukom; Sutan Anwar; Frans Meeng; Achmad Nawir; M.J. Hans Taihuttu; Isaak Pattiwael; Hendrikus Zomers; Suvarte Soedarmadji; Tan Hong Djien. Hungary captain György Sárosi, Dutch East Indies captain Achmad Nawir. The XI blocks on the page are offset from their headings, so each XI was assigned by manager and squad.",
+    "new": "R-130: 1938 FIFA World Cup, Round of 16, 5 June 1938: Hungary 6-0 Dutch East Indies at Vélodrome Municipal (Reims). Referee Roger Conrié (France); assistant referees Charles de la Salle (France), Karl Weingärtner (Germany); attendance 9,000. Scorers: Hungary: Kohut 13, Toldi 15, G. Sárosi 25 and 89, Zsengellér 30 and 76. Hungary XI (manager Károly Dietz and Alfréd Schaffer; page order goalkeeper, two backs, three half-backs, five forwards): József Háda; Lajos Korányi; Sándor Bíró; Gyula Lázár; József Turay; István Balogh; Ferenc Sas; Gyula Zsengellér; György Sárosi; Géza Toldi; Vilmos Kohut. Dutch East Indies XI (manager Johan Mastenbroek): Tan Mo Heng; Jack Samuels; Frans G. Hukom; Sutan Anwar; Frans Meeng; Achmad Nawir; M.J. Hans Taihuttu; Isaak Pattiwael; Hendrikus Zomers; Suvarte Soedarmadji; Tan Hong Djien. Hungary captain György Sárosi, Dutch East Indies captain Achmad Nawir. The XI blocks on the page are offset from their headings, so each XI was assigned by manager and squad. | R-137 (hu.wikipedia year page): 1938 World Cup, round of 16: Hungary 6-0 Dutch East Indies (page order), Reims, 1938-06-05. Bracketed score on the page (read as half-time, page order) 4-0. Attendance 10000; referee Roger Conrié (FRA). Scorers (as printed, minutes): HUN: Kohut 13', Toldi 16', Sárosi 25', 89', Zsengellér 30', 76'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1938-ban"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1938-0612-world-cup-hungary-switzerland-quarter-final",
+    "field": "notes",
+    "old": "R-130: 1938 FIFA World Cup, Quarter-final, 12 June 1938: Hungary 2-0 Switzerland at Stade Victor Boucquey (Lille). Referee Rinaldo Barlassina (Italy); assistant referees Alois Beranek (Germany; Austrian by the page), Georges Boutoure (France); attendance 15,000. Scorers: Hungary: G. Sárosi 40, Zsengellér 89 (RSSSF credits the 90th minute). Hungary XI (manager Károly Dietz and Alfréd Schaffer; page order goalkeeper, two backs, three half-backs, five forwards): Antal Szabó; Lajos Korányi; Sándor Bíró; Antal Szalay; József Turay; Gyula Lázár; Ferenc Sas; Jenő Vincze; György Sárosi; Gyula Zsengellér; Vilmos Kohut. Switzerland XI (manager Karl Rappan): Willy Huber; Adolf Stelzer; August Lehmann; Hermann Springer; Sirio Vernati; Ernst Lörtscher; Lauro Amadò; André Abegglen; Alfred Bickel; Eugen Walaschek; Tullio Grassi. Hungary captain György Sárosi, Switzerland captain August Lehmann. The XI blocks on the page are offset from their headings, so each XI was assigned by manager and squad.",
+    "new": "R-130: 1938 FIFA World Cup, Quarter-final, 12 June 1938: Hungary 2-0 Switzerland at Stade Victor Boucquey (Lille). Referee Rinaldo Barlassina (Italy); assistant referees Alois Beranek (Germany; Austrian by the page), Georges Boutoure (France); attendance 15,000. Scorers: Hungary: G. Sárosi 40, Zsengellér 89 (RSSSF credits the 90th minute). Hungary XI (manager Károly Dietz and Alfréd Schaffer; page order goalkeeper, two backs, three half-backs, five forwards): Antal Szabó; Lajos Korányi; Sándor Bíró; Antal Szalay; József Turay; Gyula Lázár; Ferenc Sas; Jenő Vincze; György Sárosi; Gyula Zsengellér; Vilmos Kohut. Switzerland XI (manager Karl Rappan): Willy Huber; Adolf Stelzer; August Lehmann; Hermann Springer; Sirio Vernati; Ernst Lörtscher; Lauro Amadò; André Abegglen; Alfred Bickel; Eugen Walaschek; Tullio Grassi. Hungary captain György Sárosi, Switzerland captain August Lehmann. The XI blocks on the page are offset from their headings, so each XI was assigned by manager and squad. | R-137 (hu.wikipedia year page): 1938 World Cup, quarter-final: Switzerland 0-2 Hungary (page order), Lille, 1938-06-12. Bracketed score on the page (read as half-time, page order) 0-1. Attendance 20000; referee Rinaldo Barlassina (ITA). Scorers (as printed, minutes): HUN: Sárosi 43', Zsengellér 30'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1938-ban"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1938-0616-world-cup-hungary-sweden-semi-final",
+    "field": "notes",
+    "old": "R-130: 1938 FIFA World Cup, Semi-final, 16 June 1938: Hungary 5-1 Sweden at Parc des Princes (Paris). Referee Lucien Leclercq (France); assistant referees Giuseppe Scarpi (Italy), Johannes van Moorsel (Netherlands); attendance 20,000. Scorers: Sweden: Nyberg 1. Hungary: Jacobsson (own goal) 19, Titkos 37, Zsengellér 39 and 85, G. Sárosi 65. Hungary XI (manager Károly Dietz and Alfréd Schaffer; page order goalkeeper, two backs, three half-backs, five forwards): Antal Szabó; Lajos Korányi; Sándor Bíró; Antal Szalay; József Turay; Gyula Lázár; Ferenc Sas; Gyula Zsengellér; György Sárosi; Géza Toldi; Pál Titkos. Sweden XI (manager József Nagy): Henock Abrahamsson; Ivar Eriksson; Olle Källgren; Erik Almgren; Sven Jacobsson; Kurt Svanström; Arne Nyberg; Sven Jonasson; Harry Andersson; Tore Keller; Gustav Wetterström. Hungary captain György Sárosi, Sweden captain Tore Keller. The XI blocks on the page are offset from their headings, so each XI was assigned by manager and squad.",
+    "new": "R-130: 1938 FIFA World Cup, Semi-final, 16 June 1938: Hungary 5-1 Sweden at Parc des Princes (Paris). Referee Lucien Leclercq (France); assistant referees Giuseppe Scarpi (Italy), Johannes van Moorsel (Netherlands); attendance 20,000. Scorers: Sweden: Nyberg 1. Hungary: Jacobsson (own goal) 19, Titkos 37, Zsengellér 39 and 85, G. Sárosi 65. Hungary XI (manager Károly Dietz and Alfréd Schaffer; page order goalkeeper, two backs, three half-backs, five forwards): Antal Szabó; Lajos Korányi; Sándor Bíró; Antal Szalay; József Turay; Gyula Lázár; Ferenc Sas; Gyula Zsengellér; György Sárosi; Géza Toldi; Pál Titkos. Sweden XI (manager József Nagy): Henock Abrahamsson; Ivar Eriksson; Olle Källgren; Erik Almgren; Sven Jacobsson; Kurt Svanström; Arne Nyberg; Sven Jonasson; Harry Andersson; Tore Keller; Gustav Wetterström. Hungary captain György Sárosi, Sweden captain Tore Keller. The XI blocks on the page are offset from their headings, so each XI was assigned by manager and squad. | R-137 (hu.wikipedia year page): 1938 World Cup, semi-final: Hungary 5-1 Sweden (page order), Paris, 1938-06-16. Bracketed score on the page (read as half-time, page order) 3-1. Attendance 28000; referee Lucien Leclercq (FRA). Scorers (as printed, minutes): HUN: Jacobsson 20' (own goal, as printed), Titkos 37', Sárosi 67', Zsengellér 39', 85'. SWE: Nyberg 1'. The year page prints no line-ups.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1938-ban"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1938-0619-world-cup-italy-hungary-final",
+    "field": "notes",
+    "old": "R-130: 1938 FIFA World Cup, Final, 19 June 1938: Italy 4-2 Hungary at Stade Olympique de Colombes (Colombes). Referee Georges Capdeville (France); assistant referees Hans Wüthrich (Switzerland), Augustin Krist (Czechoslovakia); attendance 45,000. Scorers: Italy: Colaussi 6 and 35, Piola 16 and 82. Hungary: Titkos 8, G. Sárosi 70. Italy XI (manager Vittorio Pozzo; page order goalkeeper, two backs, three half-backs, five forwards): Aldo Olivieri; Alfredo Foni; Pietro Rava; Pietro Serantoni; Michele Andreolo; Ugo Locatelli; Amedeo Biavati; Giuseppe Meazza; Silvio Piola; Giovanni Ferrari; Gino Colaussi. Hungary XI (manager Károly Dietz): Antal Szabó; Sándor Bíró; Gyula Polgár; Gyula Lázár; György Szűcs; Antal Szalay; Pál Titkos; Gyula Zsengellér; György Sárosi; Jenő Vincze; Ferenc Sas. Italy captain Giuseppe Meazza, Hungary captain György Sárosi. The XI blocks on the page are offset from their headings, so each XI was assigned by manager and squad. Staged as ground stade-du-matin-colombes (same stadium: Stade du Matin 1907-19, Stade olympique de Colombes 1920-27, Stade Yves-du-Manoir from 1928; capacity 60,000 in 1938 on its own page). Italy won its second World Cup, the first side to defend the title (coach Vittorio Pozzo).",
+    "new": "R-130: 1938 FIFA World Cup, Final, 19 June 1938: Italy 4-2 Hungary at Stade Olympique de Colombes (Colombes). Referee Georges Capdeville (France); assistant referees Hans Wüthrich (Switzerland), Augustin Krist (Czechoslovakia); attendance 45,000. Scorers: Italy: Colaussi 6 and 35, Piola 16 and 82. Hungary: Titkos 8, G. Sárosi 70. Italy XI (manager Vittorio Pozzo; page order goalkeeper, two backs, three half-backs, five forwards): Aldo Olivieri; Alfredo Foni; Pietro Rava; Pietro Serantoni; Michele Andreolo; Ugo Locatelli; Amedeo Biavati; Giuseppe Meazza; Silvio Piola; Giovanni Ferrari; Gino Colaussi. Hungary XI (manager Károly Dietz): Antal Szabó; Sándor Bíró; Gyula Polgár; Gyula Lázár; György Szűcs; Antal Szalay; Pál Titkos; Gyula Zsengellér; György Sárosi; Jenő Vincze; Ferenc Sas. Italy captain Giuseppe Meazza, Hungary captain György Sárosi. The XI blocks on the page are offset from their headings, so each XI was assigned by manager and squad. Staged as ground stade-du-matin-colombes (same stadium: Stade du Matin 1907-19, Stade olympique de Colombes 1920-27, Stade Yves-du-Manoir from 1928; capacity 60,000 in 1938 on its own page). Italy won its second World Cup, the first side to defend the title (coach Vittorio Pozzo). | R-137 (hu.wikipedia year page): 1938 World Cup, final: Italy 4-2 Hungary (page order), Colombes Stadion, Paris, 1938-06-19. Bracketed score on the page (read as half-time, page order) 3-1. Attendance 65000; referee Georges Capdeville (FRA). Scorers (as printed, minutes): ITA: Colaussi 6', 35', Piola 17', 82'. HUN: Titkos 8', Sárosi 70'. The year page prints no line-ups. The separate hu.wikipedia page 1938-as labdarúgó-világbajnokság (döntő) (the final's own page) prints the same Hungary XI as staged (Szabó; Polgár, Bíró; Szalay, Szűcs, Lázár; Sas, Zsengellér, Sárosi, Vincze, Titkos), coach Dietz Károly, venue Stade Olympique Yves-du-Manoir, Paris, and attendance 45,000 against 65,000 on the year list.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/A_magyar_labdar%C3%BAg%C3%B3-v%C3%A1logatott_m%C3%A9rk%C5%91z%C3%A9sei_1938-ban",
+      "https://hu.wikipedia.org/wiki/1938-as_labdar%C3%BAg%C3%B3-vil%C3%A1gbajnoks%C3%A1g_(d%C3%B6nt%C5%91)"
+    ],
+    "applied": true
+  },
+  {
+    "id": "alexander-popovich-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1891-07-18",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q872971"
+    ],
+    "applied": true
+  },
+  {
+    "id": "alexander-popovich-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q872971"
+    ],
+    "applied": true
+  },
+  {
+    "id": "alexander-popovich-1865",
+    "field": "notes",
+    "old": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder.",
+    "new": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q872971 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club FK Austria Wien, SK Rapid Wien; the item prints one birth date).",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q872971"
+    ],
+    "applied": true
+  },
+  {
+    "id": "heinrich-korner-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1893-07-02",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1303482"
+    ],
+    "applied": true
+  },
+  {
+    "id": "heinrich-korner-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1303482"
+    ],
+    "applied": true
+  },
+  {
+    "id": "heinrich-korner-1865",
+    "field": "notes",
+    "old": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder.",
+    "new": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q1303482 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club SK Rapid Wien; the item prints one birth date).",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1303482"
+    ],
+    "applied": true
+  },
+  {
+    "id": "wilhelm-morocutti-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1900-05-09",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1747427"
+    ],
+    "applied": true
+  },
+  {
+    "id": "wilhelm-morocutti-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1747427"
+    ],
+    "applied": true
+  },
+  {
+    "id": "wilhelm-morocutti-1865",
+    "field": "notes",
+    "old": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder.",
+    "new": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q1747427 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club FK Austria Wien; the item prints one birth date).",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1747427"
+    ],
+    "applied": true
+  },
+  {
+    "id": "maximilian-gold-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1900-11-22",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q131989"
+    ],
+    "applied": true
+  },
+  {
+    "id": "maximilian-gold-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q131989"
+    ],
+    "applied": true
+  },
+  {
+    "id": "maximilian-gold-1865",
+    "field": "notes",
+    "old": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder.",
+    "new": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q131989 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club Hakoah Vienna; the item prints one birth date).",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q131989"
+    ],
+    "applied": true
+  },
+  {
+    "id": "friedrich-franzl-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1905-03-06",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q695159"
+    ],
+    "applied": true
+  },
+  {
+    "id": "friedrich-franzl-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q695159"
+    ],
+    "applied": true
+  },
+  {
+    "id": "friedrich-franzl-1865",
+    "field": "notes",
+    "old": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder.",
+    "new": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q695159 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club SK Admira Wien; the item prints one birth date).",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q695159"
+    ],
+    "applied": true
+  },
+  {
+    "id": "friedrich-gschweidl-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1901-12-13",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1459395"
+    ],
+    "applied": true
+  },
+  {
+    "id": "friedrich-gschweidl-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1459395"
+    ],
+    "applied": true
+  },
+  {
+    "id": "friedrich-gschweidl-1865",
+    "field": "notes",
+    "old": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder.",
+    "new": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q1459395 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club First Vienna FC; the item prints one birth date).",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1459395"
+    ],
+    "applied": true
+  },
+  {
+    "id": "johann-pesser-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "1911-11-07",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q519087"
+    ],
+    "applied": true
+  },
+  {
+    "id": "johann-pesser-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q519087"
+    ],
+    "applied": true
+  },
+  {
+    "id": "johann-pesser-1865",
+    "field": "notes",
+    "old": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder.",
+    "new": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q519087 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club SK Rapid Wien; the item prints one birth date).",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q519087"
+    ],
+    "applied": true
+  },
+  {
+    "id": "ferenc-kocsis-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1904-07-21",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1114661"
+    ],
+    "applied": true
+  },
+  {
+    "id": "ferenc-kocsis-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1114661"
+    ],
+    "applied": true
+  },
+  {
+    "id": "ferenc-kocsis-1865",
+    "field": "notes",
+    "old": "R-127: named in the champion squad of the 1922-23 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first).",
+    "new": "R-127: named in the champion squad of the 1922-23 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first). | R-137: birth from Wikidata Q1114661 (query.wikidata.org through the fetch tool, exact hu label and a club of the item matching the staged squad club MTK Budapest; the item prints one birth date). Two Wikidata footballers share the exact name; only Q1114661 lists MTK Budapest, the other (Q1114665, born 1891) lists Magyar Atletikai Club.",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1114661"
+    ],
+    "applied": true
   }
 ]

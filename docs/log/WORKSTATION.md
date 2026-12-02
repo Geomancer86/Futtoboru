@@ -460,3 +460,4 @@
 - 2026-12-02 · MERGE · TEST-02 @ d2771bd2 · `DeskFlowsTest` (slow, ~24 s, 1280x720, v0.6.1 save): match day (hub 4 steps, standing order, Minute by minute, interval panel with hurt man + word, result half-time line / whistle block / ≥22 star ratings / no bare dash, save-load keeps all), April retained list to the close-season letter with "Not retained elsewhere", letter filing survives save-load, list sort/filter survive navigation. No Log.error, no overflow. No bug found. Clean merge.
 - 2026-12-02 · MERGE · R-135 @ 555fe9f0, folded · South America 1941-45; 11 probable dedupes left for review; validate 0 errors. CLAIM R-138 South America 1946-50.
 - 2026-12-02 · MERGE · R-136 @ 6aba8c89, folded · England 1946-50; validate 0 errors. CLAIM R-139 Scotland/Wales/Ireland 1939-50.
+- 2026-12-02 · MERGE · R-137 @ 5d353673 (partial), folded (45 corrections) · Hungary internationals (no XIs), Gauliga Ostmark; validate 0 errors. CLAIM R-140 Italy 1939-50.

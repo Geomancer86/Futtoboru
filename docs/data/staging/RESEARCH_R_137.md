@@ -23,3 +23,9 @@ Counts: events 89 new (82 Hungary internationals 1914-38 not yet staged, 6 Gauli
 1. Hungary XIs from another allowed source: englandstats/RSSSF-style pages already used for Hungary matches against England, Scotland and Ireland (R-128), and `magyarfutball.hu`-type club pages if the fetch tool accepts them.
 2. Gauliga Ostmark club squads (Admira 1938-39, Rapid 1939-41, Vienna 1941-44) from de.wikipedia club season pages.
 3. Remaining 161 Hungarian/Austrian placeholders via hu.wikipedia player articles (a link from the squad pages) rather than label queries.
+
+## Fold (R-137, 2026-12-02)
+- `incoming/R-137/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 89 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 45 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

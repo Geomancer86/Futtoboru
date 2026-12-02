@@ -126886,14 +126886,15 @@
     "id": "ferenc-kocsis-1865",
     "firstName": "Ferenc",
     "lastName": "Kocsis",
-    "born": "1865",
+    "born": "1904-07-21",
     "country": "hungary",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
-      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)",
+      "https://www.wikidata.org/wiki/Q1114661"
     ],
-    "notes": "R-127: named in the champion squad of the 1922-23 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first)."
+    "notes": "R-127: named in the champion squad of the 1922-23 Hungarian championship on the hu.wikipedia season page; no birth data found (several or no Wikidata matches), 1865 placeholder. Name order as printed (surname first). | R-137: birth from Wikidata Q1114661 (query.wikidata.org through the fetch tool, exact hu label and a club of the item matching the staged squad club MTK Budapest; the item prints one birth date). Two Wikidata footballers share the exact name; only Q1114661 lists MTK Budapest, the other (Q1114665, born 1891) lists Magyar Atletikai Club."
   },
   {
     "id": "gyozo-laszlo-1865",
@@ -137646,13 +137647,14 @@
     "id": "heinrich-korner-1865",
     "firstName": "Heinrich",
     "lastName": "Körner",
-    "born": "1865-01-01",
+    "born": "1893-07-02",
     "country": "austria",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft",
+      "https://www.wikidata.org/wiki/Q1303482"
     ],
-    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q1303482 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club SK Rapid Wien; the item prints one birth date)."
   },
   {
     "id": "ferdinand-swatosch-1894",
@@ -138383,13 +138385,14 @@
     "id": "alexander-popovich-1865",
     "firstName": "Alexander",
     "lastName": "Popovich",
-    "born": "1865-01-01",
+    "born": "1891-07-18",
     "country": "austria",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft",
+      "https://www.wikidata.org/wiki/Q872971"
     ],
-    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q872971 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club FK Austria Wien, SK Rapid Wien; the item prints one birth date)."
   },
   {
     "id": "franz-machek-1865",
@@ -138457,13 +138460,14 @@
     "id": "wilhelm-morocutti-1865",
     "firstName": "Wilhelm",
     "lastName": "Morocutti",
-    "born": "1865-01-01",
+    "born": "1900-05-09",
     "country": "austria",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft",
+      "https://www.wikidata.org/wiki/Q1747427"
     ],
-    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q1747427 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club FK Austria Wien; the item prints one birth date)."
   },
   {
     "id": "karl-duldig-1865",
@@ -138505,13 +138509,14 @@
     "id": "maximilian-gold-1865",
     "firstName": "Maximilian",
     "lastName": "Gold",
-    "born": "1865-01-01",
+    "born": "1900-11-22",
     "country": "austria",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft",
+      "https://www.wikidata.org/wiki/Q131989"
     ],
-    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q131989 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club Hakoah Vienna; the item prints one birth date)."
   },
   {
     "id": "jacob-wegner-1865",
@@ -138762,13 +138767,14 @@
     "id": "friedrich-franzl-1865",
     "firstName": "Friedrich",
     "lastName": "Franzl",
-    "born": "1865-01-01",
+    "born": "1905-03-06",
     "country": "austria",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft",
+      "https://www.wikidata.org/wiki/Q695159"
     ],
-    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q695159 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club SK Admira Wien; the item prints one birth date)."
   },
   {
     "id": "georg-vozi-1865",
@@ -139082,13 +139088,14 @@
     "id": "friedrich-gschweidl-1865",
     "firstName": "Friedrich",
     "lastName": "Gschweidl",
-    "born": "1865-01-01",
+    "born": "1901-12-13",
     "country": "austria",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft",
+      "https://www.wikidata.org/wiki/Q1459395"
     ],
-    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q1459395 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club First Vienna FC; the item prints one birth date)."
   },
   {
     "id": "leopold-marat-1865",
@@ -139417,13 +139424,14 @@
     "id": "johann-pesser-1865",
     "firstName": "Johann",
     "lastName": "Pesser",
-    "born": "1865-01-01",
+    "born": "1911-11-07",
     "country": "austria",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft"
+      "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft",
+      "https://www.wikidata.org/wiki/Q519087"
     ],
-    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder."
+    "notes": "R-132: Austrian champions squad man (de.wikipedia season page); birth not found, 1865 placeholder. | R-137: birth from Wikidata Q519087 (query.wikidata.org through the fetch tool, exact de label and a club of the item matching the staged squad club SK Rapid Wien; the item prints one birth date)."
   },
   {
     "id": "franz-binder-1911",
