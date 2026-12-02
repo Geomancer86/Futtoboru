@@ -181538,9 +181538,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q708578",
-      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
     ],
-    "notes": "R-165: Stade de Reims inside-left in the 1956 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+    "notes": "R-165: Stade de Reims inside-left in the 1956 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool). R-166: born 1932-10-18 per Wikidata Q708578 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Reims)."
   },
   {
     "id": "simon-zimny-1927",
@@ -181551,9 +181552,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q640135",
-      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
     ],
-    "notes": "R-165: Stade de Reims right-back in the 1956 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+    "notes": "R-165: Stade de Reims right-back in the 1956 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool). R-166: born 1927-05-18 per Wikidata Q640135 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Reims)."
   },
   {
     "id": "raoul-giraudo-1932",
@@ -181564,9 +181566,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q326042",
-      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
     ],
-    "notes": "R-165: Stade de Reims left-back in the 1956 European Cup final (club list from Wikidata also names Sochaux and Grenoble). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+    "notes": "R-165: Stade de Reims left-back in the 1956 European Cup final (club list from Wikidata also names Sochaux and Grenoble). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool). R-166: born 1932-05-19 per Wikidata Q326042 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Reims)."
   },
   {
     "id": "robert-siatka-1934",
@@ -181577,9 +181580,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q1389990",
-      "https://en.wikipedia.org/wiki/1956_European_Cup_final"
+      "https://en.wikipedia.org/wiki/1956_European_Cup_final",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
     ],
-    "notes": "R-165: Stade de Reims left-half in the 1956 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+    "notes": "R-165: Stade de Reims left-half in the 1956 European Cup final. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool). R-166: born 1934-06-20 per Wikidata Q1389990 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Reims)."
   },
   {
     "id": "michel-hidalgo-1933",
@@ -182496,5 +182500,1776 @@
       "https://en.wikipedia.org/wiki/1955%E2%80%9356_La_Liga"
     ],
     "notes": "R-165: Celta Vigo forward Mauro, 23 goals in 1955-56 and 16 in 1956-57 (league top scorer list as printed). Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool)."
+  },
+  {
+    "id": "joachim-janisch-1929",
+    "firstName": "Joachim",
+    "lastName": "Jänisch",
+    "born": "1929-05-01",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1690217",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1954/55"
+    ],
+    "notes": "R-166: born 1929-05-01 per Wikidata Q1690217 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1955 German final (Rot-Weiss Essen)."
+  },
+  {
+    "id": "willi-grewer-1932",
+    "firstName": "Willi",
+    "lastName": "Grewer",
+    "born": "1932-10-09",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2577120",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1954/55"
+    ],
+    "notes": "R-166: born 1932-10-09 per Wikidata Q2577120 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1955 German final (Rot-Weiss Essen)."
+  },
+  {
+    "id": "johannes-rohrig-1928",
+    "firstName": "Johannes",
+    "lastName": "Röhrig",
+    "born": "1928-02-20",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1698288",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1954/55"
+    ],
+    "notes": "R-166: born 1928-02-20 per Wikidata Q1698288 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1955 German final (Rot-Weiss Essen)."
+  },
+  {
+    "id": "werner-mangold-1934",
+    "firstName": "Werner",
+    "lastName": "Mangold",
+    "born": "1934-09-19",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2561981",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1954/55"
+    ],
+    "notes": "R-166: born 1934-09-19 per Wikidata Q2561981 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1955 German final (1. FC Kaiserslautern)."
+  },
+  {
+    "id": "wilhelm-burgsmuller-1932",
+    "firstName": "Wilhelm",
+    "lastName": "Burgsmüller",
+    "born": "1932-01-18",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q205825",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57"
+    ],
+    "notes": "R-166: born 1932-01-18 per Wikidata Q205825 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Borussia Dortmund); the 1957 German final (Borussia Dortmund)."
+  },
+  {
+    "id": "herbert-sandmann-1928",
+    "firstName": "Herbert",
+    "lastName": "Sandmann",
+    "born": "1928-06-20",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1609002",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57"
+    ],
+    "notes": "R-166: born 1928-06-20 per Wikidata Q1609002 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Borussia Dortmund); the 1957 German final (Borussia Dortmund)."
+  },
+  {
+    "id": "elwin-schlebrowski-1925",
+    "firstName": "Elwin",
+    "lastName": "Schlebrowski",
+    "born": "1925-08-31",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1334366",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57"
+    ],
+    "notes": "R-166: born 1925-08-31 per Wikidata Q1334366 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Borussia Dortmund); the 1957 German final (Borussia Dortmund)."
+  },
+  {
+    "id": "helmut-bracht-1929",
+    "firstName": "Helmut",
+    "lastName": "Bracht",
+    "born": "1929-09-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q871113",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57"
+    ],
+    "notes": "R-166: born 1929-09-11 per Wikidata Q871113 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Borussia Dortmund); the 1957 German final (Borussia Dortmund)."
+  },
+  {
+    "id": "wolfgang-peters-1929",
+    "firstName": "Wolfgang",
+    "lastName": "Peters",
+    "born": "1929-01-08",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q515705",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57"
+    ],
+    "notes": "R-166: born 1929-01-08 per Wikidata Q515705 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Borussia Dortmund); the 1957 German final (Borussia Dortmund)."
+  },
+  {
+    "id": "alfred-kelbassa-1925",
+    "firstName": "Alfred",
+    "lastName": "Kelbassa",
+    "born": "1925-04-21",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q535704",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57"
+    ],
+    "notes": "R-166: born 1925-04-21 per Wikidata Q535704 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Borussia Dortmund); the 1957 German final (Borussia Dortmund)."
+  },
+  {
+    "id": "alfred-niepieklo-1927",
+    "firstName": "Alfred",
+    "lastName": "Niepieklo",
+    "born": "1927-06-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q872802",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57"
+    ],
+    "notes": "R-166: born 1927-06-11 per Wikidata Q872802 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Borussia Dortmund); the 1957 German final (Borussia Dortmund)."
+  },
+  {
+    "id": "helmut-kapitulski-1934",
+    "firstName": "Helmut",
+    "lastName": "Kapitulski",
+    "born": "1934-09-29",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1603746",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57"
+    ],
+    "notes": "R-166: born 1934-09-29 per Wikidata Q1603746 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Borussia Dortmund); the 1957 German final (Borussia Dortmund)."
+  },
+  {
+    "id": "rudi-fischer-1925",
+    "firstName": "Rudi",
+    "lastName": "Fischer",
+    "born": "1925-11-29",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2172041",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56"
+    ],
+    "notes": "R-166: born 1925-11-29 per Wikidata Q2172041 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Karlsruher SC)."
+  },
+  {
+    "id": "max-fischer-1927",
+    "firstName": "Max",
+    "lastName": "Fischer",
+    "born": "1927-02-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1029116",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56"
+    ],
+    "notes": "R-166: born 1927-02-11 per Wikidata Q1029116 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Karlsruher SC)."
+  },
+  {
+    "id": "walter-baureis-1930",
+    "firstName": "Walter",
+    "lastName": "Baureis",
+    "born": "1930-04-22",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2543570",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56"
+    ],
+    "notes": "R-166: born 1930-04-22 per Wikidata Q2543570 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Karlsruher SC)."
+  },
+  {
+    "id": "heinz-ruppenstein-1930",
+    "firstName": "Heinz",
+    "lastName": "Ruppenstein",
+    "born": "1930-07-02",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1600852",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56"
+    ],
+    "notes": "R-166: born 1930-07-02 per Wikidata Q1600852 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Karlsruher SC)."
+  },
+  {
+    "id": "siegfried-geesmann-1926",
+    "firstName": "Siegfried",
+    "lastName": "Geesmann",
+    "born": "1926-11-20",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2283350",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56"
+    ],
+    "notes": "R-166: born 1926-11-20 per Wikidata Q2283350 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Karlsruher SC)."
+  },
+  {
+    "id": "herbert-dannenmeier-1926",
+    "firstName": "Herbert",
+    "lastName": "Dannenmeier",
+    "born": "1926-05-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1608160",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56"
+    ],
+    "notes": "R-166: born 1926-05-11 per Wikidata Q1608160 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Karlsruher SC)."
+  },
+  {
+    "id": "oswald-traub-1926",
+    "firstName": "Oswald",
+    "lastName": "Traub",
+    "born": "1926-11-17",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2036477",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56"
+    ],
+    "notes": "R-166: born 1926-11-17 per Wikidata Q2036477 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Karlsruher SC)."
+  },
+  {
+    "id": "heinz-beck-1928",
+    "firstName": "Heinz",
+    "lastName": "Beck",
+    "born": "1928-08-19",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1600028",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56"
+    ],
+    "notes": "R-166: born 1928-08-19 per Wikidata Q1600028 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Karlsruher SC)."
+  },
+  {
+    "id": "ernst-kunkel-1925",
+    "firstName": "Ernst",
+    "lastName": "Kunkel",
+    "born": "1925-10-17",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1320577",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56"
+    ],
+    "notes": "R-166: born 1925-10-17 per Wikidata Q1320577 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 German final (Karlsruher SC)."
+  },
+  {
+    "id": "horst-schnoor-1934",
+    "firstName": "Horst",
+    "lastName": "Schnoor",
+    "born": "1934-04-11",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1629920",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1934-04-11 per Wikidata Q1629920 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 German final (Hamburger SV); the 1958 German final (Hamburger SV)."
+  },
+  {
+    "id": "rolf-borner-1923",
+    "firstName": "Rolf",
+    "lastName": "Börner",
+    "born": "1923-07-23",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1335610",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57"
+    ],
+    "notes": "R-166: born 1923-07-23 per Wikidata Q1335610 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 German final (Hamburger SV)."
+  },
+  {
+    "id": "jurgen-werner-1935",
+    "firstName": "Jürgen",
+    "lastName": "Werner",
+    "born": "1935-08-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q535730",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1935-08-15 per Wikidata Q535730 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 German final (Hamburger SV); the 1958 German final (Hamburger SV)."
+  },
+  {
+    "id": "jochenfritz-meinke-1930",
+    "firstName": "Jochenfritz",
+    "lastName": "Meinke",
+    "born": "1930-10-23",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1691236",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1930-10-23 per Wikidata Q1691236 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 German final (Hamburger SV); the 1958 German final (Hamburger SV)."
+  },
+  {
+    "id": "karl-heinz-liese-1865",
+    "firstName": "Karl-Heinz",
+    "lastName": "Liese",
+    "born": "1865-01-01",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent); candidate not accepted: Wikidata Q59504138 (born 1923-10-26, club list only FC St. Pauli, not Hamburger SV). Starting XI in the 1957 German final (Hamburger SV)."
+  },
+  {
+    "id": "walter-schemel-1923",
+    "firstName": "Walter",
+    "lastName": "Schemel",
+    "born": "1923-12-01",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1553173",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57"
+    ],
+    "notes": "R-166: born 1923-12-01 per Wikidata Q1553173 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 German final (Hamburger SV)."
+  },
+  {
+    "id": "uwe-reuter-1934",
+    "firstName": "Uwe",
+    "lastName": "Reuter",
+    "born": "1934-11-27",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16857653",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1934-11-27 per Wikidata Q16857653 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 German final (Hamburger SV); the 1958 German final (Hamburger SV)."
+  },
+  {
+    "id": "uwe-seeler-1936",
+    "firstName": "Uwe",
+    "lastName": "Seeler",
+    "born": "1936-11-05",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q44470",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1936-11-05 per Wikidata Q44470 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 German final (Hamburger SV); the 1958 German final (Hamburger SV)."
+  },
+  {
+    "id": "gerhard-krug-1936",
+    "firstName": "Gerhard",
+    "lastName": "Krug",
+    "born": "1936-08-05",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q105064",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1936-08-05 per Wikidata Q105064 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 German final (Hamburger SV); the 1958 German final (Hamburger SV)."
+  },
+  {
+    "id": "franz-klepacz-1926",
+    "firstName": "Franz",
+    "lastName": "Klepacz",
+    "born": "1926-10-10",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1447819",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1926-10-10 per Wikidata Q1447819 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 German final (Hamburger SV); the 1958 German final (Hamburger SV)."
+  },
+  {
+    "id": "manfred-orzessek-1933",
+    "firstName": "Manfred",
+    "lastName": "Orzessek",
+    "born": "1933-06-30",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q831407",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1933-06-30 per Wikidata Q831407 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 German final (Schalke 04)."
+  },
+  {
+    "id": "helmut-sadlowski-1929",
+    "firstName": "Helmut",
+    "lastName": "Sadlowski",
+    "born": "1929-03-18",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q540136",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1929-03-18 per Wikidata Q540136 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 German final (Schalke 04)."
+  },
+  {
+    "id": "gunter-brocker-1925",
+    "firstName": "Günter",
+    "lastName": "Brocker",
+    "born": "1925-05-24",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8458664",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1925-05-24 per Wikidata Q8458664 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 German final (Schalke 04)."
+  },
+  {
+    "id": "karl-borutta-1865",
+    "firstName": "Karl",
+    "lastName": "Borutta",
+    "born": "1865-01-01",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent). Starting XI in the 1958 German final (Schalke 04)."
+  },
+  {
+    "id": "otto-laszig-1934",
+    "firstName": "Otto",
+    "lastName": "Laszig",
+    "born": "1934-12-28",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2039733",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1934-12-28 per Wikidata Q2039733 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 German final (Schalke 04)."
+  },
+  {
+    "id": "gunter-karnhof-1931",
+    "firstName": "Günter",
+    "lastName": "Karnhof",
+    "born": "1931-10-31",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1560655",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1931-10-31 per Wikidata Q1560655 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 German final (Schalke 04)."
+  },
+  {
+    "id": "willi-koslowski-1937",
+    "firstName": "Willi",
+    "lastName": "Koslowski",
+    "born": "1937-02-17",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q178073",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1937-02-17 per Wikidata Q178073 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 German final (Schalke 04)."
+  },
+  {
+    "id": "heiner-kordell-1865",
+    "firstName": "Heiner",
+    "lastName": "Kördell",
+    "born": "1865-01-01",
+    "country": "germany",
+    "confidence": "placeholder",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent). Starting XI in the 1958 German final (Schalke 04)."
+  },
+  {
+    "id": "gunter-siebert-1930",
+    "firstName": "Günter",
+    "lastName": "Siebert",
+    "born": "1930-12-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1561069",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1930-12-15 per Wikidata Q1561069 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 German final (Schalke 04)."
+  },
+  {
+    "id": "manfred-kreuz-1936",
+    "firstName": "Manfred",
+    "lastName": "Kreuz",
+    "born": "1936-03-07",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1889607",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1936-03-07 per Wikidata Q1889607 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 German final (Schalke 04)."
+  },
+  {
+    "id": "gunter-schlegel-1926",
+    "firstName": "Günter",
+    "lastName": "Schlegel",
+    "born": "1926-01-10",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1560998",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1926-01-10 per Wikidata Q1560998 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 German final (Hamburger SV)."
+  },
+  {
+    "id": "klaus-sturmer-1935",
+    "firstName": "Klaus",
+    "lastName": "Stürmer",
+    "born": "1935-08-09",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q317259",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1935-08-09 per Wikidata Q317259 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 German final (Hamburger SV)."
+  },
+  {
+    "id": "erwin-piechowiak-1936",
+    "firstName": "Erwin",
+    "lastName": "Piechowiak",
+    "born": "1936-11-15",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1363324",
+      "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1957/58"
+    ],
+    "notes": "R-166: born 1936-11-15 per Wikidata Q1363324 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 German final (Hamburger SV)."
+  },
+  {
+    "id": "jean-charles-van-gool-1865",
+    "firstName": "Jean-Charles",
+    "lastName": "Van Gool",
+    "born": "1865-01-01",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1954-1955"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent). Starting XI in the 1955 Coupe de France final (Lille OSC)."
+  },
+  {
+    "id": "robert-lemaitre-1929",
+    "firstName": "Robert",
+    "lastName": "Lemaître",
+    "born": "1929-03-07",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3435732",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1954-1955"
+    ],
+    "notes": "R-166: born 1929-03-07 per Wikidata Q3435732 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1955 Coupe de France final (Lille OSC)."
+  },
+  {
+    "id": "roland-clauws-1933",
+    "firstName": "Roland",
+    "lastName": "Clauws",
+    "born": "1933-12-06",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3440001",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1954-1955"
+    ],
+    "notes": "R-166: born 1933-12-06 per Wikidata Q3440001 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1955 Coupe de France final (Lille OSC)."
+  },
+  {
+    "id": "marceau-sommerlinck-1865",
+    "firstName": "Marceau",
+    "lastName": "Sommerlinck",
+    "born": "1865-01-01",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1954-1955"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent). Starting XI in the 1955 Coupe de France final (Lille OSC)."
+  },
+  {
+    "id": "yvon-douis-1935",
+    "firstName": "Yvon",
+    "lastName": "Douis",
+    "born": "1935-05-16",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1344922",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1954-1955"
+    ],
+    "notes": "R-166: born 1935-05-16 per Wikidata Q1344922 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1955 Coupe de France final (Lille OSC)."
+  },
+  {
+    "id": "gerard-bourbotte-1934",
+    "firstName": "Gérard",
+    "lastName": "Bourbotte",
+    "born": "1934-02-07",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3123784",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1954-1955"
+    ],
+    "notes": "R-166: born 1934-02-07 per Wikidata Q3123784 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1955 Coupe de France final (Lille OSC)."
+  },
+  {
+    "id": "jean-guy-astresses-1929",
+    "firstName": "Jean-Guy",
+    "lastName": "Astresses",
+    "born": "1929-06-24",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3166062",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1954-1955"
+    ],
+    "notes": "R-166: born 1929-06-24 per Wikidata Q3166062 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1955 Coupe de France final (Bordeaux)."
+  },
+  {
+    "id": "simon-janczewski-1924",
+    "firstName": "Simon",
+    "lastName": "Janczewski",
+    "born": "1924-01-26",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q14920507",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1954-1955"
+    ],
+    "notes": "R-166: born 1924-01-26 per Wikidata Q14920507 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1955 Coupe de France final (Bordeaux)."
+  },
+  {
+    "id": "jacques-debeillex-1934",
+    "firstName": "Jacques",
+    "lastName": "Debeillex",
+    "born": "1934-03-13",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3158652",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1954-1955"
+    ],
+    "notes": "R-166: born 1934-03-13 per Wikidata Q3158652 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1955 Coupe de France final (Bordeaux)."
+  },
+  {
+    "id": "joop-de-kubber-1928",
+    "firstName": "Joop",
+    "lastName": "de Kubber",
+    "born": "1928-05-07",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q784758",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1954-1955"
+    ],
+    "notes": "R-166: born 1928-05-07 per Wikidata Q784758 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1955 Coupe de France final (Bordeaux)."
+  },
+  {
+    "id": "raymond-wozniesko-1865",
+    "firstName": "Raymond",
+    "lastName": "Wozniesko",
+    "born": "1865-01-01",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1954-1955"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent). Starting XI in the 1955 Coupe de France final (Bordeaux)."
+  },
+  {
+    "id": "abdelhamid-skander-1928",
+    "firstName": "Abdelhamid",
+    "lastName": "Skander",
+    "born": "1928-05-13",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q30118037",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1954-1955"
+    ],
+    "notes": "R-166: born 1928-05-13 per Wikidata Q30118037 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1955 Coupe de France final (Bordeaux)."
+  },
+  {
+    "id": "abdesselem-ben-mohamed-1865",
+    "firstName": "Abdesselem",
+    "lastName": "Ben Mohamed",
+    "born": "1865-01-01",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1954-1955"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent). Starting XI in the 1955 Coupe de France final (Bordeaux)."
+  },
+  {
+    "id": "pierre-vincent-1932",
+    "firstName": "Pierre",
+    "lastName": "Vincent",
+    "born": "1932-01-31",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3387303",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1932-01-31 per Wikidata Q3387303 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Sedan)."
+  },
+  {
+    "id": "daniel-carpentier-1927",
+    "firstName": "Daniel",
+    "lastName": "Carpentier",
+    "born": "1927-02-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3013826",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1927-02-19 per Wikidata Q3013826 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Sedan)."
+  },
+  {
+    "id": "albert-eloy-1927",
+    "firstName": "Albert",
+    "lastName": "Eloy",
+    "born": "1927-06-30",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2831150",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1927-06-30 per Wikidata Q2831150 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Sedan)."
+  },
+  {
+    "id": "maxime-fulgenzy-1865",
+    "firstName": "Maxime",
+    "lastName": "Fulgenzy",
+    "born": "1865-01-01",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent). Starting XI in the 1956 Coupe de France final (Sedan)."
+  },
+  {
+    "id": "marcel-pascal-1924",
+    "firstName": "Marcel",
+    "lastName": "Pascal",
+    "born": "1924-12-31",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18744912",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1924-12-31 per Wikidata Q18744912 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Sedan)."
+  },
+  {
+    "id": "christian-oliver-1932",
+    "firstName": "Christian",
+    "lastName": "Oliver",
+    "born": "1932-10-26",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2965507",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1932-10-26 per Wikidata Q2965507 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Sedan)."
+  },
+  {
+    "id": "claude-breny-1932",
+    "firstName": "Claude",
+    "lastName": "Brény",
+    "born": "1932-01-10",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2977098",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1932-01-10 per Wikidata Q2977098 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Sedan)."
+  },
+  {
+    "id": "michel-lefebvre-1929",
+    "firstName": "Michel",
+    "lastName": "Lefèbvre",
+    "born": "1929-04-23",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18402377",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1929-04-23 per Wikidata Q18402377 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Sedan)."
+  },
+  {
+    "id": "pierre-tillon-1931",
+    "firstName": "Pierre",
+    "lastName": "Tillon",
+    "born": "1931-04-23",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3387116",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1931-04-23 per Wikidata Q3387116 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Sedan)."
+  },
+  {
+    "id": "celestin-oliver-1930",
+    "firstName": "Célestin",
+    "lastName": "Oliver",
+    "born": "1930-07-12",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1150362",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1930-07-12 per Wikidata Q1150362 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Sedan)."
+  },
+  {
+    "id": "diego-cuenca-1927",
+    "firstName": "Diego",
+    "lastName": "Cuenca",
+    "born": "1927-12-04",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3027373",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1927-12-04 per Wikidata Q3027373 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Sedan)."
+  },
+  {
+    "id": "pierre-landi-1865",
+    "firstName": "Pierre",
+    "lastName": "Landi",
+    "born": "1865-01-01",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent). Starting XI in the 1956 Coupe de France final (Troyes)."
+  },
+  {
+    "id": "jean-thuane-1925",
+    "firstName": "Jean",
+    "lastName": "Thuane",
+    "born": "1925-10-10",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3174788",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1925-10-10 per Wikidata Q3174788 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Troyes)."
+  },
+  {
+    "id": "jacques-diebold-1934",
+    "firstName": "Jacques",
+    "lastName": "Diebold",
+    "born": "1934-11-28",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3158749",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1934-11-28 per Wikidata Q3158749 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Troyes)."
+  },
+  {
+    "id": "francois-czapski-1865",
+    "firstName": "François",
+    "lastName": "Czapski",
+    "born": "1865-01-01",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent); candidate not accepted: Wikidata Q123345011 (born 1923-12-28, empty club list). Starting XI in the 1956 Coupe de France final (Troyes)."
+  },
+  {
+    "id": "jean-thomas-1929",
+    "firstName": "Jean",
+    "lastName": "Thomas",
+    "born": "1929-06-08",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3174780",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1929-06-08 per Wikidata Q3174780 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Troyes)."
+  },
+  {
+    "id": "said-ferrad-1865",
+    "firstName": "Said",
+    "lastName": "Ferrad",
+    "born": "1865-01-01",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent). Starting XI in the 1956 Coupe de France final (Troyes)."
+  },
+  {
+    "id": "ake-hjalmarsson-1865",
+    "firstName": "Åke",
+    "lastName": "Hjalmarsson",
+    "born": "1865-01-01",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent). Starting XI in the 1956 Coupe de France final (Troyes)."
+  },
+  {
+    "id": "fernand-devlaminck-1932",
+    "firstName": "Fernand",
+    "lastName": "Devlaminck",
+    "born": "1932-10-22",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3069127",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1932-10-22 per Wikidata Q3069127 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Troyes)."
+  },
+  {
+    "id": "bernard-delcampe-1932",
+    "firstName": "Bernard",
+    "lastName": "Delcampe",
+    "born": "1932-09-12",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2375780",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956"
+    ],
+    "notes": "R-166: born 1932-09-12 per Wikidata Q2375780 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1956 Coupe de France final (Troyes)."
+  },
+  {
+    "id": "guy-roussel-1865",
+    "firstName": "Guy",
+    "lastName": "Roussel",
+    "born": "1865-01-01",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent); candidate not accepted: Wikidata Q118104871 (born 1935-11-17, empty club list). Starting XI in the 1957 Coupe de France final (Toulouse)."
+  },
+  {
+    "id": "richard-boucher-1932",
+    "firstName": "Richard",
+    "lastName": "Boucher",
+    "born": "1932-01-01",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3430558",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1932-01-01 per Wikidata Q3430558 (exact label, footballer, and his club list holds a club of his XI); Wikidata gives only the year or two days, so 1 January is a convention. Starting XI in the 1957 Coupe de France final (Toulouse)."
+  },
+  {
+    "id": "rene-pleimelding-1925",
+    "firstName": "René",
+    "lastName": "Pleimelding",
+    "born": "1925-02-13",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3426758",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1925-02-13 per Wikidata Q3426758 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Toulouse)."
+  },
+  {
+    "id": "guy-nungesser-1931",
+    "firstName": "Guy",
+    "lastName": "Nungesser",
+    "born": "1931-02-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3122037",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1931-02-19 per Wikidata Q3122037 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Toulouse)."
+  },
+  {
+    "id": "robert-bocchi-1935",
+    "firstName": "Robert",
+    "lastName": "Bocchi",
+    "born": "1935-01-04",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q63413201",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1935-01-04 per Wikidata Q63413201 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Toulouse)."
+  },
+  {
+    "id": "pierre-cahuzac-1927",
+    "firstName": "Pierre",
+    "lastName": "Cahuzac",
+    "born": "1927-07-03",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1172475",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1927-07-03 per Wikidata Q1172475 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Toulouse)."
+  },
+  {
+    "id": "said-brahimi-1931",
+    "firstName": "Saïd",
+    "lastName": "Brahimi",
+    "born": "1931-03-04",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q369536",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1931-03-04 per Wikidata Q369536 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Toulouse)."
+  },
+  {
+    "id": "eduardo-di-loreto-1929",
+    "firstName": "Eduardo",
+    "lastName": "Di Loreto",
+    "born": "1929-10-28",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3048318",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1929-10-28 per Wikidata Q3048318 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Toulouse)."
+  },
+  {
+    "id": "aulis-rytkonen-1929",
+    "firstName": "Aulis",
+    "lastName": "Rytkönen",
+    "born": "1929-01-05",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q771996",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1929-01-05 per Wikidata Q771996 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Toulouse)."
+  },
+  {
+    "id": "abdelhamid-bouchouk-1925",
+    "firstName": "Abdelhamid",
+    "lastName": "Bouchouk",
+    "born": "1925-01-01",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2821049",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1925-01-01 per Wikidata Q2821049 (exact label, footballer, and his club list holds a club of his XI); Wikidata gives only the year or two days, so 1 January is a convention. Starting XI in the 1957 Coupe de France final (Toulouse)."
+  },
+  {
+    "id": "eugene-fragassi-1924",
+    "firstName": "Eugène",
+    "lastName": "Fragassi",
+    "born": "1924-09-01",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3059873",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1924-09-01 per Wikidata Q3059873 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Angers)."
+  },
+  {
+    "id": "wladislaw-kowalski-1927",
+    "firstName": "Wladislaw",
+    "lastName": "Kowalski",
+    "born": "1927-09-13",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3569562",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1927-09-13 per Wikidata Q3569562 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Angers)."
+  },
+  {
+    "id": "jules-sbroglia-1929",
+    "firstName": "Jules",
+    "lastName": "Sbroglia",
+    "born": "1929-07-10",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q532844",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1929-07-10 per Wikidata Q532844 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Angers)."
+  },
+  {
+    "id": "antoine-pasquini-1865",
+    "firstName": "Antoine",
+    "lastName": "Pasquini",
+    "born": "1865-01-01",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent); candidate not accepted: Wikidata Q123345012 (born 1928-03-06, empty club list). Starting XI in the 1957 Coupe de France final (Angers)."
+  },
+  {
+    "id": "casimir-hnatow-1865",
+    "firstName": "Casimir",
+    "lastName": "Hnatow",
+    "born": "1865-01-01",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent). Starting XI in the 1957 Coupe de France final (Angers)."
+  },
+  {
+    "id": "claude-bourrigault-1932",
+    "firstName": "Claude",
+    "lastName": "Bourrigault",
+    "born": "1932-01-28",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2977070",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1932-01-28 per Wikidata Q2977070 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Angers)."
+  },
+  {
+    "id": "alphonse-le-gall-1931",
+    "firstName": "Alphonse",
+    "lastName": "Le Gall",
+    "born": "1931-10-06",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2839860",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1931-10-06 per Wikidata Q2839860 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Angers)."
+  },
+  {
+    "id": "kurt-schindlauer-1865",
+    "firstName": "Kurt",
+    "lastName": "Schindlauer",
+    "born": "1865-01-01",
+    "country": "france",
+    "confidence": "placeholder",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent); candidate not accepted: Wikidata Q123345014 (born 1929-01-30, empty club list). Starting XI in the 1957 Coupe de France final (Angers)."
+  },
+  {
+    "id": "jean-tison-1933",
+    "firstName": "Jean",
+    "lastName": "Tison",
+    "born": "1933-01-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3174806",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1933-01-19 per Wikidata Q3174806 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Angers)."
+  },
+  {
+    "id": "henri-biancheri-1932",
+    "firstName": "Henri",
+    "lastName": "Biancheri",
+    "born": "1932-07-30",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3130686",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1932-07-30 per Wikidata Q3130686 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Angers)."
+  },
+  {
+    "id": "marcel-loncle-1936",
+    "firstName": "Marcel",
+    "lastName": "Loncle",
+    "born": "1936-01-05",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3289168",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957"
+    ],
+    "notes": "R-166: born 1936-01-05 per Wikidata Q3289168 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1957 Coupe de France final (Angers)."
+  },
+  {
+    "id": "dominique-colonna-1928",
+    "firstName": "Dominique",
+    "lastName": "Colonna",
+    "born": "1928-09-04",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1230098",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
+    ],
+    "notes": "R-166: born 1928-09-04 per Wikidata Q1230098 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Reims)."
+  },
+  {
+    "id": "robert-lamartine-1935",
+    "firstName": "Robert",
+    "lastName": "Lamartine",
+    "born": "1935-06-15",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q332073",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
+    ],
+    "notes": "R-166: born 1935-06-15 per Wikidata Q332073 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Reims)."
+  },
+  {
+    "id": "alexandre-roszak-1931",
+    "firstName": "Alexandre",
+    "lastName": "Roszak",
+    "born": "1931-09-29",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2834007",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
+    ],
+    "notes": "R-166: born 1931-09-29 per Wikidata Q2834007 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Nîmes)."
+  },
+  {
+    "id": "mustapha-bettache-1931",
+    "firstName": "Mustapha",
+    "lastName": "Bettache",
+    "born": "1931-01-20",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3328920",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
+    ],
+    "notes": "R-166: born 1931-01-20 per Wikidata Q3328920 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Nîmes)."
+  },
+  {
+    "id": "maurice-lafont-1927",
+    "firstName": "Maurice",
+    "lastName": "Lafont",
+    "born": "1927-09-13",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1375905",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
+    ],
+    "notes": "R-166: born 1927-09-13 per Wikidata Q1375905 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Nîmes)."
+  },
+  {
+    "id": "robert-venturi-1933",
+    "firstName": "Robert",
+    "lastName": "Venturi",
+    "born": "1933-02-16",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3436470",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
+    ],
+    "notes": "R-166: born 1933-02-16 per Wikidata Q3436470 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Nîmes)."
+  },
+  {
+    "id": "andre-schwager-1927",
+    "firstName": "André",
+    "lastName": "Schwager",
+    "born": "1927-11-09",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2378412",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
+    ],
+    "notes": "R-166: born 1927-11-09 per Wikidata Q2378412 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Nîmes)."
+  },
+  {
+    "id": "pierre-barlaguet-1931",
+    "firstName": "Pierre",
+    "lastName": "Barlaguet",
+    "born": "1931-10-18",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3383865",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
+    ],
+    "notes": "R-166: born 1931-10-18 per Wikidata Q3383865 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Nîmes)."
+  },
+  {
+    "id": "emilio-salaber-1937",
+    "firstName": "Emilio",
+    "lastName": "Salaber",
+    "born": "1937-02-16",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3052337",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
+    ],
+    "notes": "R-166: born 1937-02-16 per Wikidata Q3052337 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Nîmes)."
+  },
+  {
+    "id": "hassan-akesbi-1934",
+    "firstName": "Hassan",
+    "lastName": "Akesbi",
+    "born": "1934-12-05",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q325471",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
+    ],
+    "notes": "R-166: born 1934-12-05 per Wikidata Q325471 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Nîmes)."
+  },
+  {
+    "id": "henri-skiba-1927",
+    "firstName": "Henri",
+    "lastName": "Skiba",
+    "born": "1927-07-14",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q442674",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
+    ],
+    "notes": "R-166: born 1927-07-14 per Wikidata Q442674 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Nîmes)."
+  },
+  {
+    "id": "abdelkader-mazouz-1932",
+    "firstName": "Abdelkader",
+    "lastName": "Mazouz",
+    "born": "1932-08-04",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2821097",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
+    ],
+    "notes": "R-166: born 1932-08-04 per Wikidata Q2821097 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Nîmes)."
+  },
+  {
+    "id": "bernard-rahis-1933",
+    "firstName": "Bernard",
+    "lastName": "Rahis",
+    "born": "1933-02-12",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q541754",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1957-1958"
+    ],
+    "notes": "R-166: born 1933-02-12 per Wikidata Q541754 (exact label, footballer, and his club list holds a club of his XI). Starting XI in the 1958 Coupe de France final (Nîmes)."
+  },
+  {
+    "id": "karl-nickerl-1931",
+    "firstName": "Karl",
+    "lastName": "Nickerl",
+    "born": "1931-06-09",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6372115",
+      "https://www.austriasoccer.at/data/spiele/1955/19550327tschoste1.htm"
+    ],
+    "notes": "R-166: born 1931-06-09 per Wikidata Q6372115 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v Czechoslovakia, 1955-03-27."
+  },
+  {
+    "id": "richard-brousek-1931",
+    "firstName": "Richard",
+    "lastName": "Brousek",
+    "born": "1931-01-12",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1249146",
+      "https://www.austriasoccer.at/data/spiele/1955/19550424osteunga1.htm",
+      "https://www.austriasoccer.at/data/spiele/1955/19550501schwoste1.htm"
+    ],
+    "notes": "R-166: born 1931-01-12 per Wikidata Q1249146 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v Hungary, 1955-04-24; Austria v Switzerland, 1955-05-01."
+  },
+  {
+    "id": "otto-hofbauer-1932",
+    "firstName": "Otto",
+    "lastName": "Hofbauer",
+    "born": "1932-01-04",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1788252",
+      "https://www.austriasoccer.at/data/spiele/1955/19550501schwoste1.htm"
+    ],
+    "notes": "R-166: born 1932-01-04 per Wikidata Q1788252 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v Switzerland, 1955-05-01."
+  },
+  {
+    "id": "rudolf-szanwald-1931",
+    "firstName": "Rudolf",
+    "lastName": "Szanwald",
+    "born": "1931-07-06",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q683463",
+      "https://www.austriasoccer.at/data/spiele/1955/19551016ungaoste1.htm"
+    ],
+    "notes": "R-166: born 1931-07-06 per Wikidata Q683463 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v Hungary, 1955-10-16."
+  },
+  {
+    "id": "franz-swoboda-1933",
+    "firstName": "Franz",
+    "lastName": "Swoboda",
+    "born": "1933-02-15",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q683298",
+      "https://www.austriasoccer.at/data/spiele/1955/19551016ungaoste1.htm",
+      "https://www.austriasoccer.at/data/spiele/1955/19551030ostejugo1.htm",
+      "https://www.austriasoccer.at/data/spiele/1956/19560325franoste1.htm",
+      "https://www.austriasoccer.at/data/spiele/1957/19570310ostebrd_1.htm",
+      "https://www.austriasoccer.at/data/spiele/1957/19570414osteschw1.htm",
+      "https://www.austriasoccer.at/data/spiele/1957/19570505osteschw1.htm",
+      "https://www.austriasoccer.at/data/spiele/1957/19570915jugooste1.htm",
+      "https://www.austriasoccer.at/data/spiele/1957/19571013ostetsch1.htm",
+      "https://www.austriasoccer.at/data/spiele/1958/19580914ostejugo1.htm"
+    ],
+    "notes": "R-166: born 1933-02-15 per Wikidata Q683298 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v Hungary, 1955-10-16; Austria v Yugoslavia, 1955-10-30; Austria v France, 1956-03-25; Austria v West Germany, 1957-03-10; Austria v Switzerland, 1957-04-14; Austria v Sweden, 1957-05-05; Austria v Yugoslavia, 1957-09-15; Austria v Czechoslovakia, 1957-10-13; Austria v Yugoslavia, 1958-09-14."
+  },
+  {
+    "id": "herbert-grohs-1931",
+    "firstName": "Herbert",
+    "lastName": "Grohs",
+    "born": "1931-05-04",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q26972440",
+      "https://www.austriasoccer.at/data/spiele/1955/19551016ungaoste1.htm",
+      "https://www.austriasoccer.at/data/spiele/1955/19551030ostejugo1.htm",
+      "https://www.austriasoccer.at/data/spiele/1956/19560325franoste1.htm",
+      "https://www.austriasoccer.at/data/spiele/1957/19570414osteschw1.htm",
+      "https://www.austriasoccer.at/data/spiele/1957/19570505osteschw1.htm"
+    ],
+    "notes": "R-166: born 1931-05-04 per Wikidata Q26972440 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v Hungary, 1955-10-16; Austria v Yugoslavia, 1955-10-30; Austria v France, 1956-03-25; Austria v Switzerland, 1957-04-14; Austria v Sweden, 1957-05-05."
+  },
+  {
+    "id": "rudolf-pichler-1930",
+    "firstName": "Rudolf",
+    "lastName": "Pichler",
+    "born": "1930-09-20",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q738085",
+      "https://www.austriasoccer.at/data/spiele/1955/19551016ungaoste1.htm"
+    ],
+    "notes": "R-166: born 1930-09-20 per Wikidata Q738085 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v Hungary, 1955-10-16."
+  },
+  {
+    "id": "paul-kozlicek-1937",
+    "firstName": "Paul",
+    "lastName": "Kozlicek",
+    "born": "1937-07-22",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q683503",
+      "https://www.austriasoccer.at/data/spiele/1956/19560325franoste1.htm",
+      "https://www.austriasoccer.at/data/spiele/1956/19560415ostebras1.htm",
+      "https://www.austriasoccer.at/data/spiele/1956/19560617jugooste1.htm",
+      "https://www.austriasoccer.at/data/spiele/1957/19570310ostebrd_1.htm",
+      "https://www.austriasoccer.at/data/spiele/1958/19580914ostejugo1.htm",
+      "https://www.austriasoccer.at/data/spiele/1958/19581005ostefran1.htm"
+    ],
+    "notes": "R-166: born 1937-07-22 per Wikidata Q683503 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v France, 1956-03-25; Austria v Brazil, 1956-04-15; Austria v Yugoslavia, 1956-06-17; Austria v West Germany, 1957-03-10; Austria v Yugoslavia, 1958-09-14; Austria v France, 1958-10-05."
+  },
+  {
+    "id": "hans-buzek-1938",
+    "firstName": "Hans",
+    "lastName": "Buzek",
+    "born": "1938-05-22",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q683382",
+      "https://www.austriasoccer.at/data/spiele/1956/19560325franoste1.htm",
+      "https://www.austriasoccer.at/data/spiele/1957/19570310ostebrd_1.htm",
+      "https://www.austriasoccer.at/data/spiele/1957/19570414osteschw1.htm",
+      "https://www.austriasoccer.at/data/spiele/1957/19570505osteschw1.htm",
+      "https://www.austriasoccer.at/data/spiele/1957/19570915jugooste1.htm",
+      "https://www.austriasoccer.at/data/spiele/1958/19580914ostejugo1.htm",
+      "https://www.austriasoccer.at/data/spiele/1958/19581119brd_oste1.htm"
+    ],
+    "notes": "R-166: born 1938-05-22 per Wikidata Q683382 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v France, 1956-03-25; Austria v West Germany, 1957-03-10; Austria v Switzerland, 1957-04-14; Austria v Sweden, 1957-05-05; Austria v Yugoslavia, 1957-09-15; Austria v Yugoslavia, 1958-09-14; Austria v West Germany, 1958-11-19."
+  },
+  {
+    "id": "rudolf-sabetzer-1934",
+    "firstName": "Rudolf",
+    "lastName": "Sabetzer",
+    "born": "1934-01-01",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1646658",
+      "https://www.austriasoccer.at/data/spiele/1956/19560415ostebras1.htm"
+    ],
+    "notes": "R-166: born 1934-01-01 per Wikidata Q1646658 (exact label, footballer, and his club list holds a club of his XI); Wikidata gives only the year or two days, so 1 January is a convention. Starting XI in Austria v Brazil, 1956-04-15."
+  },
+  {
+    "id": "karl-jaros-1865",
+    "firstName": "Karl",
+    "lastName": "Jaros",
+    "born": "1865-01-01",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.austriasoccer.at/data/spiele/1956/19560415ostebras1.htm"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent). Starting XI in Austria v Brazil, 1956-04-15."
+  },
+  {
+    "id": "bruno-engelmeier-1927",
+    "firstName": "Bruno",
+    "lastName": "Engelmeier",
+    "born": "1927-09-05",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q456287",
+      "https://www.austriasoccer.at/data/spiele/1956/19560617jugooste1.htm",
+      "https://www.austriasoccer.at/data/spiele/1956/19561014osteunga1.htm",
+      "https://www.austriasoccer.at/data/spiele/1957/19570310ostebrd_1.htm",
+      "https://www.austriasoccer.at/data/spiele/1958/19581119brd_oste1.htm"
+    ],
+    "notes": "R-166: born 1927-09-05 per Wikidata Q456287 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v Yugoslavia, 1956-06-17; Austria v Hungary, 1956-10-14; Austria v West Germany, 1957-03-10; Austria v West Germany, 1958-11-19."
+  },
+  {
+    "id": "josef-foreth-1865",
+    "firstName": "Josef",
+    "lastName": "Foreth",
+    "born": "1865-01-01",
+    "country": "austria",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.austriasoccer.at/data/spiele/1956/19560617jugooste1.htm"
+    ],
+    "notes": "R-166: no Wikidata item with the exact label and a matching club list was found, so the id year 1865 is a placeholder (core precedent); candidate not accepted: Wikidata Q26838411 \"Ernst Foreth\" (born 1925-02-24, empty club list). Starting XI in Austria v Yugoslavia, 1956-06-17."
+  },
+  {
+    "id": "erich-hasenkopf-1935",
+    "firstName": "Erich",
+    "lastName": "Hasenkopf",
+    "born": "1935-02-20",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1352389",
+      "https://www.austriasoccer.at/data/spiele/1956/19561014osteunga1.htm",
+      "https://www.austriasoccer.at/data/spiele/1958/19581005ostefran1.htm",
+      "https://www.austriasoccer.at/data/spiele/1958/19581119brd_oste1.htm"
+    ],
+    "notes": "R-166: born 1935-02-20 per Wikidata Q1352389 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v Hungary, 1956-10-14; Austria v France, 1958-10-05; Austria v West Germany, 1958-11-19."
+  },
+  {
+    "id": "adalbert-kaubek-1926",
+    "firstName": "Adalbert",
+    "lastName": "Kaubek",
+    "born": "1926-04-07",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16291957",
+      "https://www.austriasoccer.at/data/spiele/1956/19561014osteunga1.htm"
+    ],
+    "notes": "R-166: born 1926-04-07 per Wikidata Q16291957 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v Hungary, 1956-10-14."
+  },
+  {
+    "id": "ignaz-puschnik-1934",
+    "firstName": "Ignaz",
+    "lastName": "Puschnik",
+    "born": "1934-02-05",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3792292",
+      "https://www.austriasoccer.at/data/spiele/1957/19570310ostebrd_1.htm"
+    ],
+    "notes": "R-166: born 1934-02-05 per Wikidata Q3792292 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v West Germany, 1957-03-10."
+  },
+  {
+    "id": "helmut-senekowitsch-1933",
+    "firstName": "Helmut",
+    "lastName": "Senekowitsch",
+    "born": "1933-10-22",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q700148",
+      "https://www.austriasoccer.at/data/spiele/1957/19571013ostetsch1.htm"
+    ],
+    "notes": "R-166: born 1933-10-22 per Wikidata Q700148 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v Czechoslovakia, 1957-10-13."
+  },
+  {
+    "id": "alois-jaros-1930",
+    "firstName": "Alois",
+    "lastName": "Jaros",
+    "born": "1930-01-15",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2839195",
+      "https://www.austriasoccer.at/data/spiele/1957/19571013ostetsch1.htm"
+    ],
+    "notes": "R-166: born 1930-01-15 per Wikidata Q2839195 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v Czechoslovakia, 1957-10-13."
+  },
+  {
+    "id": "herbert-ninaus-1937",
+    "firstName": "Herbert",
+    "lastName": "Ninaus",
+    "born": "1937-03-31",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q350966",
+      "https://www.austriasoccer.at/data/spiele/1958/19580914ostejugo1.htm",
+      "https://www.austriasoccer.at/data/spiele/1958/19581005ostefran1.htm"
+    ],
+    "notes": "R-166: born 1937-03-31 per Wikidata Q350966 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v Yugoslavia, 1958-09-14; Austria v France, 1958-10-05."
+  },
+  {
+    "id": "rudolf-oslansky-1931",
+    "firstName": "Rudolf",
+    "lastName": "Oslansky",
+    "born": "1931-05-23",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7377273",
+      "https://www.austriasoccer.at/data/spiele/1958/19581005ostefran1.htm",
+      "https://www.austriasoccer.at/data/spiele/1958/19581119brd_oste1.htm"
+    ],
+    "notes": "R-166: born 1931-05-23 per Wikidata Q7377273 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v France, 1958-10-05; Austria v West Germany, 1958-11-19."
+  },
+  {
+    "id": "heinrich-bullwatsch-1935",
+    "firstName": "Heinrich",
+    "lastName": "Büllwatsch",
+    "born": "1935-01-01",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1596904",
+      "https://www.austriasoccer.at/data/spiele/1958/19581005ostefran1.htm"
+    ],
+    "notes": "R-166: born 1935-01-01 per Wikidata Q1596904 (exact label, footballer, and his club list holds a club of his XI); Wikidata gives only the year or two days, so 1 January is a convention. Starting XI in Austria v France, 1958-10-05."
+  },
+  {
+    "id": "erich-hof-1936",
+    "firstName": "Erich",
+    "lastName": "Hof",
+    "born": "1936-08-03",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q700822",
+      "https://www.austriasoccer.at/data/spiele/1958/19581005ostefran1.htm",
+      "https://www.austriasoccer.at/data/spiele/1958/19581119brd_oste1.htm"
+    ],
+    "notes": "R-166: born 1936-08-03 per Wikidata Q700822 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v France, 1958-10-05; Austria v West Germany, 1958-11-19."
+  },
+  {
+    "id": "karl-skerlan-1940",
+    "firstName": "Karl",
+    "lastName": "Skerlan",
+    "born": "1940-01-03",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1733032",
+      "https://www.austriasoccer.at/data/spiele/1958/19581119brd_oste1.htm"
+    ],
+    "notes": "R-166: born 1940-01-03 per Wikidata Q1733032 (exact label, footballer, and his club list holds a club of his XI). Starting XI in Austria v West Germany, 1958-11-19."
   }
 ]

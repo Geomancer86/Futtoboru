@@ -31,3 +31,20 @@ Every 1958 World Cup match and qualifier (Austria v Brazil, USSR and England in 
 1. West Germany internationals 1954-58 (fussballdaten.de) and the five Oberliga tables per season.
 2. France, Belgium, Netherlands and Portugal internationals 1954-58 with XIs, and the Hungarian NB I 1954-58 tables.
 3. Division 1 squads of Reims 1955-58 and the European Cup ties of Reims, Nice and Saint-Étienne with scorers (match pages).
+
+## Fold (R-166, 2026-12-02)
+- `incoming/R-166/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 103 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 134 new, 0 identical, 4 differing, 0 squads unioned
+- `seasons/1954-55/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1955-56/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1956-57/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1957-58/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `simon-zimny-1927` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `raoul-giraudo-1932` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `robert-siatka-1934` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `rene-bliard-1932` differs from the top-level record (top-level kept, sources/notes merged)
