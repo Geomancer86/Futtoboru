@@ -1,0 +1,123 @@
+[
+  {
+    "club": "newton-heath",
+    "players": [
+      "alex-stepney-1942",
+      "alex-forsyth-1952",
+      "stewart-houston-1949",
+      "gerry-daly-1954",
+      "brian-greenhoff-1953",
+      "martin-buchan-1949",
+      "steve-coppell-1955",
+      "sammy-mcilroy-1954",
+      "stuart-pearson-1949",
+      "lou-macari-1949",
+      "gordon-hill-1954",
+      "david-mccreery-1957"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-198: the XI and named substitutes of the FA Cup final 1976 (Manchester United) as printed on https://en.wikipedia.org/wiki/1976_FA_Cup_final."
+  },
+  {
+    "club": "southampton",
+    "players": [
+      "ian-turner-1953",
+      "peter-rodrigues-1944",
+      "david-peach-1951",
+      "nick-holmes-1954",
+      "mel-blyth-1944",
+      "jim-steele-1950",
+      "paul-gilchrist-1951",
+      "mick-channon-1948",
+      "peter-osgood-1947",
+      "jim-mccalliog-1946",
+      "bobby-stokes-1951",
+      "hugh-fisher-1944"
+    ],
+    "ground": "the-dell-southampton",
+    "notes": "R-198: the XI and named substitutes of the FA Cup final 1976 (Southampton) as printed on https://en.wikipedia.org/wiki/1976_FA_Cup_final."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "joe-corrigan-1948",
+      "ged-keegan-1955",
+      "willie-donachie-1951",
+      "mike-doyle-1946",
+      "david-watson-1946",
+      "alan-oakes-1942",
+      "peter-barnes-1957",
+      "tommy-booth-1949",
+      "joe-royle-1949",
+      "asa-hartford-1950",
+      "dennis-tueart-1949",
+      "kenny-clements-1955"
+    ],
+    "ground": "maine-road",
+    "notes": "R-198: the XI and named substitutes of the League Cup final 1976 (Manchester City) as printed on https://en.wikipedia.org/wiki/1976_Football_League_Cup_final."
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "mike-mahoney-1950",
+      "irving-nattrass-1952",
+      "alan-kennedy-1954",
+      "stewart-barrowclough-1951",
+      "glenn-keeley-1954",
+      "pat-howard-1947",
+      "micky-burns-1865",
+      "tommy-cassidy-1950",
+      "malcolm-macdonald-1950",
+      "alan-gowling-1949",
+      "tommy-craig-1950",
+      "paul-cannell-1953"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-198: the XI and named substitutes of the League Cup final 1976 (Newcastle United) as printed on https://en.wikipedia.org/wiki/1976_Football_League_Cup_final."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "ray-clemence-1948",
+      "tommy-smith-1945",
+      "phil-neal-1951",
+      "phil-thompson-1954",
+      "ray-kennedy-1951",
+      "emlyn-hughes-1947",
+      "kevin-keegan-1951",
+      "david-fairclough-1957",
+      "steve-heighway-1947",
+      "john-toshack-1949",
+      "ian-callaghan-1942",
+      "jimmy-case-1954",
+      "peter-mcdonnell-1953",
+      "joey-jones-1955",
+      "brian-hall-1946",
+      "terry-mcdermott-1951"
+    ],
+    "ground": "anfield",
+    "notes": "R-198: the XI and named substitutes of the UEFA Cup final 1976 (Liverpool) as printed on https://en.wikipedia.org/wiki/1976_UEFA_Cup_final."
+  },
+  {
+    "club": "club-brugge",
+    "players": [
+      "birger-jensen-1951",
+      "fons-bastijns-1947",
+      "eddie-krieger-1865",
+      "georges-leekens-1949",
+      "jos-volders-1949",
+      "julien-cools-1947",
+      "rene-vandereycken-1953",
+      "roger-van-gool-1950",
+      "raoul-lambert-1944",
+      "daniel-de-cubber-1865",
+      "ulrik-le-fevre-1946",
+      "hugo-pieters-1865",
+      "norbert-de-naeghel-1865",
+      "dirk-sanders-1955",
+      "konrad-holenstein-1865",
+      "dirk-hinderyckx-1865"
+    ],
+    "notes": "R-198: the XI and named substitutes of the UEFA Cup final 1976 (Club Brugge) as printed on https://en.wikipedia.org/wiki/1976_UEFA_Cup_final."
+  }
+]
