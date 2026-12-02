@@ -1,0 +1,130 @@
+{
+  "club": {
+    "hannover-96": {
+      "hook": "A club of 1896 whose 1938 German title came in a replay against Schalke 04.",
+      "history": [
+        "Hannover 96 began on 12 April 1896 as Hannoverscher Fußball-Club 1896, on the suggestion of Ferdinand-Wilhelm Fricke. In 1913 it merged with Ballverein 1898 Hannovera into Hannoverscher Sportverein 1896.",
+        "It joined the Gauliga Niedersachsen in 1933 and won it in 1935 and 1938. On 26 June 1938 it drew 3-3 with Schalke 04 in the German final in Berlin before 92,289 and won the replay on 3 July 4-3 after extra time.",
+        "The occupying authorities dissolved the club in 1945; it was re-established on 11 November 1945 as Hannoverscher SV and took its old name back on 27 April 1946."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hannover_96",
+        "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1937/38"
+      ]
+    },
+    "dresdner-sc": {
+      "hook": "A Dresden club that won two German titles and two cups in four years and was ended in 1950.",
+      "history": [
+        "Dresdner SC was founded on 30 April 1898 by former members of the Dresden English Football Club and Neue Dresdner FC, and was a founding member of the DFB in 1900.",
+        "It won the Tschammerpokal in 1940 and 1941 and the German championship in 1943 (3-0 against FV Saarbrücken) and 1944 (4-0 against LSV Hamburg). In 1942-43 it won all 23 Gauliga games with 152 goals for and 16 against.",
+        "After the war the Allied authorities banned the old clubs; it returned in early 1946 as SG Friedrichstadt and ended after a 1-5 defeat to ZSG Horch Zwickau on 16 April 1950. A new Dresdner SC 1898 was founded on 31 March 1990."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dresdner_SC",
+        "https://en.wikipedia.org/wiki/Dynamo_Dresden"
+      ]
+    },
+    "vfb-stuttgart": {
+      "hook": "A Stuttgart club of 1893 that lost the 1935 final 4-6 and won the title in 1950.",
+      "history": [
+        "The Stuttgarter Fußball-Verein was founded on 9 September 1893 at the Zum Becher hotel. On 2 April 1912 it merged with FC Krone Cannstatt into the Verein für Bewegungsspiele Stuttgart.",
+        "It moved to the Neckar Stadium in 1933 and played in the Gauliga Württemberg. In 1935 it reached the German final and lost 4-6 to Schalke 04 in Cologne, and in 1937 it finished third.",
+        "Its first post-war title was the Oberliga Süd in 1945-46. On 25 June 1950 it beat Kickers Offenbach 2-1 in Berlin to win the German championship."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/VfB_Stuttgart",
+        "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1949/50"
+      ]
+    },
+    "vfr-mannheim": {
+      "hook": "A Mannheim merger club that won the 1949 German title in extra time.",
+      "history": [
+        "VfR Mannheim was formed in 1911 by the merger of Mannheimer FG 1896, Mannheimer FG 1897 Union and FC Viktoria 1897 Mannheim. It won the Southern German championship in 1925 and the Gauliga Baden in 1935, 1938, 1939, 1943 and 1944.",
+        "In 1949 it beat Hamburger SV 5-0 and Kickers Offenbach 2-1, then won the final on 10 July at the Neckarstadion in Stuttgart 3-2 after extra time against Borussia Dortmund, before 92,000.",
+        "In 1950 it beat Dortmund in the play-offs and lost to Preußen Dellbrück in the following round."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/VfR_Mannheim",
+        "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1948/49"
+      ]
+    },
+    "1-fc-kaiserslautern": {
+      "hook": "A Palatinate club of 1900 that lost the first post-war final in 1948.",
+      "history": [
+        "The club began on 2 June 1900 as FC 1900, a merger of Germania 1896 and FG Kaiserslautern. It became FV 1900 Kaiserslautern in 1909, FV Phönix-Kaiserslautern in 1929 and 1. FC Kaiserslautern in 1933, and plays on the Betzenberg.",
+        "In 1941-42 it won the Gauliga Westmark and lost 3-9 to Schalke 04 in the final rounds. After 1945 it won the Oberliga Südwest each year from 1946-47 to 1949-50.",
+        "On 8 August 1948 it lost the first post-war German final 1-2 to 1. FC Nürnberg in Cologne, with Fritz Walter in the side."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1._FC_Kaiserslautern",
+        "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1947/48"
+      ]
+    },
+    "sv-waldhof-mannheim": {
+      "hook": "A Mannheim club of 1907 that won the Gauliga Baden five times in the 1930s and 1940s.",
+      "history": [
+        "SV Waldhof Mannheim was founded in 1907 and dominated the Gauliga Baden, winning it in 1934, 1936, 1937, 1940 and 1942.",
+        "In 1940 it lost the national semi-final 1-3 to Schalke 04 in Stuttgart, and on 28 April 1940 it lost the Tschammerpokal final 0-2 to 1. FC Nürnberg in Berlin.",
+        "After the war it played in the Oberliga Süd and was runner-up in 1947."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SV_Waldhof_Mannheim",
+        "https://de.wikipedia.org/wiki/Tschammerpokal_1939"
+      ]
+    },
+    "kickers-offenbach": {
+      "hook": "An Offenbach club of 1901 that lost the 1950 final to VfB Stuttgart.",
+      "history": [
+        "Kickers Offenbach was founded on 27 May 1901 at the Rheinischer Hof by players from several local clubs, and merged with VfB 1900 Offenbach as VfR Kickers from 1921 to 1925.",
+        "It won the Gauliga Südwest/Mainhessen in 1934, 1940 and 1941 and the Gauliga Hessen-Nassau in 1942, 1943 and 1944, and lost the 1942 semi-final 0-6 to Schalke 04.",
+        "It won the Oberliga Süd and the Hesse Cup in 1949, and on 25 June 1950 lost the German final 1-2 to VfB Stuttgart in Berlin."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kickers_Offenbach",
+        "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1949/50"
+      ]
+    },
+    "lsv-hamburg": {
+      "hook": "A Luftwaffe sports club of 1942 that reached two finals before it stopped playing in 1944.",
+      "history": [
+        "The Luftwaffen-Sportverein Hamburg was founded on 8 December 1942 on the initiative of an officer commanding the Hamburg flak artillery, and played mostly at the Stadion Hoheluft.",
+        "It lost the Tschammerpokal final of 31 October 1943 2-3 after extra time to First Vienna, won the Gauliga Hamburg in 1943-44 with a goal record of 117:13, and lost the German final of 18 June 1944 0-4 to Dresdner SC.",
+        "It stopped playing from 19 September 1944 by order of the Army High Command."
+      ],
+      "sources": [
+        "https://de.wikipedia.org/wiki/Luftwaffen-Sportverein_Hamburg",
+        "https://de.wikipedia.org/wiki/Tschammerpokal_1943"
+      ]
+    },
+    "fv-saarbruecken": {
+      "hook": "A Saar club of 1903 that lost the 1943 German final and was refounded in 1945.",
+      "history": [
+        "The club began on 18 April 1903 as the football department of TV 1876 Malstatt, became FV Malstatt-Burbach in 1907 and FV Saarbrücken on 1 April 1909. It reached the Gauliga Südwest in 1935.",
+        "In 1943 it won the Gau Westmark and lost the German final 0-3 to Dresdner SC in Berlin. In 1943-44 it played with SC Altenkessel after a bomb destroyed its clubhouse.",
+        "It was dissolved and re-founded as 1. FC Saarbrücken on 25 November 1945, and in 1948 Saarland football had to leave the German league system."
+      ],
+      "sources": [
+        "https://de.wikipedia.org/wiki/1._FC_Saarbr%C3%BCcken",
+        "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1942/43"
+      ]
+    }
+  },
+  "person": {
+    "fritz-walter-1920": {
+      "bio": "Fritz Walter was born on 31 October 1920. A Kaiserslautern forward, he scored three of Germany's nine goals against Romania on 14 July 1940 and played for the national side until 1942. He captained 1. FC Kaiserslautern in the 1948 German final, lost 1-2 to 1. FC Nürnberg, and later captained the West German team that won the 1954 World Cup; the Betzenberg ground was renamed after him in 1985.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q22717",
+        "https://en.wikipedia.org/wiki/1._FC_Kaiserslautern",
+        "https://en.wikipedia.org/wiki/1948_German_football_championship"
+      ]
+    },
+    "helmut-schon-1915": {
+      "bio": "Helmut Schön was born on 15 September 1915. A forward of Dresdner SC, he won the Tschammerpokal in 1940 and 1941 and the German championship in 1943 and 1944, scoring in the 1944 final, and played 16 times for Germany between 1937 and 1941 (19 goals). He later managed West Germany.",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q1373310",
+        "https://en.wikipedia.org/wiki/Dresdner_SC",
+        "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1943/44"
+      ]
+    }
+  }
+}
