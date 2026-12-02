@@ -504,7 +504,7 @@ def outputs() -> dict[str, bytes]:
                 raw = clubs[club]
                 add(lay, f"kits/{season}/{club}_{scale}x.png", kit_sheet(lay, kit_look(club, raw), scale), "kit",
                     scale, club=club, season=season, uncertain=bool(raw.get("uncertain")),
-                    pattern=raw["pattern"])
+                    pattern=raw["pattern"], colours=[c.lower() for c in raw["colours"]])
         add(lay, f"mud_{scale}x.png", mud_sheet(lay), "overlay", scale, overlayFor="kit")
         ol = officials_layout(scale)
         add(ol, f"officials_{scale}x.png", img_sheet(ol), "officials", scale)

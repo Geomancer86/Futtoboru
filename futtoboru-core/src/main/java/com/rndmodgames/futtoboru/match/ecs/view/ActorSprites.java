@@ -46,6 +46,14 @@ public interface ActorSprites {
     default void begin(ViewFrame frame) {
     }
 
+    /**
+     * MD-02b: the main shirt colour (0xRRGGBB) a side wears on the pitch after the clash rule, team 0 home and 1 away;
+     * -1 when unknown (the viewer's fallback colours then).
+     */
+    default int shirtColour(int team) {
+        return -1;
+    }
+
     /** The picture of a player, keeper or official this frame, or null for the placeholder. */
     Frame actor(Pose pose);
 

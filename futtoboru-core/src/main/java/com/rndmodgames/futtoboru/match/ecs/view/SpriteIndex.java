@@ -23,9 +23,12 @@ public final class SpriteIndex {
     public static final String PATH = "art/match/index.json";
     public static final int FORMAT = 1;
 
-    /** One sheet (a PNG with one layout). */
+    /**
+     * One sheet (a PNG with one layout). Kit sheets carry their shirt {@code colours} (0xRRGGBB, pattern order; empty
+     * for other kinds) and {@code change} when the sheet is a club's change kit ({@code "variant": "change"}, MD-02b).
+     */
     public record Sheet(String id, String file, String kind, String layout, int scale, double pixelsPerMetre,
-            String club, String season) {
+            String club, String season, List<Integer> colours, String pattern, boolean change) {
     }
 
     /** One animation of a layout: {@code dirs} 8 for directional animations, else 0. */
@@ -98,7 +101,8 @@ public final class SpriteIndex {
         for (JsonValue s = root.get("sheets").child; s != null; s = s.next) {
             sheets.add(new Sheet(s.getString("id"), s.getString("file"), s.getString("kind"), s.getString("layout"),
                     s.getInt("scale", 1), s.getDouble("pixelsPerMetre", 5), s.getString("club", null),
-                    s.getString("season", null)));
+                    s.getString("season", null), colours(s.get("colours")),
+                    s.getString("pattern", null), "change".equals(s.getString("variant", null))));
         }
         Map<String, Layout> layouts = new LinkedHashMap<>();
         for (JsonValue l = root.get("layouts").child; l != null; l = l.next) {
@@ -119,6 +123,18 @@ public final class SpriteIndex {
                     Collections.unmodifiableMap(regions)));
         }
         return new SpriteIndex(root.getInt("pixelsPerMetre", 5), directions, sheets, layouts);
+    }
+
+    private static List<Integer> colours(JsonValue list) {
+        List<Integer> out = new ArrayList<>();
+        for (JsonValue c = list == null ? null : list.child; c != null; c = c.next) {
+            int rgb = KitColours.parse(c.asString());
+            if (rgb < 0) {
+                throw new IllegalArgumentException(PATH + ": colour " + c.asString());
+            }
+            out.add(rgb);
+        }
+        return Collections.unmodifiableList(out);
     }
 
     /** Region name of one frame: {@code <anim>/<dir>/<frame>} or {@code <anim>/<frame>}. */
@@ -149,8 +165,17 @@ public final class SpriteIndex {
 
     /** The kit sheet of a club in a season at a scale, or null. */
     public Sheet kit(String season, String club, int scale) {
+        return kit(season, club, scale, false);
+    }
+
+    /** The change kit sheet of a club in a season at a scale, or null (MD-02b). */
+    public Sheet changeKit(String season, String club, int scale) {
+        return kit(season, club, scale, true);
+    }
+
+    private Sheet kit(String season, String club, int scale, boolean change) {
         for (Sheet s : sheets) {
-            if ("kit".equals(s.kind()) && s.scale() == scale && club != null && club.equals(s.club())
+            if ("kit".equals(s.kind()) && s.change() == change && s.scale() == scale && club != null && club.equals(s.club())
                     && (season == null || season.equals(s.season()))) {
                 return s;
             }
@@ -179,7 +204,7 @@ public final class SpriteIndex {
         }
         String first = null;
         for (Sheet s : sheets) {
-            if ("kit".equals(s.kind()) && s.scale() == 1 && (season == null || season.equals(s.season()))) {
+            if ("kit".equals(s.kind()) && !s.change() && s.scale() == 1 && (season == null || season.equals(s.season()))) {
                 if (first == null) {
                     first = s.club();
                 }

@@ -21,6 +21,31 @@ import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
  */
 public final class LabelPass extends EntitySystem implements DrawPass {
 
+    /**
+     * MD-02b: which surnames show, switched with a key on the watch screen and remembered in the game options: the
+     * ball carrier (default), every man, or none (the man under the pointer is named in every mode).
+     */
+    public enum Mode {
+        BALL, ALL, OFF;
+
+        /** the next mode in the key's cycle */
+        public Mode next() {
+            return values()[(ordinal() + 1) % values().length];
+        }
+
+        /** a saved mode ("BALL", "ALL", "OFF"), BALL when null or unknown */
+        public static Mode parse(String saved) {
+            if (saved != null) {
+                for (Mode m : values()) {
+                    if (m.name().equalsIgnoreCase(saved.trim())) {
+                        return m;
+                    }
+                }
+            }
+            return BALL;
+        }
+    }
+
     private static final double PERSON_HEIGHT_M = 1.75;
     private static final double HIT_HALF_WIDTH_M = 0.7;
     private static final int INK = 0x1A1612;
@@ -67,18 +92,30 @@ public final class LabelPass extends EntitySystem implements DrawPass {
             carrier = ActorLabels.carrier(wx, wy, count, ball.x, ball.y, ball.z);
         }
         hover = ActorLabels.hover(sx, sy, halfW, high, count, view.pointerX(), view.pointerY());
-        if (carrier >= 0) {
+        if (carrier >= 0 && view.labelMode() != Mode.OFF) {
             carrierLabel = ActorLabels.text(names, teams[carrier], slots[carrier], false);
         }
         if (hover >= 0) {
             hoverLabel = ActorLabels.text(names, teams[hover], slots[hover], true);
         }
-        if (!view.draws() || (carrierLabel == null && hoverLabel == null)) {
+        Mode mode = view.labelMode();
+        boolean all = mode == Mode.ALL && count > 0;
+        if (!view.draws() || (carrierLabel == null && hoverLabel == null && !all)) {
             return;
         }
         Batch batch = view.batch();
         TextureRegion white = view.art().white();
         batch.begin();
+        if (all) {
+            for (int i = 0; i < count; i++) {
+                if (i != hover && i != carrier) {
+                    String text = ActorLabels.text(names, teams[i], slots[i], false);
+                    if (text != null) {
+                        label(batch, white, i, text);
+                    }
+                }
+            }
+        }
         if (carrierLabel != null && carrier != hover) {
             label(batch, white, carrier, carrierLabel);
         }
@@ -93,7 +130,10 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         double w = PixelFont.width(text);
         float x = Math.round(sx[i] - w / 2);
         float y = Math.round(sy[i] + high[i]) + GAP;
-        ViewColors.set(batch, INK, 0.7f);
+        // MD-02b: the side's colour as an edge round the ink box, so the label tells the side too
+        ViewColors.set(batch, view.sideColour(teams[i]), 1f);
+        batch.draw(white, x - 3, y - 3, (float) w + 6, PixelFont.GLYPH_H + 6);
+        ViewColors.set(batch, INK, 0.85f);
         batch.draw(white, x - 2, y - 2, (float) w + 4, PixelFont.GLYPH_H + 4);
         ViewColors.set(batch, PAPER, 1f);
         PixelFont.draw(batch, white, text, x, y);

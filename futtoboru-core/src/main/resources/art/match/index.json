@@ -16,7 +16,8 @@
    "club": "accrington",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#a82c28"]
   },
   {
    "id": "kits/1888-89/aston-villa_1x",
@@ -28,7 +29,8 @@
    "club": "aston-villa",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#6a3c2c", "#84aace"]
   },
   {
    "id": "kits/1888-89/birmingham-st-georges_1x",
@@ -40,7 +42,8 @@
    "club": "birmingham-st-georges",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1888-89/blackburn-rovers_1x",
@@ -52,7 +55,8 @@
    "club": "blackburn-rovers",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#6e96c8", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/bolton-wanderers_1x",
@@ -64,7 +68,8 @@
    "club": "bolton-wanderers",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "spots"
+   "pattern": "spots",
+   "colours": ["#e8e4d6", "#a8302c"]
   },
   {
    "id": "kits/1888-89/bootle_1x",
@@ -76,7 +81,8 @@
    "club": "bootle",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "hoops"
+   "pattern": "hoops",
+   "colours": ["#4a62a0", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/burnley_1x",
@@ -88,7 +94,8 @@
    "club": "burnley",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "sash"
+   "pattern": "sash",
+   "colours": ["#e8e4d6", "#4a62a0"]
   },
   {
    "id": "kits/1888-89/chatham-town_1x",
@@ -100,7 +107,8 @@
    "club": "chatham-town",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "hoops"
+   "pattern": "hoops",
+   "colours": ["#a82c28", "#2c3c78"]
   },
   {
    "id": "kits/1888-89/crewe-alexandra_1x",
@@ -112,7 +120,8 @@
    "club": "crewe-alexandra",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1888-89/derby-county_1x",
@@ -124,7 +133,8 @@
    "club": "derby-county",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "hoops"
+   "pattern": "hoops",
+   "colours": ["#c48c3a", "#603c2a", "#8cb0d6"]
   },
   {
    "id": "kits/1888-89/derby-junction_1x",
@@ -136,7 +146,8 @@
    "club": "derby-junction",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#c48c3a", "#1c1a1c"]
   },
   {
    "id": "kits/1888-89/everton_1x",
@@ -148,7 +159,8 @@
    "club": "everton",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#d8968a", "#2c3456"]
   },
   {
    "id": "kits/1888-89/grimsby-town_1x",
@@ -160,7 +172,8 @@
    "club": "grimsby-town",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "quarters"
+   "pattern": "quarters",
+   "colours": ["#603c2a", "#8cb0d6"]
   },
   {
    "id": "kits/1888-89/halliwell_1x",
@@ -172,7 +185,8 @@
    "club": "halliwell",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1888-89/heeley_1x",
@@ -184,7 +198,8 @@
    "club": "heeley",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#6a3c86", "#1c1a1c"]
   },
   {
    "id": "kits/1888-89/linfield_1x",
@@ -196,7 +211,8 @@
    "club": "linfield",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#3a52a0"]
   },
   {
    "id": "kits/1888-89/long-eaton-rangers_1x",
@@ -208,7 +224,8 @@
    "club": "long-eaton-rangers",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1888-89/nottingham-forest_1x",
@@ -220,7 +237,8 @@
    "club": "nottingham-forest",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#b03028"]
   },
   {
    "id": "kits/1888-89/notts-county_1x",
@@ -232,7 +250,8 @@
    "club": "notts-county",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#603c2a", "#4a62a0"]
   },
   {
    "id": "kits/1888-89/notts-rangers_1x",
@@ -244,7 +263,8 @@
    "club": "notts-rangers",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#1c1a1c", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/old-brightonians_1x",
@@ -256,7 +276,8 @@
    "club": "old-brightonians",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "hoops"
+   "pattern": "hoops",
+   "colours": ["#4a62a0", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/old-carthusians_1x",
@@ -268,7 +289,8 @@
    "club": "old-carthusians",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#e0a0b0", "#2c3456"]
   },
   {
    "id": "kits/1888-89/old-westminsters_1x",
@@ -280,7 +302,8 @@
    "club": "old-westminsters",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#e0a0b0", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/preston-north-end_1x",
@@ -292,7 +315,8 @@
    "club": "preston-north-end",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1888-89/sheffield-wednesday_1x",
@@ -304,7 +328,8 @@
    "club": "sheffield-wednesday",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "quarters"
+   "pattern": "quarters",
+   "colours": ["#4a62a0", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/small-heath_1x",
@@ -316,7 +341,8 @@
    "club": "small-heath",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "sash"
+   "pattern": "sash",
+   "colours": ["#2c3c78", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/south-shore_1x",
@@ -328,7 +354,8 @@
    "club": "south-shore",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#283c6c"]
   },
   {
    "id": "kits/1888-89/stoke_1x",
@@ -340,7 +367,8 @@
    "club": "stoke",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#a82c28", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/sunderland-albion_1x",
@@ -352,7 +380,8 @@
    "club": "sunderland-albion",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#2c3456", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/swifts_1x",
@@ -364,7 +393,8 @@
    "club": "swifts",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#1c1a1c"]
   },
   {
    "id": "kits/1888-89/walsall_1x",
@@ -376,7 +406,8 @@
    "club": "walsall",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#a82c28", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/west-bromwich-albion_1x",
@@ -388,7 +419,8 @@
    "club": "west-bromwich-albion",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#8cb0d6", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/witton_1x",
@@ -400,7 +432,8 @@
    "club": "witton",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#2c3c78", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/wolverhampton-wanderers_1x",
@@ -412,7 +445,8 @@
    "club": "wolverhampton-wanderers",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#a82c28", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/wrexham_1x",
@@ -424,7 +458,8 @@
    "club": "wrexham",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "hoops"
+   "pattern": "hoops",
+   "colours": ["#a82c28", "#1c1a1c"]
   },
   {
    "id": "mud_1x",
@@ -469,7 +504,8 @@
    "club": "accrington",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#a82c28"]
   },
   {
    "id": "kits/1888-89/aston-villa_2x",
@@ -481,7 +517,8 @@
    "club": "aston-villa",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#6a3c2c", "#84aace"]
   },
   {
    "id": "kits/1888-89/birmingham-st-georges_2x",
@@ -493,7 +530,8 @@
    "club": "birmingham-st-georges",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1888-89/blackburn-rovers_2x",
@@ -505,7 +543,8 @@
    "club": "blackburn-rovers",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#6e96c8", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/bolton-wanderers_2x",
@@ -517,7 +556,8 @@
    "club": "bolton-wanderers",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "spots"
+   "pattern": "spots",
+   "colours": ["#e8e4d6", "#a8302c"]
   },
   {
    "id": "kits/1888-89/bootle_2x",
@@ -529,7 +569,8 @@
    "club": "bootle",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "hoops"
+   "pattern": "hoops",
+   "colours": ["#4a62a0", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/burnley_2x",
@@ -541,7 +582,8 @@
    "club": "burnley",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "sash"
+   "pattern": "sash",
+   "colours": ["#e8e4d6", "#4a62a0"]
   },
   {
    "id": "kits/1888-89/chatham-town_2x",
@@ -553,7 +595,8 @@
    "club": "chatham-town",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "hoops"
+   "pattern": "hoops",
+   "colours": ["#a82c28", "#2c3c78"]
   },
   {
    "id": "kits/1888-89/crewe-alexandra_2x",
@@ -565,7 +608,8 @@
    "club": "crewe-alexandra",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1888-89/derby-county_2x",
@@ -577,7 +621,8 @@
    "club": "derby-county",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "hoops"
+   "pattern": "hoops",
+   "colours": ["#c48c3a", "#603c2a", "#8cb0d6"]
   },
   {
    "id": "kits/1888-89/derby-junction_2x",
@@ -589,7 +634,8 @@
    "club": "derby-junction",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#c48c3a", "#1c1a1c"]
   },
   {
    "id": "kits/1888-89/everton_2x",
@@ -601,7 +647,8 @@
    "club": "everton",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#d8968a", "#2c3456"]
   },
   {
    "id": "kits/1888-89/grimsby-town_2x",
@@ -613,7 +660,8 @@
    "club": "grimsby-town",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "quarters"
+   "pattern": "quarters",
+   "colours": ["#603c2a", "#8cb0d6"]
   },
   {
    "id": "kits/1888-89/halliwell_2x",
@@ -625,7 +673,8 @@
    "club": "halliwell",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1888-89/heeley_2x",
@@ -637,7 +686,8 @@
    "club": "heeley",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#6a3c86", "#1c1a1c"]
   },
   {
    "id": "kits/1888-89/linfield_2x",
@@ -649,7 +699,8 @@
    "club": "linfield",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#3a52a0"]
   },
   {
    "id": "kits/1888-89/long-eaton-rangers_2x",
@@ -661,7 +712,8 @@
    "club": "long-eaton-rangers",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1888-89/nottingham-forest_2x",
@@ -673,7 +725,8 @@
    "club": "nottingham-forest",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#b03028"]
   },
   {
    "id": "kits/1888-89/notts-county_2x",
@@ -685,7 +738,8 @@
    "club": "notts-county",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#603c2a", "#4a62a0"]
   },
   {
    "id": "kits/1888-89/notts-rangers_2x",
@@ -697,7 +751,8 @@
    "club": "notts-rangers",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#1c1a1c", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/old-brightonians_2x",
@@ -709,7 +764,8 @@
    "club": "old-brightonians",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "hoops"
+   "pattern": "hoops",
+   "colours": ["#4a62a0", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/old-carthusians_2x",
@@ -721,7 +777,8 @@
    "club": "old-carthusians",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#e0a0b0", "#2c3456"]
   },
   {
    "id": "kits/1888-89/old-westminsters_2x",
@@ -733,7 +790,8 @@
    "club": "old-westminsters",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#e0a0b0", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/preston-north-end_2x",
@@ -745,7 +803,8 @@
    "club": "preston-north-end",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#e8e4d6"]
   },
   {
    "id": "kits/1888-89/sheffield-wednesday_2x",
@@ -757,7 +816,8 @@
    "club": "sheffield-wednesday",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "quarters"
+   "pattern": "quarters",
+   "colours": ["#4a62a0", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/small-heath_2x",
@@ -769,7 +829,8 @@
    "club": "small-heath",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "sash"
+   "pattern": "sash",
+   "colours": ["#2c3c78", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/south-shore_2x",
@@ -781,7 +842,8 @@
    "club": "south-shore",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#283c6c"]
   },
   {
    "id": "kits/1888-89/stoke_2x",
@@ -793,7 +855,8 @@
    "club": "stoke",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#a82c28", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/sunderland-albion_2x",
@@ -805,7 +868,8 @@
    "club": "sunderland-albion",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#2c3456", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/swifts_2x",
@@ -817,7 +881,8 @@
    "club": "swifts",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "plain"
+   "pattern": "plain",
+   "colours": ["#1c1a1c"]
   },
   {
    "id": "kits/1888-89/walsall_2x",
@@ -829,7 +894,8 @@
    "club": "walsall",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#a82c28", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/west-bromwich-albion_2x",
@@ -841,7 +907,8 @@
    "club": "west-bromwich-albion",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#8cb0d6", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/witton_2x",
@@ -853,7 +920,8 @@
    "club": "witton",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "halves"
+   "pattern": "halves",
+   "colours": ["#2c3c78", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/wolverhampton-wanderers_2x",
@@ -865,7 +933,8 @@
    "club": "wolverhampton-wanderers",
    "season": "1888-89",
    "uncertain": false,
-   "pattern": "stripes"
+   "pattern": "stripes",
+   "colours": ["#a82c28", "#e8e4d6"]
   },
   {
    "id": "kits/1888-89/wrexham_2x",
@@ -877,7 +946,8 @@
    "club": "wrexham",
    "season": "1888-89",
    "uncertain": true,
-   "pattern": "hoops"
+   "pattern": "hoops",
+   "colours": ["#a82c28", "#1c1a1c"]
   },
   {
    "id": "mud_2x",
