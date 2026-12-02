@@ -1,0 +1,46 @@
+[
+ {
+  "club": "aberdeen",
+  "players": [
+   "theo-snelders-1963",
+   "stephen-wright-1971",
+   "david-winnie-1966",
+   "alex-mcleish-1959",
+   "gary-smith-1971",
+   "brian-grant-1964",
+   "jim-bett-1959",
+   "roy-aitken-1958",
+   "eoin-jess-1970",
+   "duncan-shearer-1962",
+   "lee-richardson-1969",
+   "scott-booth-1971",
+   "stewart-mckimmie-1962",
+   "brian-irvine-1965",
+   "paul-mason-1963"
+  ],
+  "ground": "pittodrie",
+  "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
+ },
+ {
+  "club": "rangers",
+  "players": [
+   "andy-goram-1964",
+   "stuart-mccall-1964",
+   "richard-gough-1962",
+   "dave-mcpherson-1964",
+   "john-brown-1962",
+   "trevor-steven-1963",
+   "ian-durrant-1966",
+   "ian-ferguson-1967",
+   "david-robertson-1968",
+   "ally-mccoist-1962",
+   "mark-hateley-1961",
+   "dale-gordon-1967",
+   "neil-murray-1973",
+   "steven-pressley-1973",
+   "gary-mcswegan-1970"
+  ],
+  "ground": "ibrox-park-1899",
+  "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
+ }
+]
