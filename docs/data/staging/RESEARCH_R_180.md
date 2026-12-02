@@ -24,3 +24,16 @@ All tables pass except what the pages themselves print: Hungary 1963 (goals for 
 1. Fairs Cup 1962-65 round-of-16 and later non-British ties; Fairs 1965-66 second round re-read.
 2. Club records for Koln, Dukla (exists), Penarol, Ferencvaros squads; Wikidata births for the European Cup 1963-66 placeholders.
 3. USSR 1962 and Romania 1962-63 tables; Greek, Turkish, Dutch and Belgian full tables 1962-66.
+
+## Fold (R-180, 2026-12-02)
+- `incoming/R-180/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 83 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 4 new, 0 identical, 3 differing, 0 squads unioned
+- `seasons/1965-66/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `lothar-emmerich-1941` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sigfried-held-1942` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wolfgang-paul-1940` differs from the top-level record (top-level kept, sources/notes merged)

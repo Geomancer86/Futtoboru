@@ -165397,5 +165397,2108 @@
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_final"
     ],
     "notes": "R-179: 1966 FIFA World Cup (England, 11-30 July 1966; 16 teams, 8 stadiums in 7 host cities, 32 matches, 89 goals, 2.78 per match, total attendance 1,563,135, 48,848 per match). England won its first title, 4-2 a.e.t. over West Germany at Wembley (30 July, 96,924); Portugal third (2-1 Soviet Union, 28 July), Soviet Union fourth. Eusébio (Portugal) was top scorer with 9 goals (Golden Boot) after four goals against North Korea in the 5-3 quarter-final at Goodison Park; Haller (West Germany) was second. North Korea, who beat Italy 1-0 at Ayresome Park (19 July) and led Portugal 3-0 after 22 minutes before losing, were the first team from outside Europe and the Americas to advance from the first stage. Venues: Wembley, White City, Old Trafford, Villa Park, Goodison Park, Hillsborough, Roker Park, Ayresome Park."
+  },
+  {
+    "id": "press-1963-0630-austrian-staatsliga-1962-63-austria-wien-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-austrian-staatsliga-1962-63-austria-wien-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Austrian_football_championship"
+    ],
+    "notes": "R-180: 1962-63 Austrian Staatsliga A final table (P W D L GF GA Pts), as printed on the page: Austria Wien 26 17 4 5 60 26 38; Admira Wien 26 15 4 7 46 23 34; Wiener Sportclub 26 14 5 7 56 38 33; Rapid Wien 26 14 4 8 52 28 32; Linzer ASK 26 15 1 10 42 38 31; Schwechater SC 26 11 4 11 49 44 26; Wiener AC 26 11 4 11 37 46 26; First Vienna 26 9 7 10 44 39 25; Grazer AK 26 9 5 12 31 41 23; Simmeringer SC 26 7 7 12 34 46 21; SVS Linz 26 8 4 14 34 50 20; Austria Salzburg 26 9 1 16 31 59 19; SC Wacker Wien 26 7 5 14 38 53 19; Austria Klagenfurt 26 7 3 16 26 49 17. Champions Austria Wien. The page names no relegated clubs and no top scorer. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1963-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1964-0630-austrian-staatsliga-1963-64-rapid-wien-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-austrian-staatsliga-1963-64-rapid-wien-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Austrian_football_championship"
+    ],
+    "notes": "R-180: 1963-64 Austrian Staatsliga A final table (P W D L GF GA Pts), as printed on the page: Rapid Wien 26 19 5 2 69 27 43; Austria Wien 26 17 3 6 61 36 37; Linzer ASK 26 15 3 8 46 36 33; Schwechater SC 26 13 5 8 51 41 31; Wiener Sportclub 26 13 5 8 48 53 31; Grazer AK 26 11 5 10 49 42 27; Admira Wien 26 11 5 10 52 49 27; First Vienna 26 8 8 10 38 33 24; Wiener AC 26 7 10 9 33 38 24; Wiener Neustadt 26 8 6 12 33 47 22; Kapfenberger SV 26 8 2 16 38 56 18; SVS Linz 26 5 7 14 42 56 17; Simmeringer SC 26 8 1 17 46 64 17; Dornbirn 26 4 5 17 31 59 13. Champions Rapid Wien. The page names no relegated clubs and no top scorer. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1964-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1965-0630-austrian-staatsliga-1964-65-linzer-ask-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-austrian-staatsliga-1964-65-linzer-ask-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Austrian_football_championship"
+    ],
+    "notes": "R-180: 1964-65 Austrian Staatsliga A final table (P W D L GF GA Pts), as printed on the page: Linzer ASK 26 14 8 4 49 29 36; Rapid Wien 26 14 7 5 42 21 35; Admira Wien 26 14 7 5 52 28 35; Wiener Sportclub 26 15 3 8 54 36 33; First Vienna 26 12 6 8 51 36 30; Schwechater SC 26 10 9 7 27 28 29; Austria Wien 26 9 10 7 29 28 28; Wacker Innsbruck 26 8 10 8 29 23 26; Wiener Neustadt 26 8 7 11 31 32 23; Grazer AK 26 6 8 12 28 48 20; Kapfenberger SV 26 5 10 11 25 45 20; Sturm Graz 26 7 5 14 29 40 19; Wiener AC 26 5 5 16 31 54 15; SC Wacker Wien 26 4 7 15 27 56 15. Champions Linzer ASK. The page names no relegated clubs and no top scorer. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1965-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1966-0630-austrian-staatsliga-1965-66-admira-wien-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-austrian-staatsliga-1965-66-admira-wien-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship"
+    ],
+    "notes": "R-180: 1965-66 Austrian Staatsliga A final table (P W D L GF GA Pts), as printed on the page: Admira Wien 26 18 7 1 51 17 43; Rapid Wien 26 16 8 2 64 22 40; Austria Wien 26 16 3 7 58 27 35; Wiener Sportclub 26 11 8 7 57 33 30; Austria Klagenfurt 26 11 7 8 39 33 29; First Vienna 26 11 7 8 53 49 29; Linzer ASK 26 10 7 9 45 37 27; Wacker Innsbruck 26 8 9 9 32 31 25; Schwechater SC 26 9 5 12 40 42 23; Grazer AK 26 7 9 10 35 46 23; Kapfenberger SV 26 5 10 11 26 51 20; Wiener Neustadt 26 7 5 14 30 60 19; Austria Salzburg 26 3 6 17 26 66 12; Simmeringer SC 26 3 3 20 26 68 9. Champions Admira Wien. The page names no relegated clubs and no top scorer. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1966-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1963-0630-hungarian-nb-i-1962-63-ferencvaros-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-hungarian-nb-i-1962-63-ferencvaros-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-180: 1962-63 Hungarian Nemzeti Bajnoksag I final table (P W D L GF GA Pts), as printed on the page: Ferencvaros 26 15 7 4 49 28 37; MTK Budapest 26 11 9 6 41 32 31; Ujpesti Dozsa 26 11 8 7 50 31 30; Dorogi Banyasz 26 10 10 6 37 27 30; Budapest Honved 26 11 7 8 53 38 29; Gyori ETO 26 12 5 9 42 37 29; Pecsi Dozsa 26 8 11 7 34 31 27; Tatabanya 26 10 7 9 30 30 27; Vasas 26 8 9 9 37 31 25; Komloi Banyasz 26 7 10 9 30 41 24; Szegedi EAC 26 8 7 11 18 41 23; Debreceni VSC 26 6 9 11 31 50 21; Salgotarjani BTC 26 6 6 14 29 38 18; Szombathelyi Haladas 26 4 5 17 23 49 13. Champions Ferencvarosi TC. Top scorer Ferenc Bene (Ujpesti Dozsa), 23 goals. The page names no relegated clubs. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1963-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1963-1231-hungarian-nb-i-1963-gyori-eto-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-31",
+    "effective": "1963-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1231-hungarian-nb-i-1963-gyori-eto-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-180: 1963 Hungarian Nemzeti Bajnoksag I final table (P W D L GF GA Pts), as printed on the page: Gyori ETO 13 6 5 2 20 7 17; Budapest Honved 13 7 3 3 30 12 17; Ferencvaros 13 7 3 3 15 9 17; Komloi Banyasz 13 6 4 3 16 16 16; Vasas 13 6 2 5 19 16 14; Ujpesti Dozsa 13 6 2 5 20 19 14; MTK Budapest 13 4 6 3 16 16 14; Csepel 13 6 1 6 17 19 13; Tatabanya 13 5 3 5 12 14 13; Dorogi Banyasz 13 5 3 5 15 22 13; Diosgyori VTK 13 4 3 6 12 19 11; Szegedi EAC 13 4 3 6 9 15 11; Pecsi Dozsa 13 3 0 10 21 31 6; Debreceni VSC 13 2 2 9 15 31 6. A half-season (13 games each) played in autumn 1963 between the 1962-63 and 1964 seasons: champions Gyori Vasas ETO, level on 17 points with Budapest Honved and Ferencvaros; no relegation; top scorer Lajos Tichy (Budapest Honved), 13 goals. The page's goals for and against do not balance (237 v 246): the table is staged as printed. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1963-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1964-1231-hungarian-nb-i-1964-ferencvaros-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-12-31",
+    "effective": "1964-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1231-hungarian-nb-i-1964-ferencvaros-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-180: 1964 Hungarian Nemzeti Bajnoksag I final table (P W D L GF GA Pts), as printed on the page: Ferencvaros 26 19 3 4 58 27 41; Budapest Honved 26 17 4 5 62 31 38; Tatabanya 26 13 8 5 49 28 34; Gyori ETO 26 12 9 5 38 25 33; Ujpesti Dozsa 26 14 5 7 53 38 33; Vasas 26 12 7 7 44 31 31; MTK Budapest 26 11 5 10 42 47 27; Dorogi Banyasz 26 7 9 10 31 33 23; Csepel 26 9 2 15 30 42 20; Szegedi EAC 26 6 8 12 33 47 20; Pecsi Dozsa 26 4 10 12 29 37 18; Komloi Banyasz 26 5 8 13 20 49 18; Debreceni VSC 26 5 4 17 24 54 14; Diosgyori VTK 26 4 6 16 14 38 14. Champions Ferencvarosi TC. Relegated Debreceni VSC and Diosgyori VTK. Top scorers Ferenc Bene (Ujpesti Dozsa) and Lajos Tichy (Budapest Honved), 28 goals each. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1964-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1965-1231-hungarian-nb-i-1965-vasas-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-12-31",
+    "effective": "1965-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1231-hungarian-nb-i-1965-vasas-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-180: 1965 Hungarian Nemzeti Bajnoksag I final table (P W D L GF GA Pts), as printed on the page: Vasas 26 17 5 4 48 19 39; Ferencvaros 26 14 8 4 66 31 36; Ujpesti Dozsa 26 14 5 7 52 30 33; Budapest Honved 26 12 7 7 47 30 31; Gyori ETO 26 12 6 8 41 30 30; Tatabanya 26 9 9 8 30 32 27; Pecsi Dozsa 26 10 6 10 30 30 26; MTK Budapest 26 7 10 9 30 42 24; Salgotarjani BTC 26 5 13 8 25 37 23; Csepel 26 9 4 13 33 37 22; Ozdi Kohasz 26 9 4 13 29 57 22; Dorogi Banyasz 26 6 9 11 26 40 21; Komloi Banyasz 26 6 6 14 29 47 18; Szegedi EAC 26 2 8 16 18 42 12. Champions Vasas SC. Relegated Komloi Banyasz and Szegedi EAC. Top scorer Florian Albert (Ferencvaros), 27 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1965-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1966-1231-hungarian-nb-i-1966-vasas-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-31",
+    "effective": "1966-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1231-hungarian-nb-i-1966-vasas-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "R-180: 1966 Hungarian Nemzeti Bajnoksag I final table (P W D L GF GA Pts), as printed on the page: Vasas 26 17 9 0 67 27 43; Ferencvaros 26 16 5 5 71 33 37; Tatabanya 26 12 8 6 41 18 32; Ujpesti Dozsa 26 13 6 7 67 39 32; Gyori ETO 26 11 9 6 38 29 31; Budapest Honved 26 14 3 9 46 43 31; Pecsi Dozsa 26 8 13 5 29 30 29; Csepel 26 10 7 9 32 37 27; Diosgyori VTK 26 10 4 12 30 31 24; MTK Budapest 26 7 6 13 28 49 20; Salgotarjani BTC 26 6 6 14 24 40 18; Dunaujvaros 26 4 9 13 19 37 17; Ozdi Kohasz 26 4 4 18 31 73 12; Dorogi Banyasz 26 2 7 17 24 61 11. Champions Vasas SC (unbeaten: 17 wins, 9 draws). Relegated Ozdi Kohasz and Dorogi Banyasz. Top scorer Janos Farkas (Vasas), 25 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1966-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1963-0630-swiss-nationalliga-a-1962-63-zurich-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-swiss-nationalliga-a-1962-63-zurich-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Nationalliga_A"
+    ],
+    "notes": "R-180: 1962-63 Swiss Nationalliga A final table (P W D L GF GA Pts), as printed on the page: Zurich 26 20 4 2 81 33 44; Lausanne-Sport 26 18 4 4 81 30 40; La Chaux-de-Fonds 26 12 8 6 55 44 32; Young Boys 26 13 5 8 62 49 31; Servette 26 11 4 11 54 39 26; Basel 26 10 6 10 59 51 26; Grasshopper 26 9 7 10 57 51 25; Biel-Bienne 26 9 6 11 38 44 24; Grenchen 26 8 7 11 40 49 23; Luzern 26 7 9 10 41 54 23; Chiasso 26 7 6 13 33 69 20; Sion 26 6 7 13 37 69 19; Young Fellows Zurich 26 7 3 16 34 58 17; Lugano 26 4 6 16 21 53 14. Champions Zurich. Relegated Young Fellows Zurich and Lugano. Top scorer Peter von Burg (Zurich), 24 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1963-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1964-0630-swiss-nationalliga-a-1963-64-la-chaux-de-fonds-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-swiss-nationalliga-a-1963-64-la-chaux-de-fonds-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Nationalliga_A"
+    ],
+    "notes": "R-180: 1963-64 Swiss Nationalliga A final table (P W D L GF GA Pts), as printed on the page: La Chaux-de-Fonds 26 17 5 4 68 36 39; Zurich 26 18 2 6 84 37 38; Grenchen 26 17 4 5 57 35 38; Servette 26 18 0 8 74 33 36; Lausanne-Sport 26 13 4 9 61 52 30; Young Boys 26 11 5 10 56 54 27; Basel 26 10 6 10 42 48 26; Luzern 26 10 3 13 44 52 23; Chiasso 26 8 7 11 40 54 23; Sion 26 9 3 14 52 58 21; Grasshopper 26 8 3 15 42 64 19; Biel-Bienne 26 8 2 16 52 68 18; Schaffhausen 26 3 7 16 32 69 13; Cantonal Neuchatel 26 4 5 17 38 82 13. Champions La Chaux-de-Fonds on points (39) ahead of Zurich and Grenchen (38 each). Relegated Schaffhausen and Cantonal Neuchatel. Top scorer Michel Desbiolles (Servette), 23 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1964-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1965-0630-swiss-nationalliga-a-1964-65-lausanne-sport-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-swiss-nationalliga-a-1964-65-lausanne-sport-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Nationalliga_A"
+    ],
+    "notes": "R-180: 1964-65 Swiss Nationalliga A final table (P W D L GF GA Pts), as printed on the page: Lausanne-Sport 26 15 6 5 61 32 36; Young Boys 26 14 4 8 59 43 32; Servette 26 14 3 9 59 30 31; Grasshopper 26 11 7 8 54 47 29; Lugano 26 9 11 6 29 30 29; La Chaux-de-Fonds 26 12 3 11 52 39 27; Luzern 26 9 9 8 33 38 27; Basel 26 11 5 10 44 54 27; Sion 26 10 5 11 42 34 25; Zurich 26 8 7 11 41 38 23; Grenchen 26 6 9 11 35 43 21; Biel-Bienne 26 8 5 13 35 56 21; Bellinzona 26 5 9 12 21 42 19; Chiasso 26 6 5 15 22 61 17. Champions Lausanne-Sport. Relegated Bellinzona and Chiasso. Top scorers Rolf Blattler (Grasshopper) and Pierre Kerkhoffs (Lausanne-Sport), 19 goals each. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1965-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1966-0630-swiss-nationalliga-a-1965-66-zurich-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-swiss-nationalliga-a-1965-66-zurich-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Nationalliga_A"
+    ],
+    "notes": "R-180: 1965-66 Swiss Nationalliga A final table (P W D L GF GA Pts), as printed on the page: Zurich 26 18 6 2 73 25 42; Servette 26 14 7 5 57 45 35; Lausanne-Sport 26 12 8 6 72 46 32; La Chaux-de-Fonds 26 12 7 7 53 42 31; Young Boys 26 11 7 8 72 47 29; Basel 26 10 7 9 64 57 27; Grasshopper 26 11 5 10 55 54 27; Sion 26 9 8 9 36 36 26; Lugano 26 6 10 10 27 37 22; Biel-Bienne 26 6 10 10 38 56 22; Grenchen 26 8 6 12 42 65 22; Young Fellows Zurich 26 7 7 12 46 62 21; Luzern 26 4 10 12 36 56 18; Urania Geneve Sport 26 3 4 19 35 78 10. Champions Zurich (also Swiss Cup winners that season). Relegated Luzern and Urania Geneve Sport. Top scorer Rolf Blattler (Grasshopper), 28 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1966-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1963-0630-yugoslav-first-league-1962-63-partizan-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-yugoslav-first-league-1962-63-partizan-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Yugoslav_First_League"
+    ],
+    "notes": "R-180: 1962-63 Yugoslav First League final table (P W D L GF GA Pts), as printed on the page: Partizan 26 16 8 2 58 22 40; Dinamo Zagreb 26 14 7 5 52 35 35; Zeljeznicar 26 11 7 8 49 31 29; Velez 26 10 8 8 33 31 28; OFK Belgrade 26 10 8 8 42 40 28; Radnicki Nis 26 10 6 10 43 33 26; Red Star Belgrade 26 7 11 8 21 26 25; Novi Sad 26 7 10 9 29 37 24; Sarajevo 26 9 5 12 28 40 23; Rijeka 26 10 3 13 28 41 23; Hajduk Split 26 9 5 12 26 43 23; Vojvodina 26 9 4 13 43 40 22; Sloboda Tuzla 26 8 4 14 29 43 20; Buducnost 26 5 8 13 19 38 18. Champions Partizan (5th title). Relegated Sloboda Tuzla and Buducnost. Top scorer Miso Smajlovic (Zeljeznicar), 18 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1963-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1964-0630-yugoslav-first-league-1963-64-red-star-belgrade-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-yugoslav-first-league-1963-64-red-star-belgrade-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Yugoslav_First_League"
+    ],
+    "notes": "R-180: 1963-64 Yugoslav First League final table (P W D L GF GA Pts), as printed on the page: Red Star Belgrade 26 14 8 4 45 22 36; OFK Belgrade 26 11 11 4 49 32 33; Dinamo Zagreb 26 12 9 5 40 29 33; Sarajevo 26 11 7 8 47 37 29; Partizan 26 9 8 9 34 26 26; Zeljeznicar 26 8 10 8 37 43 26; Vojvodina 26 9 6 11 34 31 24; Radnicki Nis 26 10 4 12 33 34 24; Rijeka 26 7 10 9 37 42 24; Hajduk Split 26 9 5 12 44 44 23; Tresnjevka 26 9 5 12 34 54 23; Velez 26 5 12 9 30 41 22; Novi Sad 26 7 7 12 30 52 21; Vardar 26 6 8 12 28 35 20. Champions Red Star Belgrade (7th title). Novi Sad relegated; Vardar finished last but stayed up because of the 1963 Skopje earthquake. Top scorer Asim Ferhatovic (Sarajevo), 19 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1964-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1965-0630-yugoslav-first-league-1964-65-partizan-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-yugoslav-first-league-1964-65-partizan-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Yugoslav_First_League"
+    ],
+    "notes": "R-180: 1964-65 Yugoslav First League final table (P W D L GF GA Pts), as printed on the page: Partizan 28 19 5 4 62 34 43; Sarajevo 28 15 5 8 52 38 35; Red Star Belgrade 28 13 9 6 50 38 35; Rijeka 28 14 6 8 47 30 34; Zeljeznicar 28 13 7 8 39 30 33; NK Zagreb 28 12 5 11 47 42 29; Radnicki Nis 28 9 10 9 39 33 28; Dinamo Zagreb 28 11 4 13 35 34 26; Vojvodina 28 8 10 10 32 37 26; OFK Belgrade 28 9 6 13 35 40 24; Vardar 28 6 11 11 23 33 23; Hajduk Split 28 7 9 12 28 39 23; Velez 28 9 3 16 37 53 21; Tresnjevka 28 7 7 14 27 46 21; Sutjeska Niksic 28 6 7 15 31 57 19. Champions Partizan (6th title). Relegated Sutjeska Niksic. Top scorer Zlatko Dracic (NK Zagreb), 23 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1965-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1966-0630-yugoslav-first-league-1965-66-vojvodina-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-yugoslav-first-league-1965-66-vojvodina-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League"
+    ],
+    "notes": "R-180: 1965-66 Yugoslav First League final table (P W D L GF GA Pts), as printed on the page: Vojvodina 30 17 9 4 53 28 43; Dinamo Zagreb 30 13 9 8 49 35 35; Velez 30 14 7 9 48 37 35; Rijeka 30 14 5 11 46 40 33; Red Star Belgrade 30 12 7 11 54 54 31; OFK Belgrade 30 10 10 10 58 50 30; Radnicki Nis 30 10 9 11 44 35 29; Olimpija 30 11 7 12 43 47 29; Sarajevo 30 10 9 11 40 44 29; Vardar 30 12 4 14 47 44 28; Partizan 30 10 8 12 45 47 28; Zeljeznicar 30 12 8 10 35 36 26; Hajduk Split 30 11 8 11 45 37 25; NK Zagreb 30 9 7 14 39 58 25; Radnicki Belgrade 30 7 11 12 32 53 25; Tresnjevka 30 6 6 18 41 74 13. Champions Vojvodina (first national title). Points deducted for the match-fixing affair: Zeljeznicar 6, Hajduk Split 5, Tresnjevka 5 (the points column is as deducted; wins and draws are as printed). Relegated per the table Radnicki Belgrade and Tresnjevka; the page's match-fixing section also lists Hajduk Split, Tresnjevka and Zeljeznicar as relegated, so the page is inconsistent. Top scorer Petar Nadoveza (Hajduk Split), 21 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1966-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1963-1231-soviet-top-league-1963-dynamo-moscow-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-31",
+    "effective": "1963-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1231-soviet-top-league-1963-dynamo-moscow-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Soviet_Top_League"
+    ],
+    "notes": "R-180: 1963 Soviet Top League (Class A) final table (P W D L GF GA Pts), as printed on the page: Dynamo Moscow 38 21 13 4 47 14 55; Spartak Moscow 38 22 8 8 65 33 52; Dinamo Minsk 38 18 12 8 47 27 48; SKA Rostov-on-Don 38 20 7 11 73 40 47; Dinamo Tbilisi 38 17 13 8 56 42 47; Zenit Leningrad 38 14 17 7 45 32 45; CSKA Moscow 38 14 17 7 39 27 45; Neftyanik Baku 38 18 9 11 48 44 45; Dynamo Kyiv 38 16 12 10 68 48 44; Torpedo Moscow 38 12 16 10 46 41 40; Shakhtar Donetsk 38 11 14 13 29 33 36; Torpedo Kutaisi 38 6 21 11 22 37 33; Moldova Chisinau 38 8 16 14 27 43 32; Kairat Alma-Ata 38 10 12 16 28 47 32; Krylya Sovetov Kuybyshev 38 11 7 20 45 53 29; Dynamo Leningrad 38 7 15 16 37 51 29; Lokomotiv Moscow 38 5 19 14 37 54 29; Ararat Yerevan 38 9 8 21 34 57 26; Avangard Kharkov 38 6 13 19 25 56 25; Pakhtakor Tashkent 38 4 13 21 44 83 21. Champions Dynamo Moscow (10th Soviet title). Relegated Dynamo Leningrad, Lokomotiv Moscow, Ararat Yerevan, Avangard Kharkov and Pakhtakor Tashkent. Top scorer Oleg Kopayev, 27 goals. The 1962 Soviet season (two-stage, calendar year) is not staged: its table is split into two groups of 12 and 10. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1963-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1964-1231-soviet-top-league-1964-dinamo-tbilisi-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-12-31",
+    "effective": "1964-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1231-soviet-top-league-1964-dinamo-tbilisi-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Soviet_Top_League"
+    ],
+    "notes": "R-180: 1964 Soviet Top League (Class A) final table (P W D L GF GA Pts), as printed on the page: Dinamo Tbilisi 32 18 10 4 48 30 46; Torpedo Moscow 32 19 8 5 52 19 46; CSKA Moscow 32 16 11 5 49 23 43; SKA Rostov-on-Don 32 16 6 10 40 28 38; Shakhtar Donetsk 32 13 11 8 35 26 37; Dynamo Kyiv 32 10 16 6 42 29 36; Dynamo Moscow 32 12 10 10 33 31 34; Spartak Moscow 32 12 8 12 34 32 32; Dinamo Minsk 32 7 17 8 24 21 31; Krylya Sovetov Kuybyshev 32 7 14 11 24 35 28; Zenit Leningrad 32 9 9 14 30 35 27; Neftyanik Baku 32 8 11 13 25 30 27; Torpedo Kutaisi 32 10 7 15 20 37 27; Volga Gorky 32 7 13 12 19 38 27; Kairat Alma-Ata 32 8 10 14 23 27 26; Shinnik Yaroslavl 32 6 9 17 20 48 21; Moldova Chisinau 32 6 6 20 15 44 18. Champions Dinamo Tbilisi (first title; level on 46 points with Torpedo Moscow). Relegated Volga Gorky, Kairat Alma-Ata, Shinnik Yaroslavl and Moldova Chisinau. Top scorer Vladimir Fedotov (CSKA), 16 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1964-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1965-1231-soviet-top-league-1965-torpedo-moscow-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-12-31",
+    "effective": "1965-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1231-soviet-top-league-1965-torpedo-moscow-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Soviet_Top_League"
+    ],
+    "notes": "R-180: 1965 Soviet Top League (Class A) final table (P W D L GF GA Pts), as printed on the page: Torpedo Moscow 32 22 7 3 55 21 51; Dynamo Kyiv 32 22 6 4 58 22 50; CSKA Moscow 32 14 10 8 38 24 38; Dinamo Minsk 32 14 9 9 37 27 37; Dynamo Moscow 32 11 14 7 38 24 36; Dinamo Tbilisi 32 12 12 8 37 30 36; SKA Rostov-on-Don 32 10 14 8 42 35 34; Spartak Moscow 32 10 12 10 28 26 32; Zenit Leningrad 32 10 12 10 32 32 32; Pakhtakor Tashkent 32 10 12 10 34 40 32; Neftyanik Baku 32 11 8 13 32 33 30; Shakhtar Donetsk 32 7 14 11 29 34 28; Krylya Sovetov Kuybyshev 32 9 9 14 34 44 27; Chornomorets Odessa 32 9 8 15 35 43 26; Lokomotiv Moscow 32 8 8 16 37 48 24; Torpedo Kutaisi 32 8 3 21 29 69 19; SKA Odessa 32 3 6 23 22 65 12. Champions Torpedo Moscow. The page names no relegated clubs. Top scorer Oleg Kopayev (SKA Rostov-on-Don), 18 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1965-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1966-1231-soviet-top-league-1966-dynamo-kyiv-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-31",
+    "effective": "1966-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1231-soviet-top-league-1966-dynamo-kyiv-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Soviet_Top_League"
+    ],
+    "notes": "R-180: 1966 Soviet Top League (Class A) final table (P W D L GF GA Pts), as printed on the page: Dynamo Kyiv 36 23 10 3 66 17 56; SKA Rostov-on-Don 36 20 7 9 54 44 47; Neftyanik Baku 36 18 9 9 56 28 45; Spartak Moscow 36 15 12 9 45 41 42; CSKA Moscow 36 16 9 11 60 45 41; Torpedo Moscow 36 15 10 11 55 39 40; Dinamo Tbilisi 36 13 14 9 47 34 40; Dynamo Moscow 36 12 14 10 43 34 38; Pakhtakor Tashkent 36 10 18 8 36 32 38; Shakhtar Donetsk 36 15 7 14 32 35 37; Dinamo Minsk 36 11 13 12 36 39 35; Kairat Alma-Ata 36 12 11 13 30 39 35; Ararat Yerevan 36 12 10 14 30 45 34; Chornomorets Odessa 36 10 13 13 29 36 33; Torpedo Kutaisi 36 9 10 17 44 59 28; Zenit Leningrad 36 10 8 18 35 54 28; Lokomotiv Moscow 36 11 5 20 34 49 27; Krylya Sovetov Kuybyshev 36 4 17 15 18 40 25; SKA Odessa 36 1 13 22 16 56 15. Champions Dynamo Kyiv. Relegated SKA Odessa. Top scorer Ilya Datunashvili (Dinamo Tbilisi), 20 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1966-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1963-0630-czechoslovak-first-league-1962-63-dukla-prague-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-czechoslovak-first-league-1962-63-dukla-prague-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Czechoslovak_First_League"
+    ],
+    "notes": "R-180: 1962-63 Czechoslovak First League final table (P W D L GF GA Pts), as printed on the page: Dukla Prague 26 16 3 7 49 25 35; Jednota Trencin 26 12 8 6 36 24 32; Banik Ostrava 26 14 3 9 47 33 31; Slovnaft Bratislava 26 13 5 8 37 26 31; Spartak Hradec Kralove 26 11 5 10 38 36 27; CKD Prague 26 11 4 11 37 41 26; Slovan Bratislava 26 10 5 11 45 40 25; Spartak ZJS Brno 26 9 7 10 34 37 25; Spartak Prague Sokolovo 26 7 10 9 33 32 24; Tatran Presov 26 10 4 12 46 46 24; SONP Kladno 26 9 6 11 38 50 24; Slovan Nitra 26 8 7 11 36 45 23; Spartak Plzen 26 8 3 15 34 59 19; Dynamo Prague 26 6 6 14 30 46 18. Champions Dukla Prague. Relegated Slovan Nitra, Spartak Plzen and Dynamo Prague. Top scorer Karel Petros, 19 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1963-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1964-0630-czechoslovak-first-league-1963-64-dukla-prague-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-czechoslovak-first-league-1963-64-dukla-prague-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Czechoslovak_First_League"
+    ],
+    "notes": "R-180: 1963-64 Czechoslovak First League final table (P W D L GF GA Pts), as printed on the page: Dukla Prague 26 16 5 5 52 26 37; Slovan Bratislava 26 14 7 5 50 25 35; Tatran Presov 26 13 5 8 46 29 31; Slovnaft Bratislava 26 11 8 7 42 25 30; Banik Ostrava 26 11 8 7 51 36 30; Spartak Prague Sokolovo 26 13 3 10 45 37 29; VSS Kosice 26 12 5 9 40 32 29; Jednota Trencin 26 10 6 10 31 27 26; Spartak ZJS Brno 26 7 11 8 31 32 25; CKD Prague 26 11 2 13 34 43 24; SONP Kladno 26 8 6 12 31 43 22; TZ Trinec 26 8 5 13 28 66 21; Spartak Hradec Kralove 26 8 2 16 45 51 18; Spartak Motorlet Prague 26 1 5 20 13 67 7. Champions Dukla Prague. Relegated TZ Trinec, Spartak Hradec Kralove and Spartak Motorlet Prague. Top scorer Ladislav Pavlovic, 21 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1964-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1965-0630-czechoslovak-first-league-1964-65-sparta-prague-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-czechoslovak-first-league-1964-65-sparta-prague-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Czechoslovak_First_League"
+    ],
+    "notes": "R-180: 1964-65 Czechoslovak First League final table (P W D L GF GA Pts), as printed on the page: Sparta Prague 26 18 6 2 59 22 40; Tatran Presov 26 15 3 8 38 22 33; VSS Kosice 26 11 8 7 35 31 30; Slovnaft Bratislava 26 11 7 8 33 22 29; Jednota Trencin 26 13 3 10 47 33 29; Slovan Bratislava 26 7 14 5 35 26 28; Banik Ostrava 26 11 6 9 44 33 28; Dukla Prague 26 9 9 8 37 24 27; Slovan Teplice 26 12 1 13 31 53 25; Spartak Trnava 26 8 8 10 33 36 24; Spartak ZJS Brno 26 7 10 9 19 26 24; SONP Kladno 26 6 6 14 31 44 18; Bohemians Prague 26 5 7 14 29 48 17; Jiskra Otrokovice 26 2 6 18 20 71 10. Champions Sparta Prague (two points deducted: the points column is as deducted). Relegated SONP Kladno, Bohemians Prague and Jiskra Otrokovice. Top scorer Pavol Bencz, 21 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1965-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1966-0630-czechoslovak-first-league-1965-66-dukla-prague-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-czechoslovak-first-league-1965-66-dukla-prague-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League"
+    ],
+    "notes": "R-180: 1965-66 Czechoslovak First League final table (P W D L GF GA Pts), as printed on the page: Dukla Prague 26 13 7 6 40 23 33; Sparta Prague 26 13 7 6 47 30 33; Slavia Prague 26 12 9 5 35 24 33; Inter Bratislava 26 10 10 6 36 30 30; Jednota Trencin 26 10 8 8 27 21 28; Spartak Trnava 26 12 3 11 34 26 27; Slovan Bratislava 26 9 7 10 34 29 25; Spartak Hradec Kralove 26 8 9 9 29 34 25; VSS Kosice 26 8 8 10 26 31 24; Spartak ZJS Brno 26 5 12 9 21 31 22; Slovan Teplice 26 9 4 13 20 36 22; Lokomotiva Kosice 26 7 8 11 19 39 22; Banik Ostrava 26 8 5 13 36 38 21; Tatran Presov 26 5 9 12 24 36 19. Champions Dukla Prague, level on 33 points with Sparta and Slavia. Relegated Banik Ostrava and Tatran Presov. Top scorer Ladislav Michalik, 15 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1966-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1963-0630-polish-ekstraklasa-1962-63-gornik-zabrze-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-polish-ekstraklasa-1962-63-gornik-zabrze-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Ekstraklasa"
+    ],
+    "notes": "R-180: 1962-63 Polish Ekstraklasa final table (P W D L GF GA Pts), as printed on the page: Gornik Zabrze 26 19 4 3 69 26 42; Ruch Chorzow 26 15 7 4 55 33 37; Zaglebie Sosnowiec 26 16 4 6 54 28 36; Polonia Bytom 26 14 6 6 52 41 34; Odra Opole 26 12 5 9 29 27 29; Arkonia Szczecin 26 9 8 9 32 38 26; Legia Warsaw 26 7 11 8 29 25 25; Wisla Krakow 26 10 5 11 35 33 25; Stal Rzeszow 26 7 9 10 33 39 23; Gwardia Warsaw 26 10 3 13 31 43 23; Pogon Szczecin 26 7 5 14 31 45 19; LKS Lodz 26 6 7 13 27 43 19; Lechia Gdansk 26 6 3 17 20 48 15; Lech Poznan 26 3 5 18 19 47 11. Champions Gornik Zabrze (4th title). Relegated Lechia Gdansk and Lech Poznan. Top scorer Marian Kielec (Pogon Szczecin), 18 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1963-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1964-0630-polish-ekstraklasa-1963-64-gornik-zabrze-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-polish-ekstraklasa-1963-64-gornik-zabrze-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Ekstraklasa"
+    ],
+    "notes": "R-180: 1963-64 Polish Ekstraklasa final table (P W D L GF GA Pts), as printed on the page: Gornik Zabrze 26 17 6 3 57 23 40; Zaglebie Sosnowiec 26 13 5 8 55 41 31; Odra Opole 26 12 7 7 42 31 31; Legia Warsaw 26 13 5 8 44 36 31; Polonia Bytom 26 11 5 10 39 33 27; Szombierki Bytom 26 10 6 10 45 42 26; Ruch Chorzow 26 8 8 10 34 38 24; Unia Raciborz 26 8 8 10 45 51 24; Gwardia Warsaw 26 8 8 10 35 41 24; LKS Lodz 26 9 5 12 27 37 23; Stal Rzeszow 26 8 7 11 32 44 23; Pogon Szczecin 26 7 7 12 29 36 21; Wisla Krakow 26 6 9 11 29 45 21; Arkonia Szczecin 26 5 8 13 30 45 18. Champions Gornik Zabrze (5th title). Relegated Wisla Krakow and Arkonia Szczecin. Top scorers Lucjan Brychczy, Jozef Galeczka and Jerzy Wilim (the page's infobox says 14 goals each, its scorers table 18). Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1964-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1965-0630-polish-ekstraklasa-1964-65-gornik-zabrze-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-polish-ekstraklasa-1964-65-gornik-zabrze-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Ekstraklasa"
+    ],
+    "notes": "R-180: 1964-65 Polish Ekstraklasa final table (P W D L GF GA Pts), as printed on the page: Gornik Zabrze 26 15 7 4 61 35 37; Szombierki Bytom 26 14 4 8 53 44 32; Zaglebie Sosnowiec 26 14 3 9 57 36 31; Legia Warsaw 26 12 6 8 56 31 30; Polonia Bytom 26 11 4 11 48 38 26; Gwardia Warsaw 26 9 8 9 31 30 26; Ruch Chorzow 26 9 8 9 41 41 26; Zawisza Bydgoszcz 26 9 6 11 34 41 24; LKS Lodz 26 8 8 10 25 32 24; Odra Opole 26 8 8 10 26 35 24; Slask Wroclaw 26 9 6 11 35 46 24; Stal Rzeszow 26 5 13 8 30 35 23; Pogon Szczecin 26 9 5 12 31 41 23; Unia Raciborz 26 6 2 18 32 75 14. Champions Gornik Zabrze (6th title). Relegated Pogon Szczecin and Unia Raciborz. Top scorer Lucjan Brychczy (Legia Warsaw), 20 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1965-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1966-0630-polish-ekstraklasa-1965-66-gornik-zabrze-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-polish-ekstraklasa-1965-66-gornik-zabrze-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa"
+    ],
+    "notes": "R-180: 1965-66 Polish Ekstraklasa final table (P W D L GF GA Pts), as printed on the page: Gornik Zabrze 26 19 4 3 62 24 42; Wisla Krakow 26 10 12 4 29 22 32; Polonia Bytom 26 12 7 7 37 28 31; Szombierki Bytom 26 13 5 8 43 35 31; Zaglebie Sosnowiec 26 12 5 9 59 39 29; Legia Warsaw 26 9 8 9 30 28 26; Stal Rzeszow 26 8 10 8 29 30 26; Slask Wroclaw 26 9 7 10 26 35 25; Zawisza Bydgoszcz 26 10 4 12 30 35 24; GKS Katowice 26 7 8 11 24 37 22; Ruch Chorzow 26 8 5 13 41 44 21; LKS Lodz 26 7 7 12 33 41 21; Odra Opole 26 7 6 13 26 40 20; Gwardia Warsaw 26 5 4 17 20 51 14. Champions Gornik Zabrze (7th title). Relegated Odra Opole and Gwardia Warsaw. Top scorer Wlodzimierz Lubanski (Gornik Zabrze), 23 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1966-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1964-0630-romanian-divizia-a-1963-64-dinamo-bucharest-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-romanian-divizia-a-1963-64-dinamo-bucharest-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Divizia_A"
+    ],
+    "notes": "R-180: 1963-64 Romanian Divizia A final table (P W D L GF GA Pts), as printed on the page: Dinamo Bucharest 26 18 4 4 65 25 40; Rapid Bucharest 26 15 3 8 50 36 33; Steaua Bucharest 26 15 1 10 71 44 31; Progresul Bucharest 26 11 5 10 40 45 27; Petrolul Ploiesti 26 11 4 11 28 19 26; Steagul Rosu Brasov 26 9 8 9 32 32 26; Crisul Oradea 26 10 6 10 27 38 26; Farul Constanta 26 11 3 12 28 34 25; Stiinta Cluj 26 11 2 13 39 38 24; Dinamo Pitesti 26 10 3 13 28 39 23; UTA Arad 26 9 5 12 32 46 23; CSMS Iasi 26 10 2 14 42 47 22; Stiinta Timisoara 26 8 6 12 31 42 22; Siderurgistul Galati 26 6 4 16 21 49 16. Champions Dinamo Bucharest. Relegated Stiinta Timisoara and Siderurgistul Galati. Top scorers Constantin Fratila (Dinamo Bucharest) and Cornel Pavlovici, 19 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1964-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1965-0630-romanian-divizia-a-1964-65-dinamo-bucharest-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-romanian-divizia-a-1964-65-dinamo-bucharest-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Divizia_A"
+    ],
+    "notes": "R-180: 1964-65 Romanian Divizia A final table (P W D L GF GA Pts), as printed on the page: Dinamo Bucharest 26 17 4 5 56 22 38; Rapid Bucharest 26 15 7 4 34 17 37; Steaua Bucharest 26 12 7 7 38 25 31; Steagul Rosu Brasov 26 12 4 10 32 30 28; UTA Arad 26 9 8 9 32 43 26; Petrolul Ploiesti 26 10 5 11 32 25 25; Stiinta Cluj 26 9 6 11 40 38 24; Dinamo Pitesti 26 9 6 11 34 34 24; Crisul Oradea 26 7 9 10 22 27 23; CSMS Iasi 26 8 7 11 26 35 23; Stiinta Craiova 26 9 4 13 31 40 22; Farul Constanta 26 8 6 12 21 36 22; Minerul Baia Mare 26 9 3 14 27 45 21; Progresul Bucharest 26 6 8 12 23 31 20. Champions Dinamo Bucharest. Relegated Minerul Baia Mare and Progresul Bucharest. Top scorer Mihai Adam (Stiinta Cluj), 18 goals. The 1962-63 table (27 games, Viitorul Bucharest dissolved after 14) is not staged. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1965-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1966-0630-romanian-divizia-a-1965-66-petrolul-ploiesti-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-romanian-divizia-a-1965-66-petrolul-ploiesti-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Divizia_A"
+    ],
+    "notes": "R-180: 1965-66 Romanian Divizia A final table (P W D L GF GA Pts), as printed on the page: Petrolul Ploiesti 26 16 6 4 47 24 38; Rapid Bucharest 26 15 2 9 46 30 32; Dinamo Bucharest 26 10 8 8 45 33 28; Dinamo Pitesti 26 12 4 10 46 42 28; Steagul Rosu Brasov 26 12 3 11 40 30 27; CSMS Iasi 26 11 5 10 33 37 27; Stiinta Cluj 26 8 10 8 34 35 26; Stiinta Craiova 26 9 7 10 23 38 25; Farul Constanta 26 10 4 12 32 37 24; UTA Arad 26 8 8 10 33 40 24; Stiinta Timisoara 26 10 3 13 26 36 23; Steaua Bucharest 26 6 10 10 34 30 22; Crisul Oradea 26 6 8 12 26 39 20; Siderurgistul Galati 26 7 6 13 41 55 20. Champions Petrolul Ploiesti. Relegated Crisul Oradea and Siderurgistul Galati. Top scorer Ion Ionescu (Rapid Bucharest), 24 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1966-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1963-0630-bulgarian-a-group-1962-63-spartak-plovdiv-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-bulgarian-a-group-1962-63-spartak-plovdiv-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_A_Group"
+    ],
+    "notes": "R-180: 1962-63 Bulgarian A Group final table (P W D L GF GA Pts), as printed on the page: Spartak Plovdiv 30 19 5 6 57 33 43; Botev Plovdiv 30 17 6 7 55 26 40; CSKA Sofia 30 14 9 7 55 28 37; Lokomotiv Sofia 30 12 12 6 42 27 36; Spartak Sofia 30 12 10 8 37 34 34; Levski Sofia 30 8 16 6 41 31 32; Lokomotiv Plovdiv 30 10 10 10 35 40 30; Cherno More Varna 30 11 7 12 26 33 29; Spartak Pleven 30 10 8 12 39 43 28; Slavia Sofia 30 9 9 12 36 38 27; Dunav Ruse 30 8 10 12 36 46 26; Beroe Stara Zagora 30 8 9 13 32 44 25; Marek Dupnitsa 30 10 5 15 41 56 25; Spartak Varna 30 10 5 15 37 53 25; Dobrudzha Dobrich 30 7 9 14 25 38 23; Himik Dimitrovgrad 30 7 6 17 36 60 20. Champions Spartak Plovdiv (first title). Relegated Dobrudzha Dobrich and Himik Dimitrovgrad. Top scorer Todor Diev (Spartak Plovdiv), 26 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1963-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1964-0630-bulgarian-a-group-1963-64-lokomotiv-sofia-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-bulgarian-a-group-1963-64-lokomotiv-sofia-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_A_Group"
+    ],
+    "notes": "R-180: 1963-64 Bulgarian A Group final table (P W D L GF GA Pts), as printed on the page: Lokomotiv Sofia 30 18 8 4 53 28 44; Levski Sofia 30 16 9 5 53 32 41; Slavia Sofia 30 13 9 8 46 36 35; Spartak Plovdiv 30 13 8 9 42 34 34; Dunav Ruse 30 12 8 10 31 35 32; Cherno More Varna 30 11 9 10 35 30 31; Botev Plovdiv 30 13 4 13 43 54 30; Lokomotiv Plovdiv 30 10 9 11 33 38 29; Marek Dupnitsa 30 11 6 13 39 32 28; Spartak Pleven 30 9 10 11 31 33 28; CSKA Sofia 30 12 3 15 58 40 27; Spartak Sofia 30 8 9 13 28 40 25; Sliven 30 8 9 13 29 41 25; Beroe Stara Zagora 30 8 8 14 28 38 24; Spartak Varna 30 9 6 15 34 52 24; Lokomotiv Gorna Oryahovitsa 30 9 5 16 29 49 23. Champions Lokomotiv Sofia (3rd title). Relegated Spartak Varna and Lokomotiv Gorna Oryahovitsa. Top scorer Nikola Tsanev (CSKA Sofia), 26 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1964-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1965-0630-bulgarian-a-group-1964-65-levski-sofia-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-bulgarian-a-group-1964-65-levski-sofia-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_A_Group"
+    ],
+    "notes": "R-180: 1964-65 Bulgarian A Group final table (P W D L GF GA Pts), as printed on the page: Levski Sofia 30 18 6 6 59 28 42; Lokomotiv Sofia 30 16 7 7 42 33 39; Slavia Sofia 30 11 13 6 45 33 35; CSKA Sofia 30 14 6 10 48 26 34; Beroe Stara Zagora 30 10 11 9 48 41 31; Lokomotiv Plovdiv 30 12 6 12 43 40 30; Spartak Pleven 30 10 10 10 30 47 30; Cherno More Varna 30 10 9 11 37 37 29; Botev Vratsa 30 10 9 11 29 35 29; Spartak Plovdiv 30 11 6 13 42 42 28; Spartak Sofia 30 9 10 11 32 34 28; Botev Plovdiv 30 9 9 12 40 49 27; Marek Dupnitsa 30 9 8 13 34 41 26; Dunav Ruse 30 9 8 13 28 41 26; Sliven 30 9 7 14 29 40 25; Akademik Sofia 30 7 7 16 29 48 21. Champions Levski Sofia (9th title). Relegated Sliven and Akademik Sofia. Top scorer Georgi Asparuhov (Levski Sofia), 27 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1965-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1966-0630-bulgarian-a-group-1965-66-cska-sofia-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-bulgarian-a-group-1965-66-cska-sofia-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group"
+    ],
+    "notes": "R-180: 1965-66 Bulgarian A Group final table (P W D L GF GA Pts), as printed on the page: CSKA Sofia 30 17 8 5 53 30 42; Levski Sofia 30 15 11 4 59 31 41; Slavia Sofia 30 16 7 7 38 25 39; Spartak Sofia 30 14 8 8 45 30 36; Lokomotiv Plovdiv 30 12 7 11 36 33 31; Beroe Stara Zagora 30 10 10 10 41 41 30; Dunav Ruse 30 12 6 12 29 40 30; Lokomotiv Sofia 30 10 9 11 46 35 29; Spartak Plovdiv 30 9 10 11 28 42 28; Botev Plovdiv 30 9 9 12 41 39 27; Cherno More Varna 30 8 11 11 30 35 27; Marek Dupnitsa 30 9 9 12 39 51 27; Botev Vratsa 30 9 7 14 30 41 25; Chernomorets Burgas 30 8 9 13 34 48 25; Spartak Varna 30 6 10 14 32 48 22; Spartak Pleven 30 6 9 15 30 42 21. Champions CSKA Sofia (13th title). Relegated Spartak Varna and Spartak Pleven. Top scorer Traycho Spasov, 21 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1966-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1963-0630-ddr-oberliga-1962-63-sc-motor-jena-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-ddr-oberliga-1962-63-sc-motor-jena-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_DDR-Oberliga"
+    ],
+    "notes": "R-180: 1962-63 DDR-Oberliga final table (P W D L GF GA Pts), as printed on the page: SC Motor Jena 26 17 5 4 49 22 39; SC Empor Rostock 26 13 7 6 42 24 33; ASK Vorwarts Berlin 26 11 9 6 41 34 31; SC Wismut Karl-Marx-Stadt 26 10 8 8 43 42 28; SC Lokomotive Leipzig 26 12 3 11 38 35 27; SC Chemie Halle 26 9 7 10 38 40 25; BSG Motor Zwickau 26 10 5 11 38 41 25; SC Turbine Erfurt 26 10 4 12 45 45 24; SC Rotation Leipzig 26 8 8 10 29 35 24; SC Dynamo Berlin 26 8 7 11 37 32 23; SC Aufbau Magdeburg 26 10 3 13 44 46 23; SC Karl-Marx-Stadt 26 6 11 9 39 44 23; Dynamo Dresden 26 8 6 12 36 45 22; SC Aktivist Brieske-Senftenberg 26 6 5 15 22 56 17. DDR-Oberliga (East Germany). Champions SC Motor Jena. Relegated Dynamo Dresden and SC Aktivist Brieske-Senftenberg. Top scorer Peter Ducke (SC Motor Jena), 19 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1963-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1964-0630-ddr-oberliga-1963-64-bsg-chemie-leipzig-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-06-30",
+    "effective": "1964-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0630-ddr-oberliga-1963-64-bsg-chemie-leipzig-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_DDR-Oberliga"
+    ],
+    "notes": "R-180: 1963-64 DDR-Oberliga final table (P W D L GF GA Pts), as printed on the page: BSG Chemie Leipzig 26 13 9 4 38 21 35; SC Empor Rostock 26 13 7 6 40 23 33; SC Leipzig 26 12 8 6 34 27 32; SC Karl-Marx-Stadt 26 10 9 7 31 29 29; ASK Vorwarts Berlin 26 10 6 10 45 36 26; SC Motor Jena 26 10 6 10 43 35 26; BSG Motor Steinach 26 8 9 9 30 36 25; SC Dynamo Berlin 26 9 6 11 35 34 24; BSG Lokomotive Stendal 26 9 5 12 31 34 23; BSG Wismut Aue 26 7 9 10 23 32 23; SC Aufbau Magdeburg 26 7 9 10 25 38 23; BSG Motor Zwickau 26 7 8 11 37 41 22; SC Chemie Halle 26 8 6 12 24 35 22; SC Turbine Erfurt 26 4 13 9 23 38 21. DDR-Oberliga (East Germany). Champions BSG Chemie Leipzig. Relegated SC Chemie Halle and SC Turbine Erfurt. Top scorer Gerd Backhaus (BSG Lokomotive Stendal), 15 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1964-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1965-0630-ddr-oberliga-1964-65-ask-vorwarts-berlin-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-06-30",
+    "effective": "1965-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0630-ddr-oberliga-1964-65-ask-vorwarts-berlin-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_DDR-Oberliga"
+    ],
+    "notes": "R-180: 1964-65 DDR-Oberliga final table (P W D L GF GA Pts), as printed on the page: ASK Vorwarts Berlin 26 17 3 6 51 24 37; SC Motor Jena 26 14 4 8 41 27 32; BSG Chemie Leipzig 26 11 9 6 47 29 31; SC Leipzig 26 12 6 8 53 34 30; SC Empor Rostock 26 13 2 11 37 33 28; BSG Lokomotive Stendal 26 9 8 9 47 42 26; SC Aufbau Magdeburg 26 9 7 10 35 35 25; BSG Motor Zwickau 26 9 6 11 36 46 24; BSG Wismut Aue 26 6 12 8 23 36 24; SG Dynamo Dresden 26 9 5 12 34 38 23; SC Karl-Marx-Stadt 26 8 7 11 36 41 23; SC Dynamo Berlin 26 8 6 12 27 37 22; SC Neubrandenburg 26 7 6 13 34 58 20; BSG Motor Steinach 26 8 3 15 28 49 19. DDR-Oberliga (East Germany). Champions ASK Vorwarts Berlin. Relegated SC Neubrandenburg and BSG Motor Steinach. Top scorer Bernd Bauchspiess (BSG Chemie Leipzig), 14 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1965-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1966-0630-ddr-oberliga-1965-66-fc-vorwarts-berlin-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-30",
+    "effective": "1966-06-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0630-ddr-oberliga-1965-66-fc-vorwarts-berlin-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_DDR-Oberliga"
+    ],
+    "notes": "R-180: 1965-66 DDR-Oberliga final table (P W D L GF GA Pts), as printed on the page: FC Vorwarts Berlin 26 15 4 7 44 27 34; FC Carl Zeiss Jena 26 14 4 8 45 24 32; 1. FC Lokomotive Leipzig 26 13 2 11 50 41 28; Hansa Rostock 26 11 6 9 41 34 28; SG Dynamo Dresden 26 11 6 9 34 31 28; BSG Wismut Aue 26 11 6 9 33 33 28; FC Karl-Marx-Stadt 26 12 4 10 29 33 28; BSG Chemie Leipzig 26 9 8 9 32 32 26; Berliner FC Dynamo 26 11 3 12 42 32 25; BSG Motor Zwickau 26 9 6 11 28 35 24; Hallescher FC Chemie 26 7 9 10 26 33 23; BSG Lokomotive Stendal 26 10 2 14 36 49 22; FC Rot-Weiss Erfurt 26 8 3 15 26 42 19; 1. FC Magdeburg 26 7 5 14 19 39 19. DDR-Oberliga (East Germany), the first season of the football clubs (FC). Champions FC Vorwarts Berlin. Relegated FC Rot-Weiss Erfurt and 1. FC Magdeburg. Top scorer Henning Frenzel (1. FC Lokomotive Leipzig), 22 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1966-06-30): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1962-1231-allsvenskan-1962-ifk-norrkoping-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-12-31",
+    "effective": "1962-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1231-allsvenskan-1962-ifk-norrkoping-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_Allsvenskan"
+    ],
+    "notes": "R-180: 1962 Swedish Allsvenskan final table (P W D L GF GA Pts), as printed on the page: IFK Norrkoping 22 14 4 4 39 19 32; Djurgardens IF 22 11 8 3 51 19 30; IFK Goteborg 22 10 4 8 46 32 24; Orgryte IS 22 9 6 7 38 28 24; Halsingborgs IF 22 11 2 9 37 38 24; Orebro SK 22 8 7 7 26 28 23; IF Elfsborg 22 9 4 9 37 37 22; Malmo FF 22 9 4 9 32 40 22; Hammarby IF 22 8 4 10 32 43 20; Degerfors IF 22 7 4 11 33 35 18; IFK Malmo 22 7 2 13 21 41 16; Hogadals IS 22 3 3 16 24 56 9. Calendar-year season. Champions IFK Norrkoping. Relegated IFK Malmo and Hogadals IS. Top scorer Leif Skiold (Djurgardens IF), 21 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1962-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1963-1231-allsvenskan-1963-ifk-norrkoping-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-31",
+    "effective": "1963-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1231-allsvenskan-1963-ifk-norrkoping-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Allsvenskan"
+    ],
+    "notes": "R-180: 1963 Swedish Allsvenskan final table (P W D L GF GA Pts), as printed on the page: IFK Norrkoping 22 12 7 3 47 30 31; Degerfors IF 22 14 1 7 48 32 29; AIK 22 10 8 4 42 28 28; Malmo FF 22 11 5 6 43 31 27; IFK Goteborg 22 11 4 7 52 31 26; Djurgardens IF 22 10 6 6 37 34 26; Orgryte IS 22 10 1 11 36 34 21; Orebro SK 22 6 8 8 31 33 20; Halsingborgs IF 22 7 5 10 33 47 19; IF Elfsborg 22 7 4 11 29 42 18; Hammarby IF 22 5 4 13 43 60 14; IS Halmia 22 1 3 18 28 67 5. Calendar-year season. Champions IFK Norrkoping. Relegated Hammarby IF and IS Halmia. Top scorer Bo Larsson (Malmo FF), 17 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1963-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1964-1231-allsvenskan-1964-djurgardens-if-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-12-31",
+    "effective": "1964-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1231-allsvenskan-1964-djurgardens-if-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Allsvenskan"
+    ],
+    "notes": "R-180: 1964 Swedish Allsvenskan final table (P W D L GF GA Pts), as printed on the page: Djurgardens IF 22 13 5 4 46 20 31; Malmo FF 22 13 5 4 45 20 31; Orgryte IS 22 14 3 5 54 36 31; IFK Norrkoping 22 11 6 5 55 28 28; IF Elfsborg 22 12 2 8 42 32 26; Degerfors IF 22 9 4 9 40 47 22; AIK 22 8 3 11 38 38 19; Orebro SK 22 7 5 10 24 35 19; IFK Goteborg 22 8 2 12 31 46 18; Halsingborgs IF 22 7 3 12 42 53 17; IFK Eskilstuna 22 4 6 12 24 49 14; GAIS 22 2 4 16 21 58 8. Calendar-year season. Djurgardens IF, Malmo FF and Orgryte IS finished level on 31 points; Djurgarden was declared champion on the largest goal difference. Relegated IFK Eskilstuna and GAIS. Top scorer Krister Granbom (Helsingborgs IF), 22 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1964-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1965-1231-allsvenskan-1965-malmo-ff-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-12-31",
+    "effective": "1965-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1231-allsvenskan-1965-malmo-ff-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Allsvenskan"
+    ],
+    "notes": "R-180: 1965 Swedish Allsvenskan final table (P W D L GF GA Pts), as printed on the page: Malmo FF 22 15 4 3 64 24 34; IF Elfsborg 22 13 6 3 52 20 32; AIK 22 12 6 4 40 29 30; IFK Norrkoping 22 9 10 3 41 25 28; IFK Goteborg 22 9 7 6 31 35 25; Orebro SK 22 5 13 4 23 27 23; Orgryte IS 22 8 5 9 52 42 21; Djurgardens IF 22 7 6 9 40 34 20; Degerfors IF 22 6 4 12 29 41 16; Halsingborgs IF 22 4 8 10 28 59 16; Hammarby IF 22 5 3 14 36 48 13; GIF Sundsvall 22 1 4 17 19 71 6. Calendar-year season. Champions Malmo FF. Relegated Hammarby IF and GIF Sundsvall. Top scorer Bo Larsson (Malmo FF), 28 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1965-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1966-1231-allsvenskan-1966-djurgardens-if-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-31",
+    "effective": "1966-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1231-allsvenskan-1966-djurgardens-if-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Allsvenskan"
+    ],
+    "notes": "R-180: 1966 Swedish Allsvenskan final table (P W D L GF GA Pts), as printed on the page: Djurgardens IF 22 15 3 4 46 17 33; IFK Norrkoping 22 12 5 5 53 24 29; IF Elfsborg 22 11 7 4 40 26 29; IFK Goteborg 22 12 5 5 44 34 29; AIK 22 12 3 7 36 26 27; Orgryte IS 22 8 7 7 45 40 23; Orebro SK 22 8 4 10 42 44 20; GAIS 22 7 6 9 19 27 20; Malmo FF 22 6 7 9 32 34 19; Halsingborgs IF 22 4 9 9 28 46 17; IK Brage 22 5 1 16 23 53 11; Degerfors IF 22 2 3 17 21 58 7. Calendar-year season. Champions Djurgardens IF. Relegated IK Brage and Degerfors IF. Top scorer Ove Kindvall (IFK Norrkoping), 20 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1966-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1962-1231-danish-1st-division-1962-esbjerg-fb-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-12-31",
+    "effective": "1962-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1231-danish-1st-division-1962-esbjerg-fb-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_Danish_1st_Division"
+    ],
+    "notes": "R-180: 1962 Danish 1st Division final table (P W D L GF GA Pts), as printed on the page: Esbjerg fB 22 18 1 3 61 16 37; B 1913 22 13 3 6 52 37 29; Aarhus GF 22 11 5 6 59 41 27; KB Copenhagen 22 9 5 8 42 42 23; Vejle BK 22 9 2 11 51 47 20; Bronshoj BK 22 8 3 11 32 45 19; Akademisk BK 22 7 5 10 31 47 19; Koge BK 22 6 6 10 36 42 18; B 1903 22 6 6 10 35 43 18; B 1909 22 5 8 9 30 41 18; Odense BK 22 6 6 10 31 44 18; Frederikshavn fI 22 7 4 11 23 38 18. Calendar-year season, 12 clubs. Champions Esbjerg fB. The page names no relegated clubs and no top scorer. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1962-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1963-1231-danish-1st-division-1963-esbjerg-fb-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-31",
+    "effective": "1963-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1231-danish-1st-division-1963-esbjerg-fb-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Danish_1st_Division"
+    ],
+    "notes": "R-180: 1963 Danish 1st Division final table (P W D L GF GA Pts), as printed on the page: Esbjerg fB 22 15 3 4 56 28 33; B 1913 22 11 3 8 48 44 25; B 1903 22 9 7 6 45 43 25; B 1909 22 9 5 8 57 48 23; Aarhus GF 22 10 3 9 45 40 23; Vejle BK 22 9 5 8 39 43 23; KB Copenhagen 22 9 4 9 49 49 22; B 1901 22 8 5 9 37 33 21; Akademisk BK 22 6 8 8 49 48 20; Bronshoj BK 22 5 9 8 38 44 19; Aalborg BK 22 7 4 11 30 46 18; Koge BK 22 3 6 13 33 60 12. Calendar-year season. Champions Esbjerg fB. The page names no relegated clubs and no top scorer. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1963-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1964-1231-danish-1st-division-1964-b-1909-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-12-31",
+    "effective": "1964-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1231-danish-1st-division-1964-b-1909-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Danish_1st_Division"
+    ],
+    "notes": "R-180: 1964 Danish 1st Division final table (P W D L GF GA Pts), as printed on the page: B 1909 22 14 3 5 53 33 31; Aarhus GF 22 14 2 6 49 34 30; KB Copenhagen 22 13 3 6 62 41 29; Esbjerg fB 22 11 6 5 48 30 28; Vejle BK 22 10 5 7 35 32 25; B 1913 22 9 5 8 42 42 23; B 1901 22 8 3 11 42 47 19; B 93 22 6 6 10 34 40 18; BK Frem 22 6 6 10 29 35 18; B 1903 22 6 6 10 36 48 18; Akademisk BK 22 6 5 11 32 39 17; Bronshoj BK 22 2 4 16 22 63 8. Calendar-year season. Champions B 1909 (2nd title). Relegated Akademisk BK and Bronshoj BK. Top scorer Jorgen Ravn (KB), 21 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1964-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1965-1231-danish-1st-division-1965-esbjerg-fb-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-12-31",
+    "effective": "1965-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1231-danish-1st-division-1965-esbjerg-fb-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Danish_1st_Division"
+    ],
+    "notes": "R-180: 1965 Danish 1st Division final table (P W D L GF GA Pts), as printed on the page: Esbjerg fB 22 12 7 3 53 24 31; Vejle BK 22 13 4 5 54 28 30; B 1903 22 11 6 5 47 26 28; BK Frem 22 10 7 5 33 19 27; Hvidovre IF 22 9 8 5 36 27 26; KB Copenhagen 22 9 4 9 27 36 22; Aalborg BK 22 7 7 8 32 27 21; Aarhus GF 22 7 7 8 37 45 21; B 1909 22 9 2 11 36 46 20; B 1913 22 7 5 10 31 38 19; B 93 22 4 3 15 21 56 11; B 1901 22 2 4 16 24 59 8. Calendar-year season. Champions Esbjerg fB. The page names no relegated clubs and no top scorer. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1965-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1966-1231-danish-1st-division-1966-hvidovre-if-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-31",
+    "effective": "1966-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1231-danish-1st-division-1966-hvidovre-if-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Danish_1st_Division"
+    ],
+    "notes": "R-180: 1966 Danish 1st Division final table (P W D L GF GA Pts), as printed on the page: Hvidovre IF 22 11 9 2 40 16 31; BK Frem 22 11 5 6 33 22 27; KB Copenhagen 22 10 5 7 40 32 25; Aarhus GF 22 11 3 8 45 41 25; Vejle BK 22 9 5 8 44 41 23; Akademisk BK 22 9 3 10 35 29 21; Esbjerg fB 22 8 5 9 35 36 21; B 1903 22 8 5 9 29 33 21; Aalborg BK 22 9 2 11 32 32 20; Koge BK 22 8 3 11 40 45 19; B 1909 22 6 4 12 35 59 16; B 1913 22 5 5 12 26 48 15. Calendar-year season. Champions Hvidovre IF. The page names no relegated clubs and no top scorer; the page marks its table 'citation needed'. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1966-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1963-1231-norwegian-1-divisjon-1963-brann-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-31",
+    "effective": "1963-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1231-norwegian-1-divisjon-1963-brann-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Norwegian_First_Division"
+    ],
+    "notes": "R-180: 1963 Norwegian 1. divisjon final table (P W D L GF GA Pts), as printed on the page: Brann 18 10 4 4 46 27 24; Lyn 18 10 3 5 38 28 23; Skeid 18 9 2 7 41 26 20; Fredrikstad 18 7 6 5 32 25 20; Frigg 18 6 6 6 31 40 18; Sarpsborg FK 18 6 5 7 26 35 17; Viking 18 6 5 7 26 37 17; Valerenga 18 7 2 9 44 37 16; Steinkjer 18 5 4 9 23 34 14; Gjovik-Lyn 18 5 1 12 29 47 11. Calendar-year season, 10 clubs (the first 1. divisjon league season). Champions Brann. Relegated Steinkjer and Gjovik-Lyn. Top scorer Leif Eriksen (Valerenga), 16 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1963-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1964-1231-norwegian-1-divisjon-1964-lyn-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-12-31",
+    "effective": "1964-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1231-norwegian-1-divisjon-1964-lyn-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Norwegian_First_Division"
+    ],
+    "notes": "R-180: 1964 Norwegian 1. divisjon final table (P W D L GF GA Pts), as printed on the page: Lyn 18 10 6 2 39 16 26; Fredrikstad 18 9 6 3 40 21 24; Sarpsborg FK 18 10 3 5 30 16 23; Frigg 18 6 8 4 28 29 20; Skeid 18 5 7 6 24 22 17; Valerenga 18 6 5 7 18 21 17; Sandefjord BK 18 6 5 7 17 23 17; Viking 18 5 4 9 22 37 14; Brann 18 3 6 9 17 32 12; Raufoss 18 3 4 11 22 40 10. Calendar-year season. Champions Lyn (first league title). Relegated Brann and Raufoss. Top scorer Ole Stavrum (Lyn), 18 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1964-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1965-1231-norwegian-1-divisjon-1965-valerenga-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-12-31",
+    "effective": "1965-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1231-norwegian-1-divisjon-1965-valerenga-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Norwegian_First_Division"
+    ],
+    "notes": "R-180: 1965 Norwegian 1. divisjon final table (P W D L GF GA Pts), as printed on the page: Valerenga 18 12 3 3 39 25 27; Lyn 18 12 2 4 57 22 26; Sarpsborg FK 18 10 3 5 32 24 23; Steinkjer 18 9 3 6 27 21 21; Fredrikstad 18 8 4 6 40 31 20; Skeid 18 8 1 9 28 30 17; Odd 18 7 2 9 30 35 16; Frigg 18 5 5 8 22 30 15; Viking 18 5 3 10 20 32 13; Sandefjord BK 18 0 2 16 12 57 2. Calendar-year season. Champions Valerenga (first title). Relegated Viking and Sandefjord BK. Top scorer Harald Berg (Lyn), 19 goals. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1965-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1966-1231-norwegian-1-divisjon-1966-skeid-champions",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-31",
+    "effective": "1966-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1231-norwegian-1-divisjon-1966-skeid-champions",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Norwegian_First_Division"
+    ],
+    "notes": "R-180: 1966 Norwegian 1. divisjon final table (P W D L GF GA Pts), as printed on the page: Skeid 18 9 7 2 31 20 25; Fredrikstad 18 10 4 4 37 20 24; Lyn 18 6 9 3 28 24 21; Frigg 18 8 4 6 21 15 20; Valerenga 18 9 1 8 32 35 19; Steinkjer 18 7 3 8 31 29 17; Odd 18 5 4 9 21 29 14; Sarpsborg FK 18 4 6 8 16 24 14; Lisleby 18 4 5 9 22 26 13; Hodd 18 5 3 10 29 46 13. Calendar-year season. Champions Skeid (first title). Relegated Lisleby and Hodd. Top scorer Per Kristoffersen (Fredrikstad), 20 goals. The page's introduction says 1965 but its title, infobox and tables cover 1966. Table checked in code (W+D+L = games, 2W+D = points unless the note names a deduction, points in order, wins = losses, goals for = goals against); any difference is named above. Dated by season (1966-12-31): the page prints no final-day date. Club names with accents dropped."
+  },
+  {
+    "id": "press-1962-1003-cup-winners-cup-preliminary-round-1962-63",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-10-03",
+    "effective": "1962-10-03",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "serbia",
+        "germany",
+        "switzerland",
+        "netherlands",
+        "france",
+        "portugal",
+        "luxembourg",
+        "denmark",
+        "bulgaria",
+        "romania",
+        "hungary",
+        "poland",
+        "malta",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1003-cup-winners-cup-preliminary-round-1962-63",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-180: Cup Winners' Cup 1962-63, preliminary round (ties not involving England, Scotland, Wales, Ireland, Northern Ireland, Albania or Cyprus; first-leg and second-leg score as printed, aggregate as printed): OFK Beograd v Chemie Halle-Leuna 2-0 (5 Sep 1962), 3-3 (19 Sep), OFK Beograd 5-3 on aggregate. Lausanne Sports v Sparta Rotterdam 3-0 (19 Sep), 2-4 (3 Oct), Lausanne 5-4. Saint-Etienne v Vitoria Setubal 1-1 (20 Sep), 0-3 (23 Sep) as printed, Saint-Etienne 4-1 on aggregate as printed (the page's two figures do not agree). Alliance Dudelange v B 1909 1-1 (5 Sep), 1-8 (18 Sep), B 1909 9-2. Steaua Bucuresti v Botev Plovdiv 3-2 (13 Sep), 1-5 (19 Sep), Botev Plovdiv 7-4. Ujpest v Zaglebie Sosnowiec 5-0 (12 Sep), 0-0 (26 Sep), Ujpest 5-0. Hibernians (Malta) v Olympiacos: walkover to Hibernians, dates not printed. Each tie's leg order and venues are as the page prints them; the page's table was read through a summary, so scores are unverified."
+  },
+  {
+    "id": "press-1962-1114-cup-winners-cup-first-round-1962-63",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-11-14",
+    "effective": "1962-11-14",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "hungary",
+        "italy",
+        "switzerland",
+        "czech-republic",
+        "france",
+        "germany",
+        "denmark",
+        "austria",
+        "spain",
+        "malta"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1114-cup-winners-cup-first-round-1962-63",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-180: Cup Winners' Cup 1962-63, first round (ties not involving British or Irish clubs): Ujpest Dozsa v Napoli 1-1 (14 Nov 1962), 1-1, play-off Napoli 3-1, Napoli through. Lausanne-Sports v Slovan Bratislava 1-1, 0-1, Slovan Bratislava 2-1 on aggregate. Saint-Etienne v Nurnberg 0-0, 0-3, Nurnberg 3-0. GAK v Boldklubben 1909 1-1, 3-5, B 1909 6-4. Atletico Madrid v Hibernians (Malta) 4-0, 1-0, Atletico 5-0. Other dates not printed."
+  },
+  {
+    "id": "press-1963-0403-cup-winners-cup-quarter-finals-1962-63",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-04-03",
+    "effective": "1963-04-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "italy",
+        "denmark",
+        "germany",
+        "bulgaria",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0403-cup-winners-cup-quarter-finals-1962-63",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-180: Cup Winners' Cup 1962-63, quarter-finals (the Slovan Bratislava v Tottenham Hotspur tie is v England and not staged): OFK Beograd v Napoli 2-0 (6 Feb 1963), Napoli 3-1 OFK (20 Mar), play-off 3-1 OFK Beograd (3 Apr), OFK through. Boldklubben 1909 v Nurnberg 0-1 (21 Mar), Nurnberg 6-0 (24 Mar), Nurnberg 7-0. Botev Plovdiv v Atletico Madrid 1-1 (27 Feb), Atletico 4-0 (13 Mar), Atletico 5-1."
+  },
+  {
+    "id": "press-1963-0424-cup-winners-cup-semi-final-nurnberg-atletico-madrid-1963",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-04-24",
+    "effective": "1963-04-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0424-cup-winners-cup-semi-final-nurnberg-atletico-madrid-1963",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-180: Cup Winners' Cup 1962-63, semi-final: Nurnberg 2-1 Atletico Madrid (10 Apr 1963), Atletico Madrid 2-0 Nurnberg (24 Apr), Atletico Madrid 3-2 on aggregate. (The other semi-final, OFK Beograd v Tottenham Hotspur, is v England and not staged; Atletico lost the final 5-1 to Tottenham, already staged.)"
+  },
+  {
+    "id": "press-1963-1016-cup-winners-cup-first-round-1963-64",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-10-16",
+    "effective": "1963-10-16",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "germany",
+        "luxembourg",
+        "france",
+        "denmark",
+        "greece",
+        "poland",
+        "italy",
+        "portugal",
+        "finland",
+        "czech-republic",
+        "hungary",
+        "bulgaria",
+        "turkey",
+        "romania",
+        "austria",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1016-cup-winners-cup-first-round-1963-64",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-180: Cup Winners' Cup 1963-64, first round (ties not involving British or Irish clubs, nor Cyprus): Hamburger SV v US Luxembourg 4-0 (25 Sep 1963), 3-2 (2 Oct), Hamburg 7-2. Lyon v B 1913 3-1 (9 Oct), 3-1 (16 Oct), Lyon 6-2. Olympiacos v Zaglebie Sosnowiec 2-1 (25 Sep), 0-1 (2 Oct), play-off 2-0 (date not printed), Olympiacos through. Atalanta v Sporting CP 2-0 (4 Sep), 1-3 (9 Oct), play-off Sporting 3-1 after extra time (date not printed), Sporting through. HPS v Slovan Bratislava 1-4 (15 Sep), 1-8, Slovan 12-2. MTK Budapest v Slavia Sofia 1-0 (2 Oct), 1-1, MTK 2-1. Fenerbahce v Petrolul Ploiesti 4-1 (12 Sep), 0-1, Fenerbahce 4-2. LASK v Dinamo Zagreb 1-0 (9 Oct), 0-1 (16 Oct), play-off 1-1 (date not printed), Dinamo Zagreb through on a coin toss."
+  },
+  {
+    "id": "press-1963-1218-cup-winners-cup-second-round-1963-64",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-18",
+    "effective": "1963-12-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain",
+        "germany",
+        "france",
+        "greece",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1218-cup-winners-cup-second-round-1963-64",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-180: Cup Winners' Cup 1963-64, second round (ties v British clubs not staged): Barcelona v Hamburger SV 4-4 (20 Nov 1963), 0-0 (11 Dec), play-off 18 Dec: Barcelona 2-3 Hamburger SV, Hamburg through. Lyon v Olympiacos 4-1 (20 Nov), 1-2 (4 Dec), Lyon 5-3. Motor Zwickau v MTK Budapest 1-0 (20 Nov), 0-2 (30 Nov), MTK 2-1."
+  },
+  {
+    "id": "press-1964-0408-cup-winners-cup-quarter-finals-and-semi-finals-1963-64",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-04-08",
+    "effective": "1964-04-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "france",
+        "hungary",
+        "turkey",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0408-cup-winners-cup-quarter-finals-and-semi-finals-1963-64",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-180: Cup Winners' Cup 1963-64, quarter-finals and semi-final (Sporting CP v Manchester United, a quarter-final, is v England and not staged): Hamburger SV v Lyon 1-1 (4 Mar 1964), 0-2 (18 Mar), Lyon 3-1. MTK Budapest v Fenerbahce 2-0 (27 Feb), 1-3 (6 Mar), play-off 1-0 in Rome (18 Mar), MTK through. Semi-final: Lyon v Sporting CP 0-0 (8 Apr), 1-1 (21 Apr), play-off Sporting 1-0 in Madrid (5 May), Sporting through to the final against MTK (already staged)."
+  },
+  {
+    "id": "press-1964-0923-cup-winners-cup-first-round-1964-65",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-09-23",
+    "effective": "1964-09-23",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "hungary",
+        "malta",
+        "spain",
+        "norway",
+        "finland",
+        "italy",
+        "netherlands",
+        "greece",
+        "serbia",
+        "croatia",
+        "austria",
+        "poland",
+        "germany",
+        "turkey",
+        "portugal",
+        "france",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0923-cup-winners-cup-first-round-1964-65",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-180: Cup Winners' Cup 1964-65, first round (ties v British and Irish clubs, and Cyprus, not staged): Lausanne Sports v Budapest Honved 2-0 (2 Sep 1964), 0-1 (9 Sep), Lausanne 2-1. Valletta v Zaragoza 0-3 (6 Sep), 5-1 for Zaragoza, Zaragoza 8-1. Skeid v Haka 1-0 (15 Sep), 0-2 (7 Oct), Haka 2-1. Torino v Fortuna '54 3-1 (23 Sep), 2-2 (7 Oct), Torino 5-3. AEK Athens v Dinamo Zagreb 2-0 (9 Sep), 0-3, Dinamo Zagreb 3-2. Admira-NOE Energie Wien v Legia Warsaw 1-3 (2 Sep), 0-1, Legia 4-1. Aufbau Magdeburg v Galatasaray 1-1 (9 Sep), 1-1, Galatasaray through on a coin toss. Porto v Lyon 3-0 (16 Sep), 1-0, Porto 4-0. Union Luxembourg v 1860 Munchen 0-4 (2 Sep), 0-6, 1860 10-0."
+  },
+  {
+    "id": "press-1964-1229-cup-winners-cup-second-round-1964-65",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-12-29",
+    "effective": "1964-12-29",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "bulgaria",
+        "finland",
+        "italy",
+        "romania",
+        "croatia",
+        "serbia",
+        "poland",
+        "turkey",
+        "portugal",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1229-cup-winners-cup-second-round-1964-65",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-180: Cup Winners' Cup 1964-65, second round: Slavia Sofia v Lausanne Sports 1-0 (18 Nov 1964), 1-2 (6 Dec), play-off Lausanne 3-2 (29 Dec), Lausanne through. Haka v Torino 0-1 (11 Nov), 0-5 (6 Dec), Torino 6-0. Steaua Bucuresti v Dinamo Zagreb 1-3 (9 Dec), 0-2 (16 Dec), Dinamo Zagreb 5-1. Legia Warsaw v Galatasaray 2-1 (18 Nov), 0-1 (3 Dec), play-off Legia 1-0 (10 Dec), Legia through. Porto v 1860 Munchen 0-1 (2 Dec), 1-1 (16 Dec), 1860 2-1."
+  },
+  {
+    "id": "press-1965-0505-cup-winners-cup-quarter-finals-and-semi-final-1964-65",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-05-05",
+    "effective": "1965-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "croatia",
+        "poland",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0505-cup-winners-cup-quarter-finals-and-semi-final-1964-65",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-180: Cup Winners' Cup 1964-65, quarter-finals and semi-final: Torino v Dinamo Zagreb 1-1 (3 Mar 1965), 2-1 (17 Mar), Torino 3-2. Legia Warsaw v 1860 Munchen 0-4 (3 Mar), 0-0 (17 Mar), 1860 4-0. Semi-final: Torino v 1860 Munchen 2-0 (20 Apr), 1-3 (27 Apr), play-off 0-2 (5 May), 1860 through to the final against West Ham United (already staged)."
+  },
+  {
+    "id": "press-1965-1013-cup-winners-cup-first-round-1965-66",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-10-13",
+    "effective": "1965-10-13",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "germany",
+        "luxembourg",
+        "switzerland",
+        "turkey",
+        "austria",
+        "romania",
+        "spain",
+        "serbia",
+        "malta",
+        "denmark",
+        "portugal",
+        "iceland",
+        "norway",
+        "czech-republic",
+        "france",
+        "finland",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1013-cup-winners-cup-first-round-1965-66",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-180: Cup Winners' Cup 1965-66, first round (ties v British and Irish clubs, and Cyprus, not staged): 1. FC Magdeburg v Spora Luxembourg 1-0 (22 Sep 1965), 0-2 (13 Oct), Magdeburg 3-0. Sion v Galatasaray 5-1 (15 Sep), 2-1 for Galatasaray (29 Sep), Sion 6-3. Wiener Neustadt v Stiinta Cluj 0-1 (1 Sep), 0-2 (6 Oct), Cluj 3-0. Atletico Madrid v Dinamo Zagreb 4-0 (15 Sep), 0-1 (22 Sep), Atletico 5-0. Floriana v Borussia Dortmund 1-5 (29 Sep), 0-8, Dortmund 13-1. AGF v Vitoria Setubal 2-1 (25 Aug), 2-1, AGF 4-2. KR v Rosenborg 1-3 (24 Aug), 1-3, Rosenborg 6-2. Dukla Prague v Rennes 2-0 (22 Sep), 0-0, Dukla 2-0. Reipas Lahti v Budapest Honved 2-10 (25 Aug), 0-6, Honved 16-2."
+  },
+  {
+    "id": "press-1966-0302-cup-winners-cup-second-round-and-quarter-final-1965-66",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-03-02",
+    "effective": "1966-03-02",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "germany",
+        "switzerland",
+        "romania",
+        "spain",
+        "bulgaria",
+        "norway",
+        "russia",
+        "czech-republic",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0302-cup-winners-cup-second-round-and-quarter-final-1965-66",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup"
+    ],
+    "notes": "R-180: Cup Winners' Cup 1965-66, second round and the quarter-final not v England (Honved v Liverpool and the semi-finals West Ham-Dortmund and Celtic-Liverpool are v British clubs and not staged): 1. FC Magdeburg v Sion 8-1 (17 Nov 1965), 2-2 (24 Nov), Magdeburg 10-3. Stiinta Cluj v Atletico Madrid 0-2 (17 Nov), 0-4 (15 Dec), Atletico 6-0. Borussia Dortmund v CSKA Cherveno Zname 3-0 (10 Nov), 2-4 (24 Nov), Dortmund 5-4. Rosenborg v Dynamo Kiev 1-4 (24 Oct), 0-2 (28 Oct), Dynamo Kiev 6-1. Dukla Prague v Budapest Honved 2-3 (3 Nov), 2-1 (10 Nov), 4-4, Honved through on away goals. Quarter-final: Atletico Madrid v Borussia Dortmund 1-1 (16 Feb 1966), 0-1 (2 Mar), Dortmund 2-1."
+  },
+  {
+    "id": "press-1962-1113-fairs-cup-first-round-1962-63",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-11-13",
+    "effective": "1962-11-13",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "italy",
+        "luxembourg",
+        "germany",
+        "hungary",
+        "romania",
+        "czech-republic",
+        "serbia",
+        "switzerland",
+        "portugal",
+        "croatia",
+        "france",
+        "belgium",
+        "netherlands",
+        "turkey",
+        "austria",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1113-fairs-cup-first-round-1962-63",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-180: Inter-Cities Fairs Cup 1962-63, first round (ties v British and Irish clubs not staged): Sampdoria v Aris Bonnevoie 1-0 (26 Sep 1962), 2-0 (3 Oct), Sampdoria 3-0. Viktoria Koln v Ferencvaros 4-3 (3 Oct), 1-4 (17 Oct), Ferencvaros 7-5. Petrolul Ploiesti v Spartak ZJS Brno 4-0 (3 Oct), 1-0 (10 Oct), Petrolul 5-0. Vojvodina v Leipzig XI 1-0 (3 Oct), 0-2 (17 Oct), Leipzig 2-1. Basel XI v Bayern Munich 0-3 (16 Oct), second leg not played (Basel withdrew), Bayern 6-0 as printed. Porto v Dinamo Zagreb 1-2 (3 Oct), 0-0 (17 Oct), Dinamo Zagreb 2-1. Marseille v Union Saint-Gilloise 1-0 (26 Sep), 2-4 (17 Oct), Union 4-3. Utrecht XI v Tasmania Berlin 3-2 (12 Sep), 2-1 (17 Oct), Utrecht 5-3. Altay v Roma 2-3 (26 Sep), 1-10 (7 Nov), Roma 13-3. Rapid Wien v Red Star Belgrade 1-1 (10 Oct), 0-1 (13 Nov), Red Star 2-1. Belenenses v Barcelona 1-1 (3 Oct), 1-1 (11 Oct), play-off Barcelona 3-2 (31 Oct), Barcelona through."
+  },
+  {
+    "id": "press-1962-1231-fairs-cup-second-round-1962-63",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-12-31",
+    "effective": "1962-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy",
+        "hungary",
+        "romania",
+        "germany",
+        "croatia",
+        "belgium",
+        "spain",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1231-fairs-cup-second-round-1962-63",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-180: Inter-Cities Fairs Cup 1962-63, second round (ties v British and Irish clubs not staged; the page prints no dates for these legs, so the event is dated by year): Sampdoria v Ferencvaros 1-0, 0-6, Ferencvaros 6-1. Petrolul Ploiesti v Leipzig XI 1-0 (7 Nov 1962), 0-1, play-off Petrolul 1-0, Petrolul through. Dinamo Zagreb v Union Saint-Gilloise 2-1 (7 Nov), 0-1, play-off Dinamo 3-2, Dinamo Zagreb through. Zaragoza v Roma 2-4, 2-1, Roma 5-4. Red Star Belgrade v Barcelona 3-2, 0-1, play-off Red Star 1-0, Red Star through."
+  },
+  {
+    "id": "press-1963-1030-fairs-cup-first-round-1963-64",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-10-30",
+    "effective": "1963-10-30",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "belgium",
+        "luxembourg",
+        "czech-republic",
+        "switzerland",
+        "greece",
+        "spain",
+        "italy",
+        "serbia",
+        "portugal",
+        "austria",
+        "france",
+        "germany",
+        "hungary",
+        "bulgaria",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1030-fairs-cup-first-round-1963-64",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-180: Inter-Cities Fairs Cup 1963-64, first round (ties v British and Irish clubs not staged): Aris Bonnevoie v RFC Liege 0-2 (4 Sep 1963), 0-0 (2 Oct), Liege 2-0. Spartak ZJS Brno v Servette 5-0 (2 Oct), 2-1 (16 Oct), Brno 7-1. Iraklis v Zaragoza 0-3 (8 Sep), 1-6 (9 Oct), Zaragoza 9-1. Juventus v OFK Beograd 2-1 (2 Oct), 1-2 (16 Oct), play-off Juventus 1-0 (13 Nov), Juventus through. Atletico Madrid v Porto 2-1 (2 Oct), 0-0 (9 Oct), Atletico 2-1. Rapid Wien v Racing Paris 1-0 (11 Sep), 3-2 (2 Oct), Rapid 4-2. SC Leipzig v Ujpesti Dozsa 0-0 (4 Sep), 2-3 (11 Sep), Ujpest 3-2. Steagul Rosu Brasov v Lokomotiv Plovdiv 1-3 (19 Sep), 1-2 (9 Oct), Lokomotiv 5-2 as printed (the page's figures do not agree). Hertha BSC v Roma 1-3 (16 Oct), 0-2 (30 Oct), Roma 5-1 as printed. Tresnjevka Zagreb v Belenenses 0-2 (25 Sep), 1-2 (10 Oct), Belenenses 4-1 as printed. 1. FC Koln v AA Gent 3-1 (4 Sep), 1-1 (16 Oct), Koln 4-2."
+  },
+  {
+    "id": "press-1963-1231-fairs-cup-second-round-1963-64",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-12-31",
+    "effective": "1963-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "spain",
+        "italy",
+        "austria",
+        "hungary",
+        "bulgaria",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1231-fairs-cup-second-round-1963-64",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-180: Inter-Cities Fairs Cup 1963-64, second round (ties v British and Irish clubs not staged; second-leg dates not printed in the part read): Lausanne-Sport v Zaragoza 1-2 (6 Nov 1963), 0-3, Zaragoza 5-1 as printed. Juventus v Atletico Madrid 1-0 (4 Dec), 2-1, Juventus 3-1. Rapid Wien v Valencia 0-0 (6 Nov), 2-3, Valencia 3-2. Ujpesti Dozsa v Lokomotiv Plovdiv 0-0 (20 Nov), 3-1, Ujpest 3-1. Roma v Belenenses 2-1 (4 Dec), 1-0, Roma 3-1."
+  },
+  {
+    "id": "press-1964-1008-fairs-cup-first-round-1964-65",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-10-08",
+    "effective": "1964-10-08",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "denmark",
+        "netherlands",
+        "spain",
+        "belgium",
+        "france",
+        "turkey",
+        "romania",
+        "serbia",
+        "bulgaria",
+        "switzerland",
+        "luxembourg",
+        "italy",
+        "germany",
+        "austria",
+        "czech-republic",
+        "hungary",
+        "croatia",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1008-fairs-cup-first-round-1964-65",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-180: Inter-Cities Fairs Cup 1964-65, first round (ties v British and Irish clubs not staged; legs without a printed date left blank; the page was read through a summary, so scores are unverified): KB v DOS Utrecht 3-4, 1-2, Utrecht 6-4. Valencia v RFC Liege 1-1, 1-3, Liege 4-2. Servette v Atletico Madrid 2-2, 1-6, Atletico 8-3. Real Betis v Stade Francais 1-1, 0-2, Stade Francais 3-1. Goztepe v Petrolul Ploiesti 0-1 (9 Sep 1964), 1-2 (23 Sep), Petrolul 3-1. Vojvodina v Lokomotiv Plovdiv 1-1, 1-1, play-off Lokomotiv 2-0, Lokomotiv through. Basel v Spora Luxembourg 2-0 (9 Sep), 0-1 (8 Oct), Basel 2-1. Strasbourg v Milan 2-0 (9 Sep), 0-1 (30 Sep), Strasbourg 2-1. Barcelona v Fiorentina 0-1 (23 Sep), 2-0 (7 Oct), Barcelona 2-1. Borussia Dortmund v Bordeaux 4-1, 0-2, Dortmund 4-3. NK Zagreb v GAK 3-2, 6-0, Zagreb 9-2. Aris v Roma 0-0 (16 Sep), 0-3 (30 Sep), Roma 3-0. Wiener Sport-Club v SC Leipzig 2-1, 1-0, Wiener Sport-Club 3-1. Ferencvaros v Spartak Brno 2-0 (9 Sep), 0-1 (16 Sep), Ferencvaros 2-1. Athletic Bilbao v OFK Beograd 2-2, 2-0, Bilbao 4-2. Hertha BSC v Royal Antwerp 2-1, 0-2, Antwerp 3-2. B 1913 v Stuttgart 1-3, 0-1, Stuttgart 4-1."
+  },
+  {
+    "id": "press-1964-1202-fairs-cup-second-round-1964-65",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-12-02",
+    "effective": "1964-12-02",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "belgium",
+        "netherlands",
+        "italy",
+        "france",
+        "bulgaria",
+        "romania",
+        "switzerland",
+        "croatia",
+        "hungary",
+        "austria",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1202-fairs-cup-second-round-1964-65",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-180: Inter-Cities Fairs Cup 1964-65, second round (ties v British and Irish clubs not staged; unverified summary read): DOS Utrecht v RFC Liege 0-2, 0-2, Liege 4-0. Stade Francais v Juventus 0-0 (28 Oct 1964), 0-1 (2 Dec), Juventus 1-0. Petrolul Ploiesti v Lokomotiv Plovdiv 1-0 (11 Nov), 0-2 (2 Dec), Lokomotiv 2-1. Basel v Strasbourg 0-1 (3 Nov), 2-5 (11 Nov), Strasbourg 6-2. NK Zagreb v Roma 1-1 (28 Oct), 0-1 (25 Nov), Roma 2-1. Wiener Sport-Club v Ferencvaros 1-0, 1-2, play-off Ferencvaros 2-0, Ferencvaros through. Athletic Bilbao v Royal Antwerp 2-0, 1-0, Bilbao 3-0."
+  },
+  {
+    "id": "press-1965-0310-fairs-cup-third-round-1964-65",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-03-10",
+    "effective": "1965-03-10",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "belgium",
+        "spain",
+        "italy",
+        "bulgaria",
+        "france",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0310-fairs-cup-third-round-1964-65",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-180: Inter-Cities Fairs Cup 1964-65, third round (the stage before the quarter-finals; ties v British clubs not staged; unverified summary read): RFC Liege v Atletico Madrid 1-0, 0-2, Atletico 2-1. Juventus v Lokomotiv Plovdiv 1-1 (17 Feb 1965), 1-1, play-off Juventus 2-1 after extra time, Juventus through. Strasbourg v Barcelona 0-0 (20 Jan), 2-2, play-off 0-0 after extra time, Strasbourg through on a coin toss. Roma v Ferencvaros 1-2 (10 Mar), 0-1, Ferencvaros 3-1."
+  },
+  {
+    "id": "press-1965-1110-fairs-cup-first-round-1965-66",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-11-10",
+    "effective": "1965-11-10",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "france",
+        "portugal",
+        "netherlands",
+        "spain",
+        "belgium",
+        "croatia",
+        "sweden",
+        "germany",
+        "greece",
+        "austria",
+        "italy",
+        "serbia",
+        "czech-republic",
+        "bulgaria",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1110-fairs-cup-first-round-1965-66",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup"
+    ],
+    "notes": "R-180: Inter-Cities Fairs Cup 1965-66, first round (ties v British and Irish clubs not staged; unverified summary read): Stade Francais v Porto 0-0 (14 Sep 1965), 0-1 (6 Oct), Porto 1-0. DOS Utrecht v Barcelona 0-0 (16 Sep), 1-7 (23 Oct), Barcelona 7-1. Bordeaux v Sporting CP 0-4 (22 Sep), 1-6 (6 Oct), Sporting 10-1 as printed. RFC Liege v NK Zagreb 1-0 (8 Sep), 1-2 (29 Sep), Zagreb 2-1. Daring Brussels v AIK 1-3 (23 Sep), 0-0 (19 Oct), AIK 3-1. Malmo FF v TSV 1860 Munchen 0-3 (15 Sep), 0-4 (28 Sep), 1860 7-0. PAOK v Wiener Sport-Club 2-1 (15 Sep), 0-6 (29 Sep), Wiener Sport-Club 8-2 as printed. AC Milan v Strasbourg 1-0 (22 Sep), 1-2 (27 Oct), play-off 1-1 after extra time (7 Nov), Milan through on a coin toss. Red Star Belgrade v Fiorentina 0-4 (15 Sep), 1-3 (22 Sep), Fiorentina 7-1 as printed. Spartak Brno v Lokomotiv Plovdiv 2-0 (28 Sep), 0-1 (6 Oct), Brno 2-1. US Luxembourg v 1. FC Koln 0-4 (8 Sep), 0-13 (5 Oct), Koln 17-0."
+  },
+  {
+    "id": "press-1963-0630-taca-de-portugal-final-sporting-vitoria-guimaraes-1963",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-30",
+    "effective": "1963-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0630-taca-de-portugal-final-sporting-vitoria-guimaraes-1963",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-180: Taca de Portugal final 1962-63, 30 June 1963, Estadio Nacional, Oeiras (referee Francisco Guerra, Porto): Sporting CP 4-0 Vitoria de Guimaraes (Figueiredo 25', 70'; Lucio 73'; Mascarenhas 87'). Sporting's sixth Taca. The page prints no attendance and no line-ups."
+  },
+  {
+    "id": "press-1964-0705-taca-de-portugal-final-benfica-porto-1964",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-07-05",
+    "effective": "1964-07-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0705-taca-de-portugal-final-benfica-porto-1964",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-180: Taca de Portugal final 1963-64, 5 July 1964, Estadio Nacional, Oeiras (referee Rosa Nunes, Algarve): Benfica 6-2 Porto (Jose Augusto 10', 12'; Eusebio 30' penalty; Simoes 48'; Serafim 71'; Torres 82'; Porto: Pinto 17', Baptista 70'). Benfica's 12th Taca. The page prints no attendance and no line-ups."
+  },
+  {
+    "id": "press-1965-0704-taca-de-portugal-final-benfica-vitoria-setubal-1965",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-07-04",
+    "effective": "1965-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0704-taca-de-portugal-final-benfica-vitoria-setubal-1965",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-180: Taca de Portugal final 1964-65, 4 July 1965, Estadio Nacional, Oeiras (referee Francisco Guerra, Porto): Benfica 1-3 Vitoria de Setubal (Cavem 82'; Jose Maria 8', Graca 57', Bonjour 83'). Vitoria de Setubal's first Taca. The page prints no attendance and no line-ups."
+  },
+  {
+    "id": "press-1966-0522-taca-de-portugal-final-braga-vitoria-setubal-1966",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-22",
+    "effective": "1966-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0522-taca-de-portugal-final-braga-vitoria-setubal-1966",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Ta%C3%A7a_de_Portugal"
+    ],
+    "notes": "R-180: Taca de Portugal final 1965-66, 22 May 1966, Estadio Nacional, Oeiras, 35,000 (referee Braga Barros, Leiria): Braga 1-0 Vitoria de Setubal (Perrichon 77'). Braga's first Taca. The page prints no line-ups."
+  },
+  {
+    "id": "press-1963-0523-coupe-de-france-final-replay-monaco-lyon-1963",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-05-23",
+    "effective": "1963-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0523-coupe-de-france-final-replay-monaco-lyon-1963",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Coupe_de_France"
+    ],
+    "notes": "R-180: Coupe de France final 1962-63 (referee Pierre Schwinte, both matches, Parc des Princes): Monaco 0-0 Lyon after extra time on 12 May 1963 (32,923); replay on 23 May 1963 (24,910): Monaco 2-0 Lyon (Lucien Cossou 56', Georges Casolari 84'). AS Monaco's first Coupe de France. The page prints no line-ups. The replay date 23 May is as printed; the event date in this record is the replay."
+  },
+  {
+    "id": "press-1964-0510-coupe-de-france-final-lyon-bordeaux-1964",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-05-10",
+    "effective": "1964-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0510-coupe-de-france-final-lyon-bordeaux-1964",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Coupe_de_France"
+    ],
+    "notes": "R-180: Coupe de France final 1963-64, 10 May 1964, Stade Olympique Yves-du-Manoir, Colombes, 32,777 (referee Henri Faucheux): Olympique Lyonnais 2-0 Bordeaux (Nestor Combin 11', 26'). The page prints no line-ups."
+  },
+  {
+    "id": "press-1965-0526-coupe-de-france-final-replay-rennes-sedan-1965",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-05-26",
+    "effective": "1965-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0526-coupe-de-france-final-replay-rennes-sedan-1965",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Coupe_de_France"
+    ],
+    "notes": "R-180: Coupe de France final 1964-65 (referee Michel Kitabdjian, both matches, Parc des Princes): Rennes 2-2 Sedan after extra time on 23 May 1965 (36,789; Ascencio 44', Rodighiero 61'; Marie 11', Perrin 15'); replay on 26 May 1965 (26,792): Rennes 3-1 Sedan (Rodighiero 47', 86'; Loncle 77'; Herbet 20' penalty for Sedan). Stade Rennais's first Coupe de France. The page prints no line-ups."
+  },
+  {
+    "id": "press-1966-0522-coupe-de-france-final-strasbourg-nantes-1966",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-22",
+    "effective": "1966-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0522-coupe-de-france-final-strasbourg-nantes-1966",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France"
+    ],
+    "notes": "R-180: Coupe de France final 1965-66, 22 May 1966, Parc des Princes, 36,285 (referee Jean Tricot): RC Strasbourg 1-0 Nantes (Sbaiz 51'). The page prints no line-ups."
+  },
+  {
+    "id": "press-1966-0505-cup-winners-cup-final-borussia-dortmund-liverpool-1966",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-05",
+    "effective": "1966-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0505-cup-winners-cup-final-borussia-dortmund-liverpool-1966",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_European_Cup_Winners%27_Cup_final"
+    ],
+    "notes": "R-180: Cup Winners' Cup final, 5 May 1966, 19:30, Hampden Park, Glasgow, 41,657, referee Pierre Schwinte (France; assistants Michel Kitabdjian and Robert Helies): Borussia Dortmund 2-1 Liverpool after extra time (Held 61', Libuda 107'; Hunt 68'). Dortmund (manager Willi Multhaup; Wolfgang Paul captain): Hans Tilkowski; Wolfgang Paul; Gerhard Cyliax; Rudi Assauer; Theodor Redder; Dieter Kurrat; Wilhelm Sturm; Aki Schmidt; Reinhard Libuda; Sigfried Held; Lothar Emmerich. Liverpool (manager Bill Shankly; Ron Yeats captain): Tommy Lawrence; Chris Lawler; Ron Yeats; Gerry Byrne; Tommy Smith; Ian Callaghan; Gordon Milne; Willie Stevenson; Peter Thompson; Roger Hunt; Ian St John."
   }
 ]
