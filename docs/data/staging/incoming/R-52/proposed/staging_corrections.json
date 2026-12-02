@@ -1,0 +1,24 @@
+[
+  {
+    "kind": "person",
+    "id": "federico-crocker-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1889-07-08",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Federico_Crocker"
+    ],
+    "notes": "R-52: pl Wikipedia: born 8 Jul 1889 in Montevideo, Dublin (Montevideo), Uruguay 2 caps (debut 4 Oct 1908 v Argentina in Buenos Aires, 1-0; 29 May 1910 v Chile) - matches the staged Uruguay back v Argentina 4 Oct 1908."
+  },
+  {
+    "kind": "person",
+    "id": "federico-crocker-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://pl.wikipedia.org/wiki/Federico_Crocker"
+    ],
+    "notes": "R-52: sourced birth."
+  }
+]
