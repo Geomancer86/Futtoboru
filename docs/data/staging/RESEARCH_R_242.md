@@ -30,3 +30,25 @@ All 16 tables: W+D+L = 38 (Premier League) or 46; points = 3W+D less printed ded
 1. Scotland, Wales and Ireland 1998-2002 (Scottish Premier League, Old Firm, Scottish Cup finals, internationals).
 2. English clubs' remaining European ties 1998-2002 (Arsenal, Newcastle, Ipswich, Aston Villa, Leicester, Tottenham) with per-leg scores and England's Euro 2000 non-England matches.
 3. Grounds of the period: Reebok, Pride Park, Stadium of Light, Millennium Stadium, McAlpine (not staged here; `ground` ids reused from core/staging).
+
+## Fold (R-242, 2026-12-02)
+- `incoming/R-242/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 95 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 130 new, 0 identical, 12 differing, 0 squads unioned
+- `seasons/1998-99/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1999-2000/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2000-01/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2001-02/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `allan-nielsen-1971` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `boudewijn-zenden-1976` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `espen-baardsen-1977` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jaap-stam-1972` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-floyd-hasselbaink-1972` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `matt-elliott-1968` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `quinton-fortune-1977` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `robert-pires-1973` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ronny-johnsen-1969` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `silvio-maric-1975` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `slavisa-jokanovic-1968` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `thierry-henry-1977` differs from the top-level record (top-level kept, sources/notes merged)

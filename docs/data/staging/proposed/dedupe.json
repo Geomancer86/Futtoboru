@@ -7467,5 +7467,401 @@
       "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup"
     ],
     "notes": "R-241: the same club (Palmeiras) men printed as 'Chiqui Arce' and 'Francisco Arce' on different pages of the same seasons; not merged without a page that says they are one man."
+  },
+  {
+    "keep": "willie-maley-1868",
+    "drop": "willie-maley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season",
+      "https://en.wikipedia.org/wiki/Willie_Maley"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1868-04-25 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "sergio-vazquez-1965",
+    "drop": "sergio-vazquez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1993_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1965-11-23 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "christian-bassedas-1973",
+    "drop": "christian-bassedas-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1973-02-16 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "juninho-paulista-1973",
+    "drop": "juninho-paulista-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1994_Copa_Libertadores"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1973-02-22 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ilija-najdoski-1964",
+    "drop": "ilija-najdoski-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Ilija_Najdoski"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1964-03-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "sinisa-mihajlovic-1969",
+    "drop": "sinisa-mihajlovic-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Sini%C5%A1a_Mihajlovi%C4%87"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1969-02-20 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "vlada-stosic-1965",
+    "drop": "vlada-stosic-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Vlada_Sto%C5%A1i%C4%87"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1965-01-31 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "vladimir-jugovic-1969",
+    "drop": "vladimir-jugovic-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Vladimir_Jugovi%C4%87"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1969-08-30 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "albert-ferrer-1970",
+    "drop": "albert-ferrer-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Albert_Ferrer"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1970-06-06 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "guillermo-amor-1967",
+    "drop": "guillermo-amor-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Guillermo_Amor"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1967-12-04 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "pep-guardiola-1971",
+    "drop": "pep-guardiola-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Pep_Guardiola"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1971-01-18 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "txiki-begiristain-1964",
+    "drop": "txiki-begiristain-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Txiki_Begiristain"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1964-08-12 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "hristo-stoichkov-1966",
+    "drop": "hristo-stoichkov-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Hristo_Stoichkov"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1966-02-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jon-andoni-goikoetxea-1965",
+    "drop": "jon-andoni-goikoetxea-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Jon_Andoni_Goikoetxea"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1965-10-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "miguel-angel-nadal-1966",
+    "drop": "miguel-angel-nadal-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1992_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Miguel_%C3%81ngel_Nadal"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1966-07-28 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "sebastiano-rossi-1964",
+    "drop": "sebastiano-rossi-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1964-07-20 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "christian-panucci-1973",
+    "drop": "christian-panucci-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1973-04-12 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "demetrio-albertini-1971",
+    "drop": "demetrio-albertini-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1971-08-23 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "marcel-desailly-1968",
+    "drop": "marcel-desailly-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1993_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1968-09-07 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "zvonimir-boban-1968",
+    "drop": "zvonimir-boban-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+      "https://en.wikipedia.org/wiki/Zvonimir_Boban"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1968-10-08 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "matias-almeyda-1973",
+    "drop": "matias-almeyda-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1973-12-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "hernan-crespo-1975",
+    "drop": "hernan-crespo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1975-07-05 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "marcelo-gallardo-1976",
+    "drop": "marcelo-gallardo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1996_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1976-01-18 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "nwankwo-kanu-1976",
+    "drop": "nwankwo-kanu-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1995_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1976-08-01 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "taribo-west-1974",
+    "drop": "taribo-west-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1998_UEFA_Cup_final",
+      "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_squads"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1974-03-26 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "cesar-sampaio-1968",
+    "drop": "cesar-sampaio-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1968-03-31 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "danilo-aceval-1975",
+    "drop": "danilo-aceval-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1975-09-15 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "danny-higginbotham-1978",
+    "drop": "danny-higginbotham-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1978-12-29 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "jaap-stam-1972",
+    "drop": "jaap-stam-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1972-07-17 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "julio-cesar-enciso-1974",
+    "drop": "julio-cesar-enciso-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1974-08-05 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "massimo-taibi-1970",
+    "drop": "massimo-taibi-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1970-02-18 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "miguel-angel-benitez-1970",
+    "drop": "miguel-angel-benitez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1970-05-19 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "mikael-silvestre-1977",
+    "drop": "mikael-silvestre-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1977-08-09 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "owen-hargreaves-1981",
+    "drop": "owen-hargreaves-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2001_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1981-01-20 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "quinton-fortune-1977",
+    "drop": "quinton-fortune-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1977-05-21 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "ronnie-wallwork-1977",
+    "drop": "ronnie-wallwork-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Intercontinental_Cup",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1977-09-10 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]
