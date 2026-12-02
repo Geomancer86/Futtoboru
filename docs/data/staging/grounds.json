@@ -3206,5 +3206,36 @@
       "https://en.wikipedia.org/wiki/US_Tourcoing"
     ],
     "notes": "R-100: Opening year, capacity and ownership not given."
+  },
+  {
+    "id": "windsor-park",
+    "name": "Windsor Park",
+    "opened": 1905,
+    "description": "Linfield's ground in south Belfast, opened with a friendly on 29 August 1905 (Linfield 0-0 Distillery) and a first competitive match on 2 September 1905 (1-0 v Glentoran). Linfield own the land and the IFA runs the stadium. Hosted Irish Cup finals (1909, 1917, 1921) and the 1906 league play-off between Cliftonville and Distillery.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Windsor_Park",
+      "https://en.wikipedia.org/wiki/Linfield_F.C."
+    ],
+    "notes": "R-102: replaces the Balmoral/Myrtlefield note in balmoral-linfield. The Windsor Park page says the opening match was v Glentoran; the Linfield page says friendly v Distillery 29 Aug 1905 then Glentoran 2 Sep. Capacity and rent in 1905 not found (modern 18,434)."
+  },
+  {
+    "id": "mourneview-park",
+    "name": "Mourneview Park",
+    "opened": 1895,
+    "description": "Glenavon's ground in Lurgan, County Armagh, the club's home 'since 1895' per its Wikipedia page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glenavon_F.C."
+    ],
+    "notes": "R-102: opening day, capacity and landlord not given."
+  },
+  {
+    "id": "shelbourne-park",
+    "name": "Shelbourne Park",
+    "opened": 1913,
+    "description": "Shelbourne's ground at Ringsend, Dublin, from 1913 until 1949, after the Shelbourne Sports Company (1912) failed to build a 25,000-capacity stadium.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shelbourne_F.C."
+    ],
+    "notes": "R-102: year only; capacity and landlord not found. Havelock Square (earlier ground) already staged."
   }
 ]

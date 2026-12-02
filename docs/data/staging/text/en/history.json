@@ -3458,6 +3458,49 @@
       "sources": [
         "https://fr.wikipedia.org/wiki/Olympique_de_Cette"
       ]
+    },
+    "glenavon": {
+      "hook": "A Lurgan side that went from the Irish Junior League to the top flight in 1911.",
+      "history": [
+        "Glenavon were formed in Lurgan in November 1889 and played at Mourneview Park from 1895. They won the Mid-Ulster Cup and the Irish Junior Cup in 1897-98 and the Irish Junior League in 1907-08 and 1910-11.",
+        "In 1911 the Irish Junior League champions took Bohemians' place in the Irish League, the first league club from a town rather than a city. They finished last in 1911-12 but stayed, and reached the 1920-21 Irish Cup final, which they lost 0-2 to Glentoran after Shelbourne refused to replay a semi-final in Belfast."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Glenavon_F.C.",
+        "https://en.wikipedia.org/wiki/1911%E2%80%9312_Irish_League",
+        "https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup"
+      ]
+    },
+    "tritonville": {
+      "hook": "A Sandymount side that spent a single, painful season among the Irish League's ten.",
+      "history": [
+        "Tritonville were a Dublin club from Sandymount, 'the Red and Blues', whose games on GAA-used grounds drew criticism from the Belfast-based IFA. They reached the 1901-02 Leinster Senior Cup final, losing to Bohemians.",
+        "Elected to the Irish League with Bohemians in 1912, they finished last of ten in 1912-13, winning two games and losing fifteen, and were relegated. They also reached the 1912-13 Irish Cup semi-final, where Linfield beat them 4-1."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tritonville_F.C.",
+        "https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_League",
+        "https://en.wikipedia.org/wiki/1912%E2%80%9313_Irish_Cup"
+      ]
+    },
+    "st-jamess-gate": {
+      "hook": "The Guinness brewery team that won the first League of Ireland title.",
+      "history": [
+        "St James's Gate began in 1902 as the works side of the Guinness brewery in Dublin; Dr John Lumsden, the brewery's medical officer, was the prime mover. They first played at Bellevue Lodge by the Grand Canal.",
+        "They won the Leinster Senior League and Irish Intermediate Cup in 1909-10, and in 1919-20 four trophies including the Leinster Senior Cup. They were one of only two clubs that stayed in the chaotic 1911-12 Irish Cup, and in 1921 were founder members and first champions of the League of Ireland."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_James%27s_Gate_F.C."
+      ]
+    },
+    "kosb-belfast": {
+      "hook": "A regimental side that spent one season in the Irish League with no ground of its own.",
+      "history": [
+        "The King's Own Scottish Borderers, stationed in Belfast, took the place of Ulster in the Irish League for 1903-04. With no home ground they played every match away, lost twelve of fourteen and finished last with three points. They never returned."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1903%E2%80%9304_Irish_League"
+      ]
     }
   },
   "person": {
@@ -3614,6 +3657,18 @@
       "bio": "Gottfried Fuchs, born in Karlsruhe on 3 May 1889, was a centre-forward of Karlsruher FV who won the 1910 German title. On 1 July 1912 he scored ten goals in Germany's 16-0 win over Russia at the Stockholm Olympics, a record that stood until 2001. A German Jew, he was erased from the DFB's records between 1933 and 1945, left Germany in 1937 and died in Westmount, Quebec, on 25 February 1972.",
       "sources": [
         "https://en.wikipedia.org/wiki/Gottfried_Fuchs"
+      ]
+    },
+    "robert-richey-1865": {
+      "bio": "The first president of the Football Association of Ireland, elected when it was founded in Dublin on 2 September 1921 after the Leinster FA broke from the Irish FA.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
+      ]
+    },
+    "jack-ryder-1865": {
+      "bio": "The first general secretary of the Football Association of Ireland from 1921 until his death in November 1935, and its first full-time secretary from 1928.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
       ]
     }
   }

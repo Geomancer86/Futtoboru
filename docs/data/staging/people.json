@@ -51164,7 +51164,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Irish_Football_Association"
     ],
-    "notes": "Birth not found (1865 placeholder, Burnley precedent). IFA president 1909-12."
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). IFA president 1909-12. Alexander H. Thompson, IFA president 1909-12 (from the IFA page via the staged press-1911-ireland-joins-fifa note). Birth unknown."
   },
   {
     "id": "hugh-hegan-1865",
@@ -51176,7 +51176,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Irish_Football_Association"
     ],
-    "notes": "Birth not found (1865 placeholder, Burnley precedent). IFA president 1912-14."
+    "notes": "Birth not found (1865 placeholder, Burnley precedent). IFA president 1912-14. Hugh Hegan, IFA president 1912-14 (IFA page via the staged press-1911-ireland-joins-fifa note). Birth unknown."
   },
   {
     "id": "ted-robbins-1865",
@@ -95290,5 +95290,53 @@
       "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_football_en_1914"
     ],
     "notes": "R-100: Born year unknown (1865 placeholder, Burnley precedent). Union athlétique intergadzarique; in the 1914 list. No birth looked up."
+  },
+  {
+    "id": "robert-richey-1865",
+    "firstName": "Robert",
+    "lastName": "Richey",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
+    ],
+    "notes": "First president of the FAI, elected 2 September 1921. No birth found (1865 placeholder); his Wikipedia page 404s."
+  },
+  {
+    "id": "jack-ryder-1865",
+    "firstName": "Jack",
+    "lastName": "Ryder",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
+    ],
+    "notes": "First general secretary of the FAI 1921-35 (first full-time from 1928), died November 1935. Wikidata's Jack Ryder (b. 1889-08-08) is an Australian cricketer, not him; birth unknown (placeholder)."
+  },
+  {
+    "id": "dudley-hussey-1865",
+    "firstName": "Dudley",
+    "lastName": "Hussey",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leinster_Football_Association"
+    ],
+    "notes": "Dudley T. Hussey of Bohemians, first honorary secretary of the Leinster FA from 27 October 1892. Birth unknown (placeholder)."
+  },
+  {
+    "id": "john-lumsden-1865",
+    "firstName": "John",
+    "lastName": "Lumsden",
+    "born": "1865",
+    "country": "ireland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James%27s_Gate_F.C."
+    ],
+    "notes": "Dr John Lumsden, Guinness brewery medical officer, prime mover of St James's Gate F.C. (1902). Wikidata Q6245525 'John Lumsden, Irish physician' b. 1869-11-14 is probably him but was not tied to a Wikipedia article here, so not used."
   }
 ]

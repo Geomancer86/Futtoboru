@@ -387,3 +387,4 @@
 - 2026-12-02 · MERGE · MD-01h @ b9678cf4 · captain + trainer at half time (change of ends) and the whistle ("At the whistle" block on the result: ticker flips to the report at 90), player's club only; hash-picked, results unchanged (`MatchVoicesBenchTests`). Batch: guards + sweep + voices tests green.
 - 2026-12-02 · MERGE · R-100 @ 7f0d27b8, folded · France 1894-1914; validate 0 errors. CLAIM R-103 South America 1921-25. Queued R-104.
 - 2026-12-02 · CLAIM · ws/MD-01i, ws/RET-02f.
+- 2026-12-02 · MERGE · R-102 @ f3fd2d5d, folded · Ireland 1900-20 + 1921 split; validate 0 errors. CLAIM R-104 interwar England 1920-23. Queued R-105.

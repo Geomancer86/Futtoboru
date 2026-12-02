@@ -38,3 +38,15 @@ Began 1911-12 as the New Irish Cup (Belfast Celtic 2-0 Glentoran, 20 Apr 1912), 
 1. Leinster Senior Cup, Leinster Senior League and Irish Intermediate Cup winners 1900-21 and the League of Ireland 1921-22 first season (clubs, grounds, squads).
 2. Irish internationals 1900-14 as squad entries for Linfield/Distillery/Cliftonville/Glentoran/Belfast Celtic 1900-01..1914-15 (needs season folders; clubs from R-67/R-79 cap notes).
 3. Belfast Charity Cup, City Cup, Belfast and District League 1915-19 tables from nifootball.blogspot.com.
+
+## Fold (R-102, 2026-12-02)
+- `incoming/R-102/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 53 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 4 new, 0 identical, 2 differing, 0 squads unioned
+- `proposed/officials.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `alexander-h-thompson-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hugh-hegan-1865` differs from the top-level record (top-level kept, sources/notes merged)
