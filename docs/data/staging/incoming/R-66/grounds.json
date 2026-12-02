@@ -1,0 +1,74 @@
+[
+  {
+    "id": "pittodrie",
+    "name": "Pittodrie",
+    "description": "Aberdeen, first used by the old Aberdeen FC in 1899 and taken over by the 1903 merged club (first match 15 Aug 1903, about 8,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberdeen_F.C."
+    ],
+    "notes": "R-66: opening date and capacity not given on the page."
+  },
+  {
+    "id": "broomfield-park",
+    "name": "Broomfield Park",
+    "description": "Airdrieonians' ground 1892-1994.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(1878)"
+    ],
+    "notes": "R-66: opening date and capacity not given on the page."
+  },
+  {
+    "id": "north-end-park-cowdenbeath",
+    "name": "North End Park (Cowdenbeath)",
+    "description": "Cowdenbeath's ground from 1888 until Central Park in 1917.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
+    ],
+    "notes": "R-66: opening date and capacity not given on the page."
+  },
+  {
+    "id": "east-end-park",
+    "name": "East End Park",
+    "description": "Dunfermline Athletic's ground from 1885 (the first pitch slightly west of today's stadium).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dunfermline_Athletic_F.C."
+    ],
+    "notes": "R-66: opening date and capacity not given on the page."
+  },
+  {
+    "id": "recreation-park-lochgelly",
+    "name": "Recreation Park (Lochgelly)",
+    "description": "Lochgelly United's ground from 1910 (Schools Park, then Reids Park 1901-10 before it).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lochgelly_United_F.C."
+    ],
+    "notes": "R-66: opening date and capacity not given on the page."
+  },
+  {
+    "id": "burngrange-park",
+    "name": "Burngrange Park",
+    "description": "West Calder's ground, fenced in 1888.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Calder_F.C."
+    ],
+    "notes": "R-66: opening date and capacity not given on the page."
+  },
+  {
+    "id": "old-public-park-wishaw",
+    "name": "Old Public Park (Wishaw)",
+    "description": "Wishaw Thistle's ground 1888-1900, about 5,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wishaw_Thistle_F.C."
+    ],
+    "notes": "R-66: opening date and capacity not given on the page."
+  },
+  {
+    "id": "telford-street-park",
+    "name": "Telford Street Park",
+    "description": "Inverness Caledonian's ground beside the Caledonian Canal.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inverness_Caledonian_F.C."
+    ],
+    "notes": "R-66: opening date and capacity not given on the page."
+  }
+]

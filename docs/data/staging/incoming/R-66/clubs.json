@@ -1,0 +1,86 @@
+[
+  {
+    "id": "aberdeen",
+    "name": "Aberdeen",
+    "fullName": "Aberdeen Football Club",
+    "founded": 1903,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberdeen_F.C."
+    ],
+    "notes": "R-66: formed 14 April 1903 by the merger of Aberdeen (1881), Victoria United and Orion. Pittodrie (first used by the old Aberdeen in 1899; first match of the new club 15 Aug 1903, 1-1 v Stenhousemuir, about 8,000), rented until bought in 1920. First season 1903-04: Aberdeenshire Cup, third in the Northern League; elected to Division Two for 1904, then to the enlarged First Division. 1903-04 white shirts; black and gold stripes from 1904-05 (The Wasps, The Black and Golds; The Dons by 1913). The 5 May 1902 match staged under this id is the old Aberdeen FC (1881), the club the merger continued."
+  },
+  {
+    "id": "cowdenbeath",
+    "name": "Cowdenbeath",
+    "fullName": "Cowdenbeath Football Club",
+    "founded": 1881,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
+    ],
+    "notes": "R-66: official founding 1881 (a club historian argues 1882, a merger of Cowdenbeath Rangers and Raith Rovers). North End Park from 1888; Central Park from 1917. Admitted to Scottish League Division Two in 1905; Division Two winners 1913-14 and 1914-15 but not promoted. Nicknames The Blue Brazil, The Miners."
+  },
+  {
+    "id": "dunfermline-athletic",
+    "name": "Dunfermline Athletic",
+    "fullName": "Dunfermline Athletic Football Club",
+    "founded": 1885,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dunfermline_Athletic_F.C."
+    ],
+    "notes": "R-66: founded 2 June 1885 after a membership dispute split members from Dunfermline Cricket Club. East End Park from the start (the first pitch slightly west of the present one). Maroon shirts 1885-1901, blue 1901-09, black and white stripes from 1909; turned professional 1899; joined Division Two of the Scottish League for 1912-13. Nickname The Pars."
+  },
+  {
+    "id": "lochgelly-united",
+    "name": "Lochgelly United",
+    "fullName": "Lochgelly United Football Club",
+    "founded": 1890,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lochgelly_United_F.C."
+    ],
+    "notes": "R-66: founded 1890 by the merger of Lochgelly Athletic (1886) and Fifeshire Hibernian (1889). Schools Park, then Reids Park 1901-10, Recreation Park from 1910. Scottish League Division Two 1914-15 and 1921-24; wound up 1928. Nickname The Happylanders; black and gold hoops from 1899."
+  },
+  {
+    "id": "west-calder",
+    "name": "West Calder",
+    "fullName": "West Calder Football Club",
+    "founded": 1878,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Calder_F.C."
+    ],
+    "notes": "R-66: founded 1878, Burngrange Park (fenced 1888). Scottish Cup quarter-finalists 1881-82 (lost 5-2 to Cartvale); King Cup finalists 1897-98 and 1898-99. Merged with Mossend Swifts in May 1903 to form West Calder Swifts."
+  },
+  {
+    "id": "wishaw-thistle",
+    "name": "Wishaw Thistle",
+    "fullName": "Wishaw Thistle Football Club",
+    "founded": 1884,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wishaw_Thistle_F.C."
+    ],
+    "notes": "R-66: founded 1884 as a junior club (Scottish Junior Cup 1887-88), senior from 1888-89. Old Public Park from 1888 (about 5,000), lost to a new road in 1900. Scottish Football Alliance winners 1894-95 and 1895-96; lost the 1896 vote to join the Scottish League. Wound up 1900 (replaced by Wishaw United)."
+  },
+  {
+    "id": "inverness-caledonian",
+    "name": "Inverness Caledonian",
+    "fullName": "Inverness Caledonian Football Club",
+    "founded": 1885,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inverness_Caledonian_F.C."
+    ],
+    "notes": "R-66: the original club (not the 1994 Caledonian Thistle). Founded 1885, Telford Street Park beside the Caledonian Canal; founder member of the Highland League in 1893; first of its 18 titles 1895-96. Merged with Inverness Thistle in 1994."
+  }
+]

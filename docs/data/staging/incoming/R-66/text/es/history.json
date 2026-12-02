@@ -1,0 +1,84 @@
+{
+  "club": {
+    "aberdeen": {
+      "hook": "Una fusion de tres clubes de la ciudad en 1903 que hizo de Pittodrie su casa.",
+      "history": [
+        "El Aberdeen Football Club se formó el 14 de abril de 1903 al fusionarse el viejo Aberdeen (fundado en 1881), el Victoria United y el Orion. El nuevo club se quedó con Pittodrie, que el viejo Aberdeen usó por primera vez en 1899, y lo alquiló hasta comprarlo en 1920.",
+        "El primer partido allí fue el 15 de agosto de 1903, empate 1-1 con el Stenhousemuir ante unos 8.000 espectadores. Ganó la Aberdeenshire Cup, fue tercero en la Northern League y entró en la Segunda División de la Liga escocesa en 1904. Vestía de blanco la primera temporada y de rayas negras y doradas desde 1904-05."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aberdeen_F.C."
+      ]
+    },
+    "airdrieonians": {
+      "hook": "El club de Lanarkshire que nació como Excelsior y jugó un siglo en Broomfield Park.",
+      "history": [
+        "El Airdrieonians nació en 1878 como Excelsior y adoptó su nombre en 1881. Se mudó a Broomfield Park en 1892 y entró en la Liga escocesa en 1894.",
+        "Ganó la Segunda División en 1902-03. El club original desapareció el 1 de mayo de 2002."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(1878)"
+      ]
+    },
+    "cowdenbeath": {
+      "hook": "Un club minero de Fife que esperó hasta 1905 para entrar en la Liga.",
+      "history": [
+        "El Cowdenbeath fija su origen en 1881, aunque un historiador del club propone 1882. Jugó en North End Park desde 1888 y se pasó a Central Park en 1917.",
+        "Entró en la Segunda División de la Liga escocesa en 1905 y la ganó en 1913-14 y 1914-15 sin ascender."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
+      ]
+    },
+    "dunfermline-athletic": {
+      "hook": "Un club de Fife nacido de una disputa en el club de cricket de la ciudad: los Pars.",
+      "history": [
+        "El Dunfermline Athletic se fundó el 2 de junio de 1885 tras una disputa de socios que separó a un grupo del Dunfermline Cricket Club. Juega en East End Park desde el principio, en un campo algo más al oeste del actual.",
+        "Se hizo profesional en 1899 y entró en la Segunda División de la Liga en 1912-13. Sus camisetas fueron granates hasta 1901, azules hasta 1909 y de rayas blancas y negras después."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dunfermline_Athletic_F.C."
+      ]
+    },
+    "lochgelly-united": {
+      "hook": "Un club minero de Fife formado en 1890 con dos más pequeños.",
+      "history": [
+        "El Lochgelly United nació en 1890 de la fusión del Lochgelly Athletic (1886) y el Fifeshire Hibernian (1889). Jugó en Schools Park, en Reids Park de 1901 a 1910 y después en Recreation Park.",
+        "Entró en la Liga escocesa solo en 1914 y se disolvió en 1928."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lochgelly_United_F.C."
+      ]
+    },
+    "west-calder": {
+      "hook": "Un club de West Lothian que llegó a cuartos de la Scottish Cup en 1881-82 y se fusionó en 1903.",
+      "history": [
+        "El West Calder se fundó en 1878 y jugó en Burngrange Park. Su mejor Copa escocesa acabó en cuartos en 1881-82, con derrota 5-2 ante el Cartvale, y perdió la final de la King Cup en 1897-98 y 1898-99.",
+        "Los problemas de dinero y la pérdida de jugadores llevaron a la fusión con el Mossend Swifts en mayo de 1903, que formó el West Calder Swifts."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/West_Calder_F.C."
+      ]
+    },
+    "wishaw-thistle": {
+      "hook": "Un equipo junior de Lanarkshire que se hizo senior en 1888 y ganó dos veces la Alliance.",
+      "history": [
+        "El Wishaw Thistle nació en 1884 como club junior y ganó la Scottish Junior Cup en 1887-88. Pasó a senior en 1888-89 y jugó en el Old Public Park hasta que una carretera nueva se lo llevó en 1900.",
+        "Ganó la Scottish Football Alliance en 1894-95 y 1895-96, pero perdió en 1896 la votación para entrar en la Liga y se disolvió en 1900."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wishaw_Thistle_F.C."
+      ]
+    },
+    "inverness-caledonian": {
+      "hook": "Los grandes de la Highland League en Telford Street, una mitad del actual Caledonian Thistle.",
+      "history": [
+        "El Inverness Caledonian se fundó en 1885 y jugó en Telford Street Park, junto al canal Caledonian. Fue socio fundador de la Highland League en 1893 y ganó su primer título en 1895-96.",
+        "Ganó 18 títulos en total, el último en 1987-88, y se fusionó con el Inverness Thistle en 1994."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inverness_Caledonian_F.C."
+      ]
+    }
+  }
+}
