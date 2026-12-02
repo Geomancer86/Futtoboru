@@ -50864,11 +50864,12 @@
     "id": "edouard-de-laveleye-1865",
     "firstName": "Edouard",
     "lastName": "de Laveleye",
-    "born": "1865",
+    "born": "1854-10-22",
     "country": "belgium",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/History_of_FIFA"
+      "https://en.wikipedia.org/wiki/History_of_FIFA",
+      "https://en.wikipedia.org/wiki/%C3%89douard_de_Laveleye"
     ],
     "notes": "Birth not found (1865 placeholder, Burnley precedent). Baron; FIFA's first honorary member, credited with the FA's entry in 1905."
   },
@@ -93595,5 +93596,689 @@
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_German_football_championship"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Centre-forward of SpVgg Fuerth in the 1914 final; scored in the 104th minute. Nationality assumed from the Hungarian first-name spelling (Frigyes = Frederick)."
+  },
+  {
+    "id": "alfred-verdyck-1882",
+    "firstName": "Alfred",
+    "lastName": "Verdyck",
+    "born": "1882-05-07",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfred_Verdyck"
+    ],
+    "notes": "R-96: Goalkeeper of Antwerp FC; in the XI of Belgium's first official match (1 May 1904). Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "albert-friling-1879",
+    "firstName": "Albert",
+    "lastName": "Friling",
+    "born": "1879-02-26",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Friling"
+    ],
+    "notes": "R-96: Beerschot A.C.; in the XI of 1 May 1904. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "edgard-poelmans-1883",
+    "firstName": "Edgard",
+    "lastName": "Poelmans",
+    "born": "1883-07-13",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgard_Poelmans"
+    ],
+    "notes": "R-96: Union Saint-Gilloise; in the XI of 1 May 1904, own goal v England amateurs 4 Mar 1911, scored v Netherlands 1909. Wikidata carries two birth values (1883-07-13 and 1884-01-01); the first used. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "guillaume-vanden-eynde-1884",
+    "firstName": "Guillaume",
+    "lastName": "Vanden Eynde",
+    "born": "1884",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Guillaume_Van_Den_Eynde"
+    ],
+    "notes": "R-96: Union Saint-Gilloise; in the XI of 1 May 1904 (fr: Vanden Eynde; en title Van Den Eynde) and scored v Netherlands 1906. Wikidata gives 1 Jan 1884, a year-only placeholder, so the year is kept. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "charles-cambier-1884",
+    "firstName": "Charles",
+    "lastName": "Cambier",
+    "born": "1884-01-05",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Cambier"
+    ],
+    "notes": "R-96: Bruges side (fr XI table: KV Brugge; the fr Belgium 1904 page: FC Brugeois); in the XI of 1 May 1904, scored v Netherlands 13 May 1906 and v France 1907. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "camille-van-hoorden-1879",
+    "firstName": "Camille",
+    "lastName": "Van Hoorden",
+    "born": "1879-02-15",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Camille_Van_Hoorden"
+    ],
+    "notes": "R-96: Racing Club de Bruxelles; captain on 1 May 1904, scored v France 1905, 1906 and 1909. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "maurice-tobias-1886",
+    "firstName": "Maurice",
+    "lastName": "Tobias",
+    "born": "1886",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Max_Tobias"
+    ],
+    "notes": "R-96: Union Saint-Gilloise; in the XI of 1 May 1904 as Maurice Tobias (fr page). The en/Wikidata page is titled Max Tobias (born 1886, Jan 1 placeholder, so year kept); assumed to be the same man, unsure. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "alexandre-wigand-1880",
+    "firstName": "Alexandre",
+    "lastName": "Wigand",
+    "born": "1880",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexandre_Wigand"
+    ],
+    "notes": "R-96: Union Saint-Gilloise; in the XI of 1 May 1904. Wikidata gives 1 Jan 1880, a year-only placeholder. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "georges-queritet-1882",
+    "firstName": "Georges",
+    "lastName": "Quéritet",
+    "born": "1882-04-06",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Georges_Qu%C3%A9ritet"
+    ],
+    "notes": "R-96: Racing Club de Bruxelles; scored twice on 1 May 1904 (Belgium 3-3 France). Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "pierre-joseph-destrebecq-1881",
+    "firstName": "Pierre-Joseph",
+    "lastName": "Destrebecq",
+    "born": "1881-06-18",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pierre-Joseph_Destrebecq"
+    ],
+    "notes": "R-96: Union Saint-Gilloise; scored v France 1904, three v France 1905 and v Netherlands 1906. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "charles-vanderstappen-1884",
+    "firstName": "Charles",
+    "lastName": "Vanderstappen",
+    "born": "1884-03-28",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Vanderstappen"
+    ],
+    "notes": "R-96: Union Saint-Gilloise; in the XI of 1 May 1904. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "rene-feye-1881",
+    "firstName": "René",
+    "lastName": "Feye",
+    "born": "1881-08-07",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ren%C3%A9_Feye"
+    ],
+    "notes": "R-96: Racing Club de Bruxelles; scored v France 1906 and v Netherlands 1907. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "marcel-feye-1883",
+    "firstName": "Marcel",
+    "lastName": "Feye",
+    "born": "1883-03-08",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcel_Feye"
+    ],
+    "notes": "R-96: Goalkeeper of Racing Club de Bruxelles named in the fr Belgium 1904 page list. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "robert-de-veen-1886",
+    "firstName": "Robert",
+    "lastName": "De Veen",
+    "born": "1886-03-25",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_De_Veen"
+    ],
+    "notes": "R-96: Scorer of 1906-1911 (v France, England amateurs, Netherlands). Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "hector-goetinck-1886",
+    "firstName": "Hector",
+    "lastName": "Goetinck",
+    "born": "1886-03-05",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hector_Goetinck"
+    ],
+    "notes": "R-96: Scored v Netherlands 1906 and 1907. Wikidata has two items for him (1886-03-05 and 1887-03-05); the first used. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "maurice-vertongen-1886",
+    "firstName": "Maurice",
+    "lastName": "Vertongen",
+    "born": "1886-05-07",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maurice_Vertongen"
+    ],
+    "notes": "R-96: Scored v Netherlands 29 Mar 1908. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "desire-paternoster-1887",
+    "firstName": "Désiré",
+    "lastName": "Paternoster",
+    "born": "1887-01-21",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/D%C3%A9sir%C3%A9_Paternoster"
+    ],
+    "notes": "R-96: Scored v Netherlands 1911 and v England amateurs 1910. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "alphonse-six-1890",
+    "firstName": "Alphonse",
+    "lastName": "Six",
+    "born": "1890",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alphonse_Six"
+    ],
+    "notes": "R-96: Scored v Netherlands 1910, 1911 and v France 1910. Wikidata gives 1 Jan 1890, a year-only placeholder. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "fernand-nisot-1895",
+    "firstName": "Fernand",
+    "lastName": "Nisot",
+    "born": "1895-04-11",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernand_Nisot"
+    ],
+    "notes": "R-96: Scored v Netherlands 1912, 1913, 1914 and v France 1913. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "sylvain-brebart-1886",
+    "firstName": "Sylvain",
+    "lastName": "Brébart",
+    "born": "1886-08-18",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sylvain_Br%C3%A9bart"
+    ],
+    "notes": "R-96: Scored v Netherlands 1914, v Switzerland 1913, v Germany 1913. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "louis-saeys-1887",
+    "firstName": "Louis",
+    "lastName": "Saeys",
+    "born": "1887-11-26",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Saeys"
+    ],
+    "notes": "R-96: Scored v Netherlands 1908, v Germany 1910 and 1911, v Switzerland 1912. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "fernand-goossens-1888",
+    "firstName": "Fernand",
+    "lastName": "Goossens",
+    "born": "1888-11-21",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernand_Goossens"
+    ],
+    "notes": "R-96: Scored v Netherlands 1909 and v Sweden 1908. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "joseph-musch-1893",
+    "firstName": "Joseph",
+    "lastName": "Musch",
+    "born": "1893-10-12",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Musch"
+    ],
+    "notes": "R-96: Scored v Netherlands 1912 and 1913. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "jan-van-cant-1891",
+    "firstName": "Jan",
+    "lastName": "Van Cant",
+    "born": "1891-06-06",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jean_Van_Cant"
+    ],
+    "notes": "R-96: Scored v Netherlands 1914, v Switzerland 1912, v Germany 1913, v France 1914 (en page: Jean Van Cant). Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "vahram-kevorkian-1887",
+    "firstName": "Vahram",
+    "lastName": "Kevorkian",
+    "born": "1887-12-17",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vahram_Kevorkian"
+    ],
+    "notes": "R-96: Scored v Sweden 26 Oct 1908. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "gaston-hubin-1886",
+    "firstName": "Gaston",
+    "lastName": "Hubin",
+    "born": "1886-07-11",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gaston_Hubin"
+    ],
+    "notes": "R-96: Scored the penalty v France 28 Jan 1912. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "fernand-wertz-1894",
+    "firstName": "Fernand",
+    "lastName": "Wertz",
+    "born": "1894-01-29",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernand_Wertz"
+    ],
+    "notes": "R-96: Scored v Switzerland 2 Nov 1913. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "louis-bessems-1892",
+    "firstName": "Louis",
+    "lastName": "Bessems",
+    "born": "1892-09-25",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Bessems"
+    ],
+    "notes": "R-96: Scored v France 16 Feb 1913. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "joseph-thys-1888",
+    "firstName": "Joseph",
+    "lastName": "Thys",
+    "born": "1888-01-15",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Thys"
+    ],
+    "notes": "R-96: Scored v France 25 Jan 1914. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "robert-hustin-1886",
+    "firstName": "Robert",
+    "lastName": "Hustin",
+    "born": "1886-10-13",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Hustin"
+    ],
+    "notes": "R-96: Own goal v England amateurs 18 Apr 1908. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "frank-konig-1874",
+    "firstName": "Frank",
+    "lastName": "König",
+    "born": "1874-05-07",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_K%C3%B6nig"
+    ],
+    "notes": "R-96: Referee of Belgium v Netherlands 30 Apr 1905 and 13 May 1906 (en: Frank, fr: Franz König). Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "rodolphe-seeldrayers-1876",
+    "firstName": "Rodolphe",
+    "lastName": "Seeldrayers",
+    "born": "1876-12-16",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rodolphe_Seeldrayers"
+    ],
+    "notes": "R-96: Referee of Belgium v France 7 May 1905 (replaced after 16 minutes). Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "bok-de-korver-1883",
+    "firstName": "Bok",
+    "lastName": "de Korver",
+    "born": "1883-01-27",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bok_de_Korver"
+    ],
+    "notes": "R-96: Scored v Belgium 29 Mar 1908 (and, per the fr Belgium 1905 page, in the 14 May 1905 match). Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "constant-feith-1884",
+    "firstName": "Constant",
+    "lastName": "Feith",
+    "born": "1884-08-03",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Constant_Feith"
+    ],
+    "notes": "R-96: Scored v Belgium 1907 (both matches). Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "caius-welcker-1885",
+    "firstName": "Caius",
+    "lastName": "Welcker",
+    "born": "1885-07-09",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caius_Welcker"
+    ],
+    "notes": "R-96: Scored v Belgium 1909, 1910, 1911. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "edu-snethlage-1886",
+    "firstName": "Edu",
+    "lastName": "Snethlage",
+    "born": "1886-05-09",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edu_Snethlage"
+    ],
+    "notes": "R-96: Scored v Belgium 1908 and 1909 (four in 1909). Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "jan-thomee-1886",
+    "firstName": "Jan",
+    "lastName": "Thomée",
+    "born": "1886-12-04",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jan_Thom%C3%A9e"
+    ],
+    "notes": "R-96: Scored v Belgium 1908, 1910, 1911, 1912. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "mannes-francken-1888",
+    "firstName": "Mannes",
+    "lastName": "Francken",
+    "born": "1888-05-20",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mannes_Francken"
+    ],
+    "notes": "R-96: Scored v Belgium 1910, 1911, 1912, 1913 (three in 1910 and 1912). Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "leo-bosschart-1888",
+    "firstName": "Leo",
+    "lastName": "Bosschart",
+    "born": "1888-08-24",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leo_Bosschart"
+    ],
+    "notes": "R-96: Scored v Belgium 9 Mar 1913 (first minute). Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "nico-bouvy-1892",
+    "firstName": "Nico",
+    "lastName": "Bouvy",
+    "born": "1892-07-11",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nico_Bouvy"
+    ],
+    "notes": "R-96: Penalty v Belgium 20 Apr 1913 (Wikidata label Bouvij). Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "huug-de-groot-1890",
+    "firstName": "Huug",
+    "lastName": "de Groot",
+    "born": "1890-05-07",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Huug_de_Groot"
+    ],
+    "notes": "R-96: Scored v Belgium 20 Apr 1913. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "nol-van-berckel-1890",
+    "firstName": "Nol",
+    "lastName": "van Berckel",
+    "born": "1890-12-22",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nol_van_Berckel"
+    ],
+    "notes": "R-96: Scored v Belgium 28 Apr 1912. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "jan-van-breda-kolff-1894",
+    "firstName": "Jan",
+    "lastName": "van Breda Kolff",
+    "born": "1894-01-18",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jan_van_Breda_Kolff_(footballer)"
+    ],
+    "notes": "R-96: Scored v Belgium 2 Apr 1911. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "wout-buitenweg-1893",
+    "firstName": "Wout",
+    "lastName": "Buitenweg",
+    "born": "1893-12-24",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wout_Buitenweg"
+    ],
+    "notes": "R-96: Scored twice v Belgium 26 Apr 1914. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "jan-vos-1888",
+    "firstName": "Jan",
+    "lastName": "Vos",
+    "born": "1888-04-17",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jan_Vos_(footballer)"
+    ],
+    "notes": "R-96: Scored v Belgium 26 Apr 1914. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "ben-stom-1886",
+    "firstName": "Ben",
+    "lastName": "Stom",
+    "born": "1886-10-13",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ben_Stom"
+    ],
+    "notes": "R-96: Own goal for Belgium (as Stom) v Netherlands 30 Apr 1905; the en cups page says 86', the fr page 87'. Identification of \"Stom\" with this man assumed, unsure. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "maurice-guichard-1884",
+    "firstName": "Maurice",
+    "lastName": "Guichard",
+    "born": "1884-12-03",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maurice_Guichard"
+    ],
+    "notes": "R-96: Goalkeeper, US parisienne; France XI 1 May 1904. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "fernand-canelle-1882",
+    "firstName": "Fernand",
+    "lastName": "Canelle",
+    "born": "1882-01-02",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fernand_Canelle"
+    ],
+    "notes": "R-96: Captain, Club français; France XI 1 May 1904. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "joseph-verlet-1883",
+    "firstName": "Joseph",
+    "lastName": "Verlet",
+    "born": "1883-08-16",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jules_Verlet"
+    ],
+    "notes": "R-96: FC Paris; France XI 1 May 1904 (fr page: Joseph Verlet; the en article is titled Jules Verlet); scored the penalty v Belgium 12 Apr 1908. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "georges-bilot-1885",
+    "firstName": "Georges",
+    "lastName": "Bilot",
+    "born": "1885-05-12",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Georges_Bilot"
+    ],
+    "notes": "R-96: FC Paris; his only cap, 1 May 1904. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "jacques-davy-1883",
+    "firstName": "Jacques",
+    "lastName": "Davy",
+    "born": "1883-09-26",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jacques_Davy"
+    ],
+    "notes": "R-96: US parisienne; his only cap, 1 May 1904. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "charles-bilot-1883",
+    "firstName": "Charles",
+    "lastName": "Bilot",
+    "born": "1883-03-11",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Bilot"
+    ],
+    "notes": "R-96: FC Paris; France XI 1 May 1904. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "louis-mesnier-1884",
+    "firstName": "Louis",
+    "lastName": "Mesnier",
+    "born": "1884-12-15",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Mesnier"
+    ],
+    "notes": "R-96: FC Paris; scored v Belgium 1 May 1904. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "marius-royet-1881",
+    "firstName": "Marius",
+    "lastName": "Royet",
+    "born": "1881-01-10",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marius_Royet"
+    ],
+    "notes": "R-96: US parisienne; scored v Belgium 1 May 1904. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "georges-garnier-1878",
+    "firstName": "Georges",
+    "lastName": "Garnier",
+    "born": "1878-05-14",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Georges_Garnier"
+    ],
+    "notes": "R-96: Club français; France XI 1 May 1904. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "gaston-cypres-1884",
+    "firstName": "Gaston",
+    "lastName": "Cyprès",
+    "born": "1884-11-19",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gaston_Cypr%C3%A8s"
+    ],
+    "notes": "R-96: FC Paris; scored v Belgium 1 May 1904. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
+  },
+  {
+    "id": "adrien-filez-1885",
+    "firstName": "Adrien",
+    "lastName": "Filez",
+    "born": "1885-08-27",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adrien_Filez"
+    ],
+    "notes": "R-96: US tourquennoise; France XI 1 May 1904. Birth from Wikidata via the Wikipedia article (SPARQL, exact name)."
   }
 ]

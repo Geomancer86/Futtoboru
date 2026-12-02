@@ -47,3 +47,16 @@ Sources (English Wikipedia normal fetch, no bot checks or refusals): List of Dut
 1. Netherlands/Belgium 1914-1920 (Antwerp 1920 Olympics are in R-87 for Spain; Belgian gold squad and the Dutch 1920 bronze), plus Antwerp FC and Beerschot's first titles (1920s).
 2. Netherlands deepening: nl Wikipedia/RSSSF for the Dutch final line-ups, De Neve/Lutjens/Kessler births, Dutch ground list (Sparta, RAP, HFC Haarlem), Denmark's Fodboldturneringen (R-13 next).
 3. Switzerland/Austria/France (USFSA champions, Racing Club de France, Red Star, the 1904 FIFA founders' national leagues) or Belgium's Coupe de Belgique 1912-14 and the Coupe Ponthoz.
+
+## Fold (R-96, 2026-12-02)
+- `incoming/R-96/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 20 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 89 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 57 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1903-04/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

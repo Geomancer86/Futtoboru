@@ -2854,6 +2854,112 @@
         "https://en.wikipedia.org/wiki/1._FC_Pforzheim",
         "https://en.wikipedia.org/wiki/1905%E2%80%9306_German_football_championship"
       ]
+    },
+    "hbs-craeyenhout": {
+      "hook": "El club escolar de La Haya que ganó dos ligas neerlandesas antes de la guerra.",
+      "history": [
+        "El Houdt Braef Stant nació el 7 de octubre de 1893 como club de fútbol de un colegio de La Haya, fundado por tres escolares, y jugó en el Malieveld hasta que el Estado prohibió allí el fútbol en 1898; tras fusionarse con el HBS Hector pasó a Beeklaan, a Valkenboslaan en 1900 y a Houtrust en 1910.",
+        "Ganó el campeonato neerlandés en 1903-04, por delante del Velocitas y del PW en la fase final, y otra vez en 1905-06 (7-4 al PW), y la Copa KNVB en 1900-01; la camiseta toda negra de 1905 le dio el apodo de Cuervos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/HBS_Craeyenhout"
+      ]
+    },
+    "quick-den-haag": {
+      "hook": "El club de La Haya que ganó el título en 1908.",
+      "history": [
+        "El Quick se fundó el 1 de marzo de 1896 en La Haya como club de fútbol y críquet. En 1907-08 encabezó la zona oeste con 29 puntos y venció 4-1 al U.D. de la zona este en un partido de desempate tras dos encuentros igualados.",
+        "Añadió tres copas KNVB, dos de ellas ganadas por el equipo de reservas, y siguió siendo también un club de críquet."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Quick_Den_Haag",
+        "https://en.wikipedia.org/wiki/1907%E2%80%9308_Netherlands_Football_League_Championship"
+      ]
+    },
+    "go-ahead-deventer": {
+      "hook": "El Be Quick de Deventer, rebautizado Go Ahead en 1905.",
+      "history": [
+        "Los hermanos Hollander fundaron el Be Quick en Deventer el 2 de diciembre de 1902; a petición de la federación neerlandesa pasó a llamarse Go Ahead en 1905 para evitar confusiones con otro club del mismo nombre.",
+        "Empezó en la Tweede Klasse, llegó a la Eerste Klasse del Este en 1911 y ganó su primer título nacional en 1916-17."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Go_Ahead_Eagles"
+      ]
+    },
+    "ajax-amsterdam": {
+      "hook": "El club de Ámsterdam fundado en 1900 que llegó a la máxima categoría en 1911.",
+      "history": [
+        "El Ajax se fundó en Ámsterdam el 18 de marzo de 1900. Sus primeros años están poco documentados; las tablas de 1902-08 lo llaman Ajax Sportman Combinatie.",
+        "Ascendido a la Eerste Klasse en 1911 con el entrenador inglés Jack Kirwan, se mudó al nuevo estadio de madera y adoptó la camiseta blanca con una franja vertical roja porque el Sparta ya vestía sus colores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AFC_Ajax",
+        "https://en.wikipedia.org/wiki/1911%E2%80%9312_Netherlands_Football_League_Championship"
+      ]
+    },
+    "feyenoord": {
+      "hook": "El club de Róterdam nacido como Wilhelmina en 1908.",
+      "history": [
+        "El Wilhelmina se fundó el 19 de julio de 1908 en la taberna De Vereeniging, en el barrio de Feijenoord de Róterdam; pasó a llamarse Hillesluise Football Club y RVV Celeritas, y en 1912, tras ascender en la federación nacional, adoptó el nombre SC Feijenoord y su camiseta roja y blanca.",
+        "No llegó a la máxima categoría ni al campo de Kromme Zandweg hasta 1917."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Feyenoord"
+      ]
+    },
+    "union-saint-gilloise": {
+      "hook": "El club de Bruselas que ganó siete ligas belgas antes de 1914.",
+      "history": [
+        "La Union Saint-Gilloise se fundó el 1 de noviembre de 1897 en Saint-Gilles, Bruselas, y ganó su primera liga belga en 1903-04; encadenó cuatro hasta 1906-07 y sumó 1908-09, 1909-10 y 1912-13.",
+        "En 1904 seis de sus jugadores disputaron el primer partido internacional oficial de Bélgica, el 3-3 con Francia en el Vivier d'Oie; ganó además la Coupe Van der Straeten Ponthoz en 1905 y la final de la Copa de Bélgica de 1914."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise",
+        "https://en.wikipedia.org/wiki/1903%E2%80%9304_Belgian_First_Division"
+      ]
+    },
+    "daring-club-de-bruxelles": {
+      "hook": "El club de Bruselas campeón en 1912 y 1914.",
+      "history": [
+        "El Daring Club se fundó en 1895 y fue el segundo en inscribirse en la federación belga, pero no entró en la liga hasta 1903.",
+        "Ganó el campeonato de 1911-12 con 38 puntos, perdió el desempate de 1912-13 ante la Union Saint-Gilloise por 2-0 y se llevó el título de 1913-14 con 36 puntos en 22 partidos, tres más que la Union."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Daring_Club_de_Bruxelles",
+        "https://en.wikipedia.org/wiki/1913%E2%80%9314_Belgian_First_Division"
+      ]
+    },
+    "cercle-brugge": {
+      "hook": "El club de antiguos alumnos de Brujas, campeón de Bélgica en 1911.",
+      "history": [
+        "Antiguos alumnos del Instituto San Francisco Javier fundaron el Cercle Sportif Brugeois el 9 de abril de 1899, con fútbol, críquet, tenis, atletismo y ciclismo; en 1900 pasó de Sint-Michiels a un campo de Sint-Andries y se inscribió en la federación belga.",
+        "En 1910-11 ganó su primera liga por un punto sobre su rival de la ciudad, el FC Brugeois, y se decidió en la última jornada tras un empate 1-1 entre ambos."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cercle_Brugge_K.S.V.",
+        "https://en.wikipedia.org/wiki/1910%E2%80%9311_Belgian_First_Division"
+      ]
+    },
+    "beerschot-ac": {
+      "hook": "El club de Amberes del Kiel que acogió los Bélgica-Países Bajos.",
+      "history": [
+        "El Beerschot se fundó en 1899 en el Kiel, en el límite sur de Amberes; en 1900 varios jugadores del Antwerp FC se pasaron a él y en 1900-01 fue segundo de la liga, a un punto del Racing.",
+        "Su campo acogió los partidos de la Coupe Vanden Abeele contra Países Bajos de 1905 a 1914, con públicos que crecieron de 800 a 20 000 espectadores."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Beerschot_AC",
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_Belgian_First_Division"
+      ]
+    },
+    "standard-liege": {
+      "hook": "El club escolar de Lieja con nombre de un equipo de París.",
+      "history": [
+        "Alumnos del Collège Saint-Servais fundaron el Standard en septiembre de 1898 y lo bautizaron por el Standard Athletic Club de París; jugó en Cointe y Grivegnée y se instaló en Sclessin en 1909.",
+        "Entró en la primera división en 1909, fue quinto en 1909-10 y descendió en 1913-14 al perder un partido de promoción ante La Gantoise."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge"
+      ]
     }
   },
   "person": {
