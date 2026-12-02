@@ -1,0 +1,90 @@
+[
+ {
+  "keep": "paulo-sergio-1969",
+  "drop": "paulo-sergio-1865",
+  "confidence": "certain",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/Paulo_S%C3%A9rgio_(footballer,_born_June_1969)"
+  ],
+  "notes": "R-241: same name and the same Wikidata birth date (1969-06-02); paulo-sergio-1865 was created from the Bayern Munich line-ups of 1999-2002."
+ },
+ {
+  "keep": "oscar-cordoba-1970",
+  "drop": "oscar-cordoba-boca-juniors-1865",
+  "confidence": "probable",
+  "sources": [
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/%C3%93scar_C%C3%B3rdoba"
+  ],
+  "notes": "R-241: Wikidata (exact label, Boca Juniors in his club list) prints two birth dates, 1970-03-02 and 1970-02-03; the staged man (R-230 Colombia 1994 squad) has 1970-02-03; the new placeholder was created from the Boca Juniors XIs of 1999-2001 and 2000 Intercontinental Cup. The other staged placeholder oscar-cordoba-1865 (América de Cali 1996) is the same man the same way (not merged here)."
+ },
+ {
+  "keep": "julio-cesar-enciso-1865",
+  "drop": "julio-enciso-1865",
+  "confidence": "probable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup"
+  ],
+  "notes": "R-241: the same club (Olimpia) men printed as 'Julio Enciso' and 'Julio César Enciso' on different pages of the same seasons; not merged without a page that says they are one man."
+ },
+ {
+  "keep": "julio-cesar-caceres-1865",
+  "drop": "julio-caceres-1865",
+  "confidence": "probable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup"
+  ],
+  "notes": "R-241: the same club (Olimpia) men printed as 'Julio Cáceres' and 'Julio César Cáceres' on different pages of the same seasons; not merged without a page that says they are one man."
+ },
+ {
+  "keep": "miguel-angel-benitez-1865",
+  "drop": "miguel-benitez-1865",
+  "confidence": "probable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup"
+  ],
+  "notes": "R-241: the same club (Olimpia) men printed as 'Miguel Benítez' and 'Miguel Ángel Benítez' on different pages of the same seasons; not merged without a page that says they are one man."
+ },
+ {
+  "keep": "richart-baez-1865",
+  "drop": "richard-baez-1865",
+  "confidence": "probable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup"
+  ],
+  "notes": "R-241: the same club (Olimpia) men printed as 'Richard Báez' and 'Richart Báez' on different pages of the same seasons; not merged without a page that says they are one man."
+ },
+ {
+  "keep": "gaston-cordoba-1865",
+  "drop": "fernando-gaston-cordoba-1865",
+  "confidence": "probable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_Copa_Libertadores_Finals",
+   "https://en.wikipedia.org/wiki/2002_Intercontinental_Cup"
+  ],
+  "notes": "R-241: the same club (Olimpia) men printed as 'Gastón Córdoba' and 'Fernando Gastón Córdoba' on different pages of the same seasons; not merged without a page that says they are one man."
+ },
+ {
+  "keep": "juan-roman-riquelme-1865",
+  "drop": "juan-riquelme-1865",
+  "confidence": "probable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup"
+  ],
+  "notes": "R-241: the same club (Boca Juniors) men printed as 'Juan Riquelme' and 'Juan Román Riquelme' on different pages of the same seasons; not merged without a page that says they are one man."
+ },
+ {
+  "keep": "francisco-arce-1865",
+  "drop": "chiqui-arce-1865",
+  "confidence": "probable",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_Intercontinental_Cup"
+  ],
+  "notes": "R-241: the same club (Palmeiras) men printed as 'Chiqui Arce' and 'Francisco Arce' on different pages of the same seasons; not merged without a page that says they are one man."
+ }
+]
