@@ -1,0 +1,152 @@
+[
+  {
+    "id": "press-1920-ireland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-02-14",
+    "effective": "1920-02-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-ireland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=109"
+    ],
+    "notes": "R-110: Ireland 2-2 Wales (Ireland home), British Home Championship 1919-20, The Oval, Belfast, attendance 30,000, referee Isaac Baker (England). Half-time 1-0 (the Welsh archive does not say for whom). Scorers: Ireland: McCandless 8', Emerson 59'. Wales: Stan Davies 51', 89'. Wales XI: William E Bailliff (Llanelly); Harold Millership (Rotherham County); Moses Russell (Plymouth Argyle); Tommy Matthias (Wrexham); Joseph T Jones (Stoke); Fred Keenor (Cardiff City); Billy Meredith (Manchester United); William \"Lot\" Jones (Southend United); Stan Davies (Preston North End); Ivor Jones (Swansea Town); Jack Evans (Cardiff City). The opposing XI is not printed on the Wikipedia championship page and was not read from another source."
+  },
+  {
+    "id": "press-1920-wales-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-02-26",
+    "effective": "1920-02-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-wales-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=110"
+    ],
+    "notes": "R-110: Wales 1-1 Scotland (Wales home), British Home Championship 1919-20, Ninian Park, Cardiff, attendance 16,000, referee James Mason (England). Half-time Wales 1-0. Scorers: Wales: Jack Evans 5'. Scotland: Cairns 78'. Wales XI: Ted Peers (Wolverhampton Wanderers); Harold Millership (Rotherham County); Moses Russell (Plymouth Argyle); Tommy Matthias (Wrexham); Joseph T Jones (Stoke); Bill Jennings (Bolton Wanderers); Billy Meredith (Manchester United); Ivor Jones (Swansea Town); Stan Davies (Preston North End); Dick Richards (Wolverhampton Wanderers); Jack Evans (Cardiff City). The opposing XI is not printed on the Wikipedia championship page and was not read from another source."
+  },
+  {
+    "id": "press-1920-england-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1920-03-15",
+    "effective": "1920-03-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1920-england-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=111"
+    ],
+    "notes": "R-110: England 1-2 Wales (England home), British Home Championship 1919-20, Highbury, London, referee Alex Jackson (Scotland). Wales won the championship. Half-time 1-2. Scorers: England: Buchan 7'. Wales: Stan Davies 14' (pen.), Dick Richards 35'. Sources differ: attendance 21,800 (Wikipedia) against 21,180 (Welsh archive). Wales XI: Ted Peers (Wolverhampton Wanderers); Harold Millership (Rotherham County); Moses Russell (Plymouth Argyle); Tommy Matthias (Wrexham); Joseph T Jones (Stoke); Fred Keenor (Cardiff City); Billy Meredith (Manchester United); William \"Lot\" Jones (Southend United); Stan Davies (Preston North End); Dick Richards (Wolverhampton Wanderers); Ted Vizard (Bolton Wanderers). The opposing XI is not printed on the Wikipedia championship page and was not read from another source."
+  },
+  {
+    "id": "press-1921-scotland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-02-12",
+    "effective": "1921-02-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-scotland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=112"
+    ],
+    "notes": "R-110: Scotland 2-1 Wales (Scotland home), British Home Championship 1920-21, Pittodrie, Aberdeen, attendance 20,824, referee James Mason (England). Half-time 1-1. Scorers: Scotland: Wilson 11', 46'. Wales: Dai Collier 30'. Wales XI: Ted Peers (Wolverhampton Wanderers); Harold Millership (Rotherham County); Moses Russell (Plymouth Argyle); Fred Keenor (Cardiff City); Joseph T Jones (Stoke); Tommy Matthias (Wrexham); Rees Williams (Merthyr Town); Dai Collier (Grimsby Town); Frank Hoddinott (Watford); Stan Davies (Everton); Ted Vizard (Bolton Wanderers). The opposing XI is not printed on the Wikipedia championship page and was not read from another source."
+  },
+  {
+    "id": "press-1921-wales-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-03-14",
+    "effective": "1921-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-wales-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=113"
+    ],
+    "notes": "R-110: Wales 0-0 England (Wales home), British Home Championship 1920-21, Ninian Park, Cardiff, attendance 12,000, referee Alex Jackson (Scotland). The Welsh archive page lists the Welsh players under \"Scorers\" although the match was goalless (page error, ignored). Wales XI: Ted Peers (Wolverhampton Wanderers); Harold Millership (Rotherham County); Moses Russell (Plymouth Argyle); Fred Keenor (Cardiff City); Joseph T Jones (Stoke); Tommy Matthias (Wrexham); Rees Williams (Merthyr Town); Ivor Jones (Swansea Town); Frank Hoddinott (Watford); Stan Davies (Everton); Ted Vizard (Bolton Wanderers). The opposing XI is not printed on the Wikipedia championship page and was not read from another source."
+  },
+  {
+    "id": "press-1921-wales-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1921-04-09",
+    "effective": "1921-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1921-wales-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=114"
+    ],
+    "notes": "R-110: Wales 2-1 Ireland (Wales home), British Home Championship 1920-21, Vetch Field, Swansea, referee Jack Howcraft (the Welsh archive prints John Thomas Howcroft, England). Half-time 1-0. Scorers: Wales: Billy Hole 35', Stan Davies (minute not given). Ireland: Chambers 60'. Sources differ: attendance 20,000 (Wikipedia) against 12,000 (Welsh archive). Wales XI: Ted Peers (Wolverhampton Wanderers); Moses Russell (Plymouth Argyle); Harold Millership (Rotherham County); Fred Keenor (Cardiff City); Billy Matthews (Liverpool); Tommy Matthias (Wrexham); Billy Hole (Swansea Town); Ivor Jones (Swansea Town); Stan Davies (Everton); Dick Richards (Wolverhampton Wanderers); Ted Vizard (Bolton Wanderers). The opposing XI is not printed on the Wikipedia championship page and was not read from another source."
+  }
+]
