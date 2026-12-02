@@ -1,0 +1,178 @@
+[
+  {
+    "kind": "person",
+    "id": "charlie-thomson-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1878-06-12",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Thomson_(footballer,_born_1878)"
+    ],
+    "notes": "R-50: the man is Charlie Thomson (heart-of-midlothian squad matches by club and years on his Wikipedia page, never by name alone)."
+  },
+  {
+    "kind": "person",
+    "id": "charlie-thomson-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Thomson_(footballer,_born_1878)"
+    ],
+    "notes": ""
+  },
+  {
+    "kind": "person",
+    "id": "matthew-dickie-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-08-19",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matthew_Dickie"
+    ],
+    "notes": "R-50: the man is Matthew Dickie (rangers squad matches by club and years on his Wikipedia page, never by name alone)."
+  },
+  {
+    "kind": "person",
+    "id": "matthew-dickie-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matthew_Dickie"
+    ],
+    "notes": ""
+  },
+  {
+    "kind": "person",
+    "id": "robert-hamilton-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1877-05-13",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Hamilton_(Scottish_footballer)"
+    ],
+    "notes": "R-50: the man is Robert Hamilton (rangers squad matches by club and years on his Wikipedia page, never by name alone)."
+  },
+  {
+    "kind": "person",
+    "id": "robert-hamilton-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Hamilton_(Scottish_footballer)"
+    ],
+    "notes": ""
+  },
+  {
+    "kind": "person",
+    "id": "james-welford-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1869-03-27",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Welford"
+    ],
+    "notes": "R-50: the man is James Welford (celtic squad matches by club and years on his Wikipedia page, never by name alone)."
+  },
+  {
+    "kind": "person",
+    "id": "james-welford-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Welford"
+    ],
+    "notes": ""
+  },
+  {
+    "kind": "person",
+    "id": "hugh-goldie-1865-3",
+    "field": "born",
+    "old": "1865",
+    "new": "1874-02-10",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Goldie_(footballer,_born_1874)"
+    ],
+    "notes": "R-50: the man is Hugh Goldie (celtic squad matches by club and years on his Wikipedia page, never by name alone)."
+  },
+  {
+    "kind": "person",
+    "id": "hugh-goldie-1865-3",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Goldie_(footballer,_born_1874)"
+    ],
+    "notes": ""
+  },
+  {
+    "kind": "person",
+    "id": "william-orr-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1873-06-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Orr"
+    ],
+    "notes": "R-50: the man is William Orr (celtic squad matches by club and years on his Wikipedia page, never by name alone)."
+  },
+  {
+    "kind": "person",
+    "id": "william-orr-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Orr"
+    ],
+    "notes": ""
+  },
+  {
+    "kind": "person",
+    "id": "rab-howell-1865-2",
+    "field": "born",
+    "old": "1865",
+    "new": "1867",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rab_Howell"
+    ],
+    "notes": "R-50: the man is Rab Howell (liverpool squad matches by club and years on his Wikipedia page, never by name alone)."
+  },
+  {
+    "kind": "person",
+    "id": "rab-howell-1865-2",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rab_Howell"
+    ],
+    "notes": ""
+  },
+  {
+    "kind": "person",
+    "id": "tommy-hyslop-1865",
+    "field": "born",
+    "old": "1865",
+    "new": "1871-08-20",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Hyslop"
+    ],
+    "notes": "R-50: the man is Tommy Hyslop (rangers squad matches by club and years on his Wikipedia page, never by name alone)."
+  },
+  {
+    "kind": "person",
+    "id": "tommy-hyslop-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Hyslop"
+    ],
+    "notes": ""
+  }
+]
