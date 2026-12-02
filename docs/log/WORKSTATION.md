@@ -363,3 +363,5 @@
 - 2026-12-02 · MERGE · R-92 @ cf7fa977, folded · seasons 1909-11; validate 0 errors. CLAIM R-94 seasons 1913-15.
 - 2026-12-02 · MERGE · R-90 @ 1edad7a1, folded (808 corrections, 59 merges) · births via Wikidata SPARQL + 1903-07 gap squads; validate 0 errors. Lane brief now recommends Wikidata for births. CLAIM R-95 Germany. Queued R-97 (Wikidata births for all placeholders).
 - 2026-12-02 · MERGE · R-93 @ 0eefeb54, folded · seasons 1911-13; validate 0 errors. CLAIM R-97 Wikidata births for all placeholders (moved ahead of R-96).
+- 2026-12-02 · MERGE · MD-01a @ 3f426613 · match preview = hub: four steps with states (team sheet live: To do / Look again / Done), three coming steps disabled with tooltip, "Back to the match" bar on any screen one Back from the preview (PM kept the wider rule, matches PT1-05). `MatchHubFlowTest`, sweep covers the hub. Bundle conflict union; guards green.
+- 2026-12-02 · CLAIM · ws/MD-01b, ws/MD-01c, ws/MD-01d.

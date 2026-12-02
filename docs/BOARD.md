@@ -12,8 +12,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FIX-LEDGER EconomySeasonTests red: balance change ≠ income − expenses by 0.75/1.25 (DIS-01 fine and/or other one-offs not in the test ledger); D31 | BOOK3PRO | `b3/FIX-LEDGER` | 2026-12-02 |
 | SCT-02 a trial in a practice match on the instant result (R-FUT-D27 = A) | BOOK3PRO | `b3/SCT-02` | 2026-12-02 |
 | WS lane: RET-02d every retained-list press visibly does something (terms panel, band bar, year cost, likely answer, Send count) — PT1-10 | WORKSTATION | `ws/RET-02d` | 2026-12-02 |
-| WS lane: MD-01a match hub: the preview's four steps, a way back from each (PT1-07) | WORKSTATION | `ws/MD-01a` | 2026-12-02 |
 | WS lane: MD-01f+g scoreboard on the minute ticker and result, reporter and crowd voices (default engine, PT1-12) | WORKSTATION | `ws/MD-01fg` | 2026-12-02 |
+| WS lane: MD-01b hub step 1 the other side (expected eleven in words + stars, shape, form, men to fear, men out) | WORKSTATION | `ws/MD-01b` | 2026-12-02 |
+| WS lane: MD-01c hub step 3 orders to the captain (shape, style, captain; his answer line) | WORKSTATION | `ws/MD-01c` | 2026-12-02 |
+| WS lane: MD-01d hub step 4 a word to the men (four choices moving Spirits; AI clubs same function) | WORKSTATION | `ws/MD-01d` | 2026-12-02 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 
