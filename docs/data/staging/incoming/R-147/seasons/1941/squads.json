@@ -1,0 +1,36 @@
+[
+ {
+  "club": "valencia-cf",
+  "players": [
+   "pio-valencia-1865",
+   "alvaro-perez-vazquez-valencia-1865",
+   "juan-ramon-santiago-1912",
+   "inocencio-bertoli-1911",
+   "sierra-valencia-1865",
+   "lele-valencia-1865",
+   "epifanio-fernandez-1919",
+   "amadeo-ibanez-tormo-1916",
+   "edmundo-suarez-1916",
+   "vicente-asensi-1919",
+   "guillermo-gorostiza-1909"
+  ],
+  "notes": "R-147: the XI of the 1941 Copa del Generalísimo final only (winners; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1941 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+ },
+ {
+  "club": "rcd-espanyol",
+  "players": [
+   "martorell-espanyol-1865",
+   "teruel-espanyol-1865",
+   "perez-espanyol-1865",
+   "arasa-espanyol-1865",
+   "isidro-rovira-espanyol-1865",
+   "llimos-espanyol-1865",
+   "macala-espanyol-1865",
+   "gabriel-jorge-espanyol-1865",
+   "chas-espanyol-1865",
+   "olivas-espanyol-1865",
+   "mas-espanyol-1865"
+  ],
+  "notes": "R-147: the XI of the 1941 Copa del Generalísimo final only (runners-up; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1941 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+ }
+]

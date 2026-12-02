@@ -1,0 +1,36 @@
+[
+ {
+  "club": "rcd-espanyol",
+  "players": [
+   "trias-espanyol-1865",
+   "teruel-espanyol-1865",
+   "perez-espanyol-1865",
+   "arasa-espanyol-1865",
+   "isidro-rovira-espanyol-1865",
+   "llimos-espanyol-1865",
+   "ara-espanyol-1865",
+   "gabriel-jorge-espanyol-1865",
+   "vicente-martinez-espanyol-1865",
+   "gonzalvo-espanyol-1865",
+   "mas-espanyol-1865"
+  ],
+  "notes": "R-147: the XI of the 1940 Copa del Generalísimo final only (winners; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1940 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+ },
+ {
+  "club": "madrid-fc",
+  "players": [
+   "esquiva-rmadrid-1865",
+   "jose-mardones-1914",
+   "jacinto-quincoces-1905",
+   "villita-rmadrid-1865",
+   "antonio-bonet-1908",
+   "juan-antonio-ipina-1912",
+   "luis-marin-sabater-1906",
+   "chus-alonso-1917",
+   "manuel-alday-marticorena-1917",
+   "simon-lecue-1912",
+   "emilin-rmadrid-1865"
+  ],
+  "notes": "R-147: the XI of the 1940 Copa del Generalísimo final only (runners-up; not the whole squad). Source: https://es.wikipedia.org/wiki/Copa_del_General%C3%ADsimo_de_f%C3%BAtbol_1940 . Calendar-year season; names as the page prints them (surname-only men are placeholders)."
+ }
+]
