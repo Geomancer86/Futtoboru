@@ -1,0 +1,8 @@
+[
+  {"id": "confidence-threshold", "value": 40, "confidence": "placeholder", "sources": [], "notes": "D36-8a (producer D36-8): the committee leaves the eleven alone at or above this confidence (0..100); below it ('uneasy') it may change one place. Placeholder until the sitting 1 report tunes it."},
+  {"id": "rate-base", "value": 0.15, "confidence": "placeholder", "sources": [], "notes": "D36-8a: chance per match, per side, that an uneasy committee changes a place, just under the threshold."},
+  {"id": "rate-per-point", "value": 0.01, "confidence": "placeholder", "sources": [], "notes": "D36-8a: added to the chance for every confidence point under the threshold."},
+  {"id": "rate-max", "value": 0.5, "confidence": "placeholder", "sources": [], "notes": "D36-8a: the chance never goes above this."},
+  {"id": "new-post-days", "value": 30, "confidence": "placeholder", "sources": [], "notes": "D36-8a (D37-5): no change in the first month of a secretary's post."},
+  {"id": "min-gain", "value": 1.0, "confidence": "placeholder", "sources": [], "notes": "D36-8a: a fit man off the sheet must beat the named man in that place by at least this much (attribute scale, TeamRatings.inSlot) for the committee to prefer him."}
+]

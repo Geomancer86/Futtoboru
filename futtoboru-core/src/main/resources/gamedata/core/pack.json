@@ -11,6 +11,7 @@
     "areas.json",
     "clubs.json",
     "competitions.json",
+    "committee/rules.json",
     "continents.json",
     "countries.json",
     "era/baseline.json",

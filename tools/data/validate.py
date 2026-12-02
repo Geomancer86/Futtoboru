@@ -67,6 +67,8 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          "injury",
          # G-10 fan-love meter rules (DATA_MODEL.md "Fan-love meter")
          "fan-rule",
+         # D36-8a committee night rules
+         "committee-rule",
          # R-03 candidate pool regions (DATA_MODEL.md "Recruitment and languages")
          "pool-region",
          # R-05 candidate sources: newspapers for adverts, Scottish agents (DATA_MODEL.md "Recruitment and languages")
@@ -326,6 +328,8 @@ SPECS = {
                           "aiFromMonth": ("int", False), "aiUntilMonth": ("int", False),
                           "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                           "notes": ("str", False)},
+    "committee_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
+                       "sources": ("strs", True), "notes": ("str", False)},
     "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", True), "notes": ("str", False)},
     "upbringing": {"style": ("str", True), "tendencies": ("attrs", True), "chance": ("num", True),
@@ -348,6 +352,7 @@ PACK_FILES = {
     "language_rates.json": ("language_rate", None),
     "injuries.json": ("injury", "injury"),
     "fans.json": ("fan_rule", "fan-rule"),
+    "committee/rules.json": ("committee_rule", "committee-rule"),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
     "training/activities.json": ("training_activity", "training-activity"),

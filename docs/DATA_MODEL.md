@@ -313,6 +313,10 @@ cut, training-injury days, week window, AI chance/balance, history weeks). Code 
 shipped files. Saves: `Club.training` (`ClubTraining`: days, intensity, chosen, weeks, current, reports) and
 `Player.condition` are optional fields (saveVersion stays 3).
 
+## Committee night (D36-8a)
+
+`committee/rules.json` (pack level, `committee-rule`: `id`, `value`, `confidence`; ids 1077-1082), all `placeholder`: `confidence-threshold`, `rate-base`, `rate-per-point`, `rate-max`, `new-post-days`, `min-gain` (read by `CommitteeNight`).
+
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |
 |---|---|---|---|---|---|

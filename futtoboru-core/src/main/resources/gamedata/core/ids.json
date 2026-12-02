@@ -3,7 +3,7 @@
     1,
     99999
   ],
-  "next": 1077,
+  "next": 1083,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1056,6 +1056,14 @@
       "hysteresis": 1069,
       "legend-damping": 1070,
       "jitter": 1071
+    },
+    "committee-rule": {
+      "confidence-threshold": 1077,
+      "rate-base": 1078,
+      "rate-per-point": 1079,
+      "rate-max": 1080,
+      "new-post-days": 1081,
+      "min-gain": 1082
     },
     "pool-region": {
       "lancashire": 1005,
