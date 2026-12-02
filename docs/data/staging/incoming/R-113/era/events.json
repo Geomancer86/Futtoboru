@@ -1,0 +1,1395 @@
+[
+  {
+    "id": "press-1926-1012-copa-america-chile-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-10-12",
+    "effective": "1926-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1012-copa-america-chile-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1926"
+    ],
+    "notes": "South American Championship 1926 (Copa América), 1926-10-12: Chile 7-1 Bolivia. Referee Norberto Luis Gallieri (Argentina); attendance 8,560. Scorers (minutes): Ramírez 10; Subiabre 14; Arellano 15, 41, 80, 84; Moreno 47 / Aguilar 62 (Bolivia). Half-time 4-0. Bolivia's first Copa América match (first entry of Bolivia). No line-ups on the page. Venue Campos de Sports de Ñuñoa, Santiago."
+  },
+  {
+    "id": "press-1926-1016-copa-america-argentina-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-10-16",
+    "effective": "1926-10-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1016-copa-america-argentina-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1926",
+      "https://albicelestes.com/1926/argentina-bolivia"
+    ],
+    "notes": "South American Championship 1926 (Copa América), 1926-10-16: Argentina 5-0 Bolivia. Referee Aníbal Tejada (Uruguay); attendance 8,000. Scorers (minutes): Cherro 9, 19; Sosa 31; Delgado 43; De Miguel 74 (albicelestes: Antonio Miguel). Half-time 4-0. Argentina XI (albicelestes, names and clubs as printed; the page marks no goalkeeper or positions): Ramón Mutis (Boca Juniors); Roberto Cherro (Boca Juniors); Ludovico Bidoglio (Boca Juniors); Antonio Miguel (Tiro Federal); Benjamín Delgado (Boca Juniors); Octavio Díaz (Rosario Central); Mario Fortunato (Boca Juniors); Ángel Médici (Boca Juniors); Gabino Sosa (Central Córdoba Rosario); Domingo Tarasconi (Boca Juniors); Luis Vaccaro (Argentinos Juniors). Bolivia (albicelestes, no clubs): Jesús Bermúdez, Diógenes Lara, Renato Sáinz, Jorge Luis Valderrama, Mario Alborta, José Bustamante, Rafael Méndez, Teófilo Aguilar, Carl Soto, Jorge Soto, Alberto Urriolagoitia. Venue Campos de Sports de Ñuñoa, Santiago."
+  },
+  {
+    "id": "press-1926-1017-copa-america-chile-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-10-17",
+    "effective": "1926-10-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1017-copa-america-chile-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1926"
+    ],
+    "notes": "South American Championship 1926 (Copa América), 1926-10-17: Chile 1-3 Uruguay. Referee Pedro José Malbrán (Chile); attendance 11,152. Scorers (minutes): Subiabre 68 (penalty) / Borjas 14; Castro 40; Scarone 56 (Uruguay). Half-time 0-2. No line-ups on the page. Venue Campos de Sports de Ñuñoa, Santiago."
+  },
+  {
+    "id": "press-1926-1020-copa-america-argentina-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-10-20",
+    "effective": "1926-10-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1020-copa-america-argentina-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1926",
+      "https://albicelestes.com/1926/argentina-paraguay-3"
+    ],
+    "notes": "South American Championship 1926 (Copa América), 1926-10-20: Argentina 8-0 Paraguay. Referee Francisco Jiménez (Chile); attendance 3,000. Scorers (minutes): Sosa 11, 32, 59, 87; Cherro 16; Delgado 40, 42; De Miguel 52. Half-time 5-0. Argentina XI (albicelestes, names and clubs as printed; the page marks no goalkeeper or positions): Ramón Mutis (Boca Juniors); Roberto Cherro (Boca Juniors); Ludovico Bidoglio (Boca Juniors); Antonio Miguel (Tiro Federal); Benjamín Delgado (Boca Juniors); Octavio Díaz (Rosario Central); Mario Fortunato (Boca Juniors); Ángel Médici (Boca Juniors); Gabino Sosa (Central Córdoba Rosario); Domingo Tarasconi (Boca Juniors); Luis Vaccaro (Argentinos Juniors). Paraguay (albicelestes, no clubs): Modesto Denis, Diógenes Domínguez, Lino Nessi, Bartolomé Brizuela, Manuel Fleitas Solich, Luis Fretes, Ildefonso López, Gaspar Nessi, Ceferino 'Chipelí' Ramírez, Juan Rolón, Axel Sirvent. Venue Campos de Sports de Ñuñoa, Santiago."
+  },
+  {
+    "id": "press-1926-1023-copa-america-paraguay-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-10-23",
+    "effective": "1926-10-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1023-copa-america-paraguay-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1926"
+    ],
+    "notes": "South American Championship 1926 (Copa América), 1926-10-23: Paraguay 6-1 Bolivia. Referee Aníbal Tejada (Uruguay); attendance 2,000. Scorers (minutes): López 57, 81; C. Ramírez 68, 72, 88; P. Ramírez 76 / Soto 15 (Bolivia). Half-time 0-1. No line-ups on the page. Venue Campos de Sports de Ñuñoa, Santiago."
+  },
+  {
+    "id": "press-1926-1024-copa-america-uruguay-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-10-24",
+    "effective": "1926-10-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1024-copa-america-uruguay-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1926",
+      "https://albicelestes.com/1926/uruguay-argentina"
+    ],
+    "notes": "South American Championship 1926 (Copa América), 1926-10-24: Uruguay 2-0 Argentina. Referee Miguel Barba (Paraguay); attendance 15,000. Scorers (es Wikipedia): Borjas 41; Castro 48 (albicelestes prints Borjas 22 and Castro 73). Half-time 1-0. Argentina XI (albicelestes, names and clubs as printed; the page marks no goalkeeper or positions): Roberto Cherro (Boca Juniors); Ludovico Bidoglio (Boca Juniors); Roberto Cochrane (Tiro Federal); Silvestre Conti (Nacional Rosario); Antonio Miguel (Tiro Federal); Benjamín Delgado (Boca Juniors); Octavio Díaz (Rosario Central); Ángel Médici (Boca Juniors); Gabino Sosa (Central Córdoba Rosario); Domingo Tarasconi (Boca Juniors); Luis Vaccaro (Argentinos Juniors). Uruguay (albicelestes, no clubs): José Nasazzi, José Leandro Andrade, Lorenzo Fernández, Héctor Castro, Héctor Scarone, Santos Urdinarán, Fausto Batignani, René Borjas, Emilio Recoba, Zoilo Saldombide, José Vanzzino. Venue Campos de Sports de Ñuñoa, Santiago."
+  },
+  {
+    "id": "press-1926-1028-copa-america-uruguay-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-10-28",
+    "effective": "1926-10-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1028-copa-america-uruguay-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1926"
+    ],
+    "notes": "South American Championship 1926 (Copa América), 1926-10-28: Uruguay 6-0 Bolivia. Referee Juan Pedro Barbera (Argentina); attendance 8,000. Scorers (minutes): Scarone 9, 12, 28, 39, 81; Romano 67. Half-time 4-0. No line-ups on the page. Venue Campos de Sports de Ñuñoa, Santiago."
+  },
+  {
+    "id": "press-1926-1031-copa-america-chile-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-10-31",
+    "effective": "1926-10-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1031-copa-america-chile-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1926",
+      "https://albicelestes.com/1926/chile-argentina"
+    ],
+    "notes": "South American Championship 1926 (Copa América), 1926-10-31: Chile 1-1 Argentina. Referee Miguel Barba (Paraguay); attendance 7,179. Scorers: Saavedra 25 (Chile); Tarasconi 87 (es Wikipedia; albicelestes prints 42). Half-time 1-0. Uruguay was already champion before its last match. Argentina XI (albicelestes, names and clubs as printed; the page marks no goalkeeper or positions): Ramón Mutis (Boca Juniors); Roberto Cherro (Boca Juniors); Ludovico Bidoglio (Boca Juniors); Benjamín Delgado (Boca Juniors); Octavio Díaz (Rosario Central); Mario Fortunato (Boca Juniors); Ángel Médici (Boca Juniors); Feliciano Perducca (Boca Alumni); Gabino Sosa (Central Córdoba Rosario); Domingo Tarasconi (Boca Juniors); Luis Vaccaro (Argentinos Juniors). Chile (albicelestes, no clubs): Roberto Cortés, Ulises Poirier, Guillermo Saavedra, Guillermo Subiabre, David Arellano, Óscar González, Juan Muñoz, José M. Olguín, Manuel Ramírez, Víctor Toro, Leoncio Veloso. Venue Campos de Sports de Ñuñoa, Santiago."
+  },
+  {
+    "id": "press-1926-1101-copa-america-uruguay-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-11-01",
+    "effective": "1926-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1101-copa-america-uruguay-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1926"
+    ],
+    "notes": "South American Championship 1926 (Copa América), 1926-11-01: Uruguay 6-1 Paraguay. Referee Francisco Jiménez (Chile); attendance 12,000. Scorers (minutes): Castro 17, 22, 37, 79; Saldombide 65 (penalty), 83 / Fleitas Solich 58 (penalty). Half-time 3-0. No line-ups on the page. Venue Campos de Sports de Ñuñoa, Santiago."
+  },
+  {
+    "id": "press-1926-1103-copa-america-chile-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-11-03",
+    "effective": "1926-11-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1103-copa-america-chile-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1926"
+    ],
+    "notes": "South American Championship 1926 (Copa América), 1926-11-03: Chile 5-1 Paraguay. Referee Aníbal Tejada (Uruguay); attendance 6,067. Scorers (minutes): Arellano 21, 64, 71; Ramírez 42, 82 / Vargas Peña 40 (Paraguay). Half-time 2-1. Venue Campos de Sports de Ñuñoa, Santiago."
+  },
+  {
+    "id": "press-1926-copa-america-uruguay-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-11-03",
+    "effective": "1926-11-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "argentina",
+        "chile",
+        "paraguay",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-copa-america-uruguay-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1926"
+    ],
+    "notes": "South American Championship 1926 (Copa América), Santiago de Chile, 12 Oct to 3 Nov 1926, all matches at the Campos de Sports de Ñuñoa (capacity 27,000): Uruguay champion (sixth title). Table: Uruguay 8 pts (4-0-0, 17-2); Argentina 5 (2-1-1, 14-3); Chile 5 (2-1-1, 14-6); Paraguay 2 (1-0-3, 8-20); Bolivia 0 (0-0-4, 2-24); two points a win. Five teams; Bolivia's first entry; Brazil did not take part. Top scorer David Arellano (Chile) 7; best player José Leandro Andrade (Uruguay). The infobox gives total attendance 87,000 but the ten match figures sum to 80,958."
+  },
+  {
+    "id": "press-1927-1030-copa-america-argentina-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-10-30",
+    "effective": "1927-10-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-1030-copa-america-argentina-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1927",
+      "https://albicelestes.com/1927/argentina-bolivia"
+    ],
+    "notes": "South American Championship 1927 (Copa América), 1927-10-30: Argentina 7-1 Bolivia. Referee Benjamín Fuentes (Peru); attendance 15,000. Scorers (minutes): Luna 18, 56; Carricaberry 20, 36; Recanatini 24 (penalty); Seoane 29, 79 / Alborta 42 (Bolivia). Half-time 5-1. Argentina XI (albicelestes, names and clubs as printed; the page marks no goalkeeper or positions): Juan Evaristo (Sportivo Palermo); Humberto Juan Recanatini (Sportivo Almagro); Luis Monti (San Lorenzo); Manuel Ferreira (Estudiantes LP); Ludovico Bidoglio (Boca Juniors); Alfredo Carricaberry (San Lorenzo); Octavio Díaz (Rosario Central); José Fossa (San Lorenzo); Segundo Luna (Liga C.S.E.); Pedro Ochoa (Racing Club); Manuel Seoane (Independiente). Bolivia (albicelestes, no clubs): Jesús Bermúdez, Casiano José Chavarría, Diógenes Lara, Renato Sáinz, Jorge Luis Valderrama, Mario Alborta, José Bustamante, Rafael Méndez, Armando Rengel, Carl Soto, Jorge Soto. Venue Estadio Nacional, Lima (capacity 40,000)."
+  },
+  {
+    "id": "press-1927-1101-copa-america-peru-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-11-01",
+    "effective": "1927-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-1101-copa-america-peru-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1927"
+    ],
+    "notes": "South American Championship 1927 (Copa América), 1927-11-01: Peru 0-4 Uruguay. Referee Consolato Nay Foino (Argentina); attendance 22,000. Scorers (minutes): Figueroa 49; Sacco 52, 71; Castro 75. Half-time 0-0. No line-ups on the page. Venue Estadio Nacional, Lima (capacity 40,000)."
+  },
+  {
+    "id": "press-1927-1106-copa-america-uruguay-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-11-06",
+    "effective": "1927-11-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-1106-copa-america-uruguay-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1927"
+    ],
+    "notes": "South American Championship 1927 (Copa América), 1927-11-06: Uruguay 9-0 Bolivia. Referee Benjamín Fuentes (Peru); attendance 6,000. Scorers (minutes): Petrone 18, 65, 81; Figueroa 19, 67, 69; Arremón 43; Castro 68; Scarone 86. Half-time 3-0. No line-ups on the page. Venue Estadio Nacional, Lima (capacity 40,000)."
+  },
+  {
+    "id": "press-1927-1113-copa-america-peru-bolivia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-11-13",
+    "effective": "1927-11-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-1113-copa-america-peru-bolivia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1927"
+    ],
+    "notes": "South American Championship 1927 (Copa América), 1927-11-13: Peru 3-2 Bolivia. Referee Alberto Parodi (Chile); attendance 14,000. Scorers (minutes): Neyra 31; Sarmiento 41; Montellanos 43 / Bustamante 13, 14 (Bolivia). Half-time 3-2. No line-ups on the page. Venue Estadio Nacional, Lima (capacity 40,000)."
+  },
+  {
+    "id": "press-1927-1120-copa-america-argentina-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-11-20",
+    "effective": "1927-11-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-1120-copa-america-argentina-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1927",
+      "https://albicelestes.com/1927/argentina-uruguay-2"
+    ],
+    "notes": "South American Championship 1927 (Copa América), 1927-11-20: Argentina 3-2 Uruguay. Referee David Turner (England; the page also spells it Thurner); attendance 26,000. Scorers (minutes): Recanatini 56 (penalty); Luna 70; Canavessi 85 (own goal, credited to Argentina) / Scarone 33, 79. Half-time 0-1. Argentina XI (albicelestes, names and clubs as printed; the page marks no goalkeeper or positions): Juan Evaristo (Sportivo Palermo); Humberto Juan Recanatini (Sportivo Almagro); Adolfo Zumelzú (Sportivo Palermo); Luis Monti (San Lorenzo); Manuel Ferreira (Estudiantes LP); Ludovico Bidoglio (Boca Juniors); Alfredo Carricaberry (San Lorenzo); Octavio Díaz (Rosario Central); Segundo Luna (Liga C.S.E.); Juan Maglio (San Lorenzo); Manuel Seoane (Independiente). Uruguay (albicelestes, no clubs): Domingo Tejera, José Leandro Andrade, Lorenzo Fernández, Héctor Castro, Pedro Petrone, Héctor Scarone, Juan Pedro Arremón, Adhemar Canavessi, Miguel Capuccini, Roberto Figueroa, José Vanzzino. Venue Estadio Nacional, Lima (capacity 40,000)."
+  },
+  {
+    "id": "press-1927-1127-copa-america-peru-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-11-27",
+    "effective": "1927-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "peru",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-1127-copa-america-peru-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1927",
+      "https://albicelestes.com/1927/peru-argentina"
+    ],
+    "notes": "South American Championship 1927 (Copa América), 1927-11-27: Peru 1-5 Argentina. Referee Victorio Gariboni (Bolivia; the page also spells it Victorino); attendance 15,000. Scorers (minutes): Villanueva 3 / Ferreira 1, 30; Maglio 22, 25; Carricaberry 38 (albicelestes prints Ferreira's second goal at 1, plainly a misprint). Half-time 1-5. Argentina XI (albicelestes, names and clubs as printed; the page marks no goalkeeper or positions): Ángel Bossio (Talleres de Remedios de Escalada); Juan Evaristo (Sportivo Palermo); Humberto Juan Recanatini (Sportivo Almagro); Adolfo Zumelzú (Sportivo Palermo); Luis Monti (San Lorenzo); Manuel Ferreira (Estudiantes LP); Ludovico Bidoglio (Boca Juniors); Alfredo Carricaberry (San Lorenzo); Juan Maglio (San Lorenzo); Raimundo Orsi (Independiente); Manuel Seoane (Independiente). Peru (albicelestes, no clubs): Jorge Pardón, Antonio Maquilón, José María Lavalle, Demetrio Neyra, Alejandro Villanueva, Lipo Basuirto, Esteban Danino, Alberto Montellanos, Carlos Moscoso, Alfonso Saldarriaga, Jorge Sarmiento. Venue Estadio Nacional, Lima (capacity 40,000)."
+  },
+  {
+    "id": "press-1927-copa-america-argentina-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-11-27",
+    "effective": "1927-11-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay",
+        "peru",
+        "bolivia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-copa-america-argentina-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1927"
+    ],
+    "notes": "South American Championship 1927 (Copa América), Lima, 30 Oct to 27 Nov 1927, all matches at the Estadio Nacional: Argentina champion (third title). Table: Argentina 6 pts (3-0-0, 15-4); Uruguay 4 (2-0-1, 15-3); Peru 2 (1-0-2, 4-11); Bolivia 0 (0-0-3, 3-19). Brazil, Chile and Paraguay did not enter. 6 matches, 37 goals. Top scorer Roberto Figueroa (Uruguay) 4; best player Manuel Seoane (Argentina). The top two represented South America at the 1928 Olympics."
+  },
+  {
+    "id": "press-1929-1101-copa-america-paraguay-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-11-01",
+    "effective": "1929-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-1101-copa-america-paraguay-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1929"
+    ],
+    "notes": "South American Championship 1929 (Copa América), 1929-11-01: Paraguay 3-0 Uruguay. Referee José Galli (Argentina); attendance 40,000. Scorers (minutes): González 16, 86; Domínguez 55. Half-time 1-0. Venue Estadio de Alvear y Tagle, Buenos Aires (capacity 40,000). No line-ups on the page."
+  },
+  {
+    "id": "press-1929-1103-copa-america-argentina-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-11-03",
+    "effective": "1929-11-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-1103-copa-america-argentina-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1929",
+      "https://albicelestes.com/1929/argentina-peru"
+    ],
+    "notes": "South American Championship 1929 (Copa América), 1929-11-03: Argentina 3-0 Peru. Referee Aníbal Tejada (Uruguay); attendance 20,000. Scorers (minutes): Peucelle 6 (albicelestes: 27); Zumelzú 38, 58. Half-time 2-0. Venue Estadio El Gasómetro, Buenos Aires (capacity 75,000). Argentina XI (albicelestes, names and clubs as printed; the page marks no goalkeeper or positions): Ángel Bossio (Talleres de Remedios de Escalada); Juan Evaristo (Sportivo Palermo); Rodolfo Orlandini (Sportivo Buenos Aires); Fernando Paternoster (Racing Club); Adolfo Zumelzú (Sportivo Palermo); Mario Evaristo (Sportivo Palermo); Manuel Ferreira (Estudiantes LP); Carlos Peucelle (Sportivo Buenos Aires); Juan Antonio Rivarola (Colón); Manuel Seoane (Independiente); Oscar Tarrío (San Lorenzo). Peru (albicelestes, no clubs): Jorge Pardón, José María Lavalle, Demetrio Neyra, Alejandro Villanueva, Lipo Basuirto, Esteban Danino, Alberto Montellanos, Antonio Maquilón, Carlos Moscoso, Alfonso Saldarriaga, Jorge Sarmiento."
+  },
+  {
+    "id": "press-1929-1110-copa-america-argentina-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-11-10",
+    "effective": "1929-11-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-1110-copa-america-argentina-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1929",
+      "https://albicelestes.com/1929/argentina-paraguay"
+    ],
+    "notes": "South American Championship 1929 (Copa América), 1929-11-10: Argentina 4-1 Paraguay. Referee Julio Borelli (Peru); attendance 20,000. Scorers (minutes): Evaristo 7; Ferreira 24, 48; Cherro 50 / Domínguez 56. Half-time 2-0. Venue Estadio El Gasómetro, Buenos Aires. Argentina XI (albicelestes, names and clubs as printed; the page marks no goalkeeper or positions): Ángel Bossio (Talleres de Remedios de Escalada); Alberto Chividini (Central Norte Tucumán); Juan Evaristo (Sportivo Palermo); Fernando Paternoster (Racing Club); Adolfo Zumelzú (Sportivo Palermo); Roberto Cherro (Boca Juniors); Mario Evaristo (Sportivo Palermo); Manuel Ferreira (Estudiantes LP); Carlos Peucelle (Sportivo Buenos Aires); Juan Antonio Rivarola (Colón); Oscar Tarrío (San Lorenzo). Paraguay (albicelestes, no clubs): Salvador Flores, Quiterio Olmedo, Eusebio Díaz, Romilio Etcheverry, Delfín Benítez Cáceres, Diógenes Domínguez, Aurelio González, Lino Nessi, Antonio Brunetti, Porfirio Sosa Lagos, Ramón Viccini."
+  },
+  {
+    "id": "press-1929-1111-copa-america-uruguay-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-11-11",
+    "effective": "1929-11-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-1111-copa-america-uruguay-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1929"
+    ],
+    "notes": "South American Championship 1929 (Copa América), 1929-11-11: Uruguay 4-1 Peru. Referee Miguel Barba (Paraguay); attendance 22,000. Scorers (minutes): Fernández 21, 29, 43; Andrade 69 / Lizarbe 81. Half-time 3-0. Venue Estadio de Alvear y Tagle, Buenos Aires. No line-ups on the page."
+  },
+  {
+    "id": "press-1929-1116-copa-america-paraguay-peru",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-11-16",
+    "effective": "1929-11-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-1116-copa-america-paraguay-peru",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1929"
+    ],
+    "notes": "South American Championship 1929 (Copa América), 1929-11-16: Paraguay 5-0 Peru. Referee José Galli (Argentina); attendance 8,000. Scorers (minutes): Nessi 10; González 55, 63, 69; Domínguez 82. Half-time 1-0. Venue Estadio La Visera (Independiente), Avellaneda (capacity 53,000). No line-ups on the page."
+  },
+  {
+    "id": "press-1929-1117-copa-america-argentina-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-11-17",
+    "effective": "1929-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-1117-copa-america-argentina-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1929",
+      "https://albicelestes.com/1929/argentina-uruguay-3"
+    ],
+    "notes": "South American Championship 1929 (Copa América), 1929-11-17: Argentina 2-0 Uruguay. Referee Miguel Barba (Paraguay); attendance 60,000. Scorers (minutes): Ferreira 14; Evaristo 77. Half-time 1-0. Venue Estadio El Gasómetro, Buenos Aires. Argentina XI (albicelestes, names and clubs as printed; the page marks no goalkeeper or positions): Ángel Bossio (Talleres de Remedios de Escalada); Alberto Chividini (Central Norte Tucumán); Juan Evaristo (Sportivo Palermo); Fernando Paternoster (Racing Club); Adolfo Zumelzú (Sportivo Palermo); Roberto Cherro (Boca Juniors); Mario Evaristo (Sportivo Palermo); Manuel Ferreira (Estudiantes LP); Carlos Peucelle (Sportivo Buenos Aires); Juan Antonio Rivarola (Colón); Oscar Tarrío (San Lorenzo). Uruguay (albicelestes, no clubs): José Nasazzi, Antonio Campolo, Lorenzo Fernández, Álvaro Gestido, Héctor Castro, Pedro Cea, Héctor Scarone, Pedro Arispe, Andrés Mazali, Conduelo Píriz, Gildeón Silva."
+  },
+  {
+    "id": "press-1929-copa-america-argentina-champion",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-11-17",
+    "effective": "1929-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "paraguay",
+        "uruguay",
+        "peru"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-copa-america-argentina-champion",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Sudamericano_1929"
+    ],
+    "notes": "South American Championship 1929 (Copa América), Buenos Aires and Avellaneda, 1 to 17 Nov 1929: Argentina champion (fourth title). Table: Argentina 6 pts (3-0-0, 9-1); Paraguay 4 (2-0-1, 9-4); Uruguay 2 (1-0-2, 4-6); Peru 0 (0-0-3, 1-12). Four teams, 6 matches, 23 goals. Venues: Estadio de Alvear y Tagle (40,000) and Estadio El Gasómetro (75,000) in Buenos Aires, Estadio La Visera (53,000) in Avellaneda. Top scorer Aurelio González (Paraguay) 5; best player Manuel Ferreira (Argentina). The page lists no line-ups and does not name the team of every scorer (attributions follow the final scores)."
+  },
+  {
+    "id": "press-1927-0116-boca-juniors-champions-1926-afa",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-01-16",
+    "effective": "1927-01-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-0116-boca-juniors-champions-1926-afa",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1926_(Argentina)"
+    ],
+    "notes": "Boca Juniors won the 1926 Primera División (Copa Campeonato of the Asociación Argentina de Football), unbeaten (15-2-0, 67-4, 32 points of 17 games), their fifth title; Argentinos Juniors second (28 points), Huracán third (24). Played 18 April 1926 to 16 January 1927. Top scorer Roberto Cherro (Boca) 22. Six clubs (All Boys, Colegiales, El Porvenir, Nueva Chicago, Sportivo Barracas, Temperley) lost their affiliation after round 15 and moved to the Amateurs' lower division, their matches annulled (Sportivo Barracas was readmitted). Sportivo Balcarce promoted from the Segunda. Full table of 18 in RESEARCH.md."
+  },
+  {
+    "id": "press-1926-independiente-champions-aamf",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-independiente-champions-aamf",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Amateurs_de_Football",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1926_(Argentina)"
+    ],
+    "notes": "Independiente won the 1926 Primera División of the dissident Asociación Amateurs de Football with 46 points, one ahead of San Lorenzo (45), Platense third (37); 26 clubs played. The page gives no start or end dates. This was the Amateurs' last season before the reunification."
+  },
+  {
+    "id": "press-1926-1119-alvear-award-argentine-reunification",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-11-19",
+    "effective": "1926-11-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1119-alvear-award-argentine-reunification",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Amateurs_de_Football"
+    ],
+    "notes": "President Marcelo T. de Alvear issued a conciliatory arbitration award (laudo) on 19 November 1926 that became the basis for reunifying Argentine football after seven years of schism (the Amateurs had split from the Asociación Argentina de Football in 1919 over 'amateurismo marrón'). The clubs rejoined in one body, the Asociación Amateurs Argentina de Football, forerunner of the AFA, which ran the first division from 1927 to 1930. The Amateurs imposed their statute: all 26 clubs of the 1926 Amateurs' Primera stayed in the top tier against only 7 of the AAF's 1926 Copa Campeonato."
+  },
+  {
+    "id": "press-1928-0212-san-lorenzo-champions-1927",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-02-12",
+    "effective": "1928-02-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-0212-san-lorenzo-champions-1927",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1927_(Argentina)"
+    ],
+    "notes": "San Lorenzo won the 1927 Primera División (Copa Campeonato), their third title, on 57 points (26-5-2, 86-26) from 33 games, one ahead of Boca Juniors (56); Lanús third (50), Ferro Carril Oeste fourth (47), Huracán and Independiente 44. Played 19 March 1927 to 12 February 1928, the date of the match that decided the champion; a tie-break for 30th place was played on 5 and 8 April 1928 (Defensores de Belgrano won it, Tigre in the first relegation spot). First tournament of the unified association; no relegation because of the rule that a club went down only after two bottom-four finishes. Top scorer Domingo Tarasconi (Boca) 32."
+  },
+  {
+    "id": "press-1929-0707-huracan-champions-1928",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-07-07",
+    "effective": "1929-07-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-0707-huracan-champions-1928",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1928_(Argentina)"
+    ],
+    "notes": "Huracán won the 1928 Primera División (Copa Campeonato, 36 teams, 630 matches, 1,899 goals), their fourth title, on 58 points (28-2-5, 73-29); Boca Juniors second (57; 100 goals for and 17 against, both league bests); Estudiantes (LP) third (53), Independiente fourth (52), Racing fifth (49). Played 15 April 1928 to 7 July 1929. Top scorer Roberto Cherro (Boca) 32. Porteño (last, 11 points) and Liberal Argentino relegated; Defensores de Belgrano spared by the two-times rule; the page's promotion list conflicts (Colegiales, or El Porvenir and Argentino de Banfield)."
+  },
+  {
+    "id": "press-1930-0209-gimnasia-la-plata-champions-1929",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-02-09",
+    "effective": "1930-02-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-0209-gimnasia-la-plata-champions-1929",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1929_(Argentina)"
+    ],
+    "notes": "Gimnasia y Esgrima La Plata won the 1929 Primera División, the club's first title, beating Boca Juniors 2-1 in the final on 9 February 1930. Played 21 July 1929 to 9 February 1930 as an emergency format: 35 teams in two sections (Impar: Gimnasia 28 points, River Plate 27, Lanús 24; Par: Boca 27 and San Lorenzo 27, Boca winning the playoff 3-1 on 2 February 1930 after two 2-2 draws). San Lorenzo did not show for the third-place final and River Plate was awarded it. Top scorers José Cortecci (San Lorenzo) and Manuel Seoane (Independiente) with 13. No relegation."
+  },
+  {
+    "id": "press-1931-0412-boca-juniors-champions-1930",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-04-12",
+    "effective": "1931-04-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0412-boca-juniors-champions-1930",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1930_(Argentina)"
+    ],
+    "notes": "Boca Juniors won the 1930 Primera División of the Asociación Amateurs Argentina de Football, their sixth title, on 61 points (29-3-3, 113-33) from 35 games; Estudiantes (LP) second (56), River Plate third (52), San Lorenzo fourth (51), Talleres (RdE) fifth (51). 36 teams, 630 matches, 1,988 goals, 23 March 1930 to 12 April 1931, paused 29 June to 17 August for the World Cup. Top scorer Roberto Cherro (Boca) 37. Argentino del Sud (4 points) and Honor y Patria relegated; San Isidro withdrew and its relegation was later annulled. The fourth and last tournament of the Amateurs' association."
+  },
+  {
+    "id": "press-1926-penarol-provisional-tournament-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-penarol-provisional-tournament-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926_Uruguayan_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "After the 1922 schism (Peñarol and Central left the AUF; a dissident Federación Uruguaya de Football followed) and no AUF championship in 1925, the national government's Consejo Provisorio organized in 1926 the 'Héctor R. Gómez' tournament in two series to unify the clubs; the top ten of Serie A qualified for the 1927 Primera División. Peñarol won it with 31 points from 18 games (13-5-0, 27-5), Montevideo Wanderers second (25). Ten teams in the English page's table (Peñarol, Wanderers, Rampla Juniors, Nacional, Lito, Central, Liverpool, Belgrano, Uruguay Onward, Universal; Universal last with 2 points). The AUF does not recognise it as official. Year only."
+  },
+  {
+    "id": "press-1927-rampla-juniors-champions-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-rampla-juniors-champions-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927",
+      "https://es.wikipedia.org/wiki/Rampla_Juniors"
+    ],
+    "notes": "Rampla Juniors won the 1927 Uruguayan Primera División, their first title, with 57 points from 38 games over 20 teams; Peñarol second (54), Nacional third (49), Montevideo Wanderers fourth (48), Sud América fifth (45). Bottom: Central 34, Solferino 30, Rosarino Central 24, Belgrano 18, Universal 10 (marked for the Divisional Intermedia). Top scorer Pablo Terevinto (Peñarol) 15; Hipólito Julio Nieto and Conrado Bidegain (Rampla) 13 each. Pedro Arispe captained the champions. Year only."
+  },
+  {
+    "id": "press-1929-0317-penarol-champions-uruguay-1928",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-03-17",
+    "effective": "1929-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-0317-penarol-champions-uruguay-1928",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1928"
+    ],
+    "notes": "Peñarol won the 1928 Uruguayan Primera División, their eighth title, with 45 points (20-5-5, 66-22) from 30 games over 16 teams, 6 May 1928 to 17 March 1929; Rampla Juniors second (37), Nacional third (35), Cerro fourth (34), Sud América fifth (33). Uruguay Onward, Racing and Lito relegated; Colón promoted. Top scorer Pablo Terevinto (Peñarol) 16."
+  },
+  {
+    "id": "press-1930-penarol-champions-uruguay-1929",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-12-31",
+    "effective": "1930-12-31",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-penarol-champions-uruguay-1929",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1929",
+      "https://en.wikipedia.org/wiki/Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Peñarol won the 1929 Uruguayan Primera División, their ninth title and second in a row, with 46 points (21-4-1, 54-10) from 26 games over 14 teams; Nacional second (36), Defensor third (32), Rampla Juniors fourth (29), Olimpia fifth (28). The page dates it May 1929 to December 1930 (spanning two calendar years). Top scorers Héctor Scarone (Nacional) and Antonio Castaldo (Defensor) 14 each. Cerro last (8 points); Liverpool, Colón and Cerro marked relegated (the infobox lists Uruguay Onward, Racing and Lito: the page is inconsistent). Central promoted. No championship was played in 1930 (the English list says 'no championship held'; es page not found)."
+  },
+  {
+    "id": "press-1926-1017-palestra-italia-champions-paulista-apea-1926",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-10-17",
+    "effective": "1926-10-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1017-palestra-italia-champions-paulista-apea-1926",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1926_(APEA)"
+    ],
+    "notes": "Palestra Itália (later Palmeiras) won the 1926 Campeonato Paulista of the APEA (second title) with 9 wins in 9 games, 33 goals for and 8 against; Auto (Auto-Audax) second (7-0-2, 25-14), Corinthians third (6-1-2, 26-9); ten clubs, 25 April to 17 October 1926 per the infobox (the text says April to September). Top scorer Heitor (Palestra Itália) 18. The page prints 18 and 27 points for the champions (27 is the three-point count). Background: the older elite clubs, led by Paulistano with Palmeiras (Associação Atlética das Palmeiras), Germânia and Antarctica, left over the spread of professionalism to form the Liga dos Amadores de Futebol (LAF); Corinthians, Palestra Itália, Santos, Portuguesa, Ypiranga, Internacional and São Bento stayed in the APEA. Palestra declined Paulistano's invitation to join the LAF."
+  },
+  {
+    "id": "press-1926-paulistano-champions-paulista-laf-1926",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-paulistano-champions-paulista-laf-1926",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1926_(LAF)"
+    ],
+    "notes": "Paulistano won the 1926 Campeonato Paulista of the Liga dos Amadores de Futebol (LAF), their ninth title: 35 points from 14 games (11-2-1, 55-14); Germânia second (26), Independência third (24); eight clubs. Top scorer Filó (Anfilogino Guarisi, Paulistano) 16. The page gives only the year."
+  },
+  {
+    "id": "press-1928-0304-palestra-italia-champions-paulista-apea-1927",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-03-04",
+    "effective": "1928-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-0304-palestra-italia-champions-paulista-apea-1927",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1927_(APEA)"
+    ],
+    "notes": "Palestra Itália won the 1927 Campeonato Paulista of the APEA (third title), 43 points to Santos 42 and Corinthians 36; 14 clubs; the title-deciding match was on 4 March 1928. Top scorer Araken Patusca (Santos) 31."
+  },
+  {
+    "id": "press-1927-paulistano-champions-paulista-laf-1927",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-paulistano-champions-paulista-laf-1927",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1927_(LAF)"
+    ],
+    "notes": "Paulistano won the 1927 Campeonato Paulista of the LAF (tenth title) with 21 points from 9 games (6-3-0); Hespanha second (19), Paulista third (16). 14 clubs were listed but only 10 played (Independência and Taubaté withdrew; Corinthians and Sílex did not compete). Top scorer Arthur Friedenreich (Paulistano) 13. Year only."
+  },
+  {
+    "id": "press-1928-corinthians-champions-paulista-apea-1928",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-corinthians-champions-paulista-apea-1928",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1928_(APEA)"
+    ],
+    "notes": "Corinthians won the 1928 Campeonato Paulista of the APEA (sixth title) with 21 points, Santos 19, Palestra Itália 18; eight clubs. Top scorer Heitor (Palestra Itália) 16. Year only (the page gives no dates)."
+  },
+  {
+    "id": "press-1928-internacional-champions-paulista-laf-1928",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-internacional-champions-paulista-laf-1928",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1928_(LAF)"
+    ],
+    "notes": "Internacional (São Paulo) won the 1928 Campeonato Paulista of the LAF, their second title, ahead of Paulistano (runner-up), Hespanha third; twelve clubs. Top scorer Arthur Friedenreich (Paulistano) 29. The page's table gives Internacional 35, Paulistano 33; its text says they tied on 33 and Internacional won a playoff 2-0 (conflict kept). Year only."
+  },
+  {
+    "id": "press-1929-1201-corinthians-champions-paulista-apea-1929",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-01",
+    "effective": "1929-12-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-1201-corinthians-champions-paulista-apea-1929",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1929_(APEA)"
+    ],
+    "notes": "Corinthians won the 1929 Campeonato Paulista of the APEA (seventh title), 14 points to Santos 11 and Palestra Itália 10; eight clubs, 12 May to 1 December 1929. Top scorer Feitiço (Santos) 12."
+  },
+  {
+    "id": "press-1929-1215-paulistano-champions-paulista-laf-1929",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-15",
+    "effective": "1929-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-1215-paulistano-champions-paulista-laf-1929",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1929_(LAF)"
+    ],
+    "notes": "Paulistano won the 1929 Campeonato Paulista of the LAF (eleventh title) with 30 points, Ponte Preta second (26), Internacional third (23); twelve clubs, fixtures 14 April to 22 December 1929; the title match was Paulistano 6-1 Antarctica on 15 December 1929. Top scorer Arthur Friedenreich (Paulistano) 16."
+  },
+  {
+    "id": "press-1931-0104-corinthians-champions-paulista-1930",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-01-04",
+    "effective": "1931-01-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1931-0104-corinthians-champions-paulista-1930",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1930"
+    ],
+    "notes": "Corinthians won the 1930 Campeonato Paulista (eighth title), 42 points to São Paulo 41 and Palestra Itália 40; 14 clubs, 16 March 1930 to 4 January 1931. Top scorer Feitiço (Santos) 37. The page describes four years of division between two bodies ending with the LAF's clubs returning: São Bento, Internacional and Germânia joined the APEA, and Paulistano left football and dissolved its Liga. Professionalism was officially adopted in São Paulo in 1933."
+  },
+  {
+    "id": "press-1926-1122-sao-cristovao-champions-carioca-1926",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-11-22",
+    "effective": "1926-11-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-1122-sao-cristovao-champions-carioca-1926",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1926",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol"
+    ],
+    "notes": "São Cristóvão won the 1926 Campeonato Carioca (their first and only title) with 30 points to Vasco da Gama 29 and Fluminense 27; ten clubs, 26 April to 22 November 1926. The page does not name the organizer or the top scorer."
+  },
+  {
+    "id": "press-1926-modesto-champions-carioca-lmdt-1926",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-modesto-champions-carioca-lmdt-1926",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1926_(LMDT)",
+      "https://en.wikipedia.org/wiki/Campeonato_Carioca"
+    ],
+    "notes": "Modesto Football Club (Quintino Bocaiúva) won the 1926 championship of the Liga Metropolitana de Desportos Terrestres (LMDT), the rump league of minor clubs left after Vasco joined the AMEA in 1925; ten participants. The Rio federation does not include it in the official Carioca history. Year only."
+  },
+  {
+    "id": "press-1927-flamengo-champions-carioca-1927",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-flamengo-champions-carioca-1927",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol",
+      "https://en.wikipedia.org/wiki/Campeonato_Carioca"
+    ],
+    "notes": "Flamengo won the 1927 Campeonato Carioca (sixth title); Fluminense runner-up. The pt Wikipedia champions list and the en page name only winner and runner-up; table, dates and top scorer were not read. Year only."
+  },
+  {
+    "id": "press-1928-america-champions-carioca-1928",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1928-12-31",
+    "effective": "1928-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1928-america-champions-carioca-1928",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol",
+      "https://en.wikipedia.org/wiki/Campeonato_Carioca"
+    ],
+    "notes": "América won the 1928 Campeonato Carioca (fourth title); Vasco da Gama runner-up. The pt Wikipedia champions list and the en page name only winner and runner-up; table, dates and top scorer were not read. Year only."
+  },
+  {
+    "id": "press-1929-vasco-da-gama-champions-carioca-1929",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-vasco-da-gama-champions-carioca-1929",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol",
+      "https://en.wikipedia.org/wiki/Campeonato_Carioca"
+    ],
+    "notes": "Vasco da Gama won the 1929 Campeonato Carioca (third title); América runner-up. The pt Wikipedia champions list and the en page name only winner and runner-up; table, dates and top scorer were not read. Year only."
+  },
+  {
+    "id": "press-1930-botafogo-champions-carioca-1930",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-12-31",
+    "effective": "1930-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-botafogo-champions-carioca-1930",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol",
+      "https://en.wikipedia.org/wiki/Campeonato_Carioca"
+    ],
+    "notes": "Botafogo won the 1930 Campeonato Carioca (fourth title); Vasco da Gama runner-up. The pt Wikipedia champions list and the en page name only winner and runner-up; table, dates and top scorer were not read. Year only."
+  },
+  {
+    "id": "press-1926-nacional-champions-paraguay-1926",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1926-12-31",
+    "effective": "1926-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1926-nacional-champions-paraguay-1926",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1926",
+      "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Club Nacional won the 1926 Paraguayan Primera División, their fourth title (the 19th edition), with Olimpia runner-up (en list). Ten clubs: Nacional, Olimpia, Cerro Porteño, Sol de América, Guaraní, Presidente Hayes, Libertad, River Plate, Sportivo Luqueño, Sastre Sports. Dates, table and top scorer not given. Year only."
+  },
+  {
+    "id": "press-1929-olimpia-champions-paraguay-1927-29",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-olimpia-champions-paraguay-1927-29",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Olimpia",
+      "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Club Olimpia won three Paraguayan titles in a row, 1927, 1928 and 1929 (the first Paraguayan club to do so), with Aurelio González as the main figure. Runners-up: Libertad and Nacional in 1927 (shared), Libertad in 1928 and in 1929. Libertad won the 1930 title (River Plate runner-up). Dates and tables not read. Year only."
+  },
+  {
+    "id": "press-1930-libertad-champions-paraguay-1930",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1930-12-31",
+    "effective": "1930-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1930-libertad-champions-paraguay-1930",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paraguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Club Libertad won the 1930 Paraguayan Primera División (their fourth title), River Plate runner-up. Year only."
+  },
+  {
+    "id": "press-1927-0419-liga-central-de-football-founded-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-04-19",
+    "effective": "1927-04-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-0419-liga-central-de-football-founded-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_F%C3%BAtbol_de_Santiago",
+      "https://es.wikipedia.org/wiki/Liga_Central_de_Football",
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Colo-Colo"
+    ],
+    "notes": "On 19 April 1927 the Liga Metropolitana de Deportes, the Liga Santiago de Football, the Liga Nacional Obrera de Football and the Asociación de Football de Santiago were merged into the Liga Central de Football de Santiago (later again the Asociación de Football de Santiago), by order of the Federación de Football de Chile, which had unified the national federations in 1926 (no exact date for the Federación). The Liga Central's competition began on 22 May 1927. Colo-Colo, founded 19 April 1925 by players who left Magallanes, joined it after the 1926 federation merger. Before it, Colo-Colo had won the División de Honor of the Liga Metropolitana unbeaten in its first season."
+  },
+  {
+    "id": "press-1927-brigada-central-champions-chile-1927",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-12-31",
+    "effective": "1927-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-brigada-central-champions-chile-1927",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Central_de_Football",
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_F%C3%BAtbol_de_Santiago"
+    ],
+    "notes": "Brigada Central won the 1927 Serie de Honor of the Liga Central de Football (fifth title on the list), Audax Italiano runner-up. The page lists 1926 as Copa República: Brigada Central over Gimnástico (Copa Chile 1926: Santiago). Year only; the page reads as a list of cups of the Santiago association, not as a national title."
+  },
+  {
+    "id": "press-1929-colo-colo-champions-chile-1929",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1929-12-31",
+    "effective": "1929-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1929-colo-colo-champions-chile-1929",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_F%C3%BAtbol_de_Santiago",
+      "https://es.wikipedia.org/wiki/Liga_Central_de_Football",
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Colo-Colo"
+    ],
+    "notes": "Colo-Colo won the 1929 Primera División of the Liga Central de Football, Carabineros de Chile runner-up; 1930 again Colo-Colo (Badminton runner-up). The Asociación de Football de Santiago list numbers them second and third; the Colo-Colo article says titles in 1928, 1929 and 1930 (1928 on the list is the Serie F; conflict kept). Year only."
+  },
+  {
+    "id": "press-1927-0421-sao-januario-opened-vasco",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1927-04-21",
+    "effective": "1927-04-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1927-0421-sao-januario-opened-vasco",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Club_de_Regatas_Vasco_da_Gama"
+    ],
+    "notes": "Vasco da Gama's own stadium, São Januário, opened on 21 April 1927 on the Chácara de São Januário, built in ten months by public subscription (the 'Campanha dos Dez Mil'), then regarded as the largest sports ground in the Americas; floodlights followed in 1929, the only club ground in Brazil able to host night matches. The page gives no opening capacity, coordinates or architect."
+  }
+]
