@@ -1,0 +1,143 @@
+[
+ {
+  "id": "press-1897-test-match-notts-county-sunderland",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1897-04-17",
+  "effective": "1897-04-17",
+  "dateCertainty": "day",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-test-match-notts-county-sunderland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League"
+  ],
+  "notes": "Test matches, first round: Notts County 1-0 Sunderland (Saturday 17 April 1897), then 0-0 (Monday 19 April); Notts County won 1-0 on aggregate. The 1896-97 test matches were a mini-league of four, as in 1895-96: the bottom two of the First Division (Sunderland 15th, Burnley 16th) against the top two of the Second (Notts County, Newton Heath), two ties each home and away; the top two on points were elected to the First Division. Final test table: Notts County 6 points (2-2-0, 3-1), Sunderland 4 (3-2), Burnley 3 (3-4), Newton Heath 3 (3-5). Leg scores are as the page prints them (first-named club first in both legs); venues and attendances are not given. Date is the first leg."
+ },
+ {
+  "id": "press-1897-test-match-burnley-newton-heath",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1897-04-19",
+  "effective": "1897-04-19",
+  "dateCertainty": "day",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-test-match-burnley-newton-heath",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League"
+  ],
+  "notes": "Test matches, first round: Burnley 2-0 Newton Heath (Monday 19 April 1897), then 0-2 (Wednesday 21 April); 2-2 on aggregate. The 1896-97 test matches were a mini-league of four, as in 1895-96: the bottom two of the First Division (Sunderland 15th, Burnley 16th) against the top two of the Second (Notts County, Newton Heath), two ties each home and away; the top two on points were elected to the First Division. Final test table: Notts County 6 points (2-2-0, 3-1), Sunderland 4 (3-2), Burnley 3 (3-4), Newton Heath 3 (3-5). Leg scores are as the page prints them (first-named club first in both legs); venues and attendances are not given. Date is the first leg."
+ },
+ {
+  "id": "press-1897-test-match-burnley-notts-county",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1897-04-24",
+  "effective": "1897-04-24",
+  "dateCertainty": "day",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-test-match-burnley-notts-county",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League"
+  ],
+  "notes": "Test matches, second round: Burnley v Notts County 0-1 (Saturday 24 April 1897), then 1-1 (Monday 26 April); Notts County won 2-1 on aggregate and, finishing top of the test table, were elected to the First Division. The 1896-97 test matches were a mini-league of four, as in 1895-96: the bottom two of the First Division (Sunderland 15th, Burnley 16th) against the top two of the Second (Notts County, Newton Heath), two ties each home and away; the top two on points were elected to the First Division. Final test table: Notts County 6 points (2-2-0, 3-1), Sunderland 4 (3-2), Burnley 3 (3-4), Newton Heath 3 (3-5). Leg scores are as the page prints them (first-named club first in both legs); venues and attendances are not given. Date is the first leg."
+ },
+ {
+  "id": "press-1897-test-match-newton-heath-sunderland",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1897-04-24",
+  "effective": "1897-04-24",
+  "dateCertainty": "day",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-test-match-newton-heath-sunderland",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League"
+  ],
+  "notes": "Test matches, second round: Newton Heath v Sunderland 1-1 (Saturday 24 April 1897), then 0-2 (Monday 26 April); Sunderland won 3-1 on aggregate and kept their First Division place. Burnley, third, were relegated to the Second Division, Newton Heath stayed in it (the page suggests Burnley were preferred as the higher-division club in the tie for third on 3 points; it presents this as likely, not confirmed). The 1896-97 test matches were a mini-league of four, as in 1895-96: the bottom two of the First Division (Sunderland 15th, Burnley 16th) against the top two of the Second (Notts County, Newton Heath), two ties each home and away; the top two on points were elected to the First Division. Final test table: Notts County 6 points (2-2-0, 3-1), Sunderland 4 (3-2), Burnley 3 (3-4), Newton Heath 3 (3-5). Leg scores are as the page prints them (first-named club first in both legs); venues and attendances are not given. Date is the first leg."
+ },
+ {
+  "id": "press-1897-notts-county-second-division-champions",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1897-04-01",
+  "effective": "1897-04-01",
+  "dateCertainty": "month",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-1897-notts-county-second-division-champions",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League"
+  ],
+  "notes": "Notts County won the Second Division 1896-97 on 42 points (19-4-7, 92-43, goal average 2.140), ahead of Newton Heath 39 (1.647), Grimsby Town 38 and Small Heath 37; top Second Division scorers John Murphy and Tom Boucher on 22 goals each. The date is a month placeholder. Notts County then topped the test-match table and were elected to the First Division. The First Division champions Aston Villa (47 points, 21-5-4, 73-38) are staged in press-1897-aston-villa-league-champions; Burnley finished 16th on 19 points and Sunderland 15th on 23."
+ },
+ {
+  "id": "league-1897-luton-elected-burton-wanderers-out",
+  "kind": "authority",
+  "authority": "football-league",
+  "announced": "1897-06-01",
+  "effective": "1897-06-01",
+  "dateCertainty": "year",
+  "scope": {
+   "competitions": [
+    "football-league"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.league-1897-luton-elected-burton-wanderers-out",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League",
+   "https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League",
+   "https://en.wikipedia.org/wiki/Luton_Town_F.C.",
+   "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
+  ],
+  "notes": "Annual meeting of 1897 (no day, venue or votes on any page read; 1 June is a placeholder, certainty year). Luton Town were elected to the Second Division for 1897-98 (the 1897-98 League page marks them as the only new club); Burton Wanderers, 15th of 16 in 1896-97, were voted out (\"failed re-election\") and the 1897-98 membership list no longer has them (they returned to the Midland League and merged with Burton Swifts as Burton United in 1901). The 1896-97 League page also marks Burton Swifts and Lincoln City as re-elected. Luton had sold Dallow Lane after a loss in 1896-97 and moved to Dunstable Road. Which club Luton replaced is inferred from the two membership lists; the Luton page does not say."
+ }
+]
