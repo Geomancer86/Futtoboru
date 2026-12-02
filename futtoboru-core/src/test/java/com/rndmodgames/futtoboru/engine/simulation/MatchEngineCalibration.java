@@ -5,6 +5,9 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
@@ -105,9 +108,8 @@ final class MatchEngineCalibration {
             }
         }
         InjuryRules rules = InjuryRules.current();
-        List<int[]> scores = new ArrayList<>();
-        int strongerWins = 0;
-        int decided = 0;
+        List<MatchFixture> fixtures = new ArrayList<>();
+        List<RandomSource> streams = new ArrayList<>();
         for (int rep = 0; rep < repeats; rep++) {
             for (EcsCalibrationHarness.Pairing p : pairings) {
                 Club home = clubs.get(p.home());
@@ -118,17 +120,36 @@ final class MatchEngineCalibration {
                 TeamSheet awaySheet = pick(away, root.fork("teamsheet:" + key + ":" + away.getId()));
                 MatchWeather weather = MatchWeather.of(root, p.date(), MatchWeather.groundOf(home));
                 RandomSource hurt = root.fork("injuries:" + key);
-                MatchFixture f = new MatchFixture(key, home, away, p.date().atTime(15, 30), weather, false,
+                fixtures.add(new MatchFixture(key, home, away, p.date().atTime(15, 30), weather, false,
                         homeSheet, awaySheet,
                         MatchInjuries.roll(InstantMatchEngine.onField(homeSheet, home), rules,
                                 hurt.fork("home")),
                         MatchInjuries.roll(InstantMatchEngine.onField(awaySheet, away), rules,
                                 hurt.fork("away")),
-                        rules);
-                MatchOutcome o = engine.play(f, root.fork("match:" + key));
+                        rules));
+                streams.add(root.fork("match:" + key));
+            }
+        }
+        // CAL-01b: a result depends only on its fixture and its fork (RandomSource), so the matches run on a pool
+        // in any order and give the same report as one after another
+        int threads = Math.max(1, Math.min(fixtures.size(), Runtime.getRuntime().availableProcessors() / 2));
+        ExecutorService pool = Executors.newFixedThreadPool(threads);
+        List<Future<MatchOutcome>> played = new ArrayList<>();
+        try {
+            for (int i = 0; i < fixtures.size(); i++) {
+                MatchFixture f = fixtures.get(i);
+                RandomSource rng = streams.get(i);
+                played.add(pool.submit(() -> engine.play(f, rng)));
+            }
+            List<int[]> scores = new ArrayList<>();
+            int strongerWins = 0;
+            int decided = 0;
+            for (int i = 0; i < fixtures.size(); i++) {
+                MatchFixture f = fixtures.get(i);
+                MatchOutcome o = played.get(i).get();
                 scores.add(new int[] { o.homeGoals(), o.awayGoals() });
-                double hs = strength(f.homeSheet(), home);
-                double as = strength(f.awaySheet(), away);
+                double hs = strength(f.homeSheet(), f.home());
+                double as = strength(f.awaySheet(), f.away());
                 if (o.homeGoals() != o.awayGoals() && hs != as) {
                     decided++;
                     if ((hs > as) == (o.homeGoals() > o.awayGoals())) {
@@ -136,8 +157,10 @@ final class MatchEngineCalibration {
                     }
                 }
             }
+            return summarise(scores, decided == 0 ? 0 : 100.0 * strongerWins / decided);
+        } finally {
+            pool.shutdown();
         }
-        return summarise(scores, decided == 0 ? 0 : 100.0 * strongerWins / decided);
     }
 
     private static TeamSheet pick(Club club, RandomSource rng) {

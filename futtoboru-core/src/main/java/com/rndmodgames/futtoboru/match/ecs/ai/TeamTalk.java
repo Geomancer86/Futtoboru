@@ -28,8 +28,11 @@ public enum TeamTalk {
     PRAISE(0.10, 0, 1.0, 1, 0),
     /** "Demand more dash": harder running, a tired second half. */
     DEMAND_MORE(-0.05, 1, 1.0, 1, 0),
-    /** "Calm heads, keep the ball on the ground": no risks, short passing, gentler tackling. */
-    CALM(0.05, 0, 0.8, -2, 5),
+    /**
+     * "Calm heads, keep the ball on the ground": short passing, gentler tackling. It keeps the shot range (CAL-01):
+     * the AI calms the weaker side when level and the side one up, and a 2 m shorter range took a goal a game away.
+     */
+    CALM(0.05, 0, 0.8, 0, 5),
     /** "Rouse them for a rough second half": raises aggression and risk. */
     ROUSE(-0.08, 1, 1.5, 2, 0);
 

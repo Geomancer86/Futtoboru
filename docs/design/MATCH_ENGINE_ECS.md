@@ -293,8 +293,8 @@ speeds, shots per match where period reports give them (low weight).
 **Method:** E-20 harness plays the 1888-89 fixtures with the season squads, N seeds (pinned, so deterministic),
 compares distributions; tunes a few macro knobs (shot noise, keeper reach, decision aggression, pass error,
 home crowd effect, umpire accuracy) by coordinate search; commits tuned JSON. Acceptance bands from V2 §6 (goals
-±0.25, home-win ±5 pp, draw ±4 pp, histogram TV distance < 0.08). The club strength factor (D19-1) shapes inputs,
-never outcomes.
+±0.25, home-win ±5 pp, draw ±4 pp, histogram TV distance < 0.08). The club strength factor (D19-1) is gone (CAL-01b): the RAT-01 hand
+ratings (D39) carry club strength, and the adapter maps their scale onto the engine's (`RATED_SCALE_OFFSET` 3.3).
 
 **Test tiers:**
 1. **Physics, analytic:** no-drag flight matches the closed form; terminal speed under drag; bounce height ratio =

@@ -52,6 +52,14 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
     static final int HALF_MINUTES = 45;
     /** Ratings of a stand-in for an empty place: the bottom of the 3..23 scale. */
     static final double STAND_IN_RATING = 3;
+    /**
+     * CAL-01b: rating points taken off every real man's ratings on the way into the engine. The engine is tuned (E-20)
+     * on the generated 3d6 scale, where a League side's best eleven averages about 10; the RAT-01 hand ratings (D39)
+     * put the same elevens at about 13.2 (tier 3 = 12-16 in the key attributes), which took the engine to 7.5 goals a
+     * game. The offset maps the rated scale back onto the engine's: the measured gap between the two populations
+     * (League best elevens 13.2, generated best elevens 9.9). Relative strength between men and clubs is kept.
+     */
+    static final double RATED_SCALE_OFFSET = 3.3;
 
     private final EcsMatchEngine engine;
 
@@ -240,12 +248,11 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             InjuryRules rules = fixture.injuryRules() != null ? fixture.injuryRules() : InjuryRules.DEFAULTS;
             List<AthleteInputs> inputs = new ArrayList<>(TeamShape.SLOTS);
             List<Long> ids = new ArrayList<>(TeamShape.SLOTS);
-            double shift = com.rndmodgames.futtoboru.history.ClubStrength.ratingShift(club.getDataId());
             for (int s = 0; s < TeamShape.SLOTS; s++) {
                 Position pos = shape.slot(s).position();
                 Long playerId = gameSheet.getPlayerId(s);
                 Player p = playerId != null ? squad.get(playerId) : null;
-                AthleteInputs in = p == null ? standIn(pos) : shifted(inputs(p, pos, fixture), shift);
+                AthleteInputs in = p == null ? standIn(pos) : shifted(inputs(p, pos, fixture), -RATED_SCALE_OFFSET);
                 if (p != null && p.getPerson() != null) {
                     in = weakened(in, hurtShare(injuryOf(injuries, p.getPerson().getId()), rules));
                 }
@@ -307,7 +314,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 a.dribbling());
     }
 
-    /** D19-1: every rating moved by the club's strength shift (clamped to 3..23); age and condition kept. */
+    /** Every rating moved by {@code shift} (clamped to 3..23); age and condition kept. */
     static AthleteInputs shifted(AthleteInputs a, double shift) {
         if (shift == 0) {
             return a;
