@@ -168,7 +168,7 @@ public final class FanMeter {
     }
 
     /** True when the opponent is among the club's {@code rivals} in the data (either way round). */
-    static boolean isRival(Club club, Club opponent) {
+    public static boolean isRival(Club club, Club opponent) {
         GameData data = DatabaseLoader.getInstance().getGameData();
         if (data == null || club == null || opponent == null || club.getDataId() == null
                 || opponent.getDataId() == null) {
