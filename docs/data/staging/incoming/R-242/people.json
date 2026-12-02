@@ -1,0 +1,1840 @@
+[
+ {
+  "id": "alan-mahon-1978",
+  "firstName": "Alan",
+  "lastName": "Mahon",
+  "born": "1978-04-04",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alan_Mahon",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1978-04-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "alan-morgan-1973",
+  "firstName": "Alan",
+  "lastName": "Morgan",
+  "born": "1973-11-02",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alan_Morgan",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-11-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "allan-nielsen-1971",
+  "firstName": "Allan",
+  "lastName": "Nielsen",
+  "born": "1971-03-13",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Allan_Nielsen",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1971-03-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "andrew-johnson-1981",
+  "firstName": "Andrew",
+  "lastName": "Johnson",
+  "born": "1981-02-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andrew_Johnson",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1981-02-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "andy-griffin-1979",
+  "firstName": "Andy",
+  "lastName": "Griffin",
+  "born": "1979-03-17",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andy_Griffin",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1979-03-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Newcastle United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "andy-impey-1971",
+  "firstName": "Andy",
+  "lastName": "Impey",
+  "born": "1971-09-30",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andy_Impey",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1971-09-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "andy-parkinson-1979",
+  "firstName": "Andy",
+  "lastName": "Parkinson",
+  "born": "1979-05-27",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andy_Parkinson",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1979-05-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "andy-sinton-1966",
+  "firstName": "Andy",
+  "lastName": "Sinton",
+  "born": "1966-03-19",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andy_Sinton",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1966-03-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "andy-thompson-1967",
+  "firstName": "Andy",
+  "lastName": "Thompson",
+  "born": "1967-11-09",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andy_Thompson",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1967-11-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "anthony-gardner-1980",
+  "firstName": "Anthony",
+  "lastName": "Gardner",
+  "born": "1980-09-19",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anthony_Gardner",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1980-09-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "ashley-cole-1980",
+  "firstName": "Ashley",
+  "lastName": "Cole",
+  "born": "1980-12-20",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ashley_Cole",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1980-12-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, Arsenal (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "ben-thatcher-1975",
+  "firstName": "Ben",
+  "lastName": "Thatcher",
+  "born": "1975-11-30",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ben_Thatcher",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1975-11-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "benito-carbone-1971",
+  "firstName": "Benito",
+  "lastName": "Carbone",
+  "born": "1971-08-14",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Benito_Carbone",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1971-08-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "bernard-lambourde-1971",
+  "firstName": "Bernard",
+  "lastName": "Lambourde",
+  "born": "1971-05-11",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bernard_Lambourde",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1971-05-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "boudewijn-zenden-1976",
+  "firstName": "Boudewijn",
+  "lastName": "Zenden",
+  "born": "1976-08-15",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boudewijn_Zenden",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1976-08-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "bryan-hughes-1976",
+  "firstName": "Bryan",
+  "lastName": "Hughes",
+  "born": "1976-06-19",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bryan_Hughes",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1976-06-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "carlo-cudicini-1973",
+  "firstName": "Carlo",
+  "lastName": "Cudicini",
+  "born": "1973-09-06",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlo_Cudicini",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-09-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "chris-armstrong-1971",
+  "firstName": "Chris",
+  "lastName": "Armstrong",
+  "born": "1971-06-19",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chris_Armstrong",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1971-06-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "chris-perry-1973",
+  "firstName": "Chris",
+  "lastName": "Perry",
+  "born": "1973-04-26",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chris_Perry",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-04-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "chris-powell-1969",
+  "firstName": "Chris",
+  "lastName": "Powell",
+  "born": "1969-09-08",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chris_Powell",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1969-09-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Charlton Athletic (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "clint-hill-1978",
+  "firstName": "Clint",
+  "lastName": "Hill",
+  "born": "1978-10-19",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clint_Hill",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1978-10-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "damien-duff-1979",
+  "firstName": "Damien",
+  "lastName": "Duff",
+  "born": "1979-03-02",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Damien_Duff",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1979-03-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "danny-higginbotham-1978",
+  "firstName": "Danny",
+  "lastName": "Higginbotham",
+  "born": "1978-12-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danny_Higginbotham",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1978-12-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "danny-mills-1977",
+  "firstName": "Danny",
+  "lastName": "Mills",
+  "born": "1977-05-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danny_Mills",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-05-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leeds United (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "danny-murphy-1977",
+  "firstName": "Danny",
+  "lastName": "Murphy",
+  "born": "1977-03-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danny_Murphy",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-03-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, Liverpool (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "danny-sonner-1972",
+  "firstName": "Danny",
+  "lastName": "Sonner",
+  "born": "1972-01-09",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danny_Sonner",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1972-01-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "darius-vassell-1980",
+  "firstName": "Darius",
+  "lastName": "Vassell",
+  "born": "1980-06-13",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darius_Vassell",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1980-06-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "darren-purse-1977",
+  "firstName": "Darren",
+  "lastName": "Purse",
+  "born": "1977-02-14",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Darren_Purse",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-02-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "dave-challinor-1975",
+  "firstName": "Dave",
+  "lastName": "Challinor",
+  "born": "1975-10-02",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dave_Challinor",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1975-10-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "david-dunn-1979",
+  "firstName": "David",
+  "lastName": "Dunn",
+  "born": "1979-12-27",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Dunn",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1979-12-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "david-ginola-1967",
+  "firstName": "David",
+  "lastName": "Ginola",
+  "born": "1967-01-25",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Ginola",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1967-01-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "david-holdsworth-1968",
+  "firstName": "David",
+  "lastName": "Holdsworth",
+  "born": "1968-11-08",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Holdsworth",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1968-11-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "dele-adebola-1975",
+  "firstName": "Dele",
+  "lastName": "Adebola",
+  "born": "1975-06-23",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dele_Adebola",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1975-06-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "eidur-gudjohnsen-1978",
+  "firstName": "Eidur",
+  "lastName": "Gudjohnsen",
+  "born": "1978-09-15",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eidur_Gudjohnsen",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1978-09-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "espen-baardsen-1977",
+  "firstName": "Espen",
+  "lastName": "Baardsen",
+  "born": "1977-12-07",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Espen_Baardsen",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-12-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "freddie-ljungberg-1977",
+  "firstName": "Freddie",
+  "lastName": "Ljungberg",
+  "born": "1977-04-16",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Freddie_Ljungberg",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-04-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "gareth-barry-1981",
+  "firstName": "Gareth",
+  "lastName": "Barry",
+  "born": "1981-02-23",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gareth_Barry",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1981-02-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, Aston Villa (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "gareth-roberts-1978",
+  "firstName": "Gareth",
+  "lastName": "Roberts",
+  "born": "1978-02-06",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gareth_Roberts",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1978-02-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "gary-jones-1975",
+  "firstName": "Gary",
+  "lastName": "Jones",
+  "born": "1975-05-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gary_Jones",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1975-05-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "geoff-horsfield-1973",
+  "firstName": "Geoff",
+  "lastName": "Horsfield",
+  "born": "1973-11-01",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geoff_Horsfield",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-11-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "george-boateng-1975",
+  "firstName": "George",
+  "lastName": "Boateng",
+  "born": "1975-09-05",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_Boateng",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1975-09-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "george-weah-1966",
+  "firstName": "George",
+  "lastName": "Weah",
+  "born": "1966-10-01",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/George_Weah",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1966-10-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "gerry-taggart-1970",
+  "firstName": "Gerry",
+  "lastName": "Taggart",
+  "born": "1970-10-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gerry_Taggart",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1970-10-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "gregory-vignal-1981",
+  "firstName": "Gregory",
+  "lastName": "Vignal",
+  "born": "1981-07-19",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gregory_Vignal",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1981-07-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "ian-bennett-1971",
+  "firstName": "Ian",
+  "lastName": "Bennett",
+  "born": "1971-10-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ian_Bennett",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1971-10-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "ian-marshall-1966",
+  "firstName": "Ian",
+  "lastName": "Marshall",
+  "born": "1966-03-20",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ian_Marshall",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1966-03-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "igor-biscan-1978",
+  "firstName": "Igor",
+  "lastName": "Biscan",
+  "born": "1978-05-04",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Igor_Biscan",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1978-05-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "jaap-stam-1972",
+  "firstName": "Jaap",
+  "lastName": "Stam",
+  "born": "1972-07-17",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jaap_Stam",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1972-07-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "jamie-carragher-1978",
+  "firstName": "Jamie",
+  "lastName": "Carragher",
+  "born": "1978-01-28",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jamie_Carragher",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1978-01-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, Liverpool (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "jesper-blomqvist-1974",
+  "firstName": "Jesper",
+  "lastName": "Blomqvist",
+  "born": "1974-02-05",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jesper_Blomqvist",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1974-02-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "jesper-gronkjaer-1977",
+  "firstName": "Jesper",
+  "lastName": "Gronkjaer",
+  "born": "1977-08-12",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jesper_Gronkjaer",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-08-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "jimmy-floyd-hasselbaink-1972",
+  "firstName": "Jimmy Floyd",
+  "lastName": "Hasselbaink",
+  "born": "1972-03-27",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jimmy_Floyd_Hasselbaink",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1972-03-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "jlloyd-samuel-1981",
+  "firstName": "Jlloyd",
+  "lastName": "Samuel",
+  "born": "1981-03-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jlloyd_Samuel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1981-03-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "joe-cole-1981",
+  "firstName": "Joe",
+  "lastName": "Cole",
+  "born": "1981-11-08",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Cole",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1981-11-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds West Ham United (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "joe-murphy-1981",
+  "firstName": "Joe",
+  "lastName": "Murphy",
+  "born": "1981-08-21",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Joe_Murphy",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1981-08-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "john-achterberg-1971",
+  "firstName": "John",
+  "lastName": "Achterberg",
+  "born": "1971-07-08",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_Achterberg",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1971-07-08 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "john-arne-riise-1980",
+  "firstName": "John Arne",
+  "lastName": "Riise",
+  "born": "1980-09-24",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_Arne_Riise",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1980-09-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "john-curtis-1978",
+  "firstName": "John",
+  "lastName": "Curtis",
+  "born": "1978-09-03",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_Curtis",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1978-09-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "john-terry-1980",
+  "firstName": "John",
+  "lastName": "Terry",
+  "born": "1980-12-07",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_Terry",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1980-12-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "jon-harley-1979",
+  "firstName": "Jon",
+  "lastName": "Harley",
+  "born": "1979-09-26",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jon_Harley",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1979-09-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "jon-mccarthy-1970",
+  "firstName": "Jon",
+  "lastName": "McCarthy",
+  "born": "1970-08-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jon_McCarthy",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1970-08-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "jonathan-greening-1979",
+  "firstName": "Jonathan",
+  "lastName": "Greening",
+  "born": "1979-01-02",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jonathan_Greening",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1979-01-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "jonathan-woodgate-1865",
+  "firstName": "Jonathan",
+  "lastName": "Woodgate",
+  "born": "1865",
+  "country": "england",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jonathan_Woodgate"
+  ],
+  "notes": "R-242: no birth staged: no usable Wikidata row for the exact label with a club a page places him at, or no page places him at a club; 1865 placeholder as in core."
+ },
+ {
+  "id": "jordi-cruyff-1974",
+  "firstName": "Jordi",
+  "lastName": "Cruyff",
+  "born": "1974-02-09",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jordi_Cruyff",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1974-02-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "jose-dominguez-1974",
+  "firstName": "Jose",
+  "lastName": "Dominguez",
+  "born": "1974-02-16",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jose_Dominguez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1974-02-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "julian-joachim-1974",
+  "firstName": "Julian",
+  "lastName": "Joachim",
+  "born": "1974-09-20",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Julian_Joachim",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1974-09-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "kanu-1865",
+  "firstName": "",
+  "lastName": "Kanu",
+  "born": "1865",
+  "country": "england",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kanu"
+  ],
+  "notes": "R-242: no birth staged: a one-name player printed without a given name (not inferred); 1865 placeholder as in core."
+ },
+ {
+  "id": "keith-gillespie-1975",
+  "firstName": "Keith",
+  "lastName": "Gillespie",
+  "born": "1975-02-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Keith_Gillespie",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1975-02-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "kevin-phillips-1973",
+  "firstName": "Kevin",
+  "lastName": "Phillips",
+  "born": "1973-07-25",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kevin_Phillips",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-07-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Sunderland (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "kieron-dyer-1978",
+  "firstName": "Kieron",
+  "lastName": "Dyer",
+  "born": "1978-12-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kieron_Dyer",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1978-12-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Newcastle United (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "lauren-1865",
+  "firstName": "",
+  "lastName": "Lauren",
+  "born": "1865",
+  "country": "england",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lauren"
+  ],
+  "notes": "R-242: no birth staged: a one-name player printed without a given name (not inferred); 1865 placeholder as in core."
+ },
+ {
+  "id": "ledley-king-1980",
+  "firstName": "Ledley",
+  "lastName": "King",
+  "born": "1980-10-12",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ledley_King",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1980-10-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, Tottenham Hotspur (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "lee-hendrie-1977",
+  "firstName": "Lee",
+  "lastName": "Hendrie",
+  "born": "1977-05-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lee_Hendrie",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-05-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "luke-young-1979",
+  "firstName": "Luke",
+  "lastName": "Young",
+  "born": "1979-07-19",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luke_Young",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1979-07-19 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "marcelo-1865",
+  "firstName": "",
+  "lastName": "Marcelo",
+  "born": "1865",
+  "country": "england",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcelo"
+  ],
+  "notes": "R-242: no birth staged: a one-name player printed without a given name (not inferred); 1865 placeholder as in core."
+ },
+ {
+  "id": "mario-melchiot-1976",
+  "firstName": "Mario",
+  "lastName": "Melchiot",
+  "born": "1976-11-04",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mario_Melchiot",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1976-11-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "mark-delaney-1976",
+  "firstName": "Mark",
+  "lastName": "Delaney",
+  "born": "1976-05-13",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_Delaney",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1976-05-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "mark-wilson-1979",
+  "firstName": "Mark",
+  "lastName": "Wilson",
+  "born": "1979-02-09",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_Wilson",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1979-02-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "martin-grainger-1972",
+  "firstName": "Martin",
+  "lastName": "Grainger",
+  "born": "1972-08-23",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Martin_Grainger",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1972-08-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "martin-o-connor-1967",
+  "firstName": "Martin",
+  "lastName": "O'Connor",
+  "born": "1967-12-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Martin_O'Connor",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1967-12-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "martin-taylor-1979",
+  "firstName": "Martin",
+  "lastName": "Taylor",
+  "born": "1979-11-09",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Martin_Taylor",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1979-11-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "massimo-taibi-1970",
+  "firstName": "Massimo",
+  "lastName": "Taibi",
+  "born": "1970-02-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Massimo_Taibi",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1970-02-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "matt-elliott-1968",
+  "firstName": "Matt",
+  "lastName": "Elliott",
+  "born": "1968-11-01",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Matt_Elliott",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1968-11-01 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "matt-jansen-1977",
+  "firstName": "Matt",
+  "lastName": "Jansen",
+  "born": "1977-10-20",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Matt_Jansen",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-10-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "mauricio-taricco-1973",
+  "firstName": "Mauricio",
+  "lastName": "Taricco",
+  "born": "1973-03-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mauricio_Taricco",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-03-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "michael-black-1976",
+  "firstName": "Michael",
+  "lastName": "Black",
+  "born": "1976-10-06",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Black",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1976-10-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "michael-carrick-1981",
+  "firstName": "Michael",
+  "lastName": "Carrick",
+  "born": "1981-07-28",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Carrick",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1981-07-28 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds West Ham United (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "michael-gray-1865",
+  "firstName": "Michael",
+  "lastName": "Gray",
+  "born": "1865",
+  "country": "england",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Gray"
+  ],
+  "notes": "R-242: no birth staged: no usable Wikidata row for the exact label with a club a page places him at, or no page places him at a club; 1865 placeholder as in core."
+ },
+ {
+  "id": "michael-johnson-1973",
+  "firstName": "Michael",
+  "lastName": "Johnson",
+  "born": "1973-07-04",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Johnson",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-07-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "michael-ricketts-1978",
+  "firstName": "Michael",
+  "lastName": "Ricketts",
+  "born": "1978-12-04",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Ricketts",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1978-12-04 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Bolton Wanderers (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "mikael-silvestre-1977",
+  "firstName": "Mikael",
+  "lastName": "Silvestre",
+  "born": "1977-08-09",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mikael_Silvestre",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-08-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "nick-culkin-1978",
+  "firstName": "Nick",
+  "lastName": "Culkin",
+  "born": "1978-07-06",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nick_Culkin",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1978-07-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "nicky-eaden-1972",
+  "firstName": "Nicky",
+  "lastName": "Eaden",
+  "born": "1972-12-12",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nicky_Eaden",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1972-12-12 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "nils-eric-johansson-1980",
+  "firstName": "Nils-Eric",
+  "lastName": "Johansson",
+  "born": "1980-01-13",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nils-Eric_Johansson",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1980-01-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "ole-gunnar-solskjaer-1973",
+  "firstName": "Ole Gunnar",
+  "lastName": "Solskjaer",
+  "born": "1973-02-26",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ole_Gunnar_Solskjaer",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-02-26 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "oleh-luzhnyi-1968",
+  "firstName": "Oleh",
+  "lastName": "Luzhnyi",
+  "born": "1968-08-05",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oleh_Luzhnyi",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1968-08-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "owen-hargreaves-1981",
+  "firstName": "Owen",
+  "lastName": "Hargreaves",
+  "born": "1981-01-20",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Owen_Hargreaves",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1981-01-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Bayern Munich (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "patrik-berger-1973",
+  "firstName": "Patrik",
+  "lastName": "Berger",
+  "born": "1973-11-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patrik_Berger",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-11-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "pegguy-arphexad-1973",
+  "firstName": "Pegguy",
+  "lastName": "Arphexad",
+  "born": "1973-05-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pegguy_Arphexad",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-05-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "peter-enckelman-1977",
+  "firstName": "Peter",
+  "lastName": "Enckelman",
+  "born": "1977-03-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peter_Enckelman",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-03-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Aston Villa, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "phil-gilchrist-1973",
+  "firstName": "Phil",
+  "lastName": "Gilchrist",
+  "born": "1973-08-25",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Phil_Gilchrist",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-08-25 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "quinton-fortune-1977",
+  "firstName": "Quinton",
+  "lastName": "Fortune",
+  "born": "1977-05-21",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Quinton_Fortune",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-05-21 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "raimond-van-der-gouw-1963",
+  "firstName": "Raimond",
+  "lastName": "van der Gouw",
+  "born": "1963-03-24",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raimond_van_der_Gouw",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1963-03-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "ramon-vega-1971",
+  "firstName": "Ramon",
+  "lastName": "Vega",
+  "born": "1971-06-14",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ramon_Vega",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1971-06-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "reuben-hazell-1979",
+  "firstName": "Reuben",
+  "lastName": "Hazell",
+  "born": "1979-04-24",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reuben_Hazell",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1979-04-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "richard-wright-1977",
+  "firstName": "Richard",
+  "lastName": "Wright",
+  "born": "1977-11-05",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Richard_Wright",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-11-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, Ipswich Town (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "robbie-savage-1974",
+  "firstName": "Robbie",
+  "lastName": "Savage",
+  "born": "1974-10-18",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Robbie_Savage",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1974-10-18 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "robert-pires-1973",
+  "firstName": "Robert",
+  "lastName": "Pires",
+  "born": "1973-10-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Robert_Pires",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-10-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "robert-ullathorne-1971",
+  "firstName": "Robert",
+  "lastName": "Ullathorne",
+  "born": "1971-10-11",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Robert_Ullathorne",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1971-10-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "ronnie-wallwork-1977",
+  "firstName": "Ronnie",
+  "lastName": "Wallwork",
+  "born": "1977-09-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ronnie_Wallwork",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-09-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "ronny-johnsen-1969",
+  "firstName": "Ronny",
+  "lastName": "Johnsen",
+  "born": "1969-06-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ronny_Johnsen",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1969-06-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "sami-hyypia-1973",
+  "firstName": "Sami",
+  "lastName": "Hyypia",
+  "born": "1973-10-07",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sami_Hyypia",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-10-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "sander-westerveld-1974",
+  "firstName": "Sander",
+  "lastName": "Westerveld",
+  "born": "1974-10-23",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sander_Westerveld",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1974-10-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "serhii-rebrov-1974",
+  "firstName": "Serhii",
+  "lastName": "Rebrov",
+  "born": "1974-06-03",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Serhii_Rebrov",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1974-06-03 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "seth-johnson-1865",
+  "firstName": "Seth",
+  "lastName": "Johnson",
+  "born": "1865",
+  "country": "england",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seth_Johnson"
+  ],
+  "notes": "R-242: no birth staged: no usable Wikidata row for the exact label with a club a page places him at, or no page places him at a club; 1865 placeholder as in core."
+ },
+ {
+  "id": "silvio-maric-1975",
+  "firstName": "Silvio",
+  "lastName": "Maric",
+  "born": "1975-03-20",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Silvio_Maric",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1975-03-20 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Newcastle United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "simon-davies-1979",
+  "firstName": "Simon",
+  "lastName": "Davies",
+  "born": "1979-10-23",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Simon_Davies",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1979-10-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "slavisa-jokanovic-1968",
+  "firstName": "Slavisa",
+  "lastName": "Jokanovic",
+  "born": "1968-08-16",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Slavisa_Jokanovic",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1968-08-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "stan-lazaridis-1972",
+  "firstName": "Stan",
+  "lastName": "Lazaridis",
+  "born": "1972-08-16",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stan_Lazaridis",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1972-08-16 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Birmingham City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "stefan-malz-1972",
+  "firstName": "Stefan",
+  "lastName": "Malz",
+  "born": "1972-06-15",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stefan_Malz",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1972-06-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "stefan-oakes-1978",
+  "firstName": "Stefan",
+  "lastName": "Oakes",
+  "born": "1978-09-06",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stefan_Oakes",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1978-09-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "steffen-iversen-1976",
+  "firstName": "Steffen",
+  "lastName": "Iversen",
+  "born": "1976-11-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Steffen_Iversen",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1976-11-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "stephane-henchoz-1974",
+  "firstName": "Stephane",
+  "lastName": "Henchoz",
+  "born": "1974-09-07",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stephane_Henchoz",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1974-09-07 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "stephen-carr-1976",
+  "firstName": "Stephen",
+  "lastName": "Carr",
+  "born": "1976-08-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stephen_Carr",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1976-08-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "stephen-glass-1976",
+  "firstName": "Stephen",
+  "lastName": "Glass",
+  "born": "1976-05-23",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stephen_Glass",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1976-05-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Newcastle United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "steve-guppy-1969",
+  "firstName": "Steve",
+  "lastName": "Guppy",
+  "born": "1969-03-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Steve_Guppy",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1969-03-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "steve-harper-1975",
+  "firstName": "Steve",
+  "lastName": "Harper",
+  "born": "1975-03-14",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Steve_Harper",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1975-03-14 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Newcastle United, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "steve-yates-1970",
+  "firstName": "Steve",
+  "lastName": "Yates",
+  "born": "1970-01-29",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Steve_Yates",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1970-01-29 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tranmere Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "steven-gerrard-1980",
+  "firstName": "Steven",
+  "lastName": "Gerrard",
+  "born": "1980-05-30",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Steven_Gerrard",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1980-05-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, Liverpool (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "stig-inge-bjornebye-1969-2",
+  "firstName": "Stig Inge",
+  "lastName": "Bjornebye",
+  "born": "1969-12-11",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stig_Inge_Bjornebye",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1969-12-11 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Blackburn Rovers, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "stuart-campbell-1977",
+  "firstName": "Stuart",
+  "lastName": "Campbell",
+  "born": "1977-12-09",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stuart_Campbell",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-12-09 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "sylvain-wiltord-1974",
+  "firstName": "Sylvain",
+  "lastName": "Wiltord",
+  "born": "1974-05-10",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sylvain_Wiltord",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1974-05-10 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "sylvinho-1865",
+  "firstName": "",
+  "lastName": "Sylvinho",
+  "born": "1865",
+  "country": "england",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sylvinho"
+  ],
+  "notes": "R-242: no birth staged: a one-name player printed without a given name (not inferred); 1865 placeholder as in core."
+ },
+ {
+  "id": "theodoros-zagorakis-1971",
+  "firstName": "Theodoros",
+  "lastName": "Zagorakis",
+  "born": "1971-10-27",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theodoros_Zagorakis",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1971-10-27 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Leicester City, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "thierry-henry-1977",
+  "firstName": "Thierry",
+  "lastName": "Henry",
+  "born": "1977-08-17",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thierry_Henry",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-08-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Arsenal, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "tim-sherwood-1969",
+  "firstName": "Tim",
+  "lastName": "Sherwood",
+  "born": "1969-02-06",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tim_Sherwood",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1969-02-06 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Tottenham Hotspur, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "trevor-sinclair-1973",
+  "firstName": "Trevor",
+  "lastName": "Sinclair",
+  "born": "1973-03-02",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trevor_Sinclair",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-03-02 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds West Ham United (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "vladimir-smicer-1973",
+  "firstName": "Vladimir",
+  "lastName": "Smicer",
+  "born": "1973-05-24",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vladimir_Smicer",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1973-05-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Liverpool, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "wayne-bridge-1980",
+  "firstName": "Wayne",
+  "lastName": "Bridge",
+  "born": "1980-08-05",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wayne_Bridge",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1980-08-05 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Southampton (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "wes-brown-1979",
+  "firstName": "Wes",
+  "lastName": "Brown",
+  "born": "1979-10-13",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wes_Brown",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1979-10-13 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Manchester United, Manchester United (RSSSF), the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "william-gallas-1977",
+  "firstName": "William",
+  "lastName": "Gallas",
+  "born": "1977-08-17",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/William_Gallas",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-242: birth 1977-08-17 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds Chelsea, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (England) as in R-231."
+ },
+ {
+  "id": "yordi-1865",
+  "firstName": "",
+  "lastName": "Yordi",
+  "born": "1865",
+  "country": "england",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yordi"
+  ],
+  "notes": "R-242: no birth staged: a one-name player printed without a given name (not inferred); 1865 placeholder as in core."
+ }
+]
