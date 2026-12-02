@@ -36,6 +36,7 @@ import validate  # noqa: E402
 
 DEFAULT_STAGING = HERE.parents[1] / "docs" / "data" / "staging"
 LIST_FILES = ["clubs.json", "grounds.json", "people.json", "era/events.json"]
+LINK_FILES = ["institutions.json", "club_links.json"]  # DATA-INST: new kinds; core has none yet, so only additions
 TEXT_FILE = "text/en/history.json"
 PLACE_KINDS = {"city", "town", "village", "district"}
 PLACE_FIELDS = {"id", "name", "kind", "area", "country", "population", "lat", "lon", "confidence", "sources", "notes",
@@ -810,6 +811,20 @@ def build(staging: Path, core_root: Path, tmp: Path):
                 files.append(rel)
         if (core / "seasons" / season.name / "season.json").exists() and season.name not in manifest["seasons"]:
             manifest["seasons"].append(season.name)
+    # DATA-INST: institutions and club links (staging root, or the WORKSTATION `proposed/` folder) go into the temp copy
+    # as the core files `institutions.json` / `club_links.json`, so the full validator checks them and their refs.
+    for f in LINK_FILES:
+        sp = next((c for c in (staging / f, staging / "proposed" / f) if c.exists()), None)
+        if sp is None:
+            continue
+        staged = read(sp)
+        if not isinstance(staged, list):
+            errors.append(f"{f}: expected a list of records")
+            continue
+        if staged:
+            write(core / f, merge_list(read(core / f) if (core / f).exists() else [], staged, f, errors, plan))
+            if f not in files:
+                files.append(f)
     write(core / "pack.json", manifest)
 
     pf = staging / "places.json"

@@ -22,6 +22,7 @@ from pathlib import Path
 DEFAULT_ROOT = Path(__file__).resolve().parents[2] / "futtoboru-core" / "src" / "main" / "resources" / "gamedata"
 
 ID_RE = re.compile(r"^([a-z0-9]+(-[a-z0-9]+)*\.)?[a-z0-9]+(-[a-z0-9]+)*$")  # core: slug; mods: author.slug
+LINK_ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*(--[a-z0-9]+(-[a-z0-9]+)*){2}$")  # club_link: <club>--<who>--<relation>
 DATE_RE = re.compile(r"^\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$")
 DATETIME_RE = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$")
 ATTRS = {"strength", "endurance", "stamina", "speed", "acceleration", "jumping", "dexterity", "concentration",
@@ -80,7 +81,9 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          # R-05 candidate sources: newspapers for adverts, Scottish agents (DATA_MODEL.md "Recruitment and languages")
          "newspaper", "agent",
          # G-09 training (DATA_MODEL.md "Training")
-         "training-activity", "training-intensity", "training-plan", "training-week", "training-rule", "training-template"]
+         "training-activity", "training-intensity", "training-plan", "training-week", "training-rule", "training-template",
+         # DATA-INST founding institutions and patrons of clubs (DATA_MODEL.md "Institutions and club links")
+         "institution", "club-link"]
 # R-02 / R-11a: research grade of a rule, wage, origin, area or rate row (RECRUITMENT_1888-1900.md H/M/L; `estimate` =
 # no direct source, the reasoning is in `sources`; `placeholder` = gameplay tuning, D30 A3)
 DATA_CONFIDENCE = {"high", "medium", "low", "estimate", "placeholder"}
@@ -118,6 +121,12 @@ ERA_CERTAINTY = {"day", "month", "year", "season"}
 ERA_OPS = {"set", "scale", "add"}
 ERA_CATEGORIES = {"AUTHORITY", "LEAGUE", "SYSTEM"}
 ERA_PRIORITIES = {"LOW", "NORMAL", "HIGH"}
+# DATA-INST: what a club's founding body was, how a club is tied to it (or to a patron), what the tie gives, why it ended
+INSTITUTION_TYPES = {"church", "cricket", "rugby", "old-boys", "pub", "brewery", "works", "railway", "school", "athletic"}
+LINK_RELATIONS = {"founded-by", "landlord", "patron", "absorbed", "meeting-place", "section-of", "works-team-of"}
+LINK_CHANNELS = {"ground", "members", "money", "standing", "jobs"}
+LINK_END_REASONS = {"lapsed", "quarrel", "unknown"}
+LINK_DATE_RE = re.compile(r"^\d{4}(-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]))?$")  # a year or a full date
 ERA_GROUPS = ("rules", "ball", "kit", "league")
 BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBundle_sp_la")
 
@@ -133,8 +142,19 @@ ENUMS = {"era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidenc
          "standing": STANDINGS, "source_kind": SOURCE_KINDS, "origin_club_kind": ORIGIN_CLUB_KINDS,
          "weekday": WEEKDAYS, "cup_round": CUP_ROUNDS, "neutral_gate": NEUTRAL_GATES, "later_draws": LATER_DRAWS,
          "club_origin": CLUB_ORIGINS, "rating_role": RATING_ROLES, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
-         "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS}
+         "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS,
+         "institution_type": INSTITUTION_TYPES, "link_relation": LINK_RELATIONS, "link_channel": LINK_CHANNELS,
+         "link_end_reason": LINK_END_REASONS}
 SPECS = {
+    # DATA-INST: a founding body (church, cricket club, pub...); a club_link ties a club to one institution OR one person
+    "institution": {"id": ("str", True), "name": ("str", True), "type": ("enum:institution_type", True),
+                    "founded": ("int", False), "confidence": ("enum:confidence", True), "sources": ("strs", True),
+                    "notes": ("str", False)},
+    "club_link": {"id": ("str", True), "club": ("ref:club", True), "institution": ("ref:institution", False),
+                  "person": ("ref:person", False), "relation": ("enum:link_relation", True), "from": ("str", True),
+                  "until": ("str", False), "channels": ("enums:link_channel", True), "strength": ("int", True),
+                  "endReason": ("enum:link_end_reason", False), "confidence": ("enum:confidence", True),
+                  "sources": ("strs", True), "notes": ("str", False)},
     "era_event": {"id": ("str", True), "kind": ("enum:era_kind", True), "authority": ("enum:era_authority", True),
                   "announced": ("str", True), "effective": ("str", True),
                   "dateCertainty": ("enum:era_certainty", False), "scope": ("obj:era_scope", False),
@@ -377,6 +397,7 @@ PACK_FILES = {
     "training/weeks.json": ("training_week", "training-week"),
     "training/rules.json": ("training_rule", "training-rule"),
     "training/templates.json": ("training_template", "training-template"),
+    "institutions.json": ("institution", "institution"), "club_links.json": ("club_link", "club-link"),
 }
 SEASON_FILES = {
     "squads.json": ("squad", None), "nationality_modifiers.json": ("nationality_modifier", None),
@@ -417,7 +438,8 @@ def check_record(rec, spec_name: str, where: str, rep: Report, refs: list):
                 rep.error(where, f"missing field `{k}`")
             continue
         check_value(rec[k], typ, f"{where}.{k}", rep, refs)
-    if "id" in spec and isinstance(rec.get("id"), str) and not ID_RE.match(rec["id"]):
+    id_re = LINK_ID_RE if spec_name == "club_link" else ID_RE
+    if "id" in spec and isinstance(rec.get("id"), str) and not id_re.match(rec["id"]):
         rep.error(where, f"bad id `{rec['id']}` (lower-case slug like `preston-north-end`; mods: `author.slug`)")
     if spec_name in SOURCED:
         check_history_sourced(rec, spec_name, where, rep)
@@ -448,12 +470,41 @@ def check_history_sourced(rec: dict, spec_name: str, where: str, rep: Report):
         rep.error(where, f"`from` {a} is after `to` {b}")
 
 
+def check_club_link(rec: dict, where: str, rep: Report):
+    """DATA-INST: a link names exactly one of `institution` | `person`; years/dates run forwards; strength 0..3; `sources` has a non-empty entry (D14)."""
+    held = [k for k in ("institution", "person") if rec.get(k) is not None]
+    if len(held) != 1:
+        rep.error(where, "a club link needs exactly one of `institution` / `person`")
+    for k in ("from", "until"):
+        v = rec.get(k)
+        if isinstance(v, str) and not LINK_DATE_RE.match(v):
+            rep.error(f"{where}.{k}", f"`{v}` is not a year (1878) or a date (1878-05-01)")
+    a, b = rec.get("from"), rec.get("until")
+    if isinstance(a, str) and isinstance(b, str) and LINK_DATE_RE.match(a) and LINK_DATE_RE.match(b) and b[:4] < a[:4]:
+        rep.error(where, f"`until` {b} is before `from` {a}")
+    s = rec.get("strength")
+    if is_int(s) and not 0 <= s <= 3:
+        rep.error(f"{where}.strength", f"{s} is outside 0-3")
+    check_link_sources(rec, where, rep)
+
+
+def check_link_sources(rec: dict, where: str, rep: Report):
+    """DATA-INST: no source, no record (D14), whatever the confidence."""
+    src = rec.get("sources")
+    if isinstance(src, list) and not any(isinstance(x, str) and x.strip() for x in src):
+        rep.error(f"{where}.sources", "empty (every institution and link needs a source)")
+
+
 def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
     """P2-14: what a field spec can't say about the calendar and neutral grounds (same checks in GameData)."""
     if spec_name == "day_rule":
         anchors = [k for k in ("onOrAfter", "onOrBefore") if rec.get(k) is not None]
         if len(anchors) != 1:
             rep.error(where, "a date rule needs exactly one of `onOrAfter` / `onOrBefore`")
+    elif spec_name == "institution":
+        check_link_sources(rec, where, rep)
+    elif spec_name == "club_link":
+        check_club_link(rec, where, rep)
     elif spec_name == "calendar_cup":
         for k, low in (("daysBetweenRounds", 1), ("maxEarlyRounds", 0), ("drawDaysAfterRound", 0)):
             v = rec.get(k)
