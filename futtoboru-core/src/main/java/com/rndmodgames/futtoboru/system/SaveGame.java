@@ -577,6 +577,27 @@ public class SaveGame implements Serializable {
         return watchTrips;
     }
 
+    /** TRN-01: the clubs' trainers in change (engine/jobs/TrainerHiring). Optional in saves. */
+    private List<com.rndmodgames.futtoboru.data.jobs.TrainerSearch> trainerSearches = new ArrayList<>();
+    /** TRN-01: the weekly wage (pence) a club agreed with a trainer it engaged, by club id. Optional in saves. */
+    private java.util.Map<String, Integer> trainerWages = new java.util.TreeMap<>();
+
+    /** @return the trainer searches, open and past (never null) */
+    public List<com.rndmodgames.futtoboru.data.jobs.TrainerSearch> getTrainerSearches() {
+        if (trainerSearches == null) {
+            trainerSearches = new ArrayList<>();
+        }
+        return trainerSearches;
+    }
+
+    /** @return the weekly wage in pence agreed with the club's engaged trainer, by club id (never null) */
+    public java.util.Map<String, Integer> getTrainerWages() {
+        if (trainerWages == null) {
+            trainerWages = new java.util.TreeMap<>();
+        }
+        return trainerWages;
+    }
+
     /** @return the adverts placed (never null) */
     public List<com.rndmodgames.futtoboru.data.recruitment.Advert> getAdverts() {
         if (adverts == null) {
