@@ -1,0 +1,3046 @@
+[
+  {
+    "id": "press-20020724-2002-03-champions-league-first-qualifying-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-07-24",
+    "effective": "2002-07-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania",
+        "armenia",
+        "bosnia-and-herzegovina",
+        "cyprus",
+        "estonia",
+        "finland",
+        "georgia",
+        "iceland",
+        "kazakhstan",
+        "lithuania",
+        "luxembourg",
+        "moldova",
+        "north-macedonia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20020724-2002-03-champions-league-first-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League first qualifying round (first legs 17 July, second legs 24 July 2002 as printed): 7 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. F91 Dudelange v Vardar: leg 1 1-1, leg 2 0-3, aggregate 1-4; Željezničar v ÍA: leg 1 3-0, leg 2 1-0, aggregate 4-0; Flora v APOEL: leg 1 0-0, leg 2 0-1, aggregate 0-1; Sheriff Tiraspol v Zhenis: leg 1 2-1, leg 2 2-3, aggregate 4-4 (away goals); Tampere United v Pyunik: leg 1 0-4, leg 2 0-2, aggregate 0-6; Kaunas v Dinamo Tirana: leg 1 2-3, leg 2 0-0, aggregate 2-3; Torpedo Kutaisi v B36: leg 1 5-2, leg 2 1-0, aggregate 6-2. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-second-qualifying-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "albania",
+        "armenia",
+        "austria",
+        "belarus",
+        "bosnia-and-herzegovina",
+        "bulgaria",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "georgia",
+        "hungary",
+        "israel",
+        "latvia",
+        "malta",
+        "moldova",
+        "north-macedonia",
+        "norway",
+        "poland",
+        "portugal",
+        "serbia",
+        "slovakia",
+        "slovenia",
+        "sweden",
+        "switzerland",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-second-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League second qualifying round (round dates not printed on the page read, date is a placeholder). One more tie of this round (a Belgian club v Dinamo București, 4-1 on aggregate) is cut off on the page read and not staged: 13 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Sheriff Tiraspol v GAK: leg 1 1-4, leg 2 0-2, aggregate 1-6; Maccabi Haifa v Belshina Bobruisk: leg 1 4-0, leg 2 1-0, aggregate 5-0; Dynamo Kyiv v Pyunik: leg 1 4-0, leg 2 2-2, aggregate 6-2; Zalaegerszeg v Zagreb: leg 1 1-0, leg 2 1-2, aggregate 2-2 (away goals; the page bolds Zalaegerszeg); Boavista v Hibernians: leg 1 4-0, leg 2 3-3, aggregate 7-3; Sparta Prague v Torpedo Kutaisi: leg 1 3-0, leg 2 2-1, aggregate 5-1; Skonto v Levski Sofia: leg 1 0-0, leg 2 0-2, aggregate 0-2; Vardar v Legia Warsaw: leg 1 1-3, leg 2 1-1, aggregate 2-4; Hammarby IF v Partizan: leg 1 1-1, leg 2 0-4, aggregate 1-5; Žilina v Basel: leg 1 1-1, leg 2 0-3, aggregate 1-4; Maribor v APOEL: leg 1 2-1, leg 2 2-4, aggregate 4-5; Lillestrøm v Željezničar: leg 1 0-1, leg 2 0-1, aggregate 0-2; Brøndby v Dinamo Tirana: leg 1 1-0, leg 2 4-0, aggregate 5-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-third-qualifying-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "france",
+        "germany",
+        "greece",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "poland",
+        "portugal",
+        "russia",
+        "serbia",
+        "spain",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-third-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League third qualifying round (round dates not printed on the page read, date is a placeholder): 13 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Genk v Sparta Prague: leg 1 2-0, leg 2 2-4, aggregate 4-4 (away goals); Feyenoord v Fenerbahçe: leg 1 1-0, leg 2 2-0, aggregate 3-0; Maccabi Haifa v Sturm Graz: leg 1 2-0, leg 2 3-3, aggregate 5-3; Boavista v Auxerre: leg 1 0-1, leg 2 0-0, aggregate 0-1; APOEL v AEK Athens: leg 1 2-3, leg 2 0-1, aggregate 2-4; Sporting CP v Internazionale: leg 1 0-0, leg 2 0-2, aggregate 0-2; Partizan v Bayern Munich: leg 1 0-3, leg 2 1-3, aggregate 1-6; Shakhtar Donetsk v Club Brugge: leg 1 1-1, leg 2 1-1, aggregate 2-2 (penalties 1-4 as printed, after extra time in leg 2); GAK v Lokomotiv Moscow: leg 1 0-2, leg 2 3-3, aggregate 3-5; Rosenborg v Brøndby: leg 1 1-0, leg 2 3-2, aggregate 4-2; Levski Sofia v Dynamo Kyiv: leg 1 0-1, leg 2 0-1, aggregate 0-2; Milan v Slovan Liberec: leg 1 1-0, leg 2 1-2, aggregate 2-2 (away goals); Barcelona v Legia Warsaw: leg 1 3-0, leg 2 1-0, aggregate 4-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-first-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-first-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League first group stage, group A: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Dortmund 2-1 Auxerre; Dortmund 1-1 PSV; Auxerre 1-0 Dortmund; Auxerre 0-0 PSV; PSV 1-3 Dortmund; PSV 3-0 Auxerre. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-first-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "russia",
+        "spain",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-first-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League first group stage, group B: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Valencia 6-2 Basel; Valencia 3-0 Spartak Moscow; Basel 2-2 Valencia; Basel 2-0 Spartak Moscow; Spartak Moscow 0-3 Valencia; Spartak Moscow 0-2 Basel. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-first-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "belgium",
+        "greece",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-first-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League first group stage, group C: 12 matches staged, scores home-away as printed: Real Madrid 0-1 Roma; Real Madrid 2-2 AEK Athens; Real Madrid 6-0 Genk; Roma 0-3 Real Madrid; Roma 1-1 AEK Athens; Roma 0-0 Genk; AEK Athens 3-3 Real Madrid; AEK Athens 0-0 Roma; AEK Athens 1-1 Genk; Genk 1-1 Real Madrid; Genk 0-1 Roma; Genk 0-0 AEK Athens. Table (P W-D-L GF-GA pts, recomputed): Real Madrid 6 2-3-1 15-7 9 pts; Roma 6 2-3-1 3-4 9 pts; AEK Athens 6 0-6-0 7-7 6 pts; Genk 6 0-4-2 2-9 4 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-first-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "italy",
+        "netherlands",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-first-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League first group stage, group D: 12 matches staged, scores home-away as printed: Internazionale 1-0 Ajax; Internazionale 1-2 Lyon; Internazionale 3-0 Rosenborg; Ajax 1-2 Internazionale; Ajax 2-1 Lyon; Ajax 1-1 Rosenborg; Lyon 3-3 Internazionale; Lyon 0-2 Ajax; Lyon 5-0 Rosenborg; Rosenborg 2-2 Internazionale; Rosenborg 0-0 Ajax; Rosenborg 1-1 Lyon. Table (P W-D-L GF-GA pts, recomputed): Internazionale 6 3-2-1 12-8 11 pts; Lyon 6 2-2-2 12-9 8 pts; Ajax 6 2-2-2 6-5 8 pts; Rosenborg 6 0-4-2 4-12 4 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-first-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy",
+        "netherlands",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-first-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League first group stage, group E: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Juventus 5-0 Dynamo Kyiv; Juventus 2-0 Feyenoord; Dynamo Kyiv 1-2 Juventus; Dynamo Kyiv 2-0 Feyenoord; Feyenoord 1-1 Juventus; Feyenoord 0-0 Dynamo Kyiv. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-first-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany",
+        "greece",
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-first-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League first group stage, group F: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Leverkusen 2-1 Maccabi Haifa; Leverkusen 2-0 Olympiacos; Maccabi Haifa 0-2 Leverkusen; Maccabi Haifa 3-0 Olympiacos; Olympiacos 6-2 Leverkusen; Olympiacos 3-3 Maccabi Haifa. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-first-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-first-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League first group stage, group G: 12 matches staged, scores home-away as printed: Milan 1-2 Deportivo La Coruña; Milan 2-1 Lens; Milan 2-1 Bayern Munich; Deportivo La Coruña 0-4 Milan; Deportivo La Coruña 3-1 Lens; Deportivo La Coruña 2-1 Bayern Munich; Lens 2-1 Milan; Lens 3-1 Deportivo La Coruña; Lens 1-1 Bayern Munich; Bayern Munich 1-2 Milan; Bayern Munich 2-3 Deportivo La Coruña; Bayern Munich 3-3 Lens. Table (P W-D-L GF-GA pts, recomputed): Milan 6 4-0-2 12-7 12 pts; Deportivo La Coruña 6 4-0-2 11-12 12 pts; Lens 6 2-2-2 11-11 8 pts; Bayern Munich 6 0-2-4 9-13 2 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-first-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "belgium",
+        "russia",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-first-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League first group stage, group H: 12 matches staged, scores home-away as printed: Barcelona 1-0 Lokomotiv Moscow; Barcelona 3-2 Club Brugge; Barcelona 3-1 Galatasaray; Lokomotiv Moscow 1-3 Barcelona; Lokomotiv Moscow 2-0 Club Brugge; Lokomotiv Moscow 0-2 Galatasaray; Club Brugge 0-1 Barcelona; Club Brugge 0-0 Lokomotiv Moscow; Club Brugge 3-1 Galatasaray; Galatasaray 0-2 Barcelona; Galatasaray 1-2 Lokomotiv Moscow; Galatasaray 0-0 Club Brugge. Table (P W-D-L GF-GA pts, recomputed): Barcelona 6 6-0-0 13-4 18 pts; Lokomotiv Moscow 6 2-1-3 5-7 7 pts; Club Brugge 6 1-2-3 5-7 5 pts; Galatasaray 6 1-1-4 5-10 4 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-second-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "russia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-second-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League second group stage, group C: 12 matches staged, scores home-away as printed: Milan 1-0 Real Madrid; Real Madrid 3-1 Milan; Milan 0-1 Borussia Dortmund; Borussia Dortmund 0-1 Milan; Milan 1-0 Lokomotiv Moscow; Lokomotiv Moscow 0-1 Milan; Real Madrid 2-1 Borussia Dortmund; Borussia Dortmund 1-1 Real Madrid; Real Madrid 2-2 Lokomotiv Moscow; Lokomotiv Moscow 0-1 Real Madrid; Borussia Dortmund 3-0 Lokomotiv Moscow; Lokomotiv Moscow 1-2 Borussia Dortmund. Table (P W-D-L GF-GA pts, recomputed): Milan 6 4-0-2 5-4 12 pts; Real Madrid 6 3-2-1 9-6 11 pts; Borussia Dortmund 6 3-1-2 8-5 10 pts; Lokomotiv Moscow 6 0-1-5 3-10 1 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-second-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-second-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League second group stage, group A: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Barcelona 3-0 Internazionale; Internazionale 0-0 Barcelona; Barcelona 2-0 Bayer Leverkusen; Bayer Leverkusen 1-2 Barcelona; Internazionale 3-2 Bayer Leverkusen; Bayer Leverkusen 0-2 Internazionale. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-second-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy",
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-second-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League second group stage, group B: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Valencia 1-1 Ajax; Ajax 1-1 Valencia; Valencia 0-3 Roma; Roma 0-1 Valencia; Ajax 2-1 Roma; Roma 1-1 Ajax. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2002-2002-03-champions-league-second-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2002-12-31",
+    "effective": "2002-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2002-2002-03-champions-league-second-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League second group stage, group D: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Juventus 4-0 Basel; Basel 2-1 Juventus; Juventus 3-2 Deportivo La Coruña; Deportivo La Coruña 2-2 Juventus; Basel 1-0 Deportivo La Coruña; Deportivo La Coruña 1-0 Basel. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2003-2002-03-champions-league-quarter-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-12-31",
+    "effective": "2003-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy",
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2003-2002-03-champions-league-quarter-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League quarter-finals, 3 of 4 ties (Real Madrid v Manchester United is another lane's; round dates not printed on the page read, the date is a placeholder). Leg scores team 1 first; sums checked in code: Ajax v Milan: leg 1 0-0, leg 2 2-3, aggregate 2-3; Internazionale v Valencia: leg 1 1-0, leg 2 1-2, aggregate 2-2 (Internazionale on away goals); Juventus v Barcelona: leg 1 1-1, leg 2 2-1, aggregate 3-2 (leg 2 after extra time). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2003-2002-03-champions-league-semi-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-12-31",
+    "effective": "2003-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2003-2002-03-champions-league-semi-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2002-03 Champions League semi-finals (round dates not printed on the page read, the date is a placeholder): Real Madrid v Juventus: leg 1 2-1, leg 2 1-3, aggregate 3-4; Milan v Internazionale: leg 1 0-0, leg 2 1-1, aggregate 1-1 (Milan on away goals). Leg 1 is team 1 at home on the page's order. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20030723-2003-04-champions-league-first-qualifying-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-07-23",
+    "effective": "2003-07-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania",
+        "armenia",
+        "bosnia-and-herzegovina",
+        "cyprus",
+        "estonia",
+        "georgia",
+        "iceland",
+        "kazakhstan",
+        "latvia",
+        "lithuania",
+        "luxembourg",
+        "malta",
+        "moldova"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030723-2003-04-champions-league-first-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League first qualifying round (first legs 16 July, second legs 23 July 2003 as printed). The ties with Bohemians, Barry Town and Glentoran are not staged. Glentoran v HJK and Bohemians v BATE Borisov involve a Northern Irish and a Republic of Ireland club: 7 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Pyunik v KR: leg 1 1-0, leg 2 1-1, aggregate 2-1; Sheriff Tiraspol v Flora: leg 1 1-0, leg 2 1-1, aggregate 2-1; HB v Kaunas: leg 1 0-1, leg 2 1-4, aggregate 1-5; Grevenmacher v Leotar: leg 1 0-0, leg 2 0-2, aggregate 0-2; Sliema Wanderers v Skonto: leg 1 2-0, leg 2 1-3, aggregate 3-3 (away goals); Omonia v Irtysh: leg 1 0-0, leg 2 2-1, aggregate 2-1; Dinamo Tbilisi v Tirana: leg 1 3-0, leg 2 0-3, aggregate 3-3 (Tirana won 4-2 on penalties after extra time in leg 2 (printed 2-4 p)). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20030806-2003-04-champions-league-second-qualifying-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-08-06",
+    "effective": "2003-08-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania",
+        "armenia",
+        "austria",
+        "belgium",
+        "bosnia-and-herzegovina",
+        "bulgaria",
+        "croatia",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "finland",
+        "hungary",
+        "israel",
+        "malta",
+        "moldova",
+        "north-macedonia",
+        "poland",
+        "romania",
+        "russia",
+        "serbia",
+        "slovakia",
+        "slovenia",
+        "sweden",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030806-2003-04-champions-league-second-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League second qualifying round (first legs 30 July, second legs 6 August 2003 as printed). Kaunas v Celtic and Bohemians v Rosenborg are not staged; the page text read was cut off after the Tirana tie, so any further ties of the round are missing: 12 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. MTK Hungária v HJK: leg 1 3-1, leg 2 0-1, aggregate 3-2; Pyunik v CSKA Sofia: leg 1 0-2, leg 2 0-1, aggregate 0-3; Leotar v Slavia Prague: leg 1 1-2, leg 2 0-2, aggregate 1-4; Sheriff Tiraspol v Shakhtar Donetsk: leg 1 0-0, leg 2 0-2, aggregate 0-2; Žilina v Maccabi Tel Aviv: leg 1 1-0, leg 2 1-1, aggregate 2-1; Maribor v Dinamo Zagreb: leg 1 1-1, leg 2 1-2, aggregate 2-3; CSKA Moscow v Vardar: leg 1 1-2, leg 2 1-1, aggregate 2-3; Rapid București v Anderlecht: leg 1 0-0, leg 2 2-3, aggregate 2-3; Partizan v Djurgårdens IF: leg 1 1-1, leg 2 2-2, aggregate 3-3 (away goals); Wisła Kraków v Omonia: leg 1 5-2, leg 2 2-2, aggregate 7-4; Copenhagen v Sliema Wanderers: leg 1 4-1, leg 2 6-0, aggregate 10-1; Tirana v GAK: leg 1 1-5, leg 2 1-2, aggregate 2-7. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20030827-2003-04-champions-league-third-qualifying-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-08-27",
+    "effective": "2003-08-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "czech-republic",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "netherlands",
+        "north-macedonia",
+        "norway",
+        "poland",
+        "portugal",
+        "russia",
+        "spain",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030827-2003-04-champions-league-third-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League third qualifying round (first legs 12-13 August, second legs 26-27 August 2003 as printed; individual dates not printed). MTK Hungária v Celtic, Rangers v Copenhagen, Žilina v Chelsea and Partizan v Newcastle United are not staged: 12 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Vardar v Sparta Prague: leg 1 2-3, leg 2 2-2, aggregate 4-5; Austria Wien v Marseille: leg 1 0-1, leg 2 0-0, aggregate 0-1; Club Brugge v Dortmund: leg 1 2-1, leg 2 1-2, aggregate 3-3 (Club Brugge won 4-2 on penalties after extra time in leg 2); Shakhtar Donetsk v Lokomotiv Moscow: leg 1 1-0, leg 2 1-3, aggregate 2-3; Lazio v Benfica: leg 1 3-1, leg 2 1-0, aggregate 4-1; Dynamo Kyiv v Dinamo Zagreb: leg 1 3-1, leg 2 2-0, aggregate 5-1; Rosenborg v Deportivo La Coruña: leg 1 0-0, leg 2 0-1, aggregate 0-1; Grasshopper v AEK Athens: leg 1 1-0, leg 2 1-3, aggregate 2-3; Celta Vigo v Slavia Prague: leg 1 3-0, leg 2 0-2, aggregate 3-2; Galatasaray v CSKA Sofia: leg 1 3-0, leg 2 3-0, aggregate 6-0; Anderlecht v Wisła Kraków: leg 1 3-1, leg 2 1-0, aggregate 4-1; GAK v Ajax: leg 1 1-1, leg 2 1-2, aggregate 2-3 (leg 2 after extra time). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2003-2003-04-champions-league-first-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-12-31",
+    "effective": "2003-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "belgium",
+        "france",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2003-2003-04-champions-league-first-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League first group stage, group A: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Lyon 1-1 Bayern Munich; Lyon 1-0 Anderlecht; Bayern Munich 1-2 Lyon; Bayern Munich 1-0 Anderlecht; Anderlecht 1-0 Lyon; Anderlecht 1-1 Bayern Munich. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2003-2003-04-champions-league-first-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-12-31",
+    "effective": "2003-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy",
+        "russia",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2003-2003-04-champions-league-first-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League first group stage, group B: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Lokomotiv Moscow 3-0 Internazionale; Lokomotiv Moscow 3-2 Dynamo Kyiv; Internazionale 1-1 Lokomotiv Moscow; Internazionale 2-1 Dynamo Kyiv; Dynamo Kyiv 2-0 Lokomotiv Moscow; Dynamo Kyiv 1-1 Internazionale. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2003-2003-04-champions-league-first-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-12-31",
+    "effective": "2003-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "greece",
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2003-2003-04-champions-league-first-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League first group stage, group C: 12 matches staged, scores home-away as printed: Monaco 8-3 Deportivo La Coruña; Monaco 1-1 PSV Eindhoven; Monaco 4-0 AEK Athens; Deportivo La Coruña 1-0 Monaco; Deportivo La Coruña 2-0 PSV Eindhoven; Deportivo La Coruña 3-0 AEK Athens; PSV Eindhoven 1-2 Monaco; PSV Eindhoven 3-2 Deportivo La Coruña; PSV Eindhoven 2-0 AEK Athens; AEK Athens 0-0 Monaco; AEK Athens 1-1 Deportivo La Coruña; AEK Athens 0-1 PSV Eindhoven. Table (P W-D-L GF-GA pts, recomputed): Monaco 6 3-2-1 15-6 11 pts; PSV Eindhoven 6 3-1-2 8-7 10 pts; Deportivo La Coruña 6 3-1-2 12-12 10 pts; AEK Athens 6 0-2-4 1-11 2 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2003-2003-04-champions-league-first-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-12-31",
+    "effective": "2003-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "greece",
+        "italy",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2003-2003-04-champions-league-first-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League first group stage, group D: 12 matches staged, scores home-away as printed: Juventus 4-2 Real Sociedad; Juventus 2-1 Galatasaray; Juventus 7-0 Olympiacos; Real Sociedad 0-0 Juventus; Real Sociedad 1-1 Galatasaray; Real Sociedad 1-0 Olympiacos; Galatasaray 2-0 Juventus; Galatasaray 1-2 Real Sociedad; Galatasaray 1-0 Olympiacos; Olympiacos 1-2 Juventus; Olympiacos 2-2 Real Sociedad; Olympiacos 3-0 Galatasaray. Table (P W-D-L GF-GA pts, recomputed): Juventus 6 4-1-1 15-6 13 pts; Real Sociedad 6 2-3-1 8-8 9 pts; Galatasaray 6 2-1-3 6-8 7 pts; Olympiacos 6 1-1-4 6-13 4 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2003-2003-04-champions-league-first-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-12-31",
+    "effective": "2003-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2003-2003-04-champions-league-first-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League first group stage, group E: the group has an English, Scottish, Welsh or Irish club, so only the 2 matches between the other clubs are staged (no table), scores home-away as printed: Stuttgart 2-0 Panathinaikos; Panathinaikos 1-3 Stuttgart. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2003-2003-04-champions-league-first-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-12-31",
+    "effective": "2003-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "portugal",
+        "serbia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2003-2003-04-champions-league-first-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League first group stage, group F: 12 matches staged, scores home-away as printed: Real Madrid 1-1 Porto; Real Madrid 4-2 Marseille; Real Madrid 1-0 Partizan; Porto 1-3 Real Madrid; Porto 1-0 Marseille; Porto 2-1 Partizan; Marseille 1-2 Real Madrid; Marseille 2-3 Porto; Marseille 3-0 Partizan; Partizan 0-0 Real Madrid; Partizan 1-1 Porto; Partizan 1-1 Marseille. Table (P W-D-L GF-GA pts, recomputed): Real Madrid 6 4-2-0 11-5 14 pts; Porto 6 3-2-1 9-8 11 pts; Marseille 6 1-1-4 9-11 4 pts; Partizan 6 0-3-3 3-8 3 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2003-2003-04-champions-league-first-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-12-31",
+    "effective": "2003-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "italy",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2003-2003-04-champions-league-first-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League first group stage, group G: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Sparta Prague 2-1 Beşiktaş; Sparta Prague 1-0 Lazio; Beşiktaş 1-0 Sparta Prague; Beşiktaş 0-2 Lazio; Lazio 2-2 Sparta Prague; Lazio 1-1 Beşiktaş. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2003-2003-04-champions-league-first-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-12-31",
+    "effective": "2003-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "belgium",
+        "italy",
+        "netherlands",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2003-2003-04-champions-league-first-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League first group stage, group H: 12 matches staged, scores home-away as printed: Milan 1-2 Celta Vigo; Milan 0-1 Club Brugge; Milan 1-0 Ajax; Celta Vigo 0-0 Milan; Celta Vigo 1-1 Club Brugge; Celta Vigo 3-2 Ajax; Club Brugge 0-1 Milan; Club Brugge 1-1 Celta Vigo; Club Brugge 2-1 Ajax; Ajax 0-1 Milan; Ajax 1-0 Celta Vigo; Ajax 2-0 Club Brugge. Table (P W-D-L GF-GA pts, recomputed): Milan 6 3-1-2 4-3 10 pts; Celta Vigo 6 2-3-1 7-6 9 pts; Club Brugge 6 2-2-2 5-6 8 pts; Ajax 6 2-0-4 6-7 6 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2004-2003-04-champions-league-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-12-31",
+    "effective": "2004-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "france",
+        "germany",
+        "italy",
+        "russia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2004-2003-04-champions-league-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League round of 16 (5 of 8 ties; round dates not printed on the page read, the date is a placeholder; Celta Vigo v Arsenal, Porto v Manchester United and Stuttgart v Chelsea involve English clubs): 5 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Bayern Munich v Real Madrid: leg 1 1-1, leg 2 0-1, aggregate 1-2; Deportivo La Coruña v Juventus: leg 1 1-0, leg 2 1-0, aggregate 2-0; Lokomotiv Moscow v Monaco: leg 1 2-1, leg 2 0-1, aggregate 2-2 (Monaco on away goals); Real Sociedad v Lyon: leg 1 0-1, leg 2 0-1, aggregate 0-2; Sparta Prague v Milan: leg 1 0-0, leg 2 1-4, aggregate 1-4. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2004-2003-04-champions-league-quarter-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-12-31",
+    "effective": "2004-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "italy",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2004-2003-04-champions-league-quarter-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League quarter-finals (3 of 4 ties; Chelsea v Arsenal is another lane's; no dates printed on the page read, the date is a placeholder): 3 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Milan v Deportivo La Coruña: leg 1 4-1, leg 2 0-4, aggregate 4-5; Porto v Lyon: leg 1 2-0, leg 2 2-2, aggregate 4-2; Real Madrid v Monaco: leg 1 4-2, leg 2 1-3, aggregate 5-5 (Monaco on away goals). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2004-2003-04-champions-league-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-12-31",
+    "effective": "2004-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2004-2003-04-champions-league-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2003-04 Champions League semi-final (the other semi-final, Monaco v Chelsea 5-3, involves an English club; no dates printed on the page read, the date is a placeholder): 1 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Porto v Deportivo La Coruña: leg 1 0-0, leg 2 1-0, aggregate 1-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040721-2004-05-champions-league-first-qualifying-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-07-21",
+    "effective": "2004-07-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania",
+        "armenia",
+        "azerbaijan",
+        "belarus",
+        "bosnia-and-herzegovina",
+        "estonia",
+        "georgia",
+        "lithuania",
+        "luxembourg",
+        "malta",
+        "moldova",
+        "north-macedonia",
+        "slovenia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040721-2004-05-champions-league-first-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League first qualifying round (draw 25 June; first legs 13-14 July, second legs 21 July 2004 as printed). KR v Shelbourne, Skonto v Rhyl and Linfield v HJK are not staged (Irish, Welsh and Northern Irish clubs): 7 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Flora v HIT Gorica: leg 1 2-4, leg 2 1-3, aggregate 3-7; Pobeda v Pyunik: leg 1 1-3, leg 2 1-1, aggregate 2-4; Sheriff Tiraspol v Jeunesse Esch: leg 1 2-0, leg 2 0-1, aggregate 2-1; WIT Georgia v HB: leg 1 5-0, leg 2 0-3, aggregate 5-3; Sliema Wanderers v Kaunas: leg 1 0-2, leg 2 1-4, aggregate 1-6; Široki Brijeg v Neftçi: leg 1 2-1, leg 2 0-1, aggregate 2-2 (away goals); Gomel v Tirana: leg 1 0-2, leg 2 1-0, aggregate 1-2. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040804-2004-05-champions-league-second-qualifying-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-08-04",
+    "effective": "2004-08-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania",
+        "armenia",
+        "azerbaijan",
+        "belgium",
+        "bulgaria",
+        "cyprus",
+        "czech-republic",
+        "denmark",
+        "finland",
+        "georgia",
+        "hungary",
+        "israel",
+        "latvia",
+        "lithuania",
+        "moldova",
+        "norway",
+        "poland",
+        "romania",
+        "russia",
+        "serbia",
+        "slovakia",
+        "slovenia",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040804-2004-05-champions-league-second-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League second qualifying round (legs 27-28 July and 4 August 2004 as printed). Hajduk Split v Shelbourne is not staged (Irish club): 13 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Pyunik v Shakhtar Donetsk: leg 1 1-3, leg 2 0-1, aggregate 1-4; APOEL v Sparta Prague: leg 1 2-2, leg 2 1-2, aggregate 3-4; Rosenborg v Sheriff Tiraspol: leg 1 2-1, leg 2 2-0, aggregate 4-1; Young Boys v Red Star Belgrade: leg 1 2-2, leg 2 0-3, aggregate 2-5; HIT Gorica v Copenhagen: leg 1 1-2, leg 2 5-0, aggregate 6-2; Neftçi v CSKA Moscow: leg 1 0-0, leg 2 0-2, aggregate 0-2; Žilina v Dinamo București: leg 1 0-1, leg 2 0-1, aggregate 0-2; HJK v Maccabi Tel Aviv: leg 1 0-0, leg 2 0-1, aggregate 0-1; Skonto v Trabzonspor: leg 1 1-1, leg 2 0-3, aggregate 1-4; Club Brugge v Lokomotiv Plovdiv: leg 1 2-0, leg 2 4-0, aggregate 6-0; Tirana v Ferencváros: leg 1 2-3, leg 2 1-0, aggregate 3-3 (away goals); Djurgårdens IF v Kaunas: leg 1 0-0, leg 2 2-0, aggregate 2-0; WIT Georgia v Wisła Kraków: leg 1 2-8, leg 2 0-3, aggregate 2-11. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040825-2004-05-champions-league-third-qualifying-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-08-25",
+    "effective": "2004-08-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "czech-republic",
+        "france",
+        "germany",
+        "greece",
+        "hungary",
+        "israel",
+        "italy",
+        "netherlands",
+        "norway",
+        "poland",
+        "portugal",
+        "serbia",
+        "slovenia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040825-2004-05-champions-league-third-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League third qualifying round (draw 30 July; legs 10-11 and 24-25 August 2004 as printed). GAK v Liverpool, CSKA Moscow v Rangers, Dinamo București v Manchester United and Shelbourne v Deportivo La Coruña are not staged (English, Scottish and Irish clubs): 12 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Juventus v Djurgårdens IF: leg 1 2-2, leg 2 4-1, aggregate 6-3; Ferencváros v Sparta Prague: leg 1 1-0, leg 2 0-2, aggregate 1-2 (leg 2 after extra time); Rosenborg v Maccabi Haifa: leg 1 2-1, leg 2 3-2, aggregate 5-3 (leg 2 after extra time); Bayer Leverkusen v Baník Ostrava: leg 1 5-0, leg 2 1-2, aggregate 6-2; Shakhtar Donetsk v Club Brugge: leg 1 4-1, leg 2 2-2, aggregate 6-3; Dynamo Kyiv v Trabzonspor: leg 1 1-2, leg 2 2-0, aggregate 3-2; Red Star Belgrade v PSV Eindhoven: leg 1 3-2, leg 2 0-5, aggregate 3-7; Basel v Internazionale: leg 1 1-1, leg 2 1-4, aggregate 2-5; Benfica v Anderlecht: leg 1 1-0, leg 2 0-3, aggregate 1-3; PAOK v Maccabi Tel Aviv: leg 1 0-3, leg 2 0-1, aggregate 0-4 (leg 1 0-3 awarded as printed); HIT Gorica v Monaco: leg 1 0-3, leg 2 0-6, aggregate 0-9; Wisła Kraków v Real Madrid: leg 1 0-2, leg 2 1-3, aggregate 1-5. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2004-2004-05-champions-league-first-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-12-31",
+    "effective": "2004-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "greece",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2004-2004-05-champions-league-first-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League first group stage, group A: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Monaco 2-1 Olympiacos; Monaco 2-0 Deportivo La Coruña; Olympiacos 1-0 Monaco; Olympiacos 1-0 Deportivo La Coruña; Deportivo La Coruña 0-5 Monaco; Deportivo La Coruña 0-0 Olympiacos. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2004-2004-05-champions-league-first-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-12-31",
+    "effective": "2004-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2004-2004-05-champions-league-first-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League first group stage, group B: 12 matches staged, scores home-away as printed: Bayer Leverkusen 3-0 Real Madrid; Bayer Leverkusen 3-0 Dynamo Kyiv; Bayer Leverkusen 3-1 Roma; Real Madrid 1-1 Bayer Leverkusen; Real Madrid 1-0 Dynamo Kyiv; Real Madrid 4-2 Roma; Dynamo Kyiv 4-2 Bayer Leverkusen; Dynamo Kyiv 2-2 Real Madrid; Dynamo Kyiv 2-0 Roma; Roma 1-1 Bayer Leverkusen; Roma 0-3 Real Madrid; Roma 0-3 Dynamo Kyiv. Table (P W-D-L GF-GA pts, recomputed): Bayer Leverkusen 6 3-2-1 13-7 11 pts; Real Madrid 6 3-2-1 11-8 11 pts; Dynamo Kyiv 6 3-1-2 11-8 10 pts; Roma 6 0-1-5 4-16 1 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2004-2004-05-champions-league-first-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-12-31",
+    "effective": "2004-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany",
+        "israel",
+        "italy",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2004-2004-05-champions-league-first-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League first group stage, group C: 12 matches staged, scores home-away as printed: Juventus 1-0 Bayern Munich; Juventus 1-0 Ajax; Juventus 1-0 Maccabi Tel Aviv; Bayern Munich 0-1 Juventus; Bayern Munich 4-0 Ajax; Bayern Munich 5-1 Maccabi Tel Aviv; Ajax 0-1 Juventus; Ajax 2-2 Bayern Munich; Ajax 3-0 Maccabi Tel Aviv; Maccabi Tel Aviv 1-1 Juventus; Maccabi Tel Aviv 0-1 Bayern Munich; Maccabi Tel Aviv 2-1 Ajax. Table (P W-D-L GF-GA pts, recomputed): Juventus 6 5-1-0 6-1 16 pts; Bayern Munich 6 3-1-2 12-5 10 pts; Ajax 6 1-1-4 6-10 4 pts; Maccabi Tel Aviv 6 1-1-4 4-12 4 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2004-2004-05-champions-league-first-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-12-31",
+    "effective": "2004-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "france",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2004-2004-05-champions-league-first-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League first group stage, group D: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Lyon 4-2 Fenerbahçe; Lyon 5-0 Sparta Prague; Fenerbahçe 1-3 Lyon; Fenerbahçe 1-0 Sparta Prague; Sparta Prague 1-2 Lyon; Sparta Prague 0-1 Fenerbahçe. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2004-2004-05-champions-league-first-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-12-31",
+    "effective": "2004-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "greece",
+        "netherlands",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2004-2004-05-champions-league-first-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League first group stage, group E: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: PSV Eindhoven 1-0 Panathinaikos; PSV Eindhoven 1-0 Rosenborg; Panathinaikos 4-1 PSV Eindhoven; Panathinaikos 2-1 Rosenborg; Rosenborg 1-2 PSV Eindhoven; Rosenborg 2-2 Panathinaikos. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2004-2004-05-champions-league-first-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-12-31",
+    "effective": "2004-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2004-2004-05-champions-league-first-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League first group stage, group F: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Milan 1-0 Barcelona; Milan 4-0 Shakhtar Donetsk; Barcelona 2-1 Milan; Barcelona 3-0 Shakhtar Donetsk; Shakhtar Donetsk 0-1 Milan; Shakhtar Donetsk 2-0 Barcelona. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2004-2004-05-champions-league-first-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-12-31",
+    "effective": "2004-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "belgium",
+        "germany",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2004-2004-05-champions-league-first-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League first group stage, group G: 12 matches staged, scores home-away as printed: Internazionale 2-0 Werder Bremen; Internazionale 0-0 Valencia; Internazionale 3-0 Anderlecht; Werder Bremen 1-1 Internazionale; Werder Bremen 2-1 Valencia; Werder Bremen 5-1 Anderlecht; Valencia 1-5 Internazionale; Valencia 0-2 Werder Bremen; Valencia 2-0 Anderlecht; Anderlecht 1-3 Internazionale; Anderlecht 1-2 Werder Bremen; Anderlecht 1-2 Valencia. Table (P W-D-L GF-GA pts, recomputed): Internazionale 6 4-2-0 14-3 14 pts; Werder Bremen 6 4-1-1 12-6 13 pts; Valencia 6 2-1-3 6-10 7 pts; Anderlecht 6 0-0-6 4-17 0 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2004-2004-05-champions-league-first-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-12-31",
+    "effective": "2004-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "portugal",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2004-2004-05-champions-league-first-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League first group stage, group H: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Porto 0-0 CSKA Moscow; Porto 0-0 Paris Saint-Germain; CSKA Moscow 0-1 Porto; CSKA Moscow 2-0 Paris Saint-Germain; Paris Saint-Germain 2-0 Porto; Paris Saint-Germain 1-3 CSKA Moscow. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2005-2004-05-champions-league-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-12-31",
+    "effective": "2005-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2005-2004-05-champions-league-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League round of 16 (4 of 8 ties; the other four involve English clubs; no dates printed on the page read, the date is a placeholder): 4 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Real Madrid v Juventus: leg 1 1-0, leg 2 0-2, aggregate 1-2 (leg 2 after extra time); PSV Eindhoven v Monaco: leg 1 1-0, leg 2 2-0, aggregate 3-0; Werder Bremen v Lyon: leg 1 0-3, leg 2 2-7, aggregate 2-10; Porto v Internazionale: leg 1 1-1, leg 2 1-3, aggregate 2-4. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2005-2004-05-champions-league-quarter-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-12-31",
+    "effective": "2005-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "italy",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2005-2004-05-champions-league-quarter-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League quarter-finals (2 of 4 ties; Liverpool v Juventus and Chelsea v Bayern Munich involve English clubs; no dates printed on the page read, the date is a placeholder): 2 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Lyon v PSV Eindhoven: leg 1 1-1, leg 2 1-1, aggregate 2-2 (PSV Eindhoven won 4-2 on penalties after extra time (printed 2-4 p)); Milan v Internazionale: leg 1 2-0, leg 2 3-0, aggregate 5-0 (leg 2 abandoned after 72 minutes, awarded to Milan as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2005-2004-05-champions-league-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-12-31",
+    "effective": "2005-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2005-2004-05-champions-league-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2004-05 Champions League semi-final (Chelsea v Liverpool involves English clubs; the final Milan v Liverpool is another lane's; no dates printed on the page read, the date is a placeholder): 1 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Milan v PSV Eindhoven: leg 1 2-0, leg 2 1-3, aggregate 3-3 (Milan on away goals). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20050720-2005-06-champions-league-first-qualifying-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-07-20",
+    "effective": "2005-07-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania",
+        "armenia",
+        "azerbaijan",
+        "belarus",
+        "bosnia-and-herzegovina",
+        "cyprus",
+        "estonia",
+        "finland",
+        "georgia",
+        "iceland",
+        "kazakhstan",
+        "latvia",
+        "lithuania",
+        "luxembourg",
+        "malta",
+        "moldova",
+        "north-macedonia",
+        "slovakia",
+        "slovenia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050720-2005-06-champions-league-first-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League first qualifying round (draw 24 June; first legs 12-13 July, second legs 19-20 July 2005 as printed). Liverpool v Total Network Solutions and Glentoran v Shelbourne are not staged (English, Welsh, Northern Irish and Irish clubs): 10 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Levadia Tallinn v Dinamo Tbilisi: leg 1 1-0, leg 2 0-2, aggregate 1-2; Kairat v Artmedia Bratislava: leg 1 2-0, leg 2 1-4, aggregate 3-4 (leg 2 after extra time); Neftçi v FH: leg 1 2-0, leg 2 2-1, aggregate 4-1; Rabotnicki v Skonto: leg 1 6-0, leg 2 0-1, aggregate 6-1; Dinamo Minsk v Anorthosis Famagusta: leg 1 1-1, leg 2 0-1, aggregate 1-2; Sliema Wanderers v Sheriff Tiraspol: leg 1 1-4, leg 2 0-2, aggregate 1-6; HB v Kaunas: leg 1 2-4, leg 2 0-4, aggregate 2-8; Haka v Pyunik: leg 1 1-0, leg 2 2-2, aggregate 3-2; HIT Gorica v Tirana: leg 1 2-0, leg 2 0-3, aggregate 2-3; F91 Dudelange v Zrinjski Mostar: leg 1 0-1, leg 2 4-0, aggregate 4-1 (leg 2 after extra time). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20050803-2005-06-champions-league-second-qualifying-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-08-03",
+    "effective": "2005-08-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania",
+        "austria",
+        "azerbaijan",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "cyprus",
+        "denmark",
+        "finland",
+        "georgia",
+        "hungary",
+        "israel",
+        "luxembourg",
+        "moldova",
+        "north-macedonia",
+        "norway",
+        "russia",
+        "serbia",
+        "sweden",
+        "switzerland",
+        "turkey",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050803-2005-06-champions-league-second-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League second qualifying round (legs 26-27 July and 2-3 August 2005 as printed). Kaunas v Liverpool, Artmedia Bratislava v Celtic and Shelbourne v Steaua București are not staged (English, Scottish and Irish clubs); the page text read was cut between the two chunks, so the table order is not checked for missing ties: 11 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Dinamo Tbilisi v Brøndby: leg 1 0-2, leg 2 1-3, aggregate 1-5; Anderlecht v Neftçi: leg 1 5-0, leg 2 0-1, aggregate 5-1; Vålerenga v Haka: leg 1 1-0, leg 2 4-1, aggregate 5-1; Dynamo Kyiv v Thun: leg 1 2-2, leg 2 0-1, aggregate 2-3; Anorthosis Famagusta v Trabzonspor: leg 1 3-1, leg 2 0-1, aggregate 3-2; Tirana v CSKA Sofia: leg 1 0-2, leg 2 0-2, aggregate 0-4; Malmö FF v Maccabi Haifa: leg 1 3-2, leg 2 2-2, aggregate 5-4; Rabotnicki v Lokomotiv Moscow: leg 1 1-1, leg 2 0-2, aggregate 1-3; F91 Dudelange v Rapid Wien: leg 1 1-6, leg 2 2-3, aggregate 3-9; Partizan v Sheriff Tiraspol: leg 1 1-0, leg 2 1-0, aggregate 2-0; Debrecen v Hajduk Split: leg 1 3-0, leg 2 5-0, aggregate 8-0. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20050824-2005-06-champions-league-third-qualifying-round",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-08-24",
+    "effective": "2005-08-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "czech-republic",
+        "denmark",
+        "france",
+        "germany",
+        "greece",
+        "italy",
+        "netherlands",
+        "norway",
+        "poland",
+        "portugal",
+        "romania",
+        "russia",
+        "serbia",
+        "slovakia",
+        "spain",
+        "sweden",
+        "switzerland",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050824-2005-06-champions-league-third-qualifying-round",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League third qualifying round (draw 29 July; legs 9-10 and 23-24 August 2005 as printed). The ties with Manchester United, Everton, Rangers and Liverpool are not staged: 12 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Wisła Kraków v Panathinaikos: leg 1 3-1, leg 2 1-4, aggregate 4-5 (leg 2 after extra time); Real Betis v Monaco: leg 1 1-0, leg 2 2-2, aggregate 3-2; Vålerenga v Club Brugge: leg 1 1-0, leg 2 0-1, aggregate 1-1 (Club Brugge won 4-3 on penalties after extra time (printed 3-4 p)); Steaua București v Rosenborg: leg 1 1-1, leg 2 2-3, aggregate 3-4; Rapid Wien v Lokomotiv Moscow: leg 1 1-1, leg 2 1-0, aggregate 2-1; Artmedia Bratislava v Partizan: leg 1 0-0, leg 2 0-0, aggregate 0-0 (Artmedia won 4-3 on penalties after extra time); Sporting CP v Udinese: leg 1 0-1, leg 2 2-3, aggregate 2-4; Malmö FF v Thun: leg 1 0-1, leg 2 0-3, aggregate 0-4; Shakhtar Donetsk v Internazionale: leg 1 0-2, leg 2 1-1, aggregate 1-3; Basel v Werder Bremen: leg 1 2-1, leg 2 0-3, aggregate 2-4; Brøndby v Ajax: leg 1 2-2, leg 2 1-3, aggregate 3-5; Anderlecht v Slavia Prague: leg 1 2-1, leg 2 2-0, aggregate 4-1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2005-2005-06-champions-league-first-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-12-31",
+    "effective": "2005-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "germany",
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2005-2005-06-champions-league-first-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League first group stage, group A: 12 matches staged, scores home-away as printed: Juventus 2-1 Bayern Munich; Juventus 1-0 Club Brugge; Juventus 3-0 Rapid Wien; Bayern Munich 2-1 Juventus; Bayern Munich 1-0 Club Brugge; Bayern Munich 4-0 Rapid Wien; Club Brugge 1-2 Juventus; Club Brugge 1-1 Bayern Munich; Club Brugge 3-2 Rapid Wien; Rapid Wien 1-3 Juventus; Rapid Wien 0-1 Bayern Munich; Rapid Wien 0-1 Club Brugge. Table (P W-D-L GF-GA pts, recomputed): Juventus 6 5-0-1 12-5 15 pts; Bayern Munich 6 4-1-1 10-4 13 pts; Club Brugge 6 2-1-3 6-7 7 pts; Rapid Wien 6 0-0-6 3-15 0 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2005-2005-06-champions-league-first-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-12-31",
+    "effective": "2005-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "netherlands",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2005-2005-06-champions-league-first-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League first group stage, group B: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Ajax 2-0 Thun; Ajax 2-1 Sparta Prague; Thun 2-4 Ajax; Thun 1-0 Sparta Prague; Sparta Prague 1-1 Ajax; Sparta Prague 0-0 Thun. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2005-2005-06-champions-league-first-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-12-31",
+    "effective": "2005-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany",
+        "greece",
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2005-2005-06-champions-league-first-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League first group stage, group C: 12 matches staged, scores home-away as printed: Barcelona 3-1 Werder Bremen; Barcelona 4-1 Udinese; Barcelona 5-0 Panathinaikos; Werder Bremen 0-2 Barcelona; Werder Bremen 4-3 Udinese; Werder Bremen 5-1 Panathinaikos; Udinese 0-2 Barcelona; Udinese 1-1 Werder Bremen; Udinese 3-0 Panathinaikos; Panathinaikos 0-0 Barcelona; Panathinaikos 2-1 Werder Bremen; Panathinaikos 1-2 Udinese. Table (P W-D-L GF-GA pts, recomputed): Barcelona 6 5-1-0 16-2 16 pts; Werder Bremen 6 2-1-3 12-12 7 pts; Udinese 6 2-1-3 10-12 7 pts; Panathinaikos 6 1-1-4 4-16 4 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2005-2005-06-champions-league-first-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-12-31",
+    "effective": "2005-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2005-2005-06-champions-league-first-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League first group stage, group D: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Villarreal 1-1 Benfica; Villarreal 1-0 Lille; Benfica 0-1 Villarreal; Benfica 1-0 Lille; Lille 0-0 Villarreal; Lille 0-0 Benfica. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2005-2005-06-champions-league-first-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-12-31",
+    "effective": "2005-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "germany",
+        "italy",
+        "netherlands",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2005-2005-06-champions-league-first-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League first group stage, group E: 12 matches staged, scores home-away as printed: Milan 0-0 PSV Eindhoven; Milan 3-2 Schalke 04; Milan 3-1 Fenerbahçe; PSV Eindhoven 1-0 Milan; PSV Eindhoven 1-0 Schalke 04; PSV Eindhoven 2-0 Fenerbahçe; Schalke 04 2-2 Milan; Schalke 04 3-0 PSV Eindhoven; Schalke 04 2-0 Fenerbahçe; Fenerbahçe 0-4 Milan; Fenerbahçe 3-0 PSV Eindhoven; Fenerbahçe 3-3 Schalke 04. Table (P W-D-L GF-GA pts, recomputed): Milan 6 3-2-1 12-6 11 pts; PSV Eindhoven 6 3-1-2 4-6 10 pts; Schalke 04 6 2-2-2 12-9 8 pts; Fenerbahçe 6 1-1-4 7-14 4 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2005-2005-06-champions-league-first-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-12-31",
+    "effective": "2005-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "greece",
+        "norway",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2005-2005-06-champions-league-first-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League first group stage, group F: 12 matches staged, scores home-away as printed: Lyon 3-0 Real Madrid; Lyon 2-1 Rosenborg; Lyon 2-1 Olympiacos; Real Madrid 1-1 Lyon; Real Madrid 4-1 Rosenborg; Real Madrid 2-1 Olympiacos; Rosenborg 0-1 Lyon; Rosenborg 0-2 Real Madrid; Rosenborg 1-1 Olympiacos; Olympiacos 1-4 Lyon; Olympiacos 2-1 Real Madrid; Olympiacos 1-3 Rosenborg. Table (P W-D-L GF-GA pts, recomputed): Lyon 6 5-1-0 13-4 16 pts; Real Madrid 6 3-1-2 10-8 10 pts; Rosenborg 6 1-1-4 6-11 4 pts; Olympiacos 6 1-1-4 7-13 4 pts. Table recomputed in code from the matches and equal to the printed table. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2005-2005-06-champions-league-first-group-g",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-12-31",
+    "effective": "2005-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "belgium",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2005-2005-06-champions-league-first-group-g",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League first group stage, group G: the group has an English, Scottish, Welsh or Irish club, so only the 2 matches between the other clubs are staged (no table), scores home-away as printed: Real Betis 0-1 Anderlecht; Anderlecht 0-1 Real Betis. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2005-2005-06-champions-league-first-group-h",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-12-31",
+    "effective": "2005-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy",
+        "portugal",
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2005-2005-06-champions-league-first-group-h",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League first group stage, group H: the group has an English, Scottish, Welsh or Irish club, so only the 6 matches between the other clubs are staged (no table), scores home-away as printed: Internazionale 4-0 Artmedia Bratislava; Internazionale 2-1 Porto; Artmedia Bratislava 0-1 Internazionale; Artmedia Bratislava 0-0 Porto; Porto 2-0 Internazionale; Porto 2-3 Artmedia Bratislava. Match dates are not printed on the page read; the event date is a placeholder for the stage. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2006-2005-06-champions-league-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-12-31",
+    "effective": "2006-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "italy",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2006-2005-06-champions-league-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League round of 16 (4 of 8 ties; the other four involve English or Scottish clubs; no dates printed on the page read, the date is a placeholder): 4 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Werder Bremen v Juventus: leg 1 3-2, leg 2 1-2, aggregate 4-4 (Juventus on away goals); Bayern Munich v Milan: leg 1 1-1, leg 2 1-4, aggregate 2-5; PSV Eindhoven v Lyon: leg 1 0-1, leg 2 0-4, aggregate 0-5; Ajax v Internazionale: leg 1 2-2, leg 2 0-1, aggregate 2-3. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2006-2005-06-champions-league-quarter-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-12-31",
+    "effective": "2006-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "france",
+        "italy",
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2006-2005-06-champions-league-quarter-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League quarter-finals (3 of 4 ties; Arsenal v Juventus involves an English club; no dates printed on the page read, the date is a placeholder): 3 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Lyon v Milan: leg 1 0-0, leg 2 1-3, aggregate 1-3; Internazionale v Villarreal: leg 1 2-1, leg 2 0-1, aggregate 2-2 (Villarreal on away goals); Benfica v Barcelona: leg 1 0-0, leg 2 0-2, aggregate 0-2. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2006-2005-06-champions-league-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-12-31",
+    "effective": "2006-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2006-2005-06-champions-league-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_UEFA_Champions_League"
+    ],
+    "notes": "R-254: 2005-06 Champions League semi-final (Arsenal v Villarreal involves an English club; the final Barcelona v Arsenal is another lane's; no dates printed on the page read, the date is a placeholder): 1 ties staged (ties with English, Scottish, Welsh or Irish clubs are another lane's). Scores per leg team 1 first as printed; leg sums checked in code. Milan v Barcelona: leg 1 0-1, leg 2 0-0, aggregate 0-1. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20030528-2002-03-champions-league-final-milan-juventus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-28",
+    "effective": "2003-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030528-2002-03-champions-league-final-milan-juventus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_UEFA_Champions_League_final"
+    ],
+    "notes": "R-254: 2002-03 UEFA Champions League final: Juventus 0-0 Milan after extra time (silver goal), Milan won 3-2 on penalties. 28 May 2003, Old Trafford, Manchester, 62,315; referee Markus Merk (Germany); man of the match Paolo Maldini. Shoot-out in order as printed: Trezeguet (Juventus) saved by Dida; Serginho (Milan) scored; Birindelli (Juventus) scored; Seedorf (Milan) saved by Buffon; Zalayeta (Juventus) saved by Dida; Kaladze (Milan) saved by Buffon; Montero (Juventus) saved by Dida; Nesta (Milan) scored; Del Piero (Juventus) scored; Shevchenko (Milan) scored. Substitution minutes: Juventus Birindelli on 42' for Tudor, Conte on 46' for Camoranesi, Zalayeta on 65' for Davids; Milan Roque Junior on 66' for Costacurta, Serginho on 71' for Pirlo, Ambrosini on 87' for Rui Costa. juventus (manager Marcello Lippi, captain Alessandro Del Piero) XI: Gianluigi Buffon; Lilian Thuram; Ciro Ferrara; Igor Tudor; Paolo Montero; Mauro Camoranesi; Alessio Tacchinardi; Edgar Davids; Gianluca Zambrotta; David Trezeguet; Alessandro Del Piero; substitutes used: Alessandro Birindelli (on 42'); Antonio Conte (on 46'); Marcelo Zalayeta (on 65'). Unused substitutes named: Antonio Chimenti; Gianluca Pessotto; Mark Iuliano; Marco Di Vaio. milan (manager Carlo Ancelotti, captain Paolo Maldini) XI: Dida; Alessandro Costacurta; Alessandro Nesta; Paolo Maldini; Kakha Kaladze; Gennaro Gattuso; Andrea Pirlo; Clarence Seedorf; Rui Costa; Andriy Shevchenko; Filippo Inzaghi; substitutes used: Roque Junior (on 66'); Serginho (on 71'); Massimo Ambrosini (on 87'). Unused substitutes named: Christian Abbiati; Martin Laursen; Cristian Brocchi; Rivaldo. The page headings of the line-ups were misplaced in the text read; each XI is assigned to its club by player identity, managers and captains. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040526-2003-04-champions-league-final-porto-monaco",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-26",
+    "effective": "2004-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "monaco",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040526-2003-04-champions-league-final-porto-monaco",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_UEFA_Champions_League_final"
+    ],
+    "notes": "R-254: 2003-04 UEFA Champions League final: Monaco 0-3 Porto. 26 May 2004, Arena AufSchalke, Gelsenkirchen, 53,053; referee Kim Milton Nielsen (Denmark); man of the match Deco. Goals: Carlos Alberto 39', Deco 71', Dmitri Alenichev 75' (all Porto). Substitutions: Monaco Giuly off, Dado Prso on 23'; Cisse off, Shabani Nonda on 64'; Givet off, Sebastien Squillaci on 72'; Porto Carlos Alberto off, Dmitri Alenichev on 60'; Derlei off, Benni McCarthy on 78'; Deco off, Pedro Emanuel on 85'. porto (manager José Mourinho, captain Jorge Costa) XI: Vítor Baía; Paulo Ferreira; Jorge Costa; Ricardo Carvalho; Nuno Valente; Costinha; Pedro Mendes; Maniche; Deco; Carlos Alberto; Derlei; substitutes used: Dmitri Alenichev; Benni McCarthy; Pedro Emanuel. Unused substitutes named: Nuno Espírito Santo; Ricardo Costa; José Bosingwa; Edgaras Jankauskas. monaco (manager Didier Deschamps, captain Ludovic Giuly) XI: Flavio Roma; Hugo Ibarra; Julien Rodriguez; Gaël Givet; Patrice Evra; Édouard Cissé; Lucas Bernardi; Akis Zikos; Ludovic Giuly; Jérôme Rothen; Fernando Morientes; substitutes used: Dado Pršo; Shabani Nonda; Sébastien Squillaci. Unused substitutes named: Tony Sylva; Jaroslav Plašil; Hassan El Fakiri; Emmanuel Adebayor. The page headings of the line-ups were misplaced in the text read; each XI is assigned to its club by player identity, managers and captains. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040519-2003-04-uefa-cup-final-valencia-marseille",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-19",
+    "effective": "2004-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040519-2003-04-uefa-cup-final-valencia-marseille",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_UEFA_Cup_final"
+    ],
+    "notes": "R-254: 2003-04 UEFA Cup final: Valencia 2-0 Marseille. 19 May 2004, Ullevi, Gothenburg, 39,000; referee Pierluigi Collina (Italy); man of the match Roberto Ayala. Goals: Vicente 45+3' (penalty), Mista 58' (both Valencia). Marseille goalkeeper Fabien Barthez was sent off at 45'. Substitutions as printed: Valencia Aimar for Rufete 64', Sissoko for Angulo 82', Pellegrino for Marchena 86'; Marseille Gavanon on 45' (the page's table shows Meriem off), Batlles for Flamini 71', Celestini for N'Diaye 84'. valencia (manager Rafael Benítez, captain David Albelda) XI: Santiago Cañizares; Curro Torres; Roberto Ayala; Carlos Marchena; Amedeo Carboni; Francisco Rufete; David Albelda; Rubén Baraja; Vicente; Miguel Ángel Angulo; Mista; substitutes used: Pablo Aimar; Mohamed Sissoko; Mauricio Pellegrino. Unused substitutes named: Andrés Palop; Fábio Aurélio; Juan Sánchez; Xisco. marseille (manager José Anigo, captain Brahim Hemdani) XI: Fabien Barthez; Habib Beye; Brahim Hemdani; Abdoulaye Méïté; Demetrius Ferreira; Manuel dos Santos; Mathieu Flamini; Sylvain N'Diaye; Steve Marlet; Camel Meriem; Didier Drogba; substitutes used: Jérémy Gavanon; Laurent Batlles; Fabio Celestini. Unused substitutes named: Philippe Christanval; Johnny Ecker; Štěpán Vachoušek; Nicolas Cicut. The page headings of the line-ups were misplaced in the text read; each XI is assigned to its club by player identity, managers and captains. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20050518-2004-05-uefa-cup-final-cska-moscow-sporting-cp",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-18",
+    "effective": "2005-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050518-2004-05-uefa-cup-final-cska-moscow-sporting-cp",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005_UEFA_Cup_final"
+    ],
+    "notes": "R-254: 2004-05 UEFA Cup final: Sporting CP 1-3 CSKA Moscow. 18 May 2005, Estadio José Alvalade, Lisbon, 47,085; referee Graham Poll (England); man of the match Daniel Carvalho. Goals: Rogério 29' (Sporting; the page's references say 28'); Aleksei Berezutski 56', Yuri Zhirkov 65', Vágner Love 75' (CSKA; references say 74') . Substitutions: Sporting Niculae for Sá Pinto 73', Douala for Rogério 80', Hugo Viana for Moutinho 88'; CSKA Krasić for Olić 67', Šemberas for Carvalho 82', Gusev for Aldonin 86'. sporting (manager José Peseiro, captain Pedro Barbosa) XI: Ricardo; Rogério; Beto; Joseph Enakarhire; Miguel Garcia; Fábio Rochemback; João Moutinho; Ricardo Sá Pinto; Pedro Barbosa; Rodrigo Tello; Liédson; substitutes used: Hugo Viana; Marius Niculae; Roudolphe Douala. Unused substitutes named: Nélson; Ânderson Polga; Rui Jorge; Custódio. cska (manager Valery Gazzaev, captain Sergei Ignashevich) XI: Igor Akinfeev; Vasili Berezutski; Sergei Ignashevich; Aleksei Berezutski; Chidi Odiah; Evgeni Aldonin; Elvir Rahimić; Yuri Zhirkov; Daniel Carvalho; Vágner Love; Ivica Olić; substitutes used: Deividas Šemberas; Rolan Gusev; Miloš Krasić. Unused substitutes named: Veniamin Mandrykin; Osmar Ferreyra; Juris Laizāns; Aleksandr Salugin. The page headings of the line-ups were misplaced in the text read; each XI is assigned to its club by player identity, managers and captains. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20030829-2003-uefa-super-cup-milan-porto",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-08-29",
+    "effective": "2003-08-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030829-2003-uefa-super-cup-milan-porto",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003_UEFA_Super_Cup"
+    ],
+    "notes": "R-254: 2003 UEFA Super Cup: Milan 1-0 Porto. 29 August 2003, Stade Louis II, Monaco, 16,885; referee Graham Barber (England). Goal: Andriy Shevchenko 10' (Milan). Substitutions: Milan Ambrosini for Seedorf 71', Rivaldo for Shevchenko 76', Cafu for Rui Costa 85'; Porto Jankauskas for McCarthy 60', Bosingwa for Costinha 67', Ricardo Fernandes for Alenichev 75'. milan (manager Carlo Ancelotti, captain Paolo Maldini) XI: Dida; Dario Šimić; Alessandro Nesta; Paolo Maldini; Giuseppe Pancaro; Rui Costa; Gennaro Gattuso; Andrea Pirlo; Clarence Seedorf; Andriy Shevchenko; Filippo Inzaghi; substitutes used: Cafu; Massimo Ambrosini; Rivaldo. Unused substitutes named: Christian Abbiati; Martin Laursen; Serginho; Jon Dahl Tomasson. porto (manager José Mourinho, captain Jorge Costa) XI: Vítor Baía; Paulo Ferreira; Jorge Costa; Ricardo Carvalho; Ricardo Costa; Costinha; Deco; Maniche; Dmitri Alenichev; Derlei; Benni McCarthy; substitutes used: Edgaras Jankauskas; José Bosingwa; Ricardo Fernandes. Unused substitutes named: Nuno; Pedro Emanuel; Mário Silva; Pedro Mendes. The page headings of the line-ups were misplaced in the text read; each XI is assigned to its club by player identity, managers and captains. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040827-2004-uefa-super-cup-porto-valencia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-08-27",
+    "effective": "2004-08-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040827-2004-uefa-super-cup-porto-valencia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004_UEFA_Super_Cup"
+    ],
+    "notes": "R-254: 2004 UEFA Super Cup: Porto 1-2 Valencia. 27 August 2004, Stade Louis II, Monaco, 17,292; referee Terje Hauge (Norway). Goals: Rubén Baraja 32', Marco Di Vaio 67' (Valencia); Ricardo Quaresma 78' (Porto). Substitutions: Porto Quaresma for Hugo Leal 61', César Peixoto for McCarthy 72'; Valencia Mista for Di Vaio 77', Aimar for Corradi 87'. porto (manager Víctor Fernández, captain Jorge Costa) XI: Vítor Baía; Giourkas Seitaridis; Jorge Costa; Pepe; Nuno Valente; Hugo Leal; Costinha; Maniche; Hélder Postiga; Benni McCarthy; Carlos Alberto; substitutes used: Ricardo Quaresma; César Peixoto. Unused substitutes named: Nuno; Pedro Emanuel; Ricardo Costa; Raul Meireles; Hugo Almeida. valencia (manager Claudio Ranieri, captain David Albelda) XI: Santiago Cañizares; Curro Torres; Carlos Marchena; David Navarro; Amedeo Carboni; Francisco Rufete; David Albelda; Rubén Baraja; Vicente; Marco Di Vaio; Bernardo Corradi; substitutes used: Mista; Pablo Aimar. Unused substitutes named: Andrés Palop; Marco Caneira; Stefano Fiore; Mohamed Sissoko; Xisco. The page headings of the line-ups were misplaced in the text read; each XI is assigned to its club by player identity, managers and captains. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20031011-euro-2004-qualifying-group-1",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-10-11",
+    "effective": "2003-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cyprus",
+        "france",
+        "israel",
+        "malta",
+        "slovenia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031011-euro-2004-qualifying-group-1",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_qualifying_Group_1"
+    ],
+    "notes": "R-254: Euro 2004 qualifying group 1: 20 matches staged, dated, home-away as printed: 2002-09-07: Cyprus 1-2 France; 2002-09-07: Slovenia 3-0 Malta; 2002-10-12: Malta 0-2 Israel; 2002-10-12: France 5-0 Slovenia; 2002-10-16: Malta 0-4 France; 2002-11-20: Cyprus 2-1 Malta; 2003-03-29: Cyprus 1-1 Israel; 2003-03-29: France 6-0 Malta; 2003-04-02: Slovenia 4-1 Cyprus; 2003-04-02: Israel 1-2 France; 2003-04-30: Israel 2-0 Cyprus; 2003-04-30: Malta 1-3 Slovenia; 2003-06-07: Malta 1-2 Cyprus; 2003-06-07: Israel 0-0 Slovenia; 2003-09-06: Slovenia 3-1 Israel; 2003-09-06: France 5-0 Cyprus; 2003-09-10: Israel 2-2 Malta; 2003-09-10: Slovenia 0-2 France; 2003-10-11: Cyprus 2-2 Slovenia; 2003-10-11: France 3-0 Israel. Table (P W-D-L GF-GA pts, recomputed): France 8 8-0-0 29-2 24 pts; Slovenia 8 4-2-2 15-12 14 pts; Israel 8 2-3-3 9-11 9 pts; Cyprus 8 2-2-4 9-18 8 pts; Malta 8 0-1-7 5-24 1 pts. Table recomputed in code from the matches and equal to the printed table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20031011-euro-2004-qualifying-group-2",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-10-11",
+    "effective": "2003-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bosnia-and-herzegovina",
+        "denmark",
+        "luxembourg",
+        "norway",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031011-euro-2004-qualifying-group-2",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_qualifying_Group_2"
+    ],
+    "notes": "R-254: Euro 2004 qualifying group 2: 20 matches staged, dated, home-away as printed: 2002-09-07: Norway 2-2 Denmark; 2002-09-07: Bosnia and Herzegovina 0-3 Romania; 2002-10-12: Romania 0-1 Norway; 2002-10-12: Denmark 2-0 Luxembourg; 2002-10-16: Norway 2-0 Bosnia and Herzegovina; 2002-10-16: Luxembourg 0-7 Romania; 2003-03-29: Romania 2-5 Denmark; 2003-03-29: Bosnia and Herzegovina 2-0 Luxembourg; 2003-04-02: Denmark 0-2 Bosnia and Herzegovina; 2003-04-02: Luxembourg 0-2 Norway; 2003-06-07: Romania 2-0 Bosnia and Herzegovina; 2003-06-07: Denmark 1-0 Norway; 2003-06-11: Norway 1-1 Romania; 2003-06-11: Luxembourg 0-2 Denmark; 2003-09-06: Romania 4-0 Luxembourg; 2003-09-06: Bosnia and Herzegovina 1-0 Norway; 2003-09-10: Denmark 2-2 Romania; 2003-09-10: Luxembourg 0-1 Bosnia and Herzegovina; 2003-10-11: Norway 1-0 Luxembourg; 2003-10-11: Bosnia and Herzegovina 1-1 Denmark. Table (P W-D-L GF-GA pts, recomputed): Denmark 8 4-3-1 15-9 15 pts; Romania 8 4-2-2 21-9 14 pts; Norway 8 4-2-2 9-5 14 pts; Bosnia and Herzegovina 8 4-1-3 7-8 13 pts; Luxembourg 8 0-0-8 0-21 0 pts. Table recomputed in code from the matches and equal to the printed table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20031011-euro-2004-qualifying-group-3",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-10-11",
+    "effective": "2003-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belarus",
+        "czech-republic",
+        "moldova",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031011-euro-2004-qualifying-group-3",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_qualifying_Group_3"
+    ],
+    "notes": "R-254: Euro 2004 qualifying group 3: 20 matches staged, dated, home-away as printed: 2002-09-07: Austria 2-0 Moldova; 2002-09-07: Netherlands 3-0 Belarus; 2002-10-12: Moldova 0-2 Czech Republic; 2002-10-12: Belarus 0-2 Austria; 2002-10-16: Czech Republic 2-0 Belarus; 2002-10-16: Austria 0-3 Netherlands; 2003-03-29: Belarus 2-1 Moldova; 2003-03-29: Netherlands 1-1 Czech Republic; 2003-04-02: Moldova 1-2 Netherlands; 2003-04-02: Czech Republic 4-0 Austria; 2003-06-07: Moldova 1-0 Austria; 2003-06-07: Belarus 0-2 Netherlands; 2003-06-11: Czech Republic 5-0 Moldova; 2003-06-11: Austria 5-0 Belarus; 2003-09-06: Belarus 1-3 Czech Republic; 2003-09-06: Netherlands 3-1 Austria; 2003-09-10: Moldova 2-1 Belarus; 2003-09-10: Czech Republic 3-1 Netherlands; 2003-10-11: Austria 2-3 Czech Republic; 2003-10-11: Netherlands 5-0 Moldova. Table (P W-D-L GF-GA pts, recomputed): Czech Republic 8 7-1-0 23-5 22 pts; Netherlands 8 6-1-1 20-6 19 pts; Austria 8 3-0-5 12-14 9 pts; Moldova 8 2-0-6 5-19 6 pts; Belarus 8 1-0-7 4-20 3 pts. Table recomputed in code from the matches and equal to the printed table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20031011-euro-2004-qualifying-group-4",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-10-11",
+    "effective": "2003-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "latvia",
+        "poland",
+        "san-marino",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031011-euro-2004-qualifying-group-4",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_qualifying_Group_4"
+    ],
+    "notes": "R-254: Euro 2004 qualifying group 4: 20 matches staged, dated, home-away as printed: 2002-09-07: Latvia 0-0 Sweden; 2002-09-07: San Marino 0-2 Poland; 2002-10-12: Sweden 1-1 Hungary; 2002-10-12: Poland 0-1 Latvia; 2002-10-16: Hungary 3-0 San Marino; 2002-11-20: San Marino 0-1 Latvia; 2003-03-29: Poland 0-0 Hungary; 2003-04-02: Poland 5-0 San Marino; 2003-04-02: Hungary 1-2 Sweden; 2003-04-30: Latvia 3-0 San Marino; 2003-06-07: Hungary 3-1 Latvia; 2003-06-07: San Marino 0-6 Sweden; 2003-06-11: Sweden 3-0 Poland; 2003-06-11: San Marino 0-5 Hungary; 2003-09-06: Sweden 5-0 San Marino; 2003-09-06: Latvia 0-2 Poland; 2003-09-10: Latvia 3-1 Hungary; 2003-09-10: Poland 0-2 Sweden; 2003-10-11: Sweden 0-1 Latvia; 2003-10-11: Hungary 1-2 Poland. Table (P W-D-L GF-GA pts, recomputed): Sweden 8 5-2-1 19-3 17 pts; Latvia 8 5-1-2 10-6 16 pts; Poland 8 4-1-3 11-7 13 pts; Hungary 8 3-2-3 15-9 11 pts; San Marino 8 0-0-8 0-30 0 pts. Table recomputed in code from the matches and equal to the printed table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20031011-euro-2004-qualifying-group-5",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-10-11",
+    "effective": "2003-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "iceland",
+        "lithuania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031011-euro-2004-qualifying-group-5",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_qualifying_Group_5"
+    ],
+    "notes": "R-254: Euro 2004 qualifying group 5: the group has a team from England, Scotland, Wales, Northern Ireland or the Republic of Ireland, so only the 12 matches between the other teams are staged (no table), dated, home-away as printed: 2002-09-07: Lithuania 0-2 Germany; 2002-10-12: Lithuania 2-0 Faroe Islands; 2002-10-16: Iceland 3-0 Lithuania; 2002-10-16: Germany 2-1 Faroe Islands; 2003-03-29: Germany 1-1 Lithuania; 2003-06-07: Iceland 2-1 Faroe Islands; 2003-06-11: Lithuania 0-3 Iceland; 2003-06-11: Faroe Islands 0-2 Germany; 2003-08-20: Faroe Islands 1-2 Iceland; 2003-09-06: Iceland 0-0 Germany; 2003-09-10: Faroe Islands 1-3 Lithuania; 2003-10-11: Germany 3-0 Iceland. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20031011-euro-2004-qualifying-group-6",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-10-11",
+    "effective": "2003-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "armenia",
+        "greece",
+        "spain",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031011-euro-2004-qualifying-group-6",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_qualifying_Group_6"
+    ],
+    "notes": "R-254: Euro 2004 qualifying group 6: the group has a team from England, Scotland, Wales, Northern Ireland or the Republic of Ireland, so only the 12 matches between the other teams are staged (no table), dated, home-away as printed: 2002-09-07: Armenia 2-2 Ukraine; 2002-09-07: Greece 0-2 Spain; 2002-10-12: Ukraine 2-0 Greece; 2002-10-16: Greece 2-0 Armenia; 2003-03-29: Ukraine 2-2 Spain; 2003-04-02: Spain 3-0 Armenia; 2003-06-07: Ukraine 4-3 Armenia; 2003-06-07: Spain 0-1 Greece; 2003-06-11: Greece 1-0 Ukraine; 2003-09-06: Armenia 0-1 Greece; 2003-09-10: Spain 2-1 Ukraine; 2003-10-11: Armenia 0-4 Spain. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20031011-euro-2004-qualifying-group-7",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-10-11",
+    "effective": "2003-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "liechtenstein",
+        "north-macedonia",
+        "slovakia",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031011-euro-2004-qualifying-group-7",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_qualifying_Group_7"
+    ],
+    "notes": "R-254: Euro 2004 qualifying group 7: the group has a team from England, Scotland, Wales, Northern Ireland or the Republic of Ireland, so only the 12 matches between the other teams are staged (no table), dated, home-away as printed: 2002-09-07: Turkey 3-0 Slovakia; 2002-09-08: Liechtenstein 1-1 Macedonia; 2002-10-12: Macedonia 1-2 Turkey; 2002-10-16: Turkey 5-0 Liechtenstein; 2003-03-29: Macedonia 0-2 Slovakia; 2003-04-02: Slovakia 4-0 Liechtenstein; 2003-06-07: Macedonia 3-1 Liechtenstein; 2003-06-07: Slovakia 0-1 Turkey; 2003-06-11: Turkey 3-2 Macedonia; 2003-09-06: Liechtenstein 0-3 Turkey; 2003-09-10: Slovakia 1-1 Macedonia; 2003-10-11: Liechtenstein 0-2 Slovakia. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20031011-euro-2004-qualifying-group-8",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-10-11",
+    "effective": "2003-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "andorra",
+        "belgium",
+        "bulgaria",
+        "croatia",
+        "estonia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031011-euro-2004-qualifying-group-8",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_qualifying_Group_8"
+    ],
+    "notes": "R-254: Euro 2004 qualifying group 8: 20 matches staged, dated, home-away as printed: 2002-09-07: Croatia 0-0 Estonia; 2002-09-07: Belgium 0-2 Bulgaria; 2002-10-12: Bulgaria 2-0 Croatia; 2002-10-12: Andorra 0-1 Belgium; 2002-10-16: Bulgaria 2-1 Andorra; 2002-10-16: Estonia 0-1 Belgium; 2003-03-29: Croatia 4-0 Belgium; 2003-04-02: Estonia 0-0 Bulgaria; 2003-04-02: Croatia 2-0 Andorra; 2003-04-30: Andorra 0-2 Estonia; 2003-06-07: Estonia 2-0 Andorra; 2003-06-07: Bulgaria 2-2 Belgium; 2003-06-11: Estonia 0-1 Croatia; 2003-06-11: Belgium 3-0 Andorra; 2003-09-06: Andorra 0-3 Croatia; 2003-09-06: Bulgaria 2-0 Estonia; 2003-09-10: Andorra 0-3 Bulgaria; 2003-09-10: Belgium 2-1 Croatia; 2003-10-11: Croatia 1-0 Bulgaria; 2003-10-11: Belgium 2-0 Estonia. Table (P W-D-L GF-GA pts, recomputed): Bulgaria 8 5-2-1 13-4 17 pts; Croatia 8 5-1-2 12-4 16 pts; Belgium 8 5-1-2 11-9 16 pts; Estonia 8 2-2-4 4-6 8 pts; Andorra 8 0-0-8 1-18 0 pts. Table recomputed in code from the matches and equal to the printed table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20031011-euro-2004-qualifying-group-9",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-10-11",
+    "effective": "2003-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "azerbaijan",
+        "finland",
+        "italy",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031011-euro-2004-qualifying-group-9",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_qualifying_Group_9"
+    ],
+    "notes": "R-254: Euro 2004 qualifying group 9: the group has a team from England, Scotland, Wales, Northern Ireland or the Republic of Ireland, so only the 12 matches between the other teams are staged (no table), dated, home-away as printed: 2002-09-07: Azerbaijan 0-2 Italy; 2002-10-12: Finland 3-0 Azerbaijan; 2002-10-12: Italy 1-1 FR Yugoslavia; 2002-10-16: FR Yugoslavia 2-0 Finland; 2003-02-12: Serbia and Montenegro 2-2 Azerbaijan; 2003-03-29: Italy 2-0 Finland; 2003-06-07: Finland 3-0 Serbia and Montenegro; 2003-06-11: Azerbaijan 2-1 Serbia and Montenegro; 2003-06-11: Finland 0-2 Italy; 2003-09-06: Azerbaijan 1-2 Finland; 2003-09-10: Serbia and Montenegro 1-1 Italy; 2003-10-11: Italy 4-0 Azerbaijan. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20031011-euro-2004-qualifying-group-10",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-10-11",
+    "effective": "2003-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "albania",
+        "georgia",
+        "russia",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031011-euro-2004-qualifying-group-10",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_qualifying_Group_10"
+    ],
+    "notes": "R-254: Euro 2004 qualifying group 10: the group has a team from England, Scotland, Wales, Northern Ireland or the Republic of Ireland, so only the 12 matches between the other teams are staged (no table), dated, home-away as printed: 2002-09-08: Switzerland 4-1 Georgia; 2002-10-12: Albania 1-1 Switzerland; 2002-10-16: Russia 4-1 Albania; 2003-03-29: Albania 3-1 Russia; 2003-04-02: Georgia 0-0 Switzerland; 2003-04-30: Georgia 1-0 Russia; 2003-06-07: Switzerland 2-2 Russia; 2003-06-11: Switzerland 3-2 Albania; 2003-09-06: Georgia 3-0 Albania; 2003-09-10: Russia 4-1 Switzerland; 2003-09-10: Albania 3-1 Georgia; 2003-10-11: Russia 3-1 Georgia. The 12 Oct 2002 Georgia v Russia match was abandoned at 0-0 at half-time (floodlight failure) and replayed on 30 Apr 2003 (printed Georgia 1-0 Russia); the abandoned match is not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20031119-euro-2004-qualifying-play-offs",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-11-19",
+    "effective": "2003-11-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "latvia",
+        "norway",
+        "slovenia",
+        "spain",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20031119-euro-2004-qualifying-play-offs",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_qualifying"
+    ],
+    "notes": "R-254: Euro 2004 qualifying play-offs (first legs 15 November, second legs 19 November 2003 as printed), the 3 ties without a team from the British Isles; scores home-away per leg as printed (the page text as summarised was inconsistent for the other two ties, Scotland v Netherlands and Russia v Wales, which are not staged): Latvia v Turkey: leg 1 Latvia 1-0 Turkey, leg 2 Turkey 2-2 Latvia, aggregate 3-2 Latvia; Croatia v Slovenia: leg 1 Croatia 1-1 Slovenia, leg 2 Slovenia 0-1 Croatia, aggregate 2-1 Croatia; Spain v Norway: leg 1 Spain 2-1 Norway, leg 2 Norway 0-3 Spain, aggregate 5-1 Spain. Leg sums checked by hand against the aggregates printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040620-euro-2004-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-06-20",
+    "effective": "2004-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece",
+        "portugal",
+        "russia",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040620-euro-2004-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_Group_A"
+    ],
+    "notes": "R-254: Euro 2004 finals group A (Portugal): 6 matches. 2004-06-12: Portugal 1-2 Greece (Estádio do Dragão, Porto, 48,761, referee Pierluigi Collina (Italy); Portugal Ronaldo 90+3'; Greece Karagounis 7', Basinas 51' (pen.)). 2004-06-12: Spain 1-0 Russia (Estádio Algarve, Faro/Loulé, 28,182, referee Urs Meier (Switzerland); Valerón 60'). 2004-06-16: Greece 1-1 Spain (Estádio do Bessa, Porto, 25,444, referee Ľuboš Micheľ (Slovakia); Greece Charisteas 66'; Spain Morientes 28'). 2004-06-16: Russia 0-2 Portugal (Estádio da Luz, Lisbon, 59,273, referee Terje Hauge (Norway); Maniche 7', Rui Costa 89'). 2004-06-20: Spain 0-1 Portugal (Estádio José Alvalade, Lisbon, 47,491, referee Anders Frisk (Sweden); Nuno Gomes 57'). 2004-06-20: Russia 2-1 Greece (Estádio Algarve, Faro/Loulé, 24,347, referee Gilles Veissière (France); Russia Kirichenko 2', Bulykin 17'; Greece Vryzas 43'). Table (P W-D-L GF-GA pts, recomputed): Portugal 3 2-0-1 4-2 6 pts; Greece 3 1-1-1 4-4 4 pts; Spain 3 1-1-1 2-2 4 pts; Russia 3 1-0-2 2-4 3 pts. Table recomputed in code from the matches and equal to the printed table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040621-euro-2004-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-06-21",
+    "effective": "2004-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "france",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040621-euro-2004-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_Group_B"
+    ],
+    "notes": "R-254: Euro 2004 finals group B (Portugal): the group has England, so only the 3 matches between the other teams are staged (no table). 2004-06-13: Switzerland 0-0 Croatia (Estádio Dr. Magalhães Pessoa, Leiria, 24,090, referee Lucílio Batista (Portugal); no goals). 2004-06-17: Croatia 2-2 France (Estádio Dr. Magalhães Pessoa, Leiria, 29,160, referee Kim Milton Nielsen (Denmark); Croatia Rapaić 48' (pen.), Pršo 52'; France Tudor 22' (own goal), Trezeguet 64'). 2004-06-21: Switzerland 1-3 France (Estádio Cidade de Coimbra, Coimbra, 28,111, referee Ľuboš Micheľ (Slovakia); Switzerland Vonlanthen 26'; France Zidane 20', Henry 76', 84'). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040622-euro-2004-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-06-22",
+    "effective": "2004-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "denmark",
+        "italy",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040622-euro-2004-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_Group_C"
+    ],
+    "notes": "R-254: Euro 2004 finals group C (Portugal): 6 matches. 2004-06-14: Denmark 0-0 Italy (Estádio D. Afonso Henriques, Guimarães, 29,595, referee Manuel Mejuto González (Spain); no goals). 2004-06-14: Sweden 5-0 Bulgaria (Estádio José Alvalade, Lisbon, 31,652, referee Mike Riley (England); Ljungberg 32', Larsson 57', 58', Ibrahimović 78' (pen.), Allbäck 90+1'). 2004-06-18: Bulgaria 0-2 Denmark (Estádio Municipal de Braga, Braga, 24,131, referee Lucílio Batista (Portugal); Tomasson 44', Grønkjær 90+2'). 2004-06-18: Italy 1-1 Sweden (Estádio do Dragão, Porto, 44,926, referee Urs Meier (Switzerland); Cassano 37'; Ibrahimović 85'). 2004-06-22: Italy 2-1 Bulgaria (Estádio D. Afonso Henriques, Guimarães, 16,002, referee Valentin Ivanov (Russia); Perrotta 48', Cassano 90+4'; M. Petrov 45' (pen.)). 2004-06-22: Denmark 2-2 Sweden (Estádio do Bessa, Porto, 26,115, referee Markus Merk (Germany); Tomasson 28', 66'; Larsson 47' (pen.), Jonson 89'). Table (P W-D-L GF-GA pts, recomputed): Sweden 3 1-2-0 8-3 5 pts; Denmark 3 1-2-0 4-2 5 pts; Italy 3 1-2-0 3-2 5 pts; Bulgaria 3 0-0-3 1-9 0 pts. Table recomputed in code from the matches and equal to the printed table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040623-euro-2004-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-06-23",
+    "effective": "2004-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "germany",
+        "latvia",
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040623-euro-2004-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_Group_D"
+    ],
+    "notes": "R-254: Euro 2004 finals group D (Portugal): 6 matches. 2004-06-15: Czech Republic 2-1 Latvia (Estádio Municipal de Aveiro, Aveiro, 21,744, referee Gilles Veissière (France); Baroš 73', Heinz 85'; Verpakovskis 45+1'). 2004-06-15: Germany 1-1 Netherlands (Estádio do Dragão, Porto, 48,197, referee Anders Frisk (Sweden); Frings 30'; Van Nistelrooy 81'). 2004-06-19: Latvia 0-0 Germany (Estádio do Bessa, Porto, 22,344, referee Mike Riley (England); no goals). 2004-06-19: Netherlands 2-3 Czech Republic (Estádio Municipal de Aveiro, Aveiro, 29,935, referee Manuel Mejuto González (Spain); Bouma 4', Van Nistelrooy 19'; Koller 23', Baroš 71', Šmicer 88'). 2004-06-23: Netherlands 3-0 Latvia (Estádio Municipal de Braga, Braga, 27,904, referee Kim Milton Nielsen (Denmark); Van Nistelrooy 27' (pen.), 35', Makaay 84'). 2004-06-23: Germany 1-2 Czech Republic (Estádio José Alvalade, Lisbon, 46,849, referee Terje Hauge (Norway); Ballack 21'; Heinz 30', Baroš 77'). Table (P W-D-L GF-GA pts, recomputed): Czech Republic 3 3-0-0 7-4 9 pts; Netherlands 3 1-1-1 6-4 4 pts; Germany 3 0-2-1 2-3 2 pts; Latvia 3 0-1-2 1-5 1 pts. Table recomputed in code from the matches and equal to the printed table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040627-euro-2004-quarter-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-06-27",
+    "effective": "2004-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "denmark",
+        "france",
+        "greece",
+        "netherlands",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040627-euro-2004-quarter-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_knockout_stage"
+    ],
+    "notes": "R-254: Euro 2004 quarter-finals, the 3 matches without England (Portugal v England is another lane's): 25 Jun 2004 France 0-1 Greece (Estádio José Alvalade, Lisbon, 45,390, referee Anders Frisk, Sweden; Charisteas 65'); 26 Jun 2004 Sweden 0-0 Netherlands after extra time, Netherlands won 5-4 on penalties (Estádio Algarve, Faro/Loulé, 27,762, referee Ľuboš Micheľ, Slovakia; shoot-out sequence as the summariser printed it, Sweden first: Källström scored, Van Nistelrooy scored, Larsson scored, Heitinga scored, Ibrahimović missed, Reiziger scored, Ljungberg scored, Cocu missed, Wilhelmsson scored, Makaay scored, Mellberg missed, Robben scored; the page's bracket shows a different display); 27 Jun 2004 Czech Republic 3-0 Denmark (Estádio do Dragão, Porto, 41,092, referee Valentin Ivanov, Russia; Koller 49', Baroš 63', 65'). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040701-euro-2004-semi-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-07-01",
+    "effective": "2004-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "greece",
+        "netherlands",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040701-euro-2004-semi-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_knockout_stage"
+    ],
+    "notes": "R-254: Euro 2004 semi-finals: 30 Jun 2004 Portugal 2-1 Netherlands (Estádio José Alvalade, Lisbon, 46,679, referee Anders Frisk, Sweden; Ronaldo 26', Maniche 58'; Jorge Andrade own goal 63' for the Netherlands); 1 Jul 2004 Greece 1-0 Czech Republic after extra time, decided by a silver goal (Estádio do Dragão, Porto, 42,449, referee Pierluigi Collina, Italy; Dellas 105+1'). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040704-euro-2004-final-greece-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-07-04",
+    "effective": "2004-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040704-euro-2004-final-greece-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2004_final"
+    ],
+    "notes": "R-254: UEFA Euro 2004 final: Portugal 0-1 Greece. 4 July 2004, Estádio da Luz, Lisbon, 62,865; referee Markus Merk (Germany). Scorer: Angelos Charisteas 57' (Greece). Man of the match Theodoros Zagorakis. Substitutions: Portugal Paulo Ferreira for Miguel 43', Rui Costa for Costinha 60', Nuno Gomes for Pauleta 74'; Greece Venetidis for Giannakopoulos 76', Papadopoulos for Vryzas 81'. The page lists only the substitutes who played, so no unused substitutes are staged. portugal (manager Luiz Felipe Scolari, captain Luís Figo) XI: Ricardo; Miguel; Jorge Andrade; Ricardo Carvalho; Nuno Valente; Maniche; Costinha; Cristiano Ronaldo; Deco; Luís Figo; Pauleta; substitutes used: Paulo Ferreira; Rui Costa; Nuno Gomes. greece (manager Otto Rehhagel, captain Theodoros Zagorakis) XI: Antonios Nikopolidis; Giourkas Seitaridis; Michalis Kapsis; Traianos Dellas; Takis Fyssas; Kostas Katsouranis; Theodoros Zagorakis; Angelos Basinas; Angelos Charisteas; Stelios Giannakopoulos; Zisis Vryzas; substitutes used: Stylianos Venetidis; Dimitrios Papadopoulos. The page headings of the line-ups were misplaced in the text read; each XI is assigned to its club by player identity, managers and captains. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20030524-serie-a-2002-03",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-24",
+    "effective": "2003-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030524-serie-a-2002-03",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Serie_A"
+    ],
+    "notes": "R-254: 2002-03 Serie A final table (P W-D-L GF-GA pts, as printed): 1 Juventus 34 21-9-4 64-29 72 pts; 2 Internazionale 34 19-8-7 64-38 65 pts; 3 Milan 34 18-7-9 55-30 61 pts; 4 Lazio 34 15-15-4 57-32 60 pts; 5 Parma 34 15-11-8 55-36 56 pts; 6 Udinese 34 16-8-10 38-35 56 pts; 7 Chievo 34 16-7-11 51-39 55 pts; 8 Roma 34 13-10-11 55-46 49 pts; 9 Brescia 34 9-15-10 36-38 42 pts; 10 Perugia 34 10-12-12 40-48 42 pts; 11 Bologna 34 10-11-13 39-47 41 pts; 12 Modena 34 9-11-14 30-48 38 pts; 13 Empoli 34 9-11-14 36-46 38 pts; 14 Reggina 34 10-8-16 38-53 38 pts; 15 Atalanta 34 8-14-12 35-47 38 pts; 16 Piacenza 34 8-6-20 44-62 30 pts; 17 Como 34 4-12-18 29-57 24 pts; 18 Torino 34 4-9-21 23-58 21 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Juventus (27th title); top scorer Christian Vieri (Internazionale) 24 goals; season 14 September 2002 to 24 May 2003. Relegated: Piacenza, Como, Torino and Atalanta (after a relegation tie-breaker which Reggina won 2-1 on aggregate, as printed). No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040516-serie-a-2003-04",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-16",
+    "effective": "2004-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040516-serie-a-2003-04",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Serie_A"
+    ],
+    "notes": "R-254: 2003-04 Serie A final table (P W-D-L GF-GA pts, as printed): 1 Milan 34 25-7-2 65-24 82 pts; 2 Roma 34 21-8-5 68-19 71 pts; 3 Juventus 34 21-6-7 67-42 69 pts; 4 Internazionale 34 17-8-9 59-37 59 pts; 5 Parma 34 16-10-8 57-46 58 pts; 6 Lazio 34 16-8-10 52-38 56 pts; 7 Udinese 34 13-11-10 44-40 50 pts; 8 Sampdoria 34 11-13-10 40-42 46 pts; 9 Chievo 34 11-11-12 36-37 44 pts; 10 Lecce 34 11-8-15 43-56 41 pts; 11 Brescia 34 9-13-12 52-57 40 pts; 12 Bologna 34 10-9-15 45-53 39 pts; 13 Reggina 34 6-16-12 29-45 34 pts; 14 Siena 34 8-10-16 41-54 34 pts; 15 Perugia 34 6-14-14 44-56 32 pts; 16 Modena 34 6-12-16 27-46 30 pts; 17 Empoli 34 7-9-18 26-54 30 pts; 18 Ancona 34 2-7-25 21-70 13 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Milan (17th title); top scorer Andriy Shevchenko (Milan) 24 goals; season 30 August 2003 to 16 May 2004. Relegated: Perugia, Modena, Empoli, Ancona (the page says Perugia lost a relegation play-off to Fiorentina; Ancona entered administration). No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20050529-serie-a-2004-05",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-29",
+    "effective": "2005-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050529-serie-a-2004-05",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Serie_A"
+    ],
+    "notes": "R-254: 2004-05 Serie A final table (P W-D-L GF-GA pts, as printed): 1 Juventus 38 26-8-4 67-27 86 pts; 2 Milan 38 23-10-5 63-28 79 pts; 3 Internazionale 38 18-18-2 65-37 72 pts; 4 Udinese 38 17-11-10 56-40 62 pts; 5 Sampdoria 38 17-10-11 42-29 61 pts; 6 Palermo 38 12-17-9 48-44 53 pts; 7 Messina 38 12-12-14 44-52 48 pts; 8 Roma 38 11-12-15 55-58 45 pts; 9 Livorno 38 11-12-15 49-60 45 pts; 10 Reggina 38 10-14-14 36-45 44 pts; 11 Lecce 38 10-14-14 66-73 44 pts; 12 Cagliari 38 10-14-14 51-60 44 pts; 13 Lazio 38 11-11-16 48-53 44 pts; 14 Siena 38 9-16-13 44-55 43 pts; 15 Chievo 38 11-10-17 32-49 43 pts; 16 Fiorentina 38 9-15-14 42-50 42 pts; 17 Parma 38 10-12-16 48-65 42 pts; 18 Bologna 38 9-15-14 33-36 42 pts; 19 Brescia 38 11-8-19 37-54 41 pts; 20 Atalanta 38 8-11-19 34-45 35 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Top scorer Cristiano Lucarelli (Livorno) 24 goals; season 11 September 2004 to 29 May 2005. Relegated: Bologna (decided by a relegation tie-breaker against Parma, which Parma won, as printed), Brescia, Atalanta. The page lists no champion: its infobox says Juventus were stripped of the title in the Calciopoli scandal of the 2005-06 season (as printed). No points deduction is printed in the table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2006-serie-a-2005-06",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-12-31",
+    "effective": "2006-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2006-serie-a-2005-06",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Serie_A"
+    ],
+    "notes": "R-254: 2005-06 Serie A final table (P W-D-L GF-GA pts, as printed): 1 Internazionale 38 23-7-8 68-30 76 pts; 2 Roma 38 19-12-7 70-42 69 pts; 3 Milan 38 28-4-6 85-31 58 pts; 4 Chievo 38 13-15-10 54-49 54 pts; 5 Palermo 38 13-13-12 50-52 52 pts; 6 Livorno 38 12-13-13 37-44 49 pts; 7 Parma 38 12-9-17 46-60 45 pts; 8 Empoli 38 13-6-19 47-61 45 pts; 9 Fiorentina 38 22-8-8 66-41 44 pts; 10 Ascoli 38 9-16-13 43-53 43 pts; 11 Udinese 38 11-10-17 40-54 43 pts; 12 Sampdoria 38 10-11-17 47-51 41 pts; 13 Reggina 38 11-8-19 39-65 41 pts; 14 Cagliari 38 8-15-15 42-55 39 pts; 15 Siena 38 9-12-17 42-60 39 pts; 16 Lazio 38 16-14-8 57-47 32 pts; 17 Messina 38 6-13-19 33-59 31 pts; 18 Lecce 38 7-8-23 30-57 29 pts; 19 Treviso 38 3-12-23 24-56 21 pts; 20 Juventus 38 27-10-1 71-24 91 pts. CODE CHECK: the printed table has defects (Milan prints 58 pts, 3W+D = 88; Fiorentina prints 44 pts, 3W+D = 74; Lazio prints 32 pts, 3W+D = 62); staged as read, nothing inferred. Champions Internazionale (14th title), top scorer Luca Toni (Fiorentina) 31 goals; the season end date is not printed on the page read. Calciopoli, as the page read prints it: Milan, Fiorentina and Lazio were docked points for involvement in Calciopoli (the printed points of those three clubs are each exactly 30 below 3 x wins + draws, a code check, not a printed statement of the amount); Juventus were placed at the bottom of the table, relegated and barred from the Champions League group stage, and the title went to Internazionale. Relegated: Lecce, Treviso and Juventus. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20030622-la-liga-2002-03",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-22",
+    "effective": "2003-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030622-la-liga-2002-03",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_La_Liga"
+    ],
+    "notes": "R-254: 2002-03 La Liga final table (P W-D-L GF-GA pts, as printed): 1 Real Madrid 38 22-12-4 86-42 78 pts; 2 Real Sociedad 38 22-10-6 71-45 76 pts; 3 Deportivo La Coruña 38 22-6-10 67-47 72 pts; 4 Celta Vigo 38 17-10-11 45-36 61 pts; 5 Valencia 38 17-9-12 56-35 60 pts; 6 Barcelona 38 15-11-12 63-47 56 pts; 7 Athletic Bilbao 38 15-10-13 63-61 55 pts; 8 Real Betis 38 14-12-12 56-53 54 pts; 9 Mallorca 38 14-10-14 49-56 52 pts; 10 Sevilla 38 13-11-14 38-39 50 pts; 11 Osasuna 38 12-11-15 40-48 47 pts; 12 Atlético Madrid 38 12-11-15 51-56 47 pts; 13 Málaga 38 11-13-14 44-49 46 pts; 14 Valladolid 38 12-10-16 37-40 46 pts; 15 Villarreal 38 11-12-15 44-53 45 pts; 16 Racing Santander 38 13-5-20 54-64 44 pts; 17 Espanyol 38 10-13-15 48-54 43 pts; 18 Recreativo 38 8-12-18 35-61 36 pts; 19 Alavés 38 8-11-19 38-68 35 pts; 20 Rayo Vallecano 38 7-11-20 31-62 32 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Real Madrid (29th title); Pichichi Roy Makaay (Deportivo La Coruña) 29 goals; season 31 August 2002 to 22 June 2003. Relegated: Recreativo, Alavés, Rayo Vallecano. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040523-la-liga-2003-04",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-23",
+    "effective": "2004-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040523-la-liga-2003-04",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_La_Liga"
+    ],
+    "notes": "R-254: 2003-04 La Liga final table (P W-D-L GF-GA pts, as printed): 1 Valencia 38 23-8-7 71-27 77 pts; 2 Barcelona 38 21-9-8 63-39 72 pts; 3 Deportivo La Coruña 38 21-8-9 60-34 71 pts; 4 Real Madrid 38 21-7-10 72-54 70 pts; 5 Athletic Bilbao 38 15-11-12 53-49 56 pts; 6 Sevilla 38 15-10-13 56-45 55 pts; 7 Atlético Madrid 38 15-10-13 51-53 55 pts; 8 Villarreal 38 15-9-14 47-49 54 pts; 9 Real Betis 38 13-13-12 46-43 52 pts; 10 Málaga 38 15-6-17 50-55 51 pts; 11 Mallorca 38 15-6-17 54-66 51 pts; 12 Zaragoza 38 13-9-16 46-55 48 pts; 13 Osasuna 38 11-15-12 38-37 48 pts; 14 Albacete 38 13-8-17 40-48 47 pts; 15 Real Sociedad 38 11-13-14 49-53 46 pts; 16 Espanyol 38 13-4-21 48-64 43 pts; 17 Racing Santander 38 11-10-17 48-63 42 pts; 18 Valladolid 38 10-11-17 46-56 41 pts; 19 Celta Vigo 38 9-12-17 48-68 39 pts; 20 Murcia 38 5-11-22 29-57 26 pts. CODE CHECK: the printed table has defects (Racing Santander prints 42 pts, 3W+D = 43); staged as read, nothing inferred. Champions Valencia (6th title); Pichichi Ronaldo (Real Madrid) 24 goals; season 30 August 2003 to 23 May 2004. Relegated: Valladolid, Celta Vigo, Murcia. Racing Santander lost one point for fielding too many foreign players in a match on 14 December 2003 against Osasuna (the 42 points shown already reflect it, as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20050529-la-liga-2004-05",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-29",
+    "effective": "2005-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050529-la-liga-2004-05",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_La_Liga"
+    ],
+    "notes": "R-254: 2004-05 La Liga final table (P W-D-L GF-GA pts, as printed): 1 Barcelona 38 25-9-4 73-29 84 pts; 2 Real Madrid 38 25-5-8 71-32 80 pts; 3 Villarreal 38 18-11-9 69-37 65 pts; 4 Real Betis 38 16-14-8 62-50 62 pts; 5 Espanyol 38 17-10-11 54-46 61 pts; 6 Sevilla 38 17-9-12 44-41 60 pts; 7 Valencia 38 14-16-8 54-39 58 pts; 8 Deportivo La Coruña 38 12-15-11 46-50 51 pts; 9 Athletic Bilbao 38 14-9-15 59-54 51 pts; 10 Málaga 38 15-6-17 40-48 51 pts; 11 Atlético Madrid 38 13-11-14 40-34 50 pts; 12 Zaragoza 38 14-8-16 52-57 50 pts; 13 Getafe 38 12-11-15 38-46 47 pts; 14 Real Sociedad 38 13-8-17 47-56 47 pts; 15 Osasuna 38 12-10-16 46-65 46 pts; 16 Racing Santander 38 12-8-18 41-58 44 pts; 17 Mallorca 38 10-9-19 42-63 39 pts; 18 Levante 38 9-10-19 39-58 37 pts; 19 Numancia 38 6-11-21 30-61 29 pts; 20 Albacete 38 6-10-22 33-56 28 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Barcelona (17th title); top scorers Samuel Eto'o and Diego Forlán 25 goals each (the page notes Marca did not award the Pichichi to Eto'o, crediting him with 24); season 28 August 2004 to 29 May 2005. Relegated: Levante, Numancia, Albacete. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20060519-la-liga-2005-06",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-19",
+    "effective": "2006-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060519-la-liga-2005-06",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_La_Liga"
+    ],
+    "notes": "R-254: 2005-06 La Liga final table (P W-D-L GF-GA pts, as printed): 1 Barcelona 38 25-7-6 80-35 82 pts; 2 Real Madrid 38 20-10-8 70-40 70 pts; 3 Valencia 38 19-12-7 58-33 69 pts; 4 Osasuna 38 21-5-12 49-43 68 pts; 5 Sevilla 38 20-8-10 54-39 68 pts; 6 Celta Vigo 38 20-4-14 45-33 64 pts; 7 Villarreal 38 14-15-9 50-39 57 pts; 8 Deportivo La Coruña 38 15-10-13 47-45 55 pts; 9 Getafe 38 15-9-14 54-49 54 pts; 10 Atlético Madrid 38 13-13-12 45-37 52 pts; 11 Zaragoza 38 10-16-12 46-51 46 pts; 12 Athletic Bilbao 38 11-12-15 40-46 45 pts; 13 Mallorca 38 10-13-15 37-51 43 pts; 14 Real Betis 38 10-12-16 34-51 42 pts; 15 Espanyol 38 10-11-17 36-56 41 pts; 16 Real Sociedad 38 11-7-20 48-65 40 pts; 17 Racing Santander 38 9-13-16 36-49 40 pts; 18 Alavés 38 9-12-17 35-54 39 pts; 19 Cádiz 38 8-12-18 36-52 36 pts; 20 Málaga 38 5-9-24 36-68 24 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Barcelona (18th title); Pichichi Samuel Eto'o (Barcelona) 26 goals; season 27 August 2005 to 19 May 2006. Relegated: Alavés, Cádiz, Málaga. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20030524-bundesliga-2002-03",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-24",
+    "effective": "2003-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030524-bundesliga-2002-03",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Bundesliga"
+    ],
+    "notes": "R-254: 2002-03 Bundesliga final table (P W-D-L GF-GA pts, as printed): 1 Bayern Munich 34 23-6-5 70-25 75 pts; 2 VfB Stuttgart 34 17-8-9 53-39 59 pts; 3 Borussia Dortmund 34 15-13-6 51-27 58 pts; 4 Hamburger SV 34 15-11-8 46-36 56 pts; 5 Hertha BSC 34 16-6-12 52-43 54 pts; 6 Werder Bremen 34 16-4-14 51-50 52 pts; 7 Schalke 04 34 12-13-9 46-40 49 pts; 8 VfL Wolfsburg 34 13-7-14 39-42 46 pts; 9 VfL Bochum 34 12-9-13 55-56 45 pts; 10 1860 Munich 34 12-9-13 44-52 45 pts; 11 Hannover 96 34 12-7-15 47-57 43 pts; 12 Borussia Mönchengladbach 34 11-9-14 43-45 42 pts; 13 Hansa Rostock 34 11-8-15 35-41 41 pts; 14 1. FC Kaiserslautern 34 10-10-14 40-42 40 pts; 15 Bayer Leverkusen 34 11-7-16 47-56 40 pts; 16 Arminia Bielefeld 34 8-12-14 35-46 36 pts; 17 1. FC Nürnberg 34 8-6-20 33-60 30 pts; 18 Energie Cottbus 34 7-9-18 34-64 30 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Bayern Munich (17th Bundesliga title); top scorers Giovane Élber (Bayern Munich) and Thomas Christiansen (VfL Bochum) 21 goals each; season 9 August 2002 to 24 May 2003. Relegated: Arminia Bielefeld, 1. FC Nürnberg, Energie Cottbus. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040522-bundesliga-2003-04",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-22",
+    "effective": "2004-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040522-bundesliga-2003-04",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Bundesliga"
+    ],
+    "notes": "R-254: 2003-04 Bundesliga final table (P W-D-L GF-GA pts, as printed): 1 Werder Bremen 34 22-8-4 79-38 74 pts; 2 Bayern Munich 34 20-8-6 70-39 68 pts; 3 Bayer Leverkusen 34 19-8-7 73-39 65 pts; 4 VfB Stuttgart 34 18-10-6 52-24 64 pts; 5 VfL Bochum 34 15-11-8 57-39 56 pts; 6 Borussia Dortmund 34 16-7-11 59-48 55 pts; 7 Schalke 04 34 13-11-10 49-42 50 pts; 8 Hamburger SV 34 14-7-13 47-60 49 pts; 9 Hansa Rostock 34 12-8-14 55-54 44 pts; 10 VfL Wolfsburg 34 13-3-18 56-61 42 pts; 11 Borussia Mönchengladbach 34 10-9-15 40-49 39 pts; 12 Hertha BSC 34 9-12-13 42-59 39 pts; 13 SC Freiburg 34 10-8-16 42-67 38 pts; 14 Hannover 96 34 9-10-15 49-63 37 pts; 15 1. FC Kaiserslautern 34 11-6-17 39-62 36 pts; 16 Eintracht Frankfurt 34 9-5-20 36-53 32 pts; 17 1860 Munich 34 8-8-18 32-55 32 pts; 18 1. FC Köln 34 6-5-23 32-57 23 pts. CODE CHECK: the printed table has defects (1. FC Kaiserslautern prints 36 pts, 3W+D = 39); staged as read, nothing inferred. Champions Werder Bremen (4th Bundesliga title); top scorer Aílton (Werder Bremen) 28 goals; season 1 August 2003 to 22 May 2004. Relegated: Eintracht Frankfurt, 1860 Munich, 1. FC Köln. 1. FC Kaiserslautern were docked three points for financial irregularities (as printed; the table points are as printed). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20050521-bundesliga-2004-05",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-21",
+    "effective": "2005-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050521-bundesliga-2004-05",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Bundesliga"
+    ],
+    "notes": "R-254: 2004-05 Bundesliga final table (P W-D-L GF-GA pts, as printed): 1 Bayern Munich 34 24-5-5 75-33 77 pts; 2 Schalke 04 34 20-3-11 56-46 63 pts; 3 Werder Bremen 34 18-5-11 68-37 59 pts; 4 Hertha BSC 34 15-13-6 59-31 58 pts; 5 VfB Stuttgart 34 17-7-10 54-40 58 pts; 6 Bayer Leverkusen 34 16-9-9 65-44 57 pts; 7 Borussia Dortmund 34 15-10-9 47-44 55 pts; 8 Hamburger SV 34 16-3-15 55-50 51 pts; 9 VfL Wolfsburg 34 15-3-16 49-51 48 pts; 10 Hannover 96 34 13-6-15 34-36 45 pts; 11 Mainz 05 34 12-7-15 50-55 43 pts; 12 1. FC Kaiserslautern 34 12-6-16 43-52 42 pts; 13 Arminia Bielefeld 34 11-7-16 37-49 40 pts; 14 1. FC Nürnberg 34 10-8-16 55-63 38 pts; 15 Borussia Mönchengladbach 34 8-12-14 35-51 36 pts; 16 VfL Bochum 34 9-8-17 47-68 35 pts; 17 Hansa Rostock 34 7-9-18 31-65 30 pts; 18 SC Freiburg 34 3-9-22 30-75 18 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Bayern Munich (18th Bundesliga title); top scorer Marek Mintál (1. FC Nürnberg) 24 goals; season 6 August 2004 to 21 May 2005. Relegated: VfL Bochum, Hansa Rostock, SC Freiburg. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20060513-bundesliga-2005-06",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-13",
+    "effective": "2006-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060513-bundesliga-2005-06",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Bundesliga"
+    ],
+    "notes": "R-254: 2005-06 Bundesliga final table (P W-D-L GF-GA pts, as printed): 1 Bayern Munich 34 22-9-3 67-32 75 pts; 2 Werder Bremen 34 21-7-6 79-37 70 pts; 3 Hamburger SV 34 21-5-8 53-30 68 pts; 4 Schalke 04 34 16-13-5 47-31 61 pts; 5 Bayer Leverkusen 34 14-10-10 64-49 52 pts; 6 Hertha BSC 34 12-12-10 52-48 48 pts; 7 Borussia Dortmund 34 11-13-10 45-42 46 pts; 8 1. FC Nürnberg 34 12-8-14 49-51 44 pts; 9 VfB Stuttgart 34 9-16-9 37-39 43 pts; 10 Borussia Mönchengladbach 34 10-12-12 42-50 42 pts; 11 Mainz 05 34 9-11-14 46-47 38 pts; 12 Hannover 96 34 7-17-10 43-47 38 pts; 13 Arminia Bielefeld 34 10-7-17 32-47 37 pts; 14 Eintracht Frankfurt 34 9-9-16 42-51 36 pts; 15 VfL Wolfsburg 34 7-13-14 33-55 34 pts; 16 1. FC Kaiserslautern 34 8-9-17 47-71 33 pts; 17 1. FC Köln 34 7-9-18 49-71 30 pts; 18 MSV Duisburg 34 5-12-17 34-63 27 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Bayern Munich (19th Bundesliga title); top scorer Miroslav Klose (Werder Bremen) 25 goals; season 5 August 2005 to 13 May 2006. Relegated: 1. FC Kaiserslautern, 1. FC Köln, MSV Duisburg. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20030524-ligue-1-2002-03",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-24",
+    "effective": "2003-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030524-ligue-1-2002-03",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Ligue_1"
+    ],
+    "notes": "R-254: 2002-03 Ligue 1 final table (P W-D-L GF-GA pts, as printed): 1 Lyon 38 19-11-8 63-41 68 pts; 2 Monaco 38 19-10-9 66-33 67 pts; 3 Marseille 38 19-8-11 41-36 65 pts; 4 Bordeaux 38 18-10-10 57-36 64 pts; 5 Sochaux 38 17-13-8 46-31 64 pts; 6 Auxerre 38 18-10-10 38-29 64 pts; 7 Guingamp 38 19-5-14 59-46 62 pts; 8 Lens 38 14-15-9 43-31 57 pts; 9 Nantes 38 16-8-14 37-39 56 pts; 10 Nice 38 13-16-9 39-31 55 pts; 11 Paris Saint-Germain 38 14-12-12 47-36 54 pts; 12 Bastia 38 12-11-15 40-48 47 pts; 13 Strasbourg 38 11-12-15 40-54 45 pts; 14 Lille 38 10-12-16 29-44 42 pts; 15 Rennes 38 10-10-18 35-45 40 pts; 16 Montpellier 38 10-10-18 37-54 40 pts; 17 Ajaccio 38 9-12-17 29-49 39 pts; 18 Le Havre 38 10-8-20 27-47 38 pts; 19 Sedan 38 9-9-20 41-59 36 pts; 20 Troyes 38 7-10-21 23-48 31 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Lyon (2nd title); top scorer Shabani Nonda (Monaco) 26 goals; season 2 August 2002 to 24 May 2003. Relegated: Le Havre, Sedan, Troyes. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040523-ligue-1-2003-04",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-23",
+    "effective": "2004-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040523-ligue-1-2003-04",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Ligue_1"
+    ],
+    "notes": "R-254: 2003-04 Ligue 1 final table (P W-D-L GF-GA pts, as printed): 1 Lyon 38 24-7-7 64-26 79 pts; 2 Paris Saint-Germain 38 22-10-6 50-28 76 pts; 3 Monaco 38 21-12-5 59-30 75 pts; 4 Auxerre 38 19-8-11 60-34 65 pts; 5 Sochaux 38 18-9-11 54-42 63 pts; 6 Nantes 38 17-9-12 47-35 60 pts; 7 Marseille 38 17-6-15 51-45 57 pts; 8 Lens 38 15-8-15 34-48 53 pts; 9 Rennes 38 14-10-14 56-44 52 pts; 10 Lille 38 14-9-15 41-41 51 pts; 11 Nice 38 11-17-10 42-39 50 pts; 12 Bordeaux 38 13-11-14 40-43 50 pts; 13 Strasbourg 38 10-13-15 43-50 43 pts; 14 Metz 38 11-9-18 34-42 42 pts; 15 Ajaccio 38 10-10-18 33-55 40 pts; 16 Toulouse 38 9-12-17 31-44 39 pts; 17 Bastia 38 9-12-17 33-49 39 pts; 18 Guingamp 38 10-8-20 36-58 38 pts; 19 Le Mans 38 9-11-18 35-57 38 pts; 20 Montpellier 38 8-7-23 41-74 31 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Lyon (3rd title); top scorer Djibril Cissé (Auxerre) 26 goals; season 1 August 2003 to 23 May 2004. Relegated: Guingamp, Le Mans, Montpellier. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20050528-ligue-1-2004-05",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-28",
+    "effective": "2005-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050528-ligue-1-2004-05",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Ligue_1"
+    ],
+    "notes": "R-254: 2004-05 Ligue 1 final table (P W-D-L GF-GA pts, as printed): 1 Lyon 38 22-13-3 56-22 79 pts; 2 Lille 38 18-13-7 52-29 67 pts; 3 Monaco 38 15-18-5 52-35 63 pts; 4 Rennes 38 15-10-13 49-42 55 pts; 5 Marseille 38 15-10-13 47-42 55 pts; 6 Saint-Étienne 38 12-17-9 47-34 53 pts; 7 Lens 38 13-13-12 45-39 52 pts; 8 Auxerre 38 14-10-14 48-47 52 pts; 9 Paris Saint-Germain 38 12-15-11 40-41 51 pts; 10 Sochaux 38 13-11-14 42-41 50 pts; 11 Strasbourg 38 12-12-14 42-43 48 pts; 12 Nice 38 10-16-12 38-45 46 pts; 13 Toulouse 38 12-10-16 36-43 46 pts; 14 Ajaccio 38 10-15-13 36-40 45 pts; 15 Bordeaux 38 8-20-10 37-41 44 pts; 16 Metz 38 10-14-14 33-45 44 pts; 17 Nantes 38 10-13-15 33-38 43 pts; 18 Caen 38 10-12-16 36-60 42 pts; 19 Bastia 38 11-8-19 32-48 41 pts; 20 Istres 38 6-14-18 25-51 32 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Lyon (4th title); top scorer Alexander Frei (Rennes) 20 goals; season 6 August 2004 to 28 May 2005. Relegated: Caen, Bastia, Istres. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20060513-ligue-1-2005-06",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-13",
+    "effective": "2006-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060513-ligue-1-2005-06",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Ligue_1"
+    ],
+    "notes": "R-254: 2005-06 Ligue 1 final table (P W-D-L GF-GA pts, as printed): 1 Lyon 38 25-9-4 73-31 84 pts; 2 Bordeaux 38 18-15-5 43-25 69 pts; 3 Lille 38 16-14-8 56-31 62 pts; 4 Lens 38 14-18-6 48-34 60 pts; 5 Marseille 38 16-12-10 44-35 60 pts; 6 Auxerre 38 17-8-13 50-39 59 pts; 7 Rennes 38 18-5-15 48-49 59 pts; 8 Nice 38 16-10-12 36-31 58 pts; 9 Paris Saint-Germain 38 13-13-12 44-38 52 pts; 10 Monaco 38 13-13-12 42-36 52 pts; 11 Le Mans 38 13-13-12 33-36 52 pts; 12 Nancy 38 12-12-14 35-37 48 pts; 13 Saint-Étienne 38 11-14-13 29-39 47 pts; 14 Nantes 38 11-12-15 37-41 45 pts; 15 Sochaux 38 11-11-16 34-47 44 pts; 16 Toulouse 38 10-11-17 36-47 41 pts; 17 Troyes 38 9-12-17 37-47 39 pts; 18 Ajaccio 38 8-9-21 27-53 33 pts; 19 Strasbourg 38 5-14-19 33-56 29 pts; 20 Metz 38 6-11-21 26-59 29 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Lyon (5th title); top scorer Pauleta (Paris Saint-Germain) 21 goals; season 29 July 2005 to 13 May 2006. Relegated: Ajaccio, Strasbourg, Metz. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20030529-eredivisie-2002-03",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-29",
+    "effective": "2003-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030529-eredivisie-2002-03",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Eredivisie"
+    ],
+    "notes": "R-254: 2002-03 Eredivisie final table (P W-D-L GF-GA pts, as printed): 1 PSV 34 26-6-2 87-20 84 pts; 2 Ajax 34 26-5-3 96-32 83 pts; 3 Feyenoord 34 25-5-4 89-39 80 pts; 4 NAC Breda 34 13-13-8 42-31 52 pts; 5 NEC 34 14-9-11 41-40 51 pts; 6 Roda JC 34 14-8-12 58-54 50 pts; 7 SC Heerenveen 34 13-8-13 61-55 47 pts; 8 FC Utrecht 34 12-11-11 49-49 47 pts; 9 RKC Waalwijk 34 14-4-16 44-51 46 pts; 10 AZ 34 12-8-14 50-69 44 pts; 11 Willem II 34 11-9-14 48-51 42 pts; 12 FC Twente 34 10-11-13 36-45 41 pts; 13 RBC Roosendaal 34 10-6-18 33-54 36 pts; 14 Vitesse Arnhem 34 8-9-17 37-51 33 pts; 15 FC Groningen 34 7-11-16 28-44 32 pts; 16 FC Zwolle 34 8-8-18 31-62 32 pts; 17 Excelsior 34 5-8-21 38-72 23 pts; 18 De Graafschap 34 6-5-23 35-84 23 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions PSV; top scorer Mateja Kežman 35 goals; season 16 August 2002 to 29 May 2003. Relegated: Excelsior, De Graafschap. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040516-eredivisie-2003-04",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-16",
+    "effective": "2004-05-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040516-eredivisie-2003-04",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Eredivisie"
+    ],
+    "notes": "R-254: 2003-04 Eredivisie final table (P W-D-L GF-GA pts, as printed): 1 Ajax 34 25-5-4 79-31 80 pts; 2 PSV 34 23-5-6 92-30 74 pts; 3 Feyenoord 34 20-8-6 71-38 68 pts; 4 Heerenveen 34 17-7-10 45-35 58 pts; 5 AZ 34 17-6-11 65-42 57 pts; 6 Roda JC 34 14-11-9 60-41 53 pts; 7 Willem II 34 13-10-11 47-54 49 pts; 8 FC Twente 34 15-3-16 56-53 48 pts; 9 NAC Breda 34 12-10-12 58-55 46 pts; 10 FC Utrecht 34 13-7-14 42-52 46 pts; 11 RKC Waalwijk 34 10-10-14 47-55 40 pts; 12 RBC Roosendaal 34 10-10-14 34-47 40 pts; 13 FC Groningen 34 9-10-15 38-53 37 pts; 14 NEC 34 10-4-20 44-62 34 pts; 15 ADO Den Haag 34 9-7-18 36-61 34 pts; 16 Vitesse 34 4-16-14 39-56 28 pts; 17 FC Volendam 34 7-6-21 31-79 27 pts; 18 FC Zwolle 34 5-11-18 27-67 26 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Ajax; top scorer Mateja Kežman 31 goals; season 15 August 2003 to 16 May 2004. Relegated: FC Volendam, FC Zwolle. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20050522-eredivisie-2004-05",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-22",
+    "effective": "2005-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050522-eredivisie-2004-05",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Eredivisie"
+    ],
+    "notes": "R-254: 2004-05 Eredivisie final table (P W-D-L GF-GA pts, as printed): 1 PSV 34 27-6-1 89-18 87 pts; 2 Ajax 34 24-5-5 74-33 77 pts; 3 AZ 34 19-7-8 71-41 64 pts; 4 Feyenoord 34 19-5-10 90-51 62 pts; 5 Heerenveen 34 18-6-10 64-52 60 pts; 6 Twente 34 15-9-10 48-38 54 pts; 7 Vitesse Arnhem 34 16-6-12 53-49 54 pts; 8 Roda JC 34 13-8-13 60-55 47 pts; 9 RKC Waalwijk 34 13-8-13 44-51 47 pts; 10 Willem II 34 13-6-15 44-56 45 pts; 11 Utrecht 34 12-8-14 40-43 44 pts; 12 Groningen 34 11-7-16 50-58 40 pts; 13 NEC 34 9-10-15 41-47 37 pts; 14 ADO Den Haag 34 10-6-18 44-59 36 pts; 15 NAC Breda 34 9-8-17 43-67 35 pts; 16 RBC Roosendaal 34 10-2-22 38-77 32 pts; 17 De Graafschap 34 4-7-23 32-78 19 pts; 18 Den Bosch 34 5-4-25 23-75 19 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions PSV; top scorer Dirk Kuyt 29 goals; season 13 August 2004 to 22 May 2005. Relegated: De Graafschap, FC Den Bosch. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20060416-eredivisie-2005-06",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-04-16",
+    "effective": "2006-04-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060416-eredivisie-2005-06",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Eredivisie"
+    ],
+    "notes": "R-254: 2005-06 Eredivisie final table (P W-D-L GF-GA pts, as printed): 1 PSV 34 26-6-2 71-23 84 pts; 2 AZ 34 23-5-6 78-32 74 pts; 3 Feyenoord 34 21-8-5 79-34 71 pts; 4 Ajax 34 18-6-10 66-41 60 pts; 5 Groningen 34 16-8-10 46-43 56 pts; 6 Utrecht 34 16-7-11 48-44 55 pts; 7 Heerenveen 34 14-8-12 63-58 50 pts; 8 Roda JC 34 15-5-14 57-54 50 pts; 9 Twente 34 13-8-13 44-36 47 pts; 10 NEC 34 13-8-13 43-43 47 pts; 11 Vitesse 34 13-5-16 52-54 44 pts; 12 RKC 34 11-6-17 48-58 39 pts; 13 Heracles 34 11-6-17 35-58 39 pts; 14 Sparta 34 10-7-17 34-50 37 pts; 15 ADO 34 10-5-19 36-62 35 pts; 16 NAC 34 8-9-17 45-66 33 pts; 17 Willem II 34 7-7-20 45-66 28 pts; 18 RBC 34 1-6-27 22-90 9 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions PSV (19th title); top scorer Klaas-Jan Huntelaar 33 goals; season 12 August 2005 to 16 April 2006 (as printed). Relegated: RBC Roosendaal. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20030601-primeira-liga-2002-03",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-06-01",
+    "effective": "2003-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030601-primeira-liga-2002-03",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Primeira_Liga"
+    ],
+    "notes": "R-254: 2002-03 Primeira Liga final table (P W-D-L GF-GA pts, as printed): 1 Porto 34 27-5-2 73-26 86 pts; 2 Benfica 34 23-6-5 74-27 75 pts; 3 Sporting CP 34 17-8-9 52-38 59 pts; 4 Vitória de Guimarães 34 14-8-12 47-46 50 pts; 5 União de Leiria 34 13-10-11 49-47 49 pts; 6 Paços de Ferreira 34 12-9-13 40-47 45 pts; 7 Marítimo 34 13-5-16 36-48 44 pts; 8 Gil Vicente 34 13-5-16 42-53 44 pts; 9 Belenenses 34 11-10-13 47-48 43 pts; 10 Boavista 34 10-13-11 32-31 43 pts; 11 Nacional 34 9-13-12 40-46 40 pts; 12 Moreirense 34 9-12-13 42-46 39 pts; 13 Beira-Mar 34 10-9-15 43-50 39 pts; 14 Braga 34 8-14-12 34-47 38 pts; 15 Académica 34 8-13-13 38-48 37 pts; 16 Varzim 34 10-6-18 38-51 36 pts; 17 Santa Clara 34 8-11-15 39-54 35 pts; 18 Vitória de Setúbal 34 6-13-15 40-53 31 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Porto (19th title); top scorers Fary Faye (Beira-Mar) and Simão (Benfica) 18 goals each; season 22 August 2002 to 1 June 2003 (the article body gives a start of 25 August 2002; the sources disagree, as printed). Relegated: Varzim, Santa Clara, Vitória de Setúbal. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040509-primeira-liga-2003-04",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-09",
+    "effective": "2004-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040509-primeira-liga-2003-04",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Primeira_Liga"
+    ],
+    "notes": "R-254: 2003-04 Primeira Liga final table (P W-D-L GF-GA pts, as printed): 1 Porto 34 25-7-2 63-19 82 pts; 2 Benfica 34 22-8-4 62-28 74 pts; 3 Sporting CP 34 23-4-7 60-33 73 pts; 4 Nacional 34 17-5-12 56-35 56 pts; 5 Braga 34 15-9-10 36-38 54 pts; 6 Marítimo 34 12-12-10 35-33 48 pts; 7 Rio Ave 34 12-12-10 42-37 48 pts; 8 Boavista 34 12-11-11 32-31 47 pts; 9 Moreirense 34 12-10-12 33-33 46 pts; 10 União de Leiria 34 11-12-11 43-45 45 pts; 11 Beira-Mar 34 11-8-15 36-45 41 pts; 12 Gil Vicente 34 10-10-14 43-40 40 pts; 13 Académica 34 11-5-18 40-42 38 pts; 14 Vitória de Guimarães 34 9-10-15 31-40 37 pts; 15 Belenenses 34 8-11-15 35-54 35 pts; 16 Alverca 34 10-5-19 33-49 35 pts; 17 Paços de Ferreira 34 8-4-22 27-53 28 pts; 18 Estrela da Amadora 34 4-5-25 22-74 17 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Porto; top scorer Benni McCarthy 20 goals; season 16 August 2003 to 9 May 2004. Relegated: Alverca, Paços de Ferreira, Estrela da Amadora. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20050522-primeira-liga-2004-05",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-22",
+    "effective": "2005-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050522-primeira-liga-2004-05",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Primeira_Liga"
+    ],
+    "notes": "R-254: 2004-05 Primeira Liga final table (P W-D-L GF-GA pts, as printed): 1 Benfica 34 19-8-7 51-31 65 pts; 2 Porto 34 17-11-6 39-26 62 pts; 3 Sporting CP 34 18-7-9 66-36 61 pts; 4 Braga 34 16-10-8 45-28 58 pts; 5 Vitória de Guimarães 34 15-9-10 38-29 54 pts; 6 Boavista 34 13-11-10 39-43 50 pts; 7 Marítimo 34 12-13-9 39-32 49 pts; 8 Rio Ave 34 10-17-7 35-35 47 pts; 9 Belenenses 34 13-7-14 38-34 46 pts; 10 Vitória de Setúbal 34 11-11-12 46-45 44 pts; 11 Penafiel 34 13-4-17 39-53 43 pts; 12 Nacional 34 12-5-17 46-48 41 pts; 13 Gil Vicente 34 11-7-16 34-40 40 pts; 14 Académica 34 9-11-14 29-41 38 pts; 15 União de Leiria 34 8-14-12 29-36 38 pts; 16 Moreirense 34 7-13-14 30-43 34 pts; 17 Estoril 34 8-6-20 38-55 30 pts; 18 Beira-Mar 34 6-12-16 30-56 30 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Benfica; top scorer Liédson 25 goals; season 28 August 2004 to 22 May 2005. Relegated: Moreirense, Estoril, Beira-Mar. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20060507-primeira-liga-2005-06",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-07",
+    "effective": "2006-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060507-primeira-liga-2005-06",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Primeira_Liga"
+    ],
+    "notes": "R-254: 2005-06 Primeira Liga final table (P W-D-L GF-GA pts, as printed): 1 Porto 34 24-7-3 54-16 79 pts; 2 Sporting CP 34 22-6-6 50-24 72 pts; 3 Benfica 34 20-7-7 51-29 67 pts; 4 Braga 34 17-7-10 38-22 58 pts; 5 Nacional 34 14-10-10 40-32 52 pts; 6 Boavista 34 12-14-8 37-29 50 pts; 7 União de Leiria 34 13-8-13 44-42 47 pts; 8 Vitória de Setúbal 34 14-4-16 28-33 46 pts; 9 Estrela da Amadora 34 12-9-13 31-33 45 pts; 10 Marítimo 34 10-14-10 38-37 44 pts; 11 Paços de Ferreira 34 11-9-14 38-49 42 pts; 12 Gil Vicente 34 11-7-16 37-42 40 pts; 13 Académica 34 10-9-15 37-48 39 pts; 14 Naval 1º de Maio 34 11-6-17 35-48 39 pts; 15 Belenenses 34 11-6-17 40-42 39 pts; 16 Rio Ave 34 8-10-16 34-53 34 pts; 17 Vitória de Guimarães 34 8-10-16 28-41 34 pts; 18 Penafiel 34 2-9-23 21-61 15 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Porto; top scorer Albert Meyong 17 goals; season 19 August 2005 to 7 May 2006. Relegated (as read): Gil Vicente, Rio Ave, Vitória de Guimarães, Penafiel. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20030525-belgian-first-division-2002-03",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-25",
+    "effective": "2003-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030525-belgian-first-division-2002-03",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Belgian_First_Division"
+    ],
+    "notes": "R-254: 2002-03 Belgian First Division final table (P W-D-L GF-GA pts, as printed): 1 Club Brugge 32 25-4-3 96-33 79 pts; 2 Anderlecht 32 23-2-7 72-33 71 pts; 3 Sporting Lokeren 32 18-6-8 69-51 60 pts; 4 Sint-Truiden 32 16-8-8 63-44 56 pts; 5 Lierse 32 16-8-8 51-41 56 pts; 6 Genk 32 16-7-9 73-52 55 pts; 7 Standard Liège 32 14-8-10 53-39 50 pts; 8 Gent 32 15-2-15 49-55 47 pts; 9 Mons 32 13-4-15 45-45 43 pts; 10 Westerlo 32 12-4-16 39-46 40 pts; 11 Beveren 32 12-2-18 52-69 38 pts; 12 Antwerp 32 9-7-16 44-55 34 pts; 13 Mouscron 32 9-5-18 42-72 32 pts; 14 Germinal Beerschot 32 8-7-17 49-57 31 pts; 15 La Louvière 32 7-9-16 34-44 30 pts; 16 Charleroi 32 6-9-17 39-66 27 pts; 17 Mechelen 32 4-6-22 18-86 18 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Club Brugge; top scorers Cédric Roussel and Wesley Sonck 22 goals each; season 9 August 2002 to 25 May 2003. Relegated: Mechelen, Lommel. Mechelen started the season on minus 9 points (the table prints 18 points); Lommel withdrew after 26 games and its results were voided (the table row Lommel 0 0 0 0 0 0 0 is not staged). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040515-belgian-first-division-2003-04",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-15",
+    "effective": "2004-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040515-belgian-first-division-2003-04",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Belgian_First_Division"
+    ],
+    "notes": "R-254: 2003-04 Belgian First Division final table (P W-D-L GF-GA pts, as printed): 1 Anderlecht 34 25-6-3 77-27 81 pts; 2 Club Brugge 34 22-6-6 77-31 72 pts; 3 Standard Liège 34 18-11-5 68-31 65 pts; 4 Genk 34 17-8-9 58-40 59 pts; 5 Mouscron 34 15-14-5 64-42 59 pts; 6 Westerlo 34 14-10-10 51-45 52 pts; 7 Germinal Beerschot 34 11-11-12 34-40 44 pts; 8 La Louvière 34 10-14-10 45-46 44 pts; 9 Gent 34 8-16-10 33-34 40 pts; 10 Sporting Lokeren 34 10-9-15 45-54 39 pts; 11 Lierse 34 8-15-11 33-40 39 pts; 12 Beveren 34 11-5-18 45-58 38 pts; 13 Sint-Truiden 34 9-11-14 36-50 38 pts; 14 Cercle Brugge 34 7-14-13 28-52 35 pts; 15 Charleroi 34 8-9-17 35-47 33 pts; 16 Mons 34 7-12-15 29-52 33 pts; 17 Heusden-Zolder 34 7-7-20 36-68 28 pts; 18 Antwerp 34 7-6-21 30-67 27 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Anderlecht; top scorer Luigi Pieroni 28 goals; season 8 August 2003 to 15 May 2004. Relegated: Heusden-Zolder, Antwerp. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20050523-belgian-first-division-2004-05",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-23",
+    "effective": "2005-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050523-belgian-first-division-2004-05",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Belgian_First_Division"
+    ],
+    "notes": "R-254: 2004-05 Belgian First Division final table (P W-D-L GF-GA pts, as printed): 1 Club Brugge 34 24-7-3 83-25 79 pts; 2 Anderlecht 34 23-7-4 75-34 76 pts; 3 Genk 34 21-7-6 59-37 70 pts; 4 Standard Liège 34 21-7-6 64-30 70 pts; 5 Charleroi 34 19-7-8 47-34 64 pts; 6 Gent 34 18-5-11 46-36 59 pts; 7 La Louvière 34 12-8-14 43-43 44 pts; 8 Sporting Lokeren 34 11-11-12 36-38 44 pts; 9 Germinal Beerschot 34 12-6-16 36-45 42 pts; 10 Lierse 34 12-5-17 57-60 41 pts; 11 Cercle Brugge 34 12-5-17 45-74 41 pts; 12 Westerlo 34 11-6-17 34-54 39 pts; 13 Mouscron 34 10-6-18 40-43 36 pts; 14 Sint-Truiden 34 10-6-18 40-58 36 pts; 15 Molenbeek Brussels Strombeek 34 10-3-21 32-60 33 pts; 16 Beveren 34 8-8-18 43-59 32 pts; 17 Oostende 34 6-9-19 31-62 27 pts; 18 Mons 34 7-5-22 39-58 26 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Club Brugge; top scorer Nenad Jestrović 18 goals; season 6 August 2004 to 23 May 2005. Relegated: Oostende, Mons. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20060505-belgian-first-division-2005-06",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-05",
+    "effective": "2006-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060505-belgian-first-division-2005-06",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Belgian_First_Division"
+    ],
+    "notes": "R-254: 2005-06 Belgian First Division final table (P W-D-L GF-GA pts, as printed): 1 Anderlecht 34 20-10-4 72-27 70 pts; 2 Standard Liège 34 19-8-7 51-28 65 pts; 3 Club Brugge 34 18-10-6 51-33 64 pts; 4 Gent 34 18-7-9 48-34 61 pts; 5 Genk 34 16-9-9 52-38 57 pts; 6 Germinal Beerschot 34 14-7-13 50-45 49 pts; 7 Zulte Waregem 34 14-7-13 51-49 49 pts; 8 Lokeren 34 12-11-11 48-49 47 pts; 9 Westerlo 34 13-7-14 42-48 46 pts; 10 FC Brussels 34 12-10-12 30-30 46 pts; 11 Charleroi 34 11-12-11 39-39 45 pts; 12 Roeselare 34 10-11-13 44-42 41 pts; 13 Cercle Brugge 34 10-8-16 38-56 38 pts; 14 Mouscron 34 11-4-19 43-43 37 pts; 15 Sint-Truiden 34 8-10-16 36-49 34 pts; 16 Beveren 34 9-6-19 35-55 33 pts; 17 Lierse 34 8-8-18 22-52 32 pts; 18 La Louvière 34 4-14-16 26-56 26 pts. CODE CHECK: the printed table has defects (goals for total 778, goals against total 773); staged as read, nothing inferred. Champions Anderlecht; top scorer Tosin Dosunmu (Germinal Beerschot) 18 goals; season 5 August 2005 to 5 May 2006. Relegated (as read): La Louvière; the relegation/promotion play-off table printed was Lierse 6 4-0-2 13-7 12 pts, Lommel 6 3-1-2 11-9 10 pts, VW Hamme 6 3-0-3 8-9 9 pts, Geel 6 1-1-4 8-15 4 pts. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20030524-greek-alpha-ethniki-2002-03",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2003-05-24",
+    "effective": "2003-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20030524-greek-alpha-ethniki-2002-03",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002%E2%80%9303_Alpha_Ethniki"
+    ],
+    "notes": "R-254: 2002-03 Greek Alpha Ethniki final table (P W-D-L GF-GA pts, as printed): 1 Olympiacos 30 21-7-2 75-21 70 pts; 2 Panathinaikos 30 22-4-4 50-19 70 pts; 3 AEK Athens 30 21-5-4 74-29 68 pts; 4 PAOK 30 16-5-9 59-38 53 pts; 5 Panionios 30 15-8-7 35-25 53 pts; 6 Aris 30 15-6-9 37-34 51 pts; 7 Iraklis 30 15-4-11 44-37 49 pts; 8 OFI 30 12-8-10 39-34 44 pts; 9 Skoda Xanthi 30 8-11-11 31-33 35 pts; 10 Egaleo 30 7-10-13 28-44 31 pts; 11 Proodeftiki 30 7-9-14 25-38 30 pts; 12 Akratitos 30 7-5-18 33-62 26 pts; 13 Kallithea 30 6-8-16 29-46 26 pts; 14 Ionikos 30 5-9-16 22-42 24 pts; 15 Panachaiki 30 1-6-23 11-71 9 pts; 16 PAS Giannina 30 6-7-17 25-44 -65 pts. CODE CHECK: the printed table has defects (PAS Giannina prints -65 pts, 3W+D = 25); staged as read, nothing inferred. Champions Olympiacos; top scorer Nikos Liberopoulos 16 goals; season 24 August 2002 to 24 May 2003. Relegated: Panachaiki, PAS Giannina. Deduction as read: PAS Giannina minus 90 points (the table prints -65). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20040522-greek-alpha-ethniki-2003-04",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2004-05-22",
+    "effective": "2004-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20040522-greek-alpha-ethniki-2003-04",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2003%E2%80%9304_Alpha_Ethniki"
+    ],
+    "notes": "R-254: 2003-04 Greek Alpha Ethniki final table (P W-D-L GF-GA pts, as printed): 1 Panathinaikos 30 24-5-1 62-18 77 pts; 2 Olympiacos 30 24-3-3 70-19 75 pts; 3 PAOK 30 18-6-6 47-27 60 pts; 4 AEK Athens 30 16-7-7 57-32 55 pts; 5 Egaleo 30 15-7-8 37-26 52 pts; 6 Panionios 30 12-11-7 40-29 47 pts; 7 Chalkidona 30 13-6-11 40-39 45 pts; 8 Iraklis 30 12-6-12 40-39 42 pts; 9 Ionikos 30 9-6-15 33-43 33 pts; 10 Skoda Xanthi 30 8-6-16 28-42 30 pts; 11 OFI 30 7-8-15 27-44 29 pts; 12 Kallithea 30 5-12-13 37-42 27 pts; 13 Aris 30 7-6-17 24-46 27 pts; 14 Akratitos 30 5-8-17 31-69 23 pts; 15 Paniliakos 30 4-9-17 28-56 21 pts; 16 Proodeftiki 30 4-8-18 26-56 20 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Panathinaikos; top scorer Giovanni 21 goals; season 23 August 2003 to 22 May 2004. Relegated: Akratitos, Paniliakos, Proodeftiki. No points deduction is printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20050525-greek-alpha-ethniki-2004-05",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2005-05-25",
+    "effective": "2005-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20050525-greek-alpha-ethniki-2004-05",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2004%E2%80%9305_Alpha_Ethniki"
+    ],
+    "notes": "R-254: 2004-05 Greek Alpha Ethniki final table (P W-D-L GF-GA pts, as printed): 1 Olympiacos 30 19-8-3 54-18 65 pts; 2 Panathinaikos 30 19-7-4 51-18 64 pts; 3 AEK Athens 30 17-11-2 46-22 62 pts; 4 Skoda Xanthi 30 14-8-8 43-29 50 pts; 5 PAOK 30 13-7-10 43-39 46 pts; 6 Egaleo 30 11-12-7 31-26 45 pts; 7 Iraklis 30 12-5-13 36-30 41 pts; 8 Chalkidona 30 10-8-12 34-38 38 pts; 9 Kallithea 30 9-10-11 39-44 37 pts; 10 Ionikos 30 8-12-10 22-32 36 pts; 11 Panionios 30 8-11-11 25-32 35 pts; 12 Apollon Kalamarias 30 8-9-13 31-49 33 pts; 13 OFI 30 8-8-14 36-44 32 pts; 14 Aris 30 5-13-12 26-37 25 pts; 15 Ergotelis 30 5-5-20 19-50 20 pts; 16 Kerkyra 30 3-8-19 21-49 17 pts. CODE CHECK: the printed table has defects (Aris prints 25 pts, 3W+D = 28); staged as read, nothing inferred. Champions Olympiacos; top scorer Theofanis Gekas 18 goals; season 18 September 2004 to 25 May 2005. Relegated: Aris, Ergotelis, Kerkyra. Deductions as read: Aris minus 3 (matchday 29 against Iraklis); Olympiacos and Panionios were originally docked 3 points each, cancelled on appeal. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-20060514-greek-alpha-ethniki-2005-06",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2006-05-14",
+    "effective": "2006-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20060514-greek-alpha-ethniki-2005-06",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2005%E2%80%9306_Alpha_Ethniki"
+    ],
+    "notes": "R-254: 2005-06 Greek Alpha Ethniki final table (P W-D-L GF-GA pts, as printed): 1 Olympiacos 30 23-1-6 63-23 70 pts; 2 AEK Athens 30 21-4-5 42-20 67 pts; 3 Panathinaikos 30 21-4-5 55-23 67 pts; 4 Iraklis 30 15-6-9 39-31 51 pts; 5 Skoda Xanthi 30 13-8-9 31-25 47 pts; 6 PAOK 30 13-7-10 44-31 46 pts; 7 Atromitos 30 12-6-12 36-37 42 pts; 8 AEL 30 10-9-11 31-37 39 pts; 9 Apollon Kalamarias 30 10-8-12 32-36 38 pts; 10 Egaleo 30 8-9-13 23-41 33 pts; 11 Panionios 30 9-5-16 33-45 32 pts; 12 Ionikos 30 6-14-10 36-41 32 pts; 13 OFI 30 7-10-13 23-37 31 pts; 14 Levadiakos 30 8-7-15 24-36 31 pts; 15 Kallithea 30 4-8-18 28-49 20 pts; 16 Akratitos 30 4-6-20 19-47 18 pts. Table checked in code (P = W+D+L, pts = 3W+D, goals for = goals against): all consistent. Champions Olympiacos; top scorer Dimitris Salpingidis 17 goals; season 27 August 2005 to 14 May 2006. Relegated: Levadiakos, Kallithea, Akratitos (the page says Akratitos was demoted for financial bankruptcy). No deduction is shown in the table. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  }
+]
