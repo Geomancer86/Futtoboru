@@ -1,0 +1,48 @@
+{
+  "club": {
+    "chacarita-juniors": {
+      "hook": "The Buenos Aires club born in a socialist party office.",
+      "history": [
+        "Chacarita Juniors was founded on 1 May 1906 by friends of the San Bernardo parish in the premises of the Socialist Party's 17th section, at Dorrego and Giribone in Buenos Aires.",
+        "It was one of the eighteen clubs that broke from the amateur association in May 1931 to found the Liga Argentina de Football. Its first professional match, on 31 May 1931, was a draw away at Boca Juniors, and it finished seventh in the first professional season with 42 points."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atlético_Chacarita_Juniors",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
+      ]
+    },
+    "ferro-carril-oeste": {
+      "hook": "The railway employees' club of Caballito.",
+      "history": [
+        "Ferro Carril Oeste was founded on 28 July 1904 in Caballito, Buenos Aires, by 95 employees of the Ferrocarril Oeste company.",
+        "A founder of the Liga Argentina de Football in 1931, it finished tenth of eighteen in the first professional championship with 32 points."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste",
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
+      ]
+    },
+    "magallanes": {
+      "hook": "The first champion of Chilean professional football.",
+      "history": [
+        "Magallanes was founded on 27 October 1897 under the Escuela Normal de Preceptores of Santiago as Club Atlético Escuela Normal and took its name in 1904.",
+        "In May 1933 it was one of eight clubs that left the Asociación de Football de Santiago to found the Liga Profesional. It won the first professional championship that year by beating Colo-Colo in a deciding match at the Campos de Sports de Ñuñoa, and added the titles of 1934, unbeaten, and 1935, Chile's first three-in-a-row."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Magallanes",
+        "https://es.wikipedia.org/wiki/Primera_División_de_Chile"
+      ]
+    },
+    "sao-paulo-futebol-clube": {
+      "hook": "The 1930 merger club that won the 1931 Paulista in its second year.",
+      "history": [
+        "São Paulo Futebol Clube was founded on 25 January 1930 by the merger of AA das Palmeiras with many players and some officials of Paulistano, whose football department had closed in 1929. It played at the Chácara da Floresta.",
+        "It won the 1931 Campeonato Paulista and finished second in the first professional APEA championships of 1933 and 1934, but in May 1935 members approved a merger with Clube de Regatas Tietê that ended the football department; former members restored the team and re-founded the club on 16 December 1935."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/São_Paulo_Futebol_Clube",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1933_(APEA)"
+      ]
+    }
+  }
+}

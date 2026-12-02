@@ -1,0 +1,15 @@
+{
+  "club": {
+    "sao-paulo-futebol-clube": {
+      "hook": "O clube nascido em 1930 de uma fusão que foi campeão paulista de 1931.",
+      "history": [
+        "O São Paulo Futebol Clube foi fundado em 25 de janeiro de 1930 pela fusão da AA das Palmeiras com muitos jogadores e alguns diretores do Paulistano, cujo departamento de futebol fechara em 1929. Mandava os jogos na Chácara da Floresta.",
+        "Foi campeão paulista de 1931 e vice nos primeiros campeonatos da APEA, em 1933 e 1934, mas em maio de 1935 os sócios aprovaram a fusão com o Clube de Regatas Tietê, que encerrou o departamento de futebol; antigos sócios reergueram o time e o clube foi refundado em 16 de dezembro de 1935."
+      ],
+      "sources": [
+        "https://pt.wikipedia.org/wiki/São_Paulo_Futebol_Clube",
+        "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1933_(APEA)"
+      ]
+    }
+  }
+}
