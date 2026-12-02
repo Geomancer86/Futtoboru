@@ -1,0 +1,2049 @@
+[
+  {
+    "id": "press-1962-0812-republic-of-ireland-v-iceland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-08-12",
+    "effective": "1962-08-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0812-republic-of-ireland-v-iceland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Republic of Ireland 4-2 Iceland, Dalymount Park, Dublin, 12 August 1962, 1964 European Nations' Cup qualifying (preliminary round, first leg). Attendance 20,246. Goals: Tuohy 11', Fogarty 41', Cantwell 65' and 76' (Ireland); Jonsson 37' and 86' (Iceland). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1962-0902-iceland-v-republic-of-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-09-02",
+    "effective": "1962-09-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-0902-iceland-v-republic-of-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Iceland 1-1 Republic of Ireland, Laugardalsvollur, Reykjavik, 2 September 1962, 1964 European Nations' Cup qualifying (preliminary round, second leg; the page prints the aggregate as 3-5 (Iceland first), which is a 5-3 aggregate for Ireland (4-2 and 1-1)). Attendance 9,100. Goals: Tuohy 38' (Ireland); Arnason 59' (Iceland). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1962-1010-poland-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-10-10",
+    "effective": "1962-10-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1010-poland-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Poland 0-2 Northern Ireland, Stadion Slaski, Chorzow, 10 October 1962, 1964 European Nations' Cup qualifying (preliminary round, first leg). Goals: Dougan 17', Humphries 54'. The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1962-1020-wales-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-10-20",
+    "effective": "1962-10-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1020-wales-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19621020.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=249"
+    ],
+    "notes": "R-178: Wales 2-3 Scotland, Ninian Park, Cardiff, Saturday 20 October 1962, British Championship 1962-63 (round 1 of 3). Half-time 1-1. Attendance 58,000 (londonhearts and welshsoccerarchive). Referee Kenneth Dagnall (England). Goals: Eric Caldow (pen) 19', Denis Law 64', Willie Henderson 80' (Scotland); Ivor Allchurch 40', John Charles 87' (Wales). Scotland manager Ian McColl; captain Eric Caldow. Scotland XI (staged as men): Bill Brown (Tottenham Hotspur); Alex Hamilton (Dundee); Eric Caldow (Rangers); Paddy Crerand (Celtic); Ian Ure (Dundee); Jim Baxter (Rangers); Willie Henderson (Rangers); John White (Tottenham Hotspur); Ian St John (Liverpool); Denis Law (Manchester United); Davie Wilson (Rangers). Wales XI (staged as men): Tony Millington (West Bromwich Albion); Stuart Williams (Southampton); Mel Hopkins (Tottenham Hotspur); Terry Hennessey (Birmingham City); John Charles (Leeds United); Mal Lucas (Leyton Orient); Barrie Jones (Swansea Town); Ivor Allchurch (Cardiff City); Mel Charles (Cardiff City); Roy Vernon (Everton); Cliff Jones (Tottenham Hotspur)."
+  },
+  {
+    "id": "press-1962-1027-scottish-league-cup-final-hearts-kilmarnock",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-10-27",
+    "effective": "1962-10-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1027-scottish-league-cup-final-hearts-kilmarnock",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962_Scottish_League_Cup_final"
+    ],
+    "notes": "R-178: Scottish League Cup final 1962-63, Hampden Park, Glasgow, 27 October 1962: Heart of Midlothian 1-0 Kilmarnock, attendance 51,000, referee not printed. Goal: Norrie Davidson 25' (Hearts). Managers Tommy Walker (Hearts), Willie Waddell (Kilmarnock); captains John Cumming (Hearts), Frank Beattie (Kilmarnock). The page prints positions as FB/IF; the XIs follow its order. Heart of Midlothian XI (staged as men): Gordon Marshall (Heart of Midlothian); Willie Polland (Heart of Midlothian); David Holt (Heart of Midlothian); John Cumming (Heart of Midlothian); Roy Barry (Heart of Midlothian); Billy Higgins (Heart of Midlothian); Willie Wallace (Heart of Midlothian); Danny Paton (Heart of Midlothian); Norrie Davidson (Heart of Midlothian); Willie Hamilton (Heart of Midlothian); Johnny Hamilton (Heart of Midlothian). Kilmarnock XI (staged as men): Sandy McLaughlan (Kilmarnock); Jim Richmond (Kilmarnock); Matt Watson (Kilmarnock); Pat O'Connor (Kilmarnock); Jackie McGrory (Kilmarnock); Frank Beattie (Kilmarnock); Hugh Brown (Kilmarnock); Bertie Black (Kilmarnock); Andy Kerr (Kilmarnock); Jackie McInally (Kilmarnock); Brian McIlroy (Kilmarnock)."
+  },
+  {
+    "id": "press-1962-1107-hungary-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-11-07",
+    "effective": "1962-11-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1107-hungary-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=250",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Hungary 3-1 Wales, Nepstadion, Budapest, 7 November 1962, European Championship (1964) qualifying. Half-time 2-1 (archive). Attendance 40,000. Referee J. Kowal (Poland). Wales goal: Terry Medwin (Wikipedia; the archive prints no scorers). Wales XI (staged as men): Tony Millington (West Bromwich Albion); Stuart Williams (Southampton); Mel Hopkins (Tottenham Hotspur); Terry Hennessey (Birmingham City); Mel Nurse (Middlesbrough); Vic Crowe (Aston Villa); Terry Medwin (Tottenham Hotspur); Ivor Allchurch (Cardiff City); Mel Charles (Cardiff City); Roy Vernon (Everton); Barrie Jones (Swansea Town)."
+  },
+  {
+    "id": "press-1962-1107-scotland-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-11-07",
+    "effective": "1962-11-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1107-scotland-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19621107.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Scotland 5-1 Northern Ireland, Hampden Park, Glasgow, Wednesday 7 November 1962, British Championship 1962-63 (round 2 of 3). Half-time 1-1. Attendance 58,804. Referee James Finney (England). Goals: Willie Bingham 8' (Northern Ireland); Denis Law 40', 60', 73', 86' and Willie Henderson 76' (Scotland). Scotland manager Ian McColl; captain Eric Caldow; Northern Ireland captain Danny Blanchflower. Scotland XI (staged as men): Bill Brown (Tottenham Hotspur); Alex Hamilton (Dundee); Eric Caldow (Rangers); Paddy Crerand (Celtic); Ian Ure (Dundee); Jim Baxter (Rangers); Willie Henderson (Rangers); John White (Tottenham Hotspur); Ian St John (Liverpool); Denis Law (Manchester United); George Mulhall (Sunderland). Northern Ireland XI (staged as men): Bob Irvine (Linfield); Jimmy Magill (Arsenal); Alex Elder (Burnley); Danny Blanchflower (Tottenham Hotspur); Sammy Hatton (Linfield); Jimmy Nicholson (Manchester United); Billy Humphries (Coventry City); Sammy McMillan (Manchester United); Derek Dougan (Aston Villa); Jimmy McIlroy (Stoke City); Willie Bingham (Everton)."
+  },
+  {
+    "id": "press-1962-1128-northern-ireland-v-poland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-11-28",
+    "effective": "1962-11-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1962-1128-northern-ireland-v-poland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Northern Ireland 2-0 Poland, Windsor Park, Belfast, 28 November 1962, 1964 European Nations' Cup qualifying (preliminary round, second leg; Northern Ireland won 4-0 on aggregate). Goals: Crossan 8', Bingham 63'. The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1963-0320-wales-v-hungary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-03-20",
+    "effective": "1963-03-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0320-wales-v-hungary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=252",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Wales 1-1 Hungary, Ninian Park, Cardiff, 20 March 1963, European Championship (1964) qualifying. Half-time 1-0. Attendance 30,413. Referee J. Spillane (Republic of Ireland). Wales goal: Cliff Jones (Wikipedia; the archive prints no scorers). Wales XI (staged as men): Dave Hollins (Newcastle United); Stuart Williams (Southampton); Graham Williams (West Bromwich Albion); Terry Hennessey (Birmingham City); Mike England (Blackburn Rovers); Alwyn Burton (Norwich City); Barrie Jones (Swansea Town); Phil Woosnam (Aston Villa); Graham Moore (Chelsea); Ivor Allchurch (Cardiff City); Cliff Jones (Tottenham Hotspur)."
+  },
+  {
+    "id": "press-1963-0403-northern-ireland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-04-03",
+    "effective": "1963-04-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0403-northern-ireland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=253",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Northern Ireland 1-4 Wales, Windsor Park, Belfast, 3 April 1963, British Championship 1962-63. Half-time 1-2 (archive). Attendance 25,000. Referee G. McCabe (Scotland). Goals (Wikipedia, NI page): Martin Harvey 36' (Northern Ireland); Phil Woosnam 33', 85', 89' and Cliff Jones 63' (Wales). Northern Ireland XI not printed. Wales XI (staged as men): Dave Hollins (Newcastle United); Mel Hopkins (Tottenham Hotspur); Graham Williams (West Bromwich Albion); Alwyn Burton (Norwich City); Mike England (Blackburn Rovers); Barry Hole (Cardiff City); Barrie Jones (Swansea Town); Phil Woosnam (Aston Villa); Graham Moore (Chelsea); Ivor Allchurch (Cardiff City); Cliff Jones (Tottenham Hotspur)."
+  },
+  {
+    "id": "press-1963-0420-irish-cup-final-linfield-distillery",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-04-20",
+    "effective": "1963-04-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0420-irish-cup-final-linfield-distillery",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-178: Irish Cup final 1962-63, 20 April 1963: Linfield 2-1 Distillery, attendance 20,000, no replay; the page's list prints no venue, scorers or XIs. Linfield's 29th Irish Cup."
+  },
+  {
+    "id": "press-1963-0504-scottish-cup-final-rangers-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-05-04",
+    "effective": "1963-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0504-scottish-cup-final-rangers-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Scottish_Cup_final"
+    ],
+    "notes": "R-178: Scottish Cup final 1962-63, Hampden Park, Glasgow, 4 May 1963: Rangers 1-1 Celtic, attendance 129,643, referee Tiny Wharton. Goals: Ralph Brand (Rangers) and Bobby Murdoch (Celtic), no minutes printed. Managers: Scot Symon (Rangers), Jimmy McGrory (Celtic); captains Bobby Shearer (Rangers), Billy McNeill (Celtic). Replayed on 15 May 1963. Rangers XI (staged as men): Billy Ritchie (Rangers); Bobby Shearer (Rangers); David Provan (Rangers); John Greig (Rangers); Ronnie McKinnon (Rangers); Jim Baxter (Rangers); Willie Henderson (Rangers); George McLean (Rangers); Jimmy Millar (Rangers); Ralph Brand (Rangers); Davie Wilson (Rangers). Celtic XI (staged as men): Frank Haffey (Celtic); Duncan MacKay (Celtic); Jim Kennedy (Celtic); John McNamee (Celtic); Billy McNeill (Celtic); Billy Price (Celtic); Jimmy Johnstone (Celtic); Bobby Murdoch (Celtic); John Hughes (Celtic); John Divers (Celtic); Frank Brogan (Celtic)."
+  },
+  {
+    "id": "press-1963-0508-scotland-v-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-05-08",
+    "effective": "1963-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0508-scotland-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19630508.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Scotland 4-1 Austria, Hampden Park, Glasgow, Wednesday 8 May 1963, friendly. Half-time 3-0. Attendance 94,596. Referee James Finney (England). Goals: Davie Wilson 10' and 20', Denis Law 28' and 71' (Scotland); Anton Linhart 72' (Austria). Austria's Horst Nemec was sent off at 28' (spitting) and Erich Hof at 79' (a kick on Henderson); londonhearts says this was the first time in British international football that the referee abandoned a match, after 79 minutes because of persistent fouling. Scotland manager Ian McColl; captain Davie Mackay; Austria captain Karl Koller. Scotland XI (staged as men): Bill Brown (Tottenham Hotspur); Alex Hamilton (Dundee); Davie Holt (Heart of Midlothian); Dave Mackay (Tottenham Hotspur); Ian Ure (Dundee); Jim Baxter (Rangers); Willie Henderson (Rangers); Dave Gibson (Leicester City); Jimmy Millar (Rangers); Denis Law (Manchester United); Davie Wilson (Rangers). Austria XI (opposition, names as printed, not staged as men): Gernot Fraydl (Austria Wien); Ferdinand Kolarik (Admira); Erich Hasenkopf (Wiener Athletiksport Club); Alfred Gager (Austria Wien); Walter Glechner (Rapid Wien); Karl Koller (First Vienna); Anton Linhart (Wiener Athletiksport Club); Erich Hof (Wiener Athletiksport Club); Horst Nemec (Austria Wien); Ernst Fiala (Austria Wien); Friedrich Rafreider (Dornbirn)."
+  },
+  {
+    "id": "press-1963-0515-scottish-cup-final-replay-rangers-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-05-15",
+    "effective": "1963-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0515-scottish-cup-final-replay-rangers-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Scottish_Cup_final"
+    ],
+    "notes": "R-178: Scottish Cup final replay 1962-63, Hampden Park, Glasgow, 15 May 1963: Rangers 3-0 Celtic, attendance 120,273, referee Tiny Wharton. Goals: Ralph Brand (2) and Davie Wilson (Rangers), no minutes printed. Managers Scot Symon (Rangers), Jimmy McGrory (Celtic); captains Bobby Shearer, Billy McNeill. Rangers won the cup and, with the league title, the double of 1962-63. Rangers XI (staged as men): Billy Ritchie (Rangers); Bobby Shearer (Rangers); David Provan (Rangers); John Greig (Rangers); Ronnie McKinnon (Rangers); Jim Baxter (Rangers); Willie Henderson (Rangers); Ian McMillan (Rangers); Jimmy Millar (Rangers); Ralph Brand (Rangers); Davie Wilson (Rangers). Celtic XI (staged as men): Frank Haffey (Celtic); Duncan MacKay (Celtic); Jim Kennedy (Celtic); John McNamee (Celtic); Billy McNeill (Celtic); Billy Price (Celtic); Bobby Craig (Celtic); Bobby Murdoch (Celtic); John Divers (Celtic); Stevie Chalmers (Celtic); John Hughes (Celtic)."
+  },
+  {
+    "id": "press-1963-0530-spain-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-05-30",
+    "effective": "1963-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0530-spain-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Spain 1-1 Northern Ireland, San Mames, Bilbao, 30 May 1963, 1964 European Nations' Cup round of 16, first leg. Goals: Amancio 60' (Spain); Irvine 76' (Northern Ireland). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1963-0604-norway-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-04",
+    "effective": "1963-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0604-norway-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19630604.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Norway 4-3 Scotland, Brann Stadion, Bergen, Tuesday 4 June 1963, friendly. Half-time 2-1. Attendance 15,600. Referee H. Oskarsson (Iceland). Goals: Olav Nilsen 5', Erik Johansen 60', Arne Pedersen 81', John Krogh 83' (Norway); Denis Law 14', 22', 76' (Scotland). Scotland manager Ian McColl. londonhearts marks Frank McLintock as Scotland captain but also lists him as the substitute for Davie Mackay at 78' (ambiguous, flagged). Scotland substitute: Frank McLintock (Leicester City). Scotland XI (staged as men): Adam Blacklaw (Burnley); Alex Hamilton (Dundee); Davie Holt (Heart of Midlothian); Dave Mackay (Tottenham Hotspur); Ian Ure (Dundee); Jim Baxter (Rangers); Willie Henderson (Rangers); Dave Gibson (Leicester City); Ian St John (Liverpool); Denis Law (Manchester United); Davie Wilson (Rangers); Frank McLintock (Leicester City). Norway XI (opposition, names as printed, not staged as men): Sverre Andersen (Viking); Erik Hagen (Frigg); Edgar Stakset (Stavanger); Roar Johansen (Fredrikstad); Finn Thorsen (Skeid); Arild Gulden (Lyn); Roald Jensen (Brann); Arne Pedersen (Fredrikstad); John Krogh (Rosenborg); Olav Nilsen (Viking); Erik Johansen (Gjovik-Lyn)."
+  },
+  {
+    "id": "press-1963-0609-republic-of-ireland-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-09",
+    "effective": "1963-06-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0609-republic-of-ireland-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19630609.html",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Republic of Ireland 1-0 Scotland, Dalymount Park, Dublin, Sunday 9 June 1963, friendly. londonhearts prints half-time 0-1 though only Ireland scored (flagged as probably an error on the page). Attendance 26,000. Referee Kevin Howley (England). Goal: Noel Cantwell 6' (Republic of Ireland). Scotland manager Ian McColl; captains Denis Law (Scotland) and Noel Cantwell (Republic of Ireland). Substitutes: Ian St John (Liverpool) for Jimmy Millar at 44' (Scotland); Ambrose Fogarty (Sunderland) (Republic of Ireland, no minute). Scotland XI (staged as men): Tommy Lawrence (Liverpool); Alex Hamilton (Dundee); Davie Holt (Heart of Midlothian); Frank McLintock (Leicester City); Billy McNeill (Celtic); Jim Baxter (Rangers); Willie Henderson (Rangers); Dave Gibson (Leicester City); Jimmy Millar (Rangers); Denis Law (Manchester United); Davie Wilson (Rangers); Ian St John (Liverpool). Republic of Ireland XI (staged as men): Alan Kelly (Preston North End); Tony Dunne (Manchester United); Tommy Traynor (Southampton); Mick McEvoy (Blackburn Rovers); Charlie Hurley (Sunderland); Mick McGrath (Blackburn Rovers); Johnny Giles (Manchester United); Pat Turner (Celtic); Noel Cantwell (Manchester United); Noel Peyton (Leeds United); Joe Haverty (Blackburn Rovers); Ambrose Fogarty (Sunderland)."
+  },
+  {
+    "id": "press-1963-0613-spain-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-06-13",
+    "effective": "1963-06-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0613-spain-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19630613.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Spain 2-6 Scotland, Estadio Santiago Bernabeu, Madrid, Thursday 13 June 1963, friendly. Half-time 4-2. Attendance 40,000. Referee Julio Campanati (Italy). Goals: Adelardo 8' and Jose Fidalgo 43' (Spain); Denis Law 15', Dave Gibson 16', Frank McLintock 18', Davie Wilson 32', Willie Henderson 51', Ian St John 83' (Scotland). Scotland manager Ian McColl; captain Denis Law; Spain captain Feliciano Munoz. Spain substitutes (no times): S. Carmelo (Athletic Bilbao), Ignacio Zoco (Real Madrid). Scotland XI (staged as men): Adam Blacklaw (Burnley); Billy McNeill (Celtic); Davie Holt (Heart of Midlothian); Frank McLintock (Leicester City); Ian Ure (Dundee); Jim Baxter (Rangers); Willie Henderson (Rangers); Dave Gibson (Leicester City); Ian St John (Liverpool); Denis Law (Manchester United); Davie Wilson (Rangers). Spain XI (opposition, names as printed, not staged as men): Vicente Train (Real Madrid); Feliciano Munoz (Atletico Madrid); Mingorance (Cordoba); Severino Reija (Real Zaragoza); Luis Maria Aguirre (Athletic Bilbao); Jesus Glaria (Atletico Madrid); Amancio Amaro (Real Madrid); Adelardo Rodriguez (Atletico Madrid); Jose Fidalgo (Deportivo La Coruna); Vicente Guillot (Valencia); Carlos Lapetra (Real Zaragoza)."
+  },
+  {
+    "id": "press-1963-0925-austria-v-republic-of-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-09-25",
+    "effective": "1963-09-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-0925-austria-v-republic-of-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Austria 0-0 Republic of Ireland, Praterstadion, Vienna, 25 September 1963, 1964 European Nations' Cup qualifying (first round, first leg). Attendance 26,741. The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1963-1012-northern-ireland-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-10-12",
+    "effective": "1963-10-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1012-northern-ireland-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19631012.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Northern Ireland 2-1 Scotland, Windsor Park, Belfast, Saturday 12 October 1963, British Championship 1963-64 (round 1 of 3). Half-time 0-1 (as printed; Northern Ireland scored first at 26'). Attendance 39,000. Referee John Keith Taylor (England). Goals: Willie Bingham 26' and Sammy Wilson 63' (Northern Ireland); Ian St John 49' (Scotland). Scotland manager Ian McColl; Davie Mackay carries the captain marker. Scotland XI (staged as men): Bill Brown (Tottenham Hotspur); Alex Hamilton (Dundee); David Provan (Rangers); Paddy Crerand (Manchester United); Ian Ure (Arsenal); Dave Mackay (Tottenham Hotspur); Willie Henderson (Rangers); John White (Tottenham Hotspur); Ian St John (Liverpool); Dave Gibson (Leicester City); George Mulhall (Sunderland). Northern Ireland XI (staged as men): Harry Gregg (Manchester United); Jimmy Magill (Arsenal); John Parke (Hibernian); Martin Harvey (Sunderland); Terry Neill (Arsenal); Billy McCullough (Arsenal); Willie Bingham (Port Vale); Billy Humphries (Coventry City); Sammy Wilson (Falkirk); Johnny Crossan (Sunderland); Jimmy Hill (Everton)."
+  },
+  {
+    "id": "press-1963-1013-republic-of-ireland-v-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-10-13",
+    "effective": "1963-10-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1013-republic-of-ireland-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Republic of Ireland 3-2 Austria, Dalymount Park, Dublin, 13 October 1963, 1964 European Nations' Cup qualifying (first round, second leg; Ireland won 3-2 on aggregate). Attendance 39,963. Goals: Cantwell 44' and 89' (pen), Koller 64' (own goal) (Ireland); Koleznik 38', Floegel 82' (Austria). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1963-1026-scottish-league-cup-final-rangers-morton",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-10-26",
+    "effective": "1963-10-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1026-scottish-league-cup-final-rangers-morton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Scottish_League_Cup_final"
+    ],
+    "notes": "R-178: Scottish League Cup final 1963-64, Hampden Park, Glasgow, 26 October 1963: Rangers 5-0 Greenock Morton, attendance 105,907, referee not printed. Goals: Jim Forrest (4) and Alex Willoughby (1) (Rangers); minutes not printed. Managers Scot Symon (Rangers), Hal Stewart (Morton); captains Bobby Shearer, Jim Reilly. The first trophy of Rangers' 1963-64 treble. Rangers XI (staged as men): Billy Ritchie (Rangers); Bobby Shearer (Rangers); David Provan (Rangers); John Greig (Rangers); Ronnie McKinnon (Rangers); Jim Baxter (Rangers); Willie Henderson (Rangers); Alex Willoughby (Rangers); Jim Forrest (Rangers); Ralph Brand (Rangers); Craig Watson (Rangers). Morton XI (staged as men): Alex Brown (Greenock Morton); John Boyd (Greenock Morton); Jimmy Mallon (Greenock Morton); Jim Reilly (Greenock Morton); Jim Kiernan (Greenock Morton); Hugh Strachan (Greenock Morton); Bobby Adamson (Greenock Morton); Bobby Campbell (Greenock Morton); Morris Stevenson (Greenock Morton); Allan McGraw (Greenock Morton); Jimmy Wilson (Greenock Morton)."
+  },
+  {
+    "id": "press-1963-1030-northern-ireland-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-10-30",
+    "effective": "1963-10-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1030-northern-ireland-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Northern Ireland 0-1 Spain, Windsor Park, Belfast, 30 October 1963, 1964 European Nations' Cup round of 16, second leg (Spain won 2-1 on aggregate). Goal: Gento 66' (Spain). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1963-1107-scotland-v-norway",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-11-07",
+    "effective": "1963-11-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1107-scotland-v-norway",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19631107.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Scotland 6-1 Norway, Hampden Park, Glasgow, Thursday 7 November 1963, friendly. Half-time 2-1. Attendance 35,416. Referee Kevin Howley (England). Goals: Denis Law 19', 42', 60', 78' and Davie Mackay 74', 76' (Scotland); Per Kristoffersen 7' (pen) (Norway). Scotland manager Ian McColl; captain Davie Mackay; Norway captain Arne Pedersen. Substitutes: Jim Gabriel (Everton) for Jim Baxter at 46' (Scotland); Kjell Kaspersen (Skeid) for Sverre Andersen (Norway, no minute). Scotland XI (staged as men): Bill Brown (Tottenham Hotspur); Alex Hamilton (Dundee); David Provan (Rangers); Dave Mackay (Tottenham Hotspur); Ian Ure (Arsenal); Jim Baxter (Rangers); Alex Scott (Everton); John White (Tottenham Hotspur); Alan Gilzean (Dundee); Denis Law (Manchester United); Willie Henderson (Rangers); Jim Gabriel (Everton). Norway XI (opposition, names as printed, not staged as men): Sverre Andersen (Viking); Erik Hagen (Frigg); Edgar Stakset (Stavanger); Roar Johansen (Fredrikstad); Finn Thorsen (Skeid); Arild Gulden (Lyn); Roald Jensen (Brann); Arne Pedersen (Fredrikstad); Per Kristoffersen (Fredrikstad); Olav Nilsen (Viking); Erik Johansen (Gjovik-Lyn)."
+  },
+  {
+    "id": "press-1963-1120-scotland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-11-20",
+    "effective": "1963-11-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-1120-scotland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19631120.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=254"
+    ],
+    "notes": "R-178: Scotland 2-1 Wales, Hampden Park, Glasgow, Wednesday 20 November 1963, British Championship 1963-64 (round 2 of 3). Half-time 1-0. Attendance 56,167. Referee William Clements (England). Goals: John White 44', Denis Law 48' (Scotland); Barrie Jones 60' (Wales). Scotland manager Ian McColl; captain Davie Mackay. The two sites print the same Wales XI in different name forms (londonhearts: Harold England, Melvyn Nurse, Thomas Royston Vernon, William John Charles; the archive: Mike England, Mel Nurse, Roy Vernon, John Charles); the archive's forms are kept. Scotland XI (staged as men): Bill Brown (Tottenham Hotspur); Alex Hamilton (Dundee); Jim Kennedy (Celtic); Dave Mackay (Tottenham Hotspur); Billy McNeill (Celtic); Jim Baxter (Rangers); Willie Henderson (Rangers); John White (Tottenham Hotspur); Alan Gilzean (Dundee); Denis Law (Manchester United); Alex Scott (Everton). Wales XI (staged as men): Gary Sprake (Leeds United); Stuart Williams (Southampton); Graham Williams (West Bromwich Albion); Terry Hennessey (Birmingham City); Mike England (Blackburn Rovers); Mel Nurse (Middlesbrough); Barrie Jones (Swansea Town); Graham Moore (Manchester United); John Charles (Cardiff City); Roy Vernon (Everton); Cliff Jones (Tottenham Hotspur)."
+  },
+  {
+    "id": "press-1963-distillery-irish-league-champions-1962-63",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-04-30",
+    "effective": "1963-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-distillery-irish-league-champions-1962-63",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Irish_League"
+    ],
+    "notes": "R-178: Distillery won the 1962-63 Irish League (sixth title), 13-5-4, 57-30, 31 points, 2 ahead of Linfield (29); twelve clubs, 22 games, 467 goals. Joe Meldrum was top scorer with 27. Distillery entered the European Cup preliminary round, Linfield the Cup Winners' Cup, Glentoran the Fairs Cup. Cliftonville and Bangor finished level at the bottom on 9. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows, games 22 each; goals scored 467; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Distillery 13-5-4 57-30 31; 2 Linfield 10-9-3 40-24 29; 3 Portadown 9-10-3 45-25 28; 4 Glentoran 11-6-5 49-27 28; 5 Ballymena United 7-11-4 41-42 25; 6 Crusaders 11-2-9 47-42 24; 7 Coleraine 8-8-6 34-33 24; 8 Glenavon 9-5-8 44-31 23; 9 Derry City 8-5-9 34-38 21; 10 Ards 5-3-14 30-54 13; 11 Cliftonville 2-5-15 24-56 9; 12 Bangor 2-5-15 22-65 9."
+  },
+  {
+    "id": "press-1963-dundalk-league-of-ireland-champions-1962-63",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-04-30",
+    "effective": "1963-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-dundalk-league-of-ireland-champions-1962-63",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_League_of_Ireland"
+    ],
+    "notes": "R-178: Dundalk won the 1962-63 League of Ireland (second title), 9-6-3, 39-23, 24 points, 1 ahead of Waterford (23) and Drumcondra (23); a ten-club league of 18 games. The page lists Dundalk for the European Cup, Shelbourne for the Cup Winners' Cup and Shamrock Rovers for the Fairs Cup; Drogheda and Sligo Rovers were elected for the next season. Level teams are ordered by goal difference (Waterford above Drumcondra; Cork Hibernians above Shelbourne); the page states no rule. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 10 rows, games 18 each; goals scored 306; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Dundalk 9-6-3 39-23 24; 2 Waterford 10-3-5 50-37 23; 3 Drumcondra 10-3-5 33-27 23; 4 Cork Celtic 6-9-3 33-22 21; 5 Shamrock Rovers 7-5-6 36-25 19; 6 Cork Hibernians 7-4-7 22-25 18; 7 Shelbourne 7-4-7 29-35 18; 8 Limerick 5-3-10 22-30 13; 9 St Patrick's Athletic 4-5-9 23-47 13; 10 Bohemians 1-6-11 19-35 8."
+  },
+  {
+    "id": "press-1963-fai-cup-final-shelbourne-cork-hibernians-1962-63",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-04-30",
+    "effective": "1963-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-fai-cup-final-shelbourne-cork-hibernians-1962-63",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-178: FAI Cup final 1962-63, Dalymount Park, Dublin: Shelbourne 2-0 Cork Hibernians, attendance 15,000, no replay. The page prints the season only (event date a season placeholder); no scorers or XIs."
+  },
+  {
+    "id": "press-1963-rangers-scottish-division-one-champions-1962-63",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-04-30",
+    "effective": "1963-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-rangers-scottish-division-one-champions-1962-63",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Scottish_Division_One"
+    ],
+    "notes": "R-178: Rangers won the 1962-63 Scottish Division One, 25-7-2, 94-28, 57 points, 9 ahead of Kilmarnock (48). Clyde and Raith Rovers were relegated (Raith Rovers 2-5-27, 9 points, 35-118). The page notes Kilmarnock were not eligible for the 1963-64 Inter-Cities Fairs Cup because the committee invited only clubs from trade-fair cities. Rangers also won the 1963 Scottish Cup, a league and cup double. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 18 rows, games 34 each; goals scored 1101; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Rangers 25-7-2 94-28 57; 2 Kilmarnock 20-8-6 92-40 48; 3 Partick Thistle 20-6-8 66-44 46; 4 Celtic 19-6-9 76-44 44; 5 Hearts 17-9-8 85-59 43; 6 Aberdeen 17-7-10 70-47 41; 7 Dundee United 15-11-8 67-52 41; 8 Dunfermline Athletic 13-8-13 50-47 34; 9 Dundee 12-9-13 60-49 33; 10 Motherwell 10-11-13 60-63 31; 11 Airdrieonians 14-2-18 52-76 30; 12 St Mirren 10-8-16 52-72 28; 13 Falkirk 12-3-19 54-69 27; 14 Third Lanark 9-8-17 56-68 26; 15 Queen of the South 10-6-18 36-75 26; 16 Hibernian 8-9-17 47-67 25; 17 Clyde 9-5-20 49-83 23; 18 Raith Rovers 2-5-27 35-118 9."
+  },
+  {
+    "id": "press-1963-st-johnstone-scottish-division-two-champions-1962-63",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-04-30",
+    "effective": "1963-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-st-johnstone-scottish-division-two-champions-1962-63",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Scottish_Division_Two"
+    ],
+    "notes": "R-178: St Johnstone won the 1962-63 Scottish Division Two, 25-5-6, 83-37, 55 points; East Stirlingshire (49) were also promoted, Morton third (48, 100 goals). Brechin City finished bottom (3-3-30, 9 points). The page ranks level teams by goal ratio. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 19 rows, games 36 each; goals scored 1300; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 St Johnstone 25-5-6 83-37 55; 2 East Stirlingshire 20-9-7 80-50 49; 3 Morton 23-2-11 100-49 48; 4 Hamilton Academical 18-8-10 69-56 44; 5 Stranraer 16-10-10 81-70 42; 6 Arbroath 18-4-14 74-51 40; 7 Albion Rovers 18-2-16 72-79 38; 8 Cowdenbeath 15-7-14 72-61 37; 9 Alloa Athletic 15-6-15 57-56 36; 10 Stirling Albion 16-4-16 74-75 36; 11 East Fife 15-6-15 60-69 36; 12 Dumbarton 15-4-17 64-64 34; 13 Ayr United 13-8-15 68-77 34; 14 Queen's Park 13-6-17 66-72 32; 15 Montrose 13-5-18 57-70 31; 16 Stenhousemuir 13-5-18 54-75 31; 17 Berwick Rangers 11-7-18 57-77 29; 18 Forfar Athletic 9-5-22 73-99 23; 19 Brechin City 3-3-30 39-113 9."
+  },
+  {
+    "id": "press-1963-welsh-cup-final-borough-united-newport-county-1962-63",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1963-04-30",
+    "effective": "1963-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1963-welsh-cup-final-borough-united-newport-county-1962-63",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://en.wikipedia.org/wiki/1962%E2%80%9363_Welsh_Cup"
+    ],
+    "notes": "R-178: 1962-63 Welsh Cup final: Borough United beat Newport County 2-1 on aggregate (first leg 2-1 at Nant-y-Coed, Llandudno Junction, attendance 3,500; second leg Newport County 0-0 Borough United at Somerton Park, Newport, attendance 5,000). The season page lists the two rows without labelling them. The sources print season labels only (no calendar dates, scorers or XIs); the event date is a season placeholder."
+  },
+  {
+    "id": "press-1964-0311-spain-v-republic-of-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-03-11",
+    "effective": "1964-03-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0311-spain-v-republic-of-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Spain 5-1 Republic of Ireland, Sanchez Pizjuan, Seville, 11 March 1964, 1964 European Nations' Cup qualifying (quarter-final, first leg). Attendance 27,200. Ireland goal: McEvoy 19'. (The page prints only the Ireland goal.) The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1964-0408-republic-of-ireland-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-04-08",
+    "effective": "1964-04-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0408-republic-of-ireland-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Republic of Ireland 0-2 Spain, Dalymount Park, Dublin, 8 April 1964, 1964 European Nations' Cup qualifying (quarter-final, second leg; Spain won 7-1 on aggregate). Attendance 38,027. Goals: Zaballa 24' and 86' (Spain). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1964-0415-wales-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-04-15",
+    "effective": "1964-04-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0415-wales-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=256",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/George_Best"
+    ],
+    "notes": "R-178: Wales 2-3 Northern Ireland, Vetch Field, Swansea, 15 April 1964, British Championship 1963-64. Half-time 1-3. Attendance 10,434. Goals (Wikipedia NI page): Brian Godfrey 24' and Wyn Davies 63' (Wales); Jimmy McLaughlin 8', Sammy Wilson 37', Martin Harvey 45' (Northern Ireland). George Best's international debut for Northern Ireland: the Wikipedia article on George Best says his debut was this 3-2 win over Wales in Swansea on 15 April 1964 (he was born 22 May 1946, so 17). The archive prints no Northern Ireland XI, so Best is not placed in an XI here. Wales XI (staged as men): Gary Sprake (Leeds United); Roy Evans (Swansea Town); Graham Williams (West Bromwich Albion); Mike Johnson (Swansea Town); Mike England (Blackburn Rovers); Barry Hole (Cardiff City); Barrie Jones (Swansea Town); Graham Moore (Manchester United); Ron Davies (Norwich City); Brian Godfrey (Preston North End); Cliff Jones (Tottenham Hotspur)."
+  },
+  {
+    "id": "press-1964-0425-irish-cup-final-derry-city-glentoran",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-04-25",
+    "effective": "1964-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0425-irish-cup-final-derry-city-glentoran",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-178: Irish Cup final 1963-64, 25 April 1964, Windsor Park, Belfast: Derry City 2-0 Glentoran, attendance 19,000, no replay; no scorers or XIs printed. Derry City's third Irish Cup."
+  },
+  {
+    "id": "press-1964-0425-scottish-cup-final-rangers-dundee",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-04-25",
+    "effective": "1964-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0425-scottish-cup-final-rangers-dundee",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_Cup_final"
+    ],
+    "notes": "R-178: Scottish Cup final 1963-64, Hampden Park, Glasgow, 25 April 1964: Rangers 3-1 Dundee, attendance 120,982, referee Hugh Phillips (printed 'Hugh Philips'). Goals: Jimmy Millar (2) and Ralph Brand (Rangers), Kenny Cameron (Dundee); no minutes printed. Managers Scot Symon (Rangers), Bob Shankly (Dundee); captains Bobby Shearer, Bobby Seith. The third trophy of Rangers' 1963-64 treble (league, League Cup, Scottish Cup). Rangers XI (staged as men): Billy Ritchie (Rangers); Bobby Shearer (Rangers); David Provan (Rangers); John Greig (Rangers); Ronnie McKinnon (Rangers); Jim Baxter (Rangers); Willie Henderson (Rangers); George McLean (Rangers); Jimmy Millar (Rangers); Ralph Brand (Rangers); Davie Wilson (Rangers). Dundee XI (staged as men): Bert Slater (Dundee); Alex Hamilton (Dundee); Bobby Cox (Dundee); Bobby Seith (Dundee); George Ryden (Dundee); Alex Stuart (Dundee); Andy Penman (Dundee); Alan Cousin (Dundee); Kenny Cameron (Dundee); Alan Gilzean (Dundee); Hugh Robertson (Dundee)."
+  },
+  {
+    "id": "press-1964-0429-northern-ireland-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-04-29",
+    "effective": "1964-04-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0429-northern-ireland-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Northern Ireland 3-0 Uruguay, Windsor Park, Belfast, 29 April 1964, friendly. Goals: Crossan 39' (pen) and 79' (pen), Wilson 66'. The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1964-0510-poland-v-republic-of-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-05-10",
+    "effective": "1964-05-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0510-poland-v-republic-of-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Poland 3-1 Republic of Ireland, Stadion Wisly, Krakow, 10 May 1964, friendly. Attendance 35,000. Goals: Ambrose 35' (Ireland); Faber 25', Wilim 64', Szoltysik 76' (Poland). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1964-0512-west-germany-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-05-12",
+    "effective": "1964-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0512-west-germany-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19640512.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: West Germany 2-2 Scotland, Niedersachsenstadion, Hanover, Tuesday 12 May 1964, friendly. Half-time 2-0 (West Germany; the page prints it Scotland first as 0-2). Attendance 65,000. Referee Einar Poulsen (Denmark). Goals: Uwe Seeler 32' and 33' (West Germany); Alan Gilzean 66' and 85' (Scotland). Scotland manager Ian McColl; captains Billy McNeill (Scotland) and Uwe Seeler (West Germany). Substitutes: Davie Holt (Heart of Midlothian) for Alex Hamilton at 42' (Scotland); Stefan Reisch (1. FC Nurnberg) for Alfred Schmidt (West Germany, no minute). Scotland XI (staged as men): Jim Cruickshank (Heart of Midlothian); Alex Hamilton (Dundee); Jim Kennedy (Celtic); John Greig (Rangers); Billy McNeill (Celtic); Jim Baxter (Rangers); Willie Henderson (Rangers); John White (Tottenham Hotspur); Alan Gilzean (Dundee); Denis Law (Manchester United); Davie Wilson (Rangers); Davie Holt (Heart of Midlothian). West Germany XI (opposition, names as printed, not staged as men): Hans Tilkowski (Borussia Dortmund); Hans Nowak (Schalke 04); Rudolf Steiner (1860 Munich); Horst Szymaniak (Varese); Willi Giesemann (Hamburg); Wolfgang Weber (Koln); Reinhard Libuda (Schalke 04); Alfred Schmidt (Borussia Dortmund); Uwe Seeler (Hamburg); Rolf Geiger (Stuttgart); Gert Dorfel (Hamburg); Stefan Reisch (Nurnberg)."
+  },
+  {
+    "id": "press-1964-0513-norway-v-republic-of-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-05-13",
+    "effective": "1964-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-0513-norway-v-republic-of-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Norway 1-4 Republic of Ireland, Ullevaal, Oslo, 13 May 1964, friendly. Attendance 14,354. Goals: Hurley 3' and 63', Giles 10', McEvoy 77' (Ireland); Eriksen 53' (Norway). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1964-1003-wales-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-10-03",
+    "effective": "1964-10-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1003-wales-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19641003.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=257"
+    ],
+    "notes": "R-178: Wales 3-2 Scotland, Ninian Park, Cardiff, Saturday 3 October 1964, British Championship 1964-65 (round 1 of 3). Half-time 1-2 (Scotland led). Attendance 37,093. Referee Kevin Howley (londonhearts) or Ken Dagnall (the archive), both England. Goals: Wyn Davies 6', Ken Leek 87' and 89' (Wales); Stevie Chalmers 28', Dave Gibson 29' (Scotland). Scotland manager Ian McColl; captain Denis Law. The archive prints Ronnie Rees at Coventry City (londonhearts: West Bromwich Albion); the archive's club is kept. Scotland XI (staged as men): Campbell Forsyth (Kilmarnock); Alex Hamilton (Dundee); Jim Kennedy (Celtic); John Greig (Rangers); Ron Yeats (Liverpool); Jim Baxter (Rangers); Jimmy Johnstone (Celtic); Dave Gibson (Leicester City); Stevie Chalmers (Celtic); Denis Law (Manchester United); Jimmy Robertson (Tottenham Hotspur). Wales XI (staged as men): Gary Sprake (Leeds United); Stuart Williams (Southampton); Graham Williams (West Bromwich Albion); Barry Hole (Cardiff City); John Charles (Cardiff City); Terry Hennessey (Birmingham City); Cliff Jones (Tottenham Hotspur); Ken Leek (Birmingham City); Wyn Davies (Bolton Wanderers); Ivor Allchurch (Cardiff City); Ronnie Rees (Coventry City)."
+  },
+  {
+    "id": "press-1964-1024-scottish-league-cup-final-rangers-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-10-24",
+    "effective": "1964-10-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1024-scottish-league-cup-final-rangers-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
+    ],
+    "notes": "R-178: Scottish League Cup final 1964-65, Hampden Park, Glasgow, 24 October 1964: Rangers 2-1 Celtic, attendance 91,423, referee not printed. Goals: Jim Forrest (2) (Rangers); Jimmy Johnstone (Celtic); minutes not printed. Managers Scot Symon (Rangers), Jimmy McGrory (Celtic); captains Jim Baxter (Rangers), Jim Kennedy (Celtic). Rangers XI (staged as men): Billy Ritchie (Rangers); David Provan (Rangers); Eric Caldow (Rangers); John Greig (Rangers); Ronnie McKinnon (Rangers); Wilson Wood (Rangers); Ralph Brand (Rangers); Jimmy Millar (Rangers); Jim Forrest (Rangers); Jim Baxter (Rangers); Willie Johnston (Rangers). Celtic XI (staged as men): John Fallon (Celtic); Ian Young (Celtic); Tommy Gemmell (Celtic); John Clark (Celtic); John Cushley (Celtic); Jim Kennedy (Celtic); Jimmy Johnstone (Celtic); Bobby Murdoch (Celtic); Stevie Chalmers (Celtic); John Divers (Celtic); John Hughes (Celtic)."
+  },
+  {
+    "id": "press-1964-1025-republic-of-ireland-v-poland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-10-25",
+    "effective": "1964-10-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1025-republic-of-ireland-v-poland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Republic of Ireland 3-2 Poland, Dalymount Park, Dublin, 25 October 1964, friendly. Attendance 42,000. Goals: McEvoy 25' and 82', Mooney 84' (Ireland); Lubanski 19', Pol 21' (Poland). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1964-1125-scotland-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-11-25",
+    "effective": "1964-11-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-1125-scotland-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19641125.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Scotland 3-2 Northern Ireland, Hampden Park, Glasgow, Wednesday 25 November 1964, British Championship 1964-65 (round 2 of 3). Half-time 3-2 as printed. Attendance 48,752. Referee Geoffrey Powell (Wales). Goals: George Best 9' and Billy Irvine 18' (Northern Ireland); Davie Wilson 10' and 30', Alan Gilzean 16' (Scotland). Scotland manager Ian McColl; captain marker against Jim Baxter. George Best (Manchester United) scored for Northern Ireland; his first cap was on 15 April 1964 (see the Wales v Northern Ireland event of that date). Scotland XI (staged as men): Campbell Forsyth (Kilmarnock); Alex Hamilton (Dundee); Jim Kennedy (Celtic); John Greig (Rangers); Jackie McGrory (Kilmarnock); Frank McLintock (Arsenal); Willie Wallace (Heart of Midlothian); Denis Law (Manchester United); Alan Gilzean (Dundee); Jim Baxter (Sunderland); Davie Wilson (Rangers). Northern Ireland XI (staged as men): Pat Jennings (Tottenham Hotspur); Jimmy Magill (Arsenal); Alex Elder (Burnley); Martin Harvey (Sunderland); Terry Neill (Arsenal); John Parke (Sunderland); George Best (Manchester United); Billy Humphries (Swansea Town); Billy Irvine (Burnley); Johnny Crossan (Manchester City); Bobby Braithwaite (Middlesbrough)."
+  },
+  {
+    "id": "press-1964-fai-cup-final-shamrock-rovers-cork-celtic-1963-64",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-04-30",
+    "effective": "1964-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-fai-cup-final-shamrock-rovers-cork-celtic-1963-64",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-178: FAI Cup final 1963-64, Dalymount Park, Dublin: Shamrock Rovers 1-1 Cork Celtic (attendance 35,500), replay Shamrock Rovers 2-1 Cork Celtic (23,600), both at Dalymount Park. The page prints the season only (event date a season placeholder); no scorers or XIs."
+  },
+  {
+    "id": "press-1964-glentoran-irish-league-champions-1963-64",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-04-30",
+    "effective": "1964-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-glentoran-irish-league-champions-1963-64",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Irish_League"
+    ],
+    "notes": "R-178: Glentoran won the 1963-64 Irish League (eleventh title), 14-5-3, 59-29, 33 points, 1 ahead of Coleraine (32); twelve clubs, 22 games, 564 goals. Trevor Thompson (Glentoran) was top scorer with 21. Glentoran entered the European Cup preliminary round and the Fairs Cup, Derry City the Cup Winners' Cup. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows, games 22 each; goals scored 564; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Glentoran 14-5-3 59-29 33; 2 Coleraine 14-4-4 40-25 32; 3 Derry City 13-3-6 59-33 29; 4 Linfield 12-4-6 53-38 28; 5 Portadown 12-3-7 49-36 27; 6 Ballymena United 11-2-9 55-52 24; 7 Distillery 9-5-8 63-46 23; 8 Glenavon 10-1-11 51-50 21; 9 Crusaders 8-2-12 40-41 18; 10 Ards 7-3-12 45-58 17; 11 Bangor 2-2-18 26-76 6; 12 Cliftonville 2-2-18 24-80 6."
+  },
+  {
+    "id": "press-1964-morton-scottish-division-two-champions-1963-64",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-04-30",
+    "effective": "1964-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-morton-scottish-division-two-champions-1963-64",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Scottish_Division_Two"
+    ],
+    "notes": "R-178: Morton won the 1963-64 Scottish Division Two, 32-3-1, 135-37, 67 points; Clyde (53) were also promoted. Stirling Albion and Forfar Athletic finished level on 20 at the bottom. The page tags its table as needing a source. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 19 rows, games 36 each; goals scored 1347; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Morton 32-3-1 135-37 67; 2 Clyde 22-9-5 81-44 53; 3 Arbroath 20-6-10 79-46 46; 4 East Fife 16-13-7 92-57 45; 5 Montrose 19-6-11 79-57 44; 6 Dumbarton 16-6-14 67-59 38; 7 Queen's Park 17-4-15 57-54 38; 8 Stranraer 16-6-14 71-73 38; 9 Albion Rovers 12-12-12 67-71 36; 10 Raith Rovers 15-5-16 70-61 35; 11 Stenhousemuir 15-5-16 83-75 35; 12 Berwick Rangers 10-10-16 68-84 30; 13 Hamilton Academical 12-6-18 65-81 30; 14 Ayr United 12-5-19 58-83 29; 15 Brechin City 10-8-18 61-98 28; 16 Alloa Athletic 11-5-20 64-92 27; 17 Cowdenbeath 7-11-18 46-72 25; 18 Forfar Athletic 6-8-22 57-104 20; 19 Stirling Albion 6-8-22 47-99 20."
+  },
+  {
+    "id": "press-1964-rangers-scottish-division-one-champions-1963-64",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-04-30",
+    "effective": "1964-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-rangers-scottish-division-one-champions-1963-64",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Scottish_Division_One"
+    ],
+    "notes": "R-178: Rangers won the 1963-64 Scottish Division One, 25-5-4, 85-31, 55 points, 6 ahead of Kilmarnock (49). With the 1963 League Cup and the 1964 Scottish Cup this was Rangers' treble of 1963-64. Queen of the South and East Stirlingshire were relegated. Level teams are ordered by goal ratio (Celtic 2.618 above Hearts 1.850 on 47; Dunfermline 1.939 above Dundee 1.880 on 45); the page states no rule. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 18 rows, games 34 each; goals scored 1094; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Rangers 25-5-4 85-31 55; 2 Kilmarnock 22-5-7 77-40 49; 3 Celtic 19-9-6 89-34 47; 4 Hearts 19-9-6 74-40 47; 5 Dunfermline Athletic 18-9-7 64-33 45; 6 Dundee 20-5-9 94-50 45; 7 Partick Thistle 15-5-14 55-54 35; 8 Dundee United 13-8-13 65-49 34; 9 Aberdeen 12-8-14 53-53 32; 10 Hibernian 12-6-16 59-66 30; 11 Motherwell 9-11-14 51-62 29; 12 St Mirren 12-5-17 44-74 29; 13 St Johnstone 11-6-17 54-70 28; 14 Falkirk 11-6-17 54-84 28; 15 Airdrieonians 11-4-19 52-97 26; 16 Third Lanark 9-7-18 47-74 25; 17 Queen of the South 5-6-23 40-92 16; 18 East Stirlingshire 5-2-27 37-91 12."
+  },
+  {
+    "id": "press-1964-shamrock-rovers-league-of-ireland-champions-1963-64",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-04-30",
+    "effective": "1964-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-shamrock-rovers-league-of-ireland-champions-1963-64",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_League_of_Ireland"
+    ],
+    "notes": "R-178: Shamrock Rovers won the 1963-64 League of Ireland (tenth title), 14-7-1, 68-27, 35 points, 5 ahead of Dundalk (30); a twelve-club league of 22 games. Level teams are ordered by goal difference (Dundalk above Limerick; St Patrick's Athletic above Cork Hibernians); the page states no rule. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows, games 22 each; goals scored 475; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Shamrock Rovers 14-7-1 68-27 35; 2 Dundalk 12-6-4 49-27 30; 3 Limerick 12-6-4 46-32 30; 4 Cork Celtic 9-8-5 49-36 26; 5 St Patrick's Athletic 8-9-5 41-29 25; 6 Cork Hibernians 9-7-6 38-31 25; 7 Shelbourne 8-5-9 46-42 21; 8 Drumcondra 9-3-10 31-38 21; 9 Sligo Rovers 6-7-9 30-53 19; 10 Drogheda 5-6-11 31-44 16; 11 Waterford 4-1-17 27-64 9; 12 Bohemians 1-5-16 19-52 7."
+  },
+  {
+    "id": "press-1964-welsh-cup-final-cardiff-city-bangor-city-1963-64",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1964-04-30",
+    "effective": "1964-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1964-welsh-cup-final-cardiff-city-bangor-city-1963-64",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Welsh_Cup"
+    ],
+    "notes": "R-178: 1963-64 Welsh Cup final: Cardiff City won after a replay v Bangor City. Printed: Bangor City 2-0 Cardiff City (Farrar Road, Bangor, 8,500) and Cardiff City 3-1 Bangor City (Ninian Park, 9,050), then a play-off Cardiff City 2-0 Bangor City at the Racecourse Ground, Wrexham (10,014). The season page prints the three results without saying which is a leg or a replay (the list marks the last as the play-off). The sources print season labels only; the event date is a season placeholder."
+  },
+  {
+    "id": "press-1965-0309-jock-stein-appointed-celtic-manager",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-03-09",
+    "effective": "1965-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0309-jock-stein-appointed-celtic-manager",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jock_Stein"
+    ],
+    "notes": "R-178: Jock Stein (born 5 October 1922, Hamilton) became Celtic's fourth manager in March 1965, the infobox giving 9 March 1965, and the club's first Protestant manager. He had managed Hibernian from March 1964 to March 1965 and Dunfermline Athletic from March 1960 to March 1964, and had coached Celtic's reserves after retiring as a player in 1957. Celtic's chairman Robert Kelly first offered him the assistant manager's job under Sean Fallon, which he refused, then joint management with Fallon, which he also refused, then agreed to give him full control of team selection. Hibernian announced on 31 January 1965 that he would leave for Celtic at the season's end but he left in early March. His first game was a 6-0 win at Airdrie, followed by defeats 4-2 v Hibernian and 6-2 v Falkirk; Celtic had reached the 1964-65 Scottish Cup semi-final before he arrived and beat Dunfermline Athletic 3-2 in the final on 24 April 1965. Source: the Wikipedia article on Stein (only the first 100,000 characters read)."
+  },
+  {
+    "id": "press-1965-0324-republic-of-ireland-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-03-24",
+    "effective": "1965-03-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0324-republic-of-ireland-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Republic of Ireland 0-2 Belgium, Dalymount Park, Dublin, 24 March 1965, friendly. Attendance 30,000. Goals as the page prints them: McEvoy 5' (own goal), Jurion 59' (Belgium). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1965-0331-northern-ireland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-03-31",
+    "effective": "1965-03-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0331-northern-ireland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=262",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Northern Ireland 0-5 Wales, Windsor Park, Belfast, 31 March 1965, British Championship 1964-65. Half-time 0-2. Attendance 15,000. Referee Ken Dagnall (England). Wales goals (Wikipedia Wales page): Roy Vernon (2), Cliff Jones, Graham Williams, Ivor Allchurch. Northern Ireland XI not printed. Wales XI (staged as men): Dave Hollins (Newcastle United); Peter Rodrigues (Cardiff City); Graham Williams (West Bromwich Albion); Cyril Lea (Ipswich Town); Mike England (Blackburn Rovers); Barry Hole (Cardiff City); Cliff Jones (Tottenham Hotspur); Ivor Allchurch (Cardiff City); Wyn Davies (Bolton Wanderers); Roy Vernon (Stoke City); Ronnie Rees (Coventry City)."
+  },
+  {
+    "id": "press-1965-0424-irish-cup-final-coleraine-glenavon",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-04-24",
+    "effective": "1965-04-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0424-irish-cup-final-coleraine-glenavon",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-178: Irish Cup final 1964-65, 24 April 1965: Coleraine 2-1 Glenavon, attendance 12,000, no replay; the page's list prints no venue, scorers or XIs. Coleraine's first Irish Cup."
+  },
+  {
+    "id": "press-1965-0424-scottish-cup-final-celtic-dunfermline",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-04-24",
+    "effective": "1965-04-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0424-scottish-cup-final-celtic-dunfermline",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final"
+    ],
+    "notes": "R-178: Scottish Cup final 1964-65, Hampden Park, Glasgow, 24 April 1965: Celtic 3-2 Dunfermline Athletic, attendance 108,800, referee Hugh Phillips. Goals: Bertie Auld (2, from the page's goal icons) and Billy McNeill (Celtic); Harry Melrose and John McLaughlin (Dunfermline); no minutes printed. Managers Jock Stein (Celtic), Willie Cunningham (Dunfermline); captains Billy McNeill, Jim MacLean. Celtic XI (staged as men): John Fallon (Celtic); Ian Young (Celtic); Tommy Gemmell (Celtic); Bobby Murdoch (Celtic); Billy McNeill (Celtic); John Clark (Celtic); Stevie Chalmers (Celtic); Charlie Gallagher (Celtic); John Hughes (Celtic); Bobby Lennox (Celtic); Bertie Auld (Celtic). Dunfermline Athletic XI (staged as men): Jim Herriot (Dunfermline Athletic); Willie Callaghan (Dunfermline Athletic); John Lunn (Dunfermline Athletic); Jim Thomson (Dunfermline Athletic); Jim MacLean (Dunfermline Athletic); Tommy Callaghan (Dunfermline Athletic); Alex Edwards (Dunfermline Athletic); Alex Smith (Dunfermline Athletic); John McLaughlin (Dunfermline Athletic); Harry Melrose (Dunfermline Athletic); Jackie Sinclair (Dunfermline Athletic)."
+  },
+  {
+    "id": "press-1965-0501-italy-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-05-01",
+    "effective": "1965-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0501-italy-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=263",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Italy 4-1 Wales, Stadio Comunale, Florence, 1 May 1965, friendly. Half-time 1-0. Attendance 43,000. Referee Michel Kitabdjian (France). Wales goal: Brian Godfrey (Wikipedia Wales page). Wales XI (staged as men): Dave Hollins (Newcastle United); Colin Green (Birmingham City); Graham Williams (West Bromwich Albion); Cyril Lea (Ipswich Town); Mike England (Blackburn Rovers); Barry Hole (Cardiff City); Cliff Jones (Tottenham Hotspur); Ivor Allchurch (Cardiff City); Brian Godfrey (Preston North End); Roy Vernon (Stoke City); Ronnie Rees (Coventry City)."
+  },
+  {
+    "id": "press-1965-0508-scotland-v-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-05-08",
+    "effective": "1965-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-0508-scotland-v-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19650508.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Scotland 0-0 Spain, Hampden Park, Glasgow, Saturday 8 May 1965, friendly. Half-time 0-0. Attendance 60,046. Referee Kevin Howley (England). Spain's Severino Reija was sent off at 86' (tackle on Billy Bremner). Scotland manager Ian McColl; captains Billy McNeill (Scotland) and Severino Reija (Spain). Scotland XI (staged as men): Bill Brown (Tottenham Hotspur); Alex Hamilton (Dundee); Eddie McCreadie (Chelsea); Billy Bremner (Leeds United); Billy McNeill (Celtic); John Greig (Rangers); Willie Henderson (Rangers); Bobby Collins (Leeds United); Denis Law (Manchester United); Alan Gilzean (Tottenham Hotspur); John Hughes (Celtic). Spain XI (opposition, names as printed, not staged as men): Jose Angel Iribar (Athletic Bilbao); Feliciano Munoz (Atletico Madrid); Fernando Olivella (Barcelona); Severino Reija (Real Zaragoza); Ignacio Zoco (Real Madrid); Jesus Glaria (Atletico Madrid); Jose Armando Ufarte (Atletico Madrid); Luis Aragones (Atletico Madrid); Marcelino Martinez (Real Zaragoza); Luis Maria Aguirre (Athletic Bilbao); Carlos Lapetra (Real Zaragoza)."
+  },
+  {
+    "id": "press-1965-1002-northern-ireland-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-10-02",
+    "effective": "1965-10-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1002-northern-ireland-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19651002.html",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Northern Ireland 3-2 Scotland, Windsor Park, Belfast, Saturday 2 October 1965, British Championship 1965-66 (round 1 of 3). Half-time 1-1. Attendance 53,000. Referee John Keith Taylor (England). Goals: Alan Gilzean 17', 82' (Scotland); Derek Dougan 42', Johnny Crossan 60', Billy Irvine 89' (Northern Ireland). Scotland manager Jock Stein (also Celtic manager); captain Billy McNeill. Scotland XI (staged as men): Bill Brown (Tottenham Hotspur); Alex Hamilton (Dundee); Eddie McCreadie (Chelsea); Dave Mackay (Tottenham Hotspur); Billy McNeill (Celtic); John Greig (Rangers); Willie Henderson (Rangers); Denis Law (Manchester United); Alan Gilzean (Tottenham Hotspur); Jim Baxter (Sunderland); John Hughes (Celtic). Northern Ireland XI (staged as men): Pat Jennings (Tottenham Hotspur); Jimmy Magill (Brighton and Hove Albion); Alex Elder (Burnley); Martin Harvey (Sunderland); Terry Neill (Arsenal); Jimmy Nicholson (Huddersfield Town); Jimmy McIlroy (Oldham Athletic); Johnny Crossan (Manchester City); Billy Irvine (Burnley); Derek Dougan (Leicester City); George Best (Manchester United)."
+  },
+  {
+    "id": "press-1965-1023-scottish-league-cup-final-celtic-rangers",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-10-23",
+    "effective": "1965-10-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1023-scottish-league-cup-final-celtic-rangers",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Scottish_League_Cup_final"
+    ],
+    "notes": "R-178: Scottish League Cup final 1965-66, Hampden Park, Glasgow, 23 October 1965: Rangers 1-2 Celtic, attendance 107,609, referee not printed. Goals: John Hughes (2, both penalties) (Celtic); the Rangers goal is printed as an own goal by Ian Young (Celtic). No minutes printed. Managers Scot Symon (Rangers), Jock Stein (Celtic); captains John Greig, Billy McNeill. Celtic XI (staged as men): Ronnie Simpson (Celtic); Ian Young (Celtic); Tommy Gemmell (Celtic); Bobby Murdoch (Celtic); Billy McNeill (Celtic); John Clark (Celtic); Jimmy Johnstone (Celtic); Charlie Gallagher (Celtic); Joe McBride (Celtic); Bobby Lennox (Celtic); John Hughes (Celtic). Rangers XI (staged as men): Billy Ritchie (Rangers); Kai Johansen (Rangers); David Provan (Rangers); Wilson Wood (Rangers); Ronnie McKinnon (Rangers); John Greig (Rangers); Willie Henderson (Rangers); Alex Willoughby (Rangers); Jim Forrest (Rangers); Davie Wilson (Rangers); Willie Johnston (Rangers)."
+  },
+  {
+    "id": "press-1965-1124-scotland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-11-24",
+    "effective": "1965-11-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1124-scotland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19651124.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=267"
+    ],
+    "notes": "R-178: Scotland 4-1 Wales, Hampden Park, Glasgow, Wednesday 24 November 1965, British Championship 1965-66 (round 2 of 3). Half-time 3-1. Attendance 49,889 (londonhearts) or 49,888 (archive). Referee James Finney (England). Goals: Bobby Murdoch 11' and 21', Willie Henderson 15', John Greig 86' (Scotland); Ivor Allchurch 14' (Wales). Scotland manager Jock Stein; captain Jim Baxter. The archive prints Ronnie Rees at Coventry City (londonhearts: West Bromwich Albion, as staged below); the other Wales names and clubs agree. Scotland XI (staged as men): Bobby Ferguson (Kilmarnock); John Greig (Rangers); Eddie McCreadie (Chelsea); Bobby Murdoch (Celtic); Ronnie McKinnon (Rangers); Jim Baxter (Sunderland); Willie Henderson (Rangers); Charlie Cooke (Dundee); Jim Forrest (Rangers); Alan Gilzean (Tottenham Hotspur); Willie Johnston (Rangers). Wales XI (staged as men): Dave Hollins (Newcastle United); Peter Rodrigues (Leicester City); Colin Green (Birmingham City); Terry Hennessey (Nottingham Forest); Mike England (Blackburn Rovers); Barry Hole (Cardiff City); Ronnie Rees (West Bromwich Albion); Roy Vernon (Stoke City); Wyn Davies (Bolton Wanderers); Ivor Allchurch (Swansea Town); Gil Reece (Sheffield United)."
+  },
+  {
+    "id": "press-1965-derry-city-irish-league-champions-1964-65",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-04-30",
+    "effective": "1965-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-derry-city-irish-league-champions-1964-65",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Irish_League"
+    ],
+    "notes": "R-178: Derry City won the 1964-65 Irish League (their first title), 15-5-2, 62-32, 35 points, 5 ahead of Coleraine (30); twelve clubs, 22 games, 527 goals. Dennis Guy (Glenavon) and Ken Halliday (Coleraine) shared top scorer with 19. Cliftonville finished with 2 points (1-0-21, 17-100). Derry City entered the European Cup preliminary round, Coleraine the Cup Winners' Cup. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows, games 22 each; goals scored 527; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Derry City 15-5-2 62-32 35; 2 Coleraine 13-4-5 54-26 30; 3 Crusaders 11-5-6 46-32 27; 4 Glenavon 12-2-8 61-35 26; 5 Linfield 10-5-7 54-40 25; 6 Ballymena United 10-5-7 50-44 25; 7 Glentoran 9-6-7 33-38 24; 8 Bangor 7-4-11 42-44 18; 9 Distillery 8-2-12 41-44 18; 10 Portadown 5-8-9 33-37 18; 11 Ards 5-6-11 34-55 16; 12 Cliftonville 1-0-21 17-100 2."
+  },
+  {
+    "id": "press-1965-drumcondra-league-of-ireland-champions-1964-65",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-04-30",
+    "effective": "1965-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-drumcondra-league-of-ireland-champions-1964-65",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_League_of_Ireland"
+    ],
+    "notes": "R-178: Drumcondra won the 1964-65 League of Ireland (fifth title), 14-4-4, 35-22, 32 points, 1 ahead of Shamrock Rovers (31); twelve clubs, 22 games. The page lists a European Cup place against Drumcondra and does not state the rule for level teams (Limerick and Waterford finished level on 12, Limerick listed above). (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows, games 22 each; goals scored 396; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Drumcondra 14-4-4 35-22 32; 2 Shamrock Rovers 14-3-5 40-22 31; 3 Bohemians 10-7-5 38-24 27; 4 Cork Hibernians 11-5-6 41-29 27; 5 Sligo Rovers 10-5-7 30-31 25; 6 Shelbourne 11-2-9 38-37 24; 7 St Patrick's Athletic 9-3-10 37-36 21; 8 Cork Celtic 8-3-11 33-34 19; 9 Dundalk 7-5-10 31-37 19; 10 Drogheda 5-5-12 19-34 15; 11 Limerick 4-4-14 29-48 12; 12 Waterford 4-4-14 25-42 12."
+  },
+  {
+    "id": "press-1965-fai-cup-final-shamrock-rovers-limerick-1964-65",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-04-30",
+    "effective": "1965-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-fai-cup-final-shamrock-rovers-limerick-1964-65",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-178: FAI Cup final 1964-65, Dalymount Park, Dublin: Shamrock Rovers 1-1 Limerick (attendance 22,000), replay Shamrock Rovers 1-0 Limerick (19,436), both at Dalymount Park. The page prints the season only (event date a season placeholder); no scorers or XIs."
+  },
+  {
+    "id": "press-1965-kilmarnock-scottish-division-one-champions-1964-65",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-04-24",
+    "effective": "1965-04-24",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-kilmarnock-scottish-division-one-champions-1964-65",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Scottish_Division_One"
+    ],
+    "notes": "R-178: Kilmarnock won the 1964-65 Scottish Division One on goal average, level with Hearts on 50 points (22-6-6 each): goal average 1.879 against Hearts' 1.837 (the page's prose gives 1.878 and 1.836). Kilmarnock needed to win by two clear goals at Tynecastle on the final day and won 2-0 (Davie Sneddon and Brien McIlroy). The page notes Hearts would have won on goal difference (+41 against +29). Dunfermline Athletic (49) were third. Airdrieonians and Third Lanark were relegated; Kilmarnock went into the European Cup preliminary round and Hearts into the Inter-Cities Fairs Cup. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 18 rows, games 34 each; goals scored 1096; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Kilmarnock 22-6-6 62-33 50; 2 Hearts 22-6-6 90-49 50; 3 Dunfermline Athletic 22-5-7 83-36 49; 4 Hibernian 21-4-9 75-47 46; 5 Rangers 18-8-8 78-35 44; 6 Dundee 15-10-9 86-63 40; 7 Clyde 17-6-11 64-58 40; 8 Celtic 16-5-13 76-57 37; 9 Dundee United 15-6-13 59-51 36; 10 Morton 13-7-14 54-54 33; 11 Partick Thistle 11-10-13 57-58 32; 12 Aberdeen 12-8-14 59-75 32; 13 St Johnstone 9-11-14 57-62 29; 14 Motherwell 10-8-16 45-54 28; 15 St Mirren 9-6-19 38-70 24; 16 Falkirk 7-7-20 43-85 21; 17 Airdrieonians 5-4-25 48-110 14; 18 Third Lanark 3-1-30 22-99 7."
+  },
+  {
+    "id": "press-1965-stirling-albion-scottish-division-two-champions-1964-65",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-04-30",
+    "effective": "1965-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-stirling-albion-scottish-division-two-champions-1964-65",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Scottish_Division_Two"
+    ],
+    "notes": "R-178: Stirling Albion won the 1964-65 Scottish Division Two, 26-7-3, 84-31, 59 points; Hamilton Academical (50) were also promoted (the table marks only Stirling Albion, the page introduction names both). Brechin City finished bottom (6-7-23, 19 points). The page tags its table as needing a source. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 19 rows, games 36 each; goals scored 1241; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Stirling Albion 26-7-3 84-31 59; 2 Hamilton Academical 21-8-7 86-53 50; 3 Queen of the South 16-13-7 84-50 45; 4 Queen's Park 17-9-10 57-41 43; 5 E. S. Clydebank 15-10-11 64-50 40; 6 Stranraer 17-6-13 74-64 40; 7 Arbroath 13-13-10 56-51 39; 8 Berwick Rangers 15-9-12 73-70 39; 9 East Fife 15-7-14 78-77 37; 10 Alloa Athletic 14-8-14 71-81 36; 11 Albion Rovers 14-5-17 56-60 33; 12 Cowdenbeath 11-10-15 55-62 32; 13 Raith Rovers 9-14-13 54-61 32; 14 Dumbarton 13-6-17 55-67 32; 15 Stenhousemuir 11-8-17 49-74 30; 16 Montrose 10-9-17 80-91 29; 17 Forfar Athletic 9-7-20 63-89 25; 18 Ayr United 9-6-21 49-67 24; 19 Brechin City 6-7-23 53-102 19."
+  },
+  {
+    "id": "press-1965-welsh-cup-final-cardiff-city-wrexham-1964-65",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-04-30",
+    "effective": "1965-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-welsh-cup-final-cardiff-city-wrexham-1964-65",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_Welsh_Cup"
+    ],
+    "notes": "R-178: 1964-65 Welsh Cup final: Cardiff City won after a replay v Wrexham. Printed: Cardiff City 5-1 Wrexham (Ninian Park, 7,412) and Wrexham 1-0 Cardiff City (Racecourse Ground, 8,000), then the replay Cardiff City 3-0 Wrexham at Gay Meadow, Shrewsbury (7,480). The season page says only that the replay was held at Shrewsbury and does not explain how the first two results relate (flagged). The sources print season labels only; the event date is a season placeholder."
+  },
+  {
+    "id": "press-1966-0330-wales-v-northern-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-03-30",
+    "effective": "1966-03-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0330-wales-v-northern-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=269",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Wales 1-4 Northern Ireland, Ninian Park, Cardiff, 30 March 1966, British Championship 1965-66. Half-time 0-2. Attendance 12,860. Referee Jim Finney (England). Goals (Wikipedia NI page): Wyn Davies 74' (Wales); Billy Irvine 2', Sammy Wilson 42', Welsh 53', Martin Harvey 55' (Northern Ireland). Northern Ireland XI not printed. Wales XI (staged as men): Gary Sprake (Leeds United); Peter Rodrigues (Leicester City); Graham Williams (West Bromwich Albion); Terry Hennessey (Nottingham Forest); Mike England (Blackburn Rovers); Barry Hole (Cardiff City); Ronnie Rees (Coventry City); Roy Vernon (Stoke City); Wyn Davies (Bolton Wanderers); Graham Moore (Northampton Town); Gil Reece (Sheffield United)."
+  },
+  {
+    "id": "press-1966-0423-irish-cup-final-glentoran-linfield",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-04-23",
+    "effective": "1966-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0423-irish-cup-final-glentoran-linfield",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ],
+    "notes": "R-178: Irish Cup final 1965-66, 23 April 1966, The Oval, Belfast: Glentoran 2-0 Linfield, attendance 20,000, no replay; no scorers or XIs printed. Glentoran's eighth Irish Cup."
+  },
+  {
+    "id": "press-1966-0423-scottish-cup-final-rangers-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-04-23",
+    "effective": "1966-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0423-scottish-cup-final-rangers-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Scottish_Cup_final"
+    ],
+    "notes": "R-178: Scottish Cup final 1965-66, Hampden Park, Glasgow, 23 April 1966: Rangers 0-0 Celtic, attendance 126,552, referee Tiny Wharton. Managers Scot Symon (Rangers), Jock Stein (Celtic); captains John Greig (Rangers), Billy McNeill (Celtic). Replayed on 27 April 1966. Rangers XI (staged as men): Billy Ritchie (Rangers); Kai Johansen (Rangers); David Provan (Rangers); John Greig (Rangers); Ronnie McKinnon (Rangers); Bobby Watson (Rangers); Willie Henderson (Rangers); Jimmy Millar (Rangers); Jim Forrest (Rangers); Willie Johnston (Rangers); Davie Wilson (Rangers). Celtic XI (staged as men): Ronnie Simpson (Celtic); Ian Young (Celtic); Tommy Gemmell (Celtic); Bobby Murdoch (Celtic); Billy McNeill (Celtic); John Clark (Celtic); Jimmy Johnstone (Celtic); Joe McBride (Celtic); Stevie Chalmers (Celtic); Charlie Gallagher (Celtic); John Hughes (Celtic)."
+  },
+  {
+    "id": "press-1966-0427-scottish-cup-final-replay-rangers-celtic",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-04-27",
+    "effective": "1966-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0427-scottish-cup-final-replay-rangers-celtic",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Scottish_Cup_final"
+    ],
+    "notes": "R-178: Scottish Cup final replay 1965-66, Hampden Park, Glasgow, 27 April 1966: Rangers 1-0 Celtic, attendance 98,202, referee Tiny Wharton. Goal: Kai Johansen (Rangers), no minute printed. Managers Scot Symon, Jock Stein; captains Ronnie McKinnon (Rangers), Billy McNeill (Celtic). Celtic had already won the league title that season. Rangers XI (staged as men): Billy Ritchie (Rangers); Kai Johansen (Rangers); David Provan (Rangers); John Greig (Rangers); Ronnie McKinnon (Rangers); Bobby Watson (Rangers); Willie Henderson (Rangers); George McLean (Rangers); Jimmy Millar (Rangers); Willie Johnston (Rangers); Davie Wilson (Rangers). Celtic XI (staged as men): Ronnie Simpson (Celtic); Jim Craig (Celtic); Tommy Gemmell (Celtic); Bobby Murdoch (Celtic); Billy McNeill (Celtic); John Clark (Celtic); Jimmy Johnstone (Celtic); Joe McBride (Celtic); Stevie Chalmers (Celtic); Bertie Auld (Celtic); John Hughes (Celtic)."
+  },
+  {
+    "id": "press-1966-0504-republic-of-ireland-v-west-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-04",
+    "effective": "1966-05-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0504-republic-of-ireland-v-west-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Republic of Ireland 0-4 West Germany, Dalymount Park, Dublin, 4 May 1966, friendly. Attendance 20,000. Goals: Haller 5', Beckenbauer 18', Overath 57' and 74' (West Germany). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1966-0507-northern-ireland-v-west-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-07",
+    "effective": "1966-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0507-northern-ireland-v-west-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Northern Ireland 0-2 West Germany, Windsor Park, Belfast, 7 May 1966, friendly. Goals: Seeler 21', Heiss 57' (West Germany). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1966-0511-scotland-v-netherlands",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-11",
+    "effective": "1966-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0511-scotland-v-netherlands",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19660511.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Scotland 0-3 Netherlands, Hampden Park, Glasgow, Wednesday 11 May 1966, friendly. Half-time 0-1. Attendance 16,513. Referee Kenneth Dagnall (England). Goals: Klaas Nuninga 14', Willy van der Kuijlen 52' and 84' (Netherlands). Scotland manager John Prentice; captain David Provan; Netherlands captain Cor Veldhoen. Scotland XI (staged as men): Bobby Ferguson (Kilmarnock); John Greig (Rangers); David Provan (Rangers); Pat Stanton (Hibernian); Ronnie McKinnon (Rangers); David Smith (Aberdeen); Willie Henderson (Rangers); Andy Penman (Dundee); Jim Scott (Hibernian); Willie Wallace (Heart of Midlothian); Willie Johnston (Rangers). Netherlands XI (opposition, names as printed, not staged as men): Eddy Pieters Graafland (Feyenoord); Frits Flinkevleugel (DWS); Miel Pijs (PSV Eindhoven); Daan Schrijvers (PSV Eindhoven); Cor Veldhoen (Feyenoord); Willy Dullens (Sittardia); Bennie Muller (Ajax); Sjaak Swart (Ajax); Willy van der Kuijlen (PSV Eindhoven); Klaas Nuninga (Ajax); Piet Keizer (Ajax)."
+  },
+  {
+    "id": "press-1966-0514-brazil-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-14",
+    "effective": "1966-05-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0514-brazil-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=270",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Brazil 3-1 Wales, Maracana, Rio de Janeiro, 14 May 1966, friendly (tour). Half-time 2-1. Attendance 64,620. Referee Tiny Wharton (Scotland). Wales goal: Ron Davies (Wikipedia Wales page). Substitute: Alan Durban (Derby County), 78' (the archive's entry sits after Wyn Davies; who he replaced is not clear). Wales XI (staged as men): Dave Hollins (Newcastle United); Colin Green (Birmingham City); Peter Rodrigues (Leicester City); Terry Hennessey (Nottingham Forest); Glyn James (Blackpool); Barry Hole (Cardiff City); Ronnie Rees (Coventry City); Ron Davies (Norwich City); Wyn Davies (Bolton Wanderers); Ivor Allchurch (Swansea Town); Graham Williams (West Bromwich Albion); Alan Durban (Derby County)."
+  },
+  {
+    "id": "press-1966-0518-brazil-v-wales-2",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-18",
+    "effective": "1966-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0518-brazil-v-wales-2",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=271",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Brazil 1-0 Wales, Estadio Governador Magalhaes Pinto (Mineirao), Belo Horizonte, 18 May 1966, friendly (tour). Half-time 0-0. Attendance 25,231. Referee Archie Webster (Scotland). Substitute: Alan Durban (Derby County); the page does not say whom he replaced. Wales XI (staged as men): Tony Millington (Peterborough United); Colin Green (Birmingham City); Peter Rodrigues (Leicester City); Terry Hennessey (Nottingham Forest); Glyn James (Blackpool); Barry Hole (Cardiff City); Ronnie Rees (Coventry City); Ron Davies (Norwich City); Wyn Davies (Bolton Wanderers); Ivor Allchurch (Swansea Town); Graham Williams (West Bromwich Albion); Alan Durban (Derby County)."
+  },
+  {
+    "id": "press-1966-0522-austria-v-republic-of-ireland-2",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-22",
+    "effective": "1966-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0522-austria-v-republic-of-ireland-2",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Austria 1-0 Republic of Ireland, Praterstadion, Vienna, 22 May 1966, friendly. Attendance 33,000. Goal: Seitl 76' (Austria). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1966-0522-chile-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-22",
+    "effective": "1966-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0522-chile-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=272",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Chile 2-0 Wales, Estadio Nacional, Santiago, 22 May 1966, friendly (tour). Half-time 1-0. Attendance 54,000. Referee Kevin Howley (England). Substitutes (no times): Frank Rankmore (Peterborough United), Wyn Davies (Bolton Wanderers). Wales XI (staged as men): Tony Millington (Peterborough United); Peter Rodrigues (Leicester City); Graham Williams (West Bromwich Albion); Terry Hennessey (Nottingham Forest); Glyn James (Blackpool); Barry Hole (Cardiff City); Ronnie Rees (Coventry City); Graham Moore (Northampton Town); Ron Davies (Norwich City); Ivor Allchurch (Swansea Town); Keith Pring (Rotherham United); Frank Rankmore (Peterborough United); Wyn Davies (Bolton Wanderers)."
+  },
+  {
+    "id": "press-1966-0525-belgium-v-republic-of-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-05-25",
+    "effective": "1966-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0525-belgium-v-republic-of-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Belgium 2-3 Republic of Ireland, Stade Maurice Dufrasne, Liege, 25 May 1966, friendly. Attendance 2,445. Goals: Cantwell 20' and 46', Fullam 69' (Ireland); Van Himst 5', Vandeboer 25' (Belgium). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1966-0618-scotland-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-18",
+    "effective": "1966-06-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0618-scotland-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19660618.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Scotland 0-1 Portugal, Hampden Park, Glasgow, Saturday 18 June 1966, friendly. Half-time 0-0. Attendance 23,322. Referee George McCabe (England). Goal: Jose Torres 72' (Portugal). Scotland manager John Prentice; captain John Greig; Portugal captain Mario Coluna. Substitutes: Stevie Chalmers (Celtic) for Alex Young at 45' (Scotland); Fernando Peres (Sporting Lisbon) for Jose Augusto (Portugal, no minute). Scotland XI (staged as men): Bobby Ferguson (Kilmarnock); Willie Bell (Leeds United); Eddie McCreadie (Chelsea); John Greig (Rangers); Jackie McGrory (Kilmarnock); Billy Bremner (Leeds United); Alex Scott (Everton); Charlie Cooke (Chelsea); Alex Young (Everton); Jim Baxter (Sunderland); John Sinclair (Leicester City); Stevie Chalmers (Celtic). Portugal XI (opposition, names as printed, not staged as men): Jose Pereira (Belenenses); Joao Morais (Sporting Lisbon); Alexandre Baptista (Sporting Lisbon); Vicente Lucas (Belenenses); Hilario (Sporting Lisbon); Jaime Graca (Vitoria Setubal); Mario Coluna (Benfica); Jose Augusto (Benfica); Eusebio (Benfica); Jose Torres (Benfica); Antonio Simoes (Benfica); Fernando Peres (Sporting Lisbon)."
+  },
+  {
+    "id": "press-1966-0622-northern-ireland-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-22",
+    "effective": "1966-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0622-northern-ireland-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Northern Ireland 4-1 Mexico, Windsor Park, Belfast, 22 June 1966, friendly. Goals: Johnston 72', Elder 76', Nicholson (no minute printed), Ferguson 90' (Northern Ireland); Pena 52' (pen) (Mexico). The page prints scorers only; no XI."
+  },
+  {
+    "id": "press-1966-0625-scotland-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-25",
+    "effective": "1966-06-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-0625-scotland-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/19660625.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "R-178: Scotland 1-1 Brazil, Hampden Park, Glasgow, Saturday 25 June 1966, friendly. Half-time 1-1. Attendance 73,933. Referee James Finney (England). Goals: Stevie Chalmers 1' (Scotland); Servilio 15' (Brazil). Scotland manager John Prentice; captain Willie Bell. Brazil substitutes Lima (Santos) and Walter Machado da Silva (Flamengo), minutes unclear on the page. Scotland XI (staged as men): Bobby Ferguson (Kilmarnock); John Greig (Rangers); Willie Bell (Leeds United); Billy Bremner (Leeds United); Ronnie McKinnon (Rangers); John Clark (Celtic); Alex Scott (Everton); Charlie Cooke (Chelsea); Stevie Chalmers (Celtic); Jim Baxter (Sunderland); Peter Cormack (Hibernian). Brazil XI (opposition, names as printed, not staged as men): Gilmar (Santos); Fidelis (Bangu); Bellini (Sao Paulo); Zito (Santos); Orlando (Santos); Henrique (Flamengo); Jairzinho (Botafogo); Gerson (Botafogo); Servilio (Palmeiras); Pele (Santos); Amarildo (AC Milan)."
+  },
+  {
+    "id": "press-1966-ayr-united-scottish-division-two-champions-1965-66",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-04-30",
+    "effective": "1966-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-ayr-united-scottish-division-two-champions-1965-66",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two"
+    ],
+    "notes": "R-178: Ayr United won the 1965-66 Scottish Division Two, 22-9-5, 78-37, 53 points; Airdrieonians (50, 107 goals) were also promoted (the table marks only Ayr United, the page introduction names both). Forfar Athletic finished bottom (7-3-26, 17 points). The page tags its table as needing a source. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 19 rows, games 36 each; goals scored 1264; W+D+L = games for every row, 2W+D = points, wins = losses, points descending).  Flags from the code check: [('gf!=ga', 1264, 1267)] (the page's goals-for column sums to 1264 and goals-against to 1267; no row's own arithmetic is off; page error, kept as printed). 1 Ayr United 22-9-5 78-37 53; 2 Airdrieonians 22-6-8 107-56 50; 3 Queen of the South 18-11-7 73-46 47; 4 East Fife 20-4-12 72-55 44; 5 Raith Rovers 16-11-9 71-43 43; 6 Arbroath 15-13-8 72-52 43; 7 Albion Rovers 18-7-11 58-54 43; 8 Alloa Athletic 14-10-12 65-65 38; 9 Montrose 15-7-14 67-63 37; 10 Cowdenbeath 15-7-14 69-68 37; 11 Berwick Rangers 12-11-13 69-58 35; 12 Dumbarton 14-7-15 63-61 35; 13 Queen's Park 13-7-16 62-65 33; 14 Third Lanark 12-8-16 55-65 32; 15 Stranraer 9-10-17 64-83 28; 16 Brechin City 10-7-19 52-92 27; 17 East Stirlingshire 9-5-22 59-91 23; 18 Stenhousemuir 6-7-23 47-93 19; 19 Forfar Athletic 7-3-26 61-120 17."
+  },
+  {
+    "id": "press-1966-celtic-scottish-division-one-champions-1965-66",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-04-30",
+    "effective": "1966-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-celtic-scottish-division-one-champions-1965-66",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One"
+    ],
+    "notes": "R-178: Celtic won the 1965-66 Scottish Division One, 27-3-4, 106-30, 57 points, 2 ahead of Rangers (55): Jock Stein's first league title as Celtic manager (appointed March 1965). Morton and Hamilton Academical were relegated (Hamilton 3-2-29, 8 points). Level teams are ordered by goal difference (Hibernian above Hearts on 38; Clyde above Partick Thistle on 30); the page states no rule. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 18 rows, games 34 each; goals scored 1130; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Celtic 27-3-4 106-30 57; 2 Rangers 25-5-4 91-29 55; 3 Kilmarnock 20-5-9 73-46 45; 4 Dunfermline Athletic 19-6-9 94-55 44; 5 Dundee United 19-5-10 79-51 43; 6 Hibernian 16-6-12 81-55 38; 7 Hearts 13-12-9 56-48 38; 8 Aberdeen 15-6-13 61-54 36; 9 Dundee 14-6-14 61-61 34; 10 Falkirk 15-1-18 48-72 31; 11 Clyde 13-4-17 62-64 30; 12 Partick Thistle 10-10-14 55-64 30; 13 Motherwell 12-4-18 52-69 28; 14 St Johnstone 9-8-17 58-81 26; 15 Stirling Albion 9-8-17 40-68 26; 16 St Mirren 9-4-21 44-82 22; 17 Morton 8-5-21 42-84 21; 18 Hamilton Academical 3-2-29 27-117 8."
+  },
+  {
+    "id": "press-1966-fai-cup-final-shamrock-rovers-limerick-1965-66",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-04-30",
+    "effective": "1966-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-fai-cup-final-shamrock-rovers-limerick-1965-66",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup"
+    ],
+    "notes": "R-178: FAI Cup final 1965-66, Dalymount Park, Dublin: Shamrock Rovers 2-0 Limerick, attendance 26,898, no replay. The page prints the season only (event date a season placeholder); no scorers or XIs."
+  },
+  {
+    "id": "press-1966-linfield-irish-league-champions-1965-66",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-04-30",
+    "effective": "1966-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-linfield-irish-league-champions-1965-66",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League"
+    ],
+    "notes": "R-178: Linfield won the 1965-66 Irish League (27th title), 14-6-2, 68-23, 34 points, 2 ahead of Derry City and Glentoran (32 each); twelve clubs, 22 games, 553 goals. Sammy Pavis was top scorer with 28. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows, games 22 each; goals scored 553; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Linfield 14-6-2 68-23 34; 2 Derry City 15-2-5 61-33 32; 3 Glentoran 15-2-5 50-29 32; 4 Ballymena United 11-6-5 51-33 28; 5 Glenavon 11-3-8 62-38 25; 6 Coleraine 10-5-7 52-36 25; 7 Crusaders 9-3-10 49-47 21; 8 Portadown 7-3-12 43-53 17; 9 Distillery 5-6-11 39-52 16; 10 Ards 4-6-12 29-54 14; 11 Bangor 5-4-13 26-59 14; 12 Cliftonville 1-4-17 23-96 6."
+  },
+  {
+    "id": "press-1966-waterford-league-of-ireland-champions-1965-66",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-04-30",
+    "effective": "1966-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-waterford-league-of-ireland-champions-1965-66",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_League_of_Ireland"
+    ],
+    "notes": "R-178: Waterford won the 1965-66 League of Ireland (their first title), 16-4-2, 53-26, 36 points, 2 ahead of Shamrock Rovers (34); twelve clubs, 22 games, 433 goals (3.28 per match). Mick Lynch (Waterford) was top scorer with 17. The page marks its results table as needing a citation. (Source: the Wikipedia season page, table from RSSSF/the SPFL archive.) Full table (pos club W-D-L GF-GA Pts; checked in code before writing: 12 rows, games 22 each; goals scored 433; W+D+L = games for every row, 2W+D = points, goals for = goals against over the division, wins = losses, points descending).  1 Waterford 16-4-2 53-26 36; 2 Shamrock Rovers 15-4-3 59-23 34; 3 Bohemians 13-1-8 46-30 27; 4 Shelbourne 10-5-7 37-30 25; 5 Sligo Rovers 8-7-7 26-26 23; 6 Limerick 7-8-7 36-35 22; 7 Drumcondra 8-6-8 32-35 22; 8 Dundalk 9-3-10 32-35 21; 9 St Patrick's Athletic 9-2-11 35-43 20; 10 Cork Hibernians 6-3-13 30-51 15; 11 Cork Celtic 4-6-12 32-51 14; 12 Drogheda 1-3-18 15-48 5."
+  },
+  {
+    "id": "press-1966-welsh-cup-final-swansea-town-chester-1965-66",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-04-30",
+    "effective": "1966-04-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-welsh-cup-final-swansea-town-chester-1965-66",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Welsh_Cup"
+    ],
+    "notes": "R-178: 1965-66 Welsh Cup final: Swansea Town beat Chester after a replay. Printed: Swansea Town 3-0 Chester (Vetch Field, 9,614) and Chester 1-0 Swansea Town (Sealand Road, Chester, 6,346), then the replay at Sealand Road, Chester, printed Chester 1-2 Swansea Town (6,276). The sources print season labels only; the event date is a season placeholder."
+  }
+]
