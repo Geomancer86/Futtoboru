@@ -1,0 +1,74 @@
+[
+  {
+    "id": "dukla-prague",
+    "name": "Dukla Prague",
+    "fullName": "ATK Praha, later ÚDA Praha and Dukla Praha",
+    "founded": 1948,
+    "country": "czech-republic",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dukla_Prague"
+    ],
+    "notes": "R-173: the historic Czechoslovak army club (1948-1996), not the modern FK Dukla Prague. Founded 1948 as Armádní tělovýchovný klub (ATK) Praha, renamed ÚDA Praha in 1953 and Dukla Praha in 1956 in honour of those who fell at the Battle of Dukla Pass in 1944. Czechoslovak First League champions 1953, 1956, 1957-58, 1960-61 and 1961-62. Ground on the page: Stadion Juliska, Prague (18,000); the page does not say when the club began using it. Supplied six men to the 1962 World Cup squad of Czechoslovakia."
+  },
+  {
+    "id": "torpedo-moscow",
+    "name": "Torpedo Moscow",
+    "fullName": "FC Torpedo Moscow (AMO, ZIS)",
+    "founded": 1924,
+    "country": "russia",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Torpedo_Moscow"
+    ],
+    "notes": "R-173: founded 17 August 1924 (infobox) by the AMO automobile plant on the basis of the Proletarskaya Kuznitsa teams; AMO (1930-32), ZIS (1933-36), Torpedo from 1936; founder member of the Soviet B League after the Moscow League, promoted to the A League in 1938. USSR Cup winners 1949, 1952 and 1960; Soviet champions and Cup winners (the double) in 1960; runners-up in the league 1957 and 1961. The page names no pre-1962 ground. Supplied six men to the 1962 World Cup squad of the Soviet Union."
+  },
+  {
+    "id": "vasas-sc",
+    "name": "Vasas",
+    "fullName": "Vasas SC",
+    "founded": 1911,
+    "country": "hungary",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vasas_SC"
+    ],
+    "notes": "R-173: founded 16 March 1911 as Vas- és Fémmunkások Sport Clubja (1911-1925) by members of the Hungarian Union of Iron Workers, Budapest (13th district); Vasas SC from 1926 (Nemzeti Nehézipari Munkások Kinizsi SC 1943-44, Budapesti Vasas SC 1949-57). First entered the Nemzeti Bajnokság I in 1916-17. Hungarian champions 1957, 1960-61 and 1961-62; Magyar Kupa 1954-55; Mitropa Cup 1956, 1957 and 1962; European Cup semi-finalists 1957-58. Home matches at the Illovszky Rudolf Stadion from 1960. Supplied four men to the 1962 World Cup squad of Hungary."
+  },
+  {
+    "id": "ofk-belgrade",
+    "name": "OFK Belgrade",
+    "fullName": "OFK Beograd (BSK)",
+    "founded": 1911,
+    "country": "serbia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/OFK_Beograd"
+    ],
+    "notes": "R-173: founded 6 July 1911 as Beogradski sport klub (BSK; the infobox date is disputed because the article also says the club was founded in 1945 as Metalac and is considered the successor of BSK); first match 13 October 1911, 8-1 v Šumadija Kragujevac; BSK again in 1950; OFK Beograd from 1957 after merging with TSK Šumadija. Yugoslav champions (as BSK) 1931, 1933, 1935, 1936; Yugoslav Cup 1934, 1953, 1955 and 1961-62. The page names no pre-1962 ground. Supplied three men to the 1962 World Cup squad of Yugoslavia."
+  },
+  {
+    "id": "1-fc-koeln",
+    "name": "1. FC Köln",
+    "fullName": "1. Fußball-Club Köln 01/07",
+    "founded": 1948,
+    "country": "germany",
+    "origin": "merger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1._FC_K%C3%B6ln"
+    ],
+    "notes": "R-173: founded 13 February 1948 by the merger of Kölner BC 01 and SpVgg Sülz 07; Oberliga West from 1949-50, Oberliga West champions 1959-60, 1960-61, 1961-62 and 1962-63; German champions for the first time in 1962 (4-0 v 1. FC Nürnberg in the final). The page names no pre-1962 ground. Supplied four men to the 1962 World Cup squad of West Germany."
+  },
+  {
+    "id": "dynamo-kyiv",
+    "name": "Dynamo Kyiv",
+    "fullName": "Kyivan Proletarian Sport Society Dynamo",
+    "founded": 1927,
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Dynamo_Kyiv"
+    ],
+    "notes": "R-173: founded 13 May 1927 (the statute of the Kyivan Proletarian Sport Society Dynamo was registered), a branch of the all-Union Dynamo society; first match 1 July 1928 (2-1 loss in Bila Tserkva); Kyiv city champions 1928; Dynamo stadium opened 12 June 1933; founder member of the first Soviet Top League in 1936 (second). Soviet Cup winners 1954; league runners-up 1951 and 1960; Soviet champions in 1961, four points ahead of Torpedo Moscow, the first non-Moscow champions. Staged under russia (Soviet Union) as the staging pack has no Ukraine records. Supplied three men to the 1962 World Cup squad of the Soviet Union."
+  }
+]
