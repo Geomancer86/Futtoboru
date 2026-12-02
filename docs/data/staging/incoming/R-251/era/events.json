@@ -831,5 +831,3031 @@
    "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
   ],
   "notes": "R-251: 2000 Sydney Olympic men's football final standings: gold Cameroon (its first Olympic title), silver Spain, bronze Chile, fourth United States. Final attendance 104,098 at Stadium Australia (an Olympic football record)."
+ },
+ {
+  "id": "press-2000-1012-asian-cup-2000-group-a-iraq-thailand",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-12",
+  "effective": "2000-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iraq",
+    "thailand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1012-asian-cup-2000-group-a-iraq-thailand",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group A, 2000-10-12: Iraq 2-0 Thailand at Saida Municipal Stadium, Sidon. Att. 1,500. Ref. Toru Kamikawa (Japan). Goals: Chathir 27'; Mahmoud 60' (both Iraq as the score shows). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1012-asian-cup-2000-group-a-lebanon-iran",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-12",
+  "effective": "2000-10-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "lebanon",
+    "iran"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1012-asian-cup-2000-group-a-lebanon-iran",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group A, 2000-10-12: Lebanon 0-4 Iran at Sports City Stadium, Beirut. Att. 52,418. Ref. Lu Jun (China). Goals: Iran: Bagheri 19'; Estili 75', 87'; Daei 90+1'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1015-asian-cup-2000-group-a-iran-thailand",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-15",
+  "effective": "2000-10-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "thailand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1015-asian-cup-2000-group-a-iran-thailand",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group A, 2000-10-15: Iran 1-1 Thailand at Sports City Stadium, Beirut. Att. 17,000. Ref. Saad Kamil Al-Fadhli (Kuwait). Goals: Daei 73'; Sakesan 12' (sides not labelled on the page; home side named first). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1015-asian-cup-2000-group-a-lebanon-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-15",
+  "effective": "2000-10-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "lebanon",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1015-asian-cup-2000-group-a-lebanon-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group A, 2000-10-15: Lebanon 2-2 Iraq at Sports City Stadium, Beirut. Att. 25,000. Ref. Kim Young-Joo (South Korea). Goals: Chahrour 28'; Hojeij 76'; Jeayer 5', 22' (sides not labelled on the page; home side named first). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1018-asian-cup-2000-group-a-iran-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-18",
+  "effective": "2000-10-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1018-asian-cup-2000-group-a-iran-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group A, 2000-10-18: Iran 1-0 Iraq at Saida Municipal Stadium, Sidon. Att. 8,582. Ref. Omer Al-Mehannah (Saudi Arabia). Goals: Daei 77'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1018-asian-cup-2000-group-a-lebanon-thailand",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-18",
+  "effective": "2000-10-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "lebanon",
+    "thailand"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1018-asian-cup-2000-group-a-lebanon-thailand",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group A, 2000-10-18: Lebanon 1-1 Thailand at Sports City Stadium, Beirut. Att. 40,000. Ref. Lu Jun (China). Goals: Fernandes 83'; Sakesan 58' (sides not labelled on the page; home side named first). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1013-asian-cup-2000-group-b-south-korea-china",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-13",
+  "effective": "2000-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1013-asian-cup-2000-group-b-south-korea-china",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group B, 2000-10-13: South Korea 2-2 China at International Olympic Stadium, Tripoli. Att. 1,000. Ref. Omer Al-Mehannah (Saudi Arabia). Goals: South Korea: Lee Young-pyo 30', Noh Jung-yoon 58'. China: Ma Mingyu 35', Fan Zhiyi 66' (pen.). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1013-asian-cup-2000-group-b-kuwait-indonesia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-13",
+  "effective": "2000-10-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "kuwait",
+    "indonesia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1013-asian-cup-2000-group-b-kuwait-indonesia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group B, 2000-10-13: Kuwait 0-0 Indonesia at International Olympic Stadium, Tripoli. Att. 2,000. Ref. Tajaddin Fares (Syria). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1016-asian-cup-2000-group-b-china-indonesia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-16",
+  "effective": "2000-10-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "indonesia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1016-asian-cup-2000-group-b-china-indonesia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group B, 2000-10-16: China 4-0 Indonesia at International Olympic Stadium, Tripoli. Att. 2,000. Ref. Nabil Ayad (Lebanon). Goals: China: Li Ming 2', Shen Si 7' (pen.), Yang Chen 10', Qi Hong 90'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1016-asian-cup-2000-group-b-south-korea-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-16",
+  "effective": "2000-10-16",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1016-asian-cup-2000-group-b-south-korea-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group B, 2000-10-16: South Korea 0-1 Kuwait at International Olympic Stadium, Tripoli. Att. 7,000. Ref. Brian Hall (United States). Goals: Kuwait: Al-Huwaidi 43'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1019-asian-cup-2000-group-b-china-kuwait",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-19",
+  "effective": "2000-10-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "kuwait"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1019-asian-cup-2000-group-b-china-kuwait",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group B, 2000-10-19: China 0-0 Kuwait at International Olympic Stadium, Tripoli. Att. 5,000. Ref. Shamsul Maidin (Singapore). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1019-asian-cup-2000-group-b-south-korea-indonesia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-19",
+  "effective": "2000-10-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "indonesia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1019-asian-cup-2000-group-b-south-korea-indonesia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group B, 2000-10-19: South Korea 3-0 Indonesia at Sports City Stadium, Beirut. Att. 500. Ref. Toru Kamikawa (Japan). Goals: South Korea: Lee Dong-gook 30', 76', 90+1'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1014-asian-cup-2000-group-c-saudi-arabia-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-14",
+  "effective": "2000-10-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1014-asian-cup-2000-group-c-saudi-arabia-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group C, 2000-10-14: Saudi Arabia 1-4 Japan at Saida Municipal Stadium, Sidon. Att. 5,000. Ref. Ali Bujsaim (UAE). Goals: Saudi Arabia: Morioka 90+1' (own goal by a Japan player, as printed). Japan: Yanagisawa 26', Takahara 39', Nanami 54', Ono 90'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1014-asian-cup-2000-group-c-qatar-uzbekistan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-14",
+  "effective": "2000-10-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "qatar",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1014-asian-cup-2000-group-c-qatar-uzbekistan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group C, 2000-10-14: Qatar 1-1 Uzbekistan at Saida Municipal Stadium, Sidon. Att. 7,000. Ref. Mohd Nazri Abdullah (Malaysia). Goals: Gholam 61'; Qosimov 73' (sides not labelled on the page; home side named first). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1017-asian-cup-2000-group-c-japan-uzbekistan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-17",
+  "effective": "2000-10-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1017-asian-cup-2000-group-c-japan-uzbekistan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group C, 2000-10-17: Japan 8-1 Uzbekistan at Saida Municipal Stadium, Sidon. Att. 2,000. Ref. Shamsul Maidin (Singapore). Goals: Japan: Morishima 7', Nishizawa 14', 25', 49', Takahara 18', 20', 57', Kitajima 79'. Uzbekistan: Lushan 29'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1017-asian-cup-2000-group-c-saudi-arabia-qatar",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-17",
+  "effective": "2000-10-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1017-asian-cup-2000-group-c-saudi-arabia-qatar",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group C, 2000-10-17: Saudi Arabia 0-0 Qatar at Saida Municipal Stadium, Sidon. Att. 5,000. Ref. Tajaddin Fares (Syria). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1020-asian-cup-2000-group-c-saudi-arabia-uzbekistan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-20",
+  "effective": "2000-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "saudi-arabia",
+    "uzbekistan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1020-asian-cup-2000-group-c-saudi-arabia-uzbekistan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group C, 2000-10-20: Saudi Arabia 5-0 Uzbekistan at Saida Municipal Stadium, Sidon. Att. 2,000. Ref. Kim Young-Joo (South Korea). Goals: Saudi Arabia: Al-Otaibi 18', Al-Shalhoub 35', 78', 86', Al-Temyat 88'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1020-asian-cup-2000-group-c-japan-qatar",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-20",
+  "effective": "2000-10-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1020-asian-cup-2000-group-c-japan-qatar",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Group C, 2000-10-20: Japan 1-1 Qatar at Sports City Stadium, Beirut. Att. 1,000. Ref. Nabil Ayad (Lebanon). Goals: Japan: Nishizawa 61'. Qatar: Al-Obaidly 22'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1023-asian-cup-2000-quarter-final-iran-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-23",
+  "effective": "2000-10-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1023-asian-cup-2000-quarter-final-iran-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Quarter-final, 2000-10-23: Iran 1-2 South Korea at International Olympic Stadium, Tripoli. Att. 2,000. Ref. Ali Bujsaim (UAE). Goals: Iran: Bagheri 71'. South Korea: Kim Sang-sik 90', Lee Dong-gook 99' (golden goal). After extra time (golden goal as printed). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1023-asian-cup-2000-quarter-final-china-qatar",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-23",
+  "effective": "2000-10-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "qatar"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1023-asian-cup-2000-quarter-final-china-qatar",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Quarter-final, 2000-10-23: China 3-1 Qatar at Saida Municipal Stadium, Sidon. Att. 3,000. Ref. Mohd Nazri Abdullah (Malaysia). Goals: China: Li Ming 9', Qi Hong 38', Yang Chen 54'. Qatar: Al-Enazi 65'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1024-asian-cup-2000-quarter-final-japan-iraq",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-24",
+  "effective": "2000-10-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "iraq"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1024-asian-cup-2000-quarter-final-japan-iraq",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Quarter-final, 2000-10-24: Japan 4-1 Iraq at Sports City Stadium, Beirut. Att. 2,000. Ref. Tajaddin Fares (Syria). Goals: Japan: Nanami 8', 29', Takahara 11', Myojin 62'. Iraq: Obeid 4'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1024-asian-cup-2000-quarter-final-kuwait-saudi-arabia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-24",
+  "effective": "2000-10-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "kuwait",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1024-asian-cup-2000-quarter-final-kuwait-saudi-arabia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Quarter-final, 2000-10-24: Kuwait 2-3 Saudi Arabia at Sports City Stadium, Beirut. Att. 5,000. Ref. Brian Hall (United States). Goals: Kuwait: Bashar Abdullah 62', Al-Huwaidi 68'. Saudi Arabia: Al-Temyat 45+1' and 109' (golden goal), Al-Meshal 72'. After extra time (golden goal as printed). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1026-asian-cup-2000-semi-final-south-korea-saudi-arabia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-26",
+  "effective": "2000-10-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1026-asian-cup-2000-semi-final-south-korea-saudi-arabia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Semi-final, 2000-10-26: South Korea 1-2 Saudi Arabia at Sports City Stadium, Beirut. Att. 3,000. Ref. Saad Kamil Al-Fadhli (Kuwait). Goals: South Korea: Lee Dong-gook 90+1'. Saudi Arabia: Al-Meshal 76', 80'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1026-asian-cup-2000-semi-final-china-japan",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-26",
+  "effective": "2000-10-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1026-asian-cup-2000-semi-final-china-japan",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Semi-final, 2000-10-26: China 2-3 Japan at Sports City Stadium, Beirut. Att. 3,500. Ref. Shamsul Maidin (Singapore). Goals: China: Qi Hong 30', Yang Chen 48'. Japan: Fan Zhiyi 21' (own goal, as printed), Nishizawa 53', Myojin 61'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1029-asian-cup-2000-third-place-south-korea-china",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-29",
+  "effective": "2000-10-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "china"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1029-asian-cup-2000-third-place-south-korea-china",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Third place, 2000-10-29: South Korea 1-0 China at Sports City Stadium, Beirut. Att. 20,000. Ref. Nabil Ayad (Lebanon). Goals: South Korea: Lee Dong-gook 76'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1029-asian-cup-2000-final-japan-saudi-arabia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-29",
+  "effective": "2000-10-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1029-asian-cup-2000-final-japan-saudi-arabia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (12-29 Oct 2000), Final, 2000-10-29: Japan 1-0 Saudi Arabia at Sports City Stadium, Beirut. Att. 47,400. Ref. Ali Bujsaim (UAE). Goals: Japan: Mochizuki 30'. Japan's second Asian Cup title. The tournament page prints no line-ups for the final (gap). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-1029-asian-cup-2000-final-table-and-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-10-29",
+  "effective": "2000-10-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "saudi-arabia",
+    "south-korea",
+    "china",
+    "lebanon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-1029-asian-cup-2000-final-table-and-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_AFC_Asian_Cup"
+  ],
+  "notes": "R-251: 2000 AFC Asian Cup in Lebanon (Beirut, Sidon, Tripoli; 12-29 Oct 2000): champions Japan (second title), runners-up Saudi Arabia, third South Korea, fourth China. Group tables computed from the staged matches at 3 points a win (agree with the printed ones; Group B China and Kuwait level on 5 points): Group A: Iran 3 2 1 0 6-1 7; Iraq 3 1 1 1 4-3 4; Thailand 3 0 2 1 2-4 2; Lebanon 3 0 2 1 3-7 2 Group B: China 3 1 2 0 6-2 5; Kuwait 3 1 2 0 1-0 5; South Korea 3 1 1 1 5-3 4; Indonesia 3 0 1 2 0-7 1 Group C: Japan 3 2 1 0 13-3 7; Saudi Arabia 3 1 1 1 6-4 4; Qatar 3 0 3 0 2-2 3; Uzbekistan 3 0 1 2 2-14 1 (columns P W D L GF-GA Pts). Third-placed teams: South Korea and Qatar advanced, Thailand eliminated."
+ },
+ {
+  "id": "press-2000-0122-afcon-2000-group-a-ghana-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-22",
+  "effective": "2000-01-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0122-afcon-2000-group-a-ghana-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group A, 2000-01-22: Ghana 1-1 Cameroon at Accra Sports Stadium, Accra. Att. 45,000. Ref. Ali Bujsaim (UAE). Goals: Ghana: Ayew 57'. Cameroon: Foe 19'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0124-afcon-2000-group-a-ivory-coast-togo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-24",
+  "effective": "2000-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ivory-coast",
+    "togo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0124-afcon-2000-group-a-ivory-coast-togo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group A, 2000-01-24: Ivory Coast 1-1 Togo at Accra Sports Stadium, Accra. Att. 13,000. Ref. Tessema Hailemalak (Ethiopia). Goals: Ivory Coast: Guel 38' (pen.). Togo: Ouadja 62'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0127-afcon-2000-group-a-ghana-togo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-27",
+  "effective": "2000-01-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "togo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0127-afcon-2000-group-a-ghana-togo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group A, 2000-01-27: Ghana 2-0 Togo at Accra Sports Stadium, Accra. Att. 30,000. Ref. Abderrahim Al-Arjoune (Morocco). Goals: Ghana: Ayew 28', Addo 37'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0128-afcon-2000-group-a-cameroon-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-28",
+  "effective": "2000-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0128-afcon-2000-group-a-cameroon-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group A, 2000-01-28: Cameroon 3-0 Ivory Coast at Accra Sports Stadium, Accra. Att. 5,000. Ref. Mourad Daami (Tunisia). Goals: Cameroon: Kalla 29', Eto'o 45', M'Boma 90'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0131-afcon-2000-group-a-ghana-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-31",
+  "effective": "2000-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "ghana",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0131-afcon-2000-group-a-ghana-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group A, 2000-01-31: Ghana 0-2 Ivory Coast at Accra Sports Stadium, Accra. Att. 40,000. Ref. Gamal Al-Ghandour (Egypt). Goals: Ivory Coast: Kalou 45', Sie 84'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0131-afcon-2000-group-a-cameroon-togo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-31",
+  "effective": "2000-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "togo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0131-afcon-2000-group-a-cameroon-togo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group A, 2000-01-31: Cameroon 0-1 Togo at Baba Yara Stadium, Kumasi. Att. 2,000. Ref. Olufunmi Olaniyan (Nigeria). Goals: Togo: Tchangai 18'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0123-afcon-2000-group-b-south-africa-gabon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-23",
+  "effective": "2000-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "gabon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0123-afcon-2000-group-b-south-africa-gabon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group B, 2000-01-23: South Africa 3-1 Gabon at Baba Yara Stadium, Kumasi. Att. 20,000. Ref. Gamal Al-Ghandour (Egypt). Goals: South Africa: Ngobe 43', Bartlett 55', 78'. Gabon: Nzigou 21'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0124-afcon-2000-group-b-dr-congo-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-24",
+  "effective": "2000-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0124-afcon-2000-group-b-dr-congo-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group B, 2000-01-24: DR Congo 0-0 Algeria at Baba Yara Stadium, Kumasi. Att. 7,000. Ref. Manuel Duarte (Cape Verde). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0127-afcon-2000-group-b-south-africa-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-27",
+  "effective": "2000-01-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0127-afcon-2000-group-b-south-africa-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group B, 2000-01-27: South Africa 1-0 DR Congo at Baba Yara Stadium, Kumasi. Att. 3,500. Ref. Olufunmi Olaniyan (Nigeria). Goals: South Africa: Bartlett 44'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0129-afcon-2000-group-b-algeria-gabon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-29",
+  "effective": "2000-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "gabon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0129-afcon-2000-group-b-algeria-gabon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group B, 2000-01-29: Algeria 3-1 Gabon at Baba Yara Stadium, Kumasi. Att. 5,000. Ref. Isaak Abdulkadir (Tanzania). Goals: Algeria: Ghazi 12', Tasfaout 41', Dziri 89'. Gabon: Mbanangoye 89'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0202-afcon-2000-group-b-south-africa-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-02",
+  "effective": "2000-02-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0202-afcon-2000-group-b-south-africa-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group B, 2000-02-02: South Africa 1-1 Algeria at Baba Yara Stadium, Kumasi. Att. 2,000. Ref. Tessema Hailemalak (Ethiopia). Goals: South Africa: Bartlett 2'. Algeria: Moussouni 53'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0202-afcon-2000-group-b-dr-congo-gabon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-02",
+  "effective": "2000-02-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "gabon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0202-afcon-2000-group-b-dr-congo-gabon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group B, 2000-02-02: DR Congo 0-0 Gabon at Accra Sports Stadium, Accra. Att. 2,000. Ref. Abderrahim Al-Arjoune (Morocco). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0123-afcon-2000-group-c-egypt-zambia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-23",
+  "effective": "2000-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0123-afcon-2000-group-c-egypt-zambia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group C, 2000-01-23: Egypt 2-0 Zambia at Sani Abacha Stadium, Kano. Att. 18,000. Ref. Coffi Codjia (Benin). Goals: Egypt: Radwan 37', H. Hassan 50'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0125-afcon-2000-group-c-burkina-faso-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-25",
+  "effective": "2000-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0125-afcon-2000-group-c-burkina-faso-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group C, 2000-01-25: Burkina Faso 1-3 Senegal at Sani Abacha Stadium, Kano. Att. 12,000. Ref. Abdel Hakim Shelmani (Libya). Goals: Burkina Faso: Sanou 65'. Senegal: Camara 4', Sarr 45', Keita 86'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0128-afcon-2000-group-c-egypt-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-28",
+  "effective": "2000-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0128-afcon-2000-group-c-egypt-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group C, 2000-01-28: Egypt 1-0 Senegal at Sani Abacha Stadium, Kano. Att. 30,000. Ref. Petros Mathabela (South Africa). Goals: Egypt: H. Hassan 39'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0129-afcon-2000-group-c-zambia-burkina-faso",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-29",
+  "effective": "2000-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "burkina-faso"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0129-afcon-2000-group-c-zambia-burkina-faso",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group C, 2000-01-29: Zambia 1-1 Burkina Faso at Sani Abacha Stadium, Kano. Att. 5,000. Ref. Abdel Hakim Shelmani (Libya). Goals: Zambia: Lota 16'. Burkina Faso: Ouedraogo 90'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0201-afcon-2000-group-c-egypt-burkina-faso",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-01",
+  "effective": "2000-02-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "burkina-faso"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0201-afcon-2000-group-c-egypt-burkina-faso",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group C, 2000-02-01: Egypt 4-2 Burkina Faso at Sani Abacha Stadium, Kano. Att. 17,000. Ref. Pierre Mounguegui (Gabon). Goals: Egypt: Salah Hosny 30', H. Hassan 75' (pen.), Ramzy 85', Ali 90'. Burkina Faso: Koudou 10', Sanou 24'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0201-afcon-2000-group-c-zambia-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-01",
+  "effective": "2000-02-01",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0201-afcon-2000-group-c-zambia-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group C, 2000-02-01: Zambia 2-2 Senegal at National Stadium, Lagos. Att. 2,000. Ref. Alex Quartey (Ghana). Goals: Zambia: Chilembe 52', Bwalya 87' (pen.). Senegal: Camara 47', M'Baye 80'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0123-afcon-2000-group-d-nigeria-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-23",
+  "effective": "2000-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0123-afcon-2000-group-d-nigeria-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group D, 2000-01-23: Nigeria 4-2 Tunisia at National Stadium, Lagos. Att. 80,000. Ref. Alain Sars (France). Goals: Nigeria: Okocha 28', 58', Ikpeba 71', 77'. Tunisia: Sellimi 49', Baya 90'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0125-afcon-2000-group-d-morocco-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-25",
+  "effective": "2000-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0125-afcon-2000-group-d-morocco-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group D, 2000-01-25: Morocco 1-0 Congo at National Stadium, Lagos. Att. 8,000. Ref. Alex Quartey (Ghana). Goals: Morocco: Bassir 85'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0128-afcon-2000-group-d-nigeria-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-28",
+  "effective": "2000-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0128-afcon-2000-group-d-nigeria-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group D, 2000-01-28: Nigeria 0-0 Congo at National Stadium, Lagos. Att. 60,000. Ref. Felix Tangawarima (Zimbabwe). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0129-afcon-2000-group-d-tunisia-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-01-29",
+  "effective": "2000-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0129-afcon-2000-group-d-tunisia-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group D, 2000-01-29: Tunisia 0-0 Morocco at National Stadium, Lagos. Att. 5,000. Ref. Falla N'Doye (Senegal). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0203-afcon-2000-group-d-nigeria-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-03",
+  "effective": "2000-02-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0203-afcon-2000-group-d-nigeria-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group D, 2000-02-03: Nigeria 2-0 Morocco at National Stadium, Lagos. Att. 60,000. Ref. Coffi Codjia (Benin). Goals: Nigeria: George 28', Aghahowa 81'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0203-afcon-2000-group-d-tunisia-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-03",
+  "effective": "2000-02-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "tunisia",
+    "republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0203-afcon-2000-group-d-tunisia-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Group D, 2000-02-03: Tunisia 1-0 Congo at Sani Abacha Stadium, Kano. Att. 12,000. Ref. Ali Bujsaim (UAE). Goals: Tunisia: Jaidi 18'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0206-afcon-2000-quarter-final-cameroon-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-06",
+  "effective": "2000-02-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0206-afcon-2000-quarter-final-cameroon-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Quarter-final, 2000-02-06: Cameroon 2-1 Algeria at Accra Sports Stadium, Accra. Att. 15,000. Ref. Falla N'Doye (Senegal). Goals: Cameroon: Eto'o 7', Foe 24'. Algeria: Tasfaout 79'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0206-afcon-2000-quarter-final-south-africa-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-06",
+  "effective": "2000-02-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0206-afcon-2000-quarter-final-south-africa-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Quarter-final, 2000-02-06: South Africa 1-0 Ghana at Baba Yara Stadium, Kumasi. Att. 40,000. Ref. Mourad Daami (Tunisia). Goals: South Africa: Nomvethe 42'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0207-afcon-2000-quarter-final-egypt-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-07",
+  "effective": "2000-02-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0207-afcon-2000-quarter-final-egypt-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Quarter-final, 2000-02-07: Egypt 0-1 Tunisia at Sani Abacha Stadium, Kano. Att. 12,000. Ref. Alain Sars (France). Goals: Tunisia: Badra 22' (pen.). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0207-afcon-2000-quarter-final-nigeria-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-07",
+  "effective": "2000-02-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0207-afcon-2000-quarter-final-nigeria-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Quarter-final, 2000-02-07: Nigeria 2-1 Senegal at National Stadium, Lagos. Att. 60,000. Ref. Felix Tangawarima (Zimbabwe). Goals: Nigeria: Aghahowa 85', 92'. Senegal: Fadiga 7'. After extra time (2-1 a.e.t. as printed). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0210-afcon-2000-semi-final-nigeria-south-africa",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-10",
+  "effective": "2000-02-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "south-africa"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0210-afcon-2000-semi-final-nigeria-south-africa",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Semi-final, 2000-02-10: Nigeria 2-0 South Africa at National Stadium, Lagos. Att. 60,000. Ref. Gamal Al-Ghandour (Egypt). Goals: Nigeria: Babangida 1', 34'. Kick-off 16:30 as printed (the read of this match was partial; score and teams from the bracket). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0210-afcon-2000-semi-final-cameroon-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-10",
+  "effective": "2000-02-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0210-afcon-2000-semi-final-cameroon-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Semi-final, 2000-02-10: Cameroon 3-0 Tunisia at Accra Sports Stadium, Accra. Att. 6,000. Ref. Ali Bujsaim (UAE). Goals: Cameroon: M'Boma 49', 85'; Eto'o 81'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0212-afcon-2000-third-place-south-africa-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-12",
+  "effective": "2000-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0212-afcon-2000-third-place-south-africa-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Third place, 2000-02-12: South Africa 2-2 Tunisia at Accra Sports Stadium, Accra. Att. 1,000. Ref. Coffi Codjia (Benin). Goals: South Africa: Bartlett 11', Nomvethe 62'. Tunisia: Zitouni 27', 89'. After extra time; South Africa won 4-3 on penalties (South Africa: Bartlett missed, Mkhalele scored, Ndlanya missed, Tinkler scored, Moshoeu scored, Bapela scored; Tunisia: Chihi missed, Jaziri missed, Gabsi scored, Boukadida scored, Badra scored, Zitouni missed). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0213-afcon-2000-final-nigeria-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-13",
+  "effective": "2000-02-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0213-afcon-2000-final-nigeria-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations in Ghana and Nigeria (22 Jan-13 Feb 2000), Final, 2000-02-13: Nigeria 2-2 Cameroon at National Stadium, Lagos. Att. 60,000. Ref. Mourad Daami (Tunisia). Goals: Nigeria: Chukwu 45', Okocha 47'. Cameroon: Eto'o 26', M'Boma 31'. After extra time; Cameroon won 4-3 on penalties (Nigeria: Okocha scored, Okpara scored, Kanu missed, Ikpeba missed, Oliseh scored; Cameroon: M'Boma scored, Wome scored, Geremi scored, Foe missed, Song scored). Cameroon's third title; best player Lauren; top scorer Shaun Bartlett (South Africa), 5 goals. Line-ups not in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0213-afcon-2000-final-table-and-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-13",
+  "effective": "2000-02-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "nigeria",
+    "south-africa",
+    "tunisia",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0213-afcon-2000-final-table-and-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2000 African Cup of Nations (co-hosted by Ghana and Nigeria, 22 Jan-13 Feb 2000, 16 teams, 32 matches, 73 goals), final ranking: 1 Cameroon (third title), 2 Nigeria, 3 South Africa, 4 Tunisia. Group tables as computed from the staged matches at 3 points a win (agree with the printed ones; in Group A all four teams ended on 4 points): Group A: Cameroon 3 1 1 1 4-2 4; Ghana 3 1 1 1 3-3 4; Ivory Coast 3 1 1 1 3-4 4; Togo 3 1 1 1 2-3 4 Group B: South Africa 3 2 1 0 5-2 7; Algeria 3 1 2 0 4-2 5; DR Congo 3 0 2 1 0-1 2; Gabon 3 0 1 2 2-6 1 Group C: Egypt 3 3 0 0 7-2 9; Senegal 3 1 1 1 5-4 4; Zambia 3 0 2 1 3-5 2; Burkina Faso 3 0 1 2 4-8 1 Group D: Nigeria 3 2 1 0 6-2 7; Tunisia 3 1 1 1 3-4 4; Morocco 3 1 1 1 1-2 4; Congo 3 0 1 2 0-2 1 (columns P W D L GF-GA Pts). Hosts replaced Zimbabwe (sidelined 8 Feb 1999); Cameroon qualified for the 2001 Confederations Cup."
+ },
+ {
+  "id": "press-2002-0119-afcon-2002-group-a-mali-liberia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-19",
+  "effective": "2002-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mali",
+    "liberia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0119-afcon-2002-group-a-mali-liberia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group A, 2002-01-19: Mali 1-1 Liberia at Stade du 26 Mars, Bamako. Att. 50,000. Ref. Abdel Hakim Shelmani (Libya). Goals: Mali: Keita 87'. Liberia: Weah 45'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0121-afcon-2002-group-a-algeria-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-21",
+  "effective": "2002-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "algeria",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0121-afcon-2002-group-a-algeria-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group A, 2002-01-21: Algeria 0-1 Nigeria at Stade du 26 Mars, Bamako. Att. 10,000. Ref. Felix Tangawarima (Zimbabwe). Goals: Nigeria: Aghahowa 43'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0124-afcon-2002-group-a-mali-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-24",
+  "effective": "2002-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mali",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0124-afcon-2002-group-a-mali-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group A, 2002-01-24: Mali 0-0 Nigeria at Stade du 26 Mars, Bamako. Att. 50,000. Ref. Alex Quartey (Ghana). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0125-afcon-2002-group-a-liberia-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-25",
+  "effective": "2002-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "liberia",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0125-afcon-2002-group-a-liberia-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group A, 2002-01-25: Liberia 2-2 Algeria at Stade du 26 Mars, Bamako. Att. 4,000. Ref. Evehe Divine (Cameroon). Goals: Liberia: Daye 7', K. Sebwe 72'. Algeria: Akrour 45', Kraouche 90+1'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0128-afcon-2002-group-a-mali-algeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-28",
+  "effective": "2002-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mali",
+    "algeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0128-afcon-2002-group-a-mali-algeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group A, 2002-01-28: Mali 2-0 Algeria at Stade du 26 Mars, Bamako. Att. 50,000. Ref. Lim Kee Chong (Mauritius). Goals: Mali: Bagayoko 18', Toure 24'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0128-afcon-2002-group-a-liberia-nigeria",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-28",
+  "effective": "2002-01-28",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "liberia",
+    "nigeria"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0128-afcon-2002-group-a-liberia-nigeria",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group A, 2002-01-28: Liberia 0-1 Nigeria at Stade Barema Bocoum, Mopti. Att. 9,000. Ref. Falla Ndoye (Senegal). Goals: Nigeria: Aghahowa 63'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0120-afcon-2002-group-b-south-africa-burkina-faso",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-20",
+  "effective": "2002-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "burkina-faso"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0120-afcon-2002-group-b-south-africa-burkina-faso",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group B, 2002-01-20: South Africa 0-0 Burkina Faso at Stade Amare Daou, Segou. Att. 12,000. Ref. Falla Ndoye (Senegal). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0121-afcon-2002-group-b-morocco-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-21",
+  "effective": "2002-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "morocco",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0121-afcon-2002-group-b-morocco-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group B, 2002-01-21: Morocco 0-0 Ghana at Stade Amare Daou, Segou. Att. 4,000. Ref. Domenico Messina (Italy). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0124-afcon-2002-group-b-south-africa-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-24",
+  "effective": "2002-01-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0124-afcon-2002-group-b-south-africa-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group B, 2002-01-24: South Africa 0-0 Ghana at Stade Amare Daou, Segou. Att. 5,000. Ref. Mourad Daami (Tunisia). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0126-afcon-2002-group-b-burkina-faso-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-26",
+  "effective": "2002-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0126-afcon-2002-group-b-burkina-faso-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group B, 2002-01-26: Burkina Faso 1-2 Morocco at Stade Amare Daou, Segou. Att. 6,000. Ref. Lim Kee Chong (Mauritius). Goals: Burkina Faso: Dagano 58'. Morocco: Zerouali 23', 85'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0130-afcon-2002-group-b-south-africa-morocco",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-30",
+  "effective": "2002-01-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "morocco"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0130-afcon-2002-group-b-south-africa-morocco",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group B, 2002-01-30: South Africa 3-1 Morocco at Stade Amare Daou, Segou. Att. 3,000. Ref. Gamal Al-Ghandour (Egypt). Goals: South Africa: Zuma 42', Mngomeni 48', Nomvethe 51'. Morocco: Benmahmoud 77' (pen.). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0130-afcon-2002-group-b-burkina-faso-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-30",
+  "effective": "2002-01-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "burkina-faso",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0130-afcon-2002-group-b-burkina-faso-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group B, 2002-01-30: Burkina Faso 1-2 Ghana at Stade Barema Bocoum, Mopti. Att. 15,000. Ref. Chukwudi Chukwujekwu (Nigeria). Goals: Burkina Faso: A. Toure 81'. Ghana: Boakye 90', 90+2'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0120-afcon-2002-group-c-cameroon-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-20",
+  "effective": "2002-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0120-afcon-2002-group-c-cameroon-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group C, 2002-01-20: Cameroon 1-0 DR Congo at Stade Babemba Traore, Sikasso. Att. 15,000. Ref. Coffi Codjia (Benin). Goals: Cameroon: Mboma 40'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0121-afcon-2002-group-c-togo-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-21",
+  "effective": "2002-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "togo",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0121-afcon-2002-group-c-togo-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group C, 2002-01-21: Togo 0-0 Ivory Coast at Stade Babemba Traore, Sikasso. Att. 15,000. Ref. Chukwudi Chukwujekwu (Nigeria). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0125-afcon-2002-group-c-cameroon-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-25",
+  "effective": "2002-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0125-afcon-2002-group-c-cameroon-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group C, 2002-01-25: Cameroon 1-0 Ivory Coast at Stade Babemba Traore, Sikasso. Att. 15,000. Ref. Gamal Al-Ghandour (Egypt). Goals: Cameroon: Mboma 85'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0126-afcon-2002-group-c-dr-congo-togo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-26",
+  "effective": "2002-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "togo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0126-afcon-2002-group-c-dr-congo-togo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group C, 2002-01-26: DR Congo 0-0 Togo at Stade Babemba Traore, Sikasso. Att. 7,000. Ref. Hailemalak Tessema (Ethiopia). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0129-afcon-2002-group-c-cameroon-togo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-29",
+  "effective": "2002-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "togo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0129-afcon-2002-group-c-cameroon-togo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group C, 2002-01-29: Cameroon 3-0 Togo at Stade Babemba Traore, Sikasso. Att. 6,000. Ref. Petros Mathabela (South Africa). Goals: Cameroon: Mettomo 52', Eto'o 80', Olembe 89'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0129-afcon-2002-group-c-dr-congo-ivory-coast",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-29",
+  "effective": "2002-01-29",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "democratic-republic-of-the-congo",
+    "ivory-coast"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0129-afcon-2002-group-c-dr-congo-ivory-coast",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group C, 2002-01-29: DR Congo 3-1 Ivory Coast at Stade Abdoulaye Makoro Cissoko, Kayes. Att. 12,000. Ref. Felix Tangawarima (Zimbabwe). Goals: DR Congo: Yuvuladio 28', Nonda 66', Kimoto 81' (pen.). Ivory Coast: Toure 86'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0120-afcon-2002-group-d-egypt-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-20",
+  "effective": "2002-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0120-afcon-2002-group-d-egypt-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group D, 2002-01-20: Egypt 0-1 Senegal at Stade Modibo Keita, Bamako. Att. 20,000. Ref. Mohamed Guezzaz (Morocco). Goals: Senegal: Diatta 82'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0121-afcon-2002-group-d-zambia-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-21",
+  "effective": "2002-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "zambia",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0121-afcon-2002-group-d-zambia-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group D, 2002-01-21: Zambia 0-0 Tunisia at Stade Modibo Keita, Bamako. Att. 6,000. Ref. Koman Coulibaly (Mali). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0125-afcon-2002-group-d-egypt-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-25",
+  "effective": "2002-01-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0125-afcon-2002-group-d-egypt-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group D, 2002-01-25: Egypt 1-0 Tunisia at Stade Modibo Keita, Bamako. Att. 3,000. Ref. Arturo Dauden Ibanez (Spain). Goals: Egypt: Emam 23'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0126-afcon-2002-group-d-senegal-zambia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-26",
+  "effective": "2002-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0126-afcon-2002-group-d-senegal-zambia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group D, 2002-01-26: Senegal 1-0 Zambia at Stade Modibo Keita, Bamako. Att. 20,000. Ref. Abdel Hakim Shelmani (Libya). Goals: Senegal: Camara 90'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0131-afcon-2002-group-d-egypt-zambia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-31",
+  "effective": "2002-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "egypt",
+    "zambia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0131-afcon-2002-group-d-egypt-zambia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group D, 2002-01-31: Egypt 2-1 Zambia at Stade Modibo Keita, Bamako. Att. 10,000. Ref. Coffi Codjia (Benin). Goals: Egypt: Mido 35', Emam 53'. Zambia: Kampamba 89'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0131-afcon-2002-group-d-senegal-tunisia",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-31",
+  "effective": "2002-01-31",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "tunisia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0131-afcon-2002-group-d-senegal-tunisia",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Group D, 2002-01-31: Senegal 0-0 Tunisia at Stade Abdoulaye Nakoro Cissoko, Kayes. Att. 8,000. Ref. Domenico Messina (Italy). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0203-afcon-2002-quarter-final-south-africa-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-02-03",
+  "effective": "2002-02-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-africa",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0203-afcon-2002-quarter-final-south-africa-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Quarter-final, 2002-02-03: South Africa 0-2 Mali at Stade Abdoulaye Nakoro Cissoko, Kayes. Att. 15,000. Ref. Arturo Dauden Ibanez (Spain). Goals: Mali: Toure 60', Dr. Coulibaly 90+2'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0203-afcon-2002-quarter-final-nigeria-ghana",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-02-03",
+  "effective": "2002-02-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "ghana"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0203-afcon-2002-quarter-final-nigeria-ghana",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Quarter-final, 2002-02-03: Nigeria 1-0 Ghana at Stade du 26 Mars, Bamako. Att. 25,000. Ref. Mohamed Guezzaz (Morocco). Goals: Nigeria: Lawal 80'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0204-afcon-2002-quarter-final-cameroon-egypt",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-02-04",
+  "effective": "2002-02-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "egypt"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0204-afcon-2002-quarter-final-cameroon-egypt",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Quarter-final, 2002-02-04: Cameroon 1-0 Egypt at Stade Babemba Traore, Sikasso. Att. 15,000. Ref. Mourad Daami (Tunisia). Goals: Cameroon: Mboma 62'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0204-afcon-2002-quarter-final-senegal-dr-congo",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-02-04",
+  "effective": "2002-02-04",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "democratic-republic-of-the-congo"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0204-afcon-2002-quarter-final-senegal-dr-congo",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Quarter-final, 2002-02-04: Senegal 2-0 DR Congo at Stade Modibo Keita, Bamako. Att. 25,000. Ref. Domenico Messina (Italy). Goals: Senegal: Diao 30', Diouf 86'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0207-afcon-2002-semi-final-nigeria-senegal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-02-07",
+  "effective": "2002-02-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "senegal"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0207-afcon-2002-semi-final-nigeria-senegal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Semi-final, 2002-02-07: Nigeria 1-2 Senegal at Stade Modibo Keita, Bamako. Att. 20,000. Ref. Coffi Codjia (Benin). Goals: Nigeria: Aghahowa 88'. Senegal: Bouba Diop 54', Diao 97'. After extra time (a.e.t. as printed). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0207-afcon-2002-semi-final-mali-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-02-07",
+  "effective": "2002-02-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mali",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0207-afcon-2002-semi-final-mali-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Semi-final, 2002-02-07: Mali 0-3 Cameroon at Stade du 26 Mars, Bamako. Att. 55,000. Ref. Lim Kee Chong (Mauritius). Goals: Cameroon: Olembe 39', 45+1'; Foe 84'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0209-afcon-2002-third-place-nigeria-mali",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-02-09",
+  "effective": "2002-02-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "nigeria",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0209-afcon-2002-third-place-nigeria-mali",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Third place, 2002-02-09: Nigeria 1-0 Mali at Stade Barema Bocoum, Mopti. Att. 15,000. Ref. Abdel Hakim Shelmani (Libya). Goals: Nigeria: Yakubu 29'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0210-afcon-2002-final-senegal-cameroon",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-02-10",
+  "effective": "2002-02-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "senegal",
+    "cameroon"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0210-afcon-2002-final-senegal-cameroon",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations",
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002), Final, 2002-02-10: Senegal 0-0 Cameroon at Stade du 26 Mars, Bamako. Att. 50,000. Ref. Gamal Al-Ghandour (Egypt). Goals: none. After extra time; Cameroon won 3-2 on penalties (as the final page lists them: Coly SEN scored, Wome CMR missed, Fadiga SEN scored, Suffo CMR scored, Faye SEN missed, Lauren CMR scored, Diouf SEN missed, Geremi CMR scored, Cisse SEN missed, Song CMR missed). Kick-off 15:00 and the date 10 Feb per the tournament page (the final page's infobox says 10 Feb, its match section says 13 Feb: inconsistent). Senegal XI (manager Bruno Metsu): Tony Sylva; Ferdinand Coly; Lamine Diatta; Papa Bouba Diop (off 91'); Omar Daf; Makhtar N'Diaye (off 46'); Aliou Cisse (captain); Salif Diao; El Hadji Diouf; Henri Camara (off 106'); Khalilou Fadiga; substitutes Moussa N'Diaye 46', Amdy Faye 91', Souleymane Camara 106'. Cameroon XI (manager Winfried Schaefer): Alioum Boukar; Lauren; Raymond Kalla; Rigobert Song (captain); Bill Tchato; Marc-Vivien Foe; Geremi; Pierre Wome; Salomon Olembe; Samuel Eto'o; Pius N'Diefi (off 104'); substitute Patrick Suffo 104'. Yellow cards: Senegal H. Camara 88', Diouf 90', Coly 95'; Cameroon Foe 23', Tchato 60', Eto'o 62'. The page labels the XIs the other way round at one point (an error on the page; names assigned by manager). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0210-afcon-2002-final-table-and-standings",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-02-10",
+  "effective": "2002-02-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cameroon",
+    "senegal",
+    "nigeria",
+    "mali"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0210-afcon-2002-final-table-and-standings",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations"
+  ],
+  "notes": "R-251: 2002 African Cup of Nations in Mali (19 Jan-10 Feb 2002; Bamako, Kayes, Mopti, Segou, Sikasso), ranking: 1 Cameroon (fourth title, retained), 2 Senegal, 3 Nigeria, 4 Mali. Top scorers 3 goals each: Patrick Mboma, Salomon Olembe (Cameroon), Julius Aghahowa (Nigeria). Group tables computed from the staged matches at 3 points a win (agree with the printed ones): Group A: Nigeria 3 2 1 0 2-0 7; Mali 3 1 2 0 3-1 5; Liberia 3 0 2 1 3-4 2; Algeria 3 0 1 2 2-5 1 Group B: South Africa 3 1 2 0 3-1 5; Ghana 3 1 2 0 2-1 5; Morocco 3 1 1 1 3-4 4; Burkina Faso 3 0 1 2 2-4 1 Group C: Cameroon 3 3 0 0 5-0 9; DR Congo 3 1 1 1 3-2 4; Togo 3 0 2 1 0-3 2; Ivory Coast 3 0 1 2 1-4 1 Group D: Senegal 3 2 1 0 2-0 7; Egypt 3 2 0 1 3-2 6; Tunisia 3 0 2 1 0-1 2; Zambia 3 0 1 2 1-3 1 (columns P W D L GF-GA Pts)."
+ },
+ {
+  "id": "press-2000-0214-gold-cup-2000-group-a-jamaica-honduras",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-14",
+  "effective": "2000-02-14",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "jamaica",
+    "honduras"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0214-gold-cup-2000-group-a-jamaica-honduras",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2000 CONCACAF Gold Cup in the United States (12-27 Feb 2000), Group A, 2000-02-14: Jamaica 0-2 Honduras at Orange Bowl, Miami. Att. 50,164. Ref. Mario Sanchez Yanten (Chile). Goals: Honduras: Pavon 51' (pen.), Caballero 84'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0212-gold-cup-2000-group-b-united-states-haiti",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-12",
+  "effective": "2000-02-12",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "haiti"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0212-gold-cup-2000-group-b-united-states-haiti",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2000 CONCACAF Gold Cup in the United States (12-27 Feb 2000), Group B, 2000-02-12: United States 3-0 Haiti at Orange Bowl, Miami. Att. 49,591. Ref. Olger Mejias (Costa Rica). Goals: United States: Kirovski 18', Wynalda 55' (pen.), Jones 89'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0213-gold-cup-2000-group-c-mexico-trinidad-and-tobago",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-13",
+  "effective": "2000-02-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0213-gold-cup-2000-group-c-mexico-trinidad-and-tobago",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2000 CONCACAF Gold Cup in the United States (12-27 Feb 2000), Group C, 2000-02-13: Mexico 4-0 Trinidad and Tobago at Qualcomm Stadium, San Diego. Att. 22,131. Ref. Rafael Rodriguez (El Salvador). Goals: Mexico: Marquez 36', Hernandez 52', Palencia 85'. Shurland David 75' (own goal, as printed). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0215-gold-cup-2000-group-c-trinidad-and-tobago-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-15",
+  "effective": "2000-02-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "trinidad-and-tobago",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0215-gold-cup-2000-group-c-trinidad-and-tobago-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2000 CONCACAF Gold Cup in the United States (12-27 Feb 2000), Group C, 2000-02-15: Trinidad and Tobago 4-2 Guatemala at Los Angeles Memorial Coliseum. Att. 23,621. Ref. Kim Young-Joo (South Korea). Goals: Trinidad and Tobago: Latapy 26', Dwarika 36', Nakhid 52', Yorke 83'. Guatemala: Plata 30', Ramirez 47'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0217-gold-cup-2000-group-c-guatemala-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-17",
+  "effective": "2000-02-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guatemala",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0217-gold-cup-2000-group-c-guatemala-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2000 CONCACAF Gold Cup in the United States (12-27 Feb 2000), Group C, 2000-02-17: Guatemala 1-1 Mexico at Los Angeles Memorial Coliseum. Att. 54,246. Ref. Gustavo Mendez (Uruguay). Goals: Guatemala: Miranda 28'. Mexico: Mora 26'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0213-gold-cup-2000-group-d-costa-rica-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-13",
+  "effective": "2000-02-13",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0213-gold-cup-2000-group-d-costa-rica-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2000 CONCACAF Gold Cup in the United States (12-27 Feb 2000), Group D, 2000-02-13: Costa Rica 2-2 Canada at Qualcomm Stadium, San Diego. Att. 22,131. Ref. Peter Prendergast (Jamaica). Goals: Costa Rica: J. Soto 11', Wallace 54'. Canada: Corazzin 19' (pen.), 57'. Kick-off 12:00 Pacific time as printed. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0215-gold-cup-2000-group-d-canada-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-15",
+  "effective": "2000-02-15",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0215-gold-cup-2000-group-d-canada-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2000 CONCACAF Gold Cup in the United States (12-27 Feb 2000), Group D, 2000-02-15: Canada 0-0 South Korea at Los Angeles Memorial Coliseum. Att. 23,621. Ref. Brian Hall (United States). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0217-gold-cup-2000-group-d-south-korea-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-17",
+  "effective": "2000-02-17",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0217-gold-cup-2000-group-d-south-korea-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2000 CONCACAF Gold Cup in the United States (12-27 Feb 2000), Group D, 2000-02-17: South Korea 2-2 Costa Rica at Los Angeles Memorial Coliseum. Att. 54,246. Ref. Argelio Sabillon (Honduras). Goals: South Korea: Lee Dong-gook 14', Lee Min-sung 75'. Costa Rica: Wanchope 66', Medford 85'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0220-gold-cup-2000-quarter-final-costa-rica-trinidad-and-tobago",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-20",
+  "effective": "2000-02-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0220-gold-cup-2000-quarter-final-costa-rica-trinidad-and-tobago",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2000 CONCACAF Gold Cup in the United States (12-27 Feb 2000), Quarter-final, 2000-02-20: Costa Rica 1-2 Trinidad and Tobago at Qualcomm Stadium, San Diego. Att. 18,062. Ref. Kim Young-Joo (South Korea). Goals: Costa Rica: Wanchope 89'. Trinidad and Tobago: Dwarika 26', Trotman 101' (golden goal). After extra time (golden goal as printed). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0220-gold-cup-2000-quarter-final-mexico-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-20",
+  "effective": "2000-02-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0220-gold-cup-2000-quarter-final-mexico-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2000 CONCACAF Gold Cup in the United States (12-27 Feb 2000), Quarter-final, 2000-02-20: Mexico 1-2 Canada at Qualcomm Stadium, San Diego. Att. 18,062. Ref. Peter Prendergast (Jamaica). Goals: Mexico: Ramirez 35'. Canada: Corazzin 83', Hastings 92' (golden goal). After extra time (golden goal as printed). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0224-gold-cup-2000-semi-final-trinidad-and-tobago-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-24",
+  "effective": "2000-02-24",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "trinidad-and-tobago",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0224-gold-cup-2000-semi-final-trinidad-and-tobago-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2000 CONCACAF Gold Cup in the United States (12-27 Feb 2000), Semi-final, 2000-02-24: Trinidad and Tobago 0-1 Canada at Los Angeles Memorial Coliseum. Att. 2,841. Ref. Gustavo Mendez (Uruguay). Goals: Canada: Watson 68'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2000-0227-gold-cup-2000-standings-and-staged-scope",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2000-02-27",
+  "effective": "2000-02-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states",
+    "mexico",
+    "trinidad-and-tobago",
+    "costa-rica",
+    "honduras",
+    "guatemala",
+    "haiti",
+    "jamaica",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2000-0227-gold-cup-2000-standings-and-staged-scope",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2000_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2000 CONCACAF Gold Cup (US venues Miami, San Diego, Los Angeles; Feb 2000; the page prints the final's date as '7 February', outside the 12-27 Feb window, kick-off 15:00 Pacific): champions Canada (first title). Canada finished above two invited South American sides (Colombia, Peru); every match of those sides (and so the final and three quarter-finals/semi-finals) is not staged. Group tables of the groups with no South American side (computed from the staged matches at 3 points a win, agree with the printed ones; Group D: Costa Rica, Canada and South Korea all on 2 points; Canada advanced by a coin toss as printed): Group C: Mexico 2 1 1 0 5-1 4; Trinidad and Tobago 2 1 0 1 4-6 3; Guatemala 2 0 1 1 3-5 1 Group D: Costa Rica 2 0 2 0 4-4 2; Canada 2 0 2 0 2-2 2; South Korea 2 0 2 0 2-2 2 (columns P W D L GF-GA Pts). Quarter-final losers: United States, Mexico, Costa Rica, Honduras. The 1999 qualification play-off (Canada, Haiti, Cuba, El Salvador; Canada first with 7 points) not staged as matches."
+ },
+ {
+  "id": "press-2002-0119-gold-cup-2002-group-a-el-salvador-mexico",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-19",
+  "effective": "2002-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "el-salvador",
+    "mexico"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0119-gold-cup-2002-group-a-el-salvador-mexico",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Group A, 2002-01-19: El Salvador 0-1 Mexico at Rose Bowl, Pasadena. Att. 42,117. Ref. Rogger Zambrano (Ecuador). Goals: Mexico: Garcia 31'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0121-gold-cup-2002-group-a-mexico-guatemala",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-21",
+  "effective": "2002-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "guatemala"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0121-gold-cup-2002-group-a-mexico-guatemala",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Group A, 2002-01-21: Mexico 3-1 Guatemala at Rose Bowl, Pasadena. Att. 31,244. Ref. Peter Prendergast (Jamaica). Goals: Mexico: Bautista 28', Garces 38', Ochoa 90'. Guatemala: Plata 36'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0123-gold-cup-2002-group-a-guatemala-el-salvador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-23",
+  "effective": "2002-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "guatemala",
+    "el-salvador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0123-gold-cup-2002-group-a-guatemala-el-salvador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Group A, 2002-01-23: Guatemala 0-1 El Salvador at Rose Bowl, Pasadena. Att. 12,906. Ref. Rogger Zambrano (Ecuador). Goals: El Salvador: Cabrera 58'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0119-gold-cup-2002-group-b-united-states-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-19",
+  "effective": "2002-01-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0119-gold-cup-2002-group-b-united-states-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Group B, 2002-01-19: United States 2-1 South Korea at Rose Bowl, Pasadena. Att. 42,117. Ref. Samuel Richard (Dominican Republic). Goals: United States: Donovan 35', Beasley 90+3'. South Korea: Song Chong-gug 38'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0121-gold-cup-2002-group-b-cuba-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-21",
+  "effective": "2002-01-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "cuba",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0121-gold-cup-2002-group-b-cuba-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Group B, 2002-01-21: Cuba 0-1 United States at Rose Bowl, Pasadena. Att. 31,244. Ref. Jose Pineda (Honduras). Goals: United States: McBride 22' (pen.). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0123-gold-cup-2002-group-b-south-korea-cuba",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-23",
+  "effective": "2002-01-23",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "cuba"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0123-gold-cup-2002-group-b-south-korea-cuba",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Group B, 2002-01-23: South Korea 0-0 Cuba at Rose Bowl, Pasadena. Att. 12,906. Ref. Noel Bynoe (Trinidad and Tobago). Goals: none. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0118-gold-cup-2002-group-c-martinique-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-18",
+  "effective": "2002-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0118-gold-cup-2002-group-c-martinique-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Group C, 2002-01-18: Martinique 0-2 Costa Rica at Orange Bowl, Miami. Att. 14,508. Ref. Gilberto Alcala (Mexico). Goals: Costa Rica: Medford 38', Fonseca 55'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0120-gold-cup-2002-group-c-costa-rica-trinidad-and-tobago",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-20",
+  "effective": "2002-01-20",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0120-gold-cup-2002-group-c-costa-rica-trinidad-and-tobago",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Group C, 2002-01-20: Costa Rica 1-1 Trinidad and Tobago at Orange Bowl, Miami. Att. 12,253. Ref. Brian Hall (United States). Goals: Costa Rica: Fonseca 56'. Trinidad and Tobago: John 90'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0122-gold-cup-2002-group-c-trinidad-and-tobago-martinique",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-22",
+  "effective": "2002-01-22",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "trinidad-and-tobago"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0122-gold-cup-2002-group-c-trinidad-and-tobago-martinique",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Group C, 2002-01-22: Trinidad and Tobago 0-1 Martinique at Orange Bowl, Miami. Att. 3,827. Ref. Rodolfo Sibrian (El Salvador). Goals: Martinique: Percin 51'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0118-gold-cup-2002-group-d-haiti-canada",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-18",
+  "effective": "2002-01-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "haiti",
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0118-gold-cup-2002-group-d-haiti-canada",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Group D, 2002-01-18: Haiti 0-2 Canada at Orange Bowl, Miami. Att. 14,508. Ref. Roberto Moreno (Panama). Goals: Canada: McKenna 28', 48'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0126-gold-cup-2002-quarter-final-costa-rica-haiti",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-26",
+  "effective": "2002-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "haiti"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0126-gold-cup-2002-quarter-final-costa-rica-haiti",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Quarter-final, 2002-01-26: Costa Rica 2-1 Haiti at Orange Bowl, Miami. Att. 14,823. Ref. Gilberto Alcala (Mexico). Goals: Costa Rica: Centeno 2', Gomez 97'. Haiti: Pierre 62'. After extra time (golden goal as printed). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0126-gold-cup-2002-quarter-final-canada-martinique",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-26",
+  "effective": "2002-01-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0126-gold-cup-2002-quarter-final-canada-martinique",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Quarter-final, 2002-01-26: Canada 1-1 Martinique at Orange Bowl, Miami. Att. 14,823. Ref. Carlos Batres (Guatemala). Goals: Canada: McKenna 73'. Martinique: Rogers 63' (own goal, listed for Martinique as printed). After extra time; Canada won 6-5 on penalties. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0127-gold-cup-2002-quarter-final-mexico-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-27",
+  "effective": "2002-01-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "mexico",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0127-gold-cup-2002-quarter-final-mexico-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Quarter-final, 2002-01-27: Mexico 0-0 South Korea at Rose Bowl, Pasadena. Att. 31,628. Ref. Jose Pineda (Honduras). Goals: none. After extra time; South Korea won 4-2 on penalties. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0127-gold-cup-2002-quarter-final-united-states-el-salvador",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-27",
+  "effective": "2002-01-27",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "el-salvador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0127-gold-cup-2002-quarter-final-united-states-el-salvador",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Quarter-final, 2002-01-27: United States 4-0 El Salvador at Rose Bowl, Pasadena. Att. 31,628. Ref. Samuel Richard (Dominican Republic). Goals: United States: McBride 9', 11', 21', Razov 72'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0130-gold-cup-2002-semi-final-costa-rica-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-30",
+  "effective": "2002-01-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "costa-rica",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0130-gold-cup-2002-semi-final-costa-rica-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Semi-final, 2002-01-30: Costa Rica 3-1 South Korea at Rose Bowl, Pasadena. Att. 7,241. Ref. Rodolfo Sibrian (El Salvador). Goals: Costa Rica: Gomez 44', Wanchope 77', 82'. South Korea: Choi Jin-cheul 81'. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0130-gold-cup-2002-semi-final-canada-united-states",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-01-30",
+  "effective": "2002-01-30",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0130-gold-cup-2002-semi-final-canada-united-states",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Semi-final, 2002-01-30: Canada 0-0 United States at Rose Bowl, Pasadena. Att. 7,241. Ref. Peter Prendergast (Jamaica). Goals: none. After extra time; United States won 4-2 on penalties. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0202-gold-cup-2002-third-place-canada-south-korea",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-02-02",
+  "effective": "2002-02-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "south-korea"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0202-gold-cup-2002-third-place-canada-south-korea",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Third place, 2002-02-02: Canada 2-1 South Korea at Rose Bowl, Pasadena. Att. 14,432. Ref. Noel Bynoe (Trinidad and Tobago). Goals: Kim Do-hoon 34' (own goal, listed for Canada as printed), De Rosario 35' (Canada); Kim Do-hoon 15' (South Korea). Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0202-gold-cup-2002-final-united-states-costa-rica",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-02-02",
+  "effective": "2002-02-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "costa-rica"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0202-gold-cup-2002-final-united-states-costa-rica",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup in the United States (18 Jan-2 Feb 2002), Final, 2002-02-02: United States 2-0 Costa Rica at Rose Bowl, Pasadena. Att. 14,432. Ref. Carlos Batres (Guatemala). Goals: United States: Wolff 37', Agoos 63'. United States' second Gold Cup title. No line-ups in the read. Read through the fetch tool (a model's read of the page); names as printed."
+ },
+ {
+  "id": "press-2002-0202-gold-cup-2002-standings-and-staged-scope",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2002-02-02",
+  "effective": "2002-02-02",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "united-states",
+    "costa-rica",
+    "canada",
+    "south-korea",
+    "mexico",
+    "haiti",
+    "el-salvador"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-2002-0202-gold-cup-2002-standings-and-staged-scope",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_CONCACAF_Gold_Cup"
+  ],
+  "notes": "R-251: 2002 CONCACAF Gold Cup (Rose Bowl, Pasadena, and Orange Bowl, Miami; 18 Jan-2 Feb 2002; 12 group, 4 quarter-final, 2 semi-final, third-place and final matches): 1 United States (second title), 2 Costa Rica, 3 Canada, 4 South Korea. Ecuador was an invited South American side: its two group matches (v Haiti, v Canada) are not staged, nor Group D's table. Group tables A-C computed from the staged matches at 3 points a win (agree with the printed ones): Group A: Mexico 2 2 0 0 4-1 6; El Salvador 2 1 0 1 1-1 3; Guatemala 2 0 0 2 1-4 0 Group B: United States 2 2 0 0 3-1 6; South Korea 2 0 1 1 1-2 1; Cuba 2 0 1 1 0-1 1 Group C: Costa Rica 2 1 1 0 3-1 4; Martinique 2 1 0 1 1-2 3; Trinidad and Tobago 2 0 1 1 1-2 1 Group D: Canada 1 1 0 0 2-0 3; Haiti 1 0 0 1 0-2 0 (columns P W D L GF-GA Pts). In Group D Canada, Haiti and Ecuador ended level on 3 points; the page gives no tiebreak explanation."
  }
 ]
