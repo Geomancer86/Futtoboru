@@ -1,0 +1,951 @@
+[
+  {
+    "id": "press-1901-scotland-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-02-23",
+    "effective": "1901-02-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-scotland-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/19010223.html"
+    ],
+    "notes": "Scotland 11-0 Ireland (Scotland home), British Home Championship 1900-01, Celtic Park, Glasgow, attendance 15,000, referee Richard Thomas Gough (Wales). Scorers: Scotland: John Campbell (Rangers) 2, Davie Russell, John James Campbell 2, Sandy McMahon 2, Robert Hamilton 4. Scotland: George McWattie (Queen's Park); Nicol Smith (Rangers); Bernard Battles (Celtic); Davie Russell (Celtic); George Anderson (Kilmarnock); Jacky Robertson (Rangers); John Campbell (Rangers); John James Campbell (Celtic); Robert Hamilton (Rangers); Sandy McMahon (Celtic); Alec Smith (Rangers). Ireland: Samuel McAlpine (Cliftonville); William Kennedy Gibson (Cliftonville); Samuel Torrans (Linfield); Pat Farrell (Lisburn Distillery); James Connor (Glentoran); Michael Cochrane (Lisburn Distillery); James Edward Scott (Cliftonville); James Smith (Lisburn Distillery); James Campbell (Cliftonville); Harry O'Reilly (Dublin Freebooters); Robert Clarke (Belfast Celtic). Sources differ or note: Scotland's record win. Wikipedia credits the goals J. Campbell 2, Russell, J. Campbell 1, McMahon 3, Hamilton 4 (11); London Hearts has John Campbell 6' and 12', Russell 20', J. J. Campbell 21' and 85', McMahon 26' and 70', Hamilton 50', 71', 84' and 86'. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1901-wales-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-03-02",
+    "effective": "1901-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-wales-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=67",
+      "https://www.londonhearts.com/scotland/games/19010302.html"
+    ],
+    "notes": "Wales 1-1 Scotland (Wales home), British Home Championship 1900-01, Racecourse Ground, Wrexham, attendance 5,000, referee Charles E. Sutcliffe (England). Scorers: Wales: Thomas David Parry 76'; Scotland: Jacky Robertson 74'. Wales: Leigh Richmond Roose (London Welsh); Sam Meredith (Chirk); Charles Richard Morris (Derby County); Maurice Pryce Parry (Liverpool); William James Jones (Aberdare); Edward Hughes (Tottenham Hotspur); David Henry Pugh (Lincoln City); John Owen Jones (Bangor); Morgan Maddox Morgan-Owen (Corinthians); Thomas David Parry (Oswestry United); Ephraim Williams (Ruabon Druids). Scotland: George McWattie (Queen's Park); Nicol Smith (Rangers); Bernard Battles (Celtic); Neilly Gibson (Rangers); Davie Russell (Celtic); Jacky Robertson (Rangers); Mark Bell (Heart of Midlothian); Bobby Walker (Heart of Midlothian); Bob McColl (Queen's Park); John James Campbell (Celtic); Alec Smith (Rangers). A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1901-england-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-03-09",
+    "effective": "1901-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-england-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=71"
+    ],
+    "notes": "England 3-0 Ireland (England home), British Home Championship 1900-01, The Dell, Southampton, attendance 8,000, referee Tom Robertson (Scotland). Scorers: England: Tommy Crawshaw 9', George Hedley 81', Reginald (Tip) Foster 83' (Wikipedia) or Foster 81' and 83' (englandstats). England: Jack Robinson (Southampton); C. B. Fry (Corinthians); William Oakley (Corinthians); William Jones (Bristol City); Tommy Crawshaw (Sheffield Wednesday); Ernest Needham (Sheffield United); Archie Turner (Southampton); Tip Foster (Corinthians); George Hedley (Sheffield United); Bert Banks (Millwall Athletic); Jack Cox (Liverpool). Ireland: Jim Nolan-Whelan; William Kennedy Gibson; Peter Boyle; Jimmy Connor; Archie Goodall; Joe Burnison; Tom Black; Bob Rea; John Mansfield; Isaac Doherty; Robbie Clarke. Sources differ or note: Wikipedia credits Crawshaw 9', Hedley 81', Foster 83'; englandstats credits Crawshaw 9' and Foster 81' and 83'. Ireland XI from englandstats, names only. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1901-england-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-03-18",
+    "effective": "1901-03-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-england-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=72",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=68"
+    ],
+    "notes": "England 6-0 Wales (England home), British Home Championship 1900-01, St James' Park, Newcastle, attendance 11,000, referee Tom Robertson (Scotland). Scorers: England: Steve Bloomer 4, Tip Foster, Ernest Needham (penalty). England: Matt Kingsley (Newcastle United); Jimmy Crabtree (Aston Villa); William Oakley (Corinthians); Albert Wilkes (Aston Villa); Billy Bannister (Burnley); Ernest Needham (Sheffield United); Walter Bennett (Sheffield United); Steve Bloomer (Derby County); Billy Beats (Wolverhampton Wanderers); Tip Foster (Corinthians); Bertie Corbett (Corinthians). Wales: Leigh Richmond Roose (London Welsh); Sam Meredith (Chirk); Charles Richard Morris (Derby County); Maurice Pryce Parry (Liverpool); William James Jones (Aberdare); Edward Hughes (Tottenham Hotspur); David Henry Pugh (Lincoln City); John Owen Jones (Bangor); Morgan Maddox Morgan-Owen (Corinthians); Thomas David Parry (Oswestry United); Ephraim Williams (Ruabon Druids). Sources differ or note: The Welsh Soccer Archive (staged here, with clubs) has John Owen Jones (Bangor) and David Pugh (Lincoln City); englandstats names Billy Meredith at outside-right and Pugh at inside-right and no John Owen Jones, so the Wales XI of this match is unsure. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1901-ireland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-03-23",
+    "effective": "1901-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-ireland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=69",
+      "http://nifootball.blogspot.com/2010/11/058-23-march-1901.html"
+    ],
+    "notes": "Ireland 0-1 Wales (Ireland home), British Home Championship 1900-01, Solitude, Belfast, attendance 7,000, referee Charles E. Sutcliffe (England). Scorers: Wales: John Owen Jones 55'. Ireland: XI not printed in any reachable source. Wales: Leigh Richmond Roose (London Welsh); Sam Meredith (Chirk); Charles Richard Morris (Derby County); Maurice Pryce Parry (Liverpool); Robert Morris (Chirk); William C. Harrison (Wrexham); Billy Meredith (Manchester City); John Owen Jones (Bangor); Arthur William Green (Aston Villa); Thomas David Parry (Oswestry United); Ephraim Williams (Ruabon Druids). Sources differ or note: The Irish XI is not printed in any reachable source (the NI Statistics blog gives only the captain, W. K. Gibson). A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1901-england-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1901-03-30",
+    "effective": "1901-03-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1901-england-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=73",
+      "https://www.londonhearts.com/scotland/games/19010330.html"
+    ],
+    "notes": "England 2-2 Scotland (England home), British Home Championship 1900-01, The Crystal Palace, London, attendance 18,520, referee James Torrans (Ireland). Scorers: England: Fred Blackburn 36', Steve Bloomer 80'; Scotland: John James Campbell 48', Robert Hamilton 75'. England: John William Sutcliffe (Bolton Wanderers); James Iremonger (Nottingham Forest); William John Oakley (Corinthians); Albert Wilkes (Aston Villa); Frank Forman (Nottingham Forest); Ernest Needham (Sheffield United); Walter Bennett (Sheffield United); Steve Bloomer (Derby County); G. O. Smith (Corinthians); Tip Foster (Corinthians); Fred Blackburn (Blackburn Rovers). Scotland: Harry Rennie (Hibernian); Bernard Battles (Celtic); Jock Drummond (Rangers); Andrew Aitken (Newcastle United); Alex Raisbeck (Liverpool); Jacky Robertson (Rangers); Bobby Walker (Heart of Midlothian); John James Campbell (Celtic); Bob McColl (Queen's Park); Robert Hamilton (Rangers); Alec Smith (Rangers). Sources differ or note: London Hearts has the England goalkeeper at Bury and attendance 18,250; englandstats has Bolton and 18,520 (Wikipedia 18,520). A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1902-wales-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-02-22",
+    "effective": "1902-02-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-wales-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=70",
+      "http://nifootball.blogspot.com/2010/11/059-22-february-1902.html"
+    ],
+    "notes": "Wales 0-3 Ireland (Wales home), British Home Championship 1901-02, Cardiff Arms Park, Cardiff, attendance 10,000, referee Arthur Kingscott (England). Scorers: Ireland: Andrew Gara 40', 60', 75' (the NI Statistics blog notes some sources give the third as James Maxwell). Wales: Robert Owen Evans (Wrexham); Horace Blew (Wrexham); Hugh Jones (Aberaman); Maurice Pryce Parry (Liverpool); Edward Hughes (Tottenham Hotspur); John Leonard Jones (Tottenham Hotspur); Frederick C. Kelly (Wrexham); Thomas Jenkins (Rhyl); Roger Evans (Clapton); Ephraim Williams (Ruabon Druids); Richard Morris (Newtown). Ireland: James Nolan-Whelan (Dublin Freebooters); William Kennedy Gibson (Cliftonville); Bill McCracken (Lisburn Distillery); John Darling (Linfield); Robert Milne (Linfield); Harry Nicholl (Belfast Celtic); John Thompson Mercer (Linfield); James Maxwell (Linfield); Andrew Gara (Preston North End); Alfred Kearns (Lisburn Distillery); Jack Kirwan (Tottenham Hotspur). Sources differ or note: The NI Statistics blog gives the attendance as 10,000 with alternatives of 3,000 or 7,000 and the venue as Cardiff Arms Park or Ninian Park. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1902-ireland-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-03-01",
+    "effective": "1902-03-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-ireland-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/19020301.html"
+    ],
+    "notes": "Ireland 1-5 Scotland (Ireland home), British Home Championship 1901-02, Grosvenor Park, Belfast, attendance 12,000 to 15,000, referee Frederick Bye (England). Scorers: Scotland: Robert Hamilton 43', 70', 74', Bobby Walker 49', Albert Buick 76'; Ireland: Robert Milne 89'. Ireland: James Nolan-Whelan (Dublin Freebooters); William Gibson (Cliftonville); John Pyper (Cliftonville); John Darling (Linfield); Archibald Goodall (Derby County); Robert Milne (Linfield); James Campbell (Cliftonville); Thomas Morrison (Glentoran); Andrew Gara (Preston North End); Alfred Kearns (Lisburn Distillery); Joseph McAllen (Linfield). Scotland: Harry Rennie (Hibernian); Nicol Smith (Rangers); Jock Drummond (Rangers); George Key (Heart of Midlothian); Albert Buick (Heart of Midlothian); Jacky Robertson (Rangers); Bill McCartney (Hibernian); Bobby Walker (Heart of Midlothian); Robert Hamilton (Rangers); John James Campbell (Celtic); Alec Smith (Rangers). Sources differ or note: Wikipedia gives attendance 15,000; London Hearts 12,000. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1902-wales-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-03-03",
+    "effective": "1902-03-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-wales-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=74",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=71"
+    ],
+    "notes": "Wales 0-0 England (Wales home), British Home Championship 1901-02, Racecourse Ground, Wrexham, attendance 5,000 to 10,000, referee Tom Robertson (Scotland). Scorers: none. Wales: Leigh Richmond Roose (Stoke); Sam Meredith (Stoke); Charles Richard Morris (Derby County); Maurice Pryce Parry (Liverpool); John Leonard Jones (Tottenham Hotspur); William James Jones (West Ham United); Billy Meredith (Manchester City); Walter Martin Watkins (Stoke); Thomas David Parry (Oswestry United); Ephraim Williams (Ruabon Druids); Richard Morris (Newtown). England: Billy George (Aston Villa); Bob Crompton (Blackburn Rovers); Jimmy Crabtree (Aston Villa); Albert Wilkes (Aston Villa); Walter Abbott (Everton); Ernest Needham (Sheffield United); Billy Hogg (Sunderland); Steve Bloomer (Derby County); Charlie Sagar (Bury); Tip Foster (Corinthians); Bert Lipsham (Sheffield United). Sources differ or note: The Welsh Soccer Archive and englandstats differ on the Welsh half-backs (englandstats: Jack Jones, William Jones; archive: John L. Jones, William James Jones) and on the forwards (englandstats: Mart Watkins, Thomas Parry, Ephraim Williams, Dicky Morris; the archive matches the staged XI). The staged Wales XI follows the archive. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1902-scotland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-03-15",
+    "effective": "1902-03-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-scotland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/19020315.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=72"
+    ],
+    "notes": "Scotland 5-1 Wales (Scotland home), British Home Championship 1901-02, Cappielow Park, Greenock, attendance 5,284, referee Joseph McBride (Ireland). Scorers: Scotland: Alec Smith 38', 50', 88', Albert Buick 47', Bobby Walker 55'; Wales: Hugh Morgan-Owen. Scotland: Harry Rennie (Hibernian); Harry Allan (Heart of Midlothian); Jock Drummond (Rangers); Lalty Wilson (Third Lanark); Albert Buick (Heart of Midlothian); Jacky Robertson (Rangers); John James Campbell (Celtic); Bobby Walker (Heart of Midlothian); Robert Hamilton (Rangers); Sandy McMahon (Celtic); Alec Smith (Rangers). Wales: Leigh Richmond Roose (Stoke); Horace Blew (Wrexham); Robert Morris (Chirk); Maurice Pryce Parry (Liverpool); John Leonard Jones (Tottenham Hotspur); William James Jones (West Ham United); Billy Meredith (Manchester City); Llewelyn Griffiths (Wrexham); Hugh Morgan-Owen (Oxford University); Richard Morris (Ruabon Druids); Joseph Owens (Wrexham). A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1902-ireland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-03-22",
+    "effective": "1902-03-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-ireland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=75"
+    ],
+    "notes": "Ireland 0-1 England (Ireland home), British Home Championship 1901-02, Balmoral Showgrounds, Belfast, attendance 12,000, referee Tom Robertson (Scotland). Scorers: England: Jimmy Settle 86'. Ireland: Matt Reilly; Billy McCracken; Peter Boyle; Johnny Darling; Bob Milne; Harry Nicholl; Johnnie Mercer; Tom Morrison; Andy Gara; Alfie Kearns; Jack Kirwan. England: Billy George (Aston Villa); Bob Crompton (Blackburn Rovers); James Iremonger (Nottingham Forest); Albert Wilkes (Aston Villa); Billy Bannister (Bolton Wanderers); Frank Forman (Nottingham Forest); Billy Hogg (Sunderland); Steve Bloomer (Derby County); Jack Calvey (Nottingham Forest); Jimmy Settle (Everton); Fred Blackburn (Blackburn Rovers). Sources differ or note: Ireland XI from englandstats, names only. Wikipedia names the venue Balmoral Showgrounds. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1902-scotland-v-england-ibrox-void",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-04-05",
+    "effective": "1902-04-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-scotland-v-england-ibrox-void",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1902_Ibrox_disaster"
+    ],
+    "notes": "Scotland 1-1 England, British Home Championship 1901-02, Ibrox Park, Govan, Glasgow, 5 April 1902, kick-off 3.30 pm. Void: about six minutes into play (the record says the match was suspended at 51 minutes with the score 1-1) a section of the new wooden West Tribune collapsed after heavy rain; 25 people died (some reports 26, the last on 15 May 1902) and over 500 were injured (the Scotsman listed 517, other reports up to 588); the crowd was estimated above 68,000. Play resumed briefly; the Scottish FA and the FA later agreed the match would not count (the FA lists it as unfinished) and no caps from it were awarded. Goals: Scotland Sandy Brown, England Jimmy Settle (minutes not listed). Referee not named; attendance has no official count. No line-up of either side is printed in a reachable source (the Wikipedia page on the disaster names only Bobby Templeton, on his debut, Alex Raisbeck and Ned Doig). Replayed on 3 May 1902 at Villa Park, Birmingham (all receipts to the disaster fund, which the FA opened with 500 pounds): England 2-2 Scotland, see press-1902-england-v-scotland. The replay decided the title, Scotland winning it; the 1-1 is not in the tables."
+  },
+  {
+    "id": "press-1902-england-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1902-05-03",
+    "effective": "1902-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1902-england-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=76",
+      "https://www.londonhearts.com/scotland/games/19020503.html"
+    ],
+    "notes": "England 2-2 Scotland (England home), British Home Championship 1901-02, Villa Park, Birmingham, attendance 15,000, referee James Torrans (Ireland). Scorers: England: Jimmy Settle 65', Albert Wilkes 67'; Scotland: Bobby Templeton 3', Ronald Orr 28'. England: Billy George (Aston Villa); Bob Crompton (Blackburn Rovers); George Molyneux (Southampton); Albert Wilkes (Aston Villa); Frank Forman (Nottingham Forest); Albert Edward Houlker (Blackburn Rovers); William Hogg (Sunderland); Steve Bloomer (Derby County); William Edwin Beats (Wolverhampton Wanderers); Jimmy Settle (Everton); Jack Cox (Liverpool). Scotland: Harry Rennie (Hibernian); Nicol Smith (Rangers); Jock Drummond (Rangers); Andrew Aitken (Newcastle United); Alex Raisbeck (Liverpool); Jacky Robertson (Rangers); Bobby Templeton (Aston Villa); Bobby Walker (Heart of Midlothian); Bob McColl (Newcastle United); Ronald Orr (Newcastle United); Alec Smith (Rangers). Sources differ or note: Replay of the void Ibrox match, played for the disaster fund. Wikipedia lists three Scotland changes from the Ibrox side (Sandy Brown and George Livingstone out, Bob McColl and Ronald Orr in). A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1903-england-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-02-14",
+    "effective": "1903-02-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-england-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=77"
+    ],
+    "notes": "England 4-0 Ireland (England home), British Home Championship 1902-03, Molineux, Wolverhampton, attendance 24,240, referee William Nunnerley (Wales). Scorers: England: Vivian Woodward 19', 52', Jack Sharp 63', Harry Davis 87'. England: Tom Baddeley (Wolverhampton Wanderers); Howard Spencer (Aston Villa); George Molyneux (Southampton); Harry Johnson (Sheffield United); Tom Holford (Stoke); Harry Hadley (West Bromwich Albion); Harry Davis (Sheffield Wednesday); Jack Sharp (Everton); Vivian Woodward (Tottenham Hotspur); Jimmy Settle (Everton); Arthur Lockett (Stoke). Ireland: Billy Scott; Billy McCracken; George McMillan; Johnny Darling; Bob Milne; Archie Goodall; James Campbell; Jimmy Maxwell; Paddy Sheridan; Harold Sloan; Jack Kirwan. Sources differ or note: Ireland XI from englandstats, names only. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1903-england-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-03-02",
+    "effective": "1903-03-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-england-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=78",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=73"
+    ],
+    "notes": "England 2-1 Wales (England home), British Home Championship 1902-03, Fratton Park, Portsmouth, attendance 5,000, referee Tom Robertson (Scotland). Scorers: England: Joe Bache 12', Vivian Woodward 78'; Wales: Walter Martin (Mart) Watkins 54'. England: John William Sutcliffe (Millwall Athletic); Bob Crompton (Blackburn Rovers); George Molyneux (Southampton); Harry Johnson (Sheffield United); Frank Forman (Nottingham Forest); Kelly Houlker (Portsmouth); Harry Davis (Sheffield Wednesday); Billy Garraty (Aston Villa); Vivian Woodward (Tottenham Hotspur); Joe Bache (Aston Villa); Rex Corbett (Old Malvernians). Wales: Robert Owen Evans (Wrexham); Horace Blew (Wrexham); Charles Richard Morris (Derby County); Maurice Pryce Parry (Liverpool); Robert Morris (Shrewsbury Town); Thomas Davies (Ruabon Druids); Billy Meredith (Manchester City); Walter Martin Watkins (Stoke); Arthur William Green (Notts County); Grenville Morris (Nottingham Forest); Robert Atherton (Hibernian). Sources differ or note: englandstats lists a goalkeeper named Robert Morris and half-back Bobby Evans in the Welsh side; the Welsh Soccer Archive (used here) and London Hearts' Wales XI of 9 Mar 1903 give Robert Owen Evans in goal. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1903-wales-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-03-09",
+    "effective": "1903-03-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-wales-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/19030309.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=74"
+    ],
+    "notes": "Wales 0-1 Scotland (Wales home), British Home Championship 1902-03, Cardiff Arms Park, Cardiff, attendance 11,000, referee Frederick Thomas Kirkham (England). Scorers: Scotland: Finlay Speedie 25'. Wales: Robert Owen Evans (Wrexham); Horace Blew (Wrexham); Charles Richard Morris (Derby County); Maurice Pryce Parry (Liverpool); Morgan Maddox Morgan-Owen (Corinthians); Thomas Davies (Ruabon Druids); Billy Meredith (Manchester City); Walter Martin Watkins (Stoke); Grenville Morris (Nottingham Forest); Richard Morris (Liverpool); Robert Atherton (Hibernian). Scotland: Harry Rennie (Hibernian); Andrew McCombie (Sunderland); Jimmy Watson (Sunderland); Andrew Aitken (Newcastle United); Alex Raisbeck (Liverpool); Jacky Robertson (Rangers); Bobby Templeton (Newcastle United); Bobby Walker (Heart of Midlothian); John James Campbell (Celtic); Finlay Speedie (Rangers); Alec Smith (Rangers). A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1903-scotland-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-03-21",
+    "effective": "1903-03-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-scotland-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/19030321.html"
+    ],
+    "notes": "Scotland 0-2 Ireland (Scotland home), British Home Championship 1902-03, Celtic Park, Glasgow, attendance 17,000, referee Frederick Thomas Kirkham (England). Scorers: Ireland: Maurice Joseph Connor 9', John Kirwan 83'. Scotland: Harry Rennie (Hibernian); Archie Gray (Hibernian); Jock Drummond (Rangers); John Cross (Third Lanark); Peter Robertson (Dundee); William Orr (Celtic); David Lindsay (St Mirren); Bobby Walker (Heart of Midlothian); Willie Porteous (Heart of Midlothian); Finlay Speedie (Rangers); Alec Smith (Rangers). Ireland: William Scott (Linfield); Alexander McCartney (Ulster); Peter Boyle (Sheffield United); John Darling (Linfield); Robert Milne (Linfield); Hugh Maginnis (Linfield); John Thompson Mercer (Lisburn Distillery); James Sheridan (Everton); Maurice Joseph Connor (Brentford); Thomas Shanks (Woolwich Arsenal); John Kirwan (Tottenham Hotspur). A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1903-ireland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-03-28",
+    "effective": "1903-03-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-ireland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=75",
+      "http://nifootball.blogspot.com/2010/11/065-28-march-1903.html"
+    ],
+    "notes": "Ireland 2-0 Wales (Ireland home), British Home Championship 1902-03, Solitude, Belfast, attendance 14,000, referee Frederick Thomas Kirkham (England). Scorers: Ireland: Archie Goodall 76', Paddy Sheridan 88'. Ireland: XI not printed in any reachable source. Wales: Robert Owen Evans (Wrexham); Sam Meredith (Stoke); Charles Richard Morris (Derby County); George Richards (Oswestry United); Robert Morris (Shrewsbury Town); Thomas Davies (Ruabon Druids); Billy Meredith (Manchester City); William Wynn (Chirk); Billy Davies (Wrexham); Richard Morris (Liverpool); Robert Atherton (Hibernian). Sources differ or note: The Welsh Soccer Archive names the referee Tom Robertson (Scotland); Wikipedia names Fred Kirkham (England). The Irish XI is not printed in any reachable source (the NI Statistics blog gives only the captain, P. Boyle). A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1903-england-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1903-04-04",
+    "effective": "1903-04-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1903-england-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=79",
+      "https://www.londonhearts.com/scotland/games/19030404.html"
+    ],
+    "notes": "England 1-2 Scotland (England home), British Home Championship 1902-03, Bramall Lane, Sheffield, attendance 32,000 to 36,000, referee William Nunnerley (Wales). Scorers: England: Vivian Woodward 10'; Scotland: Finlay Speedie 57', Bobby Walker 59'. England: Tom Baddeley (Wolverhampton Wanderers); Bob Crompton (Blackburn Rovers); George Molyneux (Southampton); William Harrison Johnson (Sheffield United); Thomas Edward Booth (Everton); Albert Edward Houlker (Portsmouth); Henry Davis (Sheffield Wednesday); Percy Humphreys (Notts County); Vivian Woodward (Tottenham Hotspur); Arthur John Capes (Stoke); John Cox (Liverpool). Scotland: Ned Doig (Sunderland); Andrew McCombie (Sunderland); Jimmy Watson (Sunderland); Andrew Aitken (Newcastle United); Alex Raisbeck (Liverpool); Jacky Robertson (Rangers); Bobby Templeton (Newcastle United); Bobby Walker (Heart of Midlothian); Robert Hamilton (Rangers); Finlay Speedie (Rangers); Alec Smith (Rangers). Sources differ or note: Attendance: Wikipedia and englandstats 32,000; London Hearts 36,000. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1904-wales-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-02-29",
+    "effective": "1904-02-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-wales-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=80",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=76"
+    ],
+    "notes": "Wales 2-2 England (Wales home), British Home Championship 1903-04, Racecourse Ground, Wrexham, attendance 9,000, referee Tom Robertson (Scotland). Scorers: Wales: Mart Watkins 15', Lloyd Davies 75'; England: George Davis 68', Joe Bache 77'. Wales: Leigh Richmond Roose (Stoke); Sam Meredith (Stoke); Horace Blew (Wrexham); Maurice Pryce Parry (Liverpool); Edward Hughes (Tottenham Hotspur); John Leonard Jones (Tottenham Hotspur); Billy Meredith (Manchester City); Robert Atherton (Hibernian); Walter Martin Watkins (Aston Villa); Richard Morris (Ruabon Druids); Lloyd Davies (Stoke). England: Tom Baddeley (Wolverhampton Wanderers); Bob Crompton (Blackburn Rovers); Herbert Burgess (Manchester City); Bert Lee (Southampton); Tommy Crawshaw (Sheffield Wednesday); Harry Ruddlesdin (Sheffield Wednesday); Billy Brawn (Aston Villa); Alf Common (Sheffield United); Arthur Brown (Sheffield United); Joe Bache (Aston Villa); George Davis (Derby County). Sources differ or note: The Welsh Soccer Archive gives the score as Wales 2-0 England in its header text, but names no England scorers and lists the Welsh scorers only (Watkins and Davies); Wikipedia and englandstats give 2-2 with England goals by Davis and Bache. The staged result is 2-2. englandstats names Jack Jones, Dicky Morris and Bobby Atherton in different positions from the archive; the archive XI is staged. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1904-scotland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-03-12",
+    "effective": "1904-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-scotland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/19040312.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=77"
+    ],
+    "notes": "Scotland 1-1 Wales (Scotland home), British Home Championship 1903-04, Dens Park, Dundee, attendance 12,000 to 13,000, referee Frederick Thomas Kirkham (England). Scorers: Scotland: Bobby Walker 5'; Wales: Robert Atherton 65'. Scotland: Leslie Skene (Queen's Park); Tom Jackson (St Mirren); James Sharp (Dundee); William Orr (Celtic); Tom Sloan (Third Lanark); Jacky Robertson (Rangers); Johnny Walker (Rangers); Bobby Walker (Heart of Midlothian); Alexander Bennett (Celtic); Sandy MacFarlane (Dundee); George Wilson (Heart of Midlothian). Wales: David Davies (Bolton Wanderers); Horace Blew (Wrexham); Thomas Davies (Ruabon Druids); George Richards (Shrewsbury Town); Edward Hughes (Tottenham Hotspur); John Leonard Jones (Tottenham Hotspur); Arthur Davies (Ruabon Druids); Walter Martin Watkins (Aston Villa); Arthur William Green (Notts County); Richard Morris (Ruabon Druids); Robert Atherton (Hibernian). Sources differ or note: Attendance: Wikipedia and the archive 12,000; London Hearts 13,000. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1904-ireland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-03-12",
+    "effective": "1904-03-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-ireland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=81"
+    ],
+    "notes": "Ireland 1-3 England (Ireland home), British Home Championship 1903-04, Solitude, Belfast, attendance 18,000, referee Tom Robertson (Scotland). Scorers: England: Joe Bache, Alf Common 2 (englandstats; Wikipedia credits Bache 14', Common 16', George Davis 65'); Ireland: Jack Kirwan 49'. Ireland: William Edward Scott; William Robert McCracken; Peter Boyle; Robert George Milne; Archibald Lee Goodall; Hugh Maginnis; John Thompson Mercer; Paddy Sheridan; Maurice Joseph Connor; John Henry Kirwan; Henry Redmond Buckle. England: Tom Baddeley (Wolverhampton Wanderers); Bob Crompton (Blackburn Rovers); Herbert Burgess (Manchester City); Harry Ruddlesdin (Sheffield Wednesday); Tommy Crawshaw (Sheffield Wednesday); Alec Leake (Aston Villa); Billy Brawn (Aston Villa); Alf Common (Sheffield United); Vivian Woodward (Tottenham Hotspur); Joe Bache (Aston Villa); George Davis (Derby County). Sources differ or note: Ireland XI from englandstats (full names given there), no clubs. Goal minutes differ between Wikipedia (Bache 14', Common 16', Davis 65' listed as Common 16' and Davis 65') and englandstats (Bache 12', Common 16' and 65'). A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1904-wales-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-03-21",
+    "effective": "1904-03-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-wales-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=78",
+      "http://nifootball.blogspot.com/2010/11/067-21-march-1904.html"
+    ],
+    "notes": "Wales 0-1 Ireland (Wales home), British Home Championship 1903-04, Penrhyn Park (Cricket Ground), Bangor, attendance 10,000, referee Frederick Thomas Kirkham (England). Scorers: Ireland: William McCracken 77' (penalty) (Wikipedia; no scorer named in the other sources). Wales: David Davies (Bolton Wanderers); Horace Blew (Wrexham); Charles Richard Morris (Derby County); Maurice Pryce Parry (Liverpool); Edward Hughes (Tottenham Hotspur); John Leonard Jones (Tottenham Hotspur); Alfred Ernest Watkins (Millwall Athletic); Walter Martin Watkins (Aston Villa); Arthur William Green (Notts County); Robert Atherton (Hibernian); Richard Morris (Ruabon Druids). Ireland: XI not printed in any reachable source. Sources differ or note: Wikipedia credits Ireland's goal to McCracken (penalty), the Welsh Soccer Archive and the NI Statistics blog name no scorer. The Irish XI is not printed in any reachable source (the blog gives only the captain, A. L. Goodall). Wikipedia calls the ground Penrhyn Park; the archive Cricket Ground, Bangor. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1904-ireland-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-03-26",
+    "effective": "1904-03-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-ireland-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/19040326.html"
+    ],
+    "notes": "Ireland 1-1 Scotland (Ireland home), British Home Championship 1903-04, Dalymount Park, Dublin, attendance 1,000 to 8,000, referee Frederick Thomas Kirkham (England). Scorers: Scotland: Robert Hamilton 22'; Ireland: Paddy Sheridan 70'. Ireland: William Scott (Linfield); William McCracken (Lisburn Distillery); Alexander McCartney (Ulster); English McConnell (Cliftonville); Robert Milne (Linfield); Hugh Maginnis (Linfield); James Campbell (Cliftonville); James Sheridan (Everton); Harry O'Reilly (Dublin Freebooters); Harold Alexander De Barbizon Sloan (Bohemians); John Kirwan (Tottenham Hotspur). Scotland: Harry Rennie (Hibernian); Tom Jackson (St Mirren); Jock Cameron (St Mirren); George Henderson (Rangers); Charlie Thomson (Heart of Midlothian); Jacky Robertson (Rangers); Johnny Walker (Rangers); Bobby Walker (Heart of Midlothian); Robert Hamilton (Rangers); Lalty Wilson (Third Lanark); Alec Smith (Rangers). Sources differ or note: Attendance: Wikipedia 1,000; London Hearts 8,000. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1904-scotland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1904-04-09",
+    "effective": "1904-04-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1904-scotland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=82",
+      "https://www.londonhearts.com/scotland/games/19040409.html"
+    ],
+    "notes": "Scotland 0-1 England (Scotland home), British Home Championship 1903-04, Celtic Park, Glasgow, attendance 45,000, referee William Nunnerley (Wales). Scorers: England: Steve Bloomer 64'. Scotland: Peter McBride (Preston North End); Tom Jackson (St Mirren); Jimmy Watson (Sunderland); Andrew Aitken (Newcastle United); Alex Raisbeck (Liverpool); Jacky Robertson (Rangers); Tom Niblo (Aston Villa); Bobby Walker (Heart of Midlothian); Sandy Brown (Middlesbrough); Ronald Orr (Newcastle United); Bobby Templeton (Newcastle United). England: Tom Baddeley (Wolverhampton Wanderers); Bob Crompton (Blackburn Rovers); Herbert Burgess (Manchester City); Samuel Wolstenholme (Everton); Bernard Wilkinson (Sheffield United); Alexander Leake (Aston Villa); John Rutherford (Newcastle United); Stephen Bloomer (Derby County); Vivian Woodward (Tottenham Hotspur); Stanley Harris (Cambridge University); Frederick Blackburn (Blackburn Rovers). Sources differ or note: London Hearts has the England inside-left Stanley Harris at Cambridge University; englandstats has Old Westminsters. The London Hearts club is staged. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1905-england-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-02-25",
+    "effective": "1905-02-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-england-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=83"
+    ],
+    "notes": "England 1-1 Ireland (England home), British Home Championship 1904-05, Ayresome Park, Middlesbrough, attendance 21,700 to 25,000, referee Tom Robertson (Scotland). Scorers: England: Steve Bloomer 50'; Ireland: Tim Williamson (England goalkeeper, own goal) 48'. England: Tim Williamson (Middlesbrough); Billy Balmer (Everton); Jack Carr (Newcastle United); Sam Wolstenholme (Blackburn Rovers); Charlie Roberts (Manchester United); Alec Leake (Aston Villa); Dicky Bond (Bradford City); Steve Bloomer (Derby County); Vivian Woodward (Tottenham Hotspur); Stanley Harris (Old Westminsters); Frank Booth (Manchester City). Ireland: Billy Scott; Billy McCracken; Alec McCartney; Johnny Darling; Jimmy Connor; Harry Nicholl; Harold Sloan; Paddy Sheridan; Neeley Murphy; Tom Shanks; Jack Kirwan. Sources differ or note: Ireland XI from englandstats, names only; the staged Ireland side differs from the Scotland-match XI of 18 Mar 1905 as printed by London Hearts. Attendance: Wikipedia 21,700; englandstats 25,000. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1905-wales-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-03-06",
+    "effective": "1905-03-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-wales-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=79",
+      "https://www.londonhearts.com/scotland/games/19050306.html"
+    ],
+    "notes": "Wales 3-1 Scotland (Wales home), British Home Championship 1904-05, Racecourse Ground, Wrexham, attendance 6,000, referee Frederick Thomas Kirkham (England). Scorers: Wales: Mart Watkins 30', Grenville Morris 47', Billy Meredith 50'; Scotland: Jacky Robertson 86'. Wales: Leigh Richmond Roose (Stoke); Horace Blew (Wrexham); Charles Richard Morris (Derby County); George Latham (Liverpool); Edward Hughes (Tottenham Hotspur); John Hughes (Liverpool); Billy Meredith (Manchester City); Arthur Davies (Middlesbrough); Walter Martin Watkins (Sunderland); Grenville Morris (Nottingham Forest); Alfred Oliver (Bangor). Scotland: Harry Rennie (Hibernian); Andrew McCombie (Newcastle United); Tom Jackson (St Mirren); Andrew Aitken (Newcastle United); Charlie Thomson (Heart of Midlothian); Jacky Robertson (Rangers); Bobby Templeton (Arsenal); Bobby Walker (Heart of Midlothian); Sam Kennedy (Partick Thistle); Thomas Fitchie (Arsenal); Alec Smith (Rangers). A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1905-scotland-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-03-18",
+    "effective": "1905-03-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-scotland-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/19050318.html"
+    ],
+    "notes": "Scotland 4-0 Ireland (Scotland home), British Home Championship 1904-05, Celtic Park, Glasgow, attendance 35,000 to 37,000, referee Frederick Thomas Kirkham (England). Scorers: Scotland: Charlie Thomson 14' (penalty) and 61' (penalty), Bobby Walker 35', Jimmy Quinn 50'. Scotland: Billy Howden (Partick Thistle); Donald McLeod (Celtic); William McIntosh (Third Lanark); Neilly Gibson (Partick Thistle); Charlie Thomson (Heart of Midlothian); James Hay (Celtic); Jimmy McMenemy (Celtic); Bobby Walker (Heart of Midlothian); Jimmy Quinn (Celtic); Peter Somers (Celtic); George Wilson (Heart of Midlothian). Ireland: William Scott (Everton); Alexander McCartney (Ulster); William McCracken (Lisburn Distillery); John Darling (Linfield); James Connor (Glentoran); English McConnell (Cliftonville); John Thompson Mercer (Lisburn Distillery); James Maxwell (Linfield); Neill Murphy (Queens Park Rangers); Charles O'Hagan (Tottenham Hotspur); John Kirwan (Tottenham Hotspur). Sources differ or note: Attendance: Wikipedia 35,000; London Hearts 37,000. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1905-england-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-03-27",
+    "effective": "1905-03-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-england-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=84",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=80"
+    ],
+    "notes": "England 3-1 Wales (England home), British Home Championship 1904-05, Anfield, Liverpool, attendance 20,000 to 26,100, referee Tom Robertson (Scotland). Scorers: England: Vivian Woodward 55', 88', Stanley Harris 80'; Wales: Grenville Morris 75'. England: Harry Linacre (Nottingham Forest); Howard Spencer (Aston Villa); Herbert Smith (Reading); Sam Wolstenholme (Blackburn Rovers); Charlie Roberts (Manchester United); Alec Leake (Aston Villa); Dicky Bond (Bradford City); Steve Bloomer (Derby County); Vivian Woodward (Tottenham Hotspur); Stanley Harris (Old Westminsters); Harold Hardman (Everton). Wales: Leigh Richmond Roose (Stoke); Albert Jones (Nottingham Forest); Charles Richard Morris (Derby County); George Latham (Liverpool); Edward Hughes (Tottenham Hotspur); John Hughes (Liverpool); Billy Meredith (Manchester City); Lot Jones (Manchester City); Walter Martin Watkins (Sunderland); Grenville Morris (Nottingham Forest); Alfred Oliver (Blackburn Rovers). Sources differ or note: Attendance: Wikipedia 26,100; englandstats and the archive 20,000. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1905-england-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-04-01",
+    "effective": "1905-04-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-england-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=85",
+      "https://www.londonhearts.com/scotland/games/19050401.html"
+    ],
+    "notes": "England 1-0 Scotland (England home), British Home Championship 1904-05, The Crystal Palace, London, attendance 27,599 to 32,000, referee William Nunnerley (Wales). Scorers: England: Joe Bache 80'. England: James Henry Linacre (Nottingham Forest); Howard Spencer (Aston Villa); Herbert Smith (Reading); Herod Ruddlesdin (Sheffield Wednesday); Charles Roberts (Manchester United); Alexander Leake (Aston Villa); John Sharp (Everton); Stephen Bloomer (Derby County); Vivian Woodward (Tottenham Hotspur); Joseph William Bache (Aston Villa); George Arthur Bridgett (Sunderland). Scotland: John Lyall (Sheffield Wednesday); Andrew McCombie (Newcastle United); Jimmy Watson (Sunderland); Andrew Aitken (Newcastle United); Charlie Thomson (Heart of Midlothian); Peter McWilliam (Newcastle United); Bobby Walker (Heart of Midlothian); Jimmy Howie (Newcastle United); Alex Young (Liverpool); Peter Somers (Celtic); George Wilson (Heart of Midlothian). Sources differ or note: Attendance: Wikipedia and englandstats 32,000; London Hearts 27,599. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1905-ireland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1905-04-08",
+    "effective": "1905-04-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1905-ireland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=81",
+      "http://nifootball.blogspot.com/2010/11/071-8-april-1905_03.html"
+    ],
+    "notes": "Ireland 2-2 Wales (Ireland home), British Home Championship 1904-05, Solitude, Belfast, attendance 15,000, referee Frederick Thomas Kirkham (England). Scorers: Ireland: Neill Murphy 25', Charles O'Hagan 45'; Wales: Mart Watkins 10', Robert Atherton 38'. Ireland: XI not printed in any reachable source. Wales: John Tracey Morgan (Wrexham); Horace Blew (Wrexham); Charles Richard Morris (Derby County); George Richards (Shrewsbury Town); Edward Hughes (Tottenham Hotspur); John Hughes (Liverpool); William H. Matthews (Chester); Walter Martin Watkins (Sunderland); Billy Davies (Wrexham); Lot Jones (Manchester City); Robert Atherton (Middlesbrough). Sources differ or note: The Irish XI is not printed in any reachable source (the NI Statistics blog gives only the captain, J. Kirwan). Wikipedia credits Ireland's goals to Murphy and O'Hagan; the archive names the Welsh scorers only. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1906-ireland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-02-17",
+    "effective": "1906-02-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-ireland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=86"
+    ],
+    "notes": "Ireland 0-5 England (Ireland home), British Home Championship 1905-06, Solitude, Belfast, attendance 14,063 to 16,000, referee Tom Robertson (Scotland). Scorers: England: Dicky Bond 26', 89', Arthur Brown 32', Stanley Harris 56', Sammy Day 70'. Ireland: James Sherry; Johnny Darling; Hugh McIlroy; Jack Wright; Bob Milne; English McConnell; Andy Hunter; Tommy Mulholland; Val Harris; Charlie O'Hagan; Jack Kirwan. England: Jimmy Ashcroft (Woolwich Arsenal); Bob Crompton (Blackburn Rovers); Herbert Smith (Reading); Ben Warren (Derby County); Colin Veitch (Newcastle United); Kelly Houlker (Southampton); Dicky Bond (Bradford City); Sammy Day (Old Malvernians); Arthur Brown (Sheffield United); Stanley Harris (Old Westminsters); Bert Gosnell (Newcastle United). Sources differ or note: Ireland XI from englandstats, names only. Attendance: Wikipedia 14,063; englandstats 16,000. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1906-scotland-v-wales",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-03-03",
+    "effective": "1906-03-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-scotland-v-wales",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/19060303.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=82"
+    ],
+    "notes": "Scotland 0-2 Wales (Scotland home), British Home Championship 1905-06, Tynecastle Park, Edinburgh, attendance 25,000 to 27,000, referee John Lewis (England). Scorers: Wales: Lot Jones 50', John Love Jones 65'. Scotland: Jimmy Raeside (Third Lanark); Donald McLeod (Celtic); Andrew Richmond (Queen's Park); Alec McNair (Celtic); Charlie Thomson (Heart of Midlothian); John May (Rangers); George Stewart (Hibernian); Sandy MacFarlane (Dundee); Jimmy Quinn (Celtic); Thomas Fitchie (Arsenal); George Wilson (Heart of Midlothian). Wales: Leigh Richmond Roose (Stoke); Horace Blew (Wrexham); Charles Richard Morris (Derby County); Edwin Hughes (Wrexham); Morgan Maddox Morgan-Owen (Corinthians); George Latham (Liverpool); Lot Jones (Manchester City); Richard Morris (Leeds City); John Love Jones (Stoke); Richard Jones (Millwall Athletic); Robert Ernest Evans (Wrexham). Sources differ or note: Attendance: Wikipedia and the archive 25,000; London Hearts 27,000. A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1906-ireland-v-scotland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-03-17",
+    "effective": "1906-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ireland",
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-ireland-v-scotland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/19060317.html"
+    ],
+    "notes": "Ireland 0-1 Scotland (Ireland home), British Home Championship 1905-06, Dalymount Park, Dublin, attendance 8,000, referee Frederick Bye (England). Scorers: Scotland: Thomas Fitchie 52'. Ireland: Frederick William McKee (Cliftonville); George Willis (Linfield); John Darling (Linfield); John Wright (Cliftonville); Robert Milne (Linfield); Joseph J. Ledwidge (Shelbourne); Andrew Hunter (Lisburn Distillery); Thomas Stephen Mulholland (Belfast Celtic); Thomas Mayne Reid Waddell (Cliftonville); Charles O'Hagan (Tottenham Hotspur); John Kirwan (Tottenham Hotspur). Scotland: Harry Rennie (Hibernian); Donald McLeod (Celtic); David Hill (Third Lanark); James Young (Celtic); Charlie Thomson (Heart of Midlothian); John May (Rangers); Gladstone Hamilton (Port Glasgow Athletic); Bobby Walker (Heart of Midlothian); Jimmy Quinn (Celtic); Thomas Fitchie (Arsenal); Alec Smith (Rangers). A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1906-wales-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-03-19",
+    "effective": "1906-03-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-wales-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=87",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=83"
+    ],
+    "notes": "Wales 0-1 England (Wales home), British Home Championship 1905-06, Cardiff Arms Park, Cardiff, attendance 15,000 to 25,000, referee Robert Murray (Scotland). Scorers: England: Sammy Day 86'. Wales: Leigh Richmond Roose (Stoke); Albert Jones (Notts County); Horace Blew (Wrexham); Maurice Pryce Parry (Liverpool); Morgan Maddox Morgan-Owen (Corinthians); Edward Hughes (Tottenham Hotspur); Lot Jones (Manchester City); Hugh Morgan-Owen (Welshpool); Arthur William Green (Notts County); John Richard Lewis (Bristol Rovers); Robert Ernest Evans (Wrexham). England: Jimmy Ashcroft (Woolwich Arsenal); Bob Crompton (Blackburn Rovers); Herbert Smith (Reading); Ben Warren (Derby County); Colin Veitch (Newcastle United); Kelly Houlker (Southampton); Dicky Bond (Bradford City); Sammy Day (Old Malvernians); Alf Common (Middlesbrough); Stanley Harris (Old Westminsters); Gordon Wright (Cambridge University). Sources differ or note: Attendance: Wikipedia and englandstats 15,000; the archive 25,000. The archive names the referee R. T. Murray (Scotland), Wikipedia Robert Murray (Scotland). A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1906-wales-v-ireland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-04-02",
+    "effective": "1906-04-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-wales-v-ireland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_British_Home_Championship",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=84",
+      "http://nifootball.blogspot.com/2010/11/074-2-april-1906.html"
+    ],
+    "notes": "Wales 4-4 Ireland (Wales home), British Home Championship 1905-06, Racecourse Ground, Wrexham, attendance 5,000, referee Frederick Thomas Kirkham (England). Scorers: Wales: Arthur Green 13', 20', 28', Hugh Morgan-Owen 55'; Ireland: Harold Sloan 10', 25', 74', James Maxwell 72'. Wales: Leigh Richmond Roose (Stoke); James Roberts (Bradford City); Horace Blew (Wrexham); Edwin Hughes (Nottingham Forest); Morgan Maddox Morgan-Owen (Corinthians); Edward Hughes (Tottenham Hotspur); Lot Jones (Manchester City); Hugh Morgan-Owen (Welshpool); Arthur William Green (Notts County); Richard Jones (Millwall Athletic); Robert Ernest Evans (Wrexham). Ireland: Frederick William McKee (Cliftonville); George Willis (Linfield); John Darling (Linfield); John Wright (Cliftonville); Robert Milne (Linfield); Joseph J. Ledwidge (Shelbourne); Andrew Hunter (Lisburn Distillery); James Maxwell (Belfast Celtic); Charles O'Hagan (Tottenham Hotspur); Harold Alexander De Barbizon Sloan (Bohemians); John Kirwan (Chelsea). A man listed without a club: the source names none."
+  },
+  {
+    "id": "press-1906-scotland-v-england",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1906-04-07",
+    "effective": "1906-04-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland",
+        "england"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1906-scotland-v-england",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_British_Home_Championship",
+      "https://www.englandstats.com/matches.php?mid=88",
+      "https://www.londonhearts.com/scotland/games/19060407.html"
+    ],
+    "notes": "Scotland 2-1 England (Scotland home), British Home Championship 1905-06, Hampden Park, Glasgow, attendance 102,741, referee William Nunnerley (Wales). Scorers: Scotland: Jimmy Howie 40', 55'; England: Albert Shepherd 81'. Scotland: Peter McBride (Preston North End); Donald McLeod (Celtic); Billy Dunlop (Liverpool); Andrew Aitken (Newcastle United); Alex Raisbeck (Liverpool); Peter McWilliam (Newcastle United); George Stewart (Hibernian); Jimmy Howie (Newcastle United); Alex Menzies (Heart of Midlothian); George Livingstone (Manchester City); Alec Smith (Rangers). England: James Ashcroft (Woolwich Arsenal); Robert Crompton (Blackburn Rovers); Herbert Burgess (Manchester City); Benjamin Warren (Derby County); Colin Veitch (Newcastle United); Joseph Makepeace (Everton); Richard Bond (Bradford City); Samuel Day (Old Malvernians); Albert Shepherd (Bolton Wanderers); Stanley Harris (Old Westminsters); James Conlin (Bradford City). A man listed without a club: the source names none."
+  }
+]
