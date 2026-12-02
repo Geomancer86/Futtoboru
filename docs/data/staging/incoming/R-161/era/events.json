@@ -1,0 +1,1542 @@
+[
+  {
+    "id": "press-1953-0624-world-cup-qualifier-norway-v-saar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-06-24",
+    "effective": "1953-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0624-world-cup-qualifier-norway-v-saar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 1, 24 June 1953: Norway 2-3 Saar at Bislett Stadion, Oslo. Goals (minute): Norway: Thoresen 3', Dahlen 15'. Saar: Binkert 16', Otto 30', Siedl 55'. Saar played as a separate FIFA member then and is staged under germany for lack of a country record. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-0819-world-cup-qualifier-norway-v-west-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-08-19",
+    "effective": "1953-08-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0819-world-cup-qualifier-norway-v-west-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 1, 19 August 1953: Norway 1-1 West Germany at Ullevaal Stadion, Oslo. Goals (minute): Norway: Hennum 41'. West Germany: F. Walter 44'. Saar played as a separate FIFA member then and is staged under germany for lack of a country record. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-1011-world-cup-qualifier-west-germany-v-saar",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-10-11",
+    "effective": "1953-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-1011-world-cup-qualifier-west-germany-v-saar",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 1, 11 October 1953: West Germany 3-0 Saar at Neckarstadion, Stuttgart. Goals (minute): Morlock 13', 50'; Schade 70' (West Germany). Saar played as a separate FIFA member then and is staged under germany for lack of a country record. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-1108-world-cup-qualifier-saar-v-norway",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-11-08",
+    "effective": "1953-11-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-1108-world-cup-qualifier-saar-v-norway",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 1, 8 November 1953: Saar 0-0 Norway at Ludwigsparkstadion, Saarbrücken. Saar played as a separate FIFA member then and is staged under germany for lack of a country record. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-1122-world-cup-qualifier-west-germany-v-norway",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-11-22",
+    "effective": "1953-11-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-1122-world-cup-qualifier-west-germany-v-norway",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 1, 22 November 1953: West Germany 5-1 Norway at Volksparkstadion, Hamburg. Goals (minute): West Germany: Morlock 27', 63'; O. Walter 69'; F. Walter 80'; Rahn 88'. Norway: Nordahl 26'. Saar played as a separate FIFA member then and is staged under germany for lack of a country record. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0328-world-cup-qualifier-saar-v-west-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-03-28",
+    "effective": "1954-03-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0328-world-cup-qualifier-saar-v-west-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 1, 28 March 1954: Saar 1-3 West Germany at Ludwigsparkstadion, Saarbrücken. Goals (minute): Saar: Martin 68' (pen.). West Germany: Morlock 36', 48'; Schäfer 84'. Saar played as a separate FIFA member then and is staged under germany for lack of a country record. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-0525-world-cup-qualifier-finland-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-05-25",
+    "effective": "1953-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "finland",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0525-world-cup-qualifier-finland-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 2, 25 May 1953: Finland 2-4 Belgium at Olympiastadion, Helsinki. Goals (minute): Finland: Lehtovirta 49', 75'. Belgium: Coppens 4', 26', 83'; Anoul 9'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-0528-world-cup-qualifier-sweden-v-belgium",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-05-28",
+    "effective": "1953-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0528-world-cup-qualifier-sweden-v-belgium",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 2, 28 May 1953: Sweden 2-3 Belgium at Råsunda Stadion, Stockholm. Goals (minute): Sweden: Bengtsson 20'; Selmosson 26'. Belgium: Anoul 28'; Straetmans 37'; Lemberechts 40'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-0805-world-cup-qualifier-finland-v-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-08-05",
+    "effective": "1953-08-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "finland",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0805-world-cup-qualifier-finland-v-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 2, 5 August 1953: Finland 3-3 Sweden at Olympiastadion, Helsinki. Goals (minute): Finland: Lehtovirta 63'; Lahtinen 67'; Rikberg 70'. Sweden: Sandell 9', 71'; Persson 23'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-0816-world-cup-qualifier-sweden-v-finland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-08-16",
+    "effective": "1953-08-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0816-world-cup-qualifier-sweden-v-finland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 2, 16 August 1953: Sweden 4-0 Finland at Råsunda Stadion, Stockholm. Goals (minute): Sandberg 22'; Sandell 24', 61'; Sandin 56' (Sweden). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-0923-world-cup-qualifier-belgium-v-finland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-09-23",
+    "effective": "1953-09-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "finland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0923-world-cup-qualifier-belgium-v-finland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 2, 23 September 1953: Belgium 2-2 Finland at Heysel Stadion, Brussels. Goals (minute): Belgium: Bollen 25', 75'. Finland: Lahtinen 83'; Vaihela 90'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-1008-world-cup-qualifier-belgium-v-sweden",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-10-08",
+    "effective": "1953-10-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-1008-world-cup-qualifier-belgium-v-sweden",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 2, 8 October 1953: Belgium 2-0 Sweden at Heysel Stadion, Brussels. Goals (minute): Coppens 23'; Mees 49' (Belgium). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-0920-world-cup-qualifier-luxembourg-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-09-20",
+    "effective": "1953-09-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "luxembourg",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0920-world-cup-qualifier-luxembourg-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 4, 20 September 1953: Luxembourg 1-6 France at Stade Municipal, Luxembourg. Goals (minute): Luxembourg: Kohn 6'. France: Piantoni 5'; Kopa 10'; Cicci 41'; Glovacki 44'; Kargu 73'; Flamion 88'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-1217-world-cup-qualifier-france-v-luxembourg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-12-17",
+    "effective": "1953-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "luxembourg"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-1217-world-cup-qualifier-france-v-luxembourg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 4, 17 December 1953: France 8-0 Luxembourg at Parc des Princes, Paris. Goals (minute): Desgranges 2', 88'; Vincent 6', 10'; Fontaine 21', 75', 80'; Foix 57' (France). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-0927-world-cup-qualifier-austria-v-portugal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-09-27",
+    "effective": "1953-09-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0927-world-cup-qualifier-austria-v-portugal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 5, 27 September 1953: Austria 9-1 Portugal at Praterstadion, Vienna. Goals (minute): Austria: Ocwirk 13'; Probst 14', 19', 31', 59', 70'; Happel 68' (pen.); Wagner 83'; Dienst 87'. Portugal: Águas 60'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-1129-world-cup-qualifier-portugal-v-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-11-29",
+    "effective": "1953-11-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-1129-world-cup-qualifier-portugal-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 5, 29 November 1953: Portugal 0-0 Austria at Estádio Nacional, Lisbon. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-0614-world-cup-qualifier-czechoslovakia-v-romania",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-06-14",
+    "effective": "1953-06-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0614-world-cup-qualifier-czechoslovakia-v-romania",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 8, 14 June 1953: Czechoslovakia 2-0 Romania at Strahov Stadium, Prague. Goals (minute): Pažický 54'; Vlk 63' (Czechoslovakia). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-0628-world-cup-qualifier-romania-v-bulgaria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-06-28",
+    "effective": "1953-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0628-world-cup-qualifier-romania-v-bulgaria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 8, 28 June 1953: Romania 3-1 Bulgaria at 23 August Stadium, Bucharest. Goals (minute): Romania: Pecsovszky 20', 30'; Ene 82'. Bulgaria: Tashkov 53'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-0906-world-cup-qualifier-bulgaria-v-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-09-06",
+    "effective": "1953-09-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0906-world-cup-qualifier-bulgaria-v-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 8, 6 September 1953: Bulgaria 1-2 Czechoslovakia at Vasil Levski National Stadium, Sofia. Goals (minute): Bulgaria: Bozhkov 55' (pen.). Czechoslovakia: Vlk 5', 40'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-1011-world-cup-qualifier-bulgaria-v-romania",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-10-11",
+    "effective": "1953-10-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria",
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-1011-world-cup-qualifier-bulgaria-v-romania",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 8, 11 October 1953: Bulgaria 1-2 Romania at Vasil Levski National Stadium, Sofia. Goals (minute): Bulgaria: Kolev 28'. Romania: Serfözö 27'; Călinoiu 52'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-1025-world-cup-qualifier-romania-v-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-10-25",
+    "effective": "1953-10-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-1025-world-cup-qualifier-romania-v-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 8, 25 October 1953: Romania 0-1 Czechoslovakia at 23 August Stadium, Bucharest. Goals (minute): Šafránek 38' (pen.) (Czechoslovakia). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-1108-world-cup-qualifier-czechoslovakia-v-bulgaria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-11-08",
+    "effective": "1953-11-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic",
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-1108-world-cup-qualifier-czechoslovakia-v-bulgaria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 8, 8 November 1953: Czechoslovakia 0-0 Bulgaria at Tehelné pole, Bratislava. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-0509-world-cup-qualifier-yugoslavia-v-greece",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-05-09",
+    "effective": "1953-05-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0509-world-cup-qualifier-yugoslavia-v-greece",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 10, 9 May 1953: Yugoslavia 1-0 Greece at Stadion JNA, Belgrade; attendance 50,000. Goals (minute): Matošić 71' (Yugoslavia). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-1101-world-cup-qualifier-greece-v-israel",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-11-01",
+    "effective": "1953-11-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece",
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-1101-world-cup-qualifier-greece-v-israel",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 10, 1 November 1953: Greece 1-0 Israel at Leoforos Alexandras, Athens; attendance 22,000. Goals (minute): Bembis 52' (Greece). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-1108-world-cup-qualifier-yugoslavia-v-israel",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-11-08",
+    "effective": "1953-11-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-1108-world-cup-qualifier-yugoslavia-v-israel",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 10, 8 November 1953: Yugoslavia 1-0 Israel at Stadion Gradski Park, Skopje; attendance 25,000. Goals (minute): Milutinović 3' (Yugoslavia). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0308-world-cup-qualifier-israel-v-greece",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-03-08",
+    "effective": "1954-03-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0308-world-cup-qualifier-israel-v-greece",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 10, 8 March 1954: Israel 0-2 Greece at Ramat Gan Stadium; attendance 35,000. Goals (minute): Kokkinakis 61'; Kamaras 83' (Greece). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0321-world-cup-qualifier-israel-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-03-21",
+    "effective": "1954-03-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "israel",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0321-world-cup-qualifier-israel-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 10, 21 March 1954: Israel 0-1 Yugoslavia at Ramat Gan Stadium; attendance 50,000. Goals (minute): Zebec 80' (Yugoslavia). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0328-world-cup-qualifier-greece-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-03-28",
+    "effective": "1954-03-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0328-world-cup-qualifier-greece-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 10, 28 March 1954: Greece 0-1 Yugoslavia at Leoforos Alexandras, Athens; attendance 25,000. Goals (minute): Veselinović 50' (Yugoslavia). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0214-world-cup-qualifier-paraguay-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-02-14",
+    "effective": "1954-02-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0214-world-cup-qualifier-paraguay-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 11, 14 February 1954: Paraguay 4-0 Chile at Estadio Libertad, Asunción; attendance 15,000. Goals (minute): Lugo 30'; J. Parodi 52'; Hermosilla 70'; S. Parodi 79' (Paraguay). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0221-world-cup-qualifier-chile-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-02-21",
+    "effective": "1954-02-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0221-world-cup-qualifier-chile-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 11, 21 February 1954: Chile 1-3 Paraguay at Estadio Nacional, Santiago; attendance 42,130. Goals (minute): Chile: Robledo 16'. Paraguay: Lugo 17', 63'; J. Parodi 84'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0228-world-cup-qualifier-chile-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-02-28",
+    "effective": "1954-02-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "chile",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0228-world-cup-qualifier-chile-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 11, 28 February 1954: Chile 0-2 Brazil at Estadio Nacional, Santiago; attendance 25,085. Goals (minute): Baltazar 38', 63' (Brazil). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0307-world-cup-qualifier-paraguay-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-03-07",
+    "effective": "1954-03-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "paraguay",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0307-world-cup-qualifier-paraguay-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 11, 7 March 1954: Paraguay 0-1 Brazil at Estadio Libertad, Asunción; attendance 15,000. Goals (minute): Baltazar 52' (Brazil). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0314-world-cup-qualifier-brazil-v-chile",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-03-14",
+    "effective": "1954-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "chile"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0314-world-cup-qualifier-brazil-v-chile",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 11, 14 March 1954: Brazil 1-0 Chile at Maracanã, Rio de Janeiro; attendance 112,809. Goals (minute): Baltazar 35' (Brazil). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0321-world-cup-qualifier-brazil-v-paraguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-03-21",
+    "effective": "1954-03-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "paraguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0321-world-cup-qualifier-brazil-v-paraguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 11, 21 March 1954: Brazil 4-1 Paraguay at Maracanã, Rio de Janeiro; attendance 112,809. Goals (minute): Brazil: Botelho 60', 85'; Baltazar 62'; Maurinho 90'. Paraguay: Martínez 75'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-0719-world-cup-qualifier-mexico-v-haiti",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-07-19",
+    "effective": "1953-07-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "haiti"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-0719-world-cup-qualifier-mexico-v-haiti",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 12, 19 July 1953: Mexico 8-0 Haiti at Estadio Olímpico, Mexico City. Goals (minute): Balcázar 23', 26', 76'; Gómez 27'; Tellez 34'; Arnauda 38', 69', 85' (Mexico). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1953-1227-world-cup-qualifier-haiti-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1953-12-27",
+    "effective": "1953-12-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1953-1227-world-cup-qualifier-haiti-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 12, 27 December 1953: Haiti 0-4 Mexico at Stade Paul-Magloire, Port-au-Prince; attendance 27,000. Goals (minute): Ávalos 6'; Lamadrid 15', 59'; Balcázar 65' (Mexico). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0110-world-cup-qualifier-mexico-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-01-10",
+    "effective": "1954-01-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0110-world-cup-qualifier-mexico-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 12, 10 January 1954: Mexico 4-0 United States at Estadio Olímpico, Mexico City; attendance 60,000. Goals (minute): Balcázar 5'; Scheppel (United States) own goal 16'; Lamadrid 47'; Naranjo 63' (Mexico). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0114-world-cup-qualifier-mexico-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-01-14",
+    "effective": "1954-01-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0114-world-cup-qualifier-mexico-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 12, 14 January 1954: Mexico 3-1 United States at Estadio Olímpico, Mexico City; attendance 40,000. Goals (minute): Mexico: A. Torres 60', 89'; Lamadrid 82'. United States: Looby 6'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0403-world-cup-qualifier-haiti-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-04-03",
+    "effective": "1954-04-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0403-world-cup-qualifier-haiti-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 12, 3 April 1954: Haiti 2-3 United States at Stade Paul-Magloire, Port-au-Prince. Goals (minute): Haiti: Ellie 60' (pen.), 89'. United States: Casey 20'; Chacurian 42'; Looby 83'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0404-world-cup-qualifier-haiti-v-united-states",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-04-04",
+    "effective": "1954-04-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "haiti",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0404-world-cup-qualifier-haiti-v-united-states",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 12, 4 April 1954: Haiti 0-3 United States at Stade Paul-Magloire, Port-au-Prince; attendance 6,000. Goals (minute): Looby 22', 65'; Mendoza 31' (United States). The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0307-world-cup-qualifier-japan-v-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-03-07",
+    "effective": "1954-03-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0307-world-cup-qualifier-japan-v-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 13, 7 March 1954: Japan 1-5 South Korea at Meiji Jingu Gaien, Tokyo; attendance 8,000. Goals (minute): Japan: Naganuma 16'. South Korea: Chung Nam-sik 22', 83'; Choi Kwang-suk 34'; Choi Chung-min 68', 87'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0314-world-cup-qualifier-south-korea-v-japan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-03-14",
+    "effective": "1954-03-14",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "south-korea",
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0314-world-cup-qualifier-south-korea-v-japan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, Group 13, 14 March 1954: South Korea 2-2 Japan at Meiji Jingu Gaien, Tokyo; attendance 13,000. Goals (minute): South Korea: Chung Nam-sik 20'; Choi Chung-min 43'. Japan: Iwatani 17', 61'. The page prints no referees or line-ups for qualifiers. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0317-world-cup-qualifying-lots-turkey-spain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-03-17",
+    "effective": "1954-03-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0317-world-cup-qualifying-lots-turkey-spain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup qualification, group 6 play-off, 17 March 1954, Stadio Olimpico, Rome: Turkey 2-2 Spain after extra time (qualification page: Turkey Burhan 25', Suat 64'; Spain Artetxe 11', Escudero 78'). Turkey and Spain had won one match each (Spain 4-1 at Madrid on 6 January, Turkey 1-0 at Istanbul on 14 March), so the play-off was decided by a drawing of lots, which Turkey won; the page says a 14-year-old boy drew Turkey's name blindfolded. Turkey went to the finals, Spain did not. Source: en.wikipedia 1954 FIFA World Cup qualification."
+  },
+  {
+    "id": "press-1954-0328-world-cup-1954-qualification-summary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-03-28",
+    "effective": "1954-03-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland",
+        "uruguay",
+        "hungary",
+        "brazil",
+        "mexico",
+        "south-korea",
+        "turkey",
+        "italy",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0328-world-cup-1954-qualification-summary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_qualification",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup"
+    ],
+    "notes": "R-161: Qualification for the 1954 FIFA World Cup (the last qualifier was Greece 0-1 Yugoslavia on 28 March 1954). Switzerland (hosts) and Uruguay (defending champions) qualified automatically; Hungary qualified without a match when Poland and Iceland withdrew from group 7. Spain and Turkey were level after a play-off in Rome and Turkey won the drawing of lots. Brazil qualified, the first time they had to play qualifiers (Peru withdrew from their group and FIFA rejected Bolivia's entry); Mexico qualified in group 12 (FIFA rejected Costa Rica and Cuba; the United States played all their games away); South Korea beat Japan 5-1 and drew 2-2 in Tokyo (Taiwan withdrew; FIFA rejected India and South Vietnam); Italy beat Egypt; Yugoslavia won group 10 over Greece and Israel. Argentina did not take part; East Germany did not enter. Debutants at the finals: Scotland, Turkey and South Korea (the first independent Asian country at a World Cup); Turkey and Scotland had qualified for 1950 but withdrew. Sources: en.wikipedia 1954 FIFA World Cup qualification and main page."
+  },
+  {
+    "id": "press-1954-0616-world-cup-brazil-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-16",
+    "effective": "1954-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0616-world-cup-brazil-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_1",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, group 1, 16 June 1954: Brazil 5-0 Mexico at Stade des Charmilles, Geneva. Referee Raymon Wyssling (Switzerland); attendance 13,470. Goals (minute): Brazil: Baltazar 23', Didi 30', Pinga 34' and 43', Julinho 69'. Brazil XI (manager Zezé Moreira; position labels as the page prints them, (c) = captain): GK Castilho; RB Djalma Santos; CH Pinheiro; LB Nílton Santos; RH Brandãozinho; LH Bauer (c); OR Julinho; IR Didi; CF Baltazar; IL Pinga; OL Rodrigues. Mexico XI (manager Antonio López Herranz): GK Salvador Mota; Narciso López; Jorge Romo; Juan Gómez; Raúl Cárdenas; Rafael Ávalos; Alfredo Torres; José Naranjo (c); José Luis Lamadrid; Tomás Balcázar; Raúl Arellano. The page heads the Brazil XI \"Mexico\"; assigned by manager. Brazil's first group match. Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_1 and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0616-world-cup-yugoslavia-v-france",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-16",
+    "effective": "1954-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia",
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0616-world-cup-yugoslavia-v-france",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_1",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, group 1, 16 June 1954: Yugoslavia 1-0 France at Stade Olympique de la Pontaise, Lausanne. Referee Benjamin Griffiths (Wales); attendance 16,000. Goals (minute): Yugoslavia: Milutinović 15'. Yugoslavia XI (manager Aleksandar Tirnanić; position labels as the page prints them, (c) = captain): GK Vladimir Beara; RB Branko Stanković; CH Ivica Horvat; LB Tomislav Crnković; RH Zlatko Čajkovski; LH Vujadin Boškov; Miloš Milutinović; Rajko Mitić; Bernard Vukas; Stjepan Bobek (c); Branko Zebec. France XI (manager Pierre Pibarot): GK François Remetter; RB Lazare Gianessi; CH Robert Jonquet (c); LB Raymond Kaelbel; RH Jean-Jacques Marcel; LH Armand Penverne; René Dereuddre; Léon Glovacki; Raymond Kopa; André Strappe; OL Jean Vincent. Yugoslavia staged as serbia (proposal 8). Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_1 and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0619-world-cup-brazil-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-19",
+    "effective": "1954-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0619-world-cup-brazil-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_1",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, group 1, 19 June 1954: Brazil 1-1 Yugoslavia at Stade Olympique de la Pontaise, Lausanne. Referee Charlie Faultless (Scotland); attendance 24,637. Goals (minute): Brazil: Didi 69'. Yugoslavia: Zebec 48'. After extra time (the page marks a.e.t.). Brazil XI (manager Zezé Moreira; position labels as the page prints them, (c) = captain): GK Castilho; RB Djalma Santos; CH Pinheiro; LB Nílton Santos; RH Brandãozinho; LH Bauer (c); OR Julinho; IR Didi; CF Baltazar; IL Pinga; OL Rodrigues. Yugoslavia XI (manager Aleksandar Tirnanić): GK Vladimir Beara; RB Branko Stanković; CH Ivica Horvat; LB Tomislav Crnković; RH Zlatko Čajkovski; LH Vujadin Boškov; Miloš Milutinović; Rajko Mitić (c); Bernard Vukas; Dionizije Dvornić; Branko Zebec. Brazil and Yugoslavia both finished group 1 on 3 points and both played the quarter-finals. The Yugoslavia and Brazil XI headings are swapped on the page; assigned by manager. Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_1 and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0619-world-cup-france-v-mexico",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-19",
+    "effective": "1954-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0619-world-cup-france-v-mexico",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_1",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, group 1, 19 June 1954: France 3-2 Mexico at Stade des Charmilles, Geneva. Referee Manuel Asensi (Spain); attendance 19,000. Goals (minute): France: Vincent 19', Cárdenas 46' (own goal), Kopa 88' (pen.). Mexico: Lamadrid 54', Balcázar 85'. France XI (manager Pierre Pibarot; position labels as the page prints them, (c) = captain): GK François Remetter; Lazare Gianessi; Raymond Kaelbel; LB Roger Marche (c); Jean-Jacques Marcel; Abderrahmane Mahjoub; Abdelaziz Ben Tifour; René Dereuddre; Raymond Kopa; André Strappe; OL Jean Vincent. Mexico XI (manager Antonio López Herranz): GK Antonio Carbajal; Narciso López; Jorge Romo; Saturnino Martínez; Raúl Cárdenas; Rafael Ávalos; Alfredo Torres; José Naranjo (c); José Luis Lamadrid; Tomás Balcázar; Raúl Arellano. Mexico finished bottom of group 1 with no points. Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_1 and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0617-world-cup-west-germany-v-turkey",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-17",
+    "effective": "1954-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0617-world-cup-west-germany-v-turkey",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_2",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, group 2, 17 June 1954: West Germany 4-1 Turkey at Wankdorf Stadium, Bern. Referee José da Costa Vieira (Portugal); attendance 28,000. Goals (minute): West Germany: Schäfer 14', Klodt 52', O. Walter 60', Morlock 84'. Turkey: Mamat 2'. West Germany XI (manager Sepp Herberger; position labels as the page prints them, (c) = captain): GK Toni Turek; RB Fritz Laband; LB Werner Kohlmeyer; CH Josef Posipal; RH Horst Eckel; LH Karl Mai; OR Bernhard Klodt; IR Max Morlock; CF Ottmar Walter; IL Fritz Walter (c); OL Hans Schäfer. Turkey XI (manager Sandro Puppo): GK Turgay Şeren (c); Rıdvan Bolatlı; Basri Dirimlili; Mustafa Ertan; Çetin Zeybek; Rober Eryol; Erol Keskin; Suat Mamat; Feridun Buğeker; Burhan Sargun; Lefter Küçükandonyadis. Turkey's first World Cup finals match. Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_2 and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0617-world-cup-hungary-v-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-17",
+    "effective": "1954-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0617-world-cup-hungary-v-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_2",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, group 2, 17 June 1954: Hungary 9-0 South Korea at Hardturm Stadium, Zurich. Referee Raymond Vincenti (France); attendance 13,000. Goals (minute): Hungary: Puskás 12', 89'; Lantos 18'; Kocsis 24', 36', 50'; Czibor 59'; Palotás 75', 83'. Hungary XI (manager Gusztáv Sebes; position labels as the page prints them, (c) = captain): GK Gyula Grosics; RB Jenő Buzánszky; CH Gyula Lóránt; LB Mihály Lantos; RH József Bozsik; LH Ferenc Szojka; OR László Budai; IR Sándor Kocsis; SS Péter Palotás; IL Ferenc Puskás (c); OL Zoltán Czibor. South Korea XI (manager Kim Yong-sik): GK Hong Deok-young; Park Kyu-chung; Kang Chang-gi; Park Jae-seung; Min Byung-dae (c); Chu Yung-kwang; Chung Nam-sik; Park Il-kap; Sung Nak-woon; Woo Sang-kwon; Choi Chung-min. South Korea's first World Cup finals match, the first by an independent Asian country. Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_2 and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0620-world-cup-hungary-v-west-germany",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-20",
+    "effective": "1954-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0620-world-cup-hungary-v-west-germany",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_2",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, group 2, 20 June 1954: Hungary 8-3 West Germany at St. Jakob Stadium, Basel. Referee William Ling (England); attendance 56,000. Goals (minute): Hungary: Kocsis 3', 21', 69', 78'; Puskás 17'; Hidegkuti 52', 54'; J. Tóth 75'. West Germany: Pfaff 25', Rahn 77', Herrmann 84'. Hungary XI (manager Gusztáv Sebes; position labels as the page prints them, (c) = captain): GK Gyula Grosics; RB Jenő Buzánszky; LB Mihály Lantos; RH József Bozsik; CH Gyula Lóránt; LH József Zakariás; OR József Tóth; IR Sándor Kocsis; SS Nándor Hidegkuti; IL Ferenc Puskás (c); OL Zoltán Czibor. West Germany XI (manager Sepp Herberger): GK Heinz Kwiatkowski; RB Hans Bauer; LB Werner Kohlmeyer; CH Josef Posipal; Werner Liebrich; Paul Mebus; OR Helmut Rahn; IR Horst Eckel; CF Alfred Pfaff; IL Fritz Walter (c); OL Richard Herrmann. Herberger fielded a weakened side (several regulars rested, per the Herberger and Miracle of Bern pages). Puskás suffered a hairline ankle fracture from a foul by Werner Liebrich (Miracle of Bern page) and missed the quarter- and semi-finals. Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_2 and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0620-world-cup-turkey-v-south-korea",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-20",
+    "effective": "1954-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey",
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0620-world-cup-turkey-v-south-korea",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_2",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, group 2, 20 June 1954: Turkey 7-0 South Korea at Stade des Charmilles, Geneva. Referee Esteban Marino (Uruguay); attendance 4,000. Goals (minute): Turkey: Mamat 10', 30'; Lefter 24'; Sargun 37', 64', 70'; Keskin 76'. Turkey XI (manager Sandro Puppo; position labels as the page prints them, (c) = captain): GK Turgay Şeren (c); Rıdvan Bolatlı; Basri Dirimlili; Mustafa Ertan; Çetin Zeybek; Rober Eryol; Erol Keskin; Suat Mamat; Necmi Onarıcı; Lefter Küçükandonyadis; Burhan Sargun. South Korea XI (manager Kim Yong-sik): GK Hong Deok-young; Park Kyu-chung (c); Han Chang-wha; Li Jong-kap; Kim Ji-sung; Kang Chang-gi; Choi Yung-keun; Lee Soo-nam; Li Ki-joo; Woo Sang-kwon; Chung Kook-chin. Turkey and West Germany finished level on 2 points in group 2, so a play-off decided second place. Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_2 and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0623-world-cup-west-germany-v-turkey-playoff",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-23",
+    "effective": "1954-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0623-world-cup-west-germany-v-turkey-playoff",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_2",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, group 2 play-off, 23 June 1954: West Germany 7-2 Turkey at Hardturm Stadium, Zurich. Referee Raymond Vincenti (France); attendance 17,000. Goals (minute): West Germany: O. Walter 7'; Schäfer 12', 79'; Morlock 30', 60', 77'; F. Walter 62'. Turkey: Ertan 21', Lefter 82'. West Germany XI (manager Sepp Herberger; position labels as the page prints them, (c) = captain): GK Toni Turek; RB Fritz Laband; LB Hans Bauer; CH Josef Posipal; RH Horst Eckel; LH Karl Mai; OR Bernhard Klodt; IR Max Morlock; CF Ottmar Walter; IL Fritz Walter (c); OL Hans Schäfer. Turkey XI (manager Sandro Puppo): GK Şükrü Ersoy; Rıdvan Bolatlı; Basri Dirimlili; Naci Erdem; Çetin Zeybek; Rober Eryol; Erol Keskin; Lefter Küçükandonyadis (c); Necmi Onarıcı; Mustafa Ertan; Coşkun Taş. West Germany won the play-off and went to the quarter-finals; Turkey were out. Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_2 and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0616-world-cup-uruguay-v-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-16",
+    "effective": "1954-06-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0616-world-cup-uruguay-v-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_3",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, group 3, 16 June 1954: Uruguay 2-0 Czechoslovakia at Wankdorf Stadium, Bern. Referee Arthur Ellis (England); attendance 20,500. Goals (minute): Uruguay: Míguez 71'; Schiaffino 84'. Uruguay XI (manager Juan López; position labels as the page prints them, (c) = captain): GK Roque Máspoli; RB Víctor Rodríguez Andrade; CB José Santamaría; CB William Martínez; LWB Luis Cruz; CH Obdulio Varela (c); OR Julio Abbadie; IR Javier Ambrois; CF Oscar Míguez; IL Juan Schiaffino; OL Carlos Borges. Czechoslovakia XI (manager Karol Borhy): GK Theodor Reimann; DF František Šafránek; DF Jiří Hledík; LB Ladislav Novák (c); MF Jiří Trnka; MF Jan Hertl; FW Ladislav Hlaváček; FW Otto Hemele; FW Ladislav Kačáni; FW Emil Pažický; FW Jiří Pešek. Uruguay entered as defending champions and played no qualifying match. Czechoslovakia staged as czech-republic (proposal 8). Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_3 and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0619-world-cup-austria-v-czechoslovakia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-19",
+    "effective": "1954-06-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0619-world-cup-austria-v-czechoslovakia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_3",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, group 3, 19 June 1954: Austria 5-0 Czechoslovakia at Hardturm Stadium, Zurich. Referee Vasa Stefanović (Yugoslavia); attendance 26,000. Goals (minute): Austria: Stojaspal 3', 65'; Probst 4', 21', 24'. Austria XI (manager Walter Nausch; position labels as the page prints them, (c) = captain): GK Kurt Schmied; Gerhard Hanappi; Ernst Happel; Leopold Barschandt; Ernst Ocwirk (c); Karl Koller; Robert Körner; Theodor Wagner; Ernst Stojaspal; Erich Probst; Alfred Körner. Czechoslovakia XI (manager Karol Borhy): GK Imrich Stacho; František Šafránek; Svatopluk Pluskal; LB Ladislav Novák (c); Jiří Trnka; Jan Hertl; Ladislav Hlaváček; Otto Hemele; Ladislav Kačáni; Emil Pažický; Tadeáš Kraus. Austria and Uruguay both finished group 3 on 4 points and advanced. Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_3 and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0626-world-cup-austria-v-switzerland",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-26",
+    "effective": "1954-06-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0626-world-cup-austria-v-switzerland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, quarter-final, 26 June 1954: Austria 7-5 Switzerland at Stade Olympique de la Pontaise, Lausanne. Referee Charlie Faultless (Scotland); assistant referees Emil Schmetzer (West Germany) and Manuel Asensi (Spain); attendance 35,000. Goals (minute): Austria: Wagner 25', 27', 53'; A. Körner 26', 34'; Ocwirk 32'; Probst 76'. Switzerland: Ballaman 16', 39'; Hügi 17', 19', 60'. Quarter-final; 12 goals in the match (7-5). Austria XI (manager Walter Nausch; position labels as the page prints them, (c) = captain): GK Kurt Schmied; RB Gerhard Hanappi; CB Ernst Happel; LB Leopold Barschandt; RH Ernst Ocwirk (c); LH Karl Koller; OR Robert Körner; IR Ernst Stojaspal; CF Theodor Wagner; IL Erich Probst; OL Alfred Körner. Switzerland XI (manager Karl Rappan): GK Eugène Parlier; André Neury; Willy Kernen; Oliver Eggimann; Roger Bocquet (c); Charles Casali; Charles Antenen; Roger Vonlanthen; Josef Hügi; Robert Ballaman; Jacques Fatton. Switzerland led 3-0 after 19 minutes (Ballaman 16, Hügi 17, 19). Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0627-world-cup-west-germany-v-yugoslavia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-27",
+    "effective": "1954-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0627-world-cup-west-germany-v-yugoslavia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, quarter-final, 27 June 1954: West Germany 2-0 Yugoslavia at Stade des Charmilles, Geneva. Referee István Zsolt (Hungary); attendance 17,000. Goals (minute): West Germany: Horvat 9' (own goal), Rahn 85'. West Germany XI (manager Sepp Herberger; position labels as the page prints them, (c) = captain): GK Toni Turek; RB Fritz Laband; CH Werner Liebrich; LB Werner Kohlmeyer; RH Horst Eckel; LH Karl Mai; OR Helmut Rahn; IR Max Morlock; CF Ottmar Walter; IL Fritz Walter (c); OL Hans Schäfer. Yugoslavia XI (manager Aleksandar Tirnanić): GK Vladimir Beara; RB Branko Stanković; CH Ivica Horvat; LB Tomislav Crnković; RH Zlatko Čajkovski; LH Vujadin Boškov; Miloš Milutinović; Rajko Mitić (c); Bernard Vukas; Stjepan Bobek; Branko Zebec. Yugoslavia staged as serbia (proposal 8). Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0627-world-cup-hungary-v-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-27",
+    "effective": "1954-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0627-world-cup-hungary-v-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, quarter-final, 27 June 1954: Hungary 4-2 Brazil at Wankdorf Stadium, Bern. Referee Arthur Ellis (England); assistant referees William Ling (England) and Raymon Wyssling (Switzerland); attendance 40,000. Goals (minute): Hungary: Hidegkuti 4'; Kocsis 7', 88'; Lantos 60' (pen.). Brazil: Djalma Santos 18' (pen.); Julinho 65'. The Battle of Berne: József Bozsik (Hungary) and Nílton Santos (Brazil) were sent off at 71' after fighting, and Humberto Tozzi (Brazil) at 79' for kicking Gyula Lóránt; 42 free kicks, 2 penalties, 4 cautions, 3 dismissals. A Brazilian pitch invasion by journalists and officials followed the second Hungarian penalty and police cleared the field; fighting went on in the tunnel and corridor, and Brazilian players invaded the Hungarian dressing room, driven out by Hungarian AVH security police with batons and drawn guns. FIFA took no action and left discipline to the national associations; the semi-final draw (held 27 June) was delayed by a Hungarian complaint. Hungary XI (manager Gusztáv Sebes; position labels as the page prints them, (c) = captain): GK Gyula Grosics; RB Jenő Buzánszky; CH Gyula Lóránt; LB Mihály Lantos; RH József Bozsik (c; sent off 71'); LH József Zakariás; OR József Tóth; IR Sándor Kocsis; SS Nándor Hidegkuti; IL Zoltán Czibor; OL Mihály Tóth. Brazil XI (manager Zezé Moreira): GK Castilho; RB Djalma Santos; CH Pinheiro; LB Nílton Santos (sent off 71'); RH Brandãozinho; LH Bauer (c); OR Julinho; IR Didi; CF Índio; IL Humberto (sent off 79'); OL Maurinho. The knockout page also shows 30 June / Lausanne / a.e.t. in its bracket for this result; its match section and the Battle of Berne article both say 27 June, Wankdorf, 40,000, no extra time (the bracket is read as a page slip). Puskás was injured and did not play. The other source page is https://en.wikipedia.org/wiki/Battle_of_Berne_(1954_FIFA_World_Cup). Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0630-world-cup-west-germany-v-austria",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-30",
+    "effective": "1954-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0630-world-cup-west-germany-v-austria",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, semi-final, 30 June 1954: West Germany 6-1 Austria at St. Jakob Stadium, Basel. Referee Vincenzo Orlandini (Italy); attendance 58,000. Goals (minute): West Germany: Schäfer 31'; Morlock 47'; F. Walter 54' (pen.), 64' (pen.); O. Walter 61', 89'. Austria: Probst 51'. West Germany XI (manager Sepp Herberger; position labels as the page prints them, (c) = captain): GK Toni Turek; RB Josef Posipal; CH Werner Liebrich; LB Werner Kohlmeyer; RH Horst Eckel; LH Karl Mai; OR Helmut Rahn; IR Max Morlock; CF Ottmar Walter; IL Fritz Walter (c); OL Hans Schäfer. Austria XI (manager Walter Nausch): GK Walter Zeman; Gerhard Hanappi; Ernst Happel; Walter Schleger; Ernst Ocwirk (c); Karl Koller; Robert Körner; Theodor Wagner; Ernst Stojaspal; Erich Probst; Alfred Körner. West Germany reached the final; Austria played the third-place match. Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0630-world-cup-hungary-v-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-06-30",
+    "effective": "1954-06-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0630-world-cup-hungary-v-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, semi-final, 30 June 1954: Hungary 4-2 Uruguay at Stade Olympique de la Pontaise, Lausanne. Referee Benjamin Griffiths (Wales); attendance 45,000. Goals (minute): Hungary: Czibor 13'; Hidegkuti 46'; Kocsis 111', 116'. Uruguay: Hohberg 75', 86'. After extra time (Hohberg's two goals made it 2-2 at 86'). Hungary XI (manager Gusztáv Sebes; position labels as the page prints them, (c) = captain): GK Gyula Grosics; RB Jenő Buzánszky; CH Gyula Lóránt; LB Mihály Lantos; RH József Bozsik (c); LH József Zakariás; OR László Budai; IR Sándor Kocsis; CF Péter Palotás; IL Nándor Hidegkuti; OL Zoltán Czibor. Uruguay XI (manager Juan López): GK Roque Máspoli; RB Víctor Rodríguez Andrade; CB José Santamaría; CB William Martínez (c); LWB Luis Cruz; CH Néstor Carballo; OR Rafael Souto; IR Javier Ambrois; CF Juan Hohberg; IL Juan Schiaffino; OL Carlos Borges. Hungary reached the final; Uruguay played the third-place match. Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0703-world-cup-austria-v-uruguay-third-place",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-07-03",
+    "effective": "1954-07-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0703-world-cup-austria-v-uruguay-third-place",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, match for third place, 3 July 1954: Austria 3-1 Uruguay at Hardturm Stadium, Zurich. Referee Raymon Wyssling (Switzerland); attendance 32,000. Goals (minute): Austria: Stojaspal 16' (pen.); Cruz 59' (own goal); Ocwirk 89'. Uruguay: Hohberg 22'. Austria XI (manager Walter Nausch; position labels as the page prints them, (c) = captain): GK Kurt Schmied; Gerhard Hanappi; Leopold Barschandt; Walter Kollmann; Ernst Ocwirk (c); Karl Koller; Robert Körner; Theodor Wagner; Erich Probst; Robert Dienst; Ernst Stojaspal. Uruguay XI (manager Juan López): GK Roque Máspoli; RB Víctor Rodríguez Andrade; CB José Santamaría; CB William Martínez (c); LWB Luis Cruz; CH Néstor Carballo; OR Julio Abbadie; IR Omar Méndez; CF Juan Hohberg; IL Juan Schiaffino; OL Carlos Borges. Austria took third place and Uruguay fourth. Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0704-world-cup-west-germany-v-hungary-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-07-04",
+    "effective": "1954-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0704-world-cup-west-germany-v-hungary-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-161: 1954 FIFA World Cup, final, 4 July 1954: West Germany 3-2 Hungary at Wankdorfstadion, Bern. Referee William Ling (England); assistant referees Vincenzo Orlandini (Italy) and Sandy Griffiths (Wales); attendance 62,500. Goals (minute): West Germany: Morlock 10'; Rahn 18', 84'. Hungary: Puskás 6'; Czibor 8'. The Miracle of Bern: Hungary led 2-0 after eight minutes and West Germany were level at 2-2 by the 18th (the article prints no half-time score; 2-2 follows from the goal times). Shortly after Rahn's 84' goal a Puskás equaliser was ruled offside; accounts differ and the television footage is unclear, and Hungarian players claimed referee Ling first meant to allow it and changed his mind after speaking to linesman Griffiths. Puskás, who had missed the quarter- and semi-finals with a hairline ankle fracture from the group match with West Germany, played the final. West Germany XI (manager Sepp Herberger; position labels as the page prints them, (c) = captain): GK Toni Turek; RB Josef Posipal; CB Werner Liebrich; LB Werner Kohlmeyer; RH Horst Eckel; LH Karl Mai; OR Helmut Rahn; IR Max Morlock; CF Ottmar Walter; IL Fritz Walter (c); OL Hans Schäfer. Hungary XI (manager Gusztáv Sebes): GK Gyula Grosics; RB Jenő Buzánszky; CB Gyula Lóránt; LB Mihály Lantos; RH József Bozsik; LH József Zakariás; Zoltán Czibor; Sándor Kocsis; SS Nándor Hidegkuti; Ferenc Puskás (c); Mihály Tóth. West Germany won their first World Cup. Rainy match, called \"Fritz Walter weather\" (Fritz Walter's war malaria made him better on soggy ground). Hungary had gone 31 games unbeaten in five years (32 counting a 1952 match v East Germany that is not official). West Germany stayed in Spiez, Hungary in Solothurn; Herberger had Eckel mark Hidegkuti and Schäfer cover Bozsik. Aftermath: demonstrations in Budapest aimed also at the communist regime; coach Sebes was criticised and goalkeeper Grosics was accused of espionage and treason, placed under house arrest and transferred to FC Tatabánya; in Germany Joachim Fest called 4 July 1954 in some ways the founding day of the German Republic, and the German anthem was played at a global sports event for the first time since the war. The Hungary XI line-up headings on the knockout page are mixed (Czibor appears as OR/OL); names are as the page lists them. Source: https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage and the 1954 World Cup squads page."
+  },
+  {
+    "id": "press-1954-0704-world-cup-1954-summary",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-07-04",
+    "effective": "1954-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany",
+        "hungary",
+        "austria",
+        "uruguay",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1954-0704-world-cup-1954-summary",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage"
+    ],
+    "notes": "R-161: The 1954 FIFA World Cup in Switzerland (16 June-4 July 1954): 16 teams, 26 matches, 140 goals (5.38 per match), attendance 768,607 (29,562 per match); awarded to Switzerland unopposed on 22 July 1946. Venues (capacity on the main page): St. Jakob Stadium, Basel 54,800; Wankdorfstadion, Bern 64,600; Stade des Charmilles, Geneva 35,997; Stade Olympique de la Pontaise, Lausanne 50,300; Stadio di Cornaredo, Lugano 35,800; Hardturm, Zurich 34,800. Format: four groups of four, two seeded and two unseeded teams each, only four group matches (each seeded team against an unseeded one, so two matches per team), extra time in group games, 2 points for a win and 1 for a draw, ties for second place settled by a play-off (Switzerland 4-1 Italy and West Germany 7-2 Turkey). West Germany won the first of their titles by beating Hungary 3-2 in the final (the Miracle of Bern); Austria were third and Uruguay fourth; Sandor Kocsis (Hungary) was top scorer with 11 goals. Hungary's group wins were 9-0 over South Korea and 8-3 over West Germany. Debutants: Scotland, Turkey, South Korea. Source: en.wikipedia 1954 FIFA World Cup and knockout stage pages."
+  }
+]
