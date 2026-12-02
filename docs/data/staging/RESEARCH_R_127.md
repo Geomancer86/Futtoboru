@@ -31,3 +31,30 @@ Dead: hu/en/de pages for the Czechoslovak cup (en "Czechoslovak Cup" starts 1960
 1. austriasoccer.at Austria internationals 1931-37 (l1930_37.html) with the same XI/scorer extraction, plus the Wunderteam page `wunderteam.html` and the `lsp_fraglich.html` list of doubts; Austrian championship season pages (Meisterschaft Oe1) for champions' squads.
 2. Hungarian national team matches 1914-35 and Hungarian cup (Magyar Kupa) via hu.wikipedia season pages (same naming pattern).
 3. Wikidata births for the 40 placeholders using hu.wikipedia player articles; Czechoslovak cup via a cs.wikipedia "Ceskoslovensky pohar" page found from the Sparta/Slavia pages.
+
+## Fold (R-127, 2026-12-02)
+- `incoming/R-127/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 180 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 147 new, 0 identical, 1 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 29 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1916-17/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1917-18/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1918-19/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1919-20/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1920-21/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1921-22/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1922-23/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1923-24/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1924-25/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1925-26/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1926-27/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1927-28/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1928-29/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1929-30/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1930-31/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1931-32/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1932-33/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1933-34/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1934-35/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `gabor-p-szabo-1902` differs from the top-level record (top-level kept, sources/notes merged)

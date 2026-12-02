@@ -71468,5 +71468,348 @@
     ],
     "notes": "R-128: RSSSF lists England 2-1 Scotland at Ewood Park, Blackburn on 06/04/1891; the staged event is dated 1891-04-04 (announced and effective moved together).",
     "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-0111-italy-austria",
+    "field": "notes",
+    "old": "Italy 0-0 Austria (Milan, friendly). Goalless.",
+    "new": "Italy 0-0 Austria (Milan, friendly). Goalless. | R-127 (austriasoccer.at): Friendly or international: Italy v Austria, Arena Civica, Milan, 1914-01-11: Italy 0-0 Austria. Scorers (minute as printed): none. Attendance 15000; referee John T. Howcroft (England). Austria XI (goalkeeper first): Heinrich Plhak; Franz Urban; Jakob Swatosch; Gustav Chrenka; Josef Brandstetter; Robert Cimera; Josef Haist; Robert Merz; Richard Kuthan; Leopold Grundwald; Heinrich Koerner. Austria coach / selector: Hugo Meisl.",
+    "sources": [
+      "https://www.austriasoccer.at/data/lsp/l1910_19.html",
+      "https://www.austriasoccer.at/data/lsp/l1920_29.html",
+      "https://www.austriasoccer.at/data/lsp/l1930_37.html",
+      "https://www.austriasoccer.at/data/spiele/1914/19140111italoste1.htm"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-0503-austria-hungary",
+    "field": "notes",
+    "old": "Austria 2-0 Hungary (WAC-Platz, Vienna, Wagner Trophy). Fischera 19', 34'; half-time 2-0.",
+    "new": "Austria 2-0 Hungary (WAC-Platz, Vienna, Wagner Trophy). Fischera 19', 34'; half-time 2-0. | R-127 (austriasoccer.at): Friendly or international: Austria v Hungary, WAC-Platz, Vienna, 1914-05-03: Austria 2-0 Hungary (half-time 2-0). Scorers (minute as printed): Fischera 19', 34'. Attendance 22000 (19,627 paying); referee Albert Meerum-Terwogt (Holland). Austria XI (goalkeeper first): Heinrich Plhak; Franz Urban; Felix Tekusch; Gustav Chrenka; Josef Brandstetter; Karl Tekusch; Franz Heinzl; Robert Merz; Karl Braunsteiner; Adolf Fischera; Johann Neumann. Austria coach / selector: Hugo Meisl.",
+    "sources": [
+      "https://www.austriasoccer.at/data/lsp/l1910_19.html",
+      "https://www.austriasoccer.at/data/lsp/l1920_29.html",
+      "https://www.austriasoccer.at/data/lsp/l1930_37.html",
+      "https://www.austriasoccer.at/data/spiele/1914/19140503osteunga1.htm"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-1004-hungary-austria",
+    "field": "notes",
+    "old": "Hungary 2-2 Austria (Üllői úti Stadion, Budapest, friendly). Pótz-Nagy 54', Schlosser 72' for Hungary; Studnicka 36', Swatosch 45' for Austria; half-time 0-2.",
+    "new": "Hungary 2-2 Austria (Üllői úti Stadion, Budapest, friendly). Pótz-Nagy 54', Schlosser 72' for Hungary; Studnicka 36', Swatosch 45' for Austria; half-time 0-2. | R-127 (austriasoccer.at): Friendly or international: Hungary v Austria, Ulloi ut, Budapest, 1914-10-04: Hungary 2-2 Austria (half-time 0-2). Scorers (minute as printed): Studnicka 36', F. Swatosch 45', Potz 55', Schlosser 72' (order as printed, team not marked). Attendance 12000; referee Akos Fehery (Hungary). Austria XI (goalkeeper first): Leopold Bode; Alexander Poppovich; Viktor Loewenfeld; Karl Achatzi; Georg Heiss; Karl Tekusch; Karl Wondrak; Leopold Koenig; Johann Studnicka; Ferdinand Swatosch; Heinrich Koerner. Austria coach / selector: Verband.",
+    "sources": [
+      "https://www.austriasoccer.at/data/lsp/l1910_19.html",
+      "https://www.austriasoccer.at/data/lsp/l1920_29.html",
+      "https://www.austriasoccer.at/data/lsp/l1930_37.html",
+      "https://www.austriasoccer.at/data/spiele/1914/19141004ungaoste1.htm"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1914-1108-austria-hungary",
+    "field": "notes",
+    "old": "Austria 1-2 Hungary (Vienna, friendly). Kuthan 68' for Austria; Konrád 59', Bodnár 87' for Hungary; half-time 0-0. After the outbreak of the First World War.",
+    "new": "Austria 1-2 Hungary (Vienna, friendly). Kuthan 68' for Austria; Konrád 59', Bodnár 87' for Hungary; half-time 0-0. After the outbreak of the First World War. | R-127 (austriasoccer.at): Friendly or international: Austria v Hungary, WAC-Platz, Vienna, 1914-11-08: Austria 1-2 Hungary (half-time 0-0). Scorers (minute as printed): Konrad 59', Kuthan 68', Bodnar 87' (order as printed). Attendance 6000; referee Wilhelm Schmieger (Austria). Austria XI (goalkeeper first): Leopold Bode; Vinzenz Dittrich; Franz Schlosser; Karl Achatzi; Josef Brandstetter; Karl Tekusch; Josef Haist; Eduard Bauer; Richard Kuthan; Johann Neumann; Heinrich Koerner. Austria coach / selector: Wilhelm Schmieger, Dionys Schoenecker.",
+    "sources": [
+      "https://www.austriasoccer.at/data/lsp/l1910_19.html",
+      "https://www.austriasoccer.at/data/lsp/l1920_29.html",
+      "https://www.austriasoccer.at/data/lsp/l1930_37.html",
+      "https://www.austriasoccer.at/data/spiele/1914/19141108osteunga1.htm"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1924-1221-spain-austria",
+    "field": "notes",
+    "old": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Les Corts (Barcelona): Spain 2-1 Austria (Juantegui 3', Samitier 87'; Horvath 35').",
+    "new": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Les Corts (Barcelona): Spain 2-1 Austria (Juantegui 3', Samitier 87'; Horvath 35'). | R-127 (austriasoccer.at): Friendly or international: Spain v Austria, Les Corts, Barcelona, 1924-12-21: Spain 2-1 Austria (half-time 1-1). Scorers (minute as printed): Juantegui 4', Horvath 31', Samitier 86' (order as printed). Attendance 25000; referee Charles Barette (Belgium). Austria XI (goalkeeper first): Karl Ostrizek; Karl Rainer; Johann Tandler; Johann Richter; Erwin Puschner; Leopold Nitsch; Karl Wondrak; Johann Schierl; Johann Horvath; Gustav Wieser; Ferdinand Wesely. Austria coach / selector: Hugo Meisl.",
+    "sources": [
+      "https://www.austriasoccer.at/data/lsp/l1910_19.html",
+      "https://www.austriasoccer.at/data/lsp/l1920_29.html",
+      "https://www.austriasoccer.at/data/lsp/l1930_37.html",
+      "https://www.austriasoccer.at/data/spiele/1924/19241221spanoste1.htm"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1925-0419-france-v-austria",
+    "field": "notes",
+    "old": "R-123: France 0-4 Austria (half-time 0-3), Stade Pershing, Paris (friendly). Scorers Swatosch (2), Wieser, Cutti. France line-up not printable per match on the year page (squad table with minutes only), so none staged.",
+    "new": "R-123: France 0-4 Austria (half-time 0-3), Stade Pershing, Paris (friendly). Scorers Swatosch (2), Wieser, Cutti. France line-up not printable per match on the year page (squad table with minutes only), so none staged. | R-127 (austriasoccer.at): Friendly or international: France v Austria, Stade Pershing, Paris, 1925-04-19: France 0-4 Austria (half-time 0-3). Scorers (minute as printed): F. Swatosch 11', Wieser 22', F. Swatosch 27', Morokutti 84'. Attendance 25000; referee Antonio Scamoni (Italy). Austria XI (goalkeeper first): Rudolf Aigner; Karl Rainer; Josef Blum; Karl Kurz; Leopold Resch; Leopold Nitsch; Wilhelm Morokutti; Friedrich Gschweidl; Ferdinand Swatosch; Gustav Wieser; Otto Fischer. Austria coach / selector: Hugo Meisl.",
+    "sources": [
+      "https://www.austriasoccer.at/data/lsp/l1910_19.html",
+      "https://www.austriasoccer.at/data/lsp/l1920_29.html",
+      "https://www.austriasoccer.at/data/lsp/l1930_37.html",
+      "https://www.austriasoccer.at/data/spiele/1925/19250419franoste1.htm"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1925-0927-spain-austria",
+    "field": "notes",
+    "old": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Hohe Warte (Vienna): Austria 0-1 Spain (Cubells 15').",
+    "new": "Spain national team (en.wikipedia results list; no line-ups on the page): Friendly, Hohe Warte (Vienna): Austria 0-1 Spain (Cubells 15'). | R-127 (austriasoccer.at): Friendly or international: Austria v Spain, Hohe Warte, Vienna, 1925-09-27: Austria 0-1 Spain (half-time 0-1). Scorers (minute as printed): Cubells 16'. Attendance 55000; referee Frantisek Cejnar (Czechoslovakia). Austria XI (goalkeeper first): Eduard Kanhaeuser; Karl Rainer; Johann Tandler; Karl Kurz; Leopold Resch; Leopold Nitsch; Wilhelm Morokutti; Moses Haeusler; Johann Horvath; Gustav Wieser; Ferdinand Wesely. Austria coach / selector: Hugo Meisl.",
+    "sources": [
+      "https://www.austriasoccer.at/data/lsp/l1910_19.html",
+      "https://www.austriasoccer.at/data/lsp/l1920_29.html",
+      "https://www.austriasoccer.at/data/lsp/l1930_37.html",
+      "https://www.austriasoccer.at/data/spiele/1925/19250927ostespan1.htm"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1917-hungary-champions-mtk",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1916-17: MTK. War championship (the page recognises the 1916-1919 wartime titles in its notes). Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1916-17: MTK. War championship (the page recognises the 1916-1919 wartime titles in its notes). Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Jimmy Hogan (English); table top 3: 1 MTK 22-21-0-1 113-16 42 pts; 2 Torekves SE 34 pts; 3 Ujpesti TE 27 pts; top scorer Imre Schlosser (38 goals); the champion squad of 12 men is staged in seasons/1916-17/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1916%E2%80%931917-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1918-hungary-champions-mtk",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1917-18: MTK. War championship (the page recognises the 1916-1919 wartime titles in its notes). Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1917-18: MTK. War championship (the page recognises the 1916-1919 wartime titles in its notes). Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Jimmy Hogan (English); table top 3: 1 MTK 22-21-1-0 147-10 43 pts; 2 Ferencvarosi TC 31 pts; 3 Torekves SE 30 pts; top scorer Alfréd Schaffer (46 goals); the champion squad of 16 men is staged in seasons/1917-18/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1917%E2%80%931918-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1919-hungary-champions-mtk",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1918-19: MTK. War championship (the page recognises the 1916-1919 wartime titles in its notes). Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1918-19: MTK. War championship (the page recognises the 1916-1919 wartime titles in its notes). Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Jimmy Hogan (English); table top 3: 1 MTK 22-18-3-1 116-20 39 pts; 2 Ferencvarosi TC 21 matches 35 pts; 3 Ujpesti TE 30 pts; top scorer Alfréd Schaffer (41 goals); the champion squad of 22 men is staged in seasons/1918-19/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1918%E2%80%931919-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1920-hungary-champions-mtk",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1919-20: MTK. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1919-20: MTK. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Jimmy Hogan (English); table top 3: 1 MTK 28-26-1-1 113-17 53 pts; 2 Kispesti AC 43 pts; 3 FTC 40 pts; top scorer György Orth (28 goals); the champion squad of 21 men is staged in seasons/1919-20/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1921-hungary-champions-mtk",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1920-21: MTK. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1920-21: MTK. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Jimmy Hogan (English); table top 3: 1 MTK 24-21-2-1 82-9 44 pts; 2 Ujpesti TE 36 pts; 3 Ferencvarosi TC 30 pts; top scorer György Orth (21 goals); the champion squad of 11 men is staged in seasons/1920-21/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1920%E2%80%931921-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1922-hungary-champions-mtk",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1921-22: MTK. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1921-22: MTK. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Burgess (English; first name not printed); table top 3: 1 MTK 22-16-5-1 60-11 37 pts; 2 Ferencvarosi TC 36 pts; 3 Ujpesti TE 32 pts; top scorer György Orth (26 goals); the champion squad of 26 men is staged in seasons/1921-22/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1921%E2%80%931922-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1923-hungary-champions-mtk",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1922-23: MTK. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1922-23: MTK. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Döme Fronz; table top 3: 1 MTK 22-17-3-2 61-15 37 pts; 2 Ujpesti TE 34 pts; 3 Ferencvarosi TC 32 pts; top scorer István Priboj of Ujpest (25 goals); the champion squad of 22 men is staged in seasons/1922-23/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1922%E2%80%931923-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1924-hungary-champions-mtk",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1923-24: MTK. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1923-24: MTK. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Döme Fronz; table top 3: 1 MTK 22-19-2-1 50-11 40 pts; 2 Ferencvarosi TC 30 pts; 3 Ujpesti TE 28 pts; top scorer József Jeszmás (15 goals); the champion squad of 18 men is staged in seasons/1923-24/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1923%E2%80%931924-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1925-hungary-champions-mtk",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1924-25: MTK. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1924-25: MTK. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Döme Fronz; table top 3: 1 MTK 22-18-2-2 65-16 38 pts; 2 Ferencvarosi TC 30 pts; 3 Vasas SC 27 pts; top scorer György Molnár (21 goals); the champion squad of 11 men is staged in seasons/1924-25/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1924%E2%80%931925-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1926-hungary-champions-ferencvaros",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1925-26: Ferencvaros. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1925-26: Ferencvaros. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Sándor Bródy; table top 3: 1 Ferencvarosi TC 22-14-5-3 58-24 33 pts; 2 MTK 31 pts; 3 Vasas SC 29 pts; top scorer József Takács II of Vasas (29 goals); the champion squad of 20 men is staged in seasons/1925-26/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1925%E2%80%931926-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1927-hungary-champions-ferencvaros",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1926-27: Ferencvaros (first professional season). Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1926-27: Ferencvaros (first professional season). Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach István Tóth Potya; table top 3: 1 Ferencvaros FC 18-13-4-1 51-18 30 pts; 2 Ujpest FC 23 pts; 3 Hungaria FC 19 pts; top scorer László Horváth (14 goals, Ferencvaros and III. Kerületi TVAC); the champion squad of 21 men is staged in seasons/1926-27/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1926%E2%80%931927-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1928-hungary-champions-ferencvaros",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1927-28: Ferencvaros. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1927-28: Ferencvaros. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach István Tóth Potya; table top 3: 1 Ferencvaros 22-19-1-2 77-23 39 pts; 2 Hungaria 35 pts; 3 Ujpest 34 pts; top scorer József Takács II (31 goals); the champion squad of 16 men is staged in seasons/1927-28/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1927%E2%80%931928-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1929-hungary-champions-mtk",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1928-29: MTK (as Hungaria). Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1928-29: MTK (as Hungaria). Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Béla Révész; table top 3: 1 Hungaria 22-16-5-1 76-24 37 pts; 2 Ferencvaros 36 pts; 3 Ujpest 30 pts; 4 Bocskai 25 pts; top scorer József Takács II (Ferencvaros, 41 goals); the champion squad of 22 men is staged in seasons/1928-29/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1928%E2%80%931929-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1930-hungary-champions-ujpest",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1929-30: Ujpest. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1929-30: Ujpest. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Lajos Bányai; table top 3: 1 Ujpest 22-18-2-2 74-30 38 pts; 2 Ferencvaros 36 pts; 3 Hungaria 27 pts; top scorer József Takács II of Ferencvaros (40 goals); the champion squad of 21 men is staged in seasons/1929-30/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1929%E2%80%931930-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1931-hungary-champions-ujpest",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1930-31: Ujpest. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1930-31: Ujpest. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Lajos Bányai; table top 3: 1 Ujpest 22-16-3-3 71-33 35 pts; 2 Hungaria 30 pts; 3 Ferencvaros 29 pts; top scorer Jenő Vincze of Bocskai (20 goals); the champion squad of 21 men is staged in seasons/1930-31/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1930%E2%80%931931-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1932-hungary-champions-ferencvaros",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1931-32: Ferencvaros. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1931-32: Ferencvaros. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Zoltán Blum; table top 3: 1 Ferencvaros 22-22-0-0 105-18 44 pts; 2 Ujpest 36 pts; 3 Hungaria 35 pts; top scorer József Takács II (42 goals); the champion squad of 16 men is staged in seasons/1931-32/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1931%E2%80%931932-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1933-hungary-champions-ujpest",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1932-33: Ujpest. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1932-33: Ujpest. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach István Tóth Potya; table top 3: 1 Ujpest 22-17-3-2 89-30 37 pts; 2 Hungaria 36 pts; 3 Ferencvaros 35 pts; top scorer Pál Jávor (31 goals); the champion squad of 24 men is staged in seasons/1932-33/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1932%E2%80%931933-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1934-hungary-champions-ferencvaros",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1933-34: Ferencvaros. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1933-34: Ferencvaros. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Zoltán Blum; table top 3: 1 Ferencvaros 22-19-1-2 89-31 39 pts; 2 Ujpest 37 pts; 3 Bocskai 27 pts; top scorer Géza Toldi (27 goals); the champion squad of 18 men is staged in seasons/1933-34/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1935-hungary-champions-ujpest",
+    "field": "notes",
+    "old": "R-122: Hungarian championship 1934-35: Ujpest. Runners-up are not on the page.",
+    "new": "R-122: Hungarian championship 1934-35: Ujpest. Runners-up are not on the page. | R-127 (hu.wikipedia season page): coach Béla Jánosi; table top 3: 1 Ujpest 22-15-5-2 66-17 35 pts; 2 Ferencvaros 33 pts; 3 Hungaria 29 pts; top scorer László Cseh II of Hungaria (23 goals); the champion squad of 19 men is staged in seasons/1934-35/squads.json.",
+    "sources": [
+      "https://hu.wikipedia.org/wiki/1934%E2%80%931935-os_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1931-0516-austria-scotland",
+    "field": "notes",
+    "old": "R-122: Friendly: Austria v Scotland, Hohe Warte, Vienna, Austria 5-0 (1931-05-16). Scorers: Schall 27', Zischek 29' and 69', Vogl 49', Sindelar 79' (the sources differ on the minutes: one gives Schall 8', Zischek 13', Sindelar 77'); 37,000-45,000. Austria XI (Meisl's side, German match report): Hiden; Schramseis, Blum; Braun, Smistik, Gall; Zischek, Gschweidl, Sindelar, Schall, Vogl; Scotland captain Daniel Blair, goalkeeper John Jackson, seven debutants. Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated. PM: the Austria XI here comes from a web search summary, not a page read in full — unverified until R-127 rechecks it.",
+    "new": "R-122: Friendly: Austria v Scotland, Hohe Warte, Vienna, Austria 5-0 (1931-05-16). Scorers: Schall 27', Zischek 29' and 69', Vogl 49', Sindelar 79' (the sources differ on the minutes: one gives Schall 8', Zischek 13', Sindelar 77'); 37,000-45,000. Austria XI (Meisl's side, German match report): Hiden; Schramseis, Blum; Braun, Smistik, Gall; Zischek, Gschweidl, Sindelar, Schall, Vogl; Scotland captain Daniel Blair, goalkeeper John Jackson, seven debutants. Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated. R-127 CHECK: the Austria XI was confirmed from the full match page on austriasoccer.at (Hiden; Schramseis, Blum; Braun, Smistik, Gall; Zischek, Gschweidl, Sindelar, Schall, Vogl, listed in this order, with clubs Wiener AC, Rapid, Vienna, Wiener AC, Rapid, Austria Wien, Wacker, Vienna, Austria Wien, Admira, Admira), 40,000 (37,000-40,000), referee Paul Ruoff (Switzerland), kick-off 17:45, scorers Schall 27, Zischek 29, Vogl 49, Zischek 69, Sindelar 79 (the 8/13/77 minutes of the other source are not supported by this page), half-time 2-0; the page calls it the first match of the Wunderteam. Scotland XI (that page and the Gottfried Fuchs blog agree): Jackson; Nibloe, Blair (c); McNab, Walker, McDougall; Love, Robertson, Paterson, Easson, Liddle.",
+    "sources": [
+      "https://www.austriasoccer.at/data/spiele/1931/19310516ostescho1.htm",
+      "http://gottfriedfuchs.blogspot.com/2014/01/austria-5-scotland-0-16-may-1931.html"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1932-1207-england-austria",
+    "field": "notes",
+    "old": "R-122: Friendly: England v Austria, Stamford Bridge, London, England 4-3 (1932-12-07). Scorers: Hampson 5', 27', Houghton 77', Crooks 82' (England); Zischek 51', 87', Sindelar 80' (Austria); XIs in the unbeaten-run event. Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated. PM: the Austria XI here comes from a web search summary, not a page read in full — unverified until R-127 rechecks it. R-121 (RSSSF) record merged: R-121: England v Austria, 1932-12-07, Stamford Bridge, London: England 4-3 (England first), attendance 42,000. England scorers and opponent: Crooks 5', Hampson 27' and 82', Houghton 77' (Austria: Zischek 51' and 87', Sindelar 80'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). PM: the Austria XI here comes from a web search summary, not a page read in full — unverified until R-127 rechecks it.",
+    "new": "R-122: Friendly: England v Austria, Stamford Bridge, London, England 4-3 (1932-12-07). Scorers: Hampson 5', 27', Houghton 77', Crooks 82' (England); Zischek 51', 87', Sindelar 80' (Austria); XIs in the unbeaten-run event. Wunderteam era (Austria manager Hugo Meisl). Dates, venues and scorers from the Wikipedia results page (1930-1959), whose attendance and XIs are not printed except where stated. R-127 CHECK: the Austria XI was confirmed from two full pages, austriasoccer.at and englandstats.com: Hiden; Rainer (c), Sesta (Karl Szestak); Gall, Smistik, Nausch; Zischek, Gschweidl, Sindelar, Schall, Vogl (englandstats lists the half-backs as Nausch, Smistik, Gall). Attendance 42,000 (austriasoccer.at) or 40,000 (englandstats); referee John Langenus (Belgium); half-time 2-0; goals Hampson 5 and 27, Houghton 77, Crooks 82; Zischek 51 (englandstats 50) and 87, Sindelar 80. R-121 (RSSSF) record merged: R-121: England v Austria, 1932-12-07, Stamford Bridge, London: England 4-3 (England first), attendance 42,000. England scorers and opponent: Crooks 5', Hampson 27' and 82', Houghton 77' (Austria: Zischek 51' and 87', Sindelar 80'); friendly. Source RSSSF (England international results 1930-39). No England line-up sourced for this match (the Wikipedia results list read for cross-checking was inconsistent on several 1932-36 dates and venues and was not used). PM: the Austria XI here comes from a web search summary, not a page read in full — unverified until R-127 rechecks it.",
+    "sources": [
+      "https://www.austriasoccer.at/data/spiele/1932/19321207engloste1.htm",
+      "https://www.englandstats.com/matches.php?mid=184"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "press-1932-1207-wunderteam-unbeaten-run-ends",
+    "field": "notes",
+    "old": "R-122: The Wunderteam (Hugo Meisl, manager; Jimmy Hogan's quick passing; captain and star Matthias Sindelar, \"Der Papierene\"; also Bican, Schall, Smistik, Nausch) went 14 matches unbeaten from 12 April 1931 (2-1 v Czechoslovakia) to 23 October 1932 (3-1 v Switzerland), including 5-0 v Scotland, 6-0 and 5-0 v Germany, 8-2 v Hungary (see the match events). The run ended with 3-4 v England at Stamford Bridge on 7 December 1932. Austria XI: Hiden; Rainer (c), Sesta; Gall, Smistik, Nausch; Zischek, Gschweidl, Sindelar, Schall, Vogl. England XI: Hibbs; Goodall, Blenkinsop; Strange, Hart, Keen; Crooks, Jack, Hampson, Walker (c), Houghton. Referee John Langenus (Belgium), 40,000-42,000. The Wunderteam page gives the run as 14 games between April 1931 and December 1932; the Meisl page puts the end at 7 December 1932. PM: the Austria XI here comes from a web search summary, not a page read in full — unverified until R-127 rechecks it.",
+    "new": "R-122: The Wunderteam (Hugo Meisl, manager; Jimmy Hogan's quick passing; captain and star Matthias Sindelar, \"Der Papierene\"; also Bican, Schall, Smistik, Nausch) went 14 matches unbeaten from 12 April 1931 (2-1 v Czechoslovakia) to 23 October 1932 (3-1 v Switzerland), including 5-0 v Scotland, 6-0 and 5-0 v Germany, 8-2 v Hungary (see the match events). The run ended with 3-4 v England at Stamford Bridge on 7 December 1932. Austria XI: Hiden; Rainer (c), Sesta; Gall, Smistik, Nausch; Zischek, Gschweidl, Sindelar, Schall, Vogl. England XI: Hibbs; Goodall, Blenkinsop; Strange, Hart, Keen; Crooks, Jack, Hampson, Walker (c), Houghton. Referee John Langenus (Belgium), 40,000-42,000. The Wunderteam page gives the run as 14 games between April 1931 and December 1932; the Meisl page puts the end at 7 December 1932. R-127 CHECK: the Austria XI above is confirmed (austriasoccer.at, englandstats.com); the England XI matches both pages.",
+    "sources": [
+      "https://www.austriasoccer.at/data/spiele/1932/19321207engloste1.htm",
+      "https://www.englandstats.com/matches.php?mid=184"
+    ],
+    "applied": true
   }
 ]

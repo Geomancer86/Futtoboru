@@ -122,5 +122,32 @@
     ],
     "notes": "R-109: XI of the 1920 final (1920-06-13; the English Wikipedia season page https://en.wikipedia.org/wiki/1920_German_football_championship). Eleven men of the final only, not a full season squad.",
     "ground": "sportpark-ronhof-fuerth"
+  },
+  {
+    "club": "mtk-budapest",
+    "players": [
+      "ferenc-kropacsek-1899",
+      "gyula-feldmann-1865",
+      "gyula-mandi-1899",
+      "vilmos-kertesz-1890",
+      "gyorgy-orth-1901",
+      "ferenc-nyul-1865",
+      "jozsef-braun-1901",
+      "gyorgy-molnar-1901",
+      "jozsef-winkler-1898",
+      "imre-schlosser-1889",
+      "jozsef-nagy-1892",
+      "antal-vago-1891",
+      "adolf-kertesz-1892",
+      "endre-boros-1901",
+      "nandor-boros-1865",
+      "jeno-hertzka-1865",
+      "gyorgy-hlavay-1888",
+      "henrik-nadler-1901",
+      "miklos-szekely-1865",
+      "imre-taussig-1894",
+      "tibor-welser-1865"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1919-20 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Jimmy Hogan (English). Table top 3 as printed: 1 MTK 28-26-1-1 113-17 53 pts; 2 Kispesti AC 43 pts; 3 FTC 40 pts. Top scorer: György Orth (28 goals). Source: https://hu.wikipedia.org/wiki/1919%E2%80%931920-as_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
   }
 ]

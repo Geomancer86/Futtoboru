@@ -68,5 +68,29 @@
       "walter-hay-1865"
     ],
     "notes": "R-117: the 11 men of the 1934 Scottish Cup final; not a full squad. Source: https://en.wikipedia.org/wiki/1934_Scottish_Cup_final"
+  },
+  {
+    "club": "ferencvarosi-tc",
+    "players": [
+      "jozsef-hada-1911",
+      "gyula-polgar-1912",
+      "laszlo-papp-lajos-1906",
+      "antal-lyka-1908",
+      "janos-more-1910",
+      "gyula-lazar-1911",
+      "mihaly-tancos-1905",
+      "jozsef-takacs-1904",
+      "gyorgy-sarosi-1912",
+      "geza-toldi-1909",
+      "tibor-kemeny-1913",
+      "bela-szekely-1865",
+      "lajos-koranyi-1907",
+      "janos-hunyadi-1865",
+      "karoly-ratkai-1865",
+      "laszlo-hoffmann-1865",
+      "karoly-kutasi-1907",
+      "sandor-barna-1911"
+    ],
+    "notes": "R-127: the men the hu.wikipedia season page lists for the champions of the 1933-34 Hungarian championship (the squad section plus its \"also played\" list where the page has one); the numbers the page prints in brackets are not labelled and are not stored. Coach Zoltán Blum. Table top 3 as printed: 1 Ferencvaros 22-19-1-2 89-31 39 pts; 2 Ujpest 37 pts; 3 Bocskai 27 pts. Top scorer: Géza Toldi (27 goals). Source: https://hu.wikipedia.org/wiki/1933%E2%80%931934-es_magyar_labdar%C3%BAg%C3%B3-bajnoks%C3%A1g_(els%C5%91_oszt%C3%A1ly)"
   }
 ]
