@@ -1,0 +1,97 @@
+[
+ {
+  "club": "huddersfield-town",
+  "players": [
+   "leonard-boot-1899",
+   "billy-cowell-1902",
+   "ted-taylor-1887",
+   "ned-barkas-1901",
+   "harry-cawthorne-1905",
+   "roy-goodall-1902",
+   "george-shaw-1899",
+   "albert-smith-1900",
+   "norman-smith-1897",
+   "david-steele-1894",
+   "sam-wadsworth-1896",
+   "billy-watson-1865-2",
+   "tom-wilson-1865-2",
+   "billy-johnston-1901",
+   "ted-richardson-1902",
+   "billy-smith-1865-2",
+   "joe-walter-1895",
+   "george-brown-1903",
+   "george-cook-1895",
+   "clem-stephenson-1865",
+   "charlie-wilson-1895"
+  ],
+  "ground": "leeds-road",
+  "notes": "R-106: the 21 men of the Wikipedia season page's end-of-season squad table (league and FA Cup); manager Herbert Chapman; First Division champions on goal average (60/33 against Cardiff City 61/34; final day 3 May 1924, 3-0 v Nottingham Forest at Leeds Road). Ernie Islip and George Richardson (start-of-season squad only) are left out. Source: https://en.wikipedia.org/wiki/1923%E2%80%9324_Huddersfield_Town_A.F.C._season"
+ },
+ {
+  "club": "cardiff-city",
+  "players": [
+   "albert-barnett-1865",
+   "jimmy-blair-1888",
+   "joe-clennell-1889",
+   "elvet-collins-1865",
+   "len-davies-1899",
+   "herbie-evans-1894",
+   "jack-evans-1889",
+   "tom-farquharson-1899",
+   "jimmy-gill-1894",
+   "billy-grimshaw-1892",
+   "alfie-hagan-1865",
+   "billy-hardy-1865",
+   "eddie-jenkins-1865",
+   "jimmy-jones-1865-2",
+   "fred-keenor-1894",
+   "herbert-kneeshaw-1883",
+   "denis-lawson-1897",
+   "jack-lewis-1902",
+   "jimmy-nelson-1901",
+   "jack-nock-1865",
+   "jack-page-1865",
+   "bert-smith-1890",
+   "billy-taylor-1865",
+   "harry-wake-1901"
+  ],
+  "ground": "ninian-park",
+  "notes": "R-106: the 24 men of the Wikipedia season page's player-statistics table (all competitions); manager Fred Stewart (ninth season); runners-up to Huddersfield on goal average (0.024). Source: https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season"
+ },
+ {
+  "club": "newcastle-united",
+  "players": [
+   "bill-bradley-1893",
+   "billy-hampson-1865",
+   "frank-hudspeth-1890",
+   "peter-mooney-1897",
+   "charlie-spencer-1899",
+   "willie-gibson-1898",
+   "james-low-1894",
+   "billy-cowan-1896",
+   "neil-harris-1894",
+   "tommy-mcdonald-1895",
+   "stan-seymour-1895"
+  ],
+  "ground": "st-james-park-newcastle",
+  "notes": "R-106: the XI of the 26 April 1924 FA Cup final only (not a squad list); captain Frank Hudspeth; picked by the selection committee. Headings swapped on the page, assigned by the scorers (Harris, Seymour). Source: https://en.wikipedia.org/wiki/1924_FA_Cup_final"
+ },
+ {
+  "club": "aston-villa",
+  "players": [
+   "tommy-jackson-1898",
+   "tommy-smart-1865",
+   "tommy-mort-1897",
+   "frank-moss-1865",
+   "vic-milne-1897",
+   "george-blackburn-1899",
+   "dicky-york-1899",
+   "billy-kirton-1865",
+   "len-capewell-1895",
+   "billy-walker-1865-2",
+   "arthur-dorrell-1865"
+  ],
+  "ground": "villa-park",
+  "notes": "R-106: the XI of the 26 April 1924 FA Cup final only (not a squad list); captain Frank Moss; secretary-manager George Ramsay. Headings swapped on the page. Source: https://en.wikipedia.org/wiki/1924_FA_Cup_final"
+ }
+]

@@ -1,0 +1,39 @@
+[
+ {
+  "id": "cardiff",
+  "name": "Cardiff",
+  "kind": "city",
+  "area": "wales-other",
+  "country": "wales",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ninian_Park",
+   "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
+  ],
+  "notes": "R-106: Cardiff City (Riverside A.F.C. 1899) and Ninian Park (Leckwith, Sloper Road). No census figure or coordinates read."
+ },
+ {
+  "id": "moss-side",
+  "name": "Moss Side",
+  "kind": "district",
+  "area": "lancashire",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maine_Road"
+  ],
+  "notes": "R-106: district of Manchester, site of Maine Road (opened 25 August 1923). No census figure or coordinates read."
+ },
+ {
+  "id": "kiveton-park",
+  "name": "Kiveton Park",
+  "kind": "village",
+  "area": "england-other",
+  "country": "england",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Herbert_Chapman"
+  ],
+  "notes": "R-106: village near Rotherham in the West Riding, birthplace of Herbert Chapman (19 January 1878), who also played for Kiveton Park. No census figure or coordinates read."
+ }
+]
