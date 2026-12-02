@@ -12247,18 +12247,6 @@
     "notes": "R-181: founded on 17 April 1905 as Red Star Club and renamed Olympic Club in 1924; based in Alexandria (the page gives no founding location). Egyptian Premier League champions once, in 1965-66 (13-4-4, 40-21, 30 points over 21 games, four ahead of Zamalek). In the 1967 African Cup of Champions Clubs it beat Al Hilal (Sudan) 4-1 on aggregate (3-1 home, 1-0 away) in the first round and withdrew from the second round against Saint George (Ethiopia) after the first leg, a footnote giving the Six-Day War as the reason."
   },
   {
-    "id": "sporting-cristal-lima",
-    "name": "Sporting Cristal",
-    "fullName": "Club Sporting Cristal",
-    "founded": 1955,
-    "country": "peru",
-    "origin": "works",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sporting_Cristal"
-    ],
-    "notes": "R-184: founded 13 December 1955 as Club Sporting Cristal Backus in the Rímac district of Lima by the engineer Ricardo Bentín Mujica and his wife Esther Grande de Bentín, owners of the Backus y Johnston brewery, through a merger with the struggling Sporting Tabaco (the name comes from the brewery's best-known beer). Colours celeste and white. Titles to 1970: 1956 (first season, 4-0 v Carlos Concha on the last matchday), 1961 (play-off 2-0 v Alianza Lima), 1968 (play-off 2-1 v Juan Aurich), 1970 (the champion list read agrees). Runner-up 1962, 1963, 1967 (coach Didí, signed 1962). Played the Copa Libertadores 1962, 1967-68 groups (1968 second-round group B with Universitario) and 1969 (the page names 1962, 1968, 1969). The stadium of 1967-70 is not named on the page read (Estadio Nacional for a long time); only the first 100,000 characters were read. Staged id sporting-cristal-lima; the staged club sporting-tabaco-lima is its merger partner."
-  },
-  {
     "id": "union-magdalena",
     "name": "Unión Magdalena",
     "fullName": "Unión Magdalena",
@@ -12415,9 +12403,10 @@
     "origin": "other",
     "sources": [
       "https://en.wikipedia.org/wiki/Sporting_Cristal",
-      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads",
+      "https://es.wikipedia.org/wiki/Club_Sporting_Cristal"
     ],
-    "notes": "R-186: founded 13 December 1955 in the Rimac district of Lima by the engineer Richard Bentin Mujica and his wife Esther Grande de Bentin, stockholders of the Backus and Johnston brewery, and named after its Cristal beer; Peruvian champions 1956, 1961, 1968 and 1970 (the 1968 title decided by a play-off against Juan Aurich, 2-1); Didi coached the club from 1962. Home ground the Estadio Alberto Gallardo (opened 9 June 1961 as the Estadio Fray Martin de Porres). Supplied seven men to the Peru squad to the 1970 World Cup squads."
+    "notes": "R-186: founded 13 December 1955 in the Rimac district of Lima by the engineer Richard Bentin Mujica and his wife Esther Grande de Bentin, stockholders of the Backus and Johnston brewery, and named after its Cristal beer; Peruvian champions 1956, 1961, 1968 and 1970 (the 1968 title decided by a play-off against Juan Aurich, 2-1); Didi coached the club from 1962. Home ground the Estadio Alberto Gallardo (opened 9 June 1961 as the Estadio Fray Martin de Porres). Supplied seven men to the Peru squad to the 1970 World Cup squads. R-184: founded 13 December 1955 as Club Sporting Cristal Backus in the Rímac district of Lima by the engineer Ricardo Bentín Mujica and his wife Esther Grande de Bentín, owners of the Backus y Johnston brewery, through a merger with the struggling Sporting Tabaco (the name comes from the brewery's best-known beer). Colours celeste and white. Titles to 1970: 1956 (first season, 4-0 v Carlos Concha on the last matchday), 1961 (play-off 2-0 v Alianza Lima), 1968 (play-off 2-1 v Juan Aurich), 1970 (the champion list read agrees). Runner-up 1962, 1963, 1967 (coach Didí, signed 1962). Played the Copa Libertadores 1962, 1967-68 groups (1968 second-round group B with Universitario) and 1969 (the page names 1962, 1968, 1969). The stadium of 1967-70 is not named on the page read (Estadio Nacional for a long time); only the first 100,000 characters were read. Staged id sporting-cristal-lima; the staged club sporting-tabaco-lima is its merger partner. PM: merged parallel-lane duplicate `sporting-cristal-lima`."
   },
   {
     "id": "club-brugge",

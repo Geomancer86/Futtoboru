@@ -6578,16 +6578,6 @@
         "https://en.wikipedia.org/wiki/1965%E2%80%9366_Egyptian_Premier_League"
       ]
     },
-    "sporting-cristal-lima": {
-      "hook": "El club cervecero del Rímac, campeón peruano en 1956, 1961, 1968 y 1970.",
-      "history": [
-        "Sporting Cristal se fundó el 13 de diciembre de 1955 en el distrito del Rímac, en Lima, por el ingeniero Ricardo Bentín Mujica y su esposa Esther Grande de Bentín, dueños de la cervecería Backus y Johnston. Nació de una fusión con el Sporting Tabaco, que pasaba apuros, tomó el nombre de la cerveza más popular de la empresa y viste de celeste y blanco.",
-        "Ganó el campeonato en su primera temporada (1956), otra vez en 1961 tras un desempate 2-0 contra Alianza Lima, en 1968 tras un desempate 2-1 contra Juan Aurich y en 1970. El técnico Didí, contratado en 1962, lo llevó al segundo puesto ese año y en 1963, y volvió a dirigirlo en 1967 con otro segundo puesto."
-      ],
-      "sources": [
-        "https://es.wikipedia.org/wiki/Club_Sporting_Cristal"
-      ]
-    },
     "union-magdalena": {
       "hook": "El club de Santa Marta que ganó el campeonato colombiano de 1968.",
       "history": [
@@ -6715,7 +6705,8 @@
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Sporting_Cristal",
-        "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
+        "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads",
+        "https://es.wikipedia.org/wiki/Club_Sporting_Cristal"
       ]
     },
     "club-brugge": {

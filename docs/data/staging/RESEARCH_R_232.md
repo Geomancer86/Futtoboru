@@ -34,3 +34,14 @@ Skipped as briefed: every 1998 World Cup qualifier and match, every tie with a E
 1. Other league champions 1995-98 with tables from es/pt season pages; Brasileiro 1995 tables.
 2. Club pages (en + es, pt) for the unstaged Libertadores clubs; Wikidata births for the finals and Intercontinental XIs.
 3. Copa América 1995/1997 line-ups from es pages; Libertadores 1997/1998 knock-out dates from es pages beyond 100,000 characters.
+
+## Fold (R-232, 2026-12-02)
+- `incoming/R-232/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 98 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 189 new, 0 identical, 1 differing, 0 squads unioned
+- `seasons/1995/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1996/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1997/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1998/squads.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `emerson-1865` differs from the top-level record (top-level kept, sources/notes merged)
