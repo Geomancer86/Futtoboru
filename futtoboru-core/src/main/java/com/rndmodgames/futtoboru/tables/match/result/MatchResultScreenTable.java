@@ -200,7 +200,7 @@ public class MatchResultScreenTable extends VisTable {
         for (int i = Math.max(0, reached - TICKER_LINES); i < reached; i++) {
             MatchVoices.Line line = tickerVoices.get(i);
             VisTable row = new VisTable();
-            row.setName("voice-line");
+            row.setName(line.voice() == MatchVoices.Voice.INTERVAL ? "ticker-ends" : "voice-line");
             row.add(CompetitionUi.dim(LanguageModLoader.format("ticker_minute", line.minute()))).width(minuteW)
                     .left().top();
             if (line.side() == MatchVoices.Side.NONE || tickerChips == null) {
@@ -214,8 +214,9 @@ public class MatchResultScreenTable extends VisTable {
             row.add(voice).width(voiceW).padLeft(gap).left().top();
             VisLabel text = new VisLabel(line.text());
             text.setWrap(true);
-            if (line.voice() == MatchVoices.Voice.REPORTER && line.side() != MatchVoices.Side.NONE) {
-                text.setColor(UiTheme.color("text.heading")); // a goal stands out
+            if ((line.voice() == MatchVoices.Voice.REPORTER && line.side() != MatchVoices.Side.NONE)
+                    || line.voice() == MatchVoices.Voice.INTERVAL) {
+                text.setColor(UiTheme.color("text.heading")); // a goal and the change of ends stand out
             }
             row.add(text).width(textW).padLeft(gap).left().top();
             tickerLines.add(row).left().padTop(UiTheme.space("xxs")).row();
@@ -378,6 +379,13 @@ public class MatchResultScreenTable extends VisTable {
         details.add(facts).top().left().growX();
         this.add(details).width(column).padTop(UiTheme.space("sm")).row();
 
+        // MD-01h: the captain's and the trainer's last word at the whistle (the secretary's own matches)
+        VisTable whistle = whistleTable(match);
+        if (whistle != null) {
+            this.add(CompetitionUi.heading(LanguageModLoader.getValue("voices_whistle_heading"))).width(column).padTop(UiTheme.space("md")).row();
+            this.add(whistle).width(column).padTop(UiTheme.space("xs")).row();
+        }
+
         // PT-C02b: why it went so (both sides, when the match stored its causes) and the men hurt
         VisTable why = whyTable(match, homeClub, awayClub);
         if (why != null) {
@@ -416,6 +424,43 @@ public class MatchResultScreenTable extends VisTable {
         paragraph.setAlignment(Align.left);
         reportTable.add(paragraph).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
         this.add(reportTable).width(column).padBottom(UiTheme.space("lg")).row();
+    }
+
+    /** MD-01h: the full-time lines of the captain and the trainer; empty when the match is not the secretary's */
+    static List<MatchVoices.Line> whistleLines(List<MatchVoices.Line> lines) {
+        List<MatchVoices.Line> out = new ArrayList<>();
+        int end = lines.isEmpty() ? 0 : lines.get(lines.size() - 1).minute();
+        for (MatchVoices.Line l : lines) {
+            if (l.minute() == end && (l.voice() == MatchVoices.Voice.CAPTAIN || l.voice() == MatchVoices.Voice.TRAINER)) {
+                out.add(l);
+            }
+        }
+        return out;
+    }
+
+    private VisTable whistleTable(Match match) {
+        List<MatchVoices.Line> lines = whistleLines(MatchVoices.lines(MatchVoices.inputOf(game.getSession().getGame(),
+                match, Futtoboru.randomOf(game))));
+        if (lines.isEmpty()) {
+            return null;
+        }
+        VisTable table = new VisTable();
+        table.setName("result-whistle");
+        table.top().left();
+        float voiceW = UiTheme.size("col.number");
+        float gap = UiTheme.space("xs");
+        for (MatchVoices.Line l : lines) {
+            VisTable row = new VisTable();
+            row.setName("whistle-line");
+            VisLabel voice = CompetitionUi.dim(LanguageModLoader.getValue(l.voice().labelKey));
+            voice.setEllipsis(true);
+            row.add(voice).width(voiceW).left().top();
+            VisLabel text = new VisLabel(l.text());
+            text.setWrap(true);
+            row.add(text).width(Math.max(voiceW, CompetitionUi.PARAGRAPH_WIDTH - voiceW - gap)).padLeft(gap).left().top();
+            table.add(row).left().padTop(UiTheme.space("xxs")).row();
+        }
+        return table;
     }
 
     /** PT-C02b: "Preston North End: three men out of their places; a tired eleven" per side, then the men hurt. */

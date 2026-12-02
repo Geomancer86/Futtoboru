@@ -30,8 +30,16 @@ import com.badlogic.gdx.utils.viewport.ScreenViewport;
 import com.kotcrab.vis.ui.VisUI;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubStyle;
+import com.rndmodgames.futtoboru.data.InjuryKind;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.MatchInjury;
+import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.morale.DressingRoomWord;
+import com.rndmodgames.futtoboru.engine.report.MatchWhy;
 import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 import com.rndmodgames.futtoboru.engine.report.MatchVoices;
 import com.rndmodgames.futtoboru.ui.Scoreboard;
@@ -204,6 +212,110 @@ class MatchResultTickerLayoutTest extends BaseTest {
             } finally {
                 stage.dispose();
             }
+        }
+    }
+
+    /**
+     * MD-01h: the secretary's own match, his captain (Dewhurst) given orders and a word, a man (Drummond) carried off
+     * before the break and a tired eleven: at the half-time minute the ticker shows the score, the change-of-ends mark,
+     * the captain and the trainer; after the whistle the result screen carries their last word.
+     */
+    private void secretarysMatch() {
+        Person owner = new Person();
+        owner.setId(world.game.getIdAllocator().nextId());
+        owner.setCurrentClubId(home.getId());
+        world.game.setOwner(owner);
+        home.getPlayers().get(5).getPerson().setLastname("Drummond");
+        TeamSheet sheet = new TeamSheet(home.getId(), TeamShape.TWO_THREE_FIVE, ClubStyle.COMBINATION);
+        for (int i = 0; i < 11; i++) {
+            Player p = home.getPlayers().get(i);
+            p.setId(world.game.getIdAllocator().nextId());
+            sheet.setPlayerId(i, p.getId());
+        }
+        sheet.setCaptainId(home.getPlayers().get(2).getId());
+        sheet.recordOrders(match.getId());
+        match.setHomeSheet(sheet);
+        match.setHomeWhy(List.of(MatchWhy.JADED));
+        match.setHomeWord(DressingRoomWord.TOWN);
+        match.getHomeInjuries().add(new MatchInjury(home.getPlayers().get(5).getPerson().getId(),
+                InjuryKind.CARRIED_OFF, 30, null, 21));
+    }
+
+    @Test
+    void theHalfTimeBlockShowsTheEndsTheCaptainAndTheTrainerAndFits() {
+        secretarysMatch();
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                String where = (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                MatchResultScreenTable screen = screen(stage, size, true);
+                assertTrue(named(screen, "ticker-ends").isEmpty(), where + ": no mark before the interval");
+                assertFalse(text(screen).contains(LanguageModLoader.getValue("voices_label_captain")), where);
+
+                screen.advanceTicker(MinuteTicker.SECONDS / 2 + 0.05f);
+                settle(stage);
+                Scoreboard board = screen.findActor("ticker-scoreboard");
+                assertTrue(text(board).contains("1 - 1"), where + ": " + text(board));
+                List<Actor> ends = named(screen, "ticker-ends");
+                assertEquals(1, ends.size(), where + ": one change-of-ends mark");
+                String mark = text((Group) ends.get(0));
+                assertTrue(mark.contains("Everton") && mark.contains("1"), where + ": the half-time score " + mark);
+                assertTrue(mark.contains(LanguageModLoader.getValue("voices_label_interval")), where + ": " + mark);
+                List<String> half = new ArrayList<>();
+                for (MatchVoices.Line l : screen.tickerLinesNow()) {
+                    if (l.minute() == MinuteTicker.HALF) {
+                        half.add(l.voice().name());
+                    }
+                }
+                assertEquals(List.of("INTERVAL", "REPORTER", "CAPTAIN", "CAPTAIN", "TRAINER"), half, where);
+                String all = text(screen);
+                assertTrue(all.contains(LanguageModLoader.getValue("voices_label_captain")), where);
+                assertTrue(all.contains(LanguageModLoader.getValue("voices_label_trainer")), where);
+                assertTrue(all.contains("Dewhurst: "), where + ": the captain speaks under his name");
+                assertTrue(all.contains("Drummond"), where + ": the trainer names the man carried off");
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where + " at the interval");
+                for (Actor row : ends) {
+                    assertTrue(bounds(row)[2] <= bounds(row.getParent().getParent())[2] + EPS,
+                            where + ": the mark past its card");
+                }
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    @Test
+    void theResultScreenCarriesTheCaptainAndTheTrainerAtTheWhistle() {
+        secretarysMatch();
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                String where = (int) size[0] + "x" + (int) size[1] + " at " + size[2] + "x";
+                MatchResultScreenTable screen = screen(stage, size, true);
+                screen.skipTicker();
+                settle(stage);
+                assertFalse(screen.tickerRunning(), where);
+                Group whistle = screen.findActor("result-whistle");
+                assertNotNull(whistle, where + ": the whistle block");
+                String words = text(whistle);
+                assertTrue(words.contains("Dewhurst: "), where + ": " + words);
+                assertTrue(words.contains("Drummond"), where + ": laid up after the match: " + words);
+                assertEquals(3, named(whistle, "whistle-line").size(), where + ": result, word, trainer");
+                assertNoRawKeys(screen, where);
+                assertFits(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+        // not the secretary's match: no captain or trainer speak for another club
+        world.game.getOwner().setCurrentClubId(null);
+        Stage stage = stage();
+        try {
+            MatchResultScreenTable screen = screen(stage, SIZES[0], false);
+            assertNull(screen.findActor("result-whistle"));
+        } finally {
+            stage.dispose();
         }
     }
 
