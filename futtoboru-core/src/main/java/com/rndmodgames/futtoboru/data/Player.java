@@ -145,6 +145,17 @@ public class Player implements Serializable {
         this.suspendedUntil = suspendedUntil;
     }
 
+    /** DIS-02: the FA commission has suspended him; he cannot play until the end of this day. Optional in saves. */
+    private java.time.LocalDateTime faBanUntil;
+
+    public java.time.LocalDateTime getFaBanUntil() {
+        return faBanUntil;
+    }
+
+    public void setFaBanUntil(java.time.LocalDateTime faBanUntil) {
+        this.faBanUntil = faBanUntil;
+    }
+
     /** MOR-02: the day his spirits first fell under the low line, still under it; null when not low. Optional in saves. */
     private java.time.LocalDateTime lowSince;
 
