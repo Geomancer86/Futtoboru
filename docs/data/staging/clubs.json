@@ -2647,9 +2647,35 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/Arsenal_F.C.",
-      "https://londonhearts.com/scores/games/189103301.html"
+      "https://londonhearts.com/scores/games/189103301.html",
+      "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
     ],
-    "notes": "R-26 minimal record: formed 1886 by workers at the Royal Arsenal, Woolwich (as Dial Square, renamed Royal Arsenal later that year; Woolwich Arsenal from 1891 per Wikipedia). Hearts beat Royal Arsenal 5-1 at the Invicta Grounds, Plumstead, on 30 March 1891 (London Hearts page). Needs a ground, place and history in a later lane."
+    "notes": "R-26 minimal record, enriched in R-54: formed 1886 by workers at the Royal Arsenal, Woolwich as Dial Square (first match 11 Dec 1886, 6-0 v Eastern Wanderers; David Danskin led), Royal Arsenal soon after, Woolwich Arsenal from 1893 (limited company; the Arsenal page says 1891, conflict). Professional 1891; Invicta Ground 1890-93, Manor Ground 1888-90 and from 1893; elected to the Second Division 31 May 1893, the first southern League club. 9th of 15 in 1893-94. Hearts beat Royal Arsenal 5-1 at the Invicta Grounds on 30 March 1891 (London Hearts page).",
+    "nameHistory": [
+      {
+        "name": "Dial Square",
+        "from": 1886,
+        "to": 1886,
+        "sources": [
+          "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+        ]
+      },
+      {
+        "name": "Royal Arsenal",
+        "from": 1886,
+        "to": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+        ]
+      },
+      {
+        "name": "Woolwich Arsenal",
+        "from": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+        ]
+      }
+    ]
   },
   {
     "id": "corinthians",

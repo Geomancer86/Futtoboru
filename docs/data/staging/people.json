@@ -18119,10 +18119,11 @@
     "firstName": "James",
     "lastName": "Miller",
     "born": "1865",
-    "country": "england",
+    "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://londonhearts.com/scores/games/189210221.html"
+      "https://londonhearts.com/scores/games/189210221.html",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
     ],
     "notes": "R-26: named in a Hearts match page line-up (newcastle-east-end, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -18131,10 +18132,11 @@
     "firstName": "Robert",
     "lastName": "Crielly",
     "born": "1865",
-    "country": "england",
+    "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://londonhearts.com/scores/games/189210221.html"
+      "https://londonhearts.com/scores/games/189210221.html",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
     ],
     "notes": "R-26: named in a Hearts match page line-up (newcastle-east-end, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -18155,10 +18157,11 @@
     "firstName": "Joseph",
     "lastName": "McKane",
     "born": "1865",
-    "country": "england",
+    "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://londonhearts.com/scores/games/189210221.html"
+      "https://londonhearts.com/scores/games/189210221.html",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
     ],
     "notes": "R-26: named in a Hearts match page line-up (newcastle-east-end, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -18179,10 +18182,11 @@
     "firstName": "Thomas",
     "lastName": "Crate",
     "born": "1865",
-    "country": "england",
+    "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://londonhearts.com/scores/games/189210221.html"
+      "https://londonhearts.com/scores/games/189210221.html",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
     ],
     "notes": "R-26: named in a Hearts match page line-up (newcastle-east-end, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -18191,10 +18195,11 @@
     "firstName": "Jock",
     "lastName": "Sorley",
     "born": "1865",
-    "country": "england",
+    "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://londonhearts.com/scores/games/189210221.html"
+      "https://londonhearts.com/scores/games/189210221.html",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
     ],
     "notes": "R-26: named in a Hearts match page line-up (newcastle-east-end, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -18215,10 +18220,11 @@
     "firstName": "Joseph",
     "lastName": "Wallace",
     "born": "1865",
-    "country": "england",
+    "country": "scotland",
     "confidence": "placeholder",
     "sources": [
-      "https://londonhearts.com/scores/games/189210221.html"
+      "https://londonhearts.com/scores/games/189210221.html",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
     ],
     "notes": "R-26: named in a Hearts match page line-up (newcastle-east-end, 1892-93); full name as printed, no birth source found (1865 placeholder)."
   },
@@ -37145,5 +37151,1054 @@
       "https://londonhearts.com/scores/games/190101191.html"
     ],
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (queens-park, 1900-01); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder)."
+  },
+  {
+    "id": "gerard-dewhurst-1865",
+    "firstName": "Gerard",
+    "lastName": "Dewhurst",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Liverpool 1893-94 (1 apps, 0 goals)."
+  },
+  {
+    "id": "douglas-dick-1865",
+    "firstName": "Douglas",
+    "lastName": "Dick",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Liverpool 1893-94 (11 apps, 2 goals)."
+  },
+  {
+    "id": "john-givens-1865",
+    "firstName": "John",
+    "lastName": "Givens",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Liverpool 1893-94 (5 apps, 3 goals)."
+  },
+  {
+    "id": "davy-henderson-1865",
+    "firstName": "Davy",
+    "lastName": "Henderson",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Liverpool 1893-94 (23 apps, 12 goals)."
+  },
+  {
+    "id": "james-henderson-1865-3",
+    "firstName": "James",
+    "lastName": "Henderson",
+    "born": "1870",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season"
+    ],
+    "notes": "Forward (page table says midfielder); Liverpool 1893-94 (1 apps, 0 goals)."
+  },
+  {
+    "id": "abel-hughes-1865",
+    "firstName": "Abel",
+    "lastName": "Hughes",
+    "born": "1865",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Defender; Liverpool 1893-94 (1 apps, 0 goals)."
+  },
+  {
+    "id": "jimmy-stott-1865",
+    "firstName": "Jimmy",
+    "lastName": "Stott",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Midfielder (top scorer, 14 league goals); Liverpool 1893-94 (17 apps, 14 goals)."
+  },
+  {
+    "id": "albert-worgan-1865",
+    "firstName": "Albert",
+    "lastName": "Worgan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Liverpool 1893-94 (1 apps, 2 goals)."
+  },
+  {
+    "id": "william-lowery-1865",
+    "firstName": "William",
+    "lastName": "Lowery",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Goalkeeper; Newcastle United 1893-94 (28 apps, 0 goals)."
+  },
+  {
+    "id": "andrew-ramsay-1865",
+    "firstName": "Andrew",
+    "lastName": "Ramsay",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Goalkeeper; Newcastle United 1893-94 (1 apps, 0 goals)."
+  },
+  {
+    "id": "joe-ryder-1865",
+    "firstName": "Joe",
+    "lastName": "Ryder",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Goalkeeper; Newcastle United 1893-94 (1 apps, 0 goals)."
+  },
+  {
+    "id": "thomas-rodgers-1865",
+    "firstName": "Thomas",
+    "lastName": "Rodgers",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Defender; Newcastle United 1893-94 (18 apps, 0 goals)."
+  },
+  {
+    "id": "thomas-bartlett-1865",
+    "firstName": "Thomas",
+    "lastName": "Bartlett",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (3 apps, 3 goals)."
+  },
+  {
+    "id": "john-bowman-1865",
+    "firstName": "John",
+    "lastName": "Bowman",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (1 apps, 0 goals)."
+  },
+  {
+    "id": "toby-gillespy-1865",
+    "firstName": "Toby",
+    "lastName": "Gillespy",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (4 apps, 0 goals)."
+  },
+  {
+    "id": "john-inglis-1865",
+    "firstName": "John",
+    "lastName": "Inglis",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (3 apps, 0 goals)."
+  },
+  {
+    "id": "matthew-keir-1865",
+    "firstName": "Matthew",
+    "lastName": "Keir",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (1 apps, 0 goals)."
+  },
+  {
+    "id": "john-law-1865",
+    "firstName": "John",
+    "lastName": "Law",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (10 apps, 2 goals)."
+  },
+  {
+    "id": "john-patten-1865",
+    "firstName": "John",
+    "lastName": "Patten",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (1 apps, 0 goals)."
+  },
+  {
+    "id": "charlie-quinn-1865",
+    "firstName": "Charlie",
+    "lastName": "Quinn",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (25 apps, 5 goals)."
+  },
+  {
+    "id": "isaac-ryder-1865",
+    "firstName": "Isaac",
+    "lastName": "Ryder",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (1 apps, 0 goals)."
+  },
+  {
+    "id": "william-simm-1865",
+    "firstName": "William",
+    "lastName": "Simm",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (1 apps, 0 goals)."
+  },
+  {
+    "id": "willie-thompson-1865",
+    "firstName": "Willie",
+    "lastName": "Thompson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (28 apps, 10 goals)."
+  },
+  {
+    "id": "robert-willis-1865",
+    "firstName": "Robert",
+    "lastName": "Willis",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (16 apps, 5 goals)."
+  },
+  {
+    "id": "charles-booth-1865",
+    "firstName": "Charles",
+    "lastName": "Booth",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "james-boyle-1865-2",
+    "firstName": "James",
+    "lastName": "Boyle",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "stanley-briggs-1865",
+    "firstName": "Stanley",
+    "lastName": "Briggs",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "thomas-bryan-1865",
+    "firstName": "Thomas",
+    "lastName": "Bryan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "robert-buist-1865",
+    "firstName": "Robert",
+    "lastName": "Buist",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "lycurgus-burrows-1865",
+    "firstName": "Lycurgus",
+    "lastName": "Burrows",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "joseph-cooper-1865",
+    "firstName": "Joseph",
+    "lastName": "Cooper",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "gavin-crawford-1865",
+    "firstName": "Gavin",
+    "lastName": "Crawford",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "frederick-davis-1865",
+    "firstName": "Frederick",
+    "lastName": "Davis",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "daniel-devine-1865",
+    "firstName": "Daniel",
+    "lastName": "Devine",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "arthur-elliott-1865",
+    "firstName": "Arthur",
+    "lastName": "Elliott",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "duncan-gemmell-1865",
+    "firstName": "Duncan",
+    "lastName": "Gemmell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "billy-heath-1865-2",
+    "firstName": "Billy",
+    "lastName": "Heath",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "james-henderson-1865-4",
+    "firstName": "James",
+    "lastName": "Henderson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "william-jeffery-1865",
+    "firstName": "William",
+    "lastName": "Jeffery",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page). Goalkeeper (also played outfield)"
+  },
+  {
+    "id": "frank-kirk-1865",
+    "firstName": "Frank",
+    "lastName": "Kirk",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "william-mcnab-1865",
+    "firstName": "William",
+    "lastName": "McNab",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "patrick-obrien-1865",
+    "firstName": "Patrick",
+    "lastName": "OBrien",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "joseph-powell-1865",
+    "firstName": "Joseph",
+    "lastName": "Powell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "walter-shaw-1865-2",
+    "firstName": "Walter",
+    "lastName": "Shaw",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "john-storrs-1865",
+    "firstName": "John",
+    "lastName": "Storrs",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "charlie-williams-1865",
+    "firstName": "Charlie",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page). Goalkeeper"
+  },
+  {
+    "id": "walter-williams-1865",
+    "firstName": "Walter",
+    "lastName": "Williams",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "arthur-worrall-1865-2",
+    "firstName": "Arthur",
+    "lastName": "Worrall",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page)."
+  },
+  {
+    "id": "fay-harper-1865",
+    "firstName": "Fay",
+    "lastName": "Harper",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: full-back, 1894 final."
+  },
+  {
+    "id": "charlie-bramley-1865",
+    "firstName": "Charlie",
+    "lastName": "Bramley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: half-back, 1894 final."
+  },
+  {
+    "id": "arthur-watson-1865-2",
+    "firstName": "Arthur",
+    "lastName": "Watson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: right wing, 1894 final (scored)."
+  },
+  {
+    "id": "sam-donnelly-1865",
+    "firstName": "Sam",
+    "lastName": "Donnelly",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: forward, 1894 final."
+  },
+  {
+    "id": "dan-bruce-1865",
+    "firstName": "Dan",
+    "lastName": "Bruce",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: forward, 1894 final (22 goals in the season)."
+  },
+  {
+    "id": "elijah-allsopp-1865",
+    "firstName": "Elijah",
+    "lastName": "Allsopp",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: right wing."
+  },
+  {
+    "id": "william-burrows-1865",
+    "firstName": "William",
+    "lastName": "Burrows",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: goalkeeper."
+  },
+  {
+    "id": "jimmy-burke-1865",
+    "firstName": "Jimmy",
+    "lastName": "Burke",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: left wing."
+  },
+  {
+    "id": "harry-dixon-1865",
+    "firstName": "Harry",
+    "lastName": "Dixon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: left wing."
+  },
+  {
+    "id": "arthur-henfrey-1865",
+    "firstName": "Arthur",
+    "lastName": "Henfrey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: forward."
+  },
+  {
+    "id": "george-kerr-1865",
+    "firstName": "George",
+    "lastName": "Kerr",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: forward."
+  },
+  {
+    "id": "louis-king-1865",
+    "firstName": "Louis",
+    "lastName": "King",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: right wing."
+  },
+  {
+    "id": "john-mabbott-1865",
+    "firstName": "John",
+    "lastName": "Mabbott",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: forward."
+  },
+  {
+    "id": "jimmy-mclachlan-1865",
+    "firstName": "Jimmy",
+    "lastName": "McLachlan",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: forward."
+  },
+  {
+    "id": "henry-sissons-1865",
+    "firstName": "Henry",
+    "lastName": "Sissons",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: forward."
+  },
+  {
+    "id": "george-shepperson-1865",
+    "firstName": "George",
+    "lastName": "Shepperson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: forward."
+  },
+  {
+    "id": "frank-wilkinson-1865",
+    "firstName": "Frank",
+    "lastName": "Wilkinson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season",
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Notts County 1893-94: half-back."
+  },
+  {
+    "id": "tom-baddeley-1865",
+    "firstName": "Tom",
+    "lastName": "Baddeley",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Goalkeeper; Burslem Port Vale 1893-94 (3 apps, 0 goals). Nationality as on the page."
+  },
+  {
+    "id": "hugh-mackay-1865-2",
+    "firstName": "Hugh",
+    "lastName": "Mackay",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Goalkeeper; Burslem Port Vale 1893-94 (18 apps, 0 goals). Nationality as on the page."
+  },
+  {
+    "id": "sam-bennion-1865",
+    "firstName": "Sam",
+    "lastName": "Bennion",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (1 apps, 0 goals). Nationality as on the page."
+  },
+  {
+    "id": "william-corfield-1865",
+    "firstName": "William",
+    "lastName": "Corfield",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (3 apps, 1 goals). Nationality as on the page."
+  },
+  {
+    "id": "g-s-eccles-1865",
+    "firstName": "G. S.",
+    "lastName": "Eccles",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (9 apps, 0 goals). Nationality as on the page."
+  },
+  {
+    "id": "bob-ramsay-1865",
+    "firstName": "Bob",
+    "lastName": "Ramsay",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (17 apps, 0 goals). Nationality as on the page."
+  },
+  {
+    "id": "william-rhodes-1865",
+    "firstName": "William",
+    "lastName": "Rhodes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (2 apps, 0 goals). Nationality as on the page."
+  },
+  {
+    "id": "joseph-boughey-1865",
+    "firstName": "Joseph",
+    "lastName": "Boughey",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Half-back; Burslem Port Vale 1893-94 (8 apps, 0 goals). Nationality as on the page."
+  },
+  {
+    "id": "john-edwards-1865",
+    "firstName": "John",
+    "lastName": "Edwards",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Half-back; Burslem Port Vale 1893-94 (8 apps, 3 goals). Nationality as on the page."
+  },
+  {
+    "id": "lewis-campbell-1865",
+    "firstName": "Lewis",
+    "lastName": "Campbell",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Burslem Port Vale 1893-94 (31 apps, 15 goals). Nationality as on the page."
+  },
+  {
+    "id": "dick-danks-1865",
+    "firstName": "Dick",
+    "lastName": "Danks",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Burslem Port Vale 1893-94 (1 apps, 0 goals). Nationality as on the page."
+  },
+  {
+    "id": "alex-paton-1865",
+    "firstName": "Alex",
+    "lastName": "Paton",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bolton Wanderers, XI of the 1894 FA Cup final v Notts County: half-back."
+  },
+  {
+    "id": "archie-hughes-1865",
+    "firstName": "Archie",
+    "lastName": "Hughes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bolton Wanderers, XI of the 1894 FA Cup final v Notts County: half-back."
+  },
+  {
+    "id": "robert-tannahill-1865",
+    "firstName": "Robert",
+    "lastName": "Tannahill",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bolton Wanderers, XI of the 1894 FA Cup final v Notts County: forward."
+  },
+  {
+    "id": "joe-dickenson-1865",
+    "firstName": "Joe",
+    "lastName": "Dickenson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Bolton Wanderers, XI of the 1894 FA Cup final v Notts County: forward."
+  },
+  {
+    "id": "philip-bach-1865",
+    "firstName": "Philip",
+    "lastName": "Bach",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Middlesbrough Ironopolis 1893-94 squad as listed on the club article (first names as printed; nationality guessed). Mc- names guessed Scottish."
+  },
+  {
+    "id": "thomas-seymour-1865",
+    "firstName": "Thomas",
+    "lastName": "Seymour",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Middlesbrough Ironopolis 1893-94 squad as listed on the club article (first names as printed; nationality guessed). Mc- names guessed Scottish."
+  },
+  {
+    "id": "robert-chatt-1865",
+    "firstName": "Robert",
+    "lastName": "Chatt",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Middlesbrough Ironopolis 1893-94 squad as listed on the club article (first names as printed; nationality guessed). Mc- names guessed Scottish."
+  },
+  {
+    "id": "archibald-hughes-1865",
+    "firstName": "Archibald",
+    "lastName": "Hughes",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Middlesbrough Ironopolis 1893-94 squad as listed on the club article (first names as printed; nationality guessed). Mc- names guessed Scottish."
+  },
+  {
+    "id": "thomas-mccairns-1865",
+    "firstName": "Thomas",
+    "lastName": "McCairns",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Middlesbrough Ironopolis 1893-94 squad as listed on the club article (first names as printed; nationality guessed). Mc- names guessed Scottish."
+  },
+  {
+    "id": "wallace-mcreddie-1865",
+    "firstName": "Wallace",
+    "lastName": "McReddie",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Middlesbrough Ironopolis 1893-94 squad as listed on the club article (first names as printed; nationality guessed). Mc- names guessed Scottish."
   }
 ]

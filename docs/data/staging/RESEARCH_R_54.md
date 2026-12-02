@@ -60,3 +60,17 @@ Validated with `python tools/data/validate_staging.py --incoming R-54`: 0 errors
 1. 1893-94 clubs still without squads: Grimsby, Lincoln, Burton Swifts, Crewe, Walsall, Ardwick, Rotherham, Northwich, Darwen via the bluecorrespondent 1893-94 pages (R-41 notes: surnames only) and Wikipedia player pages for births of the 86 new men.
 2. Invicta Ground and Arsenal 1891-93 (Royal Arsenal, Kent Senior Cup, London Charity Cup), Arsenal's first League secretary; Newcastle East End/West End merger 1892.
 3. League AGM minutes 1893 and 1894 (votes), if a source with vote counts exists.
+
+## Fold (R-54, 2026-12-01)
+- `incoming/R-54/` folded into the top-level staging files by `tools/data/fold_incoming.py`; the folder is gone.
+- `era/events.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 86 new, 0 identical, 0 differing, 0 squads unioned
+- `places.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893-94/squads.json`: 6 new, 0 identical, 1 differing, 1 squads unioned
+- `text/en/history.json`: 2 new, 0 identical, 2 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1893-94/squads.json: `notts-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `middlesbrough-ironopolis` differs (the longer text kept, sources unioned)
+  - text/en/history.json: club `rotherham-town` differs (the longer text kept, sources unioned)

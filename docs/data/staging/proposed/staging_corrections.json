@@ -18616,5 +18616,146 @@
     ],
     "notes": "Born year sourced (R-53, Wikipedia player category).",
     "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "royal-arsenal",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Dial Square",
+        "from": 1886,
+        "to": 1886,
+        "sources": [
+          "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+        ]
+      },
+      {
+        "name": "Royal Arsenal",
+        "from": 1886,
+        "to": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+        ]
+      },
+      {
+        "name": "Woolwich Arsenal",
+        "from": 1893,
+        "sources": [
+          "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+    ],
+    "notes": "History page: renamed Woolwich Arsenal in 1893 when the limited company was formed; the R-26 note citing 1891 (Arthur's article) conflicts.",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "royal-arsenal",
+    "field": "notes",
+    "old": null,
+    "new": "R-26 minimal record, enriched in R-54: formed 1886 by workers at the Royal Arsenal, Woolwich as Dial Square (first match 11 Dec 1886, 6-0 v Eastern Wanderers; David Danskin led), Royal Arsenal soon after, Woolwich Arsenal from 1893 (limited company; the Arsenal page says 1891, conflict). Professional 1891; Invicta Ground 1890-93, Manor Ground 1888-90 and from 1893; elected to the Second Division 31 May 1893, the first southern League club. 9th of 15 in 1893-94. Hearts beat Royal Arsenal 5-1 at the Invicta Grounds on 30 March 1891 (London Hearts page).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Arsenal_F.C._(1886%E2%80%931966)"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "ground",
+    "id": "st-james-park-newcastle",
+    "field": "notes",
+    "old": "Capacity not given.",
+    "new": "Capacity not given. R-54: West End took over the ground in 1886 (Newcastle Rangers first played there in 1880); East End's first game there 3 September 1892. The Town Moor land belonged to the Freemen of the city and the council was the landlord; rent, 1893 capacity not given (first official capacity 30,000 standing came with the 1899 rebuild; a first small stand at the Gallowgate End after the first League games, year not given). Coordinates 54.9756, -1.6217.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James%27_Park"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "ground",
+    "id": "paradise-ground-middlesbrough",
+    "field": "notes",
+    "old": "Capacity from the infobox; opening not given.",
+    "new": "Capacity from the infobox; opening not given. R-54: part of Ayresome Park was later built over a corner of the pitch; the club lost the ground at the end of 1893-94 (dissolved May 1894). Liverpool's first League match, 2 Sep 1893, was played here.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-crielly-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "Newcastle United 1893-94 season page flags Crielly as Scotland (staged England from the Hearts match page).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joseph-mckane-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "Newcastle United 1893-94 season page flags McKane as Scotland (staged England from the Hearts match page).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "thomas-crate-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "Newcastle United 1893-94 season page flags Crate as Scotland (staged England from the Hearts match page).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "jock-sorley-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "Newcastle United 1893-94 season page flags Sorley as Scotland (staged England from the Hearts match page).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joseph-wallace-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "Newcastle United 1893-94 season page flags Wallace as Scotland (staged England from the Hearts match page).",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "james-miller-1865",
+    "field": "country",
+    "old": "england",
+    "new": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season"
+    ],
+    "notes": "Newcastle United 1893-94 season page flags Miller as Scotland (staged England from the Hearts match page).",
+    "applied": true
   }
 ]
