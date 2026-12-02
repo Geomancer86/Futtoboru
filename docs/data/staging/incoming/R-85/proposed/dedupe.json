@@ -1,0 +1,412 @@
+[
+  {
+    "keep": "jimmy-windridge-1882",
+    "drop": "jimmy-windridge-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Windridge"
+    ],
+    "notes": "R-85: Wikipedia: James Edwin Windridge, born Birmingham 21 Oct 1882, Small Heath 1901-05 (26 league games), Chelsea 1905-11; the 1902-03 Birmingham season page (R-75) names a Windridge at Small Heath in 1902-03, 1903-04 and 1904-05, inside his span; no other Windridge at the club."
+  },
+  {
+    "keep": "william-locker-1865",
+    "drop": "arthur-locker-1865",
+    "confidence": "rejected",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Locker"
+    ],
+    "notes": "R-85: His page lists Notts County 1888-89 and 1890-92, Derby 1889-90 (0 apps), no Arthur Locker; nothing ties the Notts County 1889-90 entry to William, so the two ids stay apart."
+  },
+  {
+    "keep": "frank-john-chevallier-boutell-1865",
+    "drop": "fh-chevallier-boutell-1865",
+    "confidence": "rejected",
+    "mode": "merge",
+    "sources": [],
+    "notes": "R-85: The drop id carries the initials F. H. against Frank John; the Lomas Athletic page names no players; not merged without a source."
+  },
+  {
+    "keep": "sydney-ross-1865",
+    "drop": "sydney-henderson-ross-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sydney_Ross_(footballer)"
+    ],
+    "notes": "R-85: Wikipedia: Sydney Henderson Ross, b. 8 Jun 1869 Edinburgh, Liverpool 1892-93 and Third Lanark 1894-98 (the drop id is the Third Lanark 1894-95 entry)."
+  },
+  {
+    "keep": "tom-mcinnes-1869",
+    "drop": "thomas-mcinnes-1865-2",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1869)"
+    ],
+    "notes": "R-85: Wikipedia: Third Lanark 1893-94 (18 apps) then Everton 1894-96. Warning: the page never mentions Nottingham Forest and its hatnote sends the Clyde/Forest/Bristol Rovers/Lincoln man to Tom McInnes (born 1873); the Forest 1892-93 and 1897-98 entries on the keep id (and the Notts County 1890-92 ones) probably belong to him."
+  },
+  {
+    "keep": "tom-mcinnes-1869",
+    "drop": "thomas-mcinness-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1869)"
+    ],
+    "notes": "R-85: Wikipedia: Everton from 1894 (scored in the first Merseyside derby, 13 Oct 1894); same man as the Everton 1894-95 entry; spelling variant."
+  },
+  {
+    "keep": "joe-cassidy-1872",
+    "drop": "joseph-cassidy-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Cassidy_(footballer,_born_1872)"
+    ],
+    "notes": "R-85: Wikipedia: Newton Heath 1893, Celtic 1893-95 (28 league games), Newton Heath 1895-1900; the drop id holds the Celtic 1893-94 and 1894-95 entries."
+  },
+  {
+    "keep": "willie-groves-1865",
+    "drop": "willie-groves-1865-2",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Groves"
+    ],
+    "notes": "R-85: Wikipedia: one Willie Groves, Hibernian 1885-88, Celtic 1888-90, West Bromwich Albion 1890-93, Aston Villa 1893-94, Hibernian again from 1895. The Hibernian 1889-90 entry (londonhearts) contradicts his page (Celtic then): kept as an unresolved conflict; the 1895-96 Hibernian entry fits."
+  },
+  {
+    "keep": "jerry-reynolds-1867",
+    "drop": "jeremiah-reynolds-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jerry_Reynolds_(footballer)"
+    ],
+    "notes": "R-85: Wikipedia: Jeremiah Reynolds b. 15 Apr 1867 Maryhill, the only footballer of the name; his page puts Hibernian 1889-95 and Celtic 1895-99, so the staged Celtic 1889-95 entries contradict it: identity merged, squad entries to be checked by hand."
+  },
+  {
+    "keep": "george-hogg-1865",
+    "drop": "george-hogg-1865-2",
+    "confidence": "rejected",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Hogg_(footballer)"
+    ],
+    "notes": "R-85: Wikipedia: West Calder, Mossend Swifts, Hearts from 1892; it does not name St Bernard's, so the St Bernard's 1891-92 entry is not tied to him."
+  },
+  {
+    "keep": "alf-smith-1865",
+    "drop": "alfred-smith-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Smith_(Scottish_footballer)"
+    ],
+    "notes": "R-85: Wikipedia: Alfred \"Alf\" Smith, full back, Dumbarton 1891-94 (40 league games), Third Lanark 1894-96; the staged entries are Dumbarton 1891-92 and 1892-94. No birth on the page."
+  },
+  {
+    "keep": "archibald-ritchie-1868",
+    "drop": "archibald-ritchie-1865-2",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [],
+    "notes": "R-85: Two ids of the same name in the same East Stirlingshire 1890-91 squad (one carries the 1868-10 birth): a duplicate record of one man; no second Ritchie is staged at the club."
+  },
+  {
+    "keep": "john-waterston-1865",
+    "drop": "john-waterston-1865-2",
+    "confidence": "rejected",
+    "mode": "merge",
+    "sources": [],
+    "notes": "R-85: No source ties the St Bernard's 1889-90 entry to the Hearts man; no page exists."
+  },
+  {
+    "keep": "thomas-lamb-1865",
+    "drop": "thomas-lamb-1865-2",
+    "confidence": "rejected",
+    "mode": "merge",
+    "sources": [],
+    "notes": "R-85: Two Edinburgh clubs in the same season (1889-90) and no page: not merged."
+  },
+  {
+    "keep": "john-bell-1865",
+    "drop": "john-bell-1865-2",
+    "confidence": "rejected",
+    "mode": "merge",
+    "sources": [],
+    "notes": "R-85: Common name, two Edinburgh clubs in the same season, no page: not merged."
+  },
+  {
+    "keep": "bernard-crossan-1865",
+    "drop": "bernard-crossan-1865-2",
+    "confidence": "rejected",
+    "mode": "merge",
+    "sources": [],
+    "notes": "R-85: No page and no source linking Celtic, Third Lanark and St Bernard's: not merged."
+  },
+  {
+    "keep": "mick-mckeown-1865",
+    "drop": "mick-mckeown-1865-2",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_McKeown",
+      "https://www.thecelticwiki.com/players/all-time-a-to-z-of-celtic-players/m/mckeown-michael/"
+    ],
+    "notes": "R-85: Wikipedia (Thomas Michael McKeown, b. 24 Jan 1869): Hibernian, then Celtic from 1888, left for Blackburn Rovers 1891; one man. The Hibernian 1890-91 entry conflicts with his move in 1888."
+  },
+  {
+    "keep": "charles-kelly-1865-2",
+    "drop": "charles-kelly-1865",
+    "confidence": "rejected",
+    "mode": "merge",
+    "sources": [],
+    "notes": "R-85: No page and no source linking the Hibernian 1888-91 man to Celtic 1891-92: not merged."
+  },
+  {
+    "keep": "james-mcghee-1865-2",
+    "drop": "james-mcghee-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_McGhee",
+      "https://www.thecelticwiki.com/players/all-time-a-to-z-of-celtic-players/m/mcghee-james/"
+    ],
+    "notes": "R-85: Wikipedia: James McGhee b. 2 Apr 1862, Hibernian 1883-88 then Celtic 1888-90 (debut for Celtic after his move); one man, both ids carry his birth. The staged years (Hibernian 1888-91, Celtic 1891-92, Abercorn 1892-93) do not match the page and need checking."
+  },
+  {
+    "keep": "charles-amos-1865-2",
+    "drop": "charles-amos-1865",
+    "confidence": "rejected",
+    "mode": "merge",
+    "sources": [],
+    "notes": "R-85: No page and no source linking Hearts 1892-93 and Hibernian 1893-95: not merged."
+  },
+  {
+    "keep": "james-mcginn-1865",
+    "drop": "james-mcginn-1865-2",
+    "confidence": "rejected",
+    "mode": "merge",
+    "sources": [],
+    "notes": "R-85: No page and no source linking Celtic 1893-94 and Hibernian 1894-95: not merged."
+  },
+  {
+    "keep": "james-mirk-1865",
+    "drop": "james-mirk-1865-2",
+    "confidence": "rejected",
+    "mode": "merge",
+    "sources": [],
+    "notes": "R-85: No page and no source linking St Mirren and Hearts: not merged."
+  },
+  {
+    "keep": "john-herbert-fyfe-1865",
+    "drop": "john-herbert-fyfe-1865-2",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Fyfe_(footballer)"
+    ],
+    "notes": "R-85: Wikipedia: John Herbert Fyfe, b. 18 Mar 1873, St Mirren 1893-94 then Third Lanark 1894-96 (the drop id is the Third Lanark 1894-96 entries)."
+  },
+  {
+    "keep": "will-gibson-1865",
+    "drop": "william-gibson-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Will_Gibson"
+    ],
+    "notes": "R-85: Wikipedia: William Gibson b. 16 Feb 1868, Sunderland 1888-94 and 1895-96, Rangers 1894-95 (the drop id is the Rangers 1894-95 entry)."
+  },
+  {
+    "keep": "thomas-cleghorn-1865",
+    "drop": "thomas-cleghorn-1865-2",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomas_Cleghorn"
+    ],
+    "notes": "R-85: One page (b. 13 Feb 1870): Leith Athletic, Blackburn Rovers 1894, Liverpool 1896-99; both ids carry the same birth."
+  },
+  {
+    "keep": "daniel-john-ferguson-paton-1865-2",
+    "drop": "daniel-john-ferguson-paton-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Paton"
+    ],
+    "notes": "R-85: One page names Vale of Leven and St Bernard's (b. 3 Dec 1871); both ids carry the same birth."
+  },
+  {
+    "keep": "john-russell-1865-2",
+    "drop": "john-russell-1865-3",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Russell_(footballer,_born_1872)"
+    ],
+    "notes": "R-85: One page names Leith Athletic and St Mirren (b. 29 Dec 1872); both ids carry the same birth."
+  },
+  {
+    "keep": "james-cleland-1865-2",
+    "drop": "james-cleland-1865-3",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Cleland_(footballer)"
+    ],
+    "notes": "R-85: One page covers St Bernard's and Abercorn (b. 7 Oct 1869); both ids carry the same birth."
+  },
+  {
+    "keep": "william-donnelly-1865-2",
+    "drop": "william-donnelly-1865-3",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Donnelly_(footballer)"
+    ],
+    "notes": "R-85: One page names Clyde and Liverpool 1896-97 (b. 1872, Magherafelt); both ids carry the same birth."
+  },
+  {
+    "keep": "john-darroch-1865",
+    "drop": "john-darroch-1865-2",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
+    ],
+    "notes": "R-85: One page covers Vale of Leven and Dundee (b. 28 Jan 1871); both ids carry the same birth."
+  },
+  {
+    "keep": "robert-robinson-kelso-1865",
+    "drop": "robert-robinson-kelso-1865-2",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+    ],
+    "notes": "R-85: One page covers Renton and Dundee (Robert Robison Kelso b. 2 Oct 1865); both ids carry the same birth."
+  },
+  {
+    "keep": "harry-thickett-1865",
+    "drop": "harry-thickitt-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Thickitt"
+    ],
+    "notes": "R-85: Spelling variants of one Sheffield United man (Henry Thickitt b. 1872); both ids carry the same birth and are interleaved in the club's squads."
+  },
+  {
+    "keep": "george-philip-1865-2",
+    "drop": "george-philip-1865",
+    "confidence": "rejected",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Philip_(goalkeeper)"
+    ],
+    "notes": "R-85: Wikipedia: Hearts 1898-1906, Portsmouth 1906-08, Dundee 1908-11 only; the Dundee 1897-98 entry is not him (another George Philip, or a misprint): not merged."
+  },
+  {
+    "keep": "william-blair-1865",
+    "drop": "william-blair-1865-2",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Blair_(Scottish_footballer)"
+    ],
+    "notes": "R-85: Wikipedia: Greenock Morton 1891-97, Third Lanark 1897-1902, a second Morton spell (40 league games, years not given); both ids carry b. 11 Mar 1872. The Third Lanark entries run to 1896-97 and the Morton one is 1900-01, so the spans fit only loosely."
+  },
+  {
+    "keep": "alexander-hood-1865",
+    "drop": "alex-robertson-hood-1865",
+    "confidence": "rejected",
+    "mode": "merge",
+    "sources": [],
+    "notes": "R-85: No page; Hearts (Nov 1900) and St Bernard's (1899-1902) overlap in time, so one man is not shown: not merged."
+  },
+  {
+    "keep": "albert-boardman-1865",
+    "drop": "albert-boardman-1865-2",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Albert_Boardman"
+    ],
+    "notes": "R-85: Wikipedia: Burslem Port Vale 1894-95 (0 league games), Stoke 1895-97 (4 games); both ids carry b. 4 Dec 1870."
+  },
+  {
+    "keep": "g-s-eccles-1865",
+    "drop": "george-eccles-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Samuel_Eccles"
+    ],
+    "notes": "R-85: One Port Vale half-back (George Samuel Eccles) listed under initials in 1893-94, 1894-95 and 1895-96; same club, consecutive seasons."
+  },
+  {
+    "keep": "george-eccles-1865",
+    "drop": "g-eccles-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Samuel_Eccles"
+    ],
+    "notes": "R-85: As above (1894-95 and 1895-96 entries)."
+  },
+  {
+    "keep": "billie-gillespie-1865",
+    "drop": "billy-gillespie-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billie_Gillespie"
+    ],
+    "notes": "R-85: One Manchester City (Ardwick) Gillespie in 1896-1905, spelling variants only; both ids carry b. 2 Oct 1873."
+  },
+  {
+    "keep": "jimmy-stott-1865",
+    "drop": "james-stott-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Stott"
+    ],
+    "notes": "R-85: One page sits in the Liverpool and Newcastle categories (b. 6 Nov 1870); both ids carry the same birth."
+  },
+  {
+    "keep": "johnny-darroch-1865",
+    "drop": "jack-darroch-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Darroch"
+    ],
+    "notes": "R-85: The same Johnny Darroch page (b. 28 Jan 1871) is in the Sheffield Wednesday and Bury categories; the drop id already carries his birth."
+  },
+  {
+    "keep": "harry-johnson-1876",
+    "drop": "william-johnson-1865",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Johnson_(footballer,_born_1876)"
+    ],
+    "notes": "R-85: Wikipedia: full name William Harrison Johnson, Sheffield United from 1895 (242 league games); the entries are Sheffield United 1897-98 and 1902-03."
+  },
+  {
+    "keep": "vivian-woodward-1865",
+    "drop": "vivian-woodward-1865-2",
+    "confidence": "certain",
+    "mode": "merge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vivian_Woodward"
+    ],
+    "notes": "R-85: Wikipedia: b. 3 Jun 1879, joined Tottenham in March 1901 and played 2 games (1 league, 1 goal) in 1900-01, so the Spurs 1900-01 entry stands. The keep id's St Bernard's 1902-03 entry is not on his page and should be checked."
+  }
+]
