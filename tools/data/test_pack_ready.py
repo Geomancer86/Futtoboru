@@ -1,0 +1,86 @@
+"""R-410: `--pack-ready` for 1893-94..1897-98 (members from season.json, reference tables checked in code)."""
+import csv
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import pack_ready  # noqa: E402
+
+DATA = HERE.parent.parent / "docs" / "data"
+CORE_ROOT = HERE.parent.parent / "futtoboru-core" / "src" / "main" / "resources" / "gamedata"
+NEW = ["1893-94", "1894-95", "1895-96", "1896-97", "1897-98"]
+
+
+def test_seasons_cover_1889_to_1898():
+    assert pack_ready.SEASONS[0] == "1889-90" and pack_ready.SEASONS[-1] == "1897-98" and len(pack_ready.SEASONS) == 9
+
+
+def test_divisions_come_from_the_season_json_editions():
+    two = {"editions": [{"competition": "football-league"}, {"competition": "football-league-second"}]}
+    assert pack_ready.divisions_of("1895-96", two) == [("football-league", "_first"), ("football-league-second", "_second")]
+    assert pack_ready.divisions_of("1889-90", {"editions": [{"competition": "football-league"}]}) == [("football-league", "")]
+    assert pack_ready.divisions_of("1892-93", None)[1] == ("football-league-second", "_second")  # fallback dict
+    assert pack_ready.divisions_of("1889-90", None) == [("football-league", "")]
+
+
+def test_table_problems_catch_bad_sums():
+    a = dict(club_id="a", played="2", won="1", drawn="0", lost="1", gf="3", ga="2", points="2", note="")
+    b = dict(club_id="b", played="2", won="1", drawn="0", lost="1", gf="2", ga="3", points="2", note="")
+    assert pack_ready.table_problems([a, b]) == []
+    assert pack_ready.table_problems([a, dict(b, lost="0")]) == ["b played 2 != W+D+L 1"]
+    assert pack_ready.table_problems([a, dict(b, points="1")]) == ["b points 1 != 2W+D 2"]
+    assert pack_ready.table_problems([a, dict(b, points="1", note="2 points deducted")]) == []
+    assert pack_ready.table_problems([a, dict(b, ga="4")]) == ["goals for and against do not total the same"]
+
+
+def _rows(path):
+    with path.open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+@pytest.mark.parametrize("season", NEW)
+def test_reference_tables_add_up_and_match_the_staged_editions(season):
+    sj = json.loads((DATA / "staging" / "seasons" / season / "season.json").read_text(encoding="utf-8"))
+    eds = {e["competition"]: e for e in sj["editions"]}
+    for comp, suffix in pack_ready.divisions_of(season, sj):
+        rows = _rows(DATA / f"league_table_{season}{suffix}.csv")
+        assert pack_ready.table_problems(rows) == []
+        assert sorted(r["club_id"] for r in rows) == sorted(eds[comp]["participants"])
+        n = len(rows)
+        assert {int(r["played"]) for r in rows} == {2 * (n - 1)}
+        assert all(r["source"].startswith("SRC:https://") for r in rows)
+
+
+@pytest.mark.parametrize("season", NEW)
+def test_pack_ready_reads_members_and_flags_missing_results(season):
+    rep = pack_ready.season_report(season, DATA / "staging", CORE_ROOT)
+    assert len(rep["divisions"]) == 2 and all(len(d["members"]) >= 15 for d in rep["divisions"])
+    assert all(d["table_rows"] and not d["table_problems"] for d in rep["divisions"])
+    assert rep["facup_csv"] and rep["season_json"] and rep["history_json"]
+    if not all(d["results"] for d in rep["divisions"]):  # R-409 writes the results; until then they are the blocker
+        assert any("missing or empty" in b for b in rep["blockers"])
+    assert not any("no league_table row" in b for b in rep["blockers"])
+
+
+def test_members_fall_back_to_the_season_json_when_there_is_no_table(tmp_path):
+    st = tmp_path / "data" / "staging"
+    (st / "seasons" / "1893-94").mkdir(parents=True)
+    sj = {"editions": [{"competition": "football-league", "participants": ["a", "b"]},
+                       {"competition": "football-league-second", "participants": ["c", "d"]}]}
+    (st / "seasons" / "1893-94" / "season.json").write_text(json.dumps(sj), encoding="utf-8")
+    rep = pack_ready.season_report("1893-94", st, tmp_path / "core_root")
+    assert rep["members"] == ["a", "b", "c", "d"]
+    assert any("no league_table row" in b for b in rep["blockers"])
+
+
+@pytest.mark.parametrize("season", NEW)
+def test_facup_csv_shape(season):
+    rows = _rows(DATA / f"facup_{season}.csv")
+    # 1894-95: Barnsley St Peter's v Liverpool (2-1) was declared void and replayed; only the replay (R1R) is listed
+    assert sum(r["round"] in ("R1", "R1R") for r in rows if r["round"] == "R1" or r["home_id"] == "liverpool") >= 16
+    assert sum(r["round"] == "F" for r in rows) == 1 and sum(r["round"] == "SF" for r in rows) == 2
+    assert all(r["home_goals"].isdigit() and r["away_goals"].isdigit() for r in rows)

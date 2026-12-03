@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1897-98,1,burnley,30,20,8,2,80,24,48,champions; test matches: elected to First Division,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,2,newcastle-united,30,21,3,6,64,32,45,test matches: elected to First Division,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,3,ardwick,30,15,9,6,66,36,39,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,4,newton-heath,30,16,6,8,64,35,38,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,5,royal-arsenal,30,16,5,9,69,49,37,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,6,small-heath,30,16,4,10,58,50,36,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,7,leicester-fosse,30,13,7,10,46,35,33,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,8,luton-town,30,13,4,13,68,50,30,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,9,gainsborough-trinity,30,12,6,12,50,54,30,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,10,walsall,30,12,5,13,58,58,29,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,11,blackpool,30,10,5,15,49,61,25,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,12,grimsby-town,30,10,4,16,52,62,24,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,13,burton-swifts,30,8,5,17,38,69,21,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,14,lincoln-city,30,6,5,19,43,82,17,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,15,darwen,30,6,2,22,31,76,14,re-elected,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
+1897-98,16,loughborough,30,6,2,22,24,87,14,re-elected,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
