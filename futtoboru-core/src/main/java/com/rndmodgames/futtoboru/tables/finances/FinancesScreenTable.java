@@ -129,6 +129,7 @@ public class FinancesScreenTable extends VisTable {
         VisLabel tickets = Cards.tinted(com.rndmodgames.futtoboru.engine.finances.SeasonTickets.line(club,
                 currentGame.getGameDate().toLocalDate()), "text.secondary");
         tickets.setName("finance-tickets");
+        sourceOfEconomy(tickets, club); // FILLER-MARK: where the season-ticket price comes from
         tickets.setWrap(true);
         this.add(tickets).left().growX().padLeft(gap).padRight(gap).row();
 
@@ -179,6 +180,20 @@ public class FinancesScreenTable extends VisTable {
                     TodayValue.hover(money, currentGame.getGameDate().getYear()));
         }
         return label;
+    }
+
+    /** FILLER-MARK: the game data the world was built from (null in a bare test world) */
+    private com.rndmodgames.futtoboru.system.data.GameData gameData() {
+        return game.getSession().database() == null ? null : game.getSession().database().getGameData();
+    }
+
+    /** FILLER-MARK: the source line of the club's economy (admission, subscriptions) on {@code label} */
+    private void sourceOfEconomy(VisLabel label, Club club) {
+        if (currentGame != null && currentGame.getGameDate() != null) {
+            com.rndmodgames.futtoboru.data.ClubEconomy e = com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(
+                    currentGame, club, currentGame.getGameDate().toLocalDate());
+            com.rndmodgames.futtoboru.ui.FillerMark.source(label, e.getConfidence(), e.getSources());
+        }
     }
 
     private static String bare(String label) {
@@ -418,7 +433,15 @@ public class FinancesScreenTable extends VisTable {
         t.row();
         displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_season"), ContractTerms.wageBill(club, false));
         displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_summer"), ContractTerms.wageBill(club, true));
-        t.add(Cards.tinted(LanguageModLoader.format("finances_wage_bill_men", professionals, amateurs), "text.secondary"))
+        VisLabel men = Cards.tinted(LanguageModLoader.format("finances_wage_bill_men", professionals, amateurs),
+                "text.secondary");
+        men.setName("finance-wage-men");
+        com.rndmodgames.futtoboru.data.ContractBand band = currentGame == null || currentGame.getGameDate() == null ? null
+                : ContractManager.bandOf(currentGame, club, ContractCalendar.seasonOf(currentGame.getGameDate().toLocalDate()));
+        if (band != null) { // FILLER-MARK: where the wage band comes from
+            com.rndmodgames.futtoboru.ui.FillerMark.source(men, band.getConfidence(), band.getSources());
+        }
+        t.add(men)
                 .colspan(2).left().padTop(UiTheme.space("xxs")).row();
         this.add(t).left().pad(UiTheme.space("sm")).row();
     }
@@ -512,6 +535,11 @@ public class FinancesScreenTable extends VisTable {
                         com.rndmodgames.futtoboru.engine.finances.Overdraft.percent(BudgetManager.annualRate(today))),
                         "text.primary");
                 rate.setName("finance-bank-rate");
+                com.rndmodgames.futtoboru.system.data.GameData data = gameData(); // FILLER-MARK: Bank Rate and margin
+                com.rndmodgames.futtoboru.ui.UiTooltips.tipText(rate, com.rndmodgames.futtoboru.system.data.Provenance.weakest(
+                        com.rndmodgames.futtoboru.system.data.Provenance.bankRate(data, now.day().toString()),
+                        data == null ? null : data.get(com.rndmodgames.futtoboru.system.data.GameData.FINANCE_RULE,
+                                com.rndmodgames.futtoboru.engine.finances.FinanceRules.OVERDRAFT_MARGIN)));
                 d.add(rate).colspan(2).left().padTop(UiTheme.space("xxs")).row();
                 VisLabel why = Cards.prose(BudgetManager.bankRateWhy(today), "text.secondary");
                 why.setName("finance-bank-why");

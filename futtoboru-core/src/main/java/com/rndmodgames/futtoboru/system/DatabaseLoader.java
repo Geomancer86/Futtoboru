@@ -763,6 +763,7 @@ public class DatabaseLoader {
             b.setMinimumSquad(r.integer("minimumSquad"));
             b.setSquadSize(r.integer("squadSize"));
             b.setConfidence(r.str("confidence"));
+            b.setSources(r.strs("sources")); // FILLER-MARK
             bands.add(b);
         }
         return bands;
@@ -797,6 +798,7 @@ public class DatabaseLoader {
                 e.setAdmissionSteps(steps.stream().mapToDouble(Double::doubleValue).toArray());
             }
             e.setConfidence(r.str("confidence"));
+            e.setSources(r.strs("sources")); // FILLER-MARK
             out.add(e);
         }
         return out;

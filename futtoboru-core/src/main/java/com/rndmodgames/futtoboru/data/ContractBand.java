@@ -36,6 +36,7 @@ public class ContractBand {
     private int minimumSquad = 11;
     private int squadSize = 16;
     private String confidence;
+    private List<String> sources = List.of();
 
     /** Shillings to pounds (2 decimals: whole shillings are exact) */
     public static BigDecimal pounds(BigDecimal shillings) {
@@ -225,6 +226,15 @@ public class ContractBand {
 
     public void setSquadSize(int squadSize) {
         this.squadSize = squadSize;
+    }
+
+    /** FILLER-MARK: the record's sources (empty for none) */
+    public List<String> getSources() {
+        return sources;
+    }
+
+    public void setSources(List<String> sources) {
+        this.sources = sources == null ? List.of() : List.copyOf(sources);
     }
 
     public String getConfidence() {
