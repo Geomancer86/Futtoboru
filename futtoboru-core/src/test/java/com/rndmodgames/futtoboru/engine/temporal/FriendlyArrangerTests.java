@@ -75,6 +75,9 @@ public class FriendlyArrangerTests extends BaseTest {
 
     @Test
     void acceptedFriendlyIsPlayedOnceWithoutTouchingTheTableAndTheGateIsBooked() {
+        // POST-01: a frozen or flooded ground postpones the friendly on some seeds (6, 7 among 1..40), so the test
+        // pins one whose 5 April 1888 is fit for play instead of drawing a fresh seed each run
+        application.setSeed(1888L);
         SaveGame game = NewGameFixture.newGame(application);
         Club preston = game.getCurrentClub();
         assertNotNull(preston);
