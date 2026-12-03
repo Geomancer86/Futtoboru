@@ -321,8 +321,10 @@ public final class MatchWatchView {
         // FUT-03 D-15: goal nets from the era table (League clubs from 1891-92), none before
         java.time.LocalDateTime netDay = fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime();
         frame.setNets(netDay != null && com.rndmodgames.futtoboru.engine.era.EraRules.goalNets(netDay.toLocalDate()));
-        IndexActorSprites sprites = new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, homeClub.getDataId(),
+        // ERA-KIT: the kits of the match's own season (each club's nearest earlier kit, or the plain neutral kit)
+        IndexActorSprites sprites = new IndexActorSprites(kitSeason(netDay), homeClub.getDataId(),
                 awayClub.getDataId());
+        Log.info(Log.UI_MATCH, "MatchWatchView", "kits " + sprites.kits().describe());
         frame.setSprites(sprites);
         // SPR-01: each man's look follows his player id (and age for grey hair), so he looks the same every match
         sprites.setRoster(new com.rndmodgames.futtoboru.match.ecs.view.ActorSprites.Roster() {
@@ -1650,6 +1652,15 @@ public final class MatchWatchView {
         view.setTossEra(era.share("goal-toss-hats", day, "england", kinds),
                 era.share("goal-toss-sticks", day, "england", kinds),
                 era.share("goal-toss-handkerchiefs", day, "england", kinds));
+    }
+
+    /**
+     * ERA-KIT: the season whose kits a match on {@code kickOff} asks for ("1891-92"); the viewer's default season when
+     * the day is unknown. The sprite index then falls back per club to the nearest earlier season, then 1888-89.
+     */
+    public static String kitSeason(java.time.LocalDateTime kickOff) {
+        return kickOff == null ? IndexActorSprites.DEFAULT_SEASON
+                : com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewData.seasonOf(kickOff.toLocalDate());
     }
 
     /** E-03: the era gate's view of this match (day, kind, ground) for the haze, embers, flares and breath. */

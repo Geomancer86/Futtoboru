@@ -30,8 +30,8 @@ import com.rndmodgames.futtoboru.ui.gfx.atlas.RuntimeAtlas;
  * last one kept; 8 directions, 0 = S (camera). Hysteresis: running starts above {@link #FACE_MOVE_MPS} and lasts
  * while above {@link #IDLE_SPEED_MPS}, and a sector is only left {@link #TURN_HYSTERESIS_RAD} past its edge, so a man
  * at a boundary does not flicker.</li>
- * <li><b>Kits</b>: one sheet per side from the match's clubs ({@link SpriteIndex#resolveKit}: a missing kit falls back
- * to another club's, never the same as the other side's). MD-02b: when the two shirts clash ({@link KitColours}) the
+ * <li><b>Kits</b>: one sheet per side from the match's clubs (ERA-KIT, {@link SpriteIndex#kitSeason}: the match's season
+ * or the nearest earlier one; a club with no kit at all wears the plain neutral kit, never another club's). MD-02b: when the two shirts clash ({@link KitColours}) the
  * visitors wear their change sheet, or their own with the shirt recoloured to a neutral at load.</li>
  * <li><b>Mud</b>: the overlay over every player frame, alpha from the pitch wetness ({@link #mudAlpha}).</li>
  * <li><b>Ball</b> (BA2): {@code high} above {@link #HIGH_BALL_M}, wetness variant from the ball's water share
@@ -93,7 +93,9 @@ public final class IndexActorSprites implements ActorSprites {
     private static final int FALLBACK_CAP_RGB = 0x303030;
 
     private final SpriteIndex index;
-    private final String season;
+    /** ERA-KIT: the season of each side's kit sheet (the match's or the nearest earlier one). */
+    private final String homeSeason;
+    private final String awaySeason;
     private final String homeClub;
     private final String awayClub;
     /** MD-02b: the resolved kits (clash rule), shared with the scoreboard chips and the ground marks */
@@ -154,13 +156,14 @@ public final class IndexActorSprites implements ActorSprites {
 
     public IndexActorSprites(SpriteIndex index, String season, String homeClub, String awayClub) {
         this.index = index;
-        this.season = season;
         this.kits = KitColours.resolve(index, season, homeClub, awayClub);
         this.homeClub = kits.homeClub();
         this.awayClub = kits.awayClub();
         if (this.homeClub == null || this.awayClub == null) {
             throw new IllegalArgumentException("no kit sheets for season " + season + " in " + SpriteIndex.PATH);
         }
+        this.homeSeason = kits.homeSeason();
+        this.awaySeason = kits.awaySeason();
     }
 
     // ---- loading -------------------------------------------------------------------------------------------------
@@ -174,7 +177,7 @@ public final class IndexActorSprites implements ActorSprites {
         for (int s = 1; s <= 2; s++) {
             // SPR-01: each side's head overlays go right after its own bodies, onto the same atlas page, so a man and
             // his hair, beard and cap draw without a texture switch
-            home[s] = load(atlas, index.kit(season, homeClub, s));
+            home[s] = load(atlas, index.kit(homeSeason, homeClub, s), kits.homeRecolour());
             loadLooks(atlas, 0, s);
             away[s] = load(atlas, awaySheet(s),
                     kits.awayChange() == KitColours.Change.NEUTRAL ? kits.neutral() : -1);
@@ -184,9 +187,9 @@ public final class IndexActorSprites implements ActorSprites {
                 byKind.computeIfAbsent(kind, k -> new Loaded[3])[s] = load(atlas, index.ofKind(kind, s));
             }
         }
-        SpriteIndex.Sheet homeKit = index.kit(season, homeClub, 1);
+        SpriteIndex.Sheet homeKit = index.kit(homeSeason, homeClub, 1);
         SpriteIndex.Sheet awayKit = awaySheet(1);
-        sideCap[0] = homeKit == null ? -1 : homeKit.cap();
+        sideCap[0] = homeKit == null || kits.homePlain() ? -1 : homeKit.cap();
         sideCap[1] = awayKit == null || kits.awayChange() == KitColours.Change.NEUTRAL ? -1 : awayKit.cap();
         loaded = true;
     }
@@ -262,12 +265,12 @@ public final class IndexActorSprites implements ActorSprites {
     /** The away side's sheet at a scale: its change kit when the clash rule chose it, else its own. */
     SpriteIndex.Sheet awaySheet(int scale) {
         if (kits.awayChange() == KitColours.Change.CHANGE_KIT) {
-            SpriteIndex.Sheet change = index.changeKit(season, awayClub, scale);
+            SpriteIndex.Sheet change = index.changeKit(awaySeason, awayClub, scale);
             if (change != null) {
                 return change;
             }
         }
-        return index.kit(season, awayClub, scale);
+        return index.kit(awaySeason, awayClub, scale);
     }
 
     /** Every pixel of an uploaded sheet through {@link KitColours#recolour} (MD-02b neutral change). */

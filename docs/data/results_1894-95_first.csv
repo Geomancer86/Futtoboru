@@ -1,0 +1,241 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1894-09-01,aston-villa,small-heath,2,1,20000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-01,blackburn-rovers,liverpool,1,1,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-01,bolton-wanderers,stoke,2,2,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-01,everton,sheffield-wednesday,3,1,19000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-01,nottingham-forest,burnley,2,1,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-01,sheffield-united,west-bromwich-albion,2,1,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-01,sunderland,derby-county,8,0,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-01,wolverhampton-wanderers,preston-north-end,1,3,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-03,burnley,liverpool,3,3,9000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-03,everton,small-heath,5,0,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-03,sheffield-wednesday,preston-north-end,3,1,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-03,wolverhampton-wanderers,sheffield-united,0,3,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-08,derby-county,nottingham-forest,4,2,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-08,liverpool,aston-villa,1,2,15000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-08,preston-north-end,sheffield-united,2,1,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-08,small-heath,bolton-wanderers,2,0,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-08,stoke,everton,1,3,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-08,sunderland,burnley,3,0,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-08,sheffield-wednesday,blackburn-rovers,4,1,12000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-08,west-bromwich-albion,wolverhampton-wanderers,5,1,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-13,liverpool,bolton-wanderers,1,2,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-15,aston-villa,sunderland,1,2,15000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-15,blackburn-rovers,stoke,6,0,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-15,bolton-wanderers,preston-north-end,1,2,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-15,derby-county,sheffield-wednesday,1,2,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-15,everton,nottingham-forest,6,1,20000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-15,sheffield-united,burnley,2,2,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-15,west-bromwich-albion,liverpool,5,0,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-15,wolverhampton-wanderers,small-heath,2,1,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-22,burnley,wolverhampton-wanderers,2,1,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-22,derby-county,aston-villa,0,2,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-22,liverpool,blackburn-rovers,2,2,14000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-22,preston-north-end,small-heath,0,1,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-22,stoke,sheffield-united,1,3,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-22,sunderland,west-bromwich-albion,3,0,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-22,sheffield-wednesday,bolton-wanderers,2,1,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-29,blackburn-rovers,sheffield-wednesday,3,1,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-29,bolton-wanderers,sunderland,4,1,13000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-29,burnley,derby-county,2,0,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-29,everton,west-bromwich-albion,4,1,16000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-29,sheffield-united,nottingham-forest,3,2,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-29,small-heath,preston-north-end,4,4,1000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-29,stoke,aston-villa,4,1,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-09-29,wolverhampton-wanderers,liverpool,3,1,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-04,nottingham-forest,preston-north-end,0,2,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-06,bolton-wanderers,everton,1,3,14000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-06,liverpool,sheffield-united,2,2,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-06,nottingham-forest,aston-villa,2,1,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-06,preston-north-end,blackburn-rovers,1,1,11000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-06,small-heath,wolverhampton-wanderers,4,3,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-06,sunderland,stoke,3,1,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-06,sheffield-wednesday,burnley,4,3,4500,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-08,sheffield-united,blackburn-rovers,3,0,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-13,aston-villa,west-bromwich-albion,3,1,15000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-13,blackburn-rovers,bolton-wanderers,2,1,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-13,burnley,small-heath,3,1,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-13,derby-county,sunderland,1,2,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-13,everton,liverpool,3,0,25000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-13,sheffield-united,preston-north-end,0,1,11000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-13,stoke,nottingham-forest,0,3,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-13,wolverhampton-wanderers,sheffield-wednesday,2,0,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-20,blackburn-rovers,everton,4,3,20000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-20,bolton-wanderers,burnley,1,1,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-20,liverpool,stoke,2,0,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-20,preston-north-end,wolverhampton-wanderers,2,0,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-20,small-heath,aston-villa,2,2,15000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-20,west-bromwich-albion,derby-county,2,2,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-22,sheffield-united,aston-villa,2,1,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-27,aston-villa,liverpool,5,0,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-27,blackburn-rovers,preston-north-end,1,1,12000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-27,burnley,nottingham-forest,0,1,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-27,derby-county,west-bromwich-albion,1,1,2000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-27,everton,sunderland,2,2,35000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-27,stoke,small-heath,2,2,1000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-27,sheffield-wednesday,sheffield-united,2,3,15000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-10-27,wolverhampton-wanderers,bolton-wanderers,4,2,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-03,bolton-wanderers,blackburn-rovers,1,3,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-03,liverpool,burnley,0,3,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-03,nottingham-forest,derby-county,2,1,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-03,small-heath,everton,4,4,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-03,sunderland,wolverhampton-wanderers,2,0,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-03,sheffield-wednesday,aston-villa,1,0,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-03,west-bromwich-albion,sheffield-united,1,0,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-05,west-bromwich-albion,bolton-wanderers,1,1,3500,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-10,aston-villa,preston-north-end,4,1,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-10,blackburn-rovers,sunderland,1,1,15000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-10,burnley,sheffield-wednesday,3,0,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-10,stoke,liverpool,3,1,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-10,west-bromwich-albion,small-heath,4,1,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-10,wolverhampton-wanderers,nottingham-forest,1,1,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-12,aston-villa,sheffield-united,5,0,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-12,stoke,preston-north-end,2,1,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-17,blackburn-rovers,burnley,1,0,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-17,liverpool,everton,2,2,30000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-17,nottingham-forest,sheffield-united,3,0,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-17,preston-north-end,derby-county,3,2,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-17,small-heath,stoke,4,2,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-17,sunderland,bolton-wanderers,4,0,8500,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-17,sheffield-wednesday,wolverhampton-wanderers,3,1,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-17,west-bromwich-albion,aston-villa,3,2,12000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-24,aston-villa,nottingham-forest,4,1,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-24,bolton-wanderers,small-heath,1,2,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-24,burnley,west-bromwich-albion,2,0,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-24,derby-county,preston-north-end,2,1,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-24,everton,blackburn-rovers,2,1,18000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-24,sunderland,liverpool,3,2,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-11-24,wolverhampton-wanderers,stoke,0,0,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-01,blackburn-rovers,aston-villa,1,3,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-01,liverpool,wolverhampton-wanderers,3,3,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-01,preston-north-end,bolton-wanderers,2,2,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-01,small-heath,sheffield-united,4,2,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-01,west-bromwich-albion,everton,1,4,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-03,aston-villa,sheffield-wednesday,3,1,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-08,aston-villa,blackburn-rovers,3,0,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-08,burnley,preston-north-end,2,1,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-08,everton,bolton-wanderers,3,1,12000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-08,nottingham-forest,west-bromwich-albion,5,3,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-08,sheffield-united,liverpool,2,2,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-08,stoke,sheffield-wednesday,0,2,3500,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-08,sunderland,small-heath,7,1,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-08,wolverhampton-wanderers,derby-county,2,2,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-12,derby-county,burnley,0,2,1750,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-15,bolton-wanderers,wolverhampton-wanderers,6,1,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-15,derby-county,sheffield-united,4,1,2000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-15,liverpool,small-heath,3,1,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-15,preston-north-end,everton,1,2,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-15,sunderland,blackburn-rovers,3,2,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-15,sheffield-wednesday,nottingham-forest,0,0,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-15,west-bromwich-albion,stoke,3,2,2000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-22,blackburn-rovers,west-bromwich-albion,3,0,1000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-22,burnley,sheffield-united,2,4,2000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-22,small-heath,nottingham-forest,1,2,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-22,wolverhampton-wanderers,aston-villa,0,4,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-25,bolton-wanderers,liverpool,1,0,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-25,preston-north-end,stoke,3,0,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-25,sheffield-united,derby-county,1,4,12000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-26,aston-villa,stoke,6,0,11000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-26,blackburn-rovers,sheffield-united,3,2,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-26,derby-county,bolton-wanderers,2,2,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-26,sheffield-wednesday,small-heath,2,0,14000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-26,west-bromwich-albion,sunderland,0,2,15086,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-26,wolverhampton-wanderers,burnley,1,0,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-27,nottingham-forest,sunderland,2,1,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-29,nottingham-forest,blackburn-rovers,2,3,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-29,preston-north-end,sunderland,1,0,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-29,small-heath,liverpool,3,0,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-29,sheffield-wednesday,derby-county,1,1,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1894-12-29,west-bromwich-albion,burnley,0,1,1500,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-01,blackburn-rovers,nottingham-forest,0,0,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-01,bolton-wanderers,derby-county,6,0,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-01,liverpool,west-bromwich-albion,4,0,12000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-01,sunderland,preston-north-end,2,0,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-01,sheffield-wednesday,everton,3,0,18000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-02,sunderland,aston-villa,4,4,12000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-05,aston-villa,derby-county,4,0,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-05,blackburn-rovers,small-heath,9,1,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-05,burnley,bolton-wanderers,1,0,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-05,sunderland,nottingham-forest,2,2,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-05,sheffield-wednesday,liverpool,5,0,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-05,west-bromwich-albion,preston-north-end,4,5,15000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-05,wolverhampton-wanderers,everton,1,0,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-07,bolton-wanderers,sheffield-wednesday,2,2,2000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-07,everton,stoke,3,0,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-09,derby-county,liverpool,0,1,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-12,burnley,blackburn-rovers,2,1,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-12,derby-county,everton,2,2,1500,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-12,liverpool,nottingham-forest,5,0,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-12,preston-north-end,aston-villa,0,1,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-12,sheffield-united,sheffield-wednesday,1,0,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-12,stoke,bolton-wanderers,5,0,2500,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-12,wolverhampton-wanderers,sunderland,1,4,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-14,bolton-wanderers,sheffield-united,6,2,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-17,everton,aston-villa,4,2,15000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-19,derby-county,stoke,1,1,1000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-19,nottingham-forest,sheffield-wednesday,2,1,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-19,sheffield-united,wolverhampton-wanderers,1,0,2000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-26,aston-villa,bolton-wanderers,2,1,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-26,derby-county,wolverhampton-wanderers,1,3,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-26,everton,sheffield-united,1,1,15000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-26,nottingham-forest,small-heath,2,0,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-26,preston-north-end,burnley,4,0,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-26,stoke,sunderland,2,5,1000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-01-26,west-bromwich-albion,blackburn-rovers,2,0,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-02-04,stoke,wolverhampton-wanderers,0,0,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-02-09,sheffield-united,stoke,3,0,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-02-09,small-heath,sunderland,1,1,15000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-02-23,burnley,aston-villa,3,3,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-02-23,everton,preston-north-end,4,2,20000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-02-23,nottingham-forest,stoke,3,1,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-02-23,small-heath,west-bromwich-albion,1,2,9000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-02-23,sunderland,sheffield-united,2,0,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-02-23,wolverhampton-wanderers,blackburn-rovers,3,3,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-02-26,preston-north-end,west-bromwich-albion,5,0,6400,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-02-26,sheffield-united,everton,4,2,11500,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-02-26,sunderland,sheffield-wednesday,3,1,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-02,liverpool,derby-county,5,1,12000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-02,small-heath,blackburn-rovers,1,1,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-09,sheffield-united,sunderland,4,0,10000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-16,burnley,everton,2,4,9000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-16,nottingham-forest,bolton-wanderers,3,3,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-16,small-heath,derby-county,3,5,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-21,bolton-wanderers,aston-villa,4,3,7000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-21,everton,burnley,3,2,8000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-21,preston-north-end,nottingham-forest,3,1,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-21,small-heath,burnley,1,0,5000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-21,stoke,derby-county,4,1,4000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-21,sheffield-wednesday,sunderland,1,2,6000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-23,blackburn-rovers,wolverhampton-wanderers,5,1,2500,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-25,liverpool,sunderland,2,3,20000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-25,small-heath,sheffield-wednesday,0,0,3000,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+1895-03-25,stoke,west-bromwich-albion,1,1,5100,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League + SRC:https://stevesfootballstats.uk/football_league_division_one_1894-95.html
+,aston-villa,burnley,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,aston-villa,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,aston-villa,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,blackburn-rovers,derby-county,0,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,bolton-wanderers,nottingham-forest,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,bolton-wanderers,west-bromwich-albion,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,burnley,stoke,1,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,burnley,sunderland,0,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,derby-county,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,derby-county,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,everton,derby-county,2,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,everton,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,liverpool,preston-north-end,2,5,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,liverpool,sheffield-wednesday,4,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,nottingham-forest,everton,2,3,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,nottingham-forest,liverpool,3,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,nottingham-forest,wolverhampton-wanderers,0,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,preston-north-end,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,preston-north-end,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,sheffield-united,bolton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,sheffield-united,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,stoke,blackburn-rovers,5,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,stoke,burnley,5,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,sunderland,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,sheffield-wednesday,stoke,2,4,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,sheffield-wednesday,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,west-bromwich-albion,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,west-bromwich-albion,sheffield-wednesday,6,0,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+,wolverhampton-wanderers,west-bromwich-albion,3,1,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League

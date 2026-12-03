@@ -1,0 +1,404 @@
+[
+ {
+  "club": "ardwick",
+  "players": [
+   "charlie-williams-1873",
+   "william-townley-1866",
+   "dick-ray-1865",
+   "billy-meredith-1874",
+   "james-mcbride-1865",
+   "billy-lewis-1865",
+   "bob-hill-1865",
+   "charlie-bannister-1865"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "aston-villa",
+  "players": [
+   "jack-reynolds-1865",
+   "steve-smith-1874",
+   "john-campbell-1872",
+   "charlie-athersmith-1865",
+   "jimmy-crabtree-1871",
+   "howard-spencer-1875",
+   "howard-harvey-1865",
+   "jimmy-whitehouse-1865-2",
+   "bob-chatt-1869",
+   "tom-wilkes-1874",
+   "jack-devey-1866"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "blackburn-rovers",
+  "players": [
+   "arthur-blackburn-1877",
+   "harry-chippendale-1865",
+   "bob-crompton-1879",
+   "geordie-anderson-blackburn-rovers-1865",
+   "geordie-dewar-1867",
+   "jimmy-whitehead-1870",
+   "john-campbell-1865-2",
+   "kelly-houlker-1872",
+   "ted-killean-1874",
+   "tom-brandon-1869",
+   "thomas-wilmington-1875",
+   "tom-booth-1874",
+   "tom-nicol-1870"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "bolton-wanderers",
+  "players": [
+   "bob-jack-1876",
+   "john-willie-sutcliffe-1868",
+   "di-jones-1867",
+   "alex-paton-1865",
+   "robert-davies-1876",
+   "jim-cassidy-1865",
+   "jocky-wright-1865",
+   "john-somerville-1865"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "burnley",
+  "players": [
+   "billy-bowes-1865",
+   "david-black-1865-2",
+   "jimmy-hill-1865",
+   "tommy-dunn-1865",
+   "david-beveridge-1871",
+   "david-c-brown-burnley-1865",
+   "david-haddow-1869",
+   "archie-livingstone-1872-2",
+   "walter-place-1865",
+   "jerry-reynolds-1867",
+   "ellis-hargreaves-burnley-1865",
+   "jimmy-davidson-1873",
+   "jimmy-hartley-1876",
+   "jimmy-ross-1865",
+   "jack-hillman-1871",
+   "james-brae-burnley-1865",
+   "joe-taylor-1865",
+   "thomas-chambers-1872",
+   "tom-mclintock-burnley-1865",
+   "tommy-morrison-1865",
+   "wilf-toman-1874",
+   "willie-tatham-burnley-1865",
+   "james-almond-1874"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "bury",
+  "players": [
+   "johnny-darroch-1865",
+   "david-steven-1878",
+   "tommy-davidson-1873",
+   "charlie-satterthwaite-1865-2",
+   "thomas-wyllie-1872",
+   "jimmy-settle-1875",
+   "alexander-barbour-1862",
+   "frank-mobley-1865",
+   "george-ross-1865",
+   "jack-pray-1872"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "darwen",
+  "ground": "barley-bank",
+  "players": [
+   "harry-tyrer-1868",
+   "james-mckee-1865",
+   "john-leach-1866",
+   "james-sharp-1869"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "derby-county",
+  "players": [
+   "jack-robinson-1870",
+   "john-goodall-1863",
+   "jimmy-turner-1865-2",
+   "steve-bloomer-1874",
+   "archie-goodall-1865",
+   "john-boag-1865",
+   "jimmy-methven-1868",
+   "john-paul-1873",
+   "jonathan-staley-1868",
+   "jimmy-stevenson-1865",
+   "john-cox-1870"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "everton",
+  "players": [
+   "john-tait-robertson-1877",
+   "john-cameron-1865-5",
+   "jack-bell-1869",
+   "dickie-boyle-1869",
+   "edgar-chadwick-1865",
+   "abe-hartley-1865",
+   "alf-milward-1865-2",
+   "bill-henderson-1878",
+   "george-molyneux-1865-2",
+   "herbert-banks-1873",
+   "jack-hillman-1871",
+   "jack-taylor-1872",
+   "peter-meehan-1865",
+   "william-stewart-1867",
+   "johnny-holt-1865"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "gainsborough-trinity",
+  "players": [
+   "bernard-pumfrey-1873",
+   "bob-mcroberts-1865-2",
+   "charlie-howlett-1864",
+   "john-scott-1865-2",
+   "harry-munro-gainsborough-trinity-1865",
+   "tom-bayley-1868",
+   "walter-wigmore-1865-2",
+   "mick-richardson-1874",
+   "joe-raby-1873"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "grimsby-town",
+  "players": [
+   "hugh-morris-1872",
+   "tommy-mccairns-1873",
+   "harry-fletcher-1865",
+   "joe-rogers-1874",
+   "billy-lindsay-1865",
+   "stuart-munn-1865"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "leicester-fosse",
+  "players": [
+   "george-swift-1865",
+   "johnny-mcmillan-1871",
+   "albert-carnelly-1865",
+   "harry-bailey-1865",
+   "james-thraves-1869"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "lincoln-city",
+  "ground": "sincil-bank",
+  "players": [
+   "jock-wilson-1870",
+   "gardner-hannah-1871",
+   "thomas-eyre-lincoln-city-1865",
+   "archibald-mcfarlane-lincoln-city-1865",
+   "alec-smith-1873",
+   "john-irving-1865",
+   "joe-simpson-lincoln-city-1865",
+   "leon-boullemier-1874",
+   "joe-raby-1873",
+   "tom-pyle-1875",
+   "frank-smallman-1865",
+   "billie-gillespie-1865",
+   "jack-kirton-1865",
+   "william-egan-1872"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "luton-town",
+  "players": [
+   "willie-stewart-1870",
+   "george-ekins-1871",
+   "hugh-galbraith-1866"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "newton-heath",
+  "players": [
+   "jimmy-collinson-1865",
+   "william-bryant-1874",
+   "harry-stafford-1869",
+   "frank-barrett-1872",
+   "caesar-jenkyns-1866",
+   "james-mcnaught-1870",
+   "bob-donaldson-1868",
+   "billy-draycott-1865",
+   "joe-cassidy-1872",
+   "fred-erentz-1865"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "nottingham-forest",
+  "players": [
+   "adrian-capes-1865-2",
+   "arthur-capes-1865-2",
+   "arthur-shaw-1865",
+   "charlie-richards-1865-2",
+   "dan-allsopp-1865",
+   "frank-forman-1875",
+   "alec-stewart-1865",
+   "john-mcpherson-1867-2",
+   "tom-mcinnes-1873",
+   "fred-forman-1873",
+   "willie-wragg-1865"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "notts-county",
+  "players": [
+   "george-kinsey-1866",
+   "charlie-bramley-1865",
+   "jack-chadburn-1873",
+   "george-toone-1868",
+   "billy-langham-1876",
+   "bob-crone-1870",
+   "john-murphy-1872",
+   "john-allan-1872",
+   "david-calderhead-1864",
+   "tom-boucher-1873",
+   "will-devey-1866",
+   "william-smith-1868-2"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "preston-north-end",
+  "players": [
+   "bob-blyth-1865",
+   "bob-howarth-1865",
+   "moses-sanders-1873",
+   "tom-smith-1865",
+   "james-trainer-1863",
+   "george-drummond-1865",
+   "james-stevenson-1875",
+   "willie-orr-1873",
+   "bob-holmes-1867",
+   "sandy-tait-1873",
+   "sandy-brown-1879"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "royal-arsenal",
+  "players": [
+   "gavin-crawford-1867",
+   "adam-haywood-1875",
+   "frank-mcavoy-1875",
+   "fred-davis-1871",
+   "henry-boyd-1868",
+   "john-anderson-1878",
+   "sandy-macfarlane-1878"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "sheffield-united",
+  "players": [
+   "william-foulke-1874",
+   "ernest-needham-1873",
+   "jimmy-yates-1865-2",
+   "george-waller-1864",
+   "william-ross-1874",
+   "rab-howell-1869",
+   "alf-spouncer-1877",
+   "bob-cain-1866",
+   "harry-hammond-1868",
+   "harry-howard-1865",
+   "harry-thickitt-1873",
+   "jack-almond-1865",
+   "jack-jones-1865",
+   "kenny-mckay-1876",
+   "walter-hill-1865",
+   "michael-whitham-1867",
+   "fred-priest-1875",
+   "walter-bennett-1865"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "sheffield-wednesday",
+  "players": [
+   "fred-spiksley-1870",
+   "bill-gooing-1874",
+   "alec-brady-1865-3",
+   "archie-brash-1873",
+   "bob-ferrier-1874",
+   "bob-petrie-1865",
+   "lawrence-bell-1875",
+   "bill-regan-1873",
+   "tommy-crawshaw-1865",
+   "jimmy-massey-1869"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "sunderland",
+  "players": [
+   "ned-doig-1866",
+   "john-campbell-1865-3",
+   "bill-raisbeck-1876",
+   "billy-dunlop-1865",
+   "peter-boyle-1865-2"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "walsall",
+  "players": [
+   "david-copeland-1865",
+   "dickie-baugh-1864",
+   "charles-bunyan-1869",
+   "charlie-aston-1875",
+   "jack-aston-1865",
+   "george-johnson-1871",
+   "will-devey-1866"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "west-bromwich-albion",
+  "players": [
+   "arthur-watson-1870",
+   "ben-garfield-1871",
+   "billy-richards-1874",
+   "john-glover-1865-2",
+   "billy-williams-1876",
+   "albert-flewitt-1865",
+   "alf-dean-1877",
+   "joe-reader-1866",
+   "john-banks-1875",
+   "billy-bassett-1869",
+   "roddy-mcleod-1865"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ },
+ {
+  "club": "wolverhampton-wanderers",
+  "players": [
+   "tom-baddeley-1865",
+   "billy-beats-1865",
+   "george-samuel-eccles-1874",
+   "billy-tuft-1874",
+   "harry-wood-1865",
+   "ted-pheasant-1877",
+   "jack-miller-1865",
+   "walter-bunch-1865"
+  ],
+  "notes": "R-409: men whose Wikidata P54 span for this club covers 1896-97 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article."
+ }
+]
