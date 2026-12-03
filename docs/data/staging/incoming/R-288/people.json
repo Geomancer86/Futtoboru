@@ -1,0 +1,3169 @@
+[
+ {
+  "id": "adriano-santos-1865",
+  "firstName": "",
+  "lastName": "Adriano",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011; Recopa Sudamericana 2012 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "agustin-marchesin-1865",
+  "firstName": "Agustín",
+  "lastName": "Marchesín",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Lanús as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "agustin-orion-1865",
+  "firstName": "Agustín",
+  "lastName": "Orión",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "alan-kardec-1865",
+  "firstName": "Alan",
+  "lastName": "Kardec",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "alan-patrick-1865",
+  "firstName": "Alan",
+  "lastName": "Patrick",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "albert-acevedo-1983",
+  "firstName": "Albert",
+  "lastName": "Acevedo",
+  "born": "1983-05-06",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Albert_Acevedo",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Birth 1983-05-06 from Wikidata Q4709607 (SPARQL, exact English label 'Albert Acevedo', footballer, full club statements p:P54/ps:P54 include Club Universidad de Chile, Unión Española, Chile men's national football team); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "alecsandro-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Alecsandro",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "alejandro-gonzalez-1865",
+  "firstName": "Alejandro",
+  "lastName": "González",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "alejandro-martinuccio-1865",
+  "firstName": "Alejandro",
+  "lastName": "Martinuccio",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "alejandro-silva-lanus-1865",
+  "firstName": "Alejandro",
+  "lastName": "Silva",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Lanús as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "alejandro-silva-olimpia-1865",
+  "firstName": "Alejandro",
+  "lastName": "Silva",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "alessandro-corinthians-1865",
+  "firstName": "",
+  "lastName": "Alessandro",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012; FIFA Club World Cup final 2012 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "alex-corinthians-1865",
+  "firstName": "",
+  "lastName": "Alex",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "alex-sandro-1991",
+  "firstName": "Alex",
+  "lastName": "Sandro",
+  "born": "1991-01-26",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alex_Sandro",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Santos as printed). Birth 1991-01-26 from Wikidata Q551192 (SPARQL, exact English label 'Alex Sandro', footballer, full club statements p:P54/ps:P54 include Santos F.C., Juventus FC, FC Porto); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "andre-felipe-1865",
+  "firstName": "André",
+  "lastName": "Felipe",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "andre-felipe-1990",
+  "firstName": "André",
+  "lastName": "Felipe",
+  "born": "1990-09-27",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andr%C3%A9_Felipe",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Santos as printed). Birth 1990-09-27 from Wikidata Q518525 (SPARQL, exact English label 'André Felipe', footballer, full club statements p:P54/ps:P54 include Santos F.C., S.C. Corinthians Paulista, Botafogo F.R.); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "andres-d-alessandro-1865",
+  "firstName": "Andrés",
+  "lastName": "D'Alessandro",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "andrezinho-internacional-1865",
+  "firstName": "",
+  "lastName": "Andrézinho",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "antonio-pacheco-1865",
+  "firstName": "Antonio",
+  "lastName": "Pacheco",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "aranha-santos-1865",
+  "firstName": "",
+  "lastName": "Aranha",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "arnaldo-castorino-1865",
+  "firstName": "Arnaldo",
+  "lastName": "Castorino",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "arouca-1986",
+  "firstName": "",
+  "lastName": "Arouca",
+  "born": "1986-08-11",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arouca",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011; FIFA Club World Cup final 2011; Recopa Sudamericana 2012 (Santos as printed). Birth 1986-08-11 from Wikidata Q2722553 (SPARQL, exact English label 'Arouca', footballer, full club statements p:P54/ps:P54 include Santos F.C., São Paulo FC, Sociedade Esportiva Palmeiras); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "bernard-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Bernard",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "blas-hermosilla-1865",
+  "firstName": "Blas",
+  "lastName": "Hermosilla",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "bolivar-internacional-1865",
+  "firstName": "",
+  "lastName": "Bolívar",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "borges-santos-1865",
+  "firstName": "",
+  "lastName": "Borges",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "brian-montenegro-1865",
+  "firstName": "Brian",
+  "lastName": "Montenegro",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "brian-nieva-1865",
+  "firstName": "Brian",
+  "lastName": "Nieva",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Independiente as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "bruno-aguiar-santos-1865",
+  "firstName": "Bruno",
+  "lastName": "Aguiar",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "bruno-peres-1990",
+  "firstName": "Bruno",
+  "lastName": "Peres",
+  "born": "1990-03-01",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruno_Peres",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Santos as printed). Birth 1990-03-01 from Wikidata Q4979352 (SPARQL, exact English label 'Bruno Peres', footballer, full club statements p:P54/ps:P54 include Santos F.C., AS Roma, São Paulo FC); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "bruno-rodrigo-1985",
+  "firstName": "Bruno",
+  "lastName": "Rodrigo",
+  "born": "1985-04-12",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruno_Rodrigo",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011; FIFA Club World Cup final 2011; Recopa Sudamericana 2012 (Santos as printed). Birth 1985-04-12 from Wikidata Q2007167 (SPARQL, exact English label 'Bruno Rodrigo', footballer, full club statements p:P54/ps:P54 include Santos F.C., Cruzeiro E.C.); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "carlos-araujo-1981",
+  "firstName": "Carlos",
+  "lastName": "Araujo",
+  "born": "1981-11-19",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlos_Araujo",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Lanús as printed). Birth 1981-11-19 from Wikidata Q5041788 (SPARQL, exact English label 'Carlos Araujo', footballer, full club statements p:P54/ps:P54 include Club Atlético Lanús, Racing Club, Estudiantes de La Plata); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "carlos-humberto-paredes-1865",
+  "firstName": "Carlos",
+  "lastName": "Humberto Paredes",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "carlos-valdez-1865",
+  "firstName": "Carlos",
+  "lastName": "Valdez",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "cecilio-dominguez-1865",
+  "firstName": "Cecilio",
+  "lastName": "Domínguez",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "charles-santos-1865",
+  "firstName": "",
+  "lastName": "Charles",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "charles-aranguiz-1989",
+  "firstName": "Charles",
+  "lastName": "Aránguiz",
+  "born": "1989-04-17",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charles_Ar%C3%A1nguiz",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Birth 1989-04-17 from Wikidata Q797945 (SPARQL, exact English label 'Charles Aránguiz', footballer, full club statements p:P54/ps:P54 include Club Universidad de Chile, S.C. Internacional, Bayer 04 Leverkusen); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "chicao-corinthians-1865",
+  "firstName": "",
+  "lastName": "Chicão",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012; FIFA Club World Cup final 2012 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "christian-bravo-1865",
+  "firstName": "Christian",
+  "lastName": "Bravo",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "cristian-chavez-1865",
+  "firstName": "Cristian",
+  "lastName": "Chávez",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "cristian-alvarez-1865",
+  "firstName": "Cristian",
+  "lastName": "Álvarez",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (San Lorenzo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "cassio-corinthians-1865",
+  "firstName": "",
+  "lastName": "Cássio",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012; FIFA Club World Cup final 2012 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "cassio-ramos-1865",
+  "firstName": "Cássio",
+  "lastName": "Ramos",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2013 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "danilo-corinthians-1865",
+  "firstName": "",
+  "lastName": "Danilo",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012; FIFA Club World Cup final 2012; Recopa Sudamericana 2013 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "danilo-santos-1865",
+  "firstName": "",
+  "lastName": "Danilo",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011; FIFA Club World Cup final 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "dario-cvitanich-1865",
+  "firstName": "Darío",
+  "lastName": "Cvitanich",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "david-mendoza-1865",
+  "firstName": "David",
+  "lastName": "Mendoza",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "dellatorre-internacional-1865",
+  "firstName": "",
+  "lastName": "Dellatorre",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "derlis-orue-1989",
+  "firstName": "Derlis",
+  "lastName": "Orué",
+  "born": "1989-01-02",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Derlis_Oru%C3%A9",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Birth 1989-01-02 from Wikidata Q5262661 (SPARQL, exact English label 'Derlis Orué', footballer, full club statements p:P54/ps:P54 include Club Nacional); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "diego-alonso-1865",
+  "firstName": "Diego",
+  "lastName": "Alonso",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "diego-braghieri-1987",
+  "firstName": "Diego",
+  "lastName": "Braghieri",
+  "born": "1987-02-23",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Diego_Braghieri",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Lanús as printed). Birth 1987-02-23 from Wikidata Q3707140 (SPARQL, exact English label 'Diego Braghieri', footballer, full club statements p:P54/ps:P54 include Club Atlético Lanús, Club Atlético Rosario Central, Atlético Nacional); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "diego-gonzalez-1988",
+  "firstName": "Diego",
+  "lastName": "González",
+  "born": "1988-02-09",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Diego_Gonz%C3%A1lez",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Lanús as printed). Birth 1988-02-09 from Wikidata Q5274682 (SPARQL, exact English label 'Diego González', footballer, full club statements p:P54/ps:P54 include Club Atlético Lanús, Racing Club, Santos Laguna); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "diego-rivero-1865",
+  "firstName": "Diego",
+  "lastName": "Rivero",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "diogo-santos-1865",
+  "firstName": "",
+  "lastName": "Diogo",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "douglas-corinthians-1865",
+  "firstName": "",
+  "lastName": "Douglas",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "douglas-pereira-1865",
+  "firstName": "Douglas",
+  "lastName": "Pereira",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2013 (São Paulo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "durval-1980",
+  "firstName": "",
+  "lastName": "Durval",
+  "born": "1980-07-11",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Durval",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011; FIFA Club World Cup final 2011; Recopa Sudamericana 2012 (Santos as printed). Birth 1980-07-11 from Wikidata Q1185500 (SPARQL, exact English label 'Durval', footballer, full club statements p:P54/ps:P54 include Santos F.C., Sport Club do Recife, Botafogo Futebol Clube); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "edenilson-corinthians-1865",
+  "firstName": "",
+  "lastName": "Edenílson",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2013 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "edu-dracena-1981",
+  "firstName": "Edu",
+  "lastName": "Dracena",
+  "born": "1981-05-18",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edu_Dracena",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011; FIFA Club World Cup final 2011 (Santos as printed). Birth 1981-05-18 from Wikidata Q559474 (SPARQL, exact English label 'Edu Dracena', footballer, full club statements p:P54/ps:P54 include Santos F.C., S.C. Corinthians Paulista, Olympiacos F.C.); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "eduardo-aranda-1985",
+  "firstName": "Eduardo",
+  "lastName": "Aranda",
+  "born": "1985-01-28",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eduardo_Aranda",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Birth 1985-01-28 from Wikidata Q5340511 (SPARQL, exact English label 'Eduardo Aranda', footballer, full club statements p:P54/ps:P54 include Club Olimpia, Defensor Sporting Club, Club Nacional de Football); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "eduardo-tuzzio-1865",
+  "firstName": "Eduardo",
+  "lastName": "Tuzzio",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Independiente as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "elano-santos-1865",
+  "firstName": "",
+  "lastName": "Elano",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011; FIFA Club World Cup final 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "elton-internacional-1865",
+  "firstName": "",
+  "lastName": "Elton",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "emerson-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Emerson",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "emerson-corinthians-1865",
+  "firstName": "",
+  "lastName": "Emerson",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2012 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "emerson-sheik-1978",
+  "firstName": "Emerson",
+  "lastName": "Sheik",
+  "born": "1978-12-06",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emerson_Sheik",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012; Recopa Sudamericana 2013 (Corinthians as printed). Birth 1978-12-06 from Wikidata Q59870 (SPARQL, exact English label 'Emerson Sheik', footballer, full club statements p:P54/ps:P54 include S.C. Corinthians Paulista, Stade Rennais F.C., Clube de Regatas do Flamengo); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "emiliano-albin-1865",
+  "firstName": "Emiliano",
+  "lastName": "Albín",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "emmanuel-mas-1865",
+  "firstName": "Emmanuel",
+  "lastName": "Más",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "enrique-gabriel-meza-1865",
+  "firstName": "Enrique",
+  "lastName": "Gabriel Meza",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "enzo-gutierrez-1986",
+  "firstName": "Enzo",
+  "lastName": "Gutiérrez",
+  "born": "1986-05-28",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Enzo_Guti%C3%A9rrez",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Birth 1986-05-28 from Wikidata Q5381508 (SPARQL, exact English label 'Enzo Gutiérrez', footballer, full club statements p:P54/ps:P54 include Club Universidad de Chile, Boca Juniors, O'Higgins F.C.); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "enzo-kalinski-1987",
+  "firstName": "Enzo",
+  "lastName": "Kalinski",
+  "born": "1987-03-10",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Enzo_Kalinski",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Birth 1987-03-10 from Wikidata Q3612338 (SPARQL, exact English label 'Enzo Kalinski', footballer, full club statements p:P54/ps:P54 include San Lorenzo de Almagro, Quilmes Atlético Club); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "enzo-prono-1865",
+  "firstName": "Enzo",
+  "lastName": "Prono",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "eugenio-mena-1988",
+  "firstName": "Eugenio",
+  "lastName": "Mena",
+  "born": "1988-07-18",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eugenio_Mena",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Birth 1988-07-18 from Wikidata Q2761481 (SPARQL, exact English label 'Eugenio Mena', footballer, full club statements p:P54/ps:P54 include Club Universidad de Chile, Santos F.C., Cruzeiro E.C.); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "ewerton-pascoa-1865",
+  "firstName": "Ewerton",
+  "lastName": "Páscoa",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "ezequiel-miralles-1865",
+  "firstName": "Ezequiel",
+  "lastName": "Miralles",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "ezequiel-videla-1865",
+  "firstName": "Ezequiel",
+  "lastName": "Videla",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "fabian-guedes-1865",
+  "firstName": "Fabian",
+  "lastName": "Guedes",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "fabian-balbuena-1865",
+  "firstName": "Fabián",
+  "lastName": "Balbuena",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "fabian-estoyanoff-1865",
+  "firstName": "Fabián",
+  "lastName": "Estoyanoff",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "fabricio-fontanini-1990",
+  "firstName": "Fabricio",
+  "lastName": "Fontanini",
+  "born": "1990-03-30",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fabricio_Fontanini",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Birth 1990-03-30 from Wikidata Q3737920 (SPARQL, exact English label 'Fabricio Fontanini', footballer, full club statements p:P54/ps:P54 include San Lorenzo de Almagro, Atlético de Rafaela, Quilmes Atlético Club); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "fabricio-internacional-1865",
+  "firstName": "",
+  "lastName": "Fabrício",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "facundo-parra-1985",
+  "firstName": "Facundo",
+  "lastName": "Parra",
+  "born": "1985-06-15",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Facundo_Parra",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Independiente as printed). Birth 1985-06-15 from Wikidata Q798294 (SPARQL, exact English label 'Facundo Parra', footballer, full club statements p:P54/ps:P54 include Club Atlético Independiente, Atalanta BC, Millonarios); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "facundo-quignon-1865",
+  "firstName": "Facundo",
+  "lastName": "Quignon",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2014 (San Lorenzo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "felipe-anderson-1993",
+  "firstName": "Felipe",
+  "lastName": "Anderson",
+  "born": "1993-04-15",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Felipe_Anderson",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011; Recopa Sudamericana 2012 (Santos as printed). Birth 1993-04-15 from Wikidata Q794628 (SPARQL, exact English label 'Felipe Anderson', footballer, full club statements p:P54/ps:P54 include Santos F.C., SS Lazio, West Ham United F.C.); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "francisco-castro-1865",
+  "firstName": "Francisco",
+  "lastName": "Castro",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "franco-sosa-1865",
+  "firstName": "Franco",
+  "lastName": "Sosa",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "fredy-bareiro-1982",
+  "firstName": "Fredy",
+  "lastName": "Bareiro",
+  "born": "1982-03-27",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fredy_Bareiro",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Birth 1982-03-27 from Wikidata Q2539110 (SPARQL, exact English label 'Fredy Bareiro', footballer, full club statements p:P54/ps:P54 include Club Olimpia, Club Nacional, Club Libertad); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "ganso-santos-1865",
+  "firstName": "",
+  "lastName": "Ganso",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011; FIFA Club World Cup final 2011; Recopa Sudamericana 2012 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "ganso-sao-paulo-1865",
+  "firstName": "",
+  "lastName": "Ganso",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2013 (São Paulo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "gaston-sauro-1865",
+  "firstName": "Gastón",
+  "lastName": "Sauro",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "gerardo-alcoba-1865",
+  "firstName": "Gerardo",
+  "lastName": "Alcoba",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "gil-corinthians-1865",
+  "firstName": "",
+  "lastName": "Gil",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2013 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "giovanni-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Giovanni",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "gonzalo-prosperi-1865",
+  "firstName": "Gonzalo",
+  "lastName": "Prósperi",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (San Lorenzo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "gonzalo-veron-1989",
+  "firstName": "Gonzalo",
+  "lastName": "Verón",
+  "born": "1989-12-24",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gonzalo_Ver%C3%B3n",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Birth 1989-12-24 from Wikidata Q5883315 (SPARQL, exact English label 'Gonzalo Verón', footballer, full club statements p:P54/ps:P54 include San Lorenzo de Almagro, Red Bull New York); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "guilherme-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Guilherme",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013; Recopa Sudamericana 2014 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "guilherme-corinthians-1865",
+  "firstName": "",
+  "lastName": "Guilherme",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2013 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "guillermo-marino-1981",
+  "firstName": "Guillermo",
+  "lastName": "Marino",
+  "born": "1981-02-02",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Guillermo_Marino",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Birth 1981-02-02 from Wikidata Q2416420 (SPARQL, exact English label 'Guillermo Marino', footballer, full club statements p:P54/ps:P54 include Club Universidad de Chile, Boca Juniors, Tigres UANL); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "guillermo-rodriguez-1865",
+  "firstName": "Guillermo",
+  "lastName": "Rodríguez",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "gustavo-gomez-1865",
+  "firstName": "Gustavo",
+  "lastName": "Gómez",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Lanús as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "gustavo-lorenzetti-1985",
+  "firstName": "Gustavo",
+  "lastName": "Lorenzetti",
+  "born": "1985-05-10",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustavo_Lorenzetti",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Birth 1985-05-10 from Wikidata Q5621441 (SPARQL, exact English label 'Gustavo Lorenzetti', footballer, full club statements p:P54/ps:P54 include Club Universidad de Chile, Club Nacional de Football, Coquimbo Unido); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "henrique-santos-1865",
+  "firstName": "",
+  "lastName": "Henrique",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "herminio-miranda-1865",
+  "firstName": "Herminio",
+  "lastName": "Miranda",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "hernan-fredes-1987",
+  "firstName": "Hernán",
+  "lastName": "Fredes",
+  "born": "1987-03-27",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hern%C3%A1n_Fredes",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Independiente as printed). Birth 1987-03-27 from Wikidata Q2735616 (SPARQL, exact English label 'Hernán Fredes', footballer, full club statements p:P54/ps:P54 include Club Atlético Independiente, Arsenal Fútbol Club); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "hilario-navarro-1980",
+  "firstName": "Hilario",
+  "lastName": "Navarro",
+  "born": "1980-11-14",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hilario_Navarro",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Independiente as printed). Birth 1980-11-14 from Wikidata Q4311326 (SPARQL, exact English label 'Hilario Navarro', footballer, full club statements p:P54/ps:P54 include Club Atlético Independiente, Estudiantes de La Plata, Racing Club); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "hugo-lusardi-1865",
+  "firstName": "Hugo",
+  "lastName": "Lusardi",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "hector-villalba-1994",
+  "firstName": "Héctor",
+  "lastName": "Villalba",
+  "born": "1994-07-26",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/H%C3%A9ctor_Villalba",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Birth 1994-07-26 from Wikidata Q5906098 (SPARQL, exact English label 'Héctor Villalba', footballer, full club statements p:P54/ps:P54 include San Lorenzo de Almagro, Club Tijuana, Club América); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "ibson-santos-1865",
+  "firstName": "",
+  "lastName": "Ibson",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "ignacio-don-1982",
+  "firstName": "Ignacio",
+  "lastName": "Don",
+  "born": "1982-02-28",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ignacio_Don",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Birth 1982-02-28 from Wikidata Q9007790 (SPARQL, exact English label 'Ignacio Don', footballer, full club statements p:P54/ps:P54 include Club Nacional, Club Rubio Ñu, Club Deportivo Huachipato); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "ignacio-piatti-1985",
+  "firstName": "Ignacio",
+  "lastName": "Piatti",
+  "born": "1985-02-04",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ignacio_Piatti",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (San Lorenzo as printed). Birth 1985-02-04 from Wikidata Q282915 (SPARQL, exact English label 'Ignacio Piatti', footballer, full club statements p:P54/ps:P54 include San Lorenzo de Almagro, US Lecce, CF Montréal); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "ivan-perez-1865",
+  "firstName": "Iván",
+  "lastName": "Pérez",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Independiente as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "ivan-velez-1865",
+  "firstName": "Iván",
+  "lastName": "Vélez",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Independiente as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "jadson-sao-paulo-1865",
+  "firstName": "",
+  "lastName": "Jadson",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2013 (São Paulo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "jemerson-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Jemerson",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "johnny-herrera-1981",
+  "firstName": "Johnny",
+  "lastName": "Herrera",
+  "born": "1981-05-09",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johnny_Herrera",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Birth 1981-05-09 from Wikidata Q2612089 (SPARQL, exact English label 'Johnny Herrera', footballer, full club statements p:P54/ps:P54 include Club Universidad de Chile, S.C. Corinthians Paulista, Chile men's national football team); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "jonathan-urretaviscaya-1865",
+  "firstName": "Jonathan",
+  "lastName": "Urretaviscaya",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "jorge-baez-1865",
+  "firstName": "Jorge",
+  "lastName": "Báez",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "jorge-henrique-1982",
+  "firstName": "Jorge",
+  "lastName": "Henrique",
+  "born": "1982-04-23",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jorge_Henrique",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012; FIFA Club World Cup final 2012 (Corinthians as printed). Birth 1982-04-23 from Wikidata Q2352258 (SPARQL, exact English label 'Jorge Henrique', footballer, full club statements p:P54/ps:P54 include S.C. Corinthians Paulista, Club Athletico Paranaense, CR Vasco da Gama); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "jorge-ortiz-1984",
+  "firstName": "Jorge",
+  "lastName": "Ortiz",
+  "born": "1984-06-20",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jorge_Ortiz",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Lanús as printed). Birth 1984-06-20 from Wikidata Q423196 (SPARQL, exact English label 'Jorge Ortiz', footballer, full club statements p:P54/ps:P54 include Club Atlético Lanús, San Lorenzo de Almagro, Club Atlético Independiente); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "josue-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Josué",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "jose-caceres-1985",
+  "firstName": "José",
+  "lastName": "Cáceres",
+  "born": "1985-04-28",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_C%C3%A1ceres",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Birth 1985-04-28 from Wikidata Q16745239 (SPARQL, exact English label 'José Cáceres', footballer, full club statements p:P54/ps:P54 include Club Nacional, Cerro Porteño, Deportes Tolima); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "jose-devecchi-1865",
+  "firstName": "José",
+  "lastName": "Devecchi",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2014 (San Lorenzo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "jose-rojas-1983",
+  "firstName": "José",
+  "lastName": "Rojas",
+  "born": "1983-06-23",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_Rojas",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Birth 1983-06-23 from Wikidata Q3179533 (SPARQL, exact English label 'José Rojas', footballer, full club statements p:P54/ps:P54 include Club Universidad de Chile, Club Atlético Belgrano, Club Atlético Independiente); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "juan-santos-1865",
+  "firstName": "",
+  "lastName": "Juan",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "juan-sao-paulo-1865",
+  "firstName": "",
+  "lastName": "Juan",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2013 (São Paulo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "juan-arguello-1865",
+  "firstName": "Juan",
+  "lastName": "Argüello",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "juan-carlos-ferreyra-1865",
+  "firstName": "Juan",
+  "lastName": "Carlos Ferreyra",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "juan-cavallaro-1865",
+  "firstName": "Juan",
+  "lastName": "Cavallaro",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2014 (San Lorenzo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "juan-manuel-martinez-1865",
+  "firstName": "Juan",
+  "lastName": "Manuel Martínez",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2012 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "juan-manuel-olivera-1981",
+  "firstName": "Juan",
+  "lastName": "Manuel Olivera",
+  "born": "1981-08-14",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Manuel_Olivera",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Birth 1981-08-14 from Wikidata Q717176 (SPARQL, exact English label 'Juan Manuel Olivera', footballer, full club statements p:P54/ps:P54 include Club Atlético Peñarol, Estudiantes de La Plata, San Lorenzo de Almagro); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "juan-manuel-salgueiro-1983",
+  "firstName": "Juan",
+  "lastName": "Manuel Salgueiro",
+  "born": "1983-04-03",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Manuel_Salgueiro",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Birth 1983-04-03 from Wikidata Q2560292 (SPARQL, exact English label 'Juan Manuel Salgueiro', footballer, full club statements p:P54/ps:P54 include Club Olimpia, Estudiantes de La Plata, San Lorenzo de Almagro); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "juan-mercier-1865",
+  "firstName": "Juan",
+  "lastName": "Mercier",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "juan-sanchez-mino-1865",
+  "firstName": "Juan",
+  "lastName": "Sánchez Miño",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Boca Juniors as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "julio-buffarini-1988",
+  "firstName": "Julio",
+  "lastName": "Buffarini",
+  "born": "1988-08-18",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Julio_Buffarini",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Birth 1988-08-18 from Wikidata Q6309137 (SPARQL, exact English label 'Julio Buffarini', footballer, full club statements p:P54/ps:P54 include San Lorenzo de Almagro, Boca Juniors, São Paulo FC); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "julio-santa-cruz-1865",
+  "firstName": "Julio",
+  "lastName": "Santa Cruz",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "julian-benitez-1987",
+  "firstName": "Julián",
+  "lastName": "Benítez",
+  "born": "1987-06-06",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juli%C3%A1n_Ben%C3%ADtez",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Birth 1987-06-06 from Wikidata Q2007263 (SPARQL, exact English label 'Julián Benítez', footballer, full club statements p:P54/ps:P54 include Club Nacional, Club Olimpia, Club Guaraní); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "julian-velazquez-1990",
+  "firstName": "Julián",
+  "lastName": "Velázquez",
+  "born": "1990-10-23",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juli%C3%A1n_Vel%C3%A1zquez",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Independiente as printed). Birth 1990-10-23 from Wikidata Q2477893 (SPARQL, exact English label 'Julián Velázquez', footballer, full club statements p:P54/ps:P54 include Club Atlético Independiente, Palermo F.C.); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "jo-1987",
+  "firstName": "",
+  "lastName": "Jô",
+  "born": "1987-03-20",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/J%C3%B4",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013; Recopa Sudamericana 2014 (Atlético Mineiro as printed). Birth 1987-03-20 from Wikidata Q314099 (SPARQL, exact English label 'Jô', footballer, full club statements p:P54/ps:P54 include Clube Atlético Mineiro, S.C. Corinthians Paulista, Everton F.C.); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "jo-internacional-1865",
+  "firstName": "",
+  "lastName": "Jô",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "keirrison-santos-1865",
+  "firstName": "",
+  "lastName": "Keirrison",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "kleber-internacional-1865",
+  "firstName": "",
+  "lastName": "Kléber",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "leandro-castan-1986",
+  "firstName": "Leandro",
+  "lastName": "Castán",
+  "born": "1986-11-05",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leandro_Cast%C3%A1n",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Corinthians as printed). Birth 1986-11-05 from Wikidata Q1573556 (SPARQL, exact English label 'Leandro Castán', footballer, full club statements p:P54/ps:P54 include S.C. Corinthians Paulista, Cagliari Calcio, AS Roma); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "leandro-donizete-1982",
+  "firstName": "Leandro",
+  "lastName": "Donizete",
+  "born": "1982-05-18",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leandro_Donizete",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013; Recopa Sudamericana 2014 (Atlético Mineiro as printed). Birth 1982-05-18 from Wikidata Q3829237 (SPARQL, exact English label 'Leandro Donizete', footballer, full club statements p:P54/ps:P54 include Clube Atlético Mineiro, Coritiba F.C.); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "leandro-romagnoli-1981",
+  "firstName": "Leandro",
+  "lastName": "Romagnoli",
+  "born": "1981-03-17",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leandro_Romagnoli",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Birth 1981-03-17 from Wikidata Q372755 (SPARQL, exact English label 'Leandro Romagnoli', footballer, full club statements p:P54/ps:P54 include San Lorenzo de Almagro, Sporting CP); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "leandro-somoza-1981",
+  "firstName": "Leandro",
+  "lastName": "Somoza",
+  "born": "1981-01-26",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leandro_Somoza",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Boca Juniors as printed). Birth 1981-01-26 from Wikidata Q720572 (SPARQL, exact English label 'Leandro Somoza', footballer, full club statements p:P54/ps:P54 include Boca Juniors, Club Atlético Lanús, Villarreal CF); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "leonel-nunez-1984",
+  "firstName": "Leonel",
+  "lastName": "Núñez",
+  "born": "1984-10-13",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leonel_N%C3%BA%C3%B1ez",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Independiente as printed). Birth 1984-10-13 from Wikidata Q2248973 (SPARQL, exact English label 'Leonel Núñez', footballer, full club statements p:P54/ps:P54 include Club Atlético Independiente, Olympiacos F.C., Argentinos Juniors); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "liedson-corinthians-1865",
+  "firstName": "",
+  "lastName": "Liédson",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "luan-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Luan",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013; Recopa Sudamericana 2014 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "lucas-melano-1993",
+  "firstName": "Lucas",
+  "lastName": "Melano",
+  "born": "1993-03-01",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Melano",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Lanús as printed). Birth 1993-03-01 from Wikidata Q3560220 (SPARQL, exact English label 'Lucas Melano', footballer, full club statements p:P54/ps:P54 include Club Atlético Lanús, Club Atlético River Plate, Portland Timbers); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "lucas-pierre-1865",
+  "firstName": "Lucas",
+  "lastName": "Pierre",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "luis-aguiar-1985",
+  "firstName": "Luis",
+  "lastName": "Aguiar",
+  "born": "1985-11-17",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luis_Aguiar",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Birth 1985-11-17 from Wikidata Q2560073 (SPARQL, exact English label 'Luis Aguiar', footballer, full club statements p:P54/ps:P54 include Club Atlético Peñarol, FC Porto, San Lorenzo de Almagro); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "leo-santos-1865",
+  "firstName": "",
+  "lastName": "Léo",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011; FIFA Club World Cup final 2011; Recopa Sudamericana 2012 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "lucio-sao-paulo-1865",
+  "firstName": "",
+  "lastName": "Lúcio",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2013 (São Paulo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "maicosuel-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Maicosuel",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "maikon-leite-1865",
+  "firstName": "Maikon",
+  "lastName": "Leite",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "marco-prieto-1865",
+  "firstName": "Marco",
+  "lastName": "Prieto",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "marco-perez-1865",
+  "firstName": "Marco",
+  "lastName": "Pérez",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Independiente as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "marcos-melgarejo-1986",
+  "firstName": "Marcos",
+  "lastName": "Melgarejo",
+  "born": "1986-10-03",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcos_Melgarejo",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Birth 1986-10-03 from Wikidata Q5996648 (SPARQL, exact English label 'Marcos Melgarejo', footballer, full club statements p:P54/ps:P54 include Club Nacional, Deportes Tolima, Club Libertad); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "marcos-miers-1865",
+  "firstName": "Marcos",
+  "lastName": "Miers",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "marcos-riveros-1988",
+  "firstName": "Marcos",
+  "lastName": "Riveros",
+  "born": "1988-09-04",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcos_Riveros",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Birth 1988-09-04 from Wikidata Q3846658 (SPARQL, exact English label 'Marcos Riveros', footballer, full club statements p:P54/ps:P54 include Club Nacional, Club Guaraní, Newell's Old Boys); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "marcos-rocha-1988",
+  "firstName": "Marcos",
+  "lastName": "Rocha",
+  "born": "1988-12-11",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcos_Rocha",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013; Recopa Sudamericana 2014 (Atlético Mineiro as printed). Birth 1988-12-11 from Wikidata Q218611 (SPARQL, exact English label 'Marcos Rocha', footballer, full club statements p:P54/ps:P54 include Clube Atlético Mineiro, Associação Atlética Ponte Preta); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "mario-yepes-1976",
+  "firstName": "Mario",
+  "lastName": "Yepes",
+  "born": "1976-01-13",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mario_Yepes",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2014 (San Lorenzo as printed). Birth 1976-01-13 from Wikidata Q309778 (SPARQL, exact English label 'Mario Yepes', footballer, full club statements p:P54/ps:P54 include San Lorenzo de Almagro, AC Milan, Deportivo Cali); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "marquinhos-corinthians-1865",
+  "firstName": "",
+  "lastName": "Marquinhos",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "marquinhos-vilela-1865",
+  "firstName": "Marquinhos",
+  "lastName": "Vilela",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "martin-cauteruccio-1987",
+  "firstName": "Martín",
+  "lastName": "Cauteruccio",
+  "born": "1987-04-14",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mart%C3%ADn_Cauteruccio",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Birth 1987-04-14 from Wikidata Q955465 (SPARQL, exact English label 'Martín Cauteruccio', footballer, full club statements p:P54/ps:P54 include San Lorenzo de Almagro, Club Nacional de Football, Cruz Azul); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "matias-caruzzo-1984",
+  "firstName": "Matías",
+  "lastName": "Caruzzo",
+  "born": "1984-08-15",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mat%C3%ADas_Caruzzo",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Boca Juniors as printed). Birth 1984-08-15 from Wikidata Q2396927 (SPARQL, exact English label 'Matías Caruzzo', footballer, full club statements p:P54/ps:P54 include Boca Juniors, San Lorenzo de Almagro, Club Universidad de Chile); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "matias-catalan-1865",
+  "firstName": "Matías",
+  "lastName": "Catalán",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2014 (San Lorenzo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "matias-corujo-1865",
+  "firstName": "Matías",
+  "lastName": "Corujo",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "matias-defederico-1865",
+  "firstName": "Matías",
+  "lastName": "Defederico",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Independiente as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "matias-gimenez-1984",
+  "firstName": "Matías",
+  "lastName": "Giménez",
+  "born": "1984-12-23",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mat%C3%ADas_Gim%C3%A9nez",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Birth 1984-12-23 from Wikidata Q3852358 (SPARQL, exact English label 'Matías Giménez', footballer, full club statements p:P54/ps:P54 include Club Olimpia, Boca Juniors, San Lorenzo de Almagro); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "matias-mier-1865",
+  "firstName": "Matías",
+  "lastName": "Mier",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "matias-rodriguez-1986",
+  "firstName": "Matías",
+  "lastName": "Rodríguez",
+  "born": "1986-04-14",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mat%C3%ADas_Rodr%C3%ADguez",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Birth 1986-04-14 from Wikidata Q1910910 (SPARQL, exact English label 'Matías Rodríguez', footballer, full club statements p:P54/ps:P54 include Club Universidad de Chile, Boca Juniors, Club Nacional de Football); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "mauro-cetto-1982",
+  "firstName": "Mauro",
+  "lastName": "Cetto",
+  "born": "1982-04-14",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mauro_Cetto",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Birth 1982-04-14 from Wikidata Q1337572 (SPARQL, exact English label 'Mauro Cetto', footballer, full club statements p:P54/ps:P54 include San Lorenzo de Almagro, Palermo F.C., Club Atlético Rosario Central); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "maximiliano-velazquez-1980",
+  "firstName": "Maximiliano",
+  "lastName": "Velázquez",
+  "born": "1980-09-12",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maximiliano_Vel%C3%A1zquez",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Independiente as printed). Birth 1980-09-12 from Wikidata Q612498 (SPARQL, exact English label 'Maximiliano Velázquez', footballer, full club statements p:P54/ps:P54 include Club Atlético Independiente, Club Atlético Lanús); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "michel-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Michel",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "muriel-internacional-1865",
+  "firstName": "",
+  "lastName": "Muriel",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "nei-internacional-1865",
+  "firstName": "",
+  "lastName": "Nei",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "nelson-benitez-1984",
+  "firstName": "Nelson",
+  "lastName": "Benítez",
+  "born": "1984-05-24",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nelson_Ben%C3%ADtez",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Birth 1984-05-24 from Wikidata Q2552361 (SPARQL, exact English label 'Nelson Benítez', footballer, full club statements p:P54/ps:P54 include Club Olimpia, FC Porto, Estudiantes de La Plata); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "neymar-1992",
+  "firstName": "",
+  "lastName": "Neymar",
+  "born": "1992-02-05",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Neymar",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011; FIFA Club World Cup final 2011; Recopa Sudamericana 2012 (Santos as printed). Birth 1992-02-05 from Wikidata Q142794 (SPARQL, exact English label 'Neymar', footballer, full club statements p:P54/ps:P54 include Santos F.C., FC Barcelona, Brazil men's national football team); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "nicolas-blandi-1865",
+  "firstName": "Nicolás",
+  "lastName": "Blandi",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "nicolas-cabrera-1865",
+  "firstName": "Nicolás",
+  "lastName": "Cabrera",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Independiente as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "nicolas-domingo-1865",
+  "firstName": "Nicolás",
+  "lastName": "Domingo",
+  "born": "1865",
+  "country": "uruguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "nicolas-freitas-1987",
+  "firstName": "Nicolás",
+  "lastName": "Freitas",
+  "born": "1987-06-08",
+  "country": "uruguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nicol%C3%A1s_Freitas",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Birth 1987-06-08 from Wikidata Q2006157 (SPARQL, exact English label 'Nicolás Freitas', footballer, full club statements p:P54/ps:P54 include Club Atlético Peñarol, S.C. Internacional); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "nicolas-pasquini-1865",
+  "firstName": "Nicolás",
+  "lastName": "Pasquini",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Lanús as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "oscar-internacional-1865",
+  "firstName": "",
+  "lastName": "Oscar",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "oscar-aguero-1865",
+  "firstName": "Oscar",
+  "lastName": "Agüero",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "oscar-benitez-1993",
+  "firstName": "Oscar",
+  "lastName": "Benítez",
+  "born": "1993-01-14",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oscar_Ben%C3%ADtez",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Lanús as printed). Birth 1993-01-14 from Wikidata Q21600218 (SPARQL, exact English label 'Oscar Benítez', footballer, full club statements p:P54/ps:P54 include Club Atlético Lanús); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "osvaldo-sao-paulo-1865",
+  "firstName": "",
+  "lastName": "Osvaldo",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2013 (São Paulo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "osvaldo-gonzalez-1984",
+  "firstName": "Osvaldo",
+  "lastName": "González",
+  "born": "1984-08-10",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Osvaldo_Gonz%C3%A1lez",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Birth 1984-08-10 from Wikidata Q2699209 (SPARQL, exact English label 'Osvaldo González', footballer, full club statements p:P54/ps:P54 include Club Universidad de Chile, Toluca FC, C.D. Universidad de Concepción); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "pablo-barrientos-1865",
+  "firstName": "Pablo",
+  "lastName": "Barrientos",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "pablo-mouche-1987",
+  "firstName": "Pablo",
+  "lastName": "Mouche",
+  "born": "1987-10-11",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pablo_Mouche",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Boca Juniors as printed). Birth 1987-10-11 from Wikidata Q716934 (SPARQL, exact English label 'Pablo Mouche', footballer, full club statements p:P54/ps:P54 include Boca Juniors, Club Atlético Lanús, Arsenal Fútbol Club); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "paolo-guerrero-1984",
+  "firstName": "Paolo",
+  "lastName": "Guerrero",
+  "born": "1984-01-01",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paolo_Guerrero",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2012; Recopa Sudamericana 2013 (Corinthians as printed). Birth 1984-01-01 from Wikidata Q156802 (SPARQL, exact English label 'Paolo Guerrero', footballer, full club statements p:P54/ps:P54 include S.C. Corinthians Paulista, FC Bayern Munich, Hamburger SV); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "para-1986",
+  "firstName": "",
+  "lastName": "Pará",
+  "born": "1986-02-14",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Par%C3%A1",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Santos as printed). Birth 1986-02-14 from Wikidata Q4282225 (SPARQL, exact English label 'Pará', footballer, full club statements p:P54/ps:P54 include Santos F.C., Clube de Regatas do Flamengo, Grêmio FBPA); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "patricio-rodriguez-1865",
+  "firstName": "Patricio",
+  "lastName": "Rodríguez",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "paulinho-corinthians-1865",
+  "firstName": "",
+  "lastName": "Paulinho",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012; FIFA Club World Cup final 2012 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "paulo-andre-1865",
+  "firstName": "Paulo",
+  "lastName": "André",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2012; Recopa Sudamericana 2013 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "paulo-magalhaes-1865",
+  "firstName": "Paulo",
+  "lastName": "Magalhaes",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "pierre-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Pierre",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "rafael-santos-1865",
+  "firstName": "",
+  "lastName": "Rafael",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011; Recopa Sudamericana 2012 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "rafael-cabral-1990",
+  "firstName": "Rafael",
+  "lastName": "Cabral",
+  "born": "1990-05-20",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rafael_Cabral",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2011 (Santos as printed). Birth 1990-05-20 from Wikidata Q615668 (SPARQL, exact English label 'Rafael Cabral', footballer, full club statements p:P54/ps:P54 include Santos F.C., U.C. Sampdoria, SSC Napoli); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "rafael-toloi-1990",
+  "firstName": "Rafael",
+  "lastName": "Tolói",
+  "born": "1990-10-10",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rafael_Tol%C3%B3i",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2013 (São Paulo as printed). Birth 1990-10-10 from Wikidata Q3928977 (SPARQL, exact English label 'Rafael Tolói', footballer, full club statements p:P54/ps:P54 include São Paulo FC, AS Roma, Atalanta BC); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "ralf-corinthians-1865",
+  "firstName": "",
+  "lastName": "Ralf",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012; FIFA Club World Cup final 2012; Recopa Sudamericana 2013 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "ramiro-arias-1865",
+  "firstName": "Ramiro",
+  "lastName": "Arias",
+  "born": "1865",
+  "country": "argentina",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final"
+  ],
+  "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2014 (San Lorenzo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "ramon-corinthians-1865",
+  "firstName": "",
+  "lastName": "Ramon",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "ramon-coronel-1991",
+  "firstName": "Ramón",
+  "lastName": "Coronel",
+  "born": "1991-03-31",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ram%C3%B3n_Coronel",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Birth 1991-03-31 from Wikidata Q17465838 (SPARQL, exact English label 'Ramón Coronel', footballer, full club statements p:P54/ps:P54 include Club Nacional, Club Deportivo Capiatá); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "raul-piris-1865",
+  "firstName": "Raúl",
+  "lastName": "Piris",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "ricardo-mazacotte-1865",
+  "firstName": "Ricardo",
+  "lastName": "Mazacotte",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "richarlyson-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Richarlyson",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "roberto-cereceda-1984",
+  "firstName": "Roberto",
+  "lastName": "Cereceda",
+  "born": "1984-10-10",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Roberto_Cereceda",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Birth 1984-10-10 from Wikidata Q2714288 (SPARQL, exact English label 'Roberto Cereceda', footballer, full club statements p:P54/ps:P54 include Club Universidad de Chile, Club Social y Deportivo Colo-Colo, Audax Italiano); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "rodrigo-caio-1993",
+  "firstName": "Rodrigo",
+  "lastName": "Caio",
+  "born": "1993-08-17",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rodrigo_Caio",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2013 (São Paulo as printed). Birth 1993-08-17 from Wikidata Q3438450 (SPARQL, exact English label 'Rodrigo Caio', footballer, full club statements p:P54/ps:P54 include São Paulo FC, Clube de Regatas do Flamengo, Grêmio FBPA); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "romarinho-corinthians-1865",
+  "firstName": "",
+  "lastName": "Romarinho",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2013"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012; Recopa Sudamericana 2013 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "ronaldinho-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Ronaldinho",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013; Recopa Sudamericana 2014 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "rosinei-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Rosinei",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "rever-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Réver",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013; Recopa Sudamericana 2014 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "salustiano-candia-1865",
+  "firstName": "Salustiano",
+  "lastName": "Candia",
+  "born": "1865",
+  "country": "paraguay",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "santiago-gentiletti-1985",
+  "firstName": "Santiago",
+  "lastName": "Gentiletti",
+  "born": "1985-01-09",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santiago_Gentiletti",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (San Lorenzo as printed). Birth 1985-01-09 from Wikidata Q2760561 (SPARQL, exact English label 'Santiago Gentiletti', footballer, full club statements p:P54/ps:P54 include San Lorenzo de Almagro, SS Lazio, Argentinos Juniors); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "santiago-silva-1980",
+  "firstName": "Santiago",
+  "lastName": "Silva",
+  "born": "1980-12-09",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santiago_Silva",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Boca Juniors as printed). Birth 1980-12-09 from Wikidata Q720490 (SPARQL, exact English label 'Santiago Silva', footballer, full club statements p:P54/ps:P54 include Boca Juniors, Club Atlético Lanús, S.C. Corinthians Paulista); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "sebastian-martinez-1865",
+  "firstName": "Sebastián",
+  "lastName": "Martínez",
+  "born": "1865",
+  "country": "chile",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "sebastian-sosa-1986",
+  "firstName": "Sebastián",
+  "lastName": "Sosa",
+  "born": "1986-08-19",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Sosa",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Boca Juniors as printed). Birth 1986-08-19 from Wikidata Q971111 (SPARQL, exact English label 'Sebastián Sosa', footballer, full club statements p:P54/ps:P54 include Club Atlético Peñarol, Boca Juniors, Club Atlético Vélez Sarsfield); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "sebastian-torrico-1980",
+  "firstName": "Sebastián",
+  "lastName": "Torrico",
+  "born": "1980-02-22",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Torrico",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Birth 1980-02-22 from Wikidata Q3476914 (SPARQL, exact English label 'Sebastián Torrico', footballer, full club statements p:P54/ps:P54 include San Lorenzo de Almagro, Godoy Cruz Antonio Tomba, Argentinos Juniors); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "sebastian-ubilla-1990",
+  "firstName": "Sebastián",
+  "lastName": "Ubilla",
+  "born": "1990-08-09",
+  "country": "chile",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Ubilla",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2012"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2012 (Universidad de Chile as printed). Birth 1990-08-09 from Wikidata Q952459 (SPARQL, exact English label 'Sebastián Ubilla', footballer, full club statements p:P54/ps:P54 include Club Universidad de Chile, Newell's Old Boys, Santiago Wanderers); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "silvio-torales-1991",
+  "firstName": "Silvio",
+  "lastName": "Torales",
+  "born": "1991-09-23",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Silvio_Torales",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Birth 1991-09-23 from Wikidata Q3960958 (SPARQL, exact English label 'Silvio Torales', footballer, full club statements p:P54/ps:P54 include Club Nacional, Cerro Porteño, Pumas UNAM); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "tinga-1978",
+  "firstName": "",
+  "lastName": "Tinga",
+  "born": "1978-01-13",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tinga",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Birth 1978-01-13 from Wikidata Q531080 (SPARQL, exact English label 'Tinga', footballer, full club statements p:P54/ps:P54 include S.C. Internacional, Borussia Dortmund, Cruzeiro E.C.); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "victor-atletico-mineiro-1865",
+  "firstName": "",
+  "lastName": "Victor",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013; Recopa Sudamericana 2014 (Atlético Mineiro as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "vladimir-santos-1865",
+  "firstName": "",
+  "lastName": "Vladimir",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "victor-ayala-1988",
+  "firstName": "Víctor",
+  "lastName": "Ayala",
+  "born": "1988-01-01",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/V%C3%ADctor_Ayala",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2014"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2014 (Lanús as printed). Birth 1988-01-01 from Wikidata Q4016732 (SPARQL, exact English label 'Víctor Ayala', footballer, full club statements p:P54/ps:P54 include Club Atlético Lanús, Club Libertad, Club de Gimnasia y Esgrima La Plata); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "wallace-corinthians-1865",
+  "firstName": "",
+  "lastName": "Wallace",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2012_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012; FIFA Club World Cup final 2012 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "walter-erviti-1980",
+  "firstName": "Walter",
+  "lastName": "Erviti",
+  "born": "1980-06-12",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Walter_Erviti",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Boca Juniors as printed). Birth 1980-06-12 from Wikidata Q733624 (SPARQL, exact English label 'Walter Erviti', footballer, full club statements p:P54/ps:P54 include Boca Juniors, San Lorenzo de Almagro, Club Atlético Banfield); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "walter-kannemann-1991",
+  "firstName": "Walter",
+  "lastName": "Kannemann",
+  "born": "1991-03-14",
+  "country": "argentina",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Walter_Kannemann",
+   "https://query.wikidata.org/sparql",
+   "https://en.wikipedia.org/wiki/2014_FIFA_Club_World_Cup_final",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2014",
+   "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014; FIFA Club World Cup final 2014 (San Lorenzo as printed). Birth 1991-03-14 from Wikidata Q3612361 (SPARQL, exact English label 'Walter Kannemann', footballer, full club statements p:P54/ps:P54 include San Lorenzo de Almagro, Grêmio FBPA); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "weldinho-corinthians-1865",
+  "firstName": "",
+  "lastName": "Weldinho",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2012",
+   "https://en.wikipedia.org/wiki/2012_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2012 (Corinthians as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "wilson-mathias-1983",
+  "firstName": "Wilson",
+  "lastName": "Mathías",
+  "born": "1983-09-14",
+  "country": "brazil",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wilson_Math%C3%ADas",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Birth 1983-09-14 from Wikidata Q1984691 (SPARQL, exact English label 'Wilson Mathías', footballer, full club statements p:P54/ps:P54 include S.C. Internacional, Toluca FC, Querétaro F.C.); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "wilson-pittoni-1985",
+  "firstName": "Wilson",
+  "lastName": "Pittoni",
+  "born": "1985-08-14",
+  "country": "paraguay",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wilson_Pittoni",
+   "https://query.wikidata.org/sparql",
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2013",
+   "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Birth 1985-08-14 from Wikidata Q2055049 (SPARQL, exact English label 'Wilson Pittoni', footballer, full club statements p:P54/ps:P54 include Club Olimpia, Club Sol de América, Club Libertad); Wikipedia article title assumed from the name. Country = club country, not nationality."
+ },
+ {
+  "id": "ze-eduardo-1865",
+  "firstName": "Zé",
+  "lastName": "Eduardo",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Copa_Libertadores_2011",
+   "https://en.wikipedia.org/wiki/2011_Copa_Libertadores_Finals"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Santos as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ },
+ {
+  "id": "indio-internacional-1865",
+  "firstName": "",
+  "lastName": "Índio",
+  "born": "1865",
+  "country": "brazil",
+  "confidence": "placeholder",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2011"
+  ],
+  "notes": "R-288: in the XI or bench printed for the Recopa Sudamericana 2011 (Internacional as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+ }
+]
