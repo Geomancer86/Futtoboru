@@ -178,5 +178,293 @@
       "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances)"
     ],
     "notes": "Named only on the club players list with a career span; no birth source found, 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "harry-stafford-1869",
+    "firstName": "Harry",
+    "lastName": "Stafford",
+    "born": "1869-11-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2347898"
+    ],
+    "notes": "Birth date and club years from Wikidata Q2347898 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "billy-bennett-1872",
+    "firstName": "Billy",
+    "lastName": "Bennett",
+    "born": "1872-04-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4912189"
+    ],
+    "notes": "Birth date and club years from Wikidata Q4912189 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "david-alexander-1869",
+    "firstName": "David",
+    "lastName": "Alexander",
+    "born": "1869-04-22",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5230693"
+    ],
+    "notes": "Birth date and club years from Wikidata Q5230693 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "john-b-kirkham-1869",
+    "firstName": "John",
+    "lastName": "B. Kirkham",
+    "born": "1869-02-26",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6220001"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6220001 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "jonathan-wilkinson-1859",
+    "firstName": "Jonathan",
+    "lastName": "Wilkinson",
+    "born": "1859",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6274781"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6274781 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "jonty-entwistle-1868",
+    "firstName": "Jonty",
+    "lastName": "Entwistle",
+    "born": "1868",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6275929"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6275929 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "tom-pendergast-1870",
+    "firstName": "Tom",
+    "lastName": "Pendergast",
+    "born": "1870-01-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7817208"
+    ],
+    "notes": "Birth date and club years from Wikidata Q7817208 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "james-haddow-1872",
+    "firstName": "James",
+    "lastName": "Haddow",
+    "born": "1872",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6135341"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6135341 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "bethell-robinson-1861",
+    "firstName": "Bethell",
+    "lastName": "Robinson",
+    "born": "1861-05-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4897928"
+    ],
+    "notes": "Birth date and club years from Wikidata Q4897928 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "joseph-walton-1868",
+    "firstName": "Joseph",
+    "lastName": "Walton",
+    "born": "1868-12-15",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6287761"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6287761 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "richard-thornber-1867",
+    "firstName": "Richard",
+    "lastName": "Thornber",
+    "born": "1867",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7329466"
+    ],
+    "notes": "Birth date and club years from Wikidata Q7329466 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "william-siddons-1864",
+    "firstName": "William",
+    "lastName": "Siddons",
+    "born": "1864",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16062243"
+    ],
+    "notes": "Birth date and club years from Wikidata Q16062243 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "jack-l-jones-1869",
+    "firstName": "Jack",
+    "lastName": "L. Jones",
+    "born": "1869",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6113547"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6113547 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "bob-mcfarlane-1850",
+    "firstName": "Bob",
+    "lastName": "McFarlane",
+    "born": "1850",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4933344"
+    ],
+    "notes": "Birth date and club years from Wikidata Q4933344 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "john-ackroyd-1868",
+    "firstName": "John",
+    "lastName": "Ackroyd",
+    "born": "1868",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6218109"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6218109 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "billy-ingram-1866",
+    "firstName": "Billy",
+    "lastName": "Ingram",
+    "born": "1866-12-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q22098266"
+    ],
+    "notes": "Birth date and club years from Wikidata Q22098266 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "joe-darroch-1872",
+    "firstName": "Joe",
+    "lastName": "Darroch",
+    "born": "1872",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6209377"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6209377 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "thomas-brandon-1869",
+    "firstName": "Thomas",
+    "lastName": "Brandon",
+    "born": "1869-02-26",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7787837"
+    ],
+    "notes": "Birth date and club years from Wikidata Q7787837 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check. Country scotland per the Blackburn Rovers players list (Tom Brandon, Scotland)."
+  },
+  {
+    "id": "james-abrahams-1868",
+    "firstName": "James",
+    "lastName": "Abrahams",
+    "born": "1868-02-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6128345"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6128345 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "harry-walkerdine-1870",
+    "firstName": "Harry",
+    "lastName": "Walkerdine",
+    "born": "1870-01-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10552265"
+    ],
+    "notes": "Birth date and club years from Wikidata Q10552265 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "bob-crone-1870",
+    "firstName": "Bob",
+    "lastName": "Crone",
+    "born": "1870-01-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4932171"
+    ],
+    "notes": "Birth date and club years from Wikidata Q4932171 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "henry-boyd-1868",
+    "firstName": "Henry",
+    "lastName": "Boyd",
+    "born": "1868-05-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5718474"
+    ],
+    "notes": "Birth date and club years from Wikidata Q5718474 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "george-king-1870",
+    "firstName": "George",
+    "lastName": "King",
+    "born": "1870",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5541342"
+    ],
+    "notes": "Birth date and club years from Wikidata Q5541342 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
+  },
+  {
+    "id": "james-mullineux-1872",
+    "firstName": "James",
+    "lastName": "Mullineux",
+    "born": "1872",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6140138"
+    ],
+    "notes": "Birth date and club years from Wikidata Q6140138 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   }
 ]

@@ -21,5 +21,13 @@
     ],
     "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Quentin Neill. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players",
     "ground": "john-o-gaunts"
+  },
+  {
+    "club": "darwen",
+    "players": [
+      "billy-mcowen-1871"
+    ],
+    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Billy McOwen (1888-1889). Items: https://www.wikidata.org/wiki/Q863187",
+    "ground": "barley-bank"
   }
 ]
