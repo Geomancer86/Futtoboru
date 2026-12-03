@@ -90,8 +90,36 @@ Under `--strict` there are **18 errors**, the only blockers found:
 - PREP-DEDUPE3: STRICT is now scoped to the clubs the pack plays (members of every edition: League, Second Division, FA Cup
   entrants; `season_rules.promoted_clubs`); a double with a cap-source club outside them (Scottish/Irish/Welsh) is a warning
   note, still listed. Scoped doubles left: 1889-90 0, 1890-91 0, 1891-92 1 (sam-thomson-1862, everton/accrington), 1892-93 0;
-  so STRICT_SQUAD_DUPLICATES stays False until Thomson is resolved. `--strict` dry run of 1889-90: 0 errors.
+  Thomson was resolved in PREP-DRY2 and STRICT is now True. `--strict` dry run of 1889-90: 0 errors.
 - Scope: the dry run promotes all 73 staged 1889-90 squads (England, Scotland, Wales, Ireland, amateurs); PACK-89 may keep
   fewer. 50 of them are thin (under 11 men) and 553 men have no position (warnings; the generator fills them).
 - Not covered (outside the staged season folder): `results.json` (reference CSV only), `era/events.json`, `es` text, the
   `proposed/` officials and institutions.
+
+## PACK-90/91/92 dry run (PREP-DRY2, 2026-12-03)
+`python tools/data/staging.py promote --season 1889-90,1890-91,1891-92,1892-93 --dry-run --out target/dryrun/chain [--strict]`:
+a comma list is promoted IN ORDER on ONE copy (each season sees the clubs, men and ids the earlier ones added; every
+validate.py run covers all seasons so far). `StagedPackDryRunTests` (slow) runs the 4-season chain and loads it with `GameData`
+(every League/FA Cup edition, the 1892-93 Second Division edition, every squad man, history).
+Result, plain and `--strict` (STRICT is now ON in `season_rules`, so plain = strict):
+| Season | Added to the copy | Plain | `--strict` |
+|---|---|---|---|
+| 1889-90 | 49 clubs, 21 grounds, 345 men | 0 blockers, 0 errors | 0 errors |
+| 1890-91 | 25 clubs, 18 grounds, 259 men | 0 blockers, 0 errors | 0 errors |
+| 1891-92 | 11 clubs, 5 grounds, 210 men | 0 blockers, 0 errors | 0 errors |
+| 1892-93 | 11 clubs, 3 grounds, 287 men, `football-league-second` | 1 error (LG-1892a, below) | same 1 |
+Blockers per season:
+- **1889-90, 1890-91, 1891-92: none** for the data. One tool-side blocker found for all three: the staged `amateurDual` flag
+  (clubs and squad rows) is allowed by `validate.py` but is **unknown to the Java schema** (`GameData` club/squad specs), so a
+  copy that keeps it loads with errors. The dry run strips it after validating (`promote_season.JAVA_UNKNOWN`). PACK-89 must
+  either add `amateurDual` (bool) to the Java club and squad specs, or drop it when promoting.
+- **1892-93: `football-league-1892-93` has 16 participants but core's era `league.topDivisionClubs` is 14** (the only validator
+  error). It clears with LG-1892a (`topDivisionClubs 16` on the 1892 event). Java loads the copy with that single error.
+  What the dry run cannot check without LG-1892a: the Second Division's 12 clubs against `secondDivisionClubs 12`, the
+  three test-match pairs (`testMatchPairs 3`), `cupHolderExempt`, `secondDivisionReElection 4`, `league-1898-automatic-promotion`
+  setting `testMatchPairs 0`, the FROST effect values (1890-91 events), and that `football-league-second` replaces
+  `rules/football-league-second.json`; the validator's era checks for those params have nothing to compare to yet.
+- Left-overs closed: `sam-thomson-1862` removed from Accrington 1891-92 (Wikipedia career table: Everton 1891, Accrington 1892,
+  so Accrington is 1892-93; Everton keeps him); Forest 1897-98 re-pointed `tom-mcinnes-1869` to `tom-mcinnes-1873` (1893-96
+  Forest squads were not staged with the 1869 id; the 1869 man stays at Notts County, Third Lanark, Everton).
+- `STRICT_SQUAD_DUPLICATES` is now **True** (scoped doubles 0/0/0/0; `validate_staging` 0 errors).

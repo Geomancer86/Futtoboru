@@ -16,8 +16,8 @@ LEAGUE_COMPETITIONS = (LEAGUE_COMPETITION, SECOND_COMPETITION)
 ONE_POINT_ZERO = range(1888, 1893)       # start years of the 1.0 seasons (1888-89 .. 1892-93)
 WEEKDAY = {"monday": 0, "tuesday": 1, "wednesday": 2, "thursday": 3, "friday": 4, "saturday": 5, "sunday": 6}
 # SEASON_PACKS §7 rule 9: a man in two squads of one season is an error once the 1889-92 packs are in core
-# (PACK-89, 16 Dec); until then it stays the validator's warning (80 real mid-season moves wait for `moves` entries).
-STRICT_SQUAD_DUPLICATES = False
+# (PACK-89, 16 Dec). PREP-DRY2: flipped on once every scoped double was resolved (0 in 1889-93); a man in two squads needs a sourced `moves` entry.
+STRICT_SQUAD_DUPLICATES = True
 
 
 def start_year(sid) -> int | None:
