@@ -22,3 +22,28 @@ Validated: `python tools/data/staging.py validate --incoming R-273` -> 0 errors.
 1. Cuba and Caribbean: Cuban club pages on es.wikipedia / RSSSF, Haitian clubs (Etoile Haïtienne, Excelsior, FICA, Tempête), Haiti 1974 qualification.
 2. Slovenia and Yugoslavia: Celje, Domžale, Primorje, Nafta; Slovenian Republic League champions 1946-91; Slovenian Cup finals.
 3. Senegal and Honduras remaining clubs: US Gorée, ASFA, AS Douanes, ASEC Ndiambour; Victoria, Real Sociedad, Universidad (Honduras); Honduran Cup finals.
+
+## Fold (R-273, 2026-12-02)
+- `incoming/R-273/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 23 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 282 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/core_corrections.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1938/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1974/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1982/squads.json`: 7 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2002/squads.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 23 new, 0 identical, 4 differing, 0 squads unioned
+- `text/es/history.json`: 24 new, 0 identical, 3 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - proposed/core_corrections.json: an incoming record has no id (appended unchanged)
+  - text/en/history.json: club `glentoran` differs (the longer text kept, sources unioned)
+  - text/en/history.json: club `belfast-celtic` differs (the longer text kept, sources unioned)
+  - text/en/history.json: club `distillery` differs (the longer text kept, sources unioned)
+  - text/en/history.json: club `cliftonville` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `glentoran` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `distillery` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `cliftonville` differs (the longer text kept, sources unioned)

@@ -1995,5 +1995,35 @@
       "riadh-bouazizi-1973"
     ],
     "notes": "R-249: men of the 2002 FIFA World Cup squads whose club the squads page prints as this club (calendar-year season 2002; the club as printed in May-June 2002); not a full club squad."
+  },
+  {
+    "club": "asc-jeanne-darc",
+    "players": [
+      "kalidou-cissokho-1978"
+    ],
+    "notes": "R-273: man of the Senegal 2002 FIFA World Cup squad whose club on the squads page is Jeanne d'Arc (Senegal); calendar-year season 2002, not a full club squad; source https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "nk-maribor",
+    "players": [
+      "marko-simeunovic-1967",
+      "muamer-vugdalic-1977",
+      "amir-karic-1973"
+    ],
+    "notes": "R-273: men of the Slovenia 2002 FIFA World Cup squad whose club on the squads page is Maribor; calendar-year season 2002, not a full club squad; source https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fc-koper",
+    "players": [
+      "marinko-galic-1970"
+    ],
+    "notes": "R-273: man of the Slovenia 2002 FIFA World Cup squad whose club on the squads page is Koper; calendar-year season 2002; source https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "nk-olimpija-ljubljana",
+    "players": [
+      "senad-tiganj-1975"
+    ],
+    "notes": "R-273: man of the Slovenia 2002 FIFA World Cup squad whose club on the squads page is Olimpija Ljubljana; calendar-year season 2002; source https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_squads"
   }
 ]

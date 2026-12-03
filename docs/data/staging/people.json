@@ -320152,5 +320152,17 @@
       "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads"
     ],
     "notes": "R-271: 2010 FIFA World Cup squad of Switzerland (shirt 22, DF; club Hannover 96 (GER) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "mario-sosa-1910",
+    "firstName": "Mario",
+    "lastName": "Sosa",
+    "born": "1910",
+    "country": "cuba",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup_squads"
+    ],
+    "notes": "R-273: 1938 World Cup squad of Cuba (club printed 'Iberia Havana'); only the birth year is printed on the squads page (no other staged man of this name was found)."
   }
 ]
