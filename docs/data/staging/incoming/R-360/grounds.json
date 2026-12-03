@@ -1,0 +1,255 @@
+[
+  {
+    "id": "estadio-municipal-de-el-alto",
+    "name": "Estadio Municipal de El Alto",
+    "description": "Ground of ABB in El Alto, Bolivia; capacity 25,000, opened 16 July 2017.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_ABB"
+    ],
+    "notes": "R-360: capacity and opening as printed on the club page; coordinates not read.",
+    "capacity": 25000,
+    "opened": 2017
+  },
+  {
+    "id": "estadio-municipal-villa-primero-de-mayo",
+    "name": "Estadio Municipal Villa Primero de Mayo",
+    "description": "Ground of Torre Fuerte in Villa Primero de Mayo, Santa Cruz de la Sierra; capacity 7,000, opened 12 November 2015.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Torre_Fuerte"
+    ],
+    "notes": "R-360: capacity and opening as printed on the club page; coordinates not read.",
+    "capacity": 7000,
+    "opened": 2015
+  },
+  {
+    "id": "estadio-jonas-duarte-anapolis",
+    "name": "Estádio Jonas Duarte",
+    "description": "Ground of Anápolis in Anápolis, Goiás; capacity 21,170.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/An%C3%A1polis_Futebol_Clube"
+    ],
+    "notes": "R-360: capacity as printed on the club page; opening year and coordinates not printed.",
+    "capacity": 21170
+  },
+  {
+    "id": "estadio-joaquim-portugal-sao-joao-del-rei",
+    "name": "Estádio Joaquim Portugal",
+    "description": "Ground of Athletic in Matosinhos, São João del-Rei, Minas Gerais; capacity 6,000.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Athletic_Club_(Minas_Gerais)"
+    ],
+    "notes": "R-360: capacity as printed on the club page; opening year and coordinates not printed.",
+    "capacity": 6000
+  },
+  {
+    "id": "estadio-almeidao-joao-pessoa",
+    "name": "Estádio José Américo de Almeida Filho (Almeidão)",
+    "description": "Ground of Botafogo-PB in João Pessoa, Paraíba; capacity 25,770.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Botafogo_Futebol_Clube_(Jo%C3%A3o_Pessoa)"
+    ],
+    "notes": "R-360: capacity as printed on the club page; opening year and coordinates not printed.",
+    "capacity": 25770
+  },
+  {
+    "id": "estadio-centenario-caxias-do-sul",
+    "name": "Estádio Francisco Stédile (Centenário)",
+    "description": "Ground of Caxias in Caxias do Sul, Rio Grande do Sul; capacity 22,132, current stadium opened 1976.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_e_Recreativa_Caxias_do_Sul"
+    ],
+    "notes": "R-360: capacity from the infobox (the history gives a higher original figure); the page also says the Baixada Rubra, now Centenário, was inaugurated in 1951; coordinates not read.",
+    "capacity": 22132,
+    "opened": 1976
+  },
+  {
+    "id": "estadio-felipe-santiago-floresta",
+    "name": "Estádio Felipe Santiago",
+    "description": "Ground of Floresta in Ceará; capacity 2,000.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Floresta_Esporte_Clube"
+    ],
+    "notes": "R-360: capacity as printed on the club page; city, opening year and coordinates not printed.",
+    "capacity": 2000
+  },
+  {
+    "id": "estadio-etelvino-mendonca-itabaiana",
+    "name": "Estádio Etelvino Mendonça (Mendonção)",
+    "description": "Ground of Itabaiana in Itabaiana, Sergipe; capacity 10,000, opened 7 March 1971 as Estádio Presidente Médici.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Ol%C3%ADmpica_de_Itabaiana"
+    ],
+    "notes": "R-360: infobox capacity (the stadium section says about 11,000); renamed 2016; coordinates not read.",
+    "capacity": 10000,
+    "opened": 1971
+  },
+  {
+    "id": "estadio-willie-davids-maringa",
+    "name": "Estádio Regional Willie Davids",
+    "description": "Ground of Maringá in Maringá, Paraná; capacity 16,226 (infobox).",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Maring%C3%A1_Futebol_Clube_(2010)"
+    ],
+    "notes": "R-360: capacity from the infobox (the text says 21,600); opening year and coordinates not printed.",
+    "capacity": 16226
+  },
+  {
+    "id": "estadio-colosso-da-lagoa-erechim",
+    "name": "Estádio Olímpico Colosso da Lagoa",
+    "description": "Ground of Ypiranga in Erechim, Rio Grande do Sul; capacity 22,000, inaugurated 2 September 1970.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Ypiranga_Futebol_Clube_(Erechim)"
+    ],
+    "notes": "R-360: capacity and opening as printed on the club page (reduced from 30,000 when built); coordinates not read.",
+    "capacity": 22000,
+    "opened": 1970
+  },
+  {
+    "id": "estadio-ciudad-de-pelileo",
+    "name": "Estadio Ciudad de Pelileo",
+    "description": "Ground of Chacaritas in Pelileo, Tungurahua; capacity 8,000, opened 1996.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chacaritas_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-360: capacity and opening as printed on the club page; coordinates not read.",
+    "capacity": 8000,
+    "opened": 1996
+  },
+  {
+    "id": "chubb-arena-sangolqui",
+    "name": "Chubb Arena",
+    "description": "Ground of Independiente Juniors in Sangolquí (Manuel Quiroga), Ecuador; capacity 1,000, opened 20 March 2021.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Deportivo_Independiente_Juniors"
+    ],
+    "notes": "R-360: capacity and opening as printed on the club page; coordinates not read.",
+    "capacity": 1000,
+    "opened": 2021
+  },
+  {
+    "id": "estadio-facundo-de-leon-fossati",
+    "name": "Estadio Facundo de León Fossati",
+    "description": "Ground of 12 de Junio in Villa Hayes, Paraguay; capacity 5,000.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_12_de_Junio"
+    ],
+    "notes": "R-360: capacity as printed on the club page; opening year and coordinates not printed.",
+    "capacity": 5000
+  },
+  {
+    "id": "estadio-villa-alegre-encarnacion",
+    "name": "Estadio Villa Alegre",
+    "description": "Ground of Encarnación FC in Encarnación, Itapúa; capacity 16,000.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Encarnaci%C3%B3n_FC"
+    ],
+    "notes": "R-360: capacity as printed on the club page; the opening is 2022 in the infobox and 2023 in the text, so none is staged; coordinates not read.",
+    "capacity": 16000
+  },
+  {
+    "id": "estadio-emiliano-ghezzi",
+    "name": "Estadio Emiliano Ghezzi",
+    "description": "Ground of Fernando de la Mora, Paraguay; capacity about 6,000.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Fernando_de_la_Mora"
+    ],
+    "notes": "R-360: capacity as printed on the club page; city, opening year and coordinates not printed.",
+    "capacity": 6000
+  },
+  {
+    "id": "estadio-bosque-grande-caaguazu",
+    "name": "Estadio Bosque Grande",
+    "description": "Ground in Caaguazú used by Pastoreo in 2024 and 2025; capacity 5,000, owned by the Liga Caaguaceña de Fútbol.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Pastoreo_FC"
+    ],
+    "notes": "R-360: capacity as printed on the club page; opening year and coordinates not printed.",
+    "capacity": 5000
+  },
+  {
+    "id": "estadio-matias-gonzalez-artigas",
+    "name": "Estadio Matías González",
+    "description": "Ground of Artigas in the city of Artigas, Uruguay; capacity 7,000.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Artigas"
+    ],
+    "notes": "R-360: capacity as printed on the club page; opening year and coordinates not printed.",
+    "capacity": 7000
+  },
+  {
+    "id": "estadio-parque-maracana-cerrito",
+    "name": "Parque Maracaná (Cerrito)",
+    "description": "Ground of Cerrito in Cerrito de la Victoria, Montevideo; capacity 8,000, opened 2008.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Cerrito"
+    ],
+    "notes": "R-360: infobox capacity (the text gives 3,364 seated and 8,000 standing); coordinates not read.",
+    "capacity": 8000,
+    "opened": 2008
+  },
+  {
+    "id": "estadio-parque-ancap",
+    "name": "Parque ANCAP",
+    "description": "Ground of Uruguay Montevideo in Montevideo; capacity 3,000, club there since 1976.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Uruguay_Montevideo_Football_Club"
+    ],
+    "notes": "R-360: capacity as printed on the club page; the club moved there in 1976 when ANCAP ceded the land; opening year and coordinates not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "estadio-francisco-rivera-escobar-palmira",
+    "name": "Estadio Francisco Rivera Escobar",
+    "description": "Ground of Inter de Palmira in Palmira, Valle del Cauca; capacity 15,300, opened 1954.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Inter_de_Palmira"
+    ],
+    "notes": "R-360: capacity and opening as printed on the club page; coordinates not read.",
+    "capacity": 15300,
+    "opened": 1954
+  },
+  {
+    "id": "estadio-raul-miranda-yumbo",
+    "name": "Estadio Municipal Raúl Miranda",
+    "description": "Ground of Orsomarso in Yumbo, Valle del Cauca; capacity 3,500, opened 1960.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Orsomarso_Sportivo_Clube"
+    ],
+    "notes": "R-360: capacity and opening as printed on the club page; coordinates not read.",
+    "capacity": 3500,
+    "opened": 1960
+  },
+  {
+    "id": "estadio-max-augustin-iquitos",
+    "name": "Estadio Max Augustin",
+    "description": "Ground of Comerciantes FC in Iquitos, Loreto; capacity 24,576, opened 1942.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Deportiva_Comerciantes_F%C3%BAtbol_Club"
+    ],
+    "notes": "R-360: capacity and opening as printed on the club page; coordinates not read.",
+    "capacity": 24576,
+    "opened": 1942
+  },
+  {
+    "id": "estadio-doctor-luis-guemes-salta",
+    "name": "Estadio Doctor Luis Güemes",
+    "description": "Ground of Central Norte in Salta; capacity 6,500, opened 2 August 1955.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_Norte_(Salta)"
+    ],
+    "notes": "R-360: capacity and opening as printed on the club page; coordinates not read.",
+    "capacity": 6500,
+    "opened": 1955
+  },
+  {
+    "id": "estadio-juan-pasquale-nunez",
+    "name": "Estadio Juan Pasquale",
+    "description": "Ground of Defensores de Belgrano in Núñez, Buenos Aires; capacity 10,000, opened 25 May 1910.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_de_Belgrano"
+    ],
+    "notes": "R-360: infobox capacity (the text gives 9,000) and opening as printed on the club page; coordinates not read.",
+    "capacity": 10000,
+    "opened": 1910
+  }
+]
