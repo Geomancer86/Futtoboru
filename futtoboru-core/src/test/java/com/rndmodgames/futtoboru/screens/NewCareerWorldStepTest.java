@@ -197,7 +197,10 @@ class NewCareerWorldStepTest extends BaseTest {
         }
     }
 
-    /** E06-PLUMB: the world's match engine, Classic by default, New (beta) chosen and badged; inside 1280x720 and 2560x1440 */
+    /**
+     * E06-PLUMB, E06-FLIP (D53): the world's match engine, New (the ECS engine) by default, Classic (the legacy instant
+     * result) still a pick, badged as not the default; each mode has its one-line why; inside 1280x720 and 2560x1440
+     */
     @Test
     void theEngineRowChoosesTheWorldsMatchEngine() {
         MatchEngines.select(MatchEngine.INSTANT);
@@ -210,23 +213,31 @@ class NewCareerWorldStepTest extends BaseTest {
                 assertNotNull(engine, "the engine row");
                 float right = engine.localToStageCoordinates(new Vector2(engine.getWidth(), 0)).x;
                 assertTrue(right <= size[0] + EPS, size[0] + ": the engine row ends at " + right);
-                Label hint = screen.stage().getRoot().findActor("engine-hint");
-                assertNotNull(hint, "its why line");
-                float hintRight = hint.localToStageCoordinates(new Vector2(hint.getWidth(), 0)).x;
-                assertTrue(hintRight <= size[0] + EPS, size[0] + ": the hint ends at " + hintRight);
+                for (String name : new String[] { "engine-why", "engine-hint" }) {
+                    Label line = screen.stage().getRoot().findActor(name);
+                    assertNotNull(line, name);
+                    float lineRight = line.localToStageCoordinates(new Vector2(line.getWidth(), 0)).x;
+                    assertTrue(lineRight <= size[0] + EPS, size[0] + ": " + name + " ends at " + lineRight);
+                    float lineLeft = line.localToStageCoordinates(new Vector2(0, 0)).x;
+                    assertTrue(lineLeft >= -EPS, size[0] + ": " + name + " starts at " + lineLeft);
+                }
             }
             ShellChoice engine = screen.stage().getRoot().findActor("engine-choice");
-            assertEquals(0, engine.selected(), "Classic, the default");
-            assertFalse(screen.choices().ecsEngine());
+            Label why = screen.stage().getRoot().findActor("engine-why");
+            assertEquals(1, engine.selected(), "New, the default since D53");
+            assertTrue(screen.choices().ecsEngine());
+            assertEquals(LanguageModLoader.getValue("newcareer_engine_why_ecs"), why.getText().toString());
             assertNull(screen.stage().getRoot().findActor("engine-badge"), "the default is not badged");
 
-            engine.button(1).setChecked(true);
-            engine.button(1).fire(new ChangeEvent());
-            assertTrue(screen.choices().ecsEngine());
-            assertNotNull(screen.stage().getRoot().findActor("engine-badge"), "New (beta) is badged");
+            engine.button(0).setChecked(true);
+            engine.button(0).fire(new ChangeEvent());
+            assertFalse(screen.choices().ecsEngine(), "Classic, the legacy mode, is still a pick");
+            assertEquals(LanguageModLoader.getValue("newcareer_engine_why_instant"), why.getText().toString());
+            assertNotNull(screen.stage().getRoot().findActor("engine-badge"), "Classic is badged");
 
-            screen.pickEngine(0);
-            assertFalse(screen.choices().ecsEngine());
+            screen.pickEngine(1);
+            assertTrue(screen.choices().ecsEngine());
+            assertEquals(LanguageModLoader.getValue("newcareer_engine_why_ecs"), why.getText().toString());
             assertNull(screen.stage().getRoot().findActor("engine-badge"));
         } finally {
             MatchEngines.reset();

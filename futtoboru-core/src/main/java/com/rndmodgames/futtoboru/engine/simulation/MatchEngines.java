@@ -49,8 +49,11 @@ public final class MatchEngines {
     }
 
     /**
-     * E06-PLUMB: the engine id a game plays on: {@code ecs} when its world was made with the ECS engine
-     * ({@link WorldOptions#MATCH_ENGINE}) or Settings / the flag select it; else the instant result.
+     * E06-PLUMB: the engine id a game plays on: {@code ecs} when its world plays on the ECS engine
+     * ({@link WorldOptions#MATCH_ENGINE}) or Settings / the flag select it; else the instant result. E06-FLIP (D53): a
+     * new career records ECS unless the player picks the instant result, and an older save is switched to ECS on load
+     * ({@link EngineSwitch}); a world with no engine at all (made by a test or tool, never by New Career or a load)
+     * plays the instant result.
      */
     public static String idFor(SaveGame game) {
         if (MatchEngine.ECS.equals(selected)) {

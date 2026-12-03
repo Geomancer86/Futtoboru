@@ -136,6 +136,18 @@ class SaveFixturesLoadAllTests {
         }
         // the inbox: every letter
         int letters = raw.get("game").has("allMessages") ? raw.get("game").get("allMessages").size : 0;
+        // E06-FLIP (D53 C-6): a fixture from before the ECS default plays on it from its next match, with one letter
+        JsonValue world = raw.get("game").get("world");
+        boolean picked = world != null && world.has(com.rndmodgames.futtoboru.system.newgame.WorldOptions.MATCH_ENGINE_CHOICE);
+        if (!picked) {
+            if (!com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS.equals(
+                    com.rndmodgames.futtoboru.engine.simulation.MatchEngines.idFor(game))) {
+                broken.add(name + ": an older career does not play on the ECS engine after load");
+            }
+            boolean wasEcs = world != null && com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS
+                    .equals(world.getString(com.rndmodgames.futtoboru.system.newgame.WorldOptions.MATCH_ENGINE, null));
+            letters += wasEcs ? 0 : 1;
+        }
         if (game.getAllMessages().size() != letters) {
             broken.add(name + ": " + game.getAllMessages().size() + " letters, the file has " + letters);
         }

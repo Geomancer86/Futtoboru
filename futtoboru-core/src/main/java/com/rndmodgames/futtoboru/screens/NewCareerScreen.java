@@ -119,6 +119,8 @@ public class NewCareerScreen implements Screen {
     // SET-PRESET: the Realism preset dial, its why line and the inflation row it governs (rebuilt with the step)
     private ShellChoice presetChoice;
     private Label presetWhy;
+    /** E06-FLIP: the one-line why of the picked match engine mode */
+    private Label engineWhy;
     private ShellChoice inflationChoice;
     /** the seed shown without a hand typing it: the one the session drew, then each roll of the dice */
     private long untypedSeed;
@@ -561,11 +563,16 @@ public class NewCareerScreen implements Screen {
         inflationHint.setWrap(true);
         shareWidth(content.add(inflationHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
         // E06-PLUMB: the match engine of the world, fixed for the save (the instant result is the fallback)
+        // E06-FLIP (D53): the ECS engine is the default; the instant result stays a mode the player can pick
         content.add(caption("newcareer_engine")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         ShellChoice engineChoice = skin.segmented(new String[] { text("match_engine_classic"), text("match_engine_new") },
                 choices.ecsEngine() ? 1 : 0, this::pickEngine);
         engineChoice.setName("engine-choice");
         content.add(engineChoice).left().row();
+        engineWhy = new Label(text(engineWhyKey(choices.ecsEngine())), skin.smallDimStyle);
+        engineWhy.setName("engine-why");
+        engineWhy.setWrap(true);
+        shareWidth(content.add(engineWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
         Label engineHint = new Label(text("newcareer_engine_hint"), skin.smallDimStyle);
         engineHint.setName("engine-hint");
         engineHint.setWrap(true);
@@ -606,9 +613,17 @@ public class NewCareerScreen implements Screen {
     /** E06-PLUMB: the world's match engine picked (0 = the instant result, 1 = the ECS engine) */
     void pickEngine(int index) {
         choices.ecsEngine(index == 1);
+        if (engineWhy != null) {
+            engineWhy.setText(text(engineWhyKey(choices.ecsEngine())));
+        }
         if (summary != null) {
             refresh();
         }
+    }
+
+    /** E06-FLIP: the why line of a match engine mode (the ECS engine or the legacy instant result) */
+    static String engineWhyKey(boolean ecs) {
+        return ecs ? "newcareer_engine_why_ecs" : "newcareer_engine_why_instant";
     }
 
     private void showPreset() {

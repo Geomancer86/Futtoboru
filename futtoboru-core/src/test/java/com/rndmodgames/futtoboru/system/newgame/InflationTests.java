@@ -30,7 +30,7 @@ class InflationTests {
         Season season = new Season();
         season.setStartDate(LocalDateTime.of(1888, 9, 1, 0, 0));
         Inflation.select(mode);
-        WorldOptions.record(game, season, "instant");
+        WorldOptions.record(game, season, "ecs"); // E06-FLIP: the default engine (D53)
         return game;
     }
 

@@ -579,6 +579,9 @@ class DeskFlowsTest {
     }
 
     private static SaveGame start(SaveGame g) {
+        // E06-FLIP: the fixture switched to ECS on load (D53 C-6); pinned to the instant result, whose MATCH-02 stop at
+        // the change of ends the match-day flow walks (the ECS engine plays off the render thread to the end)
+        NewGameFixture.pinInstant(g);
         NewGameFixture.bind(application, g);
         application.getSession().navigation().reset();
         return g;
