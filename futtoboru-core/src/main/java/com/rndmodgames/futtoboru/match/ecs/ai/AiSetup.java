@@ -11,6 +11,7 @@ import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainComponent;
 import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
+import com.rndmodgames.futtoboru.match.ecs.body.Lineup;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent;
 import com.rndmodgames.futtoboru.match.ecs.pitch.MatchEnds;
@@ -28,14 +29,21 @@ public final class AiSetup {
     private AiSetup() {
     }
 
-    /** One side's choices before the match (no tactics changes during it yet). */
-    public record Side(Shape shape, TeamStyle style, int[] penaltyOrder) {
+    /**
+     * One side's choices before the match. {@code lineup}: ENG-NVN, a small side's places (null: the shape's eleven).
+     */
+    public record Side(Shape shape, TeamStyle style, int[] penaltyOrder, Lineup lineup) {
 
         public Side {
             if (shape == null || style == null) {
                 throw new IllegalArgumentException("shape and style are required");
             }
             penaltyOrder = penaltyOrder == null ? new int[0] : penaltyOrder.clone();
+        }
+
+        /** Eleven in the shape's places. */
+        public Side(Shape shape, TeamStyle style, int[] penaltyOrder) {
+            this(shape, style, penaltyOrder, null);
         }
 
         /** ECS-PEN-TAKER: no penalty order (the nearest outfielder takes a penalty kick). */
@@ -61,10 +69,10 @@ public final class AiSetup {
             players.get(i).add(new PerceptionComponent(n));
             players.get(i).add(new BrainComponent()); // B-06H: his role and its hold
         }
-        TeamTacticsComponent h = new TeamTacticsComponent(Team.HOME, home.shape(), home.style(), ends);
+        TeamTacticsComponent h = new TeamTacticsComponent(Team.HOME, home.shape(), home.style(), ends, home.lineup());
         h.penaltyOrder = home.penaltyOrder();
         world.spawn(SpawnRole.TEAM).add(h).add(new TeamPhaseComponent(Team.HOME.ordinal()));
-        TeamTacticsComponent a = new TeamTacticsComponent(Team.AWAY, away.shape(), away.style(), ends);
+        TeamTacticsComponent a = new TeamTacticsComponent(Team.AWAY, away.shape(), away.style(), ends, away.lineup());
         a.penaltyOrder = away.penaltyOrder();
         world.spawn(SpawnRole.TEAM).add(a).add(new TeamPhaseComponent(Team.AWAY.ordinal()));
         Entity ball = balls.get(0);

@@ -81,7 +81,7 @@ final class SetPieceRole implements BtLeaves.Host {
         int team = tc.team.ordinal();
         int pick = -1;
         if (play.restartType() == RestartType.KICK_OFF) {
-            pick = tc.playerIn(tc.shape.kickerSlot());
+            pick = tc.playerIn(tc.kickerSlot());
             if (pick >= 0 && !c.onField(c.member[team][pick])) {
                 pick = -1;
             }
@@ -109,7 +109,7 @@ final class SetPieceRole implements BtLeaves.Host {
                         continue;
                     }
                     int slot = tc.slotOf[k];
-                    Position.Line line = tc.shape.slot(slot).position().getLine();
+                    Position.Line line = tc.slot(slot).position().getLine();
                     boolean fits;
                     switch (play.restartType()) {
                         case GOAL_KICK:
@@ -117,10 +117,10 @@ final class SetPieceRole implements BtLeaves.Host {
                             break;
                         case CORNER_KICK:
                         case KICK_OFF:
-                            fits = line == Position.Line.FORWARD || pass == 1 && slot != 0;
+                            fits = line == Position.Line.FORWARD || pass == 1 && !tc.keeperSlot(slot);
                             break;
                         default:
-                            fits = slot != 0 || pass == 1;
+                            fits = !tc.keeperSlot(slot) || pass == 1;
                             break;
                     }
                     if (!fits) {
@@ -155,7 +155,7 @@ final class SetPieceRole implements BtLeaves.Host {
                 continue;
             }
             int slot = tc.slotOf[k];
-            if (slot == TeamTacticsComponent.NO_SLOT || !inPool(tree, tc.shape.slot(slot).position().getLine())) {
+            if (slot == TeamTacticsComponent.NO_SLOT || !inPool(tree, tc.slot(slot).position().getLine())) {
                 continue;
             }
             double d = AiGeometry.dist(c.body[j].x, c.body[j].y, play.restartX, play.restartY);
@@ -205,7 +205,7 @@ final class SetPieceRole implements BtLeaves.Host {
             double bestU = -1;
             for (int k = 0; k < 11; k++) {
                 int j = c.member[team][k];
-                if (j < 0 || !c.onField(j) || tc.slotOf[k] == 0 || tc.slotOf[k] == TeamTacticsComponent.NO_SLOT
+                if (j < 0 || !c.onField(j) || tc.keeperSlot(tc.slotOf[k]) || tc.slotOf[k] == TeamTacticsComponent.NO_SLOT
                         || c.brain[j].btSpot >= 0 || ours && tc.restartTaker == k) {
                     continue;
                 }
@@ -305,7 +305,7 @@ final class SetPieceRole implements BtLeaves.Host {
             takeRestart(i, c.tactics[c.side[i]].attackSign, tick);
             return;
         }
-        if (slot == 0) {
+        if (c.tactics[c.side[i]].keeperSlot(slot)) {
             keeper.keeperPosition(i);
             return;
         }
@@ -325,7 +325,7 @@ final class SetPieceRole implements BtLeaves.Host {
         offBall.anchor(i, slot, ours, play.restartX, play.restartY);
         double tx = c.ax;
         double ty = c.ay;
-        Position.Line line = tc.shape.slot(slot).position().getLine();
+        Position.Line line = tc.slot(slot).position().getLine();
         switch (play.restartType()) {
             case KICK_OFF:
                 if (s * tx > -1.5) {
@@ -344,12 +344,12 @@ final class SetPieceRole implements BtLeaves.Host {
             case CORNER_KICK:
                 if (ours && line == Position.Line.FORWARD) {
                     double gx = s * c.hl;
-                    tx = gx - s * (6 + 6 * Math.abs(tc.shape.slot(slot).lateral()));
-                    ty = tc.shape.slot(slot).lateral() * 14 * s;
+                    tx = gx - s * (6 + 6 * Math.abs(tc.slot(slot).lateral()));
+                    ty = tc.slot(slot).lateral() * 14 * s;
                 } else if (!ours && line != Position.Line.FORWARD) {
                     double gx = -s * c.hl;
-                    tx = gx + s * (4 + 4 * Math.abs(tc.shape.slot(slot).lateral()));
-                    ty = -tc.shape.slot(slot).lateral() * 12 * s;
+                    tx = gx + s * (4 + 4 * Math.abs(tc.slot(slot).lateral()));
+                    ty = -tc.slot(slot).lateral() * 12 * s;
                 }
                 break;
             case PENALTY_KICK: {
@@ -763,7 +763,7 @@ final class SetPieceRole implements BtLeaves.Host {
         int best = -1;
         double bd = max;
         for (int j = 0; j < c.cached; j++) {
-            if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.tactics[c.side[i]].slotOf[c.body[j].slot] == 0) {
+            if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.tactics[c.side[i]].keeperSlot(c.tactics[c.side[i]].slotOf[c.body[j].slot])) {
                 continue;
             }
             double d = AiGeometry.dist(x, y, pc.x(j), pc.y(j));
@@ -785,7 +785,7 @@ final class SetPieceRole implements BtLeaves.Host {
         int best = -1;
         double bs = 0;
         for (int j = 0; j < c.cached; j++) {
-            if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.tactics[c.side[i]].slotOf[c.body[j].slot] == 0) {
+            if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.tactics[c.side[i]].keeperSlot(c.tactics[c.side[i]].slotOf[c.body[j].slot])) {
                 continue;
             }
             double fwdJ = s * pc.x(j);
@@ -810,7 +810,7 @@ final class SetPieceRole implements BtLeaves.Host {
         int best = -1;
         double bs = 0;
         for (int j = 0; j < c.cached; j++) {
-            if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.tactics[c.side[i]].slotOf[c.body[j].slot] == 0) {
+            if (j == i || c.side[j] != c.side[i] || !c.onField(j) || c.tactics[c.side[i]].keeperSlot(c.tactics[c.side[i]].slotOf[c.body[j].slot])) {
                 continue;
             }
             double d = AiGeometry.dist(x, y, pc.x(j), pc.y(j));

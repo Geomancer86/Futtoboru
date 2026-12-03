@@ -216,7 +216,7 @@ final class AiContext {
             int k = body[i].slot;
             int slot = k >= 0 && k < tc.slotOf.length ? tc.slotOf[k] : TeamTacticsComponent.NO_SLOT;
             brain[i].profile = slot == TeamTacticsComponent.NO_SLOT ? -1
-                    : brains.indexOf(tc.shape.slot(slot).position().getLine().ordinal(), tc.style.ordinal());
+                    : brains.indexOf(tc.slot(slot).position().getLine().ordinal(), tc.style.ordinal());
         }
     }
 
@@ -300,7 +300,7 @@ final class AiContext {
             int k = body[i].slot;
             if (inj.isOff()) {
                 if ((tc.offMask & (1 << k)) == 0) {
-                    tc.goneOff(k, tc.slotOf[k] == 0 ? bestHandler(side[i], i) : -1);
+                    tc.goneOff(k, tc.keeperSlot(tc.slotOf[k]) ? bestHandler(side[i], i) : -1);
                     move[i].stop();
                     act[i].cancel();
                     syncKeepers(side[i]);
@@ -323,7 +323,7 @@ final class AiContext {
         for (int k = 0; k < 11; k++) {
             int j = member[team][k];
             if (j >= 0) {
-                athlete[j].setKeeper(tc.slotOf[k] == 0);
+                athlete[j].setKeeper(tc.keeperSlot(tc.slotOf[k]));
             }
         }
     }
