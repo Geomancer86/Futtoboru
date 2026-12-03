@@ -406,12 +406,12 @@ public class FuttoboruGameEngine {
     }
 
     /**
-     * True when the player has a match to play and Settings selects the ECS engine ("New (beta)"). BUG-04: with the
+     * True when the player has a match to play and the game plays on the ECS engine (its world or Settings). BUG-04: with the
      * instant engine there is nothing to watch, so no Watch at all (a watched match never contradicts the Settings
-     * choice; see {@link MatchEngines#watchAvailable()}).
+     * choice; see {@link MatchEngines#watchAvailableIn}).
      */
     public boolean canWatchMatch() {
-        if (!MatchEngines.watchAvailable()) {
+        if (!MatchEngines.watchAvailableIn(gameInstance.getCurrentGame())) {
             return false;
         }
         Club club = gameInstance.getCurrentGame().getCurrentClub();
@@ -433,7 +433,14 @@ public class FuttoboruGameEngine {
         MatchSimulator simulator = new MatchSimulator(gameInstance,
                 com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance), MatchEngines.watchEngine());
         MatchSimulator.Prepared prepared = simulator.prepare(match);
-        WatchedMatch watched = prepared != null ? simulator.watch(prepared) : null;
+        WatchedMatch watched;
+        try {
+            watched = prepared != null ? simulator.watch(prepared) : null;
+        } catch (RuntimeException | AssertionError e) {
+            // E06-PLUMB: a match the ECS engine cannot build is not offered to watch; it plays as usual (fallback)
+            Log.warn(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Cannot watch match " + match.getId() + " (" + e + ")");
+            watched = null;
+        }
         if (watched == null) {
             return null;
         }

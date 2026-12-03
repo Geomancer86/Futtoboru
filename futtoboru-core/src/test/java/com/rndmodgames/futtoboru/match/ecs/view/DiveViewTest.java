@@ -69,6 +69,7 @@ class DiveViewTest {
             assertEquals(IndexActorSprites.direction(Math.PI / 2), f.direction, "keeps the dive's side");
         } finally {
             atlas.dispose();
+            NoGl.uninstall();
         }
     }
 }

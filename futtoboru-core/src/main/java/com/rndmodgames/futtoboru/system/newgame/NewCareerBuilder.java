@@ -509,8 +509,8 @@ public final class NewCareerBuilder {
         }
         currentGame.setGameStartDate(startingSeason.getStartDate());
         currentGame.setGameDate(startingSeason.getStartDate());
-        WorldOptions.record(currentGame, startingSeason,
-                com.rndmodgames.futtoboru.engine.simulation.MatchEngines.selectedId());
+        WorldOptions.record(currentGame, startingSeason, WorldOptions.engineOf(choices.ecsEngine(),
+                com.rndmodgames.futtoboru.engine.simulation.MatchEngines.selectedId()));
         WorldOptions.recordSeed(currentGame, choices.seedTyped());
         WorldOptions.recordPreset(currentGame, choices.preset());
 

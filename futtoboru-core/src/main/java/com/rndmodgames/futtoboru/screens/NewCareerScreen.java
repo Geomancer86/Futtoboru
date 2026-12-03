@@ -44,6 +44,7 @@ import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
 import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
@@ -170,6 +171,9 @@ public class NewCareerScreen implements Screen {
         // SET-PRESET (D48): a new career starts on Historical, with the rows it sets
         choices.preset(RealismPreset.DEFAULT);
         RealismPreset.DEFAULT.apply();
+        // E06-PLUMB: the match engine of the world (the producer's default, or ECS when Settings already plays it)
+        choices.ecsEngine(MatchEngine.ECS.equals(WorldOptions.engineOf(WorldOptions.ECS_BY_DEFAULT,
+                MatchEngines.selectedId())));
 
         // Esc = Back, Enter = Next (not while a dialog is open: it has its own keys)
         stage.addListener(new InputListener() {
@@ -554,6 +558,16 @@ public class NewCareerScreen implements Screen {
         Label inflationHint = new Label(text("inflation_hint"), skin.smallDimStyle);
         inflationHint.setWrap(true);
         shareWidth(content.add(inflationHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // E06-PLUMB: the match engine of the world, fixed for the save (the instant result is the fallback)
+        content.add(caption("newcareer_engine")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
+        ShellChoice engineChoice = skin.segmented(new String[] { text("match_engine_classic"), text("match_engine_new") },
+                choices.ecsEngine() ? 1 : 0, this::pickEngine);
+        engineChoice.setName("engine-choice");
+        content.add(engineChoice).left().row();
+        Label engineHint = new Label(text("newcareer_engine_hint"), skin.smallDimStyle);
+        engineHint.setName("engine-hint");
+        engineHint.setWrap(true);
+        shareWidth(content.add(engineHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
         // NG-WORLD (DIV-02): the world seed, drawn by default, rolled by the dice or typed to replay a world
         content.add(caption("newcareer_seed")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         VisTable seedRow = new VisTable();
@@ -585,6 +599,14 @@ public class NewCareerScreen implements Screen {
         Inflation.select(Inflation.MODES[index]);
         choices.preset(RealismPreset.afterHandChange());
         showPreset();
+    }
+
+    /** E06-PLUMB: the world's match engine picked (0 = the instant result, 1 = the ECS engine) */
+    void pickEngine(int index) {
+        choices.ecsEngine(index == 1);
+        if (summary != null) {
+            refresh();
+        }
     }
 
     private void showPreset() {
@@ -855,9 +877,14 @@ public class NewCareerScreen implements Screen {
             summary.add(new Label(text("newcareer_sum_badge_inflation"), skin.smallAccentStyle)).colspan(2).left().row();
         }
         // TODO(post-1.0): badge divergence and institution backing here (WorldOptions)
-        if (WorldOptions.nonDefaultEngine(MatchEngines.selectedId())) {
-            summaryRow("newcareer_sum_engine", text("match_engine_new"));
-            summary.add(new Label(text("newcareer_sum_badge_engine"), skin.smallAccentStyle)).colspan(2).left().row();
+        // E06-PLUMB: the world's engine, badged when it is not the default one (like the Realism preset)
+        String engineId = WorldOptions.engineOf(choices.ecsEngine(), MatchEngines.selectedId());
+        if (WorldOptions.nonDefaultEngine(engineId)) {
+            summaryRow("newcareer_sum_engine",
+                    text(MatchEngine.ECS.equals(engineId) ? "match_engine_new" : "match_engine_classic"));
+            Label badge = new Label(text("newcareer_sum_badge_engine"), skin.smallAccentStyle);
+            badge.setName("engine-badge");
+            summary.add(badge).colspan(2).left().row();
         }
         // NG-WORLD (DIV-02): the world seed; a typed one is a non-default choice
         summaryRow("newcareer_sum_seed", choices.seed() != null ? Long.toString(choices.seed()) : null);
