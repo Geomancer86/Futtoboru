@@ -2307,5 +2307,97 @@
       "https://en.wikipedia.org/wiki/2021_Copa_Am%C3%A9rica_final"
     ],
     "notes": "R-307: Argentina 1-0 Brazil at Estádio do Maracanã, Rio de Janeiro, 10 July 2021 (21:00 UTC-3). Goal: Ángel Di María 22'. Attendance 7,800 in the match details (6,500 in the infobox; capacity limited to 10% for guests with a negative COVID-19 test); referee Esteban Ostojich (Uruguay), assistants Carlos Barreiro and Martín Soppi, fourth official Diego Haro (Peru), fifth official José Antelo (Bolivia), VAR Andrés Cunha, assistant VARs Daniel Fedorczuk, Alexander Guzmán and Jhon Ospina. Cards: Argentina Paredes 33', Lo Celso 51', De Paul 68', Otamendi 81', Montiel 89'; Brazil Fred 3', Lodi 70', Paquetá 72', Marquinhos 82'. Argentina XI (coach Lionel Scaloni): Emiliano Martínez; Gonzalo Montiel; Cristian Romero (off 79'); Nicolás Otamendi; Marcos Acuña; Rodrigo De Paul; Leandro Paredes (off 54'); Giovani Lo Celso (off 63'); Lionel Messi (captain); Lautaro Martínez (off 79'); Ángel Di María (off 79'); substitutes: Guido Rodríguez (on 54' for Paredes); Nicolás Tagliafico (on 63' for Lo Celso); Germán Pezzella (on 79' for Romero); Nicolás González (on 79' for Di María); Exequiel Palacios (on 79' for Lautaro Martínez). Brazil XI (coach Tite): Ederson; Danilo; Marquinhos; Thiago Silva (captain); Renan Lodi (off 76'); Casemiro; Fred (off 46'); Richarlison; Lucas Paquetá (off 76'); Everton (off 63'); Neymar; substitutes: Roberto Firmino (on 46' for Fred); Vinícius Júnior (on 63' for Everton); Emerson Royal (on 76' for Lodi); Gabriel Barbosa (on 76' for Paquetá)."
+  },
+  {
+    "id": "press-20191231-flamengo-champions-campeonato-brasileiro-2019",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-12-31",
+    "effective": "2019-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20191231-flamengo-champions-campeonato-brasileiro-2019",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-307: Flamengo won the 2019 Campeonato Brasileiro Série A (runners-up Santos). Libertadores 2020: Flamengo, Santos, Palmeiras, Grêmio, Athletico Paranaense, São Paulo; Sul-Americana 2020: Internacional, Corinthians, Fortaleza, Goiás, Bahia, Vasco da Gama; relegated: Cruzeiro, CSA, Chapecoense, Avaí. The title was decided four rounds before the end, after Palmeiras lost 2-1 to Grêmio in São Paulo (no exact date printed; the event date is a year placeholder). Final table (Pts, P, W, D, L, GF-GA) recomputed in code (W+D+L = P, points = 3W+D, sum GF = sum GA, sum W = sum L): 1 Flamengo 90 (38, 28-6-4, 86-37); 2 Santos 74 (38, 22-8-8, 60-33); 3 Palmeiras 74 (38, 21-11-6, 61-32); 4 Grêmio 65 (38, 19-8-11, 64-39); 5 Athletico Paranaense 64 (38, 18-10-10, 51-32); 6 São Paulo 63 (38, 17-12-9, 39-30); 7 Internacional 57 (38, 16-9-13, 44-39); 8 Corinthians 56 (38, 14-14-10, 42-34); 9 Fortaleza 53 (38, 15-8-15, 50-49); 10 Goiás 52 (38, 15-7-16, 46-64); 11 Bahia 49 (38, 12-13-13, 44-43); 12 Vasco da Gama 49 (38, 12-13-13, 39-45); 13 Atlético Mineiro 48 (38, 13-9-16, 45-49); 14 Fluminense 46 (38, 12-10-16, 38-46); 15 Botafogo 43 (38, 13-4-21, 31-45); 16 Ceará 39 (38, 10-9-19, 36-41); 17 Cruzeiro 36 (38, 7-15-16, 27-46); 18 CSA 32 (38, 8-8-22, 24-58); 19 Chapecoense 32 (38, 7-11-20, 31-52); 20 Avaí 20 (38, 3-11-24, 18-62). Checks passed."
+  },
+  {
+    "id": "press-20210225-flamengo-champions-campeonato-brasileiro-2020",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-02-25",
+    "effective": "2021-02-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210225-flamengo-champions-campeonato-brasileiro-2020",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-307: Flamengo won the 2020 Campeonato Brasileiro Série A (runners-up Internacional); relegated: Vasco da Gama, Goiás, Coritiba, Botafogo. The competition was interrupted by the pandemic (the page prints 'houve a paralisação de todos os torneios esportivos', no date), the restart was decided on 9 July and the competition started on 8 August (planned 2 May); the competition period is printed as 8 August 2020 to 25 February 2021, the date used here (no exact title day printed). Final table (Pts, P, W, D, L, GF-GA) recomputed in code (W+D+L = P, points = 3W+D, sum GF = sum GA, sum W = sum L): 1 Flamengo 71 (38, 21-8-9, 68-48); 2 Internacional 70 (38, 20-10-8, 61-35); 3 Atlético Mineiro 68 (38, 20-8-10, 64-45); 4 São Paulo 66 (38, 18-12-8, 59-41); 5 Fluminense 64 (38, 18-10-10, 55-42); 6 Grêmio 59 (38, 14-17-7, 53-40); 7 Palmeiras 58 (38, 15-13-10, 51-37); 8 Santos 54 (38, 14-12-12, 52-51); 9 Athletico Paranaense 53 (38, 15-8-15, 38-36); 10 Red Bull Bragantino 53 (38, 13-14-11, 50-40); 11 Ceará 52 (38, 14-10-14, 54-51); 12 Corinthians 51 (38, 13-12-13, 45-45); 13 Atlético Goianiense 50 (38, 12-14-12, 40-45); 14 Bahia 44 (38, 12-8-18, 48-59); 15 Sport 42 (38, 12-6-20, 31-50); 16 Fortaleza 41 (38, 10-11-17, 34-44); 17 Vasco da Gama 41 (38, 10-11-17, 37-56); 18 Goiás 37 (38, 9-10-19, 41-63); 19 Coritiba 31 (38, 7-10-21, 31-54); 20 Botafogo 27 (38, 5-12-21, 32-62). Checks passed."
+  },
+  {
+    "id": "press-20211231-atletico-mineiro-champions-campeonato-brasileiro-2021",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-12-31",
+    "effective": "2021-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20211231-atletico-mineiro-champions-campeonato-brasileiro-2021",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-307: Atlético Mineiro won the 2021 Campeonato Brasileiro Série A (runners-up Flamengo); relegated: Grêmio, Bahia, Sport, Chapecoense. The title was clinched two rounds before the end with a 3-2 comeback win over Bahia at the Fonte Nova in a delayed 32nd-round match (no exact date printed; the event date is a year placeholder). Final table (Pts, P, W, D, L, GF-GA) recomputed in code (W+D+L = P, points = 3W+D, sum GF = sum GA, sum W = sum L): 1 Atlético Mineiro 84 (38, 26-6-6, 67-34); 2 Flamengo 71 (38, 21-8-9, 69-36); 3 Palmeiras 66 (38, 20-6-12, 58-43); 4 Fortaleza 58 (38, 17-7-14, 44-45); 5 Corinthians 57 (38, 15-12-11, 40-36); 6 Red Bull Bragantino 56 (38, 14-14-10, 55-46); 7 Fluminense 54 (38, 15-9-14, 38-38); 8 América Mineiro 53 (38, 13-14-11, 41-37); 9 Atlético Goianiense 53 (38, 13-14-11, 33-36); 10 Santos 50 (38, 12-14-12, 35-40); 11 Ceará 50 (38, 11-17-10, 39-38); 12 Internacional 48 (38, 12-12-14, 44-42); 13 São Paulo 48 (38, 11-15-12, 31-39); 14 Athletico Paranaense 47 (38, 13-8-17, 41-45); 15 Cuiabá 47 (38, 10-17-11, 34-37); 16 Juventude 46 (38, 11-13-14, 36-44); 17 Grêmio 43 (38, 12-7-19, 44-51); 18 Bahia 43 (38, 11-10-17, 42-51); 19 Sport 38 (38, 9-11-18, 24-37); 20 Chapecoense 15 (38, 1-12-25, 27-67). Checks passed."
+  },
+  {
+    "id": "press-20221231-palmeiras-champions-campeonato-brasileiro-2022",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-12-31",
+    "effective": "2022-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20221231-palmeiras-champions-campeonato-brasileiro-2022",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_S%C3%A9rie_A"
+    ],
+    "notes": "R-307: Palmeiras won the 2022 Campeonato Brasileiro Série A (runners-up Internacional); relegated: Ceará, Atlético Goianiense, Avaí, Juventude. The title was decided in the 35th round (no calendar date printed; the event date is a year placeholder). Final table (Pts, P, W, D, L, GF-GA) recomputed in code (W+D+L = P, points = 3W+D, sum GF = sum GA, sum W = sum L): 1 Palmeiras 81 (38, 23-12-3, 66-27); 2 Internacional 73 (38, 20-13-5, 58-31); 3 Fluminense 70 (38, 21-7-10, 63-41); 4 Corinthians 65 (38, 18-11-9, 44-36); 5 Flamengo 62 (38, 18-8-12, 60-39); 6 Athletico Paranaense 58 (38, 16-10-12, 48-48); 7 Atlético Mineiro 58 (38, 15-13-10, 45-37); 8 Fortaleza 55 (38, 15-10-13, 46-39); 9 São Paulo 54 (38, 13-15-10, 55-42); 10 América Mineiro 53 (38, 15-8-15, 40-40); 11 Botafogo 53 (38, 15-8-15, 41-43); 12 Santos 47 (38, 12-11-15, 44-41); 13 Goiás 46 (38, 11-13-14, 40-53); 14 Red Bull Bragantino 44 (38, 11-11-16, 49-59); 15 Coritiba 42 (38, 12-6-20, 39-60); 16 Cuiabá 41 (38, 10-11-17, 31-42); 17 Ceará 37 (38, 7-16-15, 34-41); 18 Atlético Goianiense 36 (38, 8-12-18, 39-57); 19 Avaí 35 (38, 9-8-21, 34-60); 20 Juventude 22 (38, 3-13-22, 29-69). Checks passed."
   }
 ]
