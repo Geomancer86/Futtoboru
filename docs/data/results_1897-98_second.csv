@@ -1,4 +1,132 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
+1897-09-01,ardwick,gainsborough-trinity,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-09-01,royal-arsenal,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1897-09-04,burton-swifts,small-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-09-04,darwen,ardwick,2,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-09-04,newcastle-united,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-09-04,newton-heath,lincoln-city,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1897-09-06,burnley,royal-arsenal,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1897-09-11,burton-swifts,newton-heath,0,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1897-09-11,ardwick,loughborough,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-09-11,small-heath,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-09-11,walsall,newcastle-united,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-09-11,royal-arsenal,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1897-09-18,blackpool,ardwick,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-09-18,loughborough,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-09-18,newcastle-united,burton-swifts,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-09-18,newton-heath,luton-town,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1897-09-18,royal-arsenal,gainsborough-trinity,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1897-09-25,blackpool,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1897-09-25,lincoln-city,newcastle-united,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-09-25,ardwick,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-09-25,small-heath,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-10-02,burnley,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-10-02,darwen,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-10-02,loughborough,ardwick,0,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-10-02,luton-town,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1897-10-02,newton-heath,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1897-10-09,ardwick,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-10-09,newcastle-united,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-10-09,small-heath,gainsborough-trinity,4,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-10-09,royal-arsenal,luton-town,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1897-10-16,blackpool,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-10-16,newton-heath,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-10-16,royal-arsenal,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-10-23,ardwick,darwen,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-10-23,newcastle-united,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-10-23,small-heath,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-10-23,royal-arsenal,leicester-fosse,0,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1897-10-30,burnley,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-10-30,newton-heath,walsall,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1897-11-06,grimsby-town,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-11-06,lincoln-city,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1897-11-06,small-heath,loughborough,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-11-06,walsall,royal-arsenal,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1897-11-13,grimsby-town,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-11-13,newton-heath,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-11-13,royal-arsenal,walsall,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1897-11-20,leicester-fosse,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1897-11-20,ardwick,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-11-27,newcastle-united,small-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-11-27,newton-heath,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1897-11-27,royal-arsenal,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1897-12-04,gainsborough-trinity,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-12-04,leicester-fosse,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1897-12-04,small-heath,walsall,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-12-11,ardwick,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-12-11,walsall,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1897-12-18,burton-swifts,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-12-18,grimsby-town,ardwick,3,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-12-18,loughborough,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1897-12-18,walsall,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-12-25,blackpool,newcastle-united,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-12-25,ardwick,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1897-12-25,small-heath,darwen,5,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1897-12-27,gainsborough-trinity,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1897-12-27,lincoln-city,royal-arsenal,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1897-12-27,newcastle-united,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1897-12-27,small-heath,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-01-01,blackpool,royal-arsenal,3,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1898-01-01,luton-town,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-01-01,newcastle-united,walsall,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1898-01-01,newton-heath,burton-swifts,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1898-01-03,ardwick,walsall,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-01-03,newcastle-united,loughborough,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1898-01-08,ardwick,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-01-08,small-heath,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1898-01-08,royal-arsenal,newton-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1898-01-12,newton-heath,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1898-01-15,burton-swifts,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1898-01-15,lincoln-city,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1898-01-15,newcastle-united,darwen,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1898-01-15,newton-heath,blackpool,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1898-01-15,walsall,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-01-22,newcastle-united,leicester-fosse,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1898-01-24,ardwick,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-01-29,small-heath,blackpool,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1898-02-05,burnley,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1898-02-05,royal-arsenal,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-02-12,grimsby-town,royal-arsenal,1,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1898-02-12,small-heath,luton-town,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1898-02-19,gainsborough-trinity,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1898-02-19,luton-town,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1898-02-26,gainsborough-trinity,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-02-26,newcastle-united,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1898-02-26,newton-heath,royal-arsenal,5,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1898-03-05,darwen,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1898-03-05,royal-arsenal,small-heath,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1898-03-07,burnley,newton-heath,6,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1898-03-12,darwen,royal-arsenal,1,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1898-03-12,small-heath,grimsby-town,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1898-03-16,newcastle-united,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-03-19,darwen,newton-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1898-03-19,lincoln-city,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-03-19,royal-arsenal,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1898-03-21,luton-town,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1898-03-26,gainsborough-trinity,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1898-03-26,leicester-fosse,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1898-03-26,ardwick,luton-town,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-03-26,newcastle-united,grimsby-town,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1898-03-29,newton-heath,loughborough,5,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1898-03-30,ardwick,blackpool,3,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-04-02,grimsby-town,newton-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1898-04-02,leicester-fosse,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-04-02,luton-town,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1898-04-02,newcastle-united,gainsborough-trinity,5,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1898-04-02,royal-arsenal,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1898-04-08,newton-heath,gainsborough-trinity,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1898-04-09,burton-swifts,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-04-09,leicester-fosse,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1898-04-09,newton-heath,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1898-04-11,loughborough,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season
+1898-04-11,ardwick,small-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-04-11,royal-arsenal,burton-swifts,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season
+1898-04-12,small-heath,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1898-04-16,loughborough,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1898-04-16,ardwick,burton-swifts,9,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Manchester_City_F.C._season
+1898-04-16,small-heath,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
+1898-04-23,newton-heath,darwen,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Newton_Heath_F.C._season
+1898-04-23,small-heath,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League ; date https://en.wikipedia.org/wiki/1897%E2%80%9398_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season
 ,blackpool,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,blackpool,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,blackpool,darwen,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -8,12 +136,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,blackpool,lincoln-city,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,blackpool,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,blackpool,luton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,blackpool,ardwick,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,blackpool,newcastle-united,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,blackpool,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,blackpool,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,blackpool,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,blackpool,royal-arsenal,3,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,burnley,blackpool,5,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,burnley,burton-swifts,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,burnley,darwen,6,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -23,12 +146,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,burnley,lincoln-city,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,burnley,loughborough,9,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,burnley,luton-town,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,ardwick,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,newton-heath,6,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,small-heath,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,burnley,walsall,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burnley,royal-arsenal,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,burton-swifts,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,burton-swifts,burnley,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,burton-swifts,darwen,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -38,12 +156,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,burton-swifts,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,burton-swifts,loughborough,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,burton-swifts,luton-town,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,newton-heath,0,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,small-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,burton-swifts,walsall,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,burton-swifts,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,darwen,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,darwen,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,darwen,burton-swifts,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -53,12 +166,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,darwen,lincoln-city,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,darwen,loughborough,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,darwen,luton-town,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,ardwick,2,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,newton-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,darwen,walsall,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,darwen,royal-arsenal,1,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,gainsborough-trinity,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,gainsborough-trinity,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,gainsborough-trinity,burton-swifts,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -68,12 +176,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,gainsborough-trinity,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,gainsborough-trinity,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,gainsborough-trinity,luton-town,3,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,gainsborough-trinity,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,gainsborough-trinity,royal-arsenal,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,grimsby-town,blackpool,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,grimsby-town,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,grimsby-town,burton-swifts,7,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -83,12 +186,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,grimsby-town,lincoln-city,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,grimsby-town,loughborough,7,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,grimsby-town,luton-town,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,ardwick,3,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,newton-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,grimsby-town,walsall,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,grimsby-town,royal-arsenal,1,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,leicester-fosse,blackpool,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,leicester-fosse,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,leicester-fosse,burton-swifts,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -98,12 +196,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,leicester-fosse,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,leicester-fosse,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,leicester-fosse,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,leicester-fosse,walsall,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,leicester-fosse,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,lincoln-city,blackpool,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,lincoln-city,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,lincoln-city,burton-swifts,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -113,12 +206,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,lincoln-city,leicester-fosse,1,4,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,lincoln-city,loughborough,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,lincoln-city,luton-town,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,lincoln-city,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,lincoln-city,newcastle-united,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,lincoln-city,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,lincoln-city,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,lincoln-city,walsall,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,lincoln-city,royal-arsenal,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,loughborough,blackpool,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,loughborough,burnley,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,loughborough,burton-swifts,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -128,12 +216,7 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,loughborough,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,loughborough,lincoln-city,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,loughborough,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,ardwick,0,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,newton-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,loughborough,walsall,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,loughborough,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,luton-town,blackpool,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,luton-town,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,luton-town,burton-swifts,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -143,72 +226,8 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,luton-town,leicester-fosse,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,luton-town,lincoln-city,9,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,luton-town,loughborough,7,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,luton-town,walsall,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,luton-town,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,blackpool,3,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,burton-swifts,9,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,darwen,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,gainsborough-trinity,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,loughborough,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,luton-town,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,small-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,walsall,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,ardwick,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,blackpool,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,burton-swifts,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,darwen,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,gainsborough-trinity,5,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,grimsby-town,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,leicester-fosse,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,lincoln-city,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,loughborough,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,newcastle-united,luton-town,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,small-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,walsall,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newcastle-united,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,blackpool,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,burton-swifts,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,darwen,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,gainsborough-trinity,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,lincoln-city,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,loughborough,5,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,luton-town,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,newcastle-united,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,walsall,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,newton-heath,royal-arsenal,5,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,blackpool,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,darwen,5,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,gainsborough-trinity,4,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,grimsby-town,0,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,loughborough,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,luton-town,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,ardwick,0,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,newton-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,walsall,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,small-heath,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,walsall,blackpool,6,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,walsall,burnley,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,walsall,burton-swifts,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
@@ -219,23 +238,4 @@ date,home_id,away_id,home_goals,away_goals,attendance,source
 ,walsall,lincoln-city,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,walsall,loughborough,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,walsall,luton-town,5,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,newcastle-united,2,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,walsall,royal-arsenal,3,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,blackpool,2,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,burton-swifts,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
 ,royal-arsenal,darwen,3,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,gainsborough-trinity,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,leicester-fosse,0,3,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,lincoln-city,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,loughborough,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,luton-town,3,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,ardwick,2,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,newton-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,small-heath,4,2,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League
-,royal-arsenal,walsall,4,0,,SRC:https://en.wikipedia.org/wiki/1897%E2%80%9398_Football_League

@@ -1,211 +1,211 @@
 date,home_id,away_id,home_goals,away_goals,attendance,source
-,ardwick,burslem-port-vale,8,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,ardwick,burton-swifts,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,ardwick,crewe-alexandra,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,ardwick,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,ardwick,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,ardwick,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,ardwick,middlesbrough-ironopolis,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-09-02,burslem-port-vale,ardwick,4,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-09-02,middlesbrough-ironopolis,liverpool,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1893-09-02,walsall,small-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-09-02,royal-arsenal,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1893-09-02,crewe-alexandra,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-09-04,small-heath,rotherham-town,4,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-09-09,liverpool,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1893-09-09,notts-county,royal-arsenal,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-09-09,small-heath,burton-swifts,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-09-09,walsall,burslem-port-vale,0,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-09-09,ardwick,middlesbrough-ironopolis,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-09-11,royal-arsenal,walsall,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1893-09-11,ardwick,burton-swifts,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-09-11,northwich-victoria,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-09-16,ardwick,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-09-16,burslem-port-vale,crewe-alexandra,4,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-09-16,small-heath,walsall,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-09-16,rotherham-town,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-09-18,burslem-port-vale,middlesbrough-ironopolis,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-09-20,burton-swifts,ardwick,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-09-23,burton-swifts,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1893-09-23,liverpool,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-09-23,northwich-victoria,burslem-port-vale,1,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-09-23,middlesbrough-ironopolis,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-09-25,burslem-port-vale,small-heath,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-09-25,royal-arsenal,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1893-09-30,ardwick,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-09-30,burslem-port-vale,northwich-victoria,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-09-30,newcastle-united,royal-arsenal,6,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1893-09-30,notts-county,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-10-05,notts-county,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-10-07,ardwick,burslem-port-vale,8,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-10-07,lincoln-city,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1893-10-07,liverpool,middlesbrough-ironopolis,6,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1893-10-07,small-heath,grimsby-town,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-10-14,notts-county,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-10-14,small-heath,liverpool,3,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-10-21,burslem-port-vale,rotherham-town,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-10-21,burton-swifts,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1893-10-21,small-heath,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-10-21,grimsby-town,notts-county,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-10-26,notts-county,burslem-port-vale,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-10-28,newcastle-united,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-10-28,rotherham-town,burslem-port-vale,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-10-28,royal-arsenal,liverpool,0,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1893-10-28,ardwick,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-11-04,liverpool,newcastle-united,5,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1893-11-04,notts-county,middlesbrough-ironopolis,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-11-11,lincoln-city,small-heath,2,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-11-11,walsall,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1893-11-11,royal-arsenal,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-11-13,royal-arsenal,rotherham-town,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1893-11-16,notts-county,lincoln-city,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-11-18,burton-swifts,royal-arsenal,6,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1893-11-18,liverpool,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-11-18,northwich-victoria,newcastle-united,5,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1893-11-18,ardwick,walsall,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-11-23,notts-county,northwich-victoria,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-11-25,burslem-port-vale,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-11-25,middlesbrough-ironopolis,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-11-25,newcastle-united,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1893-11-30,notts-county,burton-swifts,6,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-12-02,grimsby-town,burslem-port-vale,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-12-02,liverpool,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-12-02,small-heath,northwich-victoria,8,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-12-04,burslem-port-vale,grimsby-town,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-12-06,small-heath,crewe-alexandra,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-12-09,burton-swifts,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-12-09,crewe-alexandra,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-12-09,liverpool,walsall,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1893-12-09,newcastle-united,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-12-09,northwich-victoria,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1893-12-09,ardwick,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-12-16,burslem-port-vale,burton-swifts,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-12-16,small-heath,newcastle-united,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-12-16,middlesbrough-ironopolis,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1893-12-23,small-heath,middlesbrough-ironopolis,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-12-25,middlesbrough-ironopolis,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1893-12-25,royal-arsenal,burslem-port-vale,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-12-26,grimsby-town,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1893-12-26,walsall,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1893-12-26,ardwick,rotherham-town,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-12-27,crewe-alexandra,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1893-12-28,crewe-alexandra,liverpool,0,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1893-12-30,ardwick,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1893-12-30,liverpool,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1893-12-30,newcastle-united,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1893-12-30,small-heath,lincoln-city,6,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1893-12-30,burton-swifts,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1894-01-01,liverpool,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1894-01-01,middlesbrough-ironopolis,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1894-01-01,newcastle-united,lincoln-city,5,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1894-01-02,newcastle-united,middlesbrough-ironopolis,7,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1894-01-06,burslem-port-vale,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1894-01-06,newcastle-united,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1894-01-06,northwich-victoria,small-heath,0,7,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1894-01-06,rotherham-town,liverpool,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1894-01-11,notts-county,rotherham-town,4,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1894-01-13,burton-swifts,burslem-port-vale,5,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1894-01-13,crewe-alexandra,small-heath,3,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1894-01-13,liverpool,rotherham-town,5,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1894-01-13,newcastle-united,northwich-victoria,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1894-01-13,grimsby-town,ardwick,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1894-01-20,rotherham-town,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1894-01-20,notts-county,walsall,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1894-01-27,ardwick,northwich-victoria,4,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1894-02-03,burslem-port-vale,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1894-02-03,lincoln-city,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1894-02-03,liverpool,northwich-victoria,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1894-02-03,notts-county,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1894-02-06,rotherham-town,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1894-02-10,burslem-port-vale,walsall,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1894-02-10,royal-arsenal,crewe-alexandra,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1894-02-10,northwich-victoria,ardwick,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1894-02-12,walsall,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1894-02-17,newcastle-united,rotherham-town,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1894-02-17,royal-arsenal,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1894-02-17,notts-county,crewe-alexandra,9,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1894-02-24,lincoln-city,burslem-port-vale,2,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1894-02-24,middlesbrough-ironopolis,royal-arsenal,3,6,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1894-02-24,newcastle-united,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1894-02-24,crewe-alexandra,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1894-03-03,crewe-alexandra,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1894-03-03,grimsby-town,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1894-03-03,liverpool,burton-swifts,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1894-03-10,burslem-port-vale,lincoln-city,5,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1894-03-10,newcastle-united,walsall,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1894-03-10,royal-arsenal,middlesbrough-ironopolis,1,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1894-03-12,walsall,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1894-03-15,notts-county,ardwick,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1894-03-17,lincoln-city,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1894-03-17,small-heath,ardwick,10,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1894-03-23,newcastle-united,crewe-alexandra,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1894-03-23,rotherham-town,small-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1894-03-23,royal-arsenal,northwich-victoria,6,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1894-03-23,lincoln-city,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1894-03-24,grimsby-town,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1894-03-24,liverpool,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1894-03-24,newcastle-united,burton-swifts,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season
+1894-03-24,small-heath,burslem-port-vale,6,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1894-03-24,royal-arsenal,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1894-03-24,lincoln-city,ardwick,6,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1894-03-26,rotherham-town,ardwick,1,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1894-03-28,northwich-victoria,liverpool,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1894-03-31,grimsby-town,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season
+1894-03-31,royal-arsenal,small-heath,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season
+1894-03-31,ardwick,lincoln-city,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1894-04-07,burslem-port-vale,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1894-04-07,small-heath,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season
+1894-04-07,ardwick,crewe-alexandra,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
+1894-04-14,liverpool,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season ; https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season
+1894-04-14,royal-arsenal,burton-swifts,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season
+1894-04-14,walsall,ardwick,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League ; date https://en.wikipedia.org/wiki/1893%E2%80%9394_Ardwick_A.F.C._season
 ,ardwick,newcastle-united,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,ardwick,northwich-victoria,4,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,ardwick,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,ardwick,rotherham-town,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,ardwick,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,ardwick,walsall,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,ardwick,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,ardwick,4,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,burton-swifts,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,crewe-alexandra,4,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,grimsby-town,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,lincoln-city,5,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,middlesbrough-ironopolis,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,northwich-victoria,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,notts-county,1,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,rotherham-town,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,small-heath,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,walsall,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burslem-port-vale,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burton-swifts,ardwick,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burton-swifts,burslem-port-vale,5,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,burton-swifts,crewe-alexandra,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,burton-swifts,grimsby-town,0,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,burton-swifts,lincoln-city,1,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burton-swifts,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,burton-swifts,middlesbrough-ironopolis,7,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burton-swifts,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,burton-swifts,northwich-victoria,6,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burton-swifts,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,burton-swifts,rotherham-town,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burton-swifts,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,burton-swifts,walsall,8,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,burton-swifts,royal-arsenal,6,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,burslem-port-vale,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,crewe-alexandra,burton-swifts,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,crewe-alexandra,grimsby-town,3,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,crewe-alexandra,lincoln-city,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,liverpool,0,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,crewe-alexandra,middlesbrough-ironopolis,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,crewe-alexandra,northwich-victoria,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,crewe-alexandra,rotherham-town,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,small-heath,3,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,crewe-alexandra,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,crewe-alexandra,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,ardwick,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,burslem-port-vale,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,grimsby-town,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,grimsby-town,crewe-alexandra,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,grimsby-town,lincoln-city,2,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,liverpool,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,grimsby-town,middlesbrough-ironopolis,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,grimsby-town,northwich-victoria,7,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,notts-county,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,grimsby-town,rotherham-town,7,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,grimsby-town,walsall,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,grimsby-town,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,ardwick,6,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,burslem-port-vale,2,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,lincoln-city,burton-swifts,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,lincoln-city,crewe-alexandra,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,lincoln-city,grimsby-town,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,lincoln-city,middlesbrough-ironopolis,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,lincoln-city,northwich-victoria,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,lincoln-city,rotherham-town,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,small-heath,2,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,lincoln-city,walsall,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,lincoln-city,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,burton-swifts,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,middlesbrough-ironopolis,6,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,newcastle-united,5,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,northwich-victoria,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,rotherham-town,5,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,walsall,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,liverpool,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,burslem-port-vale,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,middlesbrough-ironopolis,burton-swifts,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,middlesbrough-ironopolis,crewe-alexandra,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,middlesbrough-ironopolis,grimsby-town,2,6,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,middlesbrough-ironopolis,lincoln-city,0,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,liverpool,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,middlesbrough-ironopolis,northwich-victoria,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,middlesbrough-ironopolis,rotherham-town,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,middlesbrough-ironopolis,walsall,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,middlesbrough-ironopolis,royal-arsenal,3,6,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,burslem-port-vale,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,burton-swifts,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,crewe-alexandra,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,grimsby-town,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,lincoln-city,5,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,middlesbrough-ironopolis,7,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,northwich-victoria,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,rotherham-town,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,small-heath,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,walsall,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,newcastle-united,royal-arsenal,6,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,ardwick,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,burslem-port-vale,1,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,northwich-victoria,burton-swifts,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,northwich-victoria,crewe-alexandra,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,northwich-victoria,grimsby-town,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,northwich-victoria,lincoln-city,0,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,liverpool,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,northwich-victoria,middlesbrough-ironopolis,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,newcastle-united,5,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,northwich-victoria,rotherham-town,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,small-heath,0,7,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,northwich-victoria,walsall,1,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,northwich-victoria,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,ardwick,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,burslem-port-vale,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,burton-swifts,6,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,crewe-alexandra,9,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,lincoln-city,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,middlesbrough-ironopolis,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,newcastle-united,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,northwich-victoria,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,rotherham-town,4,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,walsall,2,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,notts-county,royal-arsenal,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,ardwick,1,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,burslem-port-vale,0,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,rotherham-town,burton-swifts,2,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,rotherham-town,crewe-alexandra,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,rotherham-town,grimsby-town,4,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,rotherham-town,lincoln-city,2,8,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,liverpool,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,rotherham-town,middlesbrough-ironopolis,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,rotherham-town,northwich-victoria,5,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,notts-county,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,small-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,rotherham-town,walsall,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,rotherham-town,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,ardwick,10,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,burslem-port-vale,6,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,burton-swifts,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,crewe-alexandra,6,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,grimsby-town,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,lincoln-city,6,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,liverpool,3,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,middlesbrough-ironopolis,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,newcastle-united,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,northwich-victoria,8,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,notts-county,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,rotherham-town,4,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,walsall,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,small-heath,royal-arsenal,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,ardwick,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,burslem-port-vale,0,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,walsall,burton-swifts,3,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,walsall,crewe-alexandra,5,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,walsall,grimsby-town,5,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,walsall,lincoln-city,5,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,walsall,middlesbrough-ironopolis,1,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,walsall,northwich-victoria,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,notts-county,2,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
 ,walsall,rotherham-town,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,small-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,walsall,royal-arsenal,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,burslem-port-vale,4,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,burton-swifts,0,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,crewe-alexandra,3,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,lincoln-city,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,liverpool,0,5,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,middlesbrough-ironopolis,1,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,northwich-victoria,6,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,notts-county,1,2,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,rotherham-town,3,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,small-heath,1,4,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
-,royal-arsenal,walsall,4,0,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
