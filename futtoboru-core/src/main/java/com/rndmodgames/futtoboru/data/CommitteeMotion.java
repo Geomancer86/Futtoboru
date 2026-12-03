@@ -30,6 +30,10 @@ public class CommitteeMotion implements Serializable {
     private Boolean passed;
     private Integer costPence;
     private List<MemberVote> votes = new ArrayList<>();
+    /** TR-4b: for a booking vote, the week's data id (null for the monthly motions and in older saves). */
+    private String detail;
+    /** TR-4b: for a booking vote, the cup tie it prepares for. */
+    private Long matchId;
 
     public CommitteeMotion() {
     }
@@ -72,6 +76,27 @@ public class CommitteeMotion implements Serializable {
 
     public void setCostPence(Integer costPence) {
         this.costPence = costPence;
+    }
+
+    public String getDetail() {
+        return detail;
+    }
+
+    public void setDetail(String detail) {
+        this.detail = detail;
+    }
+
+    public Long getMatchId() {
+        return matchId;
+    }
+
+    public void setMatchId(Long matchId) {
+        this.matchId = matchId;
+    }
+
+    /** @return true for a vote on a booking (not the one motion a month) */
+    public boolean isBooking() {
+        return detail != null;
     }
 
     public List<MemberVote> getVotes() {

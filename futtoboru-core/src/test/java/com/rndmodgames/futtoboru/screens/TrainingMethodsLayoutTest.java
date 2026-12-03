@@ -17,6 +17,7 @@ import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
+import com.rndmodgames.futtoboru.engine.training.AwayVenues;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingMethods;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
@@ -125,20 +126,86 @@ class TrainingMethodsLayoutTest extends SaveScreenHarness {
         mine.getScheduledMatches().add(tie);
         other.getScheduledMatches().add(tie);
         TrainingRules.Week week = rules().weeks().get(0);
+        Training.Quote quote = Training.quote(mine, week.id(), game.getGameDate(), rules());
         for (int[] size : BOTH) {
             openScreen(size[0], size[1]);
             open(GameScreenId.TRAINING);
             String shown = text(stage().getRoot());
-            String detail = LanguageModLoader.format("training_week_detail", week.days(),
-                    com.rndmodgames.futtoboru.engine.finances.Money.format(
-                            com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(Training.awayWagesPence(mine, week.days()))),
-                    "");
-            assertTrue(shown.contains(detail.substring(0, detail.indexOf("Risk"))), "days away and wages in the offer: " + shown);
+            String wages = com.rndmodgames.futtoboru.engine.finances.Money.format(
+                    com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(Training.awayWagesPence(mine, quote.days())));
+            assertTrue(shown.contains(quote.days() + " days away"), "days away in the offer: " + shown);
+            assertTrue(shown.contains(wages), "wages made good in the offer: " + shown);
             assertTrue(shown.contains(t("training_week_book")));
             assertSound("the offer at " + size[0] + "x" + size[1]);
         }
         pressAndFrame(buttons(t("training_week_book")).get(0));
-        SpecialWeekCheck.booked(mine, week);
+        if (AwayVenues.isFull(mine, tie, AwayVenues.tier(week.id()))) {
+            assertEquals(0, mine.getTraining().getWeeks().size(), "a full house books nothing");
+        } else {
+            SpecialWeekCheck.booked(mine, week);
+        }
+    }
+
+    @Test
+    void theWeekAwayOffersThreeVenuesWithTheirWhyAndTheCommitteeVoteAboveTheBand() {
+        Club mine = game.getCurrentClub();
+        mine.setClubBalance(new BigDecimal("9000"));
+        com.rndmodgames.futtoboru.data.ClubCommittee committee = com.rndmodgames.futtoboru.engine.committee.CommitteeManager
+                .ensure(game, mine, application.random());
+        committee.getMotions().clear();
+        committee.setConfidence(90);
+        for (com.rndmodgames.futtoboru.data.CommitteeMember m : committee.getMembers()) {
+            m.setGenerosity(1.0);
+        }
+        Club other = null;
+        for (Club c : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(game)) {
+            if (c != mine && other == null) {
+                other = c;
+            }
+        }
+        // a tie whose spa house has room, so the press books or is voted
+        Match tie = null;
+        long id = 9_410_001L;
+        while (tie == null) {
+            Match m = new Match();
+            m.setId(id++);
+            m.setHomeClubId(mine.getId());
+            m.setAwayClubId(other.getId());
+            m.setMatchType(Match.CUP_MATCH);
+            m.setMatchDateTime(game.getGameDate().toLocalDate().plusDays(8).atTime(15, 0));
+            m.setIsPlayed(false);
+            if (!AwayVenues.isFull(mine, m, AwayVenues.tier(AwayVenues.SPA))) {
+                tie = m;
+            }
+        }
+        mine.getScheduledMatches().add(tie);
+        other.getScheduledMatches().add(tie);
+        String band = com.rndmodgames.futtoboru.engine.finances.Money.format(
+                com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(AwayVenues.COMMITTEE_BAND_PENCE));
+        String voteLine = LanguageModLoader.format("training_week_vote", band, "x");
+        voteLine = voteLine.substring(0, voteLine.indexOf(" They lean") > 0 ? voteLine.indexOf(" They lean")
+                : voteLine.length() - 3);
+        for (int[] size : BOTH) {
+            openScreen(size[0], size[1]);
+            open(GameScreenId.TRAINING);
+            String shown = text(stage().getRoot());
+            assertEquals(3, buttons(t("training_week_book")).size(), "the inn, the seaside and the spa");
+            for (String w : new String[] { "country_retreat", "seaside", "spa" }) {
+                assertTrue(shown.contains(t("training_week_name_" + w)), w);
+                assertTrue(shown.contains(t("training_week_why_" + w)), "the why line of " + w);
+            }
+            assertTrue(shown.contains(t("training_travel_1")), "the travel day of the seaside and the spa");
+            assertTrue(shown.contains(t("training_gain_best")), "the spa's gain in words");
+            assertTrue(shown.contains(voteLine), "above the band it goes to the committee: " + shown);
+            assertSound("the venues at " + size[0] + "x" + size[1]);
+        }
+        pressAndFrame(buttons(t("training_week_book")).get(2));
+        assertEquals(1, mine.getTraining().getWeeks().size(), "the committee carried the spa");
+        assertEquals(AwayVenues.SPA, mine.getTraining().getWeeks().get(0).getWeek());
+        assertEquals(1, committee.getMotions().size(), "one vote, kept by name");
+        String after = text(stage().getRoot());
+        assertTrue(after.contains(mine.getTraining().getWeeks().get(0).getResort()), "the resort is named: " + after);
+        assertSound("after the booking");
     }
 
     /** the booking took the stay and the wages together */
