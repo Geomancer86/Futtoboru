@@ -131,6 +131,9 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
         } else if (type == Match.CUP_MATCH) {
             Competition cup = cupOf(game, match);
             competition = cup != null ? cup.getName() : null;
+            if (match.isTestMatch()) {
+                competition = com.rndmodgames.localization.LanguageModLoader.getValue("test_match_name"); // LG-1892f
+            }
             replay = isReplay(match);
             Match tie = replay ? matchById(game, match.getParentMatch1Id()) : match;
             if (tie == null) {

@@ -78,6 +78,16 @@ public class AuthorityManager {
         this.currentGame = game.getCurrentGame();
         this.fixtureGenerator = new LeagueFixtureGenerator(parent);
         this.reElection = new com.rndmodgames.futtoboru.engine.season.ReElectionManager(parent);
+        this.testMatches = new com.rndmodgames.futtoboru.engine.season.TestMatches(parent);
+        this.reElection.setTestMatchPlaces(testMatches::placesFor); // LG-1892f
+    }
+
+    /** LG-1892f: the test matches between the divisions (era league.testMatchPairs, default none). */
+    private final com.rndmodgames.futtoboru.engine.season.TestMatches testMatches;
+
+    /** @return the test matches (LG-1892f) */
+    public com.rndmodgames.futtoboru.engine.season.TestMatches getTestMatches() {
+        return testMatches;
     }
 
     /** G-08: the re-election vote after each League season the data's rule covers. */
@@ -171,8 +181,18 @@ public class AuthorityManager {
         // Check league completion and awards
         checkLeagueCompletion();
         
+        // LG-1892f: the test matches between the divisions, after both tables and before the meetings
+        testMatches.daily(currentGame.getGameDate());
+
         // G-08: annual meetings due today vote on League membership; then the next season can be generated
-        List<League> voted = reElection.holdDueMeetings(mainAuthority.getLeagues(), currentGame.getGameDate());
+        // (LG-1892f: not a division's while its test matches are undecided)
+        List<League> meeting = new ArrayList<>();
+        for (League league : mainAuthority.getLeagues()) {
+            if (!testMatches.blocks(league)) {
+                meeting.add(league);
+            }
+        }
+        List<League> voted = reElection.holdDueMeetings(meeting, currentGame.getGameDate());
         for (League league : voted) {
             checkAndGenerateNextSeasonForLeague(league);
         }
@@ -2073,7 +2093,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             for (League league : currentGame.getMainAuthority().getLeagues()) {
                 // G-08: never while a season is still being played (the 1889-90 season was generated on 1 January
                 // 1889 with the old clubs) or while its re-election waits for the annual meeting
-                if (league == null || league.isLapsed() || isSeasonRunning(league) || reElection.isPending(league)) {
+                if (league == null || league.isLapsed() || isSeasonRunning(league) || reElection.isPending(league)
+                        || testMatches.blocks(league)) { // LG-1892f
                     continue;
                 }
                 if (needsNextSeasonGeneration(league, currentDate)) {
@@ -2102,7 +2123,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         LocalDateTime currentDate = currentGame.getGameDate();
         if (currentDate == null) return;
         
-        if (!league.isLapsed() && !reElection.isPending(league) && needsNextSeasonGeneration(league, currentDate)) {
+        if (!league.isLapsed() && !reElection.isPending(league) && !testMatches.blocks(league) // LG-1892f
+                && needsNextSeasonGeneration(league, currentDate)) {
             Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Generating next season for " + league.getName() + " after completion");
             generateNextSeason(league, currentDate);
         }
