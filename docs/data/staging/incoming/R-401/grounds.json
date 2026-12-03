@@ -191,5 +191,15 @@
   ],
   "notes": "R-401: The page prints the years of use 1898 to 1988; capacity not printed. Coordinates not read.",
   "opened": 1898
+ },
+ {
+  "id": "stadion-bruehl-grenchen",
+  "name": "Stadion Brühl",
+  "description": "Stadion Brühl, Grenchen, Solothurn; home of FC Grenchen; capacity 10,964.",
+  "sources": [
+   "https://de.wikipedia.org/wiki/FC_Grenchen"
+  ],
+  "notes": "R-401: Opening year not printed. Coordinates not read.",
+  "capacity": 10964
  }
 ]

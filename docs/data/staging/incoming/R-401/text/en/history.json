@@ -354,6 +354,61 @@
     "https://en.wikipedia.org/wiki/Maidstone_United_F.C._(1897)",
     "https://en.wikipedia.org/wiki/1989%E2%80%9390_Football_League"
    ]
+  },
+  "fc-aris-bonnevoie": {
+   "hook": "Luxembourg champions three times in the 1960s and 70s.",
+   "history": [
+    "Aris Bonnevoie was founded in 1922 in Luxembourg City and won the National Division in 1963-64, 1965-66 and 1971-72, with the Luxembourg Cup in 1966-67.",
+    "In Europe it won 3 of 22 ties, with a 2-11 aggregate loss to Barcelona in the 1979-80 Cup Winners' Cup. It merged with CS Hollerich in 2001 into Alliance 01, which joined Spora and Union in 2005 to form Racing FC Union Luxembourg."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/FC_Aris_Bonnevoie",
+    "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+   ]
+  },
+  "rwd-molenbeek-1909": {
+   "hook": "The Brussels club that won the Belgian title in 1975.",
+   "history": [
+    "Racing White Daring Molenbeek began in 1909 as White Star Athletic Club, merged with Racing de Bruxelles in 1963 as Royal Racing White, and took the name R.W.D. Molenbeek in a July 1973 merger. Its nickname was Les Coalisés.",
+    "It won the Belgian First Division in 1974-75, lost the 1969 Belgian Cup final and reached the 1976-77 UEFA Cup semi-final. It played at the Edmond Machtens Stadium and was dissolved in 2002 after bankruptcy."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/R.W.D._Molenbeek_(1909)",
+    "https://en.wikipedia.org/wiki/1973%E2%80%9374_UEFA_Cup"
+   ]
+  },
+  "fc-grenchen": {
+   "hook": "The Swiss watch-town side, cup winners in 1959 and top-flight regulars to 1968.",
+   "history": [
+    "FC Grenchen was founded on 2 July 1906 in the watchmaking town of Grenchen and plays in blue and white. It won the Swiss Cup in 1959 and was Swiss runner-up in 1939, 1940, 1942, 1959 and 1964.",
+    "It played in the Nationalliga A in most seasons between 1924 and 1968, and again in 1971-73 and 1985-86. In 2015 it merged with FC Wacker Grenchen into FC Grenchen 15. Home is the Stadion Brühl."
+   ],
+   "sources": [
+    "https://de.wikipedia.org/wiki/FC_Grenchen",
+    "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1950/51"
+   ]
+  },
+  "leones-negros-udeg": {
+   "hook": "The Black Lions of the University of Guadalajara, runners-up in 1975-76 and 1976-77.",
+   "history": [
+    "Leones Negros UdeG was founded on 1 January 1970 as Venados UdeG and reached the Primera División after 1973-74. It finished league runner-up in 1975-76, 1976-77 and 1989-90.",
+    "It won the Copa México in 1990-91 and shared the 1978 CONCACAF Champions Cup. It plays at the Estadio Jalisco and went down in 2015 after one season back in the top flight."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leones_Negros_UdeG",
+    "https://en.wikipedia.org/wiki/1982%E2%80%9383_Mexican_Primera_Divisi%C3%B3n_season"
+   ]
+  },
+  "manta-sport-club": {
+   "hook": "The Blue Dolphins of Manta, ten Serie A seasons from 1967.",
+   "history": [
+    "Manta Sport Club was founded in Manta, Manabí, on 1 January 1915 and is called the dean of Manta football. Its nicknames include El Equipo Pesquero and Los Delfines Azules.",
+    "It played in the Ecuadorian Serie A in 1967-69, 1977-78, 1979-80 and 1983-85, and won the Serie B in 1979 and 1982. Home is the Estadio Jocay, opened in 1962."
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Manta_Sport_Club",
+    "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967"
+   ]
   }
  },
  "person": {}

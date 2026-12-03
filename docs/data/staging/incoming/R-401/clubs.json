@@ -577,5 +577,95 @@
   ],
   "notes": "R-401: Maidstone, Kent; the page prints founded 1897 (founders not printed); amber and black; nickname the Stones. Conference champions 1983-84 and 1988-89, which took them into the Football League; Fourth Division 1989 to 1992; resigned from the League on 17 August 1992 and went into liquidation. The successor club was known as Maidstone Invicta until 1994. Ground Athletic Ground, London Road, 1898 to 1988, then a groundshare at Watling Street, Dartford 1988-1992 (capacities not printed). Not the present Maidstone United (the page title carries (1897)). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
   "origin": "other"
+ },
+ {
+  "id": "fc-aris-bonnevoie",
+  "name": "Aris Bonnevoie",
+  "fullName": "Football Club Aris Bonnevoie",
+  "country": "luxembourg",
+  "founded": 1922,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Aris_Bonnevoie",
+   "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+  ],
+  "notes": "R-401: Luxembourg City; the page prints founded 1922 (founders, colours and nicknames not printed). National Division 1963-64, 1965-66 and 1971-72 (runners-up 1970-71); Luxembourg Cup 1966-67 (runners-up 1963-64, 1967-68, 1971-72, 1975-76, 1978-79). European record 22 played, 3 won, 3 drawn, 16 lost; 1979-80 Cup Winners' Cup beat Reipas Lahti then lost 2-11 on aggregate to Barcelona; 1976-77 beat Carrick Rangers 2-1 in round one. Ceased in 2001 when it merged with CS Hollerich into CS Alliance 01; in 2005 Alliance 01 merged with CA Spora Luxembourg and Union Luxembourg into Racing FC Union Luxembourg. Decision R-401: the 1964-65 European Cup page links 'Aris Bonnevoie' to FC_Aris_Bonnevoie. Ground Stade Josy Barthel (staged stade-josy-barthel-luxembourg), capacity 8,022, opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "rwd-molenbeek-1909",
+  "name": "Molenbeek",
+  "fullName": "Racing White Daring Molenbeek",
+  "country": "belgium",
+  "founded": 1909,
+  "nameHistory": [
+   {
+    "name": "White Star Athletic Club",
+    "from": 1909,
+    "sources": [
+     "https://en.wikipedia.org/wiki/R.W.D._Molenbeek_(1909)"
+    ]
+   },
+   {
+    "name": "R.W.D. Molenbeek",
+    "from": 1973,
+    "sources": [
+     "https://en.wikipedia.org/wiki/R.W.D._Molenbeek_(1909)"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/R.W.D._Molenbeek_(1909)",
+   "https://en.wikipedia.org/wiki/1973%E2%80%9374_UEFA_Cup"
+  ],
+  "notes": "R-401: Molenbeek-Saint-Jean, Brussels; the page prints founded 1909 as White Star (Athletic) Club d'Ixelles (also White Star Club de Bruxelles, registration number 47; founders not printed); later White Star Woluwé A.C. and Royal White Star A.C. (years not printed), Royal Racing White after the 1963 merger with Racing de Bruxelles, and R.W.D. Molenbeek from a July 1973 merger. Nickname Les Coalisés; colours not printed. First Division 1974-75 (ten top-flight seasons after 1973); Belgian Cup runners-up 1968-69; Second Division 1923-24, 1933-34, 1964-65, 1984-85, 1989-90; 1976-77 UEFA Cup semi-final. Dissolved in 2002 after bankruptcy. Decision R-401: the 1973-74 UEFA Cup page links 'Molenbeek' to R.W.D._Molenbeek_(1909). Ground Edmond Machtens Stadium (staged edmond-machtens-stadium), capacity 12,266, opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "fc-grenchen",
+  "name": "Grenchen",
+  "fullName": "FC Grenchen",
+  "country": "switzerland",
+  "founded": 1906,
+  "sources": [
+   "https://de.wikipedia.org/wiki/FC_Grenchen",
+   "https://de.wikipedia.org/wiki/Schweizer_Fussballmeisterschaft_1950/51"
+  ],
+  "notes": "R-401: Grenchen, canton of Solothurn; the de page prints founded 2 July 1906 (infobox); on 19 June 2015 FC Grenchen (1906) merged with FC Wacker Grenchen (1917) into FC Grenchen 15 (FC Fulgor Grenchen is also named as a merged club); blue and white; nickname Uhrenstädter. Swiss Cup 1959 (finalist 1940, 1948, 1960); Swiss runners-up 1939, 1940, 1942, 1959, 1964; Uhrencup 1962, 1971, 1981, 1982, 1985, 1996, 1999. Nationalliga A 1924-1931, 1937-1951, 1952-1956, 1957-1968, 1971-1973, 1985-1986. Ground Stadion Brühl (staged here as stadion-bruehl-grenchen), capacity 10,964 (800 uncovered seats, 1,300 covered, 8,864 standing), opening not printed. The 1950-51 Swiss championship page links 'Grenchen' to FC_Grenchen. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "leones-negros-udeg",
+  "name": "UdeG",
+  "fullName": "Club Deportivo Leones Negros de la Universidad de Guadalajara",
+  "country": "mexico",
+  "founded": 1970,
+  "nameHistory": [
+   {
+    "name": "Venados UdeG",
+    "from": 1970,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Leones_Negros_UdeG"
+    ]
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leones_Negros_UdeG",
+   "https://en.wikipedia.org/wiki/1982%E2%80%9383_Mexican_Primera_Divisi%C3%B3n_season"
+  ],
+  "notes": "R-401: Guadalajara, Jalisco; the page prints founded 1 January 1970 as Venados UdeG (founders not printed); nickname Leones Negros (Black Lions); colours not printed. Reached the Primera División after 1973-74; league runners-up 1975-76, 1976-77 and 1989-90; Copa México 1990-91 (runners-up 1974-75, 1988-89); CONCACAF Champions Cup 1978 (shared with Comunicaciones and Defence Force); Ascenso MX Apertura 2013; relegated in May 2015 after one season back in the top flight. Decision R-401: the 1982-83 Mexican season page links 'UdeG' to Leones_Negros_UdeG in the teams list and to Club_Universidad_de_Guadalajara in the group table and results matrix (second target not read, so the two are assumed one club: unsure). Ground Estadio Jalisco (staged estadio-jalisco-guadalajara), capacity 56,713 on the page, opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
+ },
+ {
+  "id": "manta-sport-club",
+  "name": "Manta Sport",
+  "fullName": "Manta Sport Club",
+  "country": "ecuador",
+  "founded": 1915,
+  "sources": [
+   "https://es.wikipedia.org/wiki/Manta_Sport_Club",
+   "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1967"
+  ],
+  "notes": "R-401: Manta, Manabí; the es page prints founded 1 January 1915 (founders and colours not printed); nicknames El Equipo Pesquero, Los Delfines Azules, Decano del Fútbol Mantense. Serie A seasons 1967-1969, 1977-II to 1978-I, 1979-II to 1980-I and 1983-1985 (ten in all); Serie B champion 1979-I and 1982-II; Manabí championship 1967. Ground Estadio Jocay (staged estadio-jocay-manta), capacity 20,000, opened 1962. Not manta-fc (Manta Fútbol Club, founded 1998). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "origin": "other"
  }
 ]
