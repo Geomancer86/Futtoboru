@@ -23,6 +23,9 @@ public final class ViewArt implements Disposable {
     public static final int BALL_MAX = 8;
     public static final int ELLIPSE_W = 16;
     public static final int ELLIPSE_H = 8;
+    /** C-13: size of the pre-baked vignette piece, stretched over the view. */
+    public static final int VIGNETTE_W = 64;
+    public static final int VIGNETTE_H = 40;
 
     private final PitchGeometry pitch;
     private final PitchArt.Style style;
@@ -36,6 +39,7 @@ public final class ViewArt implements Disposable {
     private TextureRegion pitchRegion;
     private TextureRegion skylineRegion;
     private TextureRegion ellipse;
+    private TextureRegion vignette;
     private final TextureRegion[] looks = new TextureRegion[VfxCatalog.Look.values().length];
     private final TextureRegion[] balls = new TextureRegion[BALL_MAX - BALL_MIN + 1];
 
@@ -62,6 +66,7 @@ public final class ViewArt implements Disposable {
         skylineArt = new SkylineArt(groundSeed);
         skylineRegion = upload(skylineArt.rgb, skylineArt.width, skylineArt.height);
         ellipse = upload(ellipsePixels(ELLIPSE_W, ELLIPSE_H), ELLIPSE_W, ELLIPSE_H, true);
+        vignette = upload(vignettePixels(VIGNETTE_W, VIGNETTE_H), VIGNETTE_W, VIGNETTE_H, true);
         for (int d = BALL_MIN; d <= BALL_MAX; d++) {
             balls[d - BALL_MIN] = upload(ballPixels(d), d, d, true);
         }
@@ -117,6 +122,22 @@ public final class ViewArt implements Disposable {
                 double dx = (x + 0.5 - rx) / rx;
                 double dy = (y + 0.5 - ry) / ry;
                 px[y * w + x] = dx * dx + dy * dy <= 1 ? 0xFFFFFFFF : 0;
+            }
+        }
+        return px;
+    }
+
+    /** C-13: a black radial piece, clear in the middle and opaque at the corners (0xAARRGGBB; tinted by its alpha). */
+    static int[] vignettePixels(int w, int h) {
+        int[] px = new int[w * h];
+        for (int y = 0; y < h; y++) {
+            for (int x = 0; x < w; x++) {
+                double dx = (x + 0.5 - w / 2.0) / (w / 2.0);
+                double dy = (y + 0.5 - h / 2.0) / (h / 2.0);
+                double d = Math.sqrt(dx * dx + dy * dy) / Math.sqrt(2);
+                double t = Math.max(0, Math.min(1, (d - 0.4) / 0.6));
+                double a = t * t * (3 - 2 * t);
+                px[y * w + x] = (int) Math.round(a * 255) << 24;
             }
         }
         return px;
@@ -190,6 +211,11 @@ public final class ViewArt implements Disposable {
             }
         }
         return px;
+    }
+
+    /** The vignette piece (C-13); after {@link #load()}. */
+    public TextureRegion vignette() {
+        return vignette;
     }
 
     /** The atlas piece of a particle look (the white square for {@code SQUARE}); after {@link #load()}. */

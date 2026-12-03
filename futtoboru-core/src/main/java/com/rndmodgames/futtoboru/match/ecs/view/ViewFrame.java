@@ -45,6 +45,7 @@ public final class ViewFrame implements FrameContext {
     private double matchSpeed = 1;
     private boolean paused;
     private boolean replaying;
+    private boolean plate;
     private double wetness;
     private double windX = Double.NaN;
     private double windY = Double.NaN;
@@ -190,6 +191,15 @@ public final class ViewFrame implements FrameContext {
 
     void setReplaying(boolean replaying) {
         this.replaying = replaying;
+    }
+
+    /** D-10: whether the goal replay's plate (sepia, newsprint frame) is on; false for live play and lead-in clips. */
+    public boolean plate() {
+        return plate;
+    }
+
+    void setPlate(boolean plate) {
+        this.plate = plate;
     }
 
     void setPaused(boolean paused) {

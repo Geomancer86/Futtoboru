@@ -52,6 +52,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.HalfTimeScene;
 import com.rndmodgames.futtoboru.match.ecs.view.PostMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.PreMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.ReplayBuffer;
+import com.rndmodgames.futtoboru.match.ecs.view.ReplayPlate;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewerClock;
 import com.rndmodgames.futtoboru.system.GameOptions;
@@ -133,6 +134,10 @@ public final class MatchWatchView {
     private final VisLabel bannerSub = new VisLabel();
     /** E-21n: "Playing the rest of the match..." over the frozen pitch while skipping. */
     private final VisTable skipBox = new VisTable();
+    /** D-10: the caption of the goal replay ("HOW THE GOAL CAME: Ross, 30 min."), a strip of newsprint at the foot */
+    private final VisTable replayCard = new VisTable();
+    private final VisLabel replayCaption = new VisLabel();
+    private String goalCaption = "";
     private final VisLabel skipLine = new VisLabel(LanguageModLoader.getValue("watch_skip_playing"));
     /** F-21: the pre-match scene (card, walk-out, toss), view only; shown again on "Watch again". */
     private final PreMatchScene intro;
@@ -351,6 +356,7 @@ public final class MatchWatchView {
         panels = new StatPanels(stage.getRoot(), panelLayout, this::savePanels, homeClub.getName(), awayClub.getName(),
                 surnameOf);
         buildBanner();
+        buildReplayCard();
         buildMinuteCard();
         intro = buildIntro(game);
         statsPanel.setVisible(false);
@@ -872,6 +878,43 @@ public final class MatchWatchView {
         stage.addActor(skipBox);
     }
 
+    private void buildReplayCard() {
+        replayCaption.setFontScale(UiTheme.fontScale("subheading"));
+        replayCaption.setColor(UiTheme.color("ticker.ink"));
+        replayCard.setBackground(tinted("ticker.paper"));
+        replayCard.pad(UiTheme.space("xs"));
+        replayCard.add(replayCaption);
+        replayCard.setVisible(false);
+        replayCard.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+        stage.addActor(replayCard);
+    }
+
+    /** D-10: the caption is up while a goal replay (not a lead-in clip) is on screen. */
+    static boolean showsReplayCaption(boolean replaying, boolean leadInPlaying, String caption) {
+        return replaying && !leadInPlaying && caption != null && !caption.isEmpty();
+    }
+
+    /** D-10: the caption of the goal replay, centred at the foot of the pitch. */
+    private void layoutReplayCard() {
+        boolean on = showsReplayCaption(viewer.replaying(), leadInPlaying, goalCaption);
+        replayCard.setVisible(on);
+        if (!on) {
+            return;
+        }
+        replayCaption.setText(goalCaption);
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        replayCard.pack();
+        replayCard.setPosition(Math.round((worldW - UiTheme.size("ticker.w")) / 2f - replayCard.getWidth() / 2f),
+                Math.round(worldH * 0.09f));
+    }
+
+    /** D-10: the caption text of a goal; an own goal names no scorer. */
+    static String goalCaptionText(String surname, int minute) {
+        return surname == null ? LanguageModLoader.format("watch_replay_caption_own", minute)
+                : LanguageModLoader.format("watch_replay_caption", surname, minute);
+    }
+
     /** E-21n: shows the skip line, centred over the pitch, while the rest of the match is being played. */
     private void layoutSkipLine() {
         boolean on = showsSkipLine(skipping, live.finished());
@@ -1105,10 +1148,10 @@ public final class MatchWatchView {
 
     private void startReplay(boolean fresh) {
         if (fresh) {
-            clip.copyFrom(viewer.recorder());
+            clip.copyLast(viewer.recorder(), ReplayPlate.ticks(live.world().tickSeconds()));
             hasClip = true;
         }
-        viewer.startReplay(clip);
+        viewer.startGoalReplay(clip, ReplayPlate.speed(ShellOptions.reducedMotion()));
         refreshReplayButton();
     }
 
@@ -1327,6 +1370,7 @@ public final class MatchWatchView {
         }
         updateBanner();
         layoutSkipLine();
+        layoutReplayCard();
         layoutMinuteCard();
         layoutIntro();
         layoutStats();
@@ -1459,6 +1503,7 @@ public final class MatchWatchView {
             }
             if (e.type() == MatchEventType.GOAL) {
                 lastGoalTick = e.tick();
+                goalCaption = goalCaptionText(e.ownGoal() ? null : surnameOf.apply(e.actor()), e.minute());
             }
             if (e.type() == MatchEventType.HALF_TIME && !halfTimeShown && !skipping) {
                 halfTimeShown = true;
