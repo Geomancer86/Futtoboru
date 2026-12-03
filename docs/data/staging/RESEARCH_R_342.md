@@ -40,3 +40,15 @@ The R-338 script was not committed, so the list was rebuilt: every club string o
 
 ## Sources (fetch tool)
 en.wikipedia club pages (URL in each record's `sources`); lv.wikipedia `Super_Nova`.
+
+## Fold (R-342, 2026-12-03)
+- `incoming/R-342/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 95 new, 0 identical, 1 differing, 0 squads unioned
+- `grounds.json`: 91 new, 0 identical, 1 differing, 0 squads unioned
+- `text/en/history.json`: 95 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 95 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `fc-noah` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `abovyan-city-stadium` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `fc-noah` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `fc-noah` differs (the longer text kept, sources unioned)

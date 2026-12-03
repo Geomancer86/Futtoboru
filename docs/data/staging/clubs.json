@@ -40814,7 +40814,7 @@
         ]
       }
     ],
-    "notes": "R-340: Abovyan; founded 2017 as FC Artsakh, promoted to the Armenian Premier League in its first competitive season, sold and renamed FC Noah in 2019; Armenian Cup 2019-20, 2024-25, 2025-26; Premier League 2024-25; Supercup 2020, 2025; UEFA Conference League league phase 2024. Capacity 3,946, opening year not printed. Page read to character 100,000 of 108,494. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+    "notes": "R-340: Abovyan; founded 2017 as FC Artsakh, promoted to the Armenian Premier League in its first competitive season, sold and renamed FC Noah in 2019; Armenian Cup 2019-20, 2024-25, 2025-26; Premier League 2024-25; Supercup 2020, 2025; UEFA Conference League league phase 2024. Capacity 3,946, opening year not printed. Page read to character 100,000 of 108,494. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive). R-342: founded 2017 in Abovyan (date not printed) as FC Artsakh (2017-2019); sold to Karen Abrahamyan and renamed FC Noah in 2019. Ground Abovyan City Stadium, capacity 3,946, opening not printed. Premier League 2024-25; Cup 2019-20, 2024-25, 2025-26; Supercup 2020, 2025. Page read to 100,000 of 108,494 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
   },
   {
     "id": "baniyas-sc",
@@ -41281,5 +41281,1941 @@
       "https://en.wikipedia.org/wiki/2025_Ceará_Sporting_Club_season"
     ],
     "notes": "R-343 minimal record: the Fortaleza club of the 2025 Brasileirão Série A, staged only to hold its 2025 squad row; founding date, ground and history not researched here."
+  },
+  {
+    "id": "fc-ashdod",
+    "name": "F.C. Ashdod",
+    "fullName": "Moadon Sport Ashdod (מועדון ספורט אשדוד)",
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Ashdod"
+    ],
+    "founded": 1999,
+    "notes": "R-342: founded 1999 in Ashdod by a merger of Hapoel Ashdod and Maccabi Ironi Ashdod (day not printed); also called M.S. Ashdod; \"Ironi\" was added before 2014-15 and the club was renamed Hapoel Ashdod during 2014-15 (years only as printed). Ground Yud-Alef Stadium, capacity 7,800, opening not printed. Won Liga Leumit in 2015-16, reached a Toto Cup final (year not printed); infobox: Israeli Premier League 13th of 14 and relegated in 2025-26, body text says Liga Leumit. The string \"Ironi Ashdod\" in the tables is this club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Ironi Ashdod",
+        "from": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/F.C._Ashdod"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bnei-sakhnin",
+    "name": "Bnei Sakhnin",
+    "fullName": "Ihoud Bnei Sakhnin F.C.",
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bnei_Sakhnin_F.C."
+    ],
+    "founded": 1991,
+    "notes": "R-342: founded 1991 in Sakhnin by a merger of Maccabi Sakhnin and Hapoel Sakhnin (day not printed). Ground Doha Stadium, capacity 8,500, opened 2006. State Cup 2003-04; Toto Cup runners-up 2020-21; no league title printed; Israeli Premier League, 11th of 14 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "hapoel-jerusalem",
+    "name": "Hapoel Jerusalem",
+    "fullName": "Hapoel Jerusalem Football Club (מועדון כדורגל הפועל ירושלים)",
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hapoel_Jerusalem_F.C."
+    ],
+    "notes": "R-342: founded year left empty: the page gives 2007 (lead, Support) and 2009 (History) for the fan-founded club as Hapoel Katamon Jerusalem, and an infobox year of 1926 for the lineage; the club was disbanded in 2019 and officially recreated on 9 August 2020 when Hapoel Katamon renamed itself (briefly merged with Hapoel Mevaseret Zion before its establishment). Ground Teddy Stadium, Jerusalem, capacity 31,733, moved there in 1992 (opening not printed). Second tier 1949-50, 1979-80, 1987-88; third tier 2001-02, 2007-08, 2010-11; State Cup 1973; Raghib al-Nashashibi Cup 1929; Israeli Premier League, 12th of 14 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Hapoel Katamon Jerusalem",
+        "from": 2009,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hapoel_Jerusalem_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ironi-tiberias",
+    "name": "Ironi Tiberias",
+    "fullName": "Ironi Tiberias Football Club",
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ironi_Tiberias_F.C."
+    ],
+    "founded": 2006,
+    "notes": "R-342: founded 2006 in Tiberias (date not printed); merged in 2001 with Hapoel Mo'atza Ezorit Galil Tahton to form Hapoel Galil Tahton/Tiberias; renamed Ironi Tiberias in 2007; Beitar Tiberias named only in the honours footnote. Ground Municipal Stadium, capacity 4,500, opening not printed. Fourth tier 1966-68 and fifth tier 1996-97 as Beitar Tiberias; Israeli Premier League, 9th of 14 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Hapoel Galil Tahton/Tiberias",
+        "from": 2001,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ironi_Tiberias_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maccabi-bnei-reineh",
+    "name": "Maccabi Bnei Reineh",
+    "fullName": "Maccabi Bnei Reineh Football Club",
+    "country": "israel",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maccabi_Bnei_Reineh_F.C."
+    ],
+    "founded": 2016,
+    "notes": "R-342: founded 2016 in Reineh (date not printed): the club folded in 2008 and was refounded in 2016 by a local businessman, Saeed Basul. Ground Green Stadium, capacity 5,200, opening not printed; the page gives both Nazareth Illit (infobox) and Nof HaGalil (Stadium section) as its city. Liga Leumit 2021-22; Israeli Premier League, 14th of 14 and relegated in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-banga-gargzdai",
+    "name": "Banga",
+    "fullName": "Futbolo klubas Banga",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Banga"
+    ],
+    "founded": 1966,
+    "notes": "R-342: founded 1966 in Gargždai; former names not printed. Ground Gargždai Stadium, capacity about 2,300, opening not printed. Lithuanian Cup 2024 (runners-up 2011, 2014, 2019); A Lyga fourth in 2020; Supercup runners-up 2025; TOPLYGA, 5th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-dainava-alytus",
+    "name": "Dainava Alytus",
+    "fullName": "Alytaus futbolo klubas Dainava",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Dainava_Alytus"
+    ],
+    "founded": 2010,
+    "notes": "R-342: infobox founding December 2010 by a merger with FK Vidzgiris Alytus (the page also says FK Alytis was established in 1935 and lists its honours: I Lyga 2005 and 2007, runners-up 2006 and 2008-10); dissolved in 2014 after match-fixing scandals and financial problems. Ground Alytus Stadium, capacity 3,790, renovated 2010, opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FK Alytis",
+        "from": 1935,
+        "to": 2010,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Dainava_Alytus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-dziugas-telsiai",
+    "name": "Džiugas Telšiai",
+    "fullName": "Telšių \"Džiugas\"",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Džiugas_Telšiai"
+    ],
+    "founded": 1923,
+    "notes": "R-342: founded 1923 in Telšiai (infobox 23 November 1923, body text 2 November 1923); names as printed: SA Džiugas (1923), FK Džiugas (1991, re-established), FC Džiugas (2014); 1926 merged with the sports club Laimutė, 1946 attached to the Žalgiris sports union, 1994 team dissolved and Mastis formed as a new Telšiai team, 2014 club re-established by the town's football community. Ground Telšiai Central Stadium, capacity 2,400, opening not printed. I Lyga 2019; II Lyga runners-up 2014; TOPLYGA, 6th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "SA Džiugas",
+        "from": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Džiugas_Telšiai"
+        ]
+      },
+      {
+        "name": "FK Džiugas",
+        "from": 1991,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Džiugas_Telšiai"
+        ]
+      },
+      {
+        "name": "FC Džiugas",
+        "from": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Džiugas_Telšiai"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-hegelmann",
+    "name": "Hegelmann",
+    "fullName": "Futbolo klubas Hegelmann",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Hegelmann"
+    ],
+    "founded": 2009,
+    "notes": "R-342: founded January 2009 in Raudondvaris, Kaunas district; named FC Hegelmann Litauen 2009 to January 2022, then FC Hegelmann. Ground Raudondvaris Stadium, capacity 1,550, first match there on 22 September 2024, opening not printed. A Lyga runners-up 2024 and 2025; I Lyga runners-up 2020; II Lyga Southern Zone 2018; Cup runners-up 2022, 2024, 2025; TOPLYGA, 8th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FC Hegelmann Litauen",
+        "from": 2009,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Hegelmann"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-panevezys",
+    "name": "Panevėžys",
+    "fullName": "Futbolo Klubas Panevėžys",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Panevėžys"
+    ],
+    "founded": 2015,
+    "notes": "R-342: founded 2015 in Panevėžys at the start of the year to fill the void after FK Ekranas lost its licence and went bankrupt (not a refounding of Ekranas). Ground Aukštaitija Stadium, capacity 6,600, city and opening not printed. A Lyga 2023 (third 2022); Lithuanian Cup 2020, 2025 (runners-up 2021); Supercup 2021, 2024; TOPLYGA, 7th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-riteriai",
+    "name": "Riteriai",
+    "fullName": "Futbolo Klubas Riteriai",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Riteriai"
+    ],
+    "founded": 2005,
+    "notes": "R-342: founded 2005 as FK Trakai in Trakai (until 21 February 2019); FK Riteriai from the 2019 season, based in Vilnius; a 2026 agreement to sell parts of the club to 4ThePlayers Academy is mentioned. Ground LFF Stadium, Vilnius, capacity 5,067 (infobox) or up to 5,500 (Stadium section), opened 2004 as Vėtra Stadium. A Lyga runners-up 2015, 2016, third 2017-19; I Lyga 2024; Cup runners-up 2015-16; Super Cup runners-up 2016, 2017; TOPLYGA 2026. Page read to 100,000 of 105,580 characters. The Trakai rows of the tables are this club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FK Trakai",
+        "from": 2005,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Riteriai"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-suduva-marijampole",
+    "name": "Sūduva",
+    "fullName": "Football Club Sūduva",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Sūduva_Marijampolė"
+    ],
+    "founded": 1942,
+    "notes": "R-342: founded 1942 in Marijampolė (no date printed); names as printed: Sūduva Kapsukas 1968, Sūduva-Žydrius 1993, Sūduva Marijampolė 1994. Ground Marijampolės Arena, capacity 6,250, opened 6 July 2008. A Lyga 2017, 2018, 2019 (second 2007, 2010, 2020, 2021); Cup 2006, 2008-09, 2019; Supercup 2009, 2018, 2019, 2022; Baltic League runners-up 2009-10. Page read to 100,000 of 137,490 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Sūduva Kapsukas",
+        "from": 1968,
+        "to": 1993,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Sūduva_Marijampolė"
+        ]
+      },
+      {
+        "name": "Sūduva-Žydrius",
+        "from": 1993,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Sūduva_Marijampolė"
+        ]
+      },
+      {
+        "name": "Sūduva Marijampolė",
+        "from": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Sūduva_Marijampolė"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fa-siauliai",
+    "name": "FA Šiauliai",
+    "fullName": "Football Academy of Šiauliai",
+    "country": "lithuania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FA_Šiauliai"
+    ],
+    "founded": 2007,
+    "notes": "R-342: founded 1 September 2007 (infobox) in Šiauliai after a merger between Napolis Šiauliai and the Klevas school of sport; former names not printed; honours not printed. Ground Savivaldybė Stadium, capacity 3,030 (infobox) or 4,000 (Stadium section), opening not printed; TOPLYGA. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-auda",
+    "name": "Auda",
+    "fullName": "Futbola klubs Auda",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Auda"
+    ],
+    "founded": 1969,
+    "notes": "R-342: founded 1969 as \"9. maijs\", a fishing kolkhoz team; refounded as RFK 1992-1994 on the basis of the Auda squad, reverted to Auda in 1995; FK Auda/Alberts after a 2007 merger with FK Alberts, later separated (no end year printed). Based in Ķekava; recent games in Riga: Skonto Stadium (skonto-stadium-riga, capacity 7,000) and Mežaparks Sports Village (capacity not printed). Audas stadions, Ķekava, 520 seats, first game 15 October 2005. Virslīga third 2023, 2024; Latvian Cup 2022, 2025, 2026 (runners-up 2024); Virslīga 3rd of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "9. maijs",
+        "from": 1969,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Auda"
+        ]
+      },
+      {
+        "name": "RFK",
+        "from": 1992,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Auda"
+        ]
+      },
+      {
+        "name": "FK Auda/Alberts",
+        "from": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Auda"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-grobina",
+    "name": "Grobiņa",
+    "fullName": "Futbola Klubs Grobiņa",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Grobiņa"
+    ],
+    "founded": 2009,
+    "notes": "R-342: founded 2009 in Grobiņa as Grobiņas SC; Grobiņas SC/LFS 2022 to mid-2024 (partnership with Liepāja Football School); renamed FK Grobiņa in 2025. Ground Grobiņa Stadium, capacity 200, opening not printed. Latvian Second League 2016; First League 2023; Virslīga 8th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Grobiņas SC",
+        "from": 2009,
+        "to": 2025,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Grobiņa"
+        ]
+      },
+      {
+        "name": "Grobiņas SC/LFS",
+        "from": 2022,
+        "to": 2024,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Grobiņa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-jelgava",
+    "name": "Jelgava",
+    "fullName": "Futbola klubs Jelgava",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Jelgava"
+    ],
+    "founded": 2004,
+    "notes": "R-342: founded 2004 in Jelgava by a merger of FK Viola and RAF Jelgava; lost its professional licence in February 2021 over financial problems and reverted to a youth academy; the infobox lists it as dissolved in 2021 and its professional team was succeeded by the phoenix club FS Jelgava (2026 Higher League navbox lists \"Jelgava\" linked to FS Jelgava; the later club is not staged). Ground Zemgale Olympic Center, capacity 1,560, opened 2010. Latvian Cup 2009-10, 2013-14, 2014-15, 2015-16; Higher League runners-up 2016; First League 2009. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-liepaja",
+    "name": "Liepāja",
+    "fullName": "Futbola klubs Liepāja",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Liepāja"
+    ],
+    "founded": 2014,
+    "notes": "R-342: founded March 2014 in Liepāja; the page calls it an indirect legatee (phoenix club) of FK Liepājas Metalurgs (fk-liepajas-metalurgs), so it is a separate id; \"FK Liepāja/Mogo\" used in the history with no dates. Ground Daugava Stadium, capacity 5,100, opening not printed. Virslīga 2015; Latvian Cup 2017, 2020; Virslīga 5th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-metta",
+    "name": "Metta",
+    "fullName": "Futbola klubs Metta",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Metta"
+    ],
+    "founded": 2006,
+    "notes": "R-342: founded 2006 in Riga (officially 2 May 2006); named FS Metta/Latvijas Universitāte 2007-2018 after merging with Latvijas Universitāte as a senior team, FK Metta from 2019 when the university partnership expired. Ground Futbola centrs Rūpnīca, Sarkandaugava, Riga, capacity 500, opening not printed; Riga Hanza Secondary School Stadium until June 2018. First League 2011 and 2026; infobox \"Future League, 1st of 14 (promoted)\" for 2026, the lead says Higher League in 2027. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FS Metta/Latvijas Universitāte",
+        "from": 2007,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Metta"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-rfs",
+    "name": "RFS",
+    "fullName": "Futbola klubs RFS",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_RFS"
+    ],
+    "founded": 2016,
+    "notes": "R-342: founded 2016 per the infobox (rebranded as RFS then); predecessor FSK Daugava 90 established 19 May 2005; names as printed: FSK Daugava (2003), FK Daugava (2008), Rīgas futbola skola 2009-2011, RFS 2016, FC RFS from May 2023; the legal entity was registered on 9 September 2009; in 2016 the Latvian Football Federation gave it Skonto FC's Virslīga place after Skonto lost its licence. Ground LNK Sporta Parks, Riga (city not printed), capacity 2,300, opening not printed. Higher League 2021, 2023, 2024, 2026 (runners-up 2019, 2020, 2025); Cup 2019, 2021, 2024; Virslīga champions 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FK Daugava",
+        "from": 2008,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_RFS"
+        ]
+      },
+      {
+        "name": "Rīgas futbola skola",
+        "from": 2009,
+        "to": 2011,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_RFS"
+        ]
+      },
+      {
+        "name": "FC RFS",
+        "from": 2023,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_RFS"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sk-super-nova",
+    "name": "Super Nova",
+    "fullName": "Sporta klubs Super Nova",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://lv.wikipedia.org/wiki/Super_Nova"
+    ],
+    "founded": 2000,
+    "notes": "R-342: read on the Latvian-language page (the English title 404s): association founded 2 August 2000 in Riga as \"Super Nova\", later Rīgas 62. vidusskolas sporta klubs \"Super Nova\", Sporta Klubs \"Super Nova\" from 24 April 2014; AFA Olaine formed in December 2013 uniting three children's clubs including its academy team; in 2017 Super Nova left AFA Olaine to form its senior team. Ground Jāņa Skredeļa stadions, capacity 432, opening not printed. Gothia Cup U-11 2013; 2. līga Kurzeme and Zemgale zone 2017; Nākotnes līga 2024; the infobox lists Virslīga (6th, 2026) while the lead says Nākotnes līga. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-tukums-2000",
+    "name": "Tukums 2000",
+    "fullName": "Futbola klubs Tukums 2000",
+    "country": "latvia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Tukums_2000"
+    ],
+    "founded": 2000,
+    "notes": "R-342: founded 2000 (history: 20 May 2000) in Tukums as FK Tukums-2000; other names not printed. Ground Tukuma Pilsētas Stadions, capacity and opening not printed. Won the Latvian First League in 2008 and was promoted; Virslīga 9th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fci-levadia",
+    "name": "FCI Levadia",
+    "fullName": "Football Club Infonet Levadia Tallinn",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FCI_Levadia"
+    ],
+    "founded": 1998,
+    "notes": "R-342: founded 22 October 1998 in Maardu as FC Levadia Maardu (1998-2004), Levadia Tallinn from 2004, FCI Levadia after the 2017 merger of the first team with FCI Tallinn (not a refounding); an earlier name Olümp is printed with no year. Ground Lilleküla Stadium (A. Le Coq Arena), Tallinn, capacity 14,336, opened 2001, expanded 2016-2018. Meistriliiga 1999, 2000, 2004, 2006-2009, 2013, 2014, 2021, 2024, 2026; Esiliiga 1998; Cup 1998-99 to 2023-24 (11 wins); Supercup 1999-2001, 2010, 2013, 2015, 2018, 2022, 2025. Page read to 100,000 of 150,404 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FC Levadia Maardu",
+        "from": 1998,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FCI_Levadia"
+        ]
+      },
+      {
+        "name": "Levadia Tallinn",
+        "from": 2004,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FCI_Levadia"
+        ]
+      },
+      {
+        "name": "FCI Levadia",
+        "from": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FCI_Levadia"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-kuressaare",
+    "name": "Kuressaare",
+    "fullName": "FC Kuressaare",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Kuressaare"
+    ],
+    "founded": 1997,
+    "notes": "R-342: founded 14 March 1997 in Kuressaare on Saaremaa; predecessor youth club B.B. Sport (no year); other names not printed. Ground Kuressaare linnastaadion, capacity 2,000, opened 1958. Esiliiga 1999; Esiliiga B 2016; Meistriliiga in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "jk-narva-trans",
+    "name": "Narva Trans",
+    "fullName": "Jalgpalliklubi Narva Trans",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/JK_Narva_Trans"
+    ],
+    "founded": 1979,
+    "notes": "R-342: founded 1979 in Narva (date not printed) as Avtomobilist; Autobaas 1989; Narva Trans from 1992. Ground Narva Kalev-Fama Stadium, capacity 1,000, opening not printed; former ground Kreenholm Stadium, capacity 1,065. Meistriliiga runners-up 2006; Cup 2000-01, 2018-19, 2022-23; Supercup 2007, 2008; Meistriliiga 10th of 10 and relegated in 2026. Page read to 100,000 of 111,632 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Avtomobilist",
+        "from": 1979,
+        "to": 1989,
+        "sources": [
+          "https://en.wikipedia.org/wiki/JK_Narva_Trans"
+        ]
+      },
+      {
+        "name": "Autobaas",
+        "from": 1989,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/JK_Narva_Trans"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nomme-kalju-fc",
+    "name": "Nõmme Kalju",
+    "fullName": "Nõmme Kalju FC",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nõmme_Kalju_FC"
+    ],
+    "founded": 1923,
+    "notes": "R-342: founded 1923 in Tallinn (Nõmme) as a division of the Kalju Sports Club (date not printed); dissolved 1944 after the Soviet occupation; re-established 1997; other names not printed. Ground Hiiu Stadium, Tallinn, capacity 570, opened 1936. Meistriliiga 2012, 2018; Cup 2014-15, 2024-25; Supercup 2019, 2026; Meistriliiga 4th of 10 in 2026. Page read to 100,000 of 123,360 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "paide-linnameeskond",
+    "name": "Paide Linnameeskond",
+    "fullName": "Paide Linnameeskond",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paide_Linnameeskond"
+    ],
+    "founded": 2004,
+    "notes": "R-342: founded 2004 in Paide; other names not printed. Ground Paide kunstmuruväljak, capacity 542, opening not printed. Cup 2021-22 (runners-up 2014-15, 2023-24, 2025-26); Supercup 2023; Meistriliiga 2nd of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "jk-tammeka-tartu",
+    "name": "Tammeka",
+    "fullName": "Tartu Jalgpallikool Tammeka",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/JK_Tammeka_Tartu"
+    ],
+    "founded": 1989,
+    "notes": "R-342: founded 13 June 1989 in Tartu; Maag Tammeka 2007 to after 2008 after a merger with Maag (FC Merkuur Tartu), then independent again; in 2014 the academy Jalgpallikool Tammeka split from the parent club, took the Meistriliiga licence in February 2014 and continued the club as a new legal entity. Ground Tartu Tamme Stadium, capacity 1,750, first opened 1932, renovated and reopened 2011 (the existing staged ground tammelan-stadion is the Finnish stadium, not this one). Esiliiga 2004; Cup runners-up 2007-08, 2016-17; Meistriliiga 5th of 10 in 2026. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Maag Tammeka",
+        "from": 2007,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/JK_Tammeka_Tartu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "parnu-jk-vaprus",
+    "name": "Vaprus",
+    "fullName": "Pärnu Jalgpalliklubi Vaprus",
+    "country": "estonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pärnu_JK_Vaprus"
+    ],
+    "founded": 1922,
+    "notes": "R-342: formed May 1922 as Spordiselts Vaprus in Pärnu; dissolved after a 1937 merger into Pärnu Kalev; re-established 1999 as an amateur team; in 2003 several local clubs merged with Vaprus including Pärnu Levadia; 2010 united team Pärnu Linnameeskond with PJK and Pärnu Kalev; 2014 senior team re-entered lower leagues. Ground Pärnu Rannastaadion, capacity 1,501, opened 1929, reconstructed 2015-2016. Esiliiga 2005, 2020; II Liiga 2004; III Liiga 2000; Meistriliiga as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Spordiselts Vaprus",
+        "from": 1922,
+        "to": 1937,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pärnu_JK_Vaprus"
+        ]
+      },
+      {
+        "name": "Pärnu Linnameeskond",
+        "from": 2010,
+        "to": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pärnu_JK_Vaprus"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nk-posusje",
+    "name": "Posušje",
+    "fullName": "Hrvatski športski klub Posušje",
+    "country": "bosnia-and-herzegovina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Posušje"
+    ],
+    "founded": 1950,
+    "notes": "R-342: founded 13 August 1950 in Posušje as NK Zidar; NK Boksit from 1963; the current name was adopted in the early 1990s. Ground Mokri Dolac Stadium, capacity 5,040, opening not printed. First League of the FBiH 2020-21; Second League of the FBiH 2017-18 and 2019-20 (south); First League of Herzeg-Bosnia 1998-99, 1999-2000; Cup semi-finalist 2000-01, 2007-08. Premier League BH 9th of 10 and relegated in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "NK Zidar",
+        "from": 1950,
+        "to": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Posušje"
+        ]
+      },
+      {
+        "name": "NK Boksit",
+        "from": 1963,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Posušje"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-radnik-bijeljina",
+    "name": "Radnik Bijeljina",
+    "fullName": "Fudbalski klub Radnik Bijeljina",
+    "country": "bosnia-and-herzegovina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Radnik_Bijeljina"
+    ],
+    "founded": 1945,
+    "notes": "R-342: founded 14 June 1945 in Bijeljina; FK Panteri Bijeljina 1995-1997. Ground Gradski Stadion (Bijeljina City Stadium), capacity 6,000, opening not printed. First League of the Republika Srpska 1998-99, 2004-05, 2011-12, 2023-24; Republic League 1948-49, 1971-72; Bosnian Cup 2015-16; Republika Srpska Cup seven wins 2009-10 to 2018-19; Premier League BH 7th of 10 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FK Panteri Bijeljina",
+        "from": 1995,
+        "to": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Radnik_Bijeljina"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-rudar-prijedor",
+    "name": "Rudar Prijedor",
+    "fullName": "Fudbalski klub Rudar Prijedor",
+    "country": "bosnia-and-herzegovina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Rudar_Prijedor"
+    ],
+    "founded": 1928,
+    "notes": "R-342: founded 3 May 1928 per the infobox (predecessor FK Rudar Ljubija); earlier names as printed: PNK Prijedorski nogometni klub (1919), Slavija (1925), FK Rudar Ljubija (1928), FK Radnički (1958), OFK Prijedor (1965, from a merger); ceased activity in 1992 and was re-formed; a 2005 merger of OFK Prijedor and FK Rudar Ljubija is described as creating today's club. Ground Gradski stadion, Prijedor, capacity 3,540 (infobox) or 6,000 (lead), opening not printed. First League of the RS 2008-09, 2014-15, 2020-21; RS Cup 2014-15; Premier League BH 10th of 10 and relegated in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "PNK Prijedor",
+        "from": 1919,
+        "to": 1925,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Rudar_Prijedor"
+        ]
+      },
+      {
+        "name": "Slavija",
+        "from": 1925,
+        "to": 1928,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Rudar_Prijedor"
+        ]
+      },
+      {
+        "name": "FK Radnički",
+        "from": 1958,
+        "to": 1965,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Rudar_Prijedor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-sloga-doboj",
+    "name": "Sloga Doboj",
+    "fullName": "Fudbalski klub Sloga Doboj",
+    "country": "bosnia-and-herzegovina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Sloga_Doboj"
+    ],
+    "founded": 1945,
+    "notes": "R-342: founded 19 July 1945 in Doboj; also known as Sloga Meridian for sponsorship; former names not printed. Ground Luke Stadium (Stadion Luke), capacity 3,000, city and opening not printed. First League of the RS runners-up 2007-08, 2011-12, 2021-22; Premier League BH 8th of 10 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "nk-siroki-brijeg",
+    "name": "Široki Brijeg",
+    "fullName": "Nogometni klub Široki Brijeg",
+    "country": "bosnia-and-herzegovina",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Široki_Brijeg"
+    ],
+    "founded": 1948,
+    "notes": "R-342: founded 1948 in Široki Brijeg as NK Borak (end year not printed); NK Mladost Lištica until 1991; several renames until the current name in 1995. Ground Pecara Stadium, capacity 5,147, opening not printed. Premier League of BiH 2003-04, 2005-06; Cup 2006-07, 2012-13, 2016-17; First League of Herzeg-Bosnia five titles 1993-94 to 1997-98; Premier League 5th of 10 in 2025-26. Page read to 100,000 of 103,684 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "NK Borak",
+        "from": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/NK_Široki_Brijeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-mornar-bar",
+    "name": "Mornar",
+    "fullName": "Fudbalski Klub Mornar Bar",
+    "country": "montenegro",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Mornar"
+    ],
+    "founded": 1923,
+    "notes": "R-342: founded December 1923 in Bar as JSK Crnojević; Jadran, Obnova and Tempo from 1945 (no individual years printed). Ground Stadion Topolica, capacity 2,500, city not stated (near the Port of Bar), opening not printed. Montenegrin First League runners-up 2023-24, 2025-26; Cup 2025-26; Second League 2017-18, 2020-21; Republic League 1988-89, 1994-95, 2000-01; First League 2nd of 10 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "JSK Crnojević",
+        "from": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Mornar"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-arsenal-tivat",
+    "name": "Arsenal Tivat",
+    "fullName": "Fudbalski klub Arsenal Tivat",
+    "country": "montenegro",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Arsenal_Tivat"
+    ],
+    "founded": 1914,
+    "notes": "R-342: founded 1914 in Tivat as NK Orjen (year of the name not printed); merged with NK Zrinjski in 1930 and played as NK Arsenal from 1930. Ground Stadion u parku, capacity 2,000, opening not printed. Montenegrin Championship (1922-1940) winners 1937 (runners-up 1929, spring and autumn 1930); Cup runners-up 1971, 2023; Montenegrin First League 7th of 10 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "NK Orjen",
+        "from": 1914,
+        "to": 1930,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Arsenal_Tivat"
+        ]
+      },
+      {
+        "name": "NK Arsenal",
+        "from": 1930,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Arsenal_Tivat"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-bokelj-kotor",
+    "name": "Bokelj",
+    "fullName": "Fudbalski klub Bokelj Kotor",
+    "country": "montenegro",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Bokelj"
+    ],
+    "founded": 1922,
+    "notes": "R-342: founded 30 July 1922 in Kotor as SK Primorac; FK Bokelj from 1926. Ground Stadion Pod Vrmcem, capacity 425, opening not printed. Second League 2010-11, 2013-14, 2023-24; Republic League eight titles 1947-48 to 1987-88; Republic Cup 1948-49, 1973-74; First League 9th of 10 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "SK Primorac",
+        "from": 1922,
+        "to": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Bokelj"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-jezero-plav",
+    "name": "Jezero",
+    "fullName": "Fudbalski Klub Jezero",
+    "country": "montenegro",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Jezero"
+    ],
+    "founded": 1934,
+    "notes": "R-342: founded 1934 in Plav (\"official\" year; the page also says the first club in Plav was founded after the Second World War); former names not printed. Ground Stadion Pod Racinom, capacity 3,000 (infobox) or 2,500 seats (Stadium section), city and opening not printed. Second League 2007-08 (runners-up 2019-20); Republic League runners-up 2001-02; First League 8th of 10 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ofk-petrovac",
+    "name": "Petrovac",
+    "fullName": "Omladinski fudbalski klub Petrovac",
+    "country": "montenegro",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/OFK_Petrovac"
+    ],
+    "founded": 1969,
+    "notes": "R-342: founded 1969 in Petrovac; FK Nafta (year not printed). Ground Stadion Mitar Mićo Goliš, capacity 1,630, city not printed, opening not printed (reconstructed 2013). Montenegrin Cup 2008-09 (runners-up 2014-15); First League 3rd of 10 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-sutjeska-niksic",
+    "name": "Sutjeska",
+    "fullName": "Fudbalski klub Sutjeska",
+    "country": "montenegro",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Sutjeska_Nikšić"
+    ],
+    "founded": 1920,
+    "notes": "R-342: founded 1920 per the infobox; the history section says 1927 as SK Hajduk; names as printed: SK Hajduk 1927-1930, SK Hercegovac 1930-1941, FK Sutjeska 1945 on (refounded 1945 after the war). Ground Nikšić City Stadium (Gradski stadion, \"Kraj Bistrice\"), capacity 5,214, built 1946. Montenegrin First League 2012-13, 2013-14, 2017-18, 2018-19, 2021-22, 2025-26; Cup 2016-17, 2022-23. Page read to 100,000 of 146,268 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "SK Hajduk",
+        "from": 1927,
+        "to": 1930,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Sutjeska_Nikšić"
+        ]
+      },
+      {
+        "name": "SK Hercegovac",
+        "from": 1930,
+        "to": 1941,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Sutjeska_Nikšić"
+        ]
+      },
+      {
+        "name": "FK Sutjeska",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Sutjeska_Nikšić"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-jedinstvo-bijelo-polje",
+    "name": "Jedinstvo Bijelo Polje",
+    "fullName": "FK Jedinstvo Bijelo Polje",
+    "country": "montenegro",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Jedinstvo_Bijelo_Polje"
+    ],
+    "founded": 1922,
+    "notes": "R-342: founded 1922 in Bijelo Polje; Bratstvo in the 1949-50 season; known as Jedinstvo Franca for sponsorship. Ground Gradski stadion, capacity 4,000, opening not printed. Second League 2015-16, 2021-22; Second League of Serbia and Montenegro 2004-05; Republic League 1971-72, 1975-76, 1977-78; Republic Cup 1961-62, 1981-82, 1986-87, 1992-93; relegated from the First League in 2025-26 (the \"Jedinstvo\" of the Montenegrin table; the Serbian \"Jedinstvo Ub\" is a different club, not staged). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Bratstvo",
+        "from": 1949,
+        "to": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Jedinstvo_Bijelo_Polje"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-sheriff-tiraspol",
+    "name": "Sheriff Tiraspol",
+    "fullName": "Fotbal Club Sheriff Tiraspol",
+    "country": "moldova",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Sheriff_Tiraspol"
+    ],
+    "founded": 1997,
+    "notes": "R-342: founded 1997 per the infobox (the history says originally established 1996 as Tiras Tiraspol; rename to FC Sheriff Tiraspol dated 4 April 1997, while the lead says rebranded 1998; sources differ). Ground Sheriff Arena, Tiraspol (Transnistria), capacity 12,746, opened 2002. Moldovan top flight 21 titles from 2000-01 to 2022-23; Cup 14 wins 1998-99 to 2025-26; Supercup 7; CIS Cup 2003, 2009; Liga 2nd of 8 in 2025-26. Page read to 100,000 of 168,776 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Tiras Tiraspol",
+        "from": 1996,
+        "to": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Sheriff_Tiraspol"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-balti",
+    "name": "Bălți",
+    "fullName": "Fotbal Club Bălți",
+    "country": "moldova",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Bălți"
+    ],
+    "founded": 1984,
+    "notes": "R-342: founded 1984 in Bălți as FC Zaria Bălți (1984-1991); FC Olimpia Bălți 1992-2014; FC Zaria Bălți 2014-2019; refounded in 2020 as FC Bălți. Ground Stadionul Municipal Bălți, capacity 5,200, opening not printed. Cup 2015-16 (runners-up 2010-11, 2016-17, 2022-23); Divizia A 2020-21; Liga 5th of 8 in 2025-26. The \"Bălți\" strings of the tables are this club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FC Zaria Bălți",
+        "from": 1984,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Bălți"
+        ]
+      },
+      {
+        "name": "FC Olimpia Bălți",
+        "from": 1992,
+        "to": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Bălți"
+        ]
+      },
+      {
+        "name": "FC Zaria Bălți",
+        "from": 2014,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Bălți"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-dacia-buiucani",
+    "name": "Dacia Buiucani",
+    "fullName": "Fotbal Club Dacia Buiucani",
+    "country": "moldova",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Dacia_Buiucani"
+    ],
+    "founded": 1997,
+    "notes": "R-342: founded 25 September 1997 in Chișinău (Buiucani sector) as CSCA Buiucani; Dacia-2 Buiucani 2011-2017 as the reserve team of FC Dacia Chișinău (from July 2011 to March 2018), then started anew in the third tier. Ground printed as Nisporeni Central Stadium, capacity 5,200, city and opening not printed. Liga 1 2022-23, 2024-25; Liga 6th of 8 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "CSCA Buiucani",
+        "from": 1997,
+        "to": 2011,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dacia_Buiucani"
+        ]
+      },
+      {
+        "name": "Dacia-2 Buiucani",
+        "from": 2011,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dacia_Buiucani"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-milsami-orhei",
+    "name": "Milsami Orhei",
+    "fullName": "Fotbal Club Milsami Orhei",
+    "country": "moldova",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Milsami_Orhei"
+    ],
+    "founded": 2005,
+    "notes": "R-342: founded 2005 as Viitorul Step-Soci; Viitorul Orhei (2008); Milsami Orhei (2010); Milsami-Ursidos Orhei (2011); Milsami Orhei (2012). Ground CSR Orhei, capacity 3,000, city and opening not printed. Top flight 2014-15, 2024-25 (runners-up 2017, 2018); Divizia A 2008-09; Cup 2011-12, 2017-18; Supercup 2012, 2019; Liga 4th of 8 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Viitorul Step-Soci",
+        "from": 2005,
+        "to": 2008,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Milsami_Orhei"
+        ]
+      },
+      {
+        "name": "Viitorul Orhei",
+        "from": 2008,
+        "to": 2010,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Milsami_Orhei"
+        ]
+      },
+      {
+        "name": "Milsami-Ursidos Orhei",
+        "from": 2011,
+        "to": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Milsami_Orhei"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-politehnica-utm-chisinau",
+    "name": "Politehnica UTM",
+    "fullName": "Fotbal Club Politehnica UTM",
+    "country": "moldova",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Politehnica_UTM_Chișinău"
+    ],
+    "founded": 1964,
+    "notes": "R-342: founded 1964 in Chișinău; named Saksan before the 2025-26 season (exact year not printed). Ground UTM Stadium, capacity 2,000, city inferred from a photo caption, opening not printed. Honours not printed; 2025-26: Liga 7th of 8 (relegated) and Liga 1 1st of 6 (promoted) as the page lists them. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "csf-spartanii-sportul",
+    "name": "Spartanii Sportul",
+    "fullName": "Clubul Sportiv de Fotbal Spartanii Sportul",
+    "country": "moldova",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CSF_Spartanii_Sportul"
+    ],
+    "founded": 2011,
+    "notes": "R-342: founded 2011 in Selemet as Sparta Selemet (legal address in Chișinău). Ground Real Succes Stadium, Chișinău, capacity 150, opening not printed. Divizia B 2015-16, 2018; the page lists Liga 8th of 8 (relegated) and Liga 1 3rd of 6 for 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Sparta Selemet",
+        "from": 2011,
+        "sources": [
+          "https://en.wikipedia.org/wiki/CSF_Spartanii_Sportul"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-arsimi",
+    "name": "Arsimi",
+    "fullName": "Klubi Futbollistik Arsimi 1973",
+    "country": "north-macedonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Arsimi"
+    ],
+    "founded": 1973,
+    "notes": "R-342: founded 1973 in Čegrane, a village near Gostivar; former names not printed. Ground City Stadium Gostivar, capacity 4,000, opening not printed. Third League 2021-22 (runners-up 2020-21); Second League runners-up 2024-25; First League 6th in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kf-bashkimi-kumanove-1947",
+    "name": "Bashkimi Kumanovo",
+    "fullName": "Klubi Futbollistik Bashkimi Kumanovë 1947",
+    "country": "north-macedonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Bashkimi_1947"
+    ],
+    "founded": 2009,
+    "notes": "R-342: founded 2009 in Kumanovo after the dissolution of the separate KF Bashkimi (1947-2008), which folded over high financial debt; the federation keeps the two clubs' records separate, though the old club is widely regarded as its predecessor; some page elements list \"Bashkimi (2011)\". The 1947-2008 KF Bashkimi is not staged as its own id (the disambiguation page prints no facts for it). Ground KF Bashkimi Stadium, capacity 3,500, city and opening not printed. Macedonian First League 7th in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-makedonija-gjorce-petrov",
+    "name": "Makedonija Gjorče Petrov",
+    "fullName": "FK Makedonija Gjorče Petrov",
+    "country": "north-macedonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Makedonija_Gjorče_Petrov"
+    ],
+    "founded": 1932,
+    "notes": "R-342: founded 1932 in Skopje (Gjorče Petrov municipality); earlier names HASK, Lokomotiva, Rudar, Industrijalec and Jugokokta (no years printed); current name from the 1989/90 season; after 2009-10 the federation expelled Makedonija GP and the board took over MFK Treska of Šiševo, moved to the club's stadium; the federation accepted the change from Treska to FK Makedonija Gjorče Petrov on 10 January 2012; MFK Treska used in 2010-11 and autumn 2011-12. Ground Gjorče Petrov Stadium, capacity 3,000, opened 1971. League 1990-91, 2008-09; Cup 2005-06, 2021-22, 2022-23; First League 10th and relegated in 2025-26. The string \"Makedonija G.P\" is this club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "MFK Treska",
+        "from": 2010,
+        "to": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Makedonija_Gjorče_Petrov"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-pelister",
+    "name": "Pelister",
+    "fullName": "Fudbalski klub Pelister (Фудбалски клуб Пелистер)",
+    "country": "north-macedonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Pelister"
+    ],
+    "founded": 1945,
+    "notes": "R-342: founded 1945 per the infobox; the History section says the club was originally formed in 1924 (names Omladina, later Pelister, then SK Bitola, years not printed; reappeared as Pelister in 1945; merged with FK Rabotnik in 1946 but kept the name Pelister). Ground Petar Miloševski Stadium, Bitola, capacity 8,587, opening not printed. Republic League 1926, 1950, 1951, 1957, 1960, 1961, 1975, 1982; Second League 2005-06, 2011-12; Republic Cup 1958-59, 1961-62, 1984-85, 1990-91; Macedonian Cup 2000-01, 2016-17; First League 8th and relegated in 2025-26 (lead says Second League). Page read to 100,000 of 154,795 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-rabotnicki",
+    "name": "Rabotnički",
+    "fullName": "Fudbalski klub Rabotnichki Skopje (Фудбалски клуб Работнички Скопје)",
+    "country": "north-macedonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Rabotnički"
+    ],
+    "founded": 1937,
+    "notes": "R-342: founded 4 October 1937 in Skopje; re-established in 1945 after the liberation of Skopje, following a wartime pause; former names not printed. Ground Toše Proeski Arena (formerly the Philip II Arena), Skopje, capacity 33,011 (temporarily about 21,418 for 2025-26), opening 1947 from a navbox. Republic League 1953, 1966, 1968, 1973, 1977, 1980; First League 2004-05, 2005-06, 2007-08, 2013-14; Cup 2007-08, 2008-09, 2013-14, 2014-15; First League 11th of 12 and relegated in 2025-26. Page read to 100,000 of 108,753 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kf-shkupi",
+    "name": "Shkupi",
+    "fullName": "Klubi Futbollistik Shkupi",
+    "country": "north-macedonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Shkupi"
+    ],
+    "founded": 1927,
+    "notes": "R-342: founded 1927 in Čair, Skopje, as KF Zafer (official start date of the club and its supporters); Sloga after the Second World War (year not printed); FK Sloga Jugomagnat renamed 1989; KF Shkupi from the 2012 merger with FC Albarsa; the federation says Shkupi is not the legal successor of Sloga Jugomagnat and keeps their records separate. Ground Čair Stadium, capacity 4,500, city and opening not printed. First League 2021-22 (runners-up 2020-21, 2022-23); Second League 2014-15; Third League 2012-13; First League 12th of 12 and relegated in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "KF Zafer",
+        "from": 1927,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Shkupi"
+        ]
+      },
+      {
+        "name": "FK Sloga Jugomagnat",
+        "from": 1989,
+        "to": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Shkupi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kf-struga-trim-lum",
+    "name": "Struga",
+    "fullName": "Football club Struga Trim & Lum",
+    "country": "north-macedonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Struga"
+    ],
+    "founded": 2015,
+    "notes": "R-342: founded August 2015 in Struga (page title redirects from \"FK Struga\"); former names not printed. Ground Gradska Plaža Stadium, capacity 2,000, city and opening not printed. First League 2022-23, 2023-24; Second League 2018-19; Third League 2016-17; First League 3rd of 12 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kf-shkendija",
+    "name": "Shkëndija",
+    "fullName": "Klubi i Futbollit Shkëndija",
+    "country": "north-macedonia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Shkëndija"
+    ],
+    "founded": 1979,
+    "notes": "R-342: founded 27 August 1979 in Tetovo; dissolved in the early 1980s and re-established in 1992 after independence; former names not printed. Ground conflicting: infobox City Stadium Gostivar (temporary), capacity 4,000; main text Ecolog Arena, Tetovo (formerly Tetovo City Stadium), capacity about 15,000, opened 1981. First League 2010-11, 2017-18, 2018-19, 2020-21, 2024-25 (runners-up 2015-16, 2016-17, 2023-24, 2025-26); Cup 2015-16, 2017-18; Supercup 2011. Page read to 100,000 of 175,144 characters. Gostivar ground not staged separately (city-stadium-gostivar is in R-342). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "birkirkara-fc",
+    "name": "Birkirkara",
+    "fullName": "Birkirkara Football Club",
+    "country": "malta",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birkirkara_F.C."
+    ],
+    "founded": 1950,
+    "notes": "R-342: founded 1950 in Birkirkara by the amalgamation of Birkirkara United and Birkirkara Celtic (years of those names not printed). Ground Ta' Qali Stadium (National Stadium), capacity 16,997, city and opening not printed. Maltese Premier League 1999-2000, 2005-06, 2009-10, 2012-13; Premier League 8th of 12 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "hibernians-fc",
+    "name": "Hibernians",
+    "fullName": "Hibernians Football Club",
+    "country": "malta",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hibernians_F.C."
+    ],
+    "founded": 1922,
+    "notes": "R-342: founded 1922 in Paola as Constitutionals FC (one season); renamed Hibernians about a year after May 1930, so likely 1931 (as printed). Ground Tony Bezzina Stadium (also Hibernians Stadium), Paola, capacity 2,968 (infobox) or about 3,000 (text), opening not printed. 13 league titles 1960-61 to 2021-22; FA Trophy 11 wins, most recently 2024-25; Super Cup 1994, 2007, 2015, 2022, 2026; Premier League 7th of 12 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Constitutionals FC",
+        "from": 1922,
+        "to": 1931,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hibernians_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marsaxlokk-fc",
+    "name": "Marsaxlokk",
+    "fullName": "Marsaxlokk Football Club",
+    "country": "malta",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marsaxlokk_F.C."
+    ],
+    "founded": 1949,
+    "notes": "R-342: founded 1949 in Marsaxlokk (associated with \"Marsaxlokk White Stars\"; no other names printed); left and rejoined the MFA competitions in 1957 and 1965. Ground Marsaxlokk Ground, capacity 1,000, opening not printed. Premier League 2006-07; Cup runners-up 2003-04, 2022-23; First Division 2001-02, 2009-10; Premier League 3rd of 12 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "mosta-fc",
+    "name": "Mosta",
+    "fullName": "Mosta Football Club",
+    "country": "malta",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mosta_F.C."
+    ],
+    "founded": 1935,
+    "notes": "R-342: founded 1935 in Mosta; former names not printed. Ground Charles Abela Memorial Stadium, capacity 700, opening not printed. First Division 1986-87 (runners-up 2001-02, 2004-05); Second Division 1984-85, 1992-93; Third Division 1964-65; Premier League 11th of 14 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "naxxar-lions-fc",
+    "name": "Naxxar Lions",
+    "fullName": "Naxxar Lions Football Club",
+    "country": "malta",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Naxxar_Lions_F.C."
+    ],
+    "founded": 1920,
+    "notes": "R-342: founded 1920 in Naxxar, northern Malta; former names and ground not printed. First Division 1987-88, 1993-94, 2012-13; Second Division 1945-46 and 1986-87; Third Division 1985-86; Premier League 6th in 2023-24. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "tarxien-rainbows-fc",
+    "name": "Tarxien Rainbows",
+    "fullName": "Tarxien Rainbows Football Club",
+    "country": "malta",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tarxien_Rainbows_F.C."
+    ],
+    "founded": 1934,
+    "notes": "R-342: founded April 1934 in Tarxien as Rainbows Tarxien (end year not printed). Ground Tony Cassar Sports Ground, Tarxien, capacity 1,000, opening not printed. First Division 2007-08 (History text); Maltese Challenge League 2nd of 16 and promoted in 2024-25. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Rainbows Tarxien",
+        "from": 1934,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Tarxien_Rainbows_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hamrun-spartans-fc",
+    "name": "Ħamrun Spartans",
+    "fullName": "Ħamrun Spartans Football Club",
+    "country": "malta",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ħamrun_Spartans_F.C."
+    ],
+    "founded": 1907,
+    "notes": "R-342: founded 1907 in Ħamrun as Ħamrun Liberty (formation year not printed), renamed Ħamrun Spartans in 1946-47. Ground Victor Tedesco Stadium, capacity 2,000, city and opening not printed. 11 league titles: 1913-14, 1917-18, 1946-47, 1982-83, 1986-87, 1987-88, 1990-91, 2020-21, 2022-23, 2023-24, 2024-25; FA Trophy 1982-83 to 1991-92 (six); Super Cup 1987-1992 and 2023, 2024; Premier League 3rd of 12 in 2025-26. The strings \"Hamrun Spartans\" and \"Ħamrun Spartans\" are this club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Ħamrun Liberty",
+        "from": 1907,
+        "to": 1947,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ħamrun_Spartans_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f91-dudelange",
+    "name": "F91 Dudelange",
+    "fullName": "F91 Dudelange",
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F91_Dudelange"
+    ],
+    "founded": 1991,
+    "notes": "R-342: founded 26 April 1991 in Dudelange by a merger of Alliance Dudelange, Stade Dudelange and US Dudelange, taking Alliance's place in the Division of Honour for 1991-92. Ground Stade Jos Nosbaum, capacity 2,558, opening not printed. National Division 16 titles from 1999-2000 to 2021-22; Cup 8 wins 2003-04 to 2018-19; National Division 5th of 16 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-jeunesse-canach",
+    "name": "Jeunesse Canach",
+    "fullName": "Football Club Jeunesse Canac",
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Jeunesse_Canach"
+    ],
+    "founded": 1930,
+    "notes": "R-342: founded 1930 per the body text (infobox gives 27 February 1957) in Canach as FC Fortuna Canach; dissolved at the start of the Second World War, reformed 1946, dissolved 1953 and revived in 1957 under the current name. Ground Stade Fernand Weber, capacity 1,000, city and opening not printed. Honours not printed; National Division 13th of 16 and relegated in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FC Fortuna Canach",
+        "from": 1930,
+        "to": 1957,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Jeunesse_Canach"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-mamer-32",
+    "name": "Mamer 32",
+    "fullName": "Football Club Mamer 32",
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Mamer_32"
+    ],
+    "founded": 1932,
+    "notes": "R-342: founded January 1932 in Mamer; former names and honours not printed. Ground Stade François Trausch, Mamer, capacity 2,600, opening not printed. Division of Honour (second tier) in the 2026-27 listing. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-progres-niederkorn",
+    "name": "Progrès Niederkorn",
+    "fullName": "Football Club Progrès Niederkorn",
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Progrès_Niederkorn"
+    ],
+    "founded": 1919,
+    "notes": "R-342: founded 14 August 1919 in Niederkorn as Cercle Sportif Progrès Niederkorn; FK Niederkorn during the German occupation (1942-43 cited). Ground Stade Jos Haupert, capacity 2,800, opening not printed. National Division 1952-53, 1977-78, 1980-81 (runners-up seven times, latest 2022-23); Cup 1932-33, 1944-45, 1976-77, 1977-78, 2023-24; National Division 11th of 16 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Cercle Sportif Progrès Niederkorn",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Progrès_Niederkorn"
+        ]
+      },
+      {
+        "name": "FK Niederkorn",
+        "from": 1942,
+        "to": 1944,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Progrès_Niederkorn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-rodange-91",
+    "name": "Rodange 91",
+    "fullName": "FC Rodange 91",
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Rodange_91"
+    ],
+    "founded": 1991,
+    "notes": "R-342: founded 1991 in Rodange (the infobox prints \"31 April 1991\", not a valid date) by a merger of FC Chiers (1907) and FC Racing (1931). Ground Stade Joseph Philippart, capacity 3,400, city not printed, a new stand opened in May 2023. Honours not printed; National Division 16th of 16 and relegated in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-swift-hesperange",
+    "name": "Swift Hesperange",
+    "fullName": "Football Club Swift Hesperange",
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Swift_Hesperange"
+    ],
+    "founded": 1916,
+    "notes": "R-342: founded 2 July 1916 in Hesperange; FV Rot-Weiß Hesperingen in 1940 during the German occupation, original name restored 1944. Ground Stade Alphonse Theis, capacity 4,100, opening not printed. National Division 2022-23 (runners-up 2023-24); Cup 1989-90 (runners-up 2023-24); National Division 12th of 16 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "FV Rot-Weiß Hesperingen",
+        "from": 1940,
+        "to": 1944,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Swift_Hesperange"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-una-strassen",
+    "name": "UNA Strassen",
+    "fullName": "Football Club Union Athlétique Strassen",
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_UNA_Strassen"
+    ],
+    "founded": 1922,
+    "notes": "R-342: founded 13 February 1922 in Strassen as Union Athlétique Strassen; no other names printed. Ground Stade An de Millewisen, capacity 2,500, city not printed, inaugurated 27 October 2025. Honours not printed; best results: National Division runners-up 2024-25, Cup semi-finals 2023-24; National Division 4th of 16 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "union-titus-petange",
+    "name": "Union Titus Pétange",
+    "fullName": "Union Titus Pétange",
+    "country": "luxembourg",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Union_Titus_Pétange"
+    ],
+    "founded": 2015,
+    "notes": "R-342: founded 29 April 2015 in Pétange by a merger of CS Pétange and FC Titus Lamadelaine, both then in the Division of Honour. Ground Stade Municipal, capacity 2,400, opening not printed. Honours not printed; National Division 15th of 16 and relegated in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sp-la-fiorita",
+    "name": "La Fiorita",
+    "fullName": "Società Polisportiva La Fiorita",
+    "country": "san-marino",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.P._La_Fiorita"
+    ],
+    "founded": 1967,
+    "notes": "R-342: founded 1967 in Montegiardino; former names not printed. Ground Stadio Igor Crescentini, capacity 500, city and opening not printed. League 1986-87, 1989-90, 2013-14, 2016-17, 2017-18, 2021-22; Coppa Titano 1985-86, 2011-12, 2012-13, 2015-16, 2017-18, 2020-21, 2023-24, 2025-26; Trofeo Federale 1986, 1987, 2007; Super Coppa 2012, 2018, 2021; Campionato Sammarinese 4th of 16 (Girone A) in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sp-tre-fiori",
+    "name": "Tre Fiori",
+    "fullName": "Società Polisportiva Tre Fiori Football Club",
+    "country": "san-marino",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.P._Tre_Fiori"
+    ],
+    "founded": 1949,
+    "notes": "R-342: founded 1949 (no exact date printed) at the castle of Fiorentino, San Marino; former names not printed. Ground Stadio di Fiorentino, capacity 1,000, opening not printed. Campionato Sammarinese 9 titles (1987-88, 1992-93, 1993-94, 1994-95, 2008-09, 2009-10, 2010-11, 2019-20, 2025-26); Coppa Titano 8; Trofeo Federale 4; Super Coppa 2019, 2022, 2026; champions 2025-26. The string \"Fiorentino\" may refer to the castle or to S.S. Fiorentino, a different club, not staged. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-domagnano",
+    "name": "Domagnano",
+    "fullName": "Football Club Domagnano",
+    "country": "san-marino",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.P._Domagnano"
+    ],
+    "founded": 1966,
+    "notes": "R-342: founded 1966 in Domagnano; formerly SP Domagnano (years not printed). Ground Campo sportivo di Domagnano, capacity 500, opening not printed (the Libertas page names the same ground). Campionato Sammarinese 1988-89, 2001-02, 2002-03, 2004-05; Coppa Titano 1972, 1988, 1990, 1992, 1996, 2001, 2002, 2003; Federal Trophy 1990, 2001, 2004; 6th of 16 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ss-folgore-falciano",
+    "name": "Folgore Falciano",
+    "fullName": "Società Sportiva Folgore Falciano Calcio",
+    "country": "san-marino",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.S._Folgore/Falciano"
+    ],
+    "founded": 1972,
+    "notes": "R-342: founded 1972 in Falciano, Serravalle; former names not printed. Ground San Marino Stadium (Serravalle, shared with Juvenes/Dogana, whose page calls it Stadio Olimpico), capacity 6,664, city and opening not printed. Campionato Sammarinese 1996-97, 1997-98, 1999-2000, 2014-15, 2020-21; Coppa Titano 2014-15; Federal Trophy 1997, 2000; Super Coppa 2015; 5th of 16 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ac-juvenes-dogana",
+    "name": "Juvenes/Dogana",
+    "fullName": "Associazione Calcio Juvenes/Dogana",
+    "country": "san-marino",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A.C._Juvenes/Dogana"
+    ],
+    "founded": 2000,
+    "notes": "R-342: founded 2000 in Dogana (Serravalle) after the merger of S.S. Juvenes and G.S. Dogana (years of those names not printed). Ground Stadio Olimpico, Serravalle, capacity 6,664 (san-marino-stadium-serravalle), opening not printed. Coppa Titano 9 in all: Juvenes 1965, 1968, 1976, 1978, 1984; Dogana 1977, 1979; Juvenes/Dogana 2008-09, 2010-11; 9th of 16 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ac-libertas",
+    "name": "Libertas",
+    "fullName": "Associazione Calcio Libertas",
+    "country": "san-marino",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A.C._Libertas"
+    ],
+    "founded": 1928,
+    "notes": "R-342: founded 1928 in Borgo Maggiore; former names not printed. Grounds Campo Sportivo di Borgo Maggiore and Campo Sportivo di Domagnano (campo-sportivo-di-domagnano), one capacity of 500 printed for both, opening not printed. Campionato Sammarinese 1995-96; Coppa Titano 1937, 1950, 1954, 1958, 1959, 1961, 1987, 1989, 1991, 2006, 2014; Federal Trophy 1989, 1992, 1996; Super Coppa 2014; Girone B, 13th of 16 in 2024-25 (the page prints no later season). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ss-murata",
+    "name": "Murata",
+    "fullName": "Società Sportiva Murata",
+    "country": "san-marino",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.S._Murata"
+    ],
+    "founded": 1966,
+    "notes": "R-342: founded 1966 in the city of San Marino (Murata civil parish); former names not printed. Ground Stadio Fonte dell'Ovo, capacity 600, city and opening not printed. Campionato Sammarinese 2005-06, 2006-07, 2007-08; Coppa Titano 1997, 2007, 2008; Federal Trophy 2006, 2008, 2009; 16th of 16 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ss-pennarossa",
+    "name": "Pennarossa",
+    "fullName": "Società Sportiva Pennarossa",
+    "country": "san-marino",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.S._Pennarossa"
+    ],
+    "founded": 1968,
+    "notes": "R-342: founded 1968 in Chiesanuova; former names not printed. Ground Campo Sportivo di Chiesanuova, capacity and opening not printed. Campionato Sammarinese 2003-04; Coppa Titano 2003, 2004; Federal Trophy 2003; 11th of 16 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "as-san-giovanni",
+    "name": "San Giovanni",
+    "fullName": "Associazione Sportiva San Giovanni",
+    "country": "san-marino",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.S._San_Giovanni"
+    ],
+    "founded": 1948,
+    "notes": "R-342: founded 1948 in San Giovanni sotto le Penne, civil parish of Borgo Maggiore; a disruption in the late 1950s with a return to the field in 1957; former names not printed. Ground Stadio Borgo Maggiore, capacity 1,000, city inferred from the name, opening not printed. Campionato Sammarinese runners-up 1985-86; Coppa Titano runners-up 2012-13; 12th of 16 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ac-virtus",
+    "name": "Virtus",
+    "fullName": "Associazione Calcio Virtus",
+    "country": "san-marino",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.S._Virtus"
+    ],
+    "founded": 1964,
+    "notes": "R-342: founded 1964 in Acquaviva; former names not printed. Ground Stadio di Acquaviva, capacity 2,000, opening not printed. Campionato Sammarinese 2023-24, 2024-25 (runners-up 1987-88, 2025-26); Coppa Titano 2022-23, 2024-25; Super Coppa 2023, 2024, 2025; Federal Trophy 1988; 2nd of 16 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kf-elbasani",
+    "name": "Elbasani",
+    "fullName": "Klubi i Futbollit Elbasani",
+    "country": "albania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Elbasani"
+    ],
+    "founded": 1929,
+    "notes": "R-342: founded 1929 in Elbasan from the fusion of Afërdita Elbasan and Përparimi Elbasan; names as printed: Urani Elbasan (1929), KS Skampa Elbasan (briefly, before 1930), Bashkimi Elbasanas (1933), KS Elbasani (1949), KF Puna Elbasan (1950), KS Labinoti Elbasan (1958-1991), KF Elbasani after 1991. Ground Elbasan Arena (opened 1967 as Labinot Stadium), capacity 12,500 (infobox) or 12,800 (text, after the 2014 reconstruction). Kategoria Superiore 1983-84, 2005-06; Kategoria e Parë 1933, 1958, 2001-02, 2013-14; Cup 1975, 1992; Supercup 1992; dissolved 2022 (last season Kategoria e Dytë 2021-22, 7th in Group A). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Urani Elbasan",
+        "from": 1929,
+        "to": 1933,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Elbasani"
+        ]
+      },
+      {
+        "name": "Bashkimi Elbasanas",
+        "from": 1933,
+        "to": 1949,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Elbasani"
+        ]
+      },
+      {
+        "name": "KS Elbasani",
+        "from": 1949,
+        "to": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Elbasani"
+        ]
+      },
+      {
+        "name": "KF Puna Elbasan",
+        "from": 1950,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Elbasani"
+        ]
+      },
+      {
+        "name": "KS Labinoti Elbasan",
+        "from": 1958,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Elbasani"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kf-bylis-ballsh",
+    "name": "Bylis",
+    "fullName": "Klubi i Futbollit Bylis",
+    "country": "albania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Bylis_Ballsh"
+    ],
+    "founded": 1972,
+    "notes": "R-342: founded 14 July 1972 in Ballsh (Mallakastër municipality); names as printed: Unaza e Përpunimit të Thellë të Naftës (1972-80), Ballshi i Ri (1980-91), Ballshi (1991-92). Ground Adush Muça Stadium, capacity 2,464, city and opening not printed. Cup runners-up 2012-13; Kategoria e Parë 2007-08, 2009-10, 2014-15, 2021-22; Kategoria e Dytë 1984-85, 2006-07; finished 9th and was relegated from the Kategoria Superiore in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Unaza e Përpunimit të Thellë të Naftës",
+        "from": 1972,
+        "to": 1980,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Bylis_Ballsh"
+        ]
+      },
+      {
+        "name": "Ballshi i Ri",
+        "from": 1980,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Bylis_Ballsh"
+        ]
+      },
+      {
+        "name": "Ballshi",
+        "from": 1991,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Bylis_Ballsh"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kf-teuta-durres",
+    "name": "Teuta",
+    "fullName": "Klubi i Futbollit Teuta",
+    "country": "albania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+    ],
+    "founded": 1920,
+    "notes": "R-342: founded 29 January 1920 in Durrës; names as printed: Klubi Sportiv Urani 1920-1922, Sport Klub Durrës 1922-1930, Klubi Sportiv Teuta Durrës from 1930, KS Ylli i Kuq Durrës (Communist era, year not printed), SK Durrës 1950, SK Puna Durrës 1951, KS Lokomotiva Durrës 1958-1991, KS Teuta Durrës since 1991. Ground Niko Dovana Stadium, capacity 12,040 (infobox) or around 13,000 (text), opened 1965. Kategoria Superiore 1993-94, 2020-21; Cup 1994-95, 1999-2000, 2004-05, 2019-20; Supercup 2020, 2021; Kategoria e Parë 1959, 1961; Kategoria Superiore 8th in 2025-26. Page read to 100,000 of 103,494 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Klubi Sportiv Urani",
+        "from": 1920,
+        "to": 1922,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+        ]
+      },
+      {
+        "name": "Sport Klub Durrës",
+        "from": 1922,
+        "to": 1930,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+        ]
+      },
+      {
+        "name": "SK Durrës",
+        "from": 1950,
+        "to": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+        ]
+      },
+      {
+        "name": "SK Puna Durrës",
+        "from": 1951,
+        "to": 1958,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+        ]
+      },
+      {
+        "name": "KS Lokomotiva Durrës",
+        "from": 1958,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kf-vora",
+    "name": "Vora",
+    "fullName": "Vora Futboll Klub",
+    "country": "albania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Vora"
+    ],
+    "founded": 1989,
+    "notes": "R-342: founded 1989 in Vorë; former names not printed. Ground Vora Stadium, capacity 3,200, city and opening not printed. Kategoria e Parë 2024-25; Kategoria e Dytë 2017-18, 2019-20, 2022-23; Kategoria e Tretë 2011-12; Kategoria Superiore 7th in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-alashkert",
+    "name": "Alashkert",
+    "fullName": "Football Club Alashkert",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Alashkert"
+    ],
+    "founded": 1990,
+    "notes": "R-342: founded 1990 in Martuni; dissolved in early 2000 and refounded in late 2011 by Bagrat Navoyan; moved from Martuni to Yerevan for 2013-14. Ground Alashkert Stadium, Yerevan, capacity 6,850, opening not printed. Premier League 2015-16, 2016-17, 2017-18, 2020-21; Cup 2018-19; First League 2012-13; Supercup 2016, 2018, 2021. Page read to 100,000 of 148,610 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-bkma-yerevan",
+    "name": "BKMA Yerevan",
+    "fullName": "Բանակի Կենտրոնական Մարզական Ակումբ Երևան (Central Sport Club of the Army, Yerevan)",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_BKMA_Yerevan"
+    ],
+    "founded": 1947,
+    "notes": "R-342: founded 1947 in Yerevan (date not printed); CSKA Yerevan in the Soviet era (years not printed); folded in mid-1997 and was inactive until revived in 2019 by the then Defence Minister David Tonoyan. Ground Yerevan Football Academy Stadium (existing staged ground yerevan-football-academy-stadium), capacity 1,428, city and opening not printed. Honours not printed; Armenian Premier League 7th in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-gandzasar-kapan",
+    "name": "Gandzasar Kapan",
+    "fullName": "Football Club Gandzasar Kapan",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Gandzasar_Kapan"
+    ],
+    "founded": 2004,
+    "notes": "R-342: founded 2004 in Kapan, Syunik Province (date not printed); former names not printed. Ground Kapan Stadium, capacity 3,000 (infobox); the text names Gandzasar Stadium, capacity 3,500; opening not printed. First League 2023-24; Cup 2017-18 (runners-up 2013-14); Super Cup runners-up 2018; Premier League 8th of 11 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-pyunik",
+    "name": "Pyunik",
+    "fullName": "Football Club Pyunik (Փյունիկ Ֆուտբոլային ակումբ)",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Pyunik"
+    ],
+    "founded": 1992,
+    "notes": "R-342: founded 20 January 1992 in Yerevan (Kentron) as Homenetmen Yerevan (1992-1995), FC Pyunik from 1995; withdrew from football after 1998 and returned by absorbing FC Armenicum; ownership passed from Artur Soghomonyan to Anton Farber on 31 December 2024. Ground Vazgen Sargsyan Republican Stadium, capacity 14,403, opening not printed. League titles 1992, 1995-96, 1996-97, 2001-2010, 2014-15, 2021-22, 2023-24; Premier League 3rd of 10 in 2025-26. Page read to 100,000 of 142,025 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Homenetmen Yerevan",
+        "from": 1992,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Pyunik"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-shirak",
+    "name": "Shirak",
+    "fullName": "Football Club Shirak (Շիրակ Ֆուտբոլային Ակումբ)",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Shirak"
+    ],
+    "founded": 1958,
+    "notes": "R-342: founded 1958 in Gyumri as Shirak Leninakan; Shirak Kumayri after the Soviet collapse (c. 1992), Shirak Gyumri from late 1992 (first season under that name 1993). Ground Gyumri City Stadium, capacity 4,500, opened 1924. Premier League 1992, 1994, 1999, 2012-13; Cup 2011-12, 2016-17; Super Cup 1997, 2000, 2003, 2013, 2017, 2023; Premier League 7th of 11 in 2024-25 (the page prints no later season). Page read to 100,000 of 106,620 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Shirak Leninakan",
+        "from": 1958,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Shirak"
+        ]
+      },
+      {
+        "name": "Shirak Kumayri",
+        "from": 1992,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Shirak"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-urartu",
+    "name": "Urartu",
+    "fullName": "Football Club Urartu (Ուրարտու Ֆուտբոլային Ակումբ)",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Urartu"
+    ],
+    "founded": 1992,
+    "notes": "R-342: founded 1992 (infobox 20 January, body text 21 January) in the village of Kotayk as Banants Kotayk; FC Banants until 1 August 2019, then FC Urartu; merged with FC Kotayk of Abovyan in 1995, demerged and moved to Yerevan in 2001, merged with FC Spartak Yerevan in early 2003 (Spartak became the youth academy). Ground Urartu Stadium, Yerevan, capacity 4,860, opened 2008 (3,600 seats then, expanded 2011). Premier League 2013-14, 2022-23; Cup 1992, 2007, 2016, 2022-23; Supercup 2014; Premier League 5th of 10 in 2025-26. Page read to 100,000 of 116,990 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Banants Kotayk",
+        "from": 1992,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Urartu"
+        ]
+      },
+      {
+        "name": "FC Banants",
+        "from": 1995,
+        "to": 2019,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Urartu"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zira-fk",
+    "name": "Zira",
+    "fullName": "Zirə Futbol Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zira_FK"
+    ],
+    "founded": 2014,
+    "notes": "R-342: founded 28 July 2014, based in Zirə, Baku; former names not printed. Ground Zira Olympic Sport Complex Stadium, capacity 1,500, city and opening not printed. Honours not printed as a section; Cup runners-up 2021-22, 2023-24, 2025-26; Premier League second in 2015-16, 2023-24, 2024-25; 5th of 12 in 2025-26 (retried under the title Zira_FK after the 404 of the earlier title). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "gabala-fc",
+    "name": "Gabala",
+    "fullName": "Qəbələ İdman Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabala_FC"
+    ],
+    "founded": 2005,
+    "notes": "R-342: founded 4 May 2005 per the infobox in Qabala (originally founded as Goy Gol on 3 July 1995); names as printed: Goy Gol (1995), Gilan PFK (after the 2006 move to Qabala), Qəbələ PFK (from 31 August 2007). Ground Gabala City Stadium, capacity 3,748, opening not printed. Premier League runners-up 2016-17, 2017-18; Cup 2018-19, 2022-23 (runners-up 2013-14, 2016-17, 2017-18); First Division 2005-06, 2024-25. Page read to 100,000 of 140,346 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Goy Gol",
+        "from": 1995,
+        "to": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gabala_FC"
+        ]
+      },
+      {
+        "name": "Gilan PFK",
+        "from": 2006,
+        "to": 2007,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gabala_FC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sumgayit-fk",
+    "name": "Sumgayit",
+    "fullName": "Sumqayıt Futbol Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sumgayit_FK"
+    ],
+    "founded": 2010,
+    "notes": "R-342: founded 2010 in Sumgait; the club announced in January 2012 that its old name was restored (the page does not give the name); entered the top flight in May 2011 as a wildcard replacing the defunct Absheron. Ground Sumgayit City Stadium (Mehdi Huseynzade Stadium), Sumgait, capacity 9,502, opening not printed. Cup runners-up 2018-19, 2020-21; Premier League 7th of 12 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kapaz-pfk",
+    "name": "Kapaz",
+    "fullName": "Kapaz Professional Football Club",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kapaz_PFK"
+    ],
+    "founded": 1959,
+    "notes": "R-342: founded 1959 in Ganja as Toxucu; names as printed: Taraggi (year not printed), Dinamo Kirovobad (1968), Kapaz (1982), Kapaz (1991), Ganja (2005), Kapaz PFC (2011). Ground Ganja City Stadium, capacity 15,343, opening not printed. League 1994-95, 1997-98, 1998-99; Cup 1993-94, 1996-97, 1997-98, 1999-00; First Division 2009-10; Soviet First League 1967; Premier League 10th of 12 in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Toxucu",
+        "from": 1959,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kapaz_PFK"
+        ]
+      },
+      {
+        "name": "Dinamo Kirovobad",
+        "from": 1968,
+        "to": 1982,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kapaz_PFK"
+        ]
+      },
+      {
+        "name": "FK Ganja",
+        "from": 2005,
+        "to": 2011,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kapaz_PFK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shamakhi-fk",
+    "name": "Shamakhi",
+    "fullName": "Şamaxı Futbol Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shamakhi_FK"
+    ],
+    "founded": 1997,
+    "notes": "R-342: founded 1997 (date not printed) in Shamakhi; names as printed: Xəzər Universiteti FK (1999-2004), İnter Bakı PİK (2004-2017; in summer 2004 the Khazar University club's rights passed to the newly created Inter Baku), Keşlə FK (2017-2022), Şamaxı FK (April 2022). Ground Shamakhi City Stadium, capacity 2,176 (infobox) or 2,200 (text), opening not stated. Premier League 2007-08, 2009-10; Cup 2017-18, 2020-21; CIS Cup 2011; Premier League 8th of 12 in 2025-26. Page read to 100,000 of 115,517 characters. The strings \"Inter Baku\" and \"Keşlə\" of the tables are this club. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "nameHistory": [
+      {
+        "name": "Xəzər Universiteti FK",
+        "from": 1999,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shamakhi_FK"
+        ]
+      },
+      {
+        "name": "İnter Bakı PİK",
+        "from": 2004,
+        "to": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shamakhi_FK"
+        ]
+      },
+      {
+        "name": "Keşlə FK",
+        "from": 2017,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shamakhi_FK"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "araz-naxcivan-pfk",
+    "name": "Araz-Naxçıvan",
+    "fullName": "Araz-Naxçıvan Peşəkar Futbol Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Araz-Naxçıvan_PFK"
+    ],
+    "founded": 1967,
+    "notes": "R-342: founded 1967 in Nakhchivan; ceased after the Soviet collapse, re-formed in 2001 and folded again within a year over finances, re-established 23 May 2013; former names not printed. Ground Nakhchivan City Stadium, capacity 12,800 (infobox) or 12,000 (text), opening not printed. First Division 2013-14, 2022-23; Premier League third in 2024-25. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
   }
 ]

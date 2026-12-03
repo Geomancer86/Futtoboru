@@ -18400,7 +18400,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/FC_Noah"
     ],
-    "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+    "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive). R-342: capacity 3,946 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
     "capacity": 3946
   },
   {
@@ -18537,5 +18537,913 @@
     ],
     "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
     "capacity": 16227
+  },
+  {
+    "id": "yud-alef-stadium-ashdod",
+    "name": "Yud-Alef Stadium",
+    "description": "Yud-Alef Stadium, Ashdod, home of F.C. Ashdod; capacity 7,800.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F.C._Ashdod"
+    ],
+    "notes": "R-342: capacity 7,800 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 7800
+  },
+  {
+    "id": "doha-stadium-sakhnin",
+    "name": "Doha Stadium",
+    "description": "Doha Stadium, Sakhnin, home of Bnei Sakhnin; capacity 8,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bnei_Sakhnin_F.C."
+    ],
+    "notes": "R-342: capacity 8,500 and opening 2006 as printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8500
+  },
+  {
+    "id": "teddy-stadium-jerusalem",
+    "name": "Teddy Stadium",
+    "description": "Teddy Stadium, Jerusalem, home of Hapoel Jerusalem; capacity 31,733.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hapoel_Jerusalem_F.C."
+    ],
+    "notes": "R-342: capacity 31,733 as printed; the club moved there in 1992; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 31733
+  },
+  {
+    "id": "tiberias-municipal-stadium",
+    "name": "Tiberias Municipal Stadium",
+    "description": "Municipal Stadium, Tiberias, home of Ironi Tiberias; capacity 4,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ironi_Tiberias_F.C."
+    ],
+    "notes": "R-342: capacity 4,500 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4500
+  },
+  {
+    "id": "green-stadium-nof-hagalil",
+    "name": "Green Stadium",
+    "description": "Green Stadium, Nof HaGalil (Nazareth Illit in the infobox), home of Maccabi Bnei Reineh; capacity 5,200.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maccabi_Bnei_Reineh_F.C."
+    ],
+    "notes": "R-342: capacity 5,200 as printed; the page names Nazareth Illit and Nof HaGalil for the city; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5200
+  },
+  {
+    "id": "gargzdai-stadium",
+    "name": "Gargždai Stadium",
+    "description": "Gargždai Stadium, Gargždai, home of Banga; capacity about 2,300.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Banga"
+    ],
+    "notes": "R-342: capacity about 2,300 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2300
+  },
+  {
+    "id": "alytus-stadium",
+    "name": "Alytus Stadium",
+    "description": "Alytus Stadium, Alytus, home of Dainava; capacity 3,790.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Dainava_Alytus"
+    ],
+    "notes": "R-342: capacity 3,790 as printed; renovated in 2010; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3790
+  },
+  {
+    "id": "telsiai-central-stadium",
+    "name": "Telšiai Central Stadium",
+    "description": "Telšiai Central Stadium, Telšiai, home of Džiugas; capacity 2,400.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Džiugas_Telšiai"
+    ],
+    "notes": "R-342: capacity 2,400 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2400
+  },
+  {
+    "id": "raudondvaris-stadium",
+    "name": "Raudondvaris Stadium",
+    "description": "Raudondvaris Stadium, Raudondvaris, home of Hegelmann; capacity 1,550.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Hegelmann"
+    ],
+    "notes": "R-342: capacity 1,550 as printed; the club's first match there was on 22 September 2024; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1550
+  },
+  {
+    "id": "aukstaitija-stadium-panevezys",
+    "name": "Aukštaitija Stadium",
+    "description": "Aukštaitija Stadium, Panevėžys, home of FK Panevėžys; capacity 6,600.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Panevėžys"
+    ],
+    "notes": "R-342: capacity 6,600 as printed; the page does not print the city (Panevėžys is the club's city); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 6600
+  },
+  {
+    "id": "lff-stadium-vilnius",
+    "name": "LFF Stadium",
+    "description": "LFF Stadium, Vilnius, home of Riteriai; capacity 5,067 (up to 5,500 in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Riteriai"
+    ],
+    "notes": "R-342: capacity 5,067 in the infobox, up to 5,500 in the text; opened 2004 as the Vėtra Stadium. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5067
+  },
+  {
+    "id": "marijampole-arena",
+    "name": "Marijampolės Arena",
+    "description": "Marijampolės Arena, Marijampolė, home of Sūduva; capacity 6,250.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Sūduva_Marijampolė"
+    ],
+    "notes": "R-342: capacity 6,250 as printed; opened 6 July 2008. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 6250
+  },
+  {
+    "id": "savivaldybe-stadium-siauliai",
+    "name": "Savivaldybė Stadium",
+    "description": "Savivaldybė Stadium, Šiauliai, home of FA Šiauliai; capacity 3,030 (4,000 in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FA_Šiauliai"
+    ],
+    "notes": "R-342: capacity 3,030 in the infobox, 4,000 in the Stadium section; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3030
+  },
+  {
+    "id": "audas-stadions-kekava",
+    "name": "Audas stadions",
+    "description": "Audas stadions, Ķekava, home ground of FK Auda; 520 seats.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Auda"
+    ],
+    "notes": "R-342: 520 seats as printed; first game 15 October 2005. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 520
+  },
+  {
+    "id": "grobina-stadium",
+    "name": "Grobiņa Stadium",
+    "description": "Grobiņa Stadium, Grobiņa, home of FK Grobiņa; capacity 200.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Grobiņa"
+    ],
+    "notes": "R-342: capacity 200 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 200
+  },
+  {
+    "id": "zemgale-olympic-center-jelgava",
+    "name": "Zemgale Olympic Center",
+    "description": "Zemgale Olympic Center, Jelgava, home of FK Jelgava; capacity 1,560.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Jelgava"
+    ],
+    "notes": "R-342: capacity 1,560 as printed; opened 2010 (taken from the friendly that marked its opening). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1560
+  },
+  {
+    "id": "daugava-stadium-liepaja",
+    "name": "Daugava Stadium",
+    "description": "Daugava Stadium, Liepāja, home of FK Liepāja; capacity 5,100.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Liepāja"
+    ],
+    "notes": "R-342: capacity 5,100 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5100
+  },
+  {
+    "id": "futbola-centrs-rupnica-riga",
+    "name": "Futbola centrs Rūpnīca",
+    "description": "Futbola centrs Rūpnīca, Sarkandaugava, Riga, home of FK Metta; capacity 500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Metta"
+    ],
+    "notes": "R-342: capacity 500 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 500
+  },
+  {
+    "id": "lnk-sporta-parks-riga",
+    "name": "LNK Sporta Parks",
+    "description": "LNK Sporta Parks, Riga, home of RFS; capacity 2,300.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_RFS"
+    ],
+    "notes": "R-342: capacity 2,300 as printed; city and opening not printed (Riga is the club's city). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2300
+  },
+  {
+    "id": "janis-skredelis-stadium-riga",
+    "name": "Jāņa Skredeļa stadions",
+    "description": "Jāņa Skredeļa stadions, Riga, home of SK Super Nova; capacity 432.",
+    "sources": [
+      "https://lv.wikipedia.org/wiki/Super_Nova"
+    ],
+    "notes": "R-342: capacity 432 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 432
+  },
+  {
+    "id": "tukuma-pilsetas-stadions",
+    "name": "Tukuma Pilsētas Stadions",
+    "description": "Tukuma Pilsētas Stadions, Tukums, home of FK Tukums 2000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Tukums_2000"
+    ],
+    "notes": "R-342: capacity and opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "lillekula-stadium-tallinn",
+    "name": "Lilleküla Stadium",
+    "description": "Lilleküla Stadium (A. Le Coq Arena), Tallinn, home of FCI Levadia; capacity 14,336.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FCI_Levadia"
+    ],
+    "notes": "R-342: capacity 14,336 as printed; opened 2001, expanded 2016-2018. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 14336
+  },
+  {
+    "id": "kuressaare-linnastaadion",
+    "name": "Kuressaare linnastaadion",
+    "description": "Kuressaare linnastaadion, Kuressaare, home of FC Kuressaare; capacity 2,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Kuressaare"
+    ],
+    "notes": "R-342: capacity 2,000 as printed; opened 1958. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2000
+  },
+  {
+    "id": "narva-kalev-fama-stadium",
+    "name": "Narva Kalev-Fama Stadium",
+    "description": "Narva Kalev-Fama Stadium, Narva, home of Narva Trans; capacity 1,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/JK_Narva_Trans"
+    ],
+    "notes": "R-342: capacity 1,000 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "hiiu-stadium-tallinn",
+    "name": "Hiiu Stadium",
+    "description": "Hiiu Stadium, Nõmme, Tallinn, home of Nõmme Kalju; capacity 570.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nõmme_Kalju_FC"
+    ],
+    "notes": "R-342: capacity 570 as printed; opened 1936. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 570
+  },
+  {
+    "id": "paide-kunstmuruvaljak",
+    "name": "Paide kunstmuruväljak",
+    "description": "Paide kunstmuruväljak, Paide, home of Paide Linnameeskond; capacity 542.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paide_Linnameeskond"
+    ],
+    "notes": "R-342: capacity 542 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 542
+  },
+  {
+    "id": "tartu-tamme-stadium",
+    "name": "Tartu Tamme Stadium",
+    "description": "Tartu Tamme Stadium, Tartu, home of Tammeka; capacity 1,750.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/JK_Tammeka_Tartu"
+    ],
+    "notes": "R-342: capacity 1,750 as printed; first opened 1932, renovated and reopened 2011. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1750
+  },
+  {
+    "id": "parnu-rannastaadion",
+    "name": "Pärnu Rannastaadion",
+    "description": "Pärnu Rannastaadion, Pärnu, home of Vaprus; capacity 1,501.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pärnu_JK_Vaprus"
+    ],
+    "notes": "R-342: capacity 1,501 as printed; opened 1929, reconstructed 2015-2016. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1501
+  },
+  {
+    "id": "mokri-dolac-stadium-posusje",
+    "name": "Mokri Dolac Stadium",
+    "description": "Mokri Dolac Stadium, Posušje, home of NK Posušje; capacity 5,040.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Posušje"
+    ],
+    "notes": "R-342: capacity 5,040 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5040
+  },
+  {
+    "id": "gradski-stadion-bijeljina",
+    "name": "Gradski Stadion Bijeljina",
+    "description": "Gradski Stadion (City Stadium), Bijeljina, home of Radnik Bijeljina; capacity 6,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Radnik_Bijeljina"
+    ],
+    "notes": "R-342: capacity 6,000 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 6000
+  },
+  {
+    "id": "gradski-stadion-prijedor",
+    "name": "Gradski stadion Prijedor",
+    "description": "Gradski stadion, Prijedor, home of Rudar Prijedor; capacity 3,540 (6,000 in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Rudar_Prijedor"
+    ],
+    "notes": "R-342: capacity 3,540 in the infobox and 6,000 in the lead; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3540
+  },
+  {
+    "id": "stadion-luke-doboj",
+    "name": "Stadion Luke",
+    "description": "Stadion Luke, Doboj, home of Sloga Doboj; capacity 3,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Sloga_Doboj"
+    ],
+    "notes": "R-342: capacity 3,000 as printed; city and opening not printed (Doboj is the club's city). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "pecara-stadium-siroki-brijeg",
+    "name": "Pecara Stadium",
+    "description": "Pecara Stadium, Široki Brijeg, home of NK Široki Brijeg; capacity 5,147.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Široki_Brijeg"
+    ],
+    "notes": "R-342: capacity 5,147 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5147
+  },
+  {
+    "id": "stadion-topolica-bar",
+    "name": "Stadion Topolica",
+    "description": "Stadion Topolica, Bar, home of Mornar; capacity 2,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Mornar"
+    ],
+    "notes": "R-342: capacity 2,500 as printed; the page does not state the city explicitly (near the Port of Bar); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2500
+  },
+  {
+    "id": "stadion-u-parku-tivat",
+    "name": "Stadion u parku",
+    "description": "Stadion u parku, Tivat, home of Arsenal Tivat; capacity 2,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Arsenal_Tivat"
+    ],
+    "notes": "R-342: capacity 2,000 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2000
+  },
+  {
+    "id": "stadion-pod-vrmcem-kotor",
+    "name": "Stadion Pod Vrmcem",
+    "description": "Stadion Pod Vrmcem, Kotor, home of Bokelj; capacity 425.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Bokelj"
+    ],
+    "notes": "R-342: capacity 425 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 425
+  },
+  {
+    "id": "stadion-pod-racinom-plav",
+    "name": "Stadion Pod Racinom",
+    "description": "Stadion Pod Racinom, Plav, home of Jezero; capacity 3,000 (2,500 seats in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Jezero"
+    ],
+    "notes": "R-342: capacity 3,000 in the infobox, 2,500 seats in the Stadium section; city and opening not printed (Plav is the club's city). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "stadion-mitar-mico-golis-petrovac",
+    "name": "Stadion Mitar Mićo Goliš",
+    "description": "Stadion Mitar Mićo Goliš, Petrovac, home of OFK Petrovac; capacity 1,630.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/OFK_Petrovac"
+    ],
+    "notes": "R-342: capacity 1,630 as printed; reconstructed in 2013; city and opening not printed (Petrovac is the club's town). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1630
+  },
+  {
+    "id": "nikic-city-stadium",
+    "name": "Nikšić City Stadium",
+    "description": "Nikšić City Stadium (Kraj Bistrice), Nikšić, home of Sutjeska; capacity 5,214.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Sutjeska_Nikšić"
+    ],
+    "notes": "R-342: capacity 5,214 as printed; built in 1946. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5214
+  },
+  {
+    "id": "gradski-stadion-bijelo-polje",
+    "name": "Gradski stadion Bijelo Polje",
+    "description": "Gradski stadion, Bijelo Polje, home of Jedinstvo; capacity 4,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Jedinstvo_Bijelo_Polje"
+    ],
+    "notes": "R-342: capacity 4,000 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4000
+  },
+  {
+    "id": "sheriff-arena-tiraspol",
+    "name": "Sheriff Arena",
+    "description": "Sheriff Arena, Tiraspol, home of Sheriff Tiraspol; capacity 12,746.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Sheriff_Tiraspol"
+    ],
+    "notes": "R-342: capacity 12,746 as printed; opened July 2002 (construction completed May 2002). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12746
+  },
+  {
+    "id": "stadionul-municipal-balti",
+    "name": "Stadionul Municipal Bălți",
+    "description": "Stadionul Municipal, Bălți, home of FC Bălți; capacity 5,200.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Bălți"
+    ],
+    "notes": "R-342: capacity 5,200 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5200
+  },
+  {
+    "id": "nisporeni-central-stadium",
+    "name": "Nisporeni Central Stadium",
+    "description": "Nisporeni Central Stadium, home of Dacia Buiucani; capacity 5,200.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Dacia_Buiucani"
+    ],
+    "notes": "R-342: capacity 5,200 as printed; city and opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 5200
+  },
+  {
+    "id": "csr-orhei",
+    "name": "CSR Orhei",
+    "description": "CSR Orhei, Orhei, home of Milsami Orhei; capacity 3,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Milsami_Orhei"
+    ],
+    "notes": "R-342: capacity 3,000 as printed; city and opening not printed (Orhei is the club's city). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "utm-stadium-chisinau",
+    "name": "UTM Stadium",
+    "description": "UTM Stadium, Chișinău, home of Politehnica UTM; capacity 2,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Politehnica_UTM_Chișinău"
+    ],
+    "notes": "R-342: capacity 2,000 as printed; city inferred from a photo caption; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2000
+  },
+  {
+    "id": "real-succes-stadium-chisinau",
+    "name": "Real Succes Stadium",
+    "description": "Real Succes Stadium, Chișinău, home of Spartanii Sportul; capacity 150.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CSF_Spartanii_Sportul"
+    ],
+    "notes": "R-342: capacity 150 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 150
+  },
+  {
+    "id": "city-stadium-gostivar",
+    "name": "City Stadium Gostivar",
+    "description": "City Stadium, Gostivar, home of Arsimi; capacity 4,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Arsimi"
+    ],
+    "notes": "R-342: capacity 4,000 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4000
+  },
+  {
+    "id": "kf-bashkimi-stadium-kumanovo",
+    "name": "KF Bashkimi Stadium",
+    "description": "KF Bashkimi Stadium, Kumanovo, home of Bashkimi Kumanovo; capacity 3,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Bashkimi_1947"
+    ],
+    "notes": "R-342: capacity 3,500 as printed; city and opening not printed (Kumanovo is the club's city). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3500
+  },
+  {
+    "id": "gjorce-petrov-stadium-skopje",
+    "name": "Gjorče Petrov Stadium",
+    "description": "Gjorče Petrov Stadium, Skopje, home of Makedonija Gjorče Petrov; capacity 3,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Makedonija_Gjorče_Petrov"
+    ],
+    "notes": "R-342: capacity 3,000 as printed; opened 1971. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "petar-milosevski-stadium-bitola",
+    "name": "Petar Miloševski Stadium",
+    "description": "Petar Miloševski Stadium, Bitola, home of Pelister; capacity 8,587.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Pelister"
+    ],
+    "notes": "R-342: capacity 8,587 as printed (all-seater); opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 8587
+  },
+  {
+    "id": "tose-proeski-arena-skopje",
+    "name": "Toše Proeski Arena",
+    "description": "Toše Proeski Arena (National Arena), Skopje, home of Rabotnički; capacity 33,011.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Rabotnički"
+    ],
+    "notes": "R-342: capacity 33,011 as printed (temporarily about 21,418 for 2025-26); opening 1947 from the navbox \"1947-present\". Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 33011
+  },
+  {
+    "id": "cair-stadium-skopje",
+    "name": "Čair Stadium",
+    "description": "Čair Stadium, Čair, Skopje, home of Shkupi; capacity 4,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Shkupi"
+    ],
+    "notes": "R-342: capacity 4,500 as printed; city and opening not printed (the club is in Čair, Skopje). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4500
+  },
+  {
+    "id": "gradska-plaza-stadium-struga",
+    "name": "Gradska Plaža Stadium",
+    "description": "Gradska Plaža Stadium, Struga, home of Struga Trim & Lum; capacity 2,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Struga"
+    ],
+    "notes": "R-342: capacity 2,000 as printed; city and opening not printed (Struga is the club's city). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2000
+  },
+  {
+    "id": "ecolog-arena-tetovo",
+    "name": "Ecolog Arena",
+    "description": "Ecolog Arena (formerly Tetovo City Stadium), Tetovo, home of Shkëndija; capacity about 15,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Shkëndija"
+    ],
+    "notes": "R-342: capacity about 15,000 as printed in the text (infobox gives 4,000 for the temporary Gostivar ground); opened 1981. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 15000
+  },
+  {
+    "id": "ta-qali-national-stadium",
+    "name": "Ta' Qali National Stadium",
+    "description": "Ta' Qali Stadium (National Stadium), Ta' Qali, Malta; capacity 16,997 as printed on the Birkirkara page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birkirkara_F.C."
+    ],
+    "notes": "R-342: capacity 16,997 as printed; city and opening not printed (Ta' Qali is a locality of Attard, Malta). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 16997
+  },
+  {
+    "id": "tony-bezzina-stadium-paola",
+    "name": "Tony Bezzina Stadium",
+    "description": "Tony Bezzina Stadium (Hibernians Stadium), Paola, home of Hibernians; capacity 2,968.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hibernians_F.C."
+    ],
+    "notes": "R-342: capacity 2,968 in the infobox and about 3,000 in the text; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2968
+  },
+  {
+    "id": "marsaxlokk-ground",
+    "name": "Marsaxlokk Ground",
+    "description": "Marsaxlokk Ground, Marsaxlokk, home of Marsaxlokk FC; capacity 1,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marsaxlokk_F.C."
+    ],
+    "notes": "R-342: capacity 1,000 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "charles-abela-memorial-stadium-mosta",
+    "name": "Charles Abela Memorial Stadium",
+    "description": "Charles Abela Memorial Stadium, Mosta, home of Mosta FC; capacity 700.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mosta_F.C."
+    ],
+    "notes": "R-342: capacity 700 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 700
+  },
+  {
+    "id": "tony-cassar-sports-ground-tarxien",
+    "name": "Tony Cassar Sports Ground",
+    "description": "Tony Cassar Sports Ground, Tarxien, home of Tarxien Rainbows; capacity 1,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tarxien_Rainbows_F.C."
+    ],
+    "notes": "R-342: capacity 1,000 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "victor-tedesco-stadium-hamrun",
+    "name": "Victor Tedesco Stadium",
+    "description": "Victor Tedesco Stadium, Ħamrun, home of Ħamrun Spartans; capacity 2,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ħamrun_Spartans_F.C."
+    ],
+    "notes": "R-342: capacity 2,000 as printed; city and opening not printed (Ħamrun is the club's town). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2000
+  },
+  {
+    "id": "stade-jos-nosbaum-dudelange",
+    "name": "Stade Jos Nosbaum",
+    "description": "Stade Jos Nosbaum, Dudelange, home of F91 Dudelange; capacity 2,558.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/F91_Dudelange"
+    ],
+    "notes": "R-342: capacity 2,558 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2558
+  },
+  {
+    "id": "stade-fernand-weber-canach",
+    "name": "Stade Fernand Weber",
+    "description": "Stade Fernand Weber, Canach, home of Jeunesse Canach; capacity 1,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Jeunesse_Canach"
+    ],
+    "notes": "R-342: capacity 1,000 as printed; city and opening not printed (Canach is the club's village). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "stade-francois-trausch-mamer",
+    "name": "Stade François Trausch",
+    "description": "Stade François Trausch, Mamer, home of Mamer 32; capacity 2,600.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Mamer_32"
+    ],
+    "notes": "R-342: capacity 2,600 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2600
+  },
+  {
+    "id": "stade-jos-haupert-niederkorn",
+    "name": "Stade Jos Haupert",
+    "description": "Stade Jos Haupert, Niederkorn, home of Progrès Niederkorn; capacity 2,800.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Progrès_Niederkorn"
+    ],
+    "notes": "R-342: capacity 2,800 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2800
+  },
+  {
+    "id": "stade-joseph-philippart-rodange",
+    "name": "Stade Joseph Philippart",
+    "description": "Stade Joseph Philippart, Rodange, home of Rodange 91; capacity 3,400.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Rodange_91"
+    ],
+    "notes": "R-342: capacity 3,400 as printed; city not printed (Rodange is the club's town); a new stand opened in May 2023. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3400
+  },
+  {
+    "id": "stade-alphonse-theis-hesperange",
+    "name": "Stade Alphonse Theis",
+    "description": "Stade Alphonse Theis, Hesperange, home of Swift Hesperange; capacity 4,100.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Swift_Hesperange"
+    ],
+    "notes": "R-342: capacity 4,100 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4100
+  },
+  {
+    "id": "stade-an-de-millewisen-strassen",
+    "name": "Stade An de Millewisen",
+    "description": "Stade An de Millewisen, Strassen, home of UNA Strassen; capacity 2,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_UNA_Strassen"
+    ],
+    "notes": "R-342: capacity 2,500 as printed; inaugurated 27 October 2025; city not printed (Strassen is the club's town). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2500
+  },
+  {
+    "id": "stade-municipal-petange",
+    "name": "Stade Municipal Pétange",
+    "description": "Stade Municipal, Pétange, home of Union Titus Pétange; capacity 2,400.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Union_Titus_Pétange"
+    ],
+    "notes": "R-342: capacity 2,400 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2400
+  },
+  {
+    "id": "stadio-igor-crescentini-montegiardino",
+    "name": "Stadio Igor Crescentini",
+    "description": "Stadio Igor Crescentini, Montegiardino, home of La Fiorita; capacity 500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.P._La_Fiorita"
+    ],
+    "notes": "R-342: capacity 500 as printed; city and opening not printed (Montegiardino is the club's castle). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 500
+  },
+  {
+    "id": "stadio-di-fiorentino",
+    "name": "Stadio di Fiorentino",
+    "description": "Stadio di Fiorentino, Fiorentino, home of Tre Fiori; capacity 1,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.P._Tre_Fiori"
+    ],
+    "notes": "R-342: capacity 1,000 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "campo-sportivo-di-domagnano",
+    "name": "Campo sportivo di Domagnano",
+    "description": "Campo sportivo di Domagnano, Domagnano; capacity 500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.P._Domagnano"
+    ],
+    "notes": "R-342: capacity 500 as printed; opening not printed; the Libertas page also names this ground. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 500
+  },
+  {
+    "id": "san-marino-stadium-serravalle",
+    "name": "San Marino Stadium",
+    "description": "San Marino Stadium (Stadio Olimpico), Serravalle; capacity 6,664.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.S._Folgore/Falciano"
+    ],
+    "notes": "R-342: capacity 6,664 as printed on the Folgore and Juvenes/Dogana pages; city and opening not printed (Serravalle named on the Juvenes/Dogana page). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 6664
+  },
+  {
+    "id": "stadio-fonte-dell-ovo",
+    "name": "Stadio Fonte dell'Ovo",
+    "description": "Stadio Fonte dell'Ovo, San Marino, home of Murata; capacity 600.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.S._Murata"
+    ],
+    "notes": "R-342: capacity 600 as printed; city and opening not printed (the club is in the city of San Marino). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 600
+  },
+  {
+    "id": "campo-sportivo-di-chiesanuova",
+    "name": "Campo Sportivo di Chiesanuova",
+    "description": "Campo Sportivo di Chiesanuova, Chiesanuova, home of Pennarossa.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.S._Pennarossa"
+    ],
+    "notes": "R-342: capacity and opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "stadio-borgo-maggiore",
+    "name": "Stadio Borgo Maggiore",
+    "description": "Stadio Borgo Maggiore, Borgo Maggiore, home of San Giovanni; capacity 1,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.S._San_Giovanni"
+    ],
+    "notes": "R-342: capacity 1,000 as printed; city inferred from the name; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1000
+  },
+  {
+    "id": "stadio-di-acquaviva",
+    "name": "Stadio di Acquaviva",
+    "description": "Stadio di Acquaviva, Acquaviva, home of Virtus; capacity 2,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S.S._Virtus"
+    ],
+    "notes": "R-342: capacity 2,000 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2000
+  },
+  {
+    "id": "elbasan-arena",
+    "name": "Elbasan Arena",
+    "description": "Elbasan Arena (opened 1967 as Labinot Stadium), Elbasan, home of KF Elbasani; capacity 12,500 (12,800 in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Elbasani"
+    ],
+    "notes": "R-342: capacity 12,500 in the infobox and 12,800 in the text after the 2014 reconstruction; opened 1967 as Labinot Stadium. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12500
+  },
+  {
+    "id": "adush-muca-stadium-ballsh",
+    "name": "Adush Muça Stadium",
+    "description": "Adush Muça Stadium, Ballsh, home of Bylis; capacity 2,464.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Bylis_Ballsh"
+    ],
+    "notes": "R-342: capacity 2,464 as printed; city and opening not printed (Ballsh is the club's town). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2464
+  },
+  {
+    "id": "niko-dovana-stadium-durres",
+    "name": "Niko Dovana Stadium",
+    "description": "Niko Dovana Stadium, Durrës, home of Teuta; capacity 12,040 (around 13,000 in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Teuta_Durrës"
+    ],
+    "notes": "R-342: capacity 12,040 in the infobox and around 13,000 in the text; opened 1965. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12040
+  },
+  {
+    "id": "vora-stadium",
+    "name": "Vora Stadium",
+    "description": "Vora Stadium, Vorë, home of KF Vora; capacity 3,200.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Vora"
+    ],
+    "notes": "R-342: capacity 3,200 as printed; city and opening not printed (Vorë is the club's town). Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3200
+  },
+  {
+    "id": "alashkert-stadium-yerevan",
+    "name": "Alashkert Stadium",
+    "description": "Alashkert Stadium, Yerevan, home of FC Alashkert; capacity 6,850.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Alashkert"
+    ],
+    "notes": "R-342: capacity 6,850 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 6850
+  },
+  {
+    "id": "kapan-stadium",
+    "name": "Kapan Stadium",
+    "description": "Kapan Stadium (Gandzasar Stadium in the text), Kapan, home of Gandzasar Kapan; capacity 3,000 (3,500 in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Gandzasar_Kapan"
+    ],
+    "notes": "R-342: capacity 3,000 in the infobox, 3,500 for Gandzasar Stadium in the text; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3000
+  },
+  {
+    "id": "vazgen-sargsyan-republican-stadium-yerevan",
+    "name": "Vazgen Sargsyan Republican Stadium",
+    "description": "Vazgen Sargsyan Republican Stadium, Yerevan, home of Pyunik; capacity 14,403.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Pyunik"
+    ],
+    "notes": "R-342: capacity 14,403 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 14403
+  },
+  {
+    "id": "gyumri-city-stadium",
+    "name": "Gyumri City Stadium",
+    "description": "Gyumri City Stadium, Gyumri, home of Shirak; capacity 4,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Shirak"
+    ],
+    "notes": "R-342: capacity 4,500 as printed; opened 1924. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4500
+  },
+  {
+    "id": "urartu-stadium-yerevan",
+    "name": "Urartu Stadium",
+    "description": "Urartu Stadium, Yerevan, home of FC Urartu; capacity 4,860.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Urartu"
+    ],
+    "notes": "R-342: capacity 4,860 as printed; opened 2008 with 3,600 seats and expanded in 2011. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 4860
+  },
+  {
+    "id": "zira-olympic-sport-complex-stadium",
+    "name": "Zira Olympic Sport Complex Stadium",
+    "description": "Zira Olympic Sport Complex Stadium, Zirə, Baku, home of Zira FK; capacity 1,500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zira_FK"
+    ],
+    "notes": "R-342: capacity 1,500 as printed; city and opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1500
+  },
+  {
+    "id": "gabala-city-stadium",
+    "name": "Gabala City Stadium",
+    "description": "Gabala City Stadium, Qabala, home of Gabala FC; capacity 3,748.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabala_FC"
+    ],
+    "notes": "R-342: capacity 3,748 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3748
+  },
+  {
+    "id": "sumgayit-city-stadium",
+    "name": "Sumgayit City Stadium",
+    "description": "Sumgayit City Stadium (Mehdi Huseynzade Stadium), Sumgait, home of Sumgayit FK; capacity 9,502.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sumgayit_FK"
+    ],
+    "notes": "R-342: capacity 9,502 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 9502
+  },
+  {
+    "id": "ganja-city-stadium",
+    "name": "Ganja City Stadium",
+    "description": "Ganja City Stadium, Ganja, home of Kapaz; capacity 15,343.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kapaz_PFK"
+    ],
+    "notes": "R-342: capacity 15,343 as printed; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 15343
+  },
+  {
+    "id": "shamakhi-city-stadium",
+    "name": "Shamakhi City Stadium",
+    "description": "Shamakhi City Stadium, Shamakhi, home of Shamakhi FK; capacity 2,176 (2,200 in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shamakhi_FK"
+    ],
+    "notes": "R-342: capacity 2,176 in the infobox and 2,200 in the text; opening not stated. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2176
+  },
+  {
+    "id": "nakhchivan-city-stadium",
+    "name": "Nakhchivan City Stadium",
+    "description": "Nakhchivan City Stadium, Nakhchivan, home of Araz-Naxçıvan; capacity 12,800 (12,000 in the text).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Araz-Naxçıvan_PFK"
+    ],
+    "notes": "R-342: capacity 12,800 in the infobox and 12,000 in the text; opening not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+    "capacity": 12800
   }
 ]
