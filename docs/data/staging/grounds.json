@@ -12398,5 +12398,160 @@
       "https://en.wikipedia.org/wiki/KF_Vllaznia_Shkod%C3%ABr"
     ],
     "notes": "R-278: Capacity 16,000 (the lead gives 16,022; construction started 3 May 2015 for a planned 17,500) as printed today; coordinates not read."
+  },
+  {
+    "id": "east-bengal-ground-kolkata",
+    "name": "East Bengal Ground",
+    "capacity": 23500,
+    "ownedByClub": false,
+    "description": "East Bengal's historical home on the Maidan, Kolkata, capacity 23,500 as printed; opening year and coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_Bengal_Club"
+    ],
+    "notes": "R-277: Capacity as the page prints it today. Ownership not printed; ownedByClub false as a default."
+  },
+  {
+    "id": "salt-lake-stadium-kolkata",
+    "name": "Vivekananda Yuba Bharati Krirangan (Salt Lake Stadium)",
+    "capacity": 85000,
+    "ownedByClub": false,
+    "description": "Kolkata stadium opened 1984, home of East Bengal, Mohun Bagan and Mohammedan; 85,000 as the club pages print for the original capacity (East Bengal page: later changed to 68,000; Mohammedan page: 120,000 before the 2011 renovation, a conflict kept as printed). Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_Bengal_Club",
+      "https://en.wikipedia.org/wiki/Mohammedan_SC_(Kolkata)"
+    ],
+    "notes": "R-277: Capacities conflict between the pages; 85,000 is the infobox figure."
+  },
+  {
+    "id": "mohammedan-sporting-ground-kolkata",
+    "name": "Mohammedan Sporting Ground",
+    "capacity": 15000,
+    "ownedByClub": false,
+    "description": "Home ground of Mohammedan SC, Kolkata: 15,000 in the infobox, 25,000 in the body text (conflict kept as printed; 15,000 staged). Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohammedan_SC_(Kolkata)"
+    ],
+    "notes": "R-277: Capacity conflict on the page."
+  },
+  {
+    "id": "sheikh-khalifa-international-stadium-al-ain",
+    "name": "Sheikh Khalifa International Stadium",
+    "capacity": 12000,
+    "ownedByClub": false,
+    "description": "Al Ain's stadium in the Al Sarouj district (moved there 1971; named Sheikh Khalifa International Stadium in 1978), capacity 12,000 after a 2002 renovation. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al_Ain_FC"
+    ],
+    "notes": "R-277: Capacity as printed for the 2002 renovation."
+  },
+  {
+    "id": "al-shabab-club-stadium-riyadh",
+    "name": "Al-Shabab Club Stadium",
+    "capacity": 13537,
+    "ownedByClub": false,
+    "description": "Home of Al-Shabab in Riyadh, capacity listed as 13,537 on the club page today. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Shabab_FC_(Riyadh)"
+    ],
+    "notes": "R-277: Capacity as printed today, not for the year of any season."
+  },
+  {
+    "id": "suheim-bin-hamad-stadium-doha",
+    "name": "Suheim bin Hamad Stadium",
+    "capacity": 13000,
+    "ownedByClub": false,
+    "description": "Home ground of Qatar SC in Doha, capacity 13,000 as the club page prints it. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Qatar_SC"
+    ],
+    "notes": "R-277: Capacity as printed today."
+  },
+  {
+    "id": "al-muharraq-stadium",
+    "name": "Al Muharraq Stadium",
+    "capacity": 10000,
+    "ownedByClub": false,
+    "description": "Home of Al-Muharraq SC in Muharraq, Bahrain, capacity 10,000 as printed. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Muharraq_Club"
+    ],
+    "notes": "R-277: Capacity as printed today."
+  },
+  {
+    "id": "amman-international-stadium",
+    "name": "Amman International Stadium",
+    "capacity": 17619,
+    "ownedByClub": false,
+    "description": "Amman stadium built in 1964 and opened in 1968, home of Al-Faisaly; capacity 17,619 today. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Faisaly_SC_(Amman)"
+    ],
+    "notes": "R-277: Capacity as printed today."
+  },
+  {
+    "id": "al-fayhaa-stadium-damascus",
+    "name": "Al-Fayhaa Stadium",
+    "capacity": 12000,
+    "ownedByClub": false,
+    "description": "Damascus stadium of Al-Jaish, capacity 12,000 as the club page prints it. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Jaish_SC_(Syria)"
+    ],
+    "notes": "R-277: Capacity as printed today."
+  },
+  {
+    "id": "shahid-dastgerdi-stadium-tehran",
+    "name": "Shahid Dastgerdi Stadium",
+    "capacity": 8250,
+    "ownedByClub": false,
+    "description": "Home ground of Saipa, capacity 8,250 as printed (no earlier ground named). Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saipa_F.C."
+    ],
+    "notes": "R-277: Capacity as printed today."
+  },
+  {
+    "id": "stadium-merdeka-kuala-lumpur",
+    "name": "Stadium Merdeka",
+    "capacity": 20000,
+    "ownedByClub": false,
+    "description": "Kuala Lumpur stadium ordered built by Tunku Abdul Rahman in 1956-57 and opened in August 1957; Selangor's home 1957-94; capacity given as 20,000 on the Selangor page. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Selangor_FA"
+    ],
+    "notes": "R-277: Capacity as the Selangor page prints it."
+  },
+  {
+    "id": "shah-alam-stadium",
+    "name": "Shah Alam Stadium",
+    "capacity": 80372,
+    "ownedByClub": false,
+    "description": "Selangor's home from its opening on 16 July 1994 (groundbreaking 1990); capacity given as 80,372. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Selangor_FA"
+    ],
+    "notes": "R-277: Capacity as printed."
+  },
+  {
+    "id": "choa-chu-kang-stadium",
+    "name": "Choa Chu Kang Stadium",
+    "capacity": 4268,
+    "ownedByClub": false,
+    "description": "Home of Singapore Armed Forces FC from 2001, capacity 4,268 (that section of the page has no citations); before it Jurong Stadium until 2000. Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Singapore_Armed_Forces_FC"
+    ],
+    "notes": "R-277: Capacity as printed, uncited."
+  },
+  {
+    "id": "shanghai-stadium",
+    "name": "Shanghai Stadium",
+    "capacity": 72436,
+    "ownedByClub": false,
+    "description": "Home of Shanghai Shenhua from 1998, Xuhui District; capacity 72,436 as the club page prints it (earlier venues in the season table: Hongkou Football Stadium, Jiangwan Sports Center, Huxi Stadium, Dongguan Stadium). Coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shanghai_Shenhua"
+    ],
+    "notes": "R-277: Capacity as printed today."
   }
 ]
