@@ -66,6 +66,14 @@ public final class TickProfiles {
         return new TickProfiles(TickProfile.FULL, TickProfile.FULL, Map.of());
     }
 
+    /**
+     * CAL-WATCHED: these profiles with every match on the watched clock and its tuning, as if someone watched each one
+     * (calibration of the watched profile).
+     */
+    public TickProfiles watchedEverywhere() {
+        return new TickProfiles(watched, watched, Map.of(), tuning);
+    }
+
     /** Profiles from the text of a {@code ticks.json} (null or empty: the full clock everywhere). */
     public static TickProfiles parse(String json) {
         TickProfile watched = TickProfile.FULL;
