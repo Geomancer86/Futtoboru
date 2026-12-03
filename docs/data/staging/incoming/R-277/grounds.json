@@ -1,0 +1,36 @@
+[
+ {
+  "id": "east-bengal-ground-kolkata",
+  "name": "East Bengal Ground",
+  "capacity": 23500,
+  "ownedByClub": false,
+  "description": "East Bengal's historical home on the Maidan, Kolkata, capacity 23,500 as printed; opening year and coordinates not read.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/East_Bengal_Club"
+  ],
+  "notes": "R-277: Capacity as the page prints it today. Ownership not printed; ownedByClub false as a default."
+ },
+ {
+  "id": "salt-lake-stadium-kolkata",
+  "name": "Vivekananda Yuba Bharati Krirangan (Salt Lake Stadium)",
+  "capacity": 85000,
+  "ownedByClub": false,
+  "description": "Kolkata stadium opened 1984, home of East Bengal, Mohun Bagan and Mohammedan; 85,000 as the club pages print for the original capacity (East Bengal page: later changed to 68,000; Mohammedan page: 120,000 before the 2011 renovation, a conflict kept as printed). Coordinates not read.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/East_Bengal_Club",
+   "https://en.wikipedia.org/wiki/Mohammedan_SC_(Kolkata)"
+  ],
+  "notes": "R-277: Capacities conflict between the pages; 85,000 is the infobox figure."
+ },
+ {
+  "id": "mohammedan-sporting-ground-kolkata",
+  "name": "Mohammedan Sporting Ground",
+  "capacity": 15000,
+  "ownedByClub": false,
+  "description": "Home ground of Mohammedan SC, Kolkata: 15,000 in the infobox, 25,000 in the body text (conflict kept as printed; 15,000 staged). Coordinates not read.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mohammedan_SC_(Kolkata)"
+  ],
+  "notes": "R-277: Capacity conflict on the page."
+ }
+]

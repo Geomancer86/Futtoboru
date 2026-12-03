@@ -1,0 +1,26 @@
+[
+ {
+  "id": "east-bengal-fc",
+  "name": "East Bengal",
+  "country": "india",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/East_Bengal_Club"
+  ],
+  "notes": "R-277: Founded 1 August 1920 in the Jorabagan neighbourhood of Kolkata after a Coochbehar Cup dispute (28 July 1920). Entered the Calcutta Football League in 1921 replacing Tajhat Club; first Calcutta title 1942, first IFA Shield 1943. Grounds: Kumartuli Park (first), East Bengal Ground on the Maidan (23,500), Eden Gardens, Salt Lake Stadium (1984; 85,000 then, 68,000 now). First president Sarada Ranjan Ray.",
+  "fullName": "East Bengal Club",
+  "founded": 1920
+ },
+ {
+  "id": "mohammedan-sc-kolkata",
+  "name": "Mohammedan",
+  "country": "india",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mohammedan_SC_(Kolkata)"
+  ],
+  "notes": "R-277: Founded 22 February 1891 in Calcutta (origins 1887 as Jubilee Club by Khan Bahadur Aminul Islam, then Crescent Club, Hamidia Club). Cooch Behar Cup 1902, 1906, 1909; Calcutta League premier division 1933; five straight Calcutta titles 1934-38; IFA Shield 1936 and 1941; Durand Cup 1940 (first civilian winner); Federation Cup 1983-84 and 1984-85; founding member of the National Football League 1996. Grounds: Mohammedan Sporting Ground (15,000 infobox, 25,000 body), Kishore Bharati Krirangan 12,000, Salt Lake Stadium 85,000, Kalyani Stadium 20,000.",
+  "fullName": "Mohammedan Sporting Club",
+  "founded": 1891
+ }
+]

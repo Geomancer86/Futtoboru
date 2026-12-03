@@ -1,0 +1,25 @@
+{
+ "club": {
+  "east-bengal-fc": {
+   "hook": "A Kolkata club born of a quarrel over one man left out of a Cooch Behar Cup side in 1920.",
+   "history": [
+    "East Bengal was founded on 1 August 1920 in the Jorabagan neighbourhood of Kolkata as a sports and cultural association. Four men, Suresh Chandra Chaudhuri, Raja Manmatha Nath Chaudhuri, Ramesh Chandra Sen and Aurobinda Ghosh, left Jorabagan Club after Sailesh Bose was left out of a Coochbehar Cup match against Mohun Bagan on 28 July 1920. The name reflects the founders' origins in eastern Bengal, and Sarada Ranjan Ray was the first president.",
+    "The club played first at Kumartuli Park and entered the Calcutta Football League in 1921, taking the place of Tajhat Club. Its first league title came in 1942 and its first IFA Shield in 1943; its home on the Maidan held 23,500, and from 1984 big games moved to the new Salt Lake Stadium."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/East_Bengal_Club"
+   ]
+  },
+  "mohammedan-sc-kolkata": {
+   "hook": "The club that in 1934 became the first Indian side to win the Calcutta League and won five in a row.",
+   "history": [
+    "Mohammedan Sporting Club was founded on 22 February 1891 in Calcutta, though its roots go back to 1887, when Khan Bahadur Aminul Islam began the Jubilee Club, later the Crescent Club and the Hamidia Club. It won the Cooch Behar Cup in 1902, 1906 and 1909.",
+    "The side joined the second division of the Calcutta Football League around 1927, reached the premier division in 1933 and won the title in 1934, its first year there, going on to five titles in a row to 1938. It won the IFA Shield in 1936, the first all-Indian winner since Mohun Bagan in 1911, and in 1940 became the first civilian team to win the Durand Cup, beating the Royal Warwickshire Regiment 2-1 in New Delhi."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mohammedan_SC_(Kolkata)"
+   ]
+  }
+ },
+ "person": {}
+}

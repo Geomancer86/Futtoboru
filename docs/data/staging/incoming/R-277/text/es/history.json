@@ -1,0 +1,25 @@
+{
+ "club": {
+  "east-bengal-fc": {
+   "hook": "Un club de Calcuta nacido de una disputa por un jugador excluido de un equipo de la Copa Cooch Behar en 1920.",
+   "history": [
+    "El East Bengal se fundó el 1 de agosto de 1920 en el barrio de Jorabagan, en Calcuta, como asociación deportiva y cultural. Cuatro hombres, Suresh Chandra Chaudhuri, Raja Manmatha Nath Chaudhuri, Ramesh Chandra Sen y Aurobinda Ghosh, dejaron el Jorabagan Club después de que Sailesh Bose quedara fuera de un partido de la Copa Coochbehar contra el Mohun Bagan el 28 de julio de 1920. El nombre refleja el origen de los fundadores en el este de Bengala, y Sarada Ranjan Ray fue el primer presidente.",
+    "El club jugó primero en Kumartuli Park y entró en la Liga de Calcuta en 1921, en lugar del Tajhat Club. Su primer título de liga llegó en 1942 y su primer IFA Shield en 1943; su campo en el Maidan tenía 23.500 plazas y desde 1984 los grandes partidos pasaron al nuevo Salt Lake Stadium."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/East_Bengal_Club"
+   ]
+  },
+  "mohammedan-sc-kolkata": {
+   "hook": "El club que en 1934 fue el primer equipo indio en ganar la Liga de Calcuta y ganó cinco seguidas.",
+   "history": [
+    "El Mohammedan Sporting Club se fundó el 22 de febrero de 1891 en Calcuta, aunque sus raíces se remontan a 1887, cuando Khan Bahadur Aminul Islam creó el Jubilee Club, luego Crescent Club y Hamidia Club. Ganó la Copa Cooch Behar en 1902, 1906 y 1909.",
+    "El equipo entró en la segunda división de la Liga de Calcuta hacia 1927, llegó a la primera en 1933 y ganó el título en 1934, su primer año allí, y siguió con cinco títulos seguidos hasta 1938. Ganó el IFA Shield en 1936, el primer ganador íntegramente indio desde el Mohun Bagan en 1911, y en 1940 fue el primer equipo civil en ganar la Copa Durand, al vencer 2-1 al Royal Warwickshire Regiment en Nueva Delhi."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mohammedan_SC_(Kolkata)"
+   ]
+  }
+ },
+ "person": {}
+}
