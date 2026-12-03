@@ -453860,5 +453860,161 @@
       "https://www.wikidata.org/wiki/Q5344371"
     ],
     "notes": "RS-SQ90: Wikidata P54 lists Burton Swifts with a club span covering 1892-93; Wikipedia article and Wikidata birth; country from birthplace. Year span only."
+  },
+  {
+    "id": "evan-smith-1861",
+    "firstName": "Evan",
+    "lastName": "Smith",
+    "born": "1861",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated filler for darwen 1888-89 (tools/data/fill_squad.py, D30 / Q-1 A): not a real man; name from the game's england pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "gilbert-griffiths-1863",
+    "firstName": "Gilbert",
+    "lastName": "Griffiths",
+    "born": "1863",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated filler for darwen 1888-89 (tools/data/fill_squad.py, D30 / Q-1 A): not a real man; name from the game's england pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "harry-harrison-1857",
+    "firstName": "Harry",
+    "lastName": "Harrison",
+    "born": "1857",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated filler for darwen 1888-89 (tools/data/fill_squad.py, D30 / Q-1 A): not a real man; name from the game's england pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "dennis-robinson-1860",
+    "firstName": "Dennis",
+    "lastName": "Robinson",
+    "born": "1860",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated filler for darwen 1888-89 (tools/data/fill_squad.py, D30 / Q-1 A): not a real man; name from the game's england pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ellis-parker-1860",
+    "firstName": "Ellis",
+    "lastName": "Parker",
+    "born": "1860",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated filler for darwen 1888-89 (tools/data/fill_squad.py, D30 / Q-1 A): not a real man; name from the game's england pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "joshua-wood-1866",
+    "firstName": "Joshua",
+    "lastName": "Wood",
+    "born": "1866",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated filler for darwen 1888-89 (tools/data/fill_squad.py, D30 / Q-1 A): not a real man; name from the game's england pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "augustus-davies-1864",
+    "firstName": "Augustus",
+    "lastName": "Davies",
+    "born": "1864",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated filler for darwen 1888-89 (tools/data/fill_squad.py, D30 / Q-1 A): not a real man; name from the game's england pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "isaac-jackson-1863",
+    "firstName": "Isaac",
+    "lastName": "Jackson",
+    "born": "1863",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated filler for darwen 1888-89 (tools/data/fill_squad.py, D30 / Q-1 A): not a real man; name from the game's england pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "andrew-carter-1868",
+    "firstName": "Andrew",
+    "lastName": "Carter",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated filler for darwen 1888-89 (tools/data/fill_squad.py, D30 / Q-1 A): not a real man; name from the game's england pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "paul-harris-1866",
+    "firstName": "Paul",
+    "lastName": "Harris",
+    "born": "1866",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated filler for darwen 1888-89 (tools/data/fill_squad.py, D30 / Q-1 A): not a real man; name from the game's england pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "edmund-parker-1864",
+    "firstName": "Edmund",
+    "lastName": "Parker",
+    "born": "1864",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated filler for darwen 1888-89 (tools/data/fill_squad.py, D30 / Q-1 A): not a real man; name from the game's england pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "caleb-hall-1866",
+    "firstName": "Caleb",
+    "lastName": "Hall",
+    "born": "1866",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated filler for darwen 1888-89 (tools/data/fill_squad.py, D30 / Q-1 A): not a real man; name from the game's england pool, birth year estimated. Replace when research finds the real one."
   }
 ]
