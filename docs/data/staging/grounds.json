@@ -23739,5 +23739,64 @@
     "capacity": 54812,
     "ownedByClub": false,
     "opened": 1933
+  },
+  {
+    "id": "fadil-vokrri-stadium",
+    "name": "Fadil Vokrri Stadium",
+    "description": "Fadil Vokrri Stadium, Pristina, Kosovo; capacity 13,980 as printed on the FC Prishtina page. Home of Prishtina; Drita and Ballkani played their 2026-27 European home legs there.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Prishtina"
+    ],
+    "notes": "R-368: Opening year and coordinates not printed; the 2026 qualifying match boxes print it as Fadil Vokrri Stadium, Pristina. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified; items the reading did not print are marked not printed.",
+    "capacity": 13980
+  },
+  {
+    "id": "theranda-city-stadium",
+    "name": "Theranda City Stadium",
+    "description": "Theranda City Stadium, Suhareka, Kosovo; home of Ballkani.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ballkani"
+    ],
+    "notes": "R-368: Capacity printed as 3,000 in the infobox and 1,500 in the body text, so none is staged; opening year and coordinates not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "liman-gegaj-stadium",
+    "name": "Liman Gegaj Stadium",
+    "description": "Liman Gegaj Stadium, Malisheva, Kosovo; capacity 1,800; home of Malisheva.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KF_Malisheva"
+    ],
+    "notes": "R-368: Opening year and coordinates not printed. The 2026 European home legs of Malisheva were printed at the Fadil Vokrri Stadium, Pristina (Hajvalia). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified; items the reading did not print are marked not printed.",
+    "capacity": 1800
+  },
+  {
+    "id": "spaeri-stadium",
+    "name": "Spaeri Stadium",
+    "description": "Spaeri Stadium, in an eastern suburb of Tbilisi, Georgia; capacity 2,500; opened September 2018; home of Spaeri.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Spaeri"
+    ],
+    "notes": "R-368: Coordinates not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified; items the reading did not print are marked not printed.",
+    "capacity": 2500,
+    "opened": 2018
+  },
+  {
+    "id": "esplanades-stadions-daugavpils",
+    "name": "Esplanādes stadions",
+    "description": "Esplanādes stadions, Daugavpils, Latvia; home of BFC Daugavpils.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BFC_Daugavpils"
+    ],
+    "notes": "R-368: Capacity printed as 700 on the club page and 575 on the 2025 Latvian Higher League page, so none is staged; opening year and coordinates not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "stade-john-grun",
+    "name": "Stade John Grün",
+    "description": "Stade John Grün, Mondorf-les-Bains, Luxembourg; capacity 3,600; home of US Mondorf-les-Bains.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/US_Mondorf-les-Bains"
+    ],
+    "notes": "R-368: Opening year and coordinates not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified; items the reading did not print are marked not printed.",
+    "capacity": 3600
   }
 ]

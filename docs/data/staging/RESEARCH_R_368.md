@@ -30,3 +30,13 @@ The page for "Daugavpils" needed two tries: `FK_Daugavpils` and `FC_Daugavpils` 
 1. Matchday 6 and later (Champions/Europa League from 8-10 Dec; Conference League from 10 Dec) once played; the final league-phase tables and the January knockout play-offs.
 2. Squads, grounds and coordinates of the Andorran, Kosovan and Georgian clubs (no ground printed for the Andorran three); Gibraltar and Faroe clubs need game country slugs before they can be staged.
 3. Club records for 2026-27 qualifiers that are staged only under other-season data (check `kf-dukagjini`, `fc-drita`, `fc-hegelmann`, `fc-una-strassen` for seasons).
+
+## Fold (R-368, 2026-12-03)
+- `incoming/R-368/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 29 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
