@@ -39,7 +39,6 @@ class AllianceSeasonBotTest extends BaseTest {
         GameplayRun.Plan p = GameplayRun.Plan.of(1888L);
         p.strategy.clubDataId = "nottingham-forest";
         p.days = 900; // 1 April 1888 to mid-September 1890
-        p.dismissalsPerSeason = 12; // two leagues hold annual meetings now (about 24 clubs judged); not this test's subject
         GameplayRun run = GameplayRun.play(p);
         SaveGame g = run.bot.game();
 

@@ -20,6 +20,8 @@ public class CommitteeMover implements Serializable {
     public static final String BIG_GATE = "big_gate";
     public static final String DEBT = "debt";
     public static final String BROKEN_PROMISE = "broken_promise";
+    /** FIX-AIMONEY: the balance in credit and above the season's start */
+    public static final String MONEY_IN_HAND = "money_in_hand";
     /** RET-02g: the secretary kept a man against the committee's advice and he left all the same */
     public static final String RETAINED_KEPT_DECLINED = "retained_kept_declined";
     /** RET-02g: the secretary let a man go against the advice and he has done well at another club */

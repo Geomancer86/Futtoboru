@@ -511,6 +511,7 @@ public final class Signings {
         c.setIsActive(true);
         club.getPlayers().add(p);
         club.addPlayerContract(c);
+        com.rndmodgames.futtoboru.engine.injuries.InjuryManager.overOnJoining(p, now);
         com.rndmodgames.futtoboru.engine.records.Career.manSigned(game, club);
         if (p.getPerson() != null) {
             p.getPerson().setCurrentClubId(club.getId());
@@ -636,8 +637,10 @@ public final class Signings {
                     game.getOffers().add(no);
                     continue;
                 }
-                if (!affords(club, s * 12)) {
-                    // S-02: a wage it cannot pay from money in hand: it asks him as an amateur instead
+                if (!affords(club, s * 12)
+                        || !Committee.previewSigning(game, club, Shortlists.pounds(s * 12)).approved()) {
+                    // S-02: a wage it cannot pay from money in hand: it asks him as an amateur instead; FIX-AIMONEY:
+                    // so too a wage its committee would vote down (beyond the club's means), as the secretary knows
                     o.setKind(Offer.AMATEUR);
                     o.setExpensesPence(pence(band.getAmateurExpenses()));
                     send(game, club, o, now, root);

@@ -85,6 +85,8 @@ public final class CommitteeManager {
     static final int DISMISS_BELOW = 25;
     static final int DISMISS_AFTER_DAYS = 14;
     static final int RELIEVED_AT = 45;
+    /** FIX-AIMONEY: what a week with money in hand ({@link #moneyInHand}) adds to the confidence (placeholder, D30) */
+    static final int MONEY_IN_HAND_WEIGHT = 1;
     /** FIX-AGM: a secretary this many days in post or fewer is not judged on the season's review. */
     static final int NEW_MAN_DAYS = 56;
     static final int PRAISE_AT = 80;
@@ -528,6 +530,9 @@ public final class CommitteeManager {
             mover(movers, to, CommitteeMover.DEBT, false, debt, null); // BOOK3PRO: whenever the debt level weighs
         } else if (balance > 0) {
             mover(movers, to, CommitteeMover.BROKEN_PROMISE, false, balance, null);
+        } else if (moneyInHand(club, c)) {
+            up += MONEY_IN_HAND_WEIGHT;
+            mover(movers, to, CommitteeMover.MONEY_IN_HAND, true, MONEY_IN_HAND_WEIGHT, null);
         }
         return (int) Math.round(up - down * severity(c));
     }
@@ -560,6 +565,17 @@ public final class CommitteeManager {
         }
         int broken = c.isKeepBalancePositive() && balance(club).signum() < 0 ? 1 : 0;
         return Math.max(broken, weight);
+    }
+
+    /**
+     * FIX-AIMONEY: a balance in credit and above the season's start pleases the committee as a debt displeases it:
+     * before it only bad money news counted, and a club with 2,000 pounds in hand dismissed its secretary for a League
+     * place four below its target. Placeholder weight (D30).
+     */
+    static boolean moneyInHand(Club club, ClubCommittee c) {
+        BigDecimal balance = balance(club);
+        BigDecimal start = c.getStartBalance() != null ? c.getStartBalance() : BigDecimal.ZERO;
+        return balance.signum() > 0 && balance.compareTo(start) > 0;
     }
 
     /** BUG-08: what the club's debt level costs in a week's confidence (0 to 2), read directly, for every club. */
