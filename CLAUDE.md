@@ -13,13 +13,15 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
    screens those features touch.
 3. **Full engine push (D45, producer 2026-12-01):** the freeze of D40-2/D41-3 is lifted. ECS engine (`match/ecs/**`), viewer and
    watch screen, calibration (CAL-01 to the E-20 bands) and instant-result changes are allowed, aiming at E-06 (ECS as default,
-   flipped by the producer). The instant result stays the default until then. Sitting bugs still come first (D31); new gameplay
+   flipped by the producer on 3 Dec, D53: ECS is the default; Classic stays a pickable mode). Sitting bugs still come first (D31); new gameplay
    numbers are `placeholder` (D30).
 4. **Historical content (D42):** research for the 1.0 seasons (1888-89 to 1891-92) goes to the staging pack `docs/data/staging/`,
    checked with `python tools/data/validate_staging.py`; never edit `gamedata/core` for it before 15 Dec.
 5. **D46 (producer 2026-12-02):** words + 1-5 stars (spread follows the observer, `PerceptionStars`) are the rating form for
    everything the game judges. No human testing until the playtest on Fri 4 Dec: every lane adds unit tests plus a headless
    layout/flow test for each screen it touches.
+6. **D57 (Council FUT-04, producer 2026-12-03):** no new player lever until sitting 2 (9 Dec); no sound until after 15 Dec;
+   lanes WS 4 + 1 fix, B3 2 then 3; feature freezes Sat 12 Dec 20:00 (WS) and Sun 20 Dec (B3); one BOARD/log commit per merge batch.
 If an item is not in the plan, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
 
 ## Tests: the whole rule (D40; one statement, BUILD.md "The gate" says the same)
@@ -27,8 +29,10 @@ Never run again what already ran on the same commit. Tests check the code you wr
 1. **While coding:** write small unit tests for the new logic and run only those by name:
    `./mvnw -B -q -pl futtoboru-core -Dtest='MyNewTests' -Dsurefire.failIfNoSpecifiedTests=false test`
    (or `tools/test-changed.ps1`). Pure UI layout with no logic needs no new test.
-2. **Once, before you push:** your tests plus the four guards in one run (seconds):
-   `-Dtest='MyNewTests,UiThemeTest,LanguageBundleKeysTest,LoggingStyleGuardTest,GameFormatGuardTest'`.
+2. **Once, before you push:** your tests plus the nine guards in one run (D57):
+   `-Dtest='MyNewTests,UiThemeTest,LanguageBundleKeysTest,LoggingStyleGuardTest,GameFormatGuardTest,DayOrderTest,MenuEntriesTests,BundleDuplicateKeysTest,EcsDeterminismGuardTest,JdkRandomnessGuardTest'`.
+   The WORKSTATION PM also runs one background fast tier per merge batch before pushing it (D57). **Red rule (D57):** one owner,
+   30 minutes, then `git revert -m 1` the merge (an owner already landing the fix may hold it).
    Data change: also `python tools/data/validate.py` and `python -m pytest tools/data`. Docs-only: nothing.
 3. **Push and stop.** No `./mvnw verify` (that is ~600 tests), no `tools/test_level.py --run`, no `-Pslow/-Pfull/smoke`,
    no season/soak/bot runs, no UI playthrough, no launching the game, no re-test after merging develop, no waiting on Jenkins.

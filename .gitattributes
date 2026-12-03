@@ -9,3 +9,6 @@ mvnw text eol=lf
 
 # Machine logs are append-only; union merge never conflicts (R-FUT-5)
 docs/log/*.md merge=union
+
+# Language bundles: lanes append keys; union merge never conflicts (FUT-04 Velocity M1, D57). BundleDuplicateKeysTest guards doubles.
+futtoboru-core/src/main/resources/mods/language/BaseBundle_*.properties merge=union
