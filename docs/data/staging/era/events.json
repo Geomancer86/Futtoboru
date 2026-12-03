@@ -605053,5 +605053,168 @@
       "https://en.wikipedia.org/wiki/Kazakhstan_Cup"
     ],
     "notes": "R-383: Kazakhstan Cup 2026 final: Ordabasy 4-1 Kaisar (Ordabasy's 3rd cup), 7 November 2026, 16:00 (UTC+5), Turkistan Arena, Turkistan, attendance 7,000, referee Bulat Sariev; no extra time or penalties. Ordabasy: S. Astanov 7', Johnsen 41', Abagna 60', E. Astanov 71'; Kaisar: Agostinho 85'. Semi-finals (two legs): Ordabasy v Altai: 15 July 2026 Shymkent Ordabasy 3-1 Altai; 19 August 2026 Oskemen Altai 1-2 Ordabasy (Ordabasy 5-2 on aggregate); Kaisar v Zhenis: 29 July 2026 Kyzylorda Kaisar 3-1 Zhenis; 19 August 2026 Astana Zhenis 3-2 Kaisar (aggregate not printed; Kaisar went through). The 2025 final (finals list): Tobol 2-0 Ordabasy at Gani Muratbayev Stadium, Kyzylorda. Line-ups, managers, substitutions and cards not printed in the part read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so figures are unverified."
+  },
+  {
+    "id": "press-1891-penalty-bolton-sunderland",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-09-19",
+    "effective": "1891-09-19",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-penalty-bolton-sunderland",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season"
+    ],
+    "notes": "League, Bolton Wanderers 4-3 Sunderland at Pike's Lane (staged result 19 Sep 1891). The Wikipedia season article of Sunderland: 'Sunderland's first ever penalty kick awarded and converted by Wilson in this game' (Hughie Wilson, scored). Second League penalty found for 1891-92 after Heath's at Molineux on 14 Sep."
+  },
+  {
+    "id": "press-1891-penalty-bolton-everton",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-10-17",
+    "effective": "1891-10-17",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-penalty-bolton-everton",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/october1891.html"
+    ],
+    "notes": "League, Bolton Wanderers 1-0 Everton at Pike's Lane. Liverpool Mercury (19 Oct 1891) as printed on the Blue Correspondent page: 'Holt, from the penalty kick sent forward, and Sutcliffe had a couple of shots to clear.' Taker named Holt; the report does not say scored or missed; the staged result has no Everton goal."
+  },
+  {
+    "id": "press-1891-penalty-everton-sunderland-missed",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-12-25",
+    "effective": "1891-12-25",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-penalty-everton-sunderland-missed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/december1891.html"
+    ],
+    "notes": "League, Everton 0-4 Sunderland at Anfield (staged result 25 Dec 1891). Sunderland were awarded a penalty three minutes in (Athletic News, 28 Dec 1891); Wilson took it and missed: 'Wilson kicked straight at Williams, and on this occasion a goal did not result' (Liverpool Football Echo: 'Wilson kicking right into Williams's fists'). A Boxing Day date appears in one other quote on the page; the staged result and the Athletic News report give 25 Dec."
+  },
+  {
+    "id": "press-1892-penalty-everton-stoke-missed",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-03-05",
+    "effective": "1892-03-05",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-penalty-everton-stoke-missed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/march1892.html"
+    ],
+    "notes": "League, Everton 1-0 Stoke at Anfield. Cricket and Football Field: 'A penalty kick to Everton followed. Latta took it, but Brookes saved splendidly.' Liverpool Mercury: taken 'by Latta who shot straight into Brooke's hands.' Alex Latta, missed."
+  },
+  {
+    "id": "press-1890-frost-everton-blackburn-protest",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-11-29",
+    "effective": "1890-11-29",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-frost-everton-blackburn-protest",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/november1890.html"
+    ],
+    "notes": "League, Everton 3-1 Blackburn Rovers at Anfield, played 'in a thick haze, with the ground hard from frost' (Lancashire Evening Post, 29 Nov 1890). 'The Rovers entered a protest against it being a League match because of the fog and hard ground.' Played, not postponed; no source found that names a League postponement for the frost."
+  },
+  {
+    "id": "press-1890-notts-county-sunderland-fog-abandoned",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-12-13",
+    "effective": "1890-12-13",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-notts-county-sunderland-fog-abandoned",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season"
+    ],
+    "notes": "League, Notts County v Sunderland at Trent Bridge, 1-1, 'Abandoned after 60 minutes due to fog' (Wikipedia season article); replayed at Trent Bridge on 15 Dec 1890, Notts County 2-1 (staged League results). Fog, not frost."
+  },
+  {
+    "id": "press-1891-league-ground-protests-replays",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-17",
+    "effective": "1891-01-17",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-league-ground-protests-replays",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/january1891.html"
+    ],
+    "notes": "Lancashire Evening Post, 17 Jan 1891: Blackburn was indignant 'when they found that the League had gone back on a former decision, and ordered the Rovers to replay two wins'; the League's handling of 'the protests against the state of the ground in several recent matches' was the talking point. The matches are not named."
+  },
+  {
+    "id": "press-1891-fa-cup-first-round-void-snow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-17",
+    "effective": "1891-01-17",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-fa-cup-first-round-void-snow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup",
+      "https://bluecorrespondent.co.uk/1890-91/january1891.html"
+    ],
+    "notes": "FA Cup first round proper, 17 Jan 1891: Wikipedia marks Darwen 3-1 Kidderminster and Middlesbrough Ironopolis 1-2 Blackburn Rovers 'Match void'; both were replayed on 24 Jan (Darwen 13-0, Ironopolis 0-3). The page gives no reason, so none is staged. Sunderland v Everton the same day: Sunderland Daily Echo, 'the field in Newcastle-road has been cleared of snow this morning, and the match will take place.'"
+  },
+  {
+    "id": "press-1891-matches-abandoned-impracticable-ground",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-01-30",
+    "effective": "1891-01-30",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-matches-abandoned-impracticable-ground",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/january1891.html"
+    ],
+    "notes": "Diss Express, 30 Jan 1891: 'Match after match has had to abandoned because of the impracticable state of the ground' (no club named). Athletic News, 26 Jan 1891: 'All our big Rugby matches were declared off' (about 22 Jan). Sporting Life, 26 Jan 1891: the Oval crowd was 'deprived of an opportunity witnessing football of any kind since December 6'. No League postponement is named by any page read; League dated results (stevesfootballstats.uk) list no postponement note."
   }
 ]

@@ -33,3 +33,13 @@ the general quotes of 26-30 Jan. Newspapers on archive.org were not reachable by
 ## next
 - R-386b: penalties of 1891-92 from other clubs' day-by-day pages (Wolves complete history, Sunderland and Aston Villa histories).
 - Frost postponements from Welsh/Scottish newspaper full text if a source other than the dead ones turns up.
+
+## Fold (R-386, 2026-12-03)
+- `incoming/R-386/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1892-93/squads.json`: 0 new, 0 identical, 3 differing, 3 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1892-93/squads.json: `burton-swifts` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `northwich-victoria` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1892-93/squads.json: `bootle` differs from the top-level record (top-level kept, sources/notes merged)

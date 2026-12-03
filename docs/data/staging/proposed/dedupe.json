@@ -11004,5 +11004,15 @@
     ],
     "notes": "PM scan: same last name and same full birth date 2003-02-23 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "billy-siddons-1864",
+    "drop": "william-siddons-1864",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16062243"
+    ],
+    "notes": "PM (R-386 flag): William Henry Siddons, born 1864 West Bromwich — the core billy-siddons-1864 and the staged william-siddons-1864 are one man (same Wikidata item, both in Darwen 1891-92); staged copy merged into the core id.",
+    "applied": true
   }
 ]

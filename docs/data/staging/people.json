@@ -39258,9 +39258,10 @@
     "lastName": "Whitehead",
     "born": "1865",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season"
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season",
+      "https://en.wikipedia.org/wiki/John_Whitehead_(footballer)"
     ],
     "notes": "R-60: name as printed on the 1895-96 Liverpool season page; first name and birth not given there; placeholder 1865."
   },
@@ -325925,18 +325926,6 @@
       "https://en.wikipedia.org/wiki/Richard_Thornber"
     ],
     "notes": "Birth date and club years from Wikidata Q7329466 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
-  },
-  {
-    "id": "william-siddons-1864",
-    "firstName": "William",
-    "lastName": "Siddons",
-    "born": "1864",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q16062243"
-    ],
-    "notes": "Birth date and club years from Wikidata Q16062243 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
   {
     "id": "jack-l-jones-1869",
