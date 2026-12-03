@@ -197,7 +197,8 @@ class InjuryGameTests extends BaseTest {
         assertTrue(TeamSheets.isAvailable(hurt));
         assertNotNull(aiHurt.getInjury());
         assertNotNull(last(game, InjuryManager.MSG_FIT_AGAIN));
-        InjuryManager.recoverDaily(game, DAY.plusDays(30), gameEngine.getMessageManager());
+        // MED-01: the AI club chose his treatment; a bone-setter's bad setting keeps him out up to 42 of the 30 days
+        InjuryManager.recoverDaily(game, DAY.plusDays(60), gameEngine.getMessageManager());
         assertNull(aiHurt.getInjury(), "AI clubs recover the same way");
     }
 

@@ -13,7 +13,10 @@ import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerInjury;
+import com.rndmodgames.futtoboru.data.Treatment;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
+import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -30,6 +33,8 @@ public final class InjuryManager {
 
     public static final String MSG_INJURY = "INJURY";
     public static final String MSG_FIT_AGAIN = "INJURY_FIT";
+    /** MED-01: a treatment's news (the committee chose, a man played through it broke down). */
+    public static final String MSG_TREATMENT = "INJURY_TREATMENT";
 
     private InjuryManager() {
     }
@@ -44,19 +49,30 @@ public final class InjuryManager {
      * injury letter. Called once per match by the recorder.
      */
     public static void applyAfterMatch(SaveGame game, Match match, MessageManager messages) {
+        applyAfterMatch(game, match, messages, DatabaseLoader.getRandom());
+    }
+
+    /**
+     * MED-01: as above; each man out for days gets a treatment ({@link Treatments}): the player's club chooses in the
+     * letter, an AI club at once. {@code root} gives the draw of whether a treatment goes wrong.
+     */
+    public static void applyAfterMatch(SaveGame game, Match match, MessageManager messages, RandomSource root) {
         if (game == null || match == null) {
             return;
         }
         LocalDateTime day = dayOf(match, game);
-        side(game, match, game.getClubById(match.getHomeClubId()), match.getHomeInjuries(), day, messages);
-        side(game, match, game.getClubById(match.getAwayClubId()), match.getAwayInjuries(), day, messages);
+        side(game, match, game.getClubById(match.getHomeClubId()), match.getHomeInjuries(), day, messages, root);
+        side(game, match, game.getClubById(match.getAwayClubId()), match.getAwayInjuries(), day, messages, root);
     }
 
     private static void side(SaveGame game, Match match, Club club, List<MatchInjury> injuries, LocalDateTime day,
-            MessageManager messages) {
+            MessageManager messages, RandomSource root) {
         if (club == null || injuries == null || injuries.isEmpty()) {
             return;
         }
+        boolean human = club == game.getCurrentClub();
+        LocalDateTime today = game.getGameDate() != null ? game.getGameDate() : day;
+        List<Treatment> open = new ArrayList<>();
         List<String> lines = new ArrayList<>();
         for (MatchInjury i : injuries) {
             Player p = playerOf(club, i.getPersonId());
@@ -71,11 +87,28 @@ public final class InjuryManager {
             i.setDaysOut(days); // S-02: the match's record says the days he is really out (as the letter does)
             if (days > 0) {
                 p.setInjury(new PlayerInjury(kind, day.toLocalDate().atStartOfDay(), days, match.getId()));
+                // MED-01: his treatment; an AI club chooses now and the record says the days it gave
+                Treatment t = Treatments.open(game, club, p, kind, day, days, match.getId(), root, human, today,
+                        messages);
+                if (t.isOpen()) {
+                    open.add(t);
+                } else {
+                    i.setDaysOut(Treatments.recordDays(t));
+                }
             }
             lines.add(line(p, i, days, day));
         }
-        if (messages != null && club == game.getCurrentClub() && !lines.isEmpty()) {
-            messages.deliverMessage(injuryLetter(game, match, club, lines, day));
+        if (messages != null && human && !lines.isEmpty()) {
+            Message letter = injuryLetter(game, match, club, lines, day);
+            if (!open.isEmpty()) {
+                letter.setPlainTextMessage(letter.getPlainTextMessage() + "\n\n" + LanguageModLoader.format(
+                        "treat_letter_ask", GameFormat.mediumDate(open.get(0).getDecideBy().toLocalDate())));
+                ReplyMarks.mark(letter, open.get(0).getDecideBy().toLocalDate());
+            }
+            messages.deliverMessage(letter);
+            for (Treatment t : open) {
+                t.setLetterId(letter.getId());
+            }
         }
     }
 
@@ -115,6 +148,8 @@ public final class InjuryManager {
         if (game == null || today == null || game.getAllClubs() == null) {
             return;
         }
+        // MED-01: unanswered treatments take the committee's choice, a man played through it may break down
+        Treatments.daily(game, today, messages);
         for (Club club : game.getAllClubs()) {
             if (club == null || club.getPlayers() == null) {
                 continue;
