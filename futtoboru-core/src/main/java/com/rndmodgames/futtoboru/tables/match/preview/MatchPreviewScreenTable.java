@@ -361,7 +361,11 @@ public class MatchPreviewScreenTable extends VisTable {
                 oppositionRead == match);
         for (MatchHub.StepView view : MatchHub.steps(otherSide, check, night, captain, confirmed, changed, shape,
                 style, word)) {
-            strip.add(stepCard(view)).top().width(UiTheme.size("preview.hub.step")).pad(UiTheme.space("xs"));
+            VisTable card = stepCard(view);
+            if (view.step() == MatchHub.Step.OTHER_SIDE) {
+                watchHint(card, save, mine);
+            }
+            strip.add(card).top().width(UiTheme.size("preview.hub.step")).pad(UiTheme.space("xs"));
         }
         this.row();
         this.add(strip).center().padTop(UiTheme.space("xs"));
@@ -816,6 +820,9 @@ public class MatchPreviewScreenTable extends VisTable {
         })), "text.primary");
         line.setName(WATCH_LINE_NAME);
         right.add(line).left().growX().row();
+        if (plan.trip() == null && plan.target() == null) {
+            aheadList(right, save, mine, match);
+        }
         if (!plan.canSend()) {
             return;
         }
@@ -844,6 +851,77 @@ public class MatchPreviewScreenTable extends VisTable {
             buttons.add(b).left().row();
         }
         right.add(buttons).left().row();
+    }
+
+    /** OPP-WATCH: names of the hub's pointer line, of the later fixtures' rows and of their Send buttons (index follows). */
+    public static final String WATCH_HINT_NAME = "hub-watch-hint";
+    public static final String WATCH_OPTION_NAME = "hub-watch-option-";
+    public static final String WATCH_OPTION_SEND_NAME = "hub-watch-option-send-";
+
+    private static java.util.function.Function<Long, String> clubNames(SaveGame save) {
+        return id -> {
+            Club c = save.getClubById(id);
+            return c != null ? c.getName() : null;
+        };
+    }
+
+    /** OPP-WATCH: step 1's pointer, when a man can be sent ahead for any fixture to come (this one or a later one). */
+    private void watchHint(VisTable card, SaveGame save, Club mine) {
+        LocalDate today = save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
+        List<OppositionWatch.Option> options = OppositionWatch.options(save, mine, today, null, 1);
+        if (options.isEmpty() || OppositionWatch.firstWatcher(save, mine, Futtoboru.randomOf(game)) == null) {
+            return;
+        }
+        VisLabel hint = wrapped(OppositionData.render(OppositionData.hint(options.get(0), clubNames(save))),
+                "state.warning");
+        hint.setName(WATCH_HINT_NAME);
+        card.row();
+        card.add(hint).left().growX().padTop(UiTheme.space("xs"));
+    }
+
+    /**
+     * OPP-WATCH: when this opponent cannot be watched, the nearest later fixtures (up to three) whose opponent plays
+     * first, each with the match he would see, its date, the fare and a Send button (our first man: the trainer,
+     * else a committee man), through the same {@link OppositionWatch#send}.
+     */
+    private void aheadList(VisTable right, SaveGame save, Club mine, Match match) {
+        LocalDate today = save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
+        Observers.Observer who = OppositionWatch.firstWatcher(save, mine, Futtoboru.randomOf(game));
+        List<OppositionWatch.Option> options = OppositionWatch.options(save, mine, today, match, 3);
+        if (who == null || options.isEmpty()) {
+            return;
+        }
+        right.add(CompetitionUi.dim(LanguageModLoader.getValue("opp_watch_ahead"))).left()
+                .padTop(UiTheme.space("xs")).row();
+        int i = 0;
+        for (OppositionWatch.Option o : options) {
+            VisTable row = new VisTable(true);
+            VisLabel line = wrapped(OppositionData.render(OppositionData.optionLine(o, clubNames(save))),
+                    "text.primary");
+            line.setName(WATCH_OPTION_NAME + i);
+            row.add(line).left().growX();
+            VisTextButton b = new VisTextButton(LanguageModLoader.format("opp_watch_send_short",
+                    LanguageModLoader.getValue(OppositionData.ROLE_KEY + who.role()), who.name()));
+            b.setName(WATCH_OPTION_SEND_NAME + i++);
+            if (!CandidateSources.canAfford(mine, o.fare())) {
+                b.setDisabled(true);
+                UiTooltips.tip(b, "opp_watch_no_money");
+            } else {
+                b.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        Log.info(Log.UI_MENU, "MatchPreview", "Sent " + who.role() + " ahead to watch "
+                                + o.opponent().getName());
+                        if (OppositionWatch.send(save, mine, o.ours(), who.key(), save.getGameDate(),
+                                Futtoboru.randomOf(game)) != null) {
+                            updateDynamicComponents();
+                        }
+                    }
+                });
+            }
+            row.add(b).right().padLeft(UiTheme.space("xs"));
+            right.add(row).left().growX().row();
+        }
     }
 
     private static VisLabel section(String key) {

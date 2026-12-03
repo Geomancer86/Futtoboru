@@ -46,6 +46,8 @@ public final class OppositionWatch {
     public static final int AI_RESERVE_PENCE = 20 * 240;
     /** how far ahead an AI secretary looks at his fixtures for one to send a man before (placeholder, D30) */
     public static final int AI_HORIZON_DAYS = 14;
+    /** how far ahead the card looks for a fixture a man can be sent ahead for (the Calendar's next weeks) */
+    public static final int OPTION_HORIZON_DAYS = 60;
 
     private OppositionWatch() {
     }
@@ -311,6 +313,55 @@ public final class OppositionWatch {
         return l != null ? l : List.of();
     }
 
+    /** @return the man a club sends first: its trainer, else its first committee man; null when it has nobody */
+    public static Observers.Observer firstWatcher(SaveGame game, Club club, RandomSource root) {
+        Observers.Observer pick = null;
+        for (Observers.Observer o : WatchTrips.watchers(game, club, root)) {
+            if (pick == null || (Observers.TRAINER.equals(o.role()) && !Observers.TRAINER.equals(pick.role()))) {
+                pick = o;
+            }
+        }
+        return pick;
+    }
+
+    /**
+     * A fixture of ours a man can be sent ahead for.
+     *
+     * @param ours     our match
+     * @param opponent its other side
+     * @param target   their match he would watch first
+     * @param fare     the fare in pence to it
+     */
+    public record Option(Match ours, Club opponent, Match target, int fare) {
+    }
+
+    /**
+     * OPP-WATCH findability: the nearest of our fixtures to come (within {@link #OPTION_HORIZON_DAYS}) whose opponent
+     * plays a match first and for which nobody was sent yet, nearest first.
+     *
+     * @param except a match to leave out (the one on screen), or null
+     * @param limit  how many at most
+     */
+    public static List<Option> options(SaveGame game, Club club, LocalDate today, Match except, int limit) {
+        List<Option> out = new ArrayList<>();
+        if (game == null || club == null || club.getId() == null || today == null) {
+            return out;
+        }
+        for (Match m : comingMatches(club, today, today.plusDays(OPTION_HORIZON_DAYS))) {
+            if (out.size() >= limit) {
+                break;
+            }
+            if (m == except || tripFor(game, club.getId(), m.getId()) != null) {
+                continue;
+            }
+            Match target = target(game, club, m, today);
+            if (target != null) {
+                out.add(new Option(m, opponentOf(game, club, m), target, farePence(game, club, target)));
+            }
+        }
+        return out;
+    }
+
     /** @return the club's unplayed matches with both sides known, dated from {@code today} to {@code last} */
     public static List<Match> comingMatches(Club club, LocalDate today, LocalDate last) {
         List<Match> out = new ArrayList<>();
@@ -374,12 +425,7 @@ public final class OppositionWatch {
             if (after.compareTo(Shortlists.pounds(AI_RESERVE_PENCE)) < 0) {
                 return null;
             }
-            Observers.Observer pick = null;
-            for (Observers.Observer o : WatchTrips.watchers(game, club, root)) {
-                if (pick == null || (Observers.TRAINER.equals(o.role()) && !Observers.TRAINER.equals(pick.role()))) {
-                    pick = o;
-                }
-            }
+            Observers.Observer pick = firstWatcher(game, club, root);
             return pick != null ? send(game, club, ours, pick.key(), now, root) : null;
         }
         return null;

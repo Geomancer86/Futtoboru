@@ -347,6 +347,22 @@ public final class OppositionData {
                 conf);
     }
 
+    /**
+     * OPP-WATCH: a later fixture a man can be sent ahead for: "Bolton Wanderers, Saturday 22 September: they play away
+     * at Everton on Saturday 15 September; fare 2s."
+     */
+    public static Text optionLine(OppositionWatch.Option o, Function<Long, String> clubName) {
+        return Text.of("opp_watch_option", o.opponent() != null ? o.opponent().getName() : "?", dateOf(o.ours()),
+                against(o.opponent(), o.target(), clubName), dateOf(o.target()),
+                GameFormat.money(Shortlists.pounds(o.fare())));
+    }
+
+    /** OPP-WATCH: the hub's pointer: "A man can watch Bolton Wanderers play away at Everton on ..., before we meet them." */
+    public static Text hint(OppositionWatch.Option o, Function<Long, String> clubName) {
+        return Text.of("opp_watch_hint", o.opponent() != null ? o.opponent().getName() : "?",
+                against(o.opponent(), o.target(), clubName), dateOf(o.target()));
+    }
+
     /** "at home to Bolton Wanderers" / "away at Bolton Wanderers", from their side */
     private static Text against(Club club, Match m, Function<Long, String> clubName) {
         boolean home = club != null && club.getId() != null && club.getId().equals(m.getHomeClubId());

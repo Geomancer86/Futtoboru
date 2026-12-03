@@ -207,6 +207,83 @@ class OppositionWatchFlowTest {
         }
     }
 
+    /**
+     * Findability: on a match whose opponent plays nothing first (match day), the hub's step 1 points at a later
+     * fixture a man can be sent ahead for, and the card lists the nearest such fixtures with a Send button each.
+     */
+    @Test
+    void sendAheadFromTheListOfLaterFixtures() {
+        Club preston = game.getCurrentClub();
+        java.time.LocalDateTime kept = game.getGameDate();
+        BigDecimal balance = preston.getClubBalance();
+        Match match = null;
+        List<Match> ms = new ArrayList<>(preston.getScheduledMatches());
+        ms.removeIf(m -> m == null || m.getMatchDateTime() == null || m.getHomeClubId() == null
+                || m.getAwayClubId() == null || Boolean.TRUE.equals(m.getIsPlayed()));
+        ms.sort(Comparator.comparing(Match::getMatchDateTime));
+        for (Match m : ms) {
+            LocalDate day = m.getMatchDateTime().toLocalDate();
+            if (OppositionWatch.target(game, preston, m, day) == null
+                    && !OppositionWatch.options(game, preston, day, m, 3).isEmpty()) {
+                match = m;
+                break;
+            }
+        }
+        assertNotNull(match, "a match with nothing to watch first, and later fixtures that have");
+        game.setGameDate(match.getMatchDateTime().toLocalDate().atTime(8, 0));
+        List<OppositionWatch.Option> options = OppositionWatch.options(game, preston,
+                game.getGameDate().toLocalDate(), match, 3);
+        application.getSession().navigation().reset();
+
+        MainGameScreen screen = new MainGameScreen(application);
+        try {
+            screen.resize(1280, 720);
+            frame(screen);
+            MainMenuManager menu = screen.menuManager;
+            menu.openMenuEntry(GameScreenId.HOME);
+            menu.showMatchPreview(match);
+            frame(screen);
+            VisLabel hint = find(screen, MatchPreviewScreenTable.WATCH_HINT_NAME);
+            assertNotNull(hint, "the hub points at a trip to make");
+            assertTrue(hint.getText().toString().contains(options.get(0).opponent().getName()),
+                    hint.getText().toString());
+
+            press(find(screen, MatchPreviewScreenTable.HUB_STEP_NAME + MatchHub.Step.OTHER_SIDE.name()));
+            frame(screen);
+            assertEquals(LanguageModLoader.getValue("opp_watch_nothing"), lineText(screen), "this one: nothing");
+            assertNull(find(screen, MatchPreviewScreenTable.WATCH_SEND_NAME + "0"));
+            for (int i = 0; i < options.size(); i++) {
+                VisLabel row = find(screen, MatchPreviewScreenTable.WATCH_OPTION_NAME + i);
+                assertNotNull(row, "row " + i);
+                String text = row.getText().toString();
+                assertTrue(text.contains(options.get(i).opponent().getName()), text);
+                assertFalse(text.contains("{") || text.contains("opp_"), text);
+            }
+            assertNull(find(screen, MatchPreviewScreenTable.WATCH_OPTION_NAME + options.size()), "three at most");
+
+            press(find(screen, MatchPreviewScreenTable.WATCH_OPTION_SEND_NAME + "0"));
+            frame(screen);
+            OppositionWatchTrip trip = OppositionWatch.tripFor(game, preston.getId(), options.get(0).ours().getId());
+            assertNotNull(trip, "sent ahead, through the same send");
+            assertEquals(options.get(0).target().getId(), trip.getWatchedMatch());
+            assertEquals(options.get(0).fare(), trip.getFarePence());
+            assertEquals(0, balance.subtract(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(
+                    trip.getFarePence())).compareTo(preston.getClubBalance()), "the fare is paid");
+            assertNotNull(find(screen, MatchPreviewScreenTable.OPPOSITION_NAME), "still on the card");
+            VisLabel first = find(screen, MatchPreviewScreenTable.WATCH_OPTION_NAME + "0");
+            if (first != null) {
+                assertFalse(first.getText().toString().equals(
+                        OppositionData.render(OppositionData.optionLine(options.get(0), id -> game.getClubById(id)
+                                .getName()))), "the fixture sent for leaves the list");
+            }
+        } finally {
+            game.getOppositionWatches().clear();
+            preston.setClubBalance(balance);
+            game.setGameDate(kept);
+            screen.dispose();
+        }
+    }
+
     @SuppressWarnings("unchecked")
     private static <T extends Actor> T find(MainGameScreen screen, String name) {
         return (T) screen.stage().getRoot().findActor(name);
