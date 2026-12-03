@@ -1,0 +1,2834 @@
+[
+ {
+  "kind": "person",
+  "id": "luis-figo-1972",
+  "field": "country",
+  "old": "spain",
+  "new": "portugal",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q483145",
+   "https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q483145 gives one citizenship (P27): Portugal; matched by exact English label (or alias), birth date 1972-11-04 equal to the staged one, and a club statement holding madrid-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "esteban-cambiasso-1865",
+  "field": "country",
+  "old": "spain",
+  "new": "argentina",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q192122",
+   "https://en.wikipedia.org/wiki/Esteban_Cambiasso"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q192122 gives one citizenship (P27): Argentina; matched by exact English label (or alias), birth date 1980-08-18 equal to the staged one, and a club statement holding madrid-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "flavio-conceicao-1865",
+  "field": "country",
+  "old": "spain",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q350536",
+   "https://en.wikipedia.org/wiki/Fl%C3%A1vio_Concei%C3%A7%C3%A3o"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q350536 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1974-06-12 equal to the staged one, and a club statement holding madrid-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "santiago-solari-1865",
+  "field": "country",
+  "old": "spain",
+  "new": "argentina",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q315471",
+   "https://en.wikipedia.org/wiki/Santiago_Solari"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q315471 gives one citizenship (P27): Argentina; matched by exact English label (or alias), birth date 1976-10-07 equal to the staged one, and a club statement holding madrid-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "thibaut-courtois-1992",
+  "field": "country",
+  "old": "spain",
+  "new": "belgium",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q73360",
+   "https://en.wikipedia.org/wiki/Thibaut_Courtois"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q73360 gives one citizenship (P27): Belgium; matched by exact English label (or alias), birth date 1992-05-11 equal to the staged one, and a club statement holding madrid-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "raphael-varane-1993",
+  "field": "country",
+  "old": "spain",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q489039",
+   "https://en.wikipedia.org/wiki/Rapha%C3%ABl_Varane"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q489039 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1993-04-25 equal to the staged one, and a club statement holding madrid-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "karim-benzema-1987",
+  "field": "country",
+  "old": "spain",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1912",
+   "https://en.wikipedia.org/wiki/Karim_Benzema"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1912 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1987-12-19 equal to the staged one, and a club statement holding madrid-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "casemiro-1992",
+  "field": "country",
+  "old": "spain",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q616664",
+   "https://en.wikipedia.org/wiki/Casemiro"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q616664 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1992-02-23 equal to the staged one, and a club statement holding madrid-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "andriy-lunin-1999",
+  "field": "country",
+  "old": "spain",
+  "new": "ukraine",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q27342447",
+   "https://en.wikipedia.org/wiki/Andriy_Lunin"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q27342447 gives one citizenship (P27): Ukraine; matched by exact English label (or alias), birth date 1999-02-11 equal to the staged one, and a club statement holding madrid-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "ferland-mendy-1995",
+  "field": "country",
+  "old": "spain",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q23884186",
+   "https://en.wikipedia.org/wiki/Ferland_Mendy"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q23884186 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1995-06-08 equal to the staged one, and a club statement holding madrid-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "eder-militao-1998",
+  "field": "country",
+  "old": "spain",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q29950055",
+   "https://en.wikipedia.org/wiki/%C3%89der_Milit%C3%A3o"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q29950055 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1998-01-18 equal to the staged one, and a club statement holding madrid-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "jose-dominguez-1974",
+  "field": "country",
+  "old": "england",
+  "new": "portugal",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q323180",
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_Dominguez"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q323180 gives one citizenship (P27): Portugal; matched by exact English label (or alias), birth date 1974-02-16 equal to the staged one, and a club statement holding tottenham-hotspur (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "mauricio-taricco-1973",
+  "field": "country",
+  "old": "england",
+  "new": "argentina",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1170247",
+   "https://en.wikipedia.org/wiki/Mauricio_Taricco"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1170247 gives one citizenship (P27): Argentina; matched by exact English label (or alias), birth date 1973-03-10 equal to the staged one, and a club statement holding tottenham-hotspur (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "ramon-vega-1971",
+  "field": "country",
+  "old": "england",
+  "new": "switzerland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q676250",
+   "https://en.wikipedia.org/wiki/Ramon_Vega"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q676250 gives one citizenship (P27): Switzerland; matched by exact English label (or alias), birth date 1971-06-14 equal to the staged one, and a club statement holding tottenham-hotspur (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "steffen-iversen-1976",
+  "field": "country",
+  "old": "england",
+  "new": "norway",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q311659",
+   "https://en.wikipedia.org/wiki/Steffen_Iversen"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q311659 gives one citizenship (P27): Norway; matched by exact English label (or alias), birth date 1976-11-10 equal to the staged one, and a club statement holding tottenham-hotspur (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "stephen-carr-1976",
+  "field": "country",
+  "old": "england",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q342308",
+   "https://en.wikipedia.org/wiki/Stephen_Carr"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q342308 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1976-08-29 equal to the staged one, and a club statement holding tottenham-hotspur (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "pascal-chimbonda-1979",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q276358",
+   "https://en.wikipedia.org/wiki/Pascal_Chimbonda"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q276358 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1979-02-21 equal to the staged one, and a club statement holding tottenham-hotspur (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "erik-lamela-1992",
+  "field": "country",
+  "old": "england",
+  "new": "argentina",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q337617",
+   "https://en.wikipedia.org/wiki/Erik_Lamela"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q337617 gives one citizenship (P27): Argentina; matched by exact English label (or alias), birth date 1992-03-04 equal to the staged one, and a club statement holding tottenham-hotspur (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "roberto-soldado-1985",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q218401",
+   "https://en.wikipedia.org/wiki/Roberto_Soldado"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q218401 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1985-05-27 equal to the staged one, and a club statement holding tottenham-hotspur (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "benjamin-stambouli-1990",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q245922",
+   "https://en.wikipedia.org/wiki/Benjamin_Stambouli"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q245922 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1990-08-13 equal to the staged one, and a club statement holding tottenham-hotspur (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "juan-foyth-1998",
+  "field": "country",
+  "old": "england",
+  "new": "argentina",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q29841260",
+   "https://en.wikipedia.org/wiki/Juan_Foyth"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q29841260 gives one citizenship (P27): Argentina; matched by exact English label (or alias), birth date 1998-01-12 equal to the staged one, and a club statement holding tottenham-hotspur (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "paulo-gazzaniga-1992",
+  "field": "country",
+  "old": "england",
+  "new": "argentina",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q93578",
+   "https://en.wikipedia.org/wiki/Paulo_Gazzaniga"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q93578 gives one citizenship (P27): Argentina; matched by exact English label (or alias), birth date 1992-01-02 equal to the staged one, and a club statement holding tottenham-hotspur (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "steven-bergwijn-1997",
+  "field": "country",
+  "old": "england",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q17496653",
+   "https://en.wikipedia.org/wiki/Steven_Bergwijn"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q17496653 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1997-10-08 equal to the staged one, and a club statement holding tottenham-hotspur (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "christian-nerlinger-1973",
+  "field": "country",
+  "old": "scotland",
+  "new": "germany",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q650214",
+   "https://en.wikipedia.org/wiki/Christian_Nerlinger"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q650214 gives one citizenship (P27): Germany; matched by exact English label (or alias), birth date 1973-03-21 equal to the staged one, and a club statement holding rangers (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "craig-moore-1975",
+  "field": "country",
+  "old": "scotland",
+  "new": "australia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q177472",
+   "https://en.wikipedia.org/wiki/Craig_Moore"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q177472 gives one citizenship (P27): Australia; matched by exact English label (or alias), birth date 1975-12-12 equal to the staged one, and a club statement holding rangers (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "fernando-ricksen-1976",
+  "field": "country",
+  "old": "scotland",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q556731",
+   "https://en.wikipedia.org/wiki/Fernando_Ricksen"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q556731 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1976-07-27 equal to the staged one, and a club statement holding rangers (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "jorg-albertz-1971",
+  "field": "country",
+  "old": "scotland",
+  "new": "germany",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q651132",
+   "https://en.wikipedia.org/wiki/J%C3%B6rg_Albertz"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q651132 gives one citizenship (P27): Germany; matched by exact English label (or alias), birth date 1971-01-29 equal to the staged one, and a club statement holding rangers (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "lorenzo-amoruso-1971",
+  "field": "country",
+  "old": "scotland",
+  "new": "italy",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q738873",
+   "https://en.wikipedia.org/wiki/Lorenzo_Amoruso"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q738873 gives one citizenship (P27): Italy; matched by exact English label (or alias), birth date 1971-06-28 equal to the staged one, and a club statement holding rangers (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "peter-lovenkrands-1980",
+  "field": "country",
+  "old": "scotland",
+  "new": "denmark",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q342904",
+   "https://en.wikipedia.org/wiki/Peter_L%C3%B8venkrands"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q342904 gives one citizenship (P27): Kingdom of Denmark; matched by exact English label (or alias), birth date 1980-01-29 equal to the staged one, and a club statement holding rangers (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "tony-vidmar-1970",
+  "field": "country",
+  "old": "scotland",
+  "new": "australia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q201990",
+   "https://en.wikipedia.org/wiki/Tony_Vidmar"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q201990 gives one citizenship (P27): Australia; matched by exact English label (or alias), birth date 1970-07-04 equal to the staged one, and a club statement holding rangers (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "tugay-kerimoglu-1970",
+  "field": "country",
+  "old": "scotland",
+  "new": "turkey",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q347045",
+   "https://en.wikipedia.org/wiki/Tugay_Kerimo%C4%9Flu"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q347045 gives one citizenship (P27): Turkey; matched by exact English label (or alias), birth date 1970-08-24 equal to the staged one, and a club statement holding rangers (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "jean-claude-darcheville-1975",
+  "field": "country",
+  "old": "scotland",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q188144",
+   "https://en.wikipedia.org/wiki/Jean-Claude_Darcheville"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q188144 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1975-07-25 equal to the staged one, and a club statement holding rangers (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "sasa-papac-1980",
+  "field": "country",
+  "old": "scotland",
+  "new": "bosnia-and-herzegovina",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q700567",
+   "https://en.wikipedia.org/wiki/Sa%C5%A1a_Papac"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q700567 gives one citizenship (P27): Bosnia and Herzegovina; matched by exact English label (or alias), birth date 1980-02-07 equal to the staged one, and a club statement holding rangers (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "didier-agathe-1975",
+  "field": "country",
+  "old": "scotland",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q673807",
+   "https://en.wikipedia.org/wiki/Didier_Agathe"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q673807 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1975-08-16 equal to the staged one, and a club statement holding celtic (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "henrik-larsson-1971",
+  "field": "country",
+  "old": "scotland",
+  "new": "sweden",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q179334",
+   "https://en.wikipedia.org/wiki/Henrik_Larsson"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q179334 gives one citizenship (P27): Sweden; matched by exact English label (or alias), birth date 1971-09-20 equal to the staged one, and a club statement holding celtic (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "johan-mjallby-1971",
+  "field": "country",
+  "old": "scotland",
+  "new": "sweden",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q349848",
+   "https://en.wikipedia.org/wiki/Johan_Mj%C3%A4llby"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q349848 gives one citizenship (P27): Sweden; matched by exact English label (or alias), birth date 1971-02-09 equal to the staged one, and a club statement holding celtic (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "joos-valgaeren-1976",
+  "field": "country",
+  "old": "scotland",
+  "new": "belgium",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1371125",
+   "https://en.wikipedia.org/wiki/Joos_Valgaeren"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1371125 gives one citizenship (P27): Belgium; matched by exact English label (or alias), birth date 1976-03-03 equal to the staged one, and a club statement holding celtic (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "stiliyan-petrov-1979",
+  "field": "country",
+  "old": "scotland",
+  "new": "bulgaria",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q166263",
+   "https://en.wikipedia.org/wiki/Stiliyan_Petrov"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q166263 gives one citizenship (P27): Bulgaria; matched by exact English label (or alias), birth date 1979-07-05 equal to the staged one, and a club statement holding celtic (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "darren-odea-1987",
+  "field": "country",
+  "old": "scotland",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q370978",
+   "https://en.wikipedia.org/wiki/Darren_O%27Dea"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q370978 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1987-02-04 equal to the staged one, and a club statement holding celtic (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "marc-crosas-1988",
+  "field": "country",
+  "old": "scotland",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q335613",
+   "https://en.wikipedia.org/wiki/Marc_Crosas"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q335613 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1988-01-09 equal to the staged one, and a club statement holding celtic (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "anthony-stokes-1988",
+  "field": "country",
+  "old": "scotland",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q529425",
+   "https://en.wikipedia.org/wiki/Anthony_Stokes"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q529425 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1988-07-25 equal to the staged one, and a club statement holding celtic (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "beram-kayal-1988",
+  "field": "country",
+  "old": "scotland",
+  "new": "israel",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q713904",
+   "https://en.wikipedia.org/wiki/Beram_Kayal"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q713904 gives one citizenship (P27): Israel; matched by exact English label (or alias), birth date 1988-05-02 equal to the staged one, and a club statement holding celtic (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "daniel-majstorovic-1977",
+  "field": "country",
+  "old": "scotland",
+  "new": "sweden",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q351819",
+   "https://en.wikipedia.org/wiki/Daniel_Majstorovi%C4%87"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q351819 gives one citizenship (P27): Sweden; matched by exact English label (or alias), birth date 1977-04-05 equal to the staged one, and a club statement holding celtic (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "dragan-ciric-1974",
+  "field": "country",
+  "old": "spain",
+  "new": "serbia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2723833",
+   "https://en.wikipedia.org/wiki/Dragan_%C4%86iri%C4%87"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q2723833 gives one citizenship (P27): Serbia; matched by exact English label (or alias), birth date 1974-09-15 equal to the staged one, and a club statement holding fc-barcelona (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "sonny-anderson-1970",
+  "field": "country",
+  "old": "spain",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q313861",
+   "https://en.wikipedia.org/wiki/Sonny_Anderson"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q313861 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1970-09-19 equal to the staged one, and a club statement holding fc-barcelona (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "mark-van-bommel-1977",
+  "field": "country",
+  "old": "spain",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q151853",
+   "https://en.wikipedia.org/wiki/Mark_van_Bommel"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q151853 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1977-04-22 equal to the staged one, and a club statement holding fc-barcelona (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "eiur-gujohnsen-1865",
+  "field": "country",
+  "old": "spain",
+  "new": "iceland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q187396",
+   "https://en.wikipedia.org/wiki/Ei%C3%B0ur_Gu%C3%B0johnsen"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q187396 gives one citizenship (P27): Iceland; matched by exact English label (or alias), birth date 1978-09-15 equal to the staged one, and a club statement holding fc-barcelona (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "ibrahim-afellay-1986",
+  "field": "country",
+  "old": "spain",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q165014",
+   "https://en.wikipedia.org/wiki/Ibrahim_Afellay"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q165014 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1986-04-02 equal to the staged one, and a club statement holding fc-barcelona (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "diego-godin-1986",
+  "field": "country",
+  "old": "spain",
+  "new": "uruguay",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q214903",
+   "https://en.wikipedia.org/wiki/Diego_God%C3%ADn"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q214903 gives one citizenship (P27): Uruguay; matched by exact English label (or alias), birth date 1986-02-16 equal to the staged one, and a club statement holding athletic-club-de-madrid (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "arda-turan-1987",
+  "field": "country",
+  "old": "spain",
+  "new": "turkey",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q487459",
+   "https://en.wikipedia.org/wiki/Arda_Turan"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q487459 gives one citizenship (P27): Turkey; matched by exact English label (or alias), birth date 1987-01-30 equal to the staged one, and a club statement holding athletic-club-de-madrid (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "shay-given-1976",
+  "field": "country",
+  "old": "england",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q215812",
+   "https://en.wikipedia.org/wiki/Shay_Given"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q215812 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1976-04-20 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "vincent-kompany-1986",
+  "field": "country",
+  "old": "england",
+  "new": "belgium",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q201381",
+   "https://en.wikipedia.org/wiki/Vincent_Kompany"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q201381 gives one citizenship (P27): Belgium; matched by exact English label (or alias), birth date 1986-04-10 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "aleksandar-kolarov-1985",
+  "field": "country",
+  "old": "england",
+  "new": "serbia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q211451",
+   "https://en.wikipedia.org/wiki/Aleksandar_Kolarov"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q211451 gives one citizenship (P27): Serbia; matched by exact English label (or alias), birth date 1985-11-10 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "nigel-de-jong-1984",
+  "field": "country",
+  "old": "england",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q185650",
+   "https://en.wikipedia.org/wiki/Nigel_de_Jong"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q185650 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1984-11-30 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "dedryck-boyata-1990",
+  "field": "country",
+  "old": "england",
+  "new": "belgium",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q328911",
+   "https://en.wikipedia.org/wiki/Dedryck_Boyata"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q328911 gives one citizenship (P27): Belgium; matched by exact English label (or alias), birth date 1990-11-28 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "edin-dzeko-1986",
+  "field": "country",
+  "old": "england",
+  "new": "bosnia-and-herzegovina",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q153786",
+   "https://en.wikipedia.org/wiki/Edin_D%C5%BEeko"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q153786 gives one citizenship (P27): Bosnia and Herzegovina; matched by exact English label (or alias), birth date 1986-03-17 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "matija-nastasic-1993",
+  "field": "country",
+  "old": "england",
+  "new": "serbia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q455787",
+   "https://en.wikipedia.org/wiki/Matija_Nastasi%C4%87"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q455787 gives one citizenship (P27): Serbia; matched by exact English label (or alias), birth date 1993-03-28 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "costel-pantilimon-1987",
+  "field": "country",
+  "old": "england",
+  "new": "romania",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q439309",
+   "https://en.wikipedia.org/wiki/Costel_Pantilimon"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q439309 gives one citizenship (P27): Romania; matched by exact English label (or alias), birth date 1987-02-01 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "javi-garcia-1987",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q310330",
+   "https://en.wikipedia.org/wiki/Javi_Garc%C3%ADa"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q310330 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1987-02-08 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "alvaro-negredo-1985",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q210916",
+   "https://en.wikipedia.org/wiki/%C3%81lvaro_Negredo"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q210916 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1985-08-20 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "kelechi-iheanacho-1996",
+  "field": "country",
+  "old": "england",
+  "new": "nigeria",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q15506789",
+   "https://en.wikipedia.org/wiki/Kelechi_Iheanacho"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q15506789 gives one citizenship (P27): Nigeria; matched by exact English label (or alias), birth date 1996-10-03 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "danilo-1991",
+  "field": "country",
+  "old": "england",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q437329",
+   "https://en.wikipedia.org/wiki/Danilo_(footballer,_born_July_1991)"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q437329 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1991-07-15 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "bernardo-silva-1994",
+  "field": "country",
+  "old": "england",
+  "new": "portugal",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q15521306",
+   "https://en.wikipedia.org/wiki/Bernardo_Silva"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q15521306 gives one citizenship (P27): Portugal; matched by exact English label (or alias), birth date 1994-08-10 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "oleksandr-zinchenko-1996",
+  "field": "country",
+  "old": "england",
+  "new": "ukraine",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q19636859",
+   "https://en.wikipedia.org/wiki/Oleksandr_Zinchenko_(footballer)"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q19636859 gives one citizenship (P27): Ukraine; matched by exact English label (or alias), birth date 1996-12-15 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "eric-garcia-2001",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q59938996",
+   "https://en.wikipedia.org/wiki/Eric_Garcia_(footballer,_born_2001)"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q59938996 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 2001-01-09 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "ferran-torres-2000",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q44297797",
+   "https://en.wikipedia.org/wiki/Ferran_Torres"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q44297797 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 2000-02-29 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "joao-cancelo-1994",
+  "field": "country",
+  "old": "england",
+  "new": "portugal",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q6298063",
+   "https://en.wikipedia.org/wiki/Jo%C3%A3o_Cancelo"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q6298063 gives one citizenship (P27): Portugal; matched by exact English label (or alias), birth date 1994-05-27 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "zack-steffen-1995",
+  "field": "country",
+  "old": "england",
+  "new": "united-states",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q18633850",
+   "https://en.wikipedia.org/wiki/Zack_Steffen"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q18633850 gives one citizenship (P27): United States; matched by exact English label (or alias), birth date 1995-04-02 equal to the staged one, and a club statement holding ardwick (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "roberto-firmino-1991",
+  "field": "country",
+  "old": "england",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q602525",
+   "https://en.wikipedia.org/wiki/Roberto_Firmino"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q602525 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1991-10-02 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "adam-bogdan-1987",
+  "field": "country",
+  "old": "england",
+  "new": "hungary",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q687198",
+   "https://en.wikipedia.org/wiki/%C3%81d%C3%A1m_Bogd%C3%A1n"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q687198 gives one citizenship (P27): Hungary; matched by exact English label (or alias), birth date 1987-09-27 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "loris-karius-1993",
+  "field": "country",
+  "old": "england",
+  "new": "germany",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q339252",
+   "https://en.wikipedia.org/wiki/Loris_Karius"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q339252 gives one citizenship (P27): Germany; matched by exact English label (or alias), birth date 1993-06-22 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "virgil-van-dijk-1991",
+  "field": "country",
+  "old": "england",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q133903",
+   "https://en.wikipedia.org/wiki/Virgil_van_Dijk"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q133903 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1991-07-08 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "mohamed-salah-1992",
+  "field": "country",
+  "old": "england",
+  "new": "egypt",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1354960",
+   "https://en.wikipedia.org/wiki/Mohamed_Salah"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1354960 gives one citizenship (P27): Egypt; matched by exact English label (or alias), birth date 1992-06-15 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "ragnar-klavan-1985",
+  "field": "country",
+  "old": "england",
+  "new": "estonia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q458302",
+   "https://en.wikipedia.org/wiki/Ragnar_Klavan"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q458302 gives one citizenship (P27): Estonia; matched by exact English label (or alias), birth date 1985-10-30 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "caoimhin-kelleher-1998",
+  "field": "country",
+  "old": "england",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q64627435",
+   "https://en.wikipedia.org/wiki/Caoimh%C3%ADn_Kelleher"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q64627435 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1998-11-23 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "diogo-jota-1996",
+  "field": "country",
+  "old": "england",
+  "new": "portugal",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q19518278",
+   "https://en.wikipedia.org/wiki/Diogo_Jota"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q19518278 gives one citizenship (P27): Portugal; matched by exact English label (or alias), birth date 1996-12-04 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "fabinho-1993",
+  "field": "country",
+  "old": "england",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q641425",
+   "https://en.wikipedia.org/wiki/Fabinho_(footballer,_born_1993)"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q641425 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1993-10-23 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "ibrahima-konate-1999",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q30301454",
+   "https://en.wikipedia.org/wiki/Ibrahima_Konat%C3%A9"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q30301454 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1999-05-25 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "kostas-tsimikas-1996",
+  "field": "country",
+  "old": "england",
+  "new": "greece",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22005877",
+   "https://en.wikipedia.org/wiki/Kostas_Tsimikas"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q22005877 gives one citizenship (P27): Greece; matched by exact English label (or alias), birth date 1996-05-12 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "takumi-minamino-1995",
+  "field": "country",
+  "old": "england",
+  "new": "japan",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q776878",
+   "https://en.wikipedia.org/wiki/Takumi_Minamino"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q776878 gives one citizenship (P27): Japan; matched by exact English label (or alias), birth date 1995-01-16 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "emmanuel-petit-1970",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q269883",
+   "https://en.wikipedia.org/wiki/Emmanuel_Petit"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q269883 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1970-09-22 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "laurent-charvet-1973",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q768148",
+   "https://en.wikipedia.org/wiki/Laurent_Charvet"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q768148 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1973-05-08 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "mark-schwarzer-1972",
+  "field": "country",
+  "old": "england",
+  "new": "australia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q159057",
+   "https://en.wikipedia.org/wiki/Mark_Schwarzer"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q159057 gives one citizenship (P27): Australia; matched by exact English label (or alias), birth date 1972-10-06 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "nicolas-anelka-1979",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1939",
+   "https://en.wikipedia.org/wiki/Nicolas_Anelka"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1939 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1979-03-14 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "roberto-di-matteo-1970",
+  "field": "country",
+  "old": "england",
+  "new": "switzerland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q193348",
+   "https://en.wikipedia.org/wiki/Roberto_Di_Matteo"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q193348 gives one citizenship (P27): Switzerland; matched by exact English label (or alias), birth date 1970-05-29 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "tore-andre-flo-1973",
+  "field": "country",
+  "old": "england",
+  "new": "norway",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q215944",
+   "https://en.wikipedia.org/wiki/Tore_Andr%C3%A9_Flo"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q215944 gives one citizenship (P27): Norway; matched by exact English label (or alias), birth date 1973-06-15 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "bernard-lambourde-1971",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q738430",
+   "https://en.wikipedia.org/wiki/Bernard_Lambourde"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q738430 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1971-05-11 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "carlo-cudicini-1973",
+  "field": "country",
+  "old": "england",
+  "new": "italy",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q207806",
+   "https://en.wikipedia.org/wiki/Carlo_Cudicini"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q207806 gives one citizenship (P27): Italy; matched by exact English label (or alias), birth date 1973-09-06 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "damien-duff-1979",
+  "field": "country",
+  "old": "england",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q192971",
+   "https://en.wikipedia.org/wiki/Damien_Duff"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q192971 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1979-03-02 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "eidur-gudjohnsen-1978",
+  "field": "country",
+  "old": "england",
+  "new": "iceland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q187396",
+   "https://en.wikipedia.org/wiki/Ei%C3%B0ur_Gu%C3%B0johnsen"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q187396 gives one citizenship (P27): Iceland; matched by exact English label (or alias), birth date 1978-09-15 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "mario-melchiot-1976",
+  "field": "country",
+  "old": "england",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q354629",
+   "https://en.wikipedia.org/wiki/Mario_Melchiot"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q354629 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1976-11-04 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "william-gallas-1977",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1937",
+   "https://en.wikipedia.org/wiki/William_Gallas"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1937 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1977-08-17 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "cesc-fabregas-1987",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q17499",
+   "https://en.wikipedia.org/wiki/Cesc_F%C3%A0bregas"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q17499 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1987-05-04 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "jiri-jarosik-1977",
+  "field": "country",
+  "old": "england",
+  "new": "czech-republic",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q454196",
+   "https://en.wikipedia.org/wiki/Ji%C5%99%C3%AD_Jaro%C5%A1%C3%ADk"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q454196 gives one citizenship (P27): Czech Republic; matched by exact English label (or alias), birth date 1977-10-27 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "mateja-kezman-1979",
+  "field": "country",
+  "old": "england",
+  "new": "serbia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q204059",
+   "https://en.wikipedia.org/wiki/Mateja_Ke%C5%BEman"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q204059 gives one citizenship (P27): Serbia; matched by exact English label (or alias), birth date 1979-04-12 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "petr-cech-1982",
+  "field": "country",
+  "old": "england",
+  "new": "czech-republic",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q483137",
+   "https://en.wikipedia.org/wiki/Petr_%C4%8Cech"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q483137 gives one citizenship (P27): Czech Republic; matched by exact English label (or alias), birth date 1982-05-20 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "yossi-benayoun-1980",
+  "field": "country",
+  "old": "england",
+  "new": "israel",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q189449",
+   "https://en.wikipedia.org/wiki/Yossi_Benayoun"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q189449 gives one citizenship (P27): Israel; matched by exact English label (or alias), birth date 1980-05-05 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "michael-mancienne-1988",
+  "field": "country",
+  "old": "england",
+  "new": "seychelles",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q315301",
+   "https://en.wikipedia.org/wiki/Michael_Mancienne"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q315301 gives one citizenship (P27): Seychelles; matched by exact English label (or alias), birth date 1988-01-08 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "juan-mata-1988",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q168740",
+   "https://en.wikipedia.org/wiki/Juan_Mata"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q168740 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1988-04-28 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "olivier-giroud-1986",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1911",
+   "https://en.wikipedia.org/wiki/Olivier_Giroud"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1911 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1986-09-30 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "oriol-romeu-1991",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q274523",
+   "https://en.wikipedia.org/wiki/Oriol_Romeu"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q274523 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1991-09-24 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "cesar-azpilicueta-1989",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q294806",
+   "https://en.wikipedia.org/wiki/C%C3%A9sar_Azpilicueta"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q294806 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1989-08-28 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "marko-marin-1989",
+  "field": "country",
+  "old": "england",
+  "new": "germany",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q150921",
+   "https://en.wikipedia.org/wiki/Marko_Marin"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q150921 gives one citizenship (P27): Germany; matched by exact English label (or alias), birth date 1989-03-13 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "nathan-ake-1995",
+  "field": "country",
+  "old": "england",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1755683",
+   "https://en.wikipedia.org/wiki/Nathan_Ak%C3%A9"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1755683 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1995-02-18 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "eden-hazard-1991",
+  "field": "country",
+  "old": "england",
+  "new": "belgium",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q214204",
+   "https://en.wikipedia.org/wiki/Eden_Hazard"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q214204 gives one citizenship (P27): Belgium; matched by exact English label (or alias), birth date 1991-01-07 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "andre-schurrle-1990",
+  "field": "country",
+  "old": "england",
+  "new": "germany",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q58377",
+   "https://en.wikipedia.org/wiki/Andr%C3%A9_Sch%C3%BCrrle"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q58377 gives one citizenship (P27): Germany; matched by exact English label (or alias), birth date 1990-11-06 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "romelu-lukaku-1993",
+  "field": "country",
+  "old": "england",
+  "new": "belgium",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q313316",
+   "https://en.wikipedia.org/wiki/Romelu_Lukaku"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q313316 gives one citizenship (P27): Belgium; matched by exact English label (or alias), birth date 1993-05-13 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "michy-batshuayi-1993",
+  "field": "country",
+  "old": "england",
+  "new": "belgium",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2301910",
+   "https://en.wikipedia.org/wiki/Michy_Batshuayi"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q2301910 gives one citizenship (P27): Belgium; matched by exact English label (or alias), birth date 1993-10-02 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "kurt-zouma-1994",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q211271",
+   "https://en.wikipedia.org/wiki/Kurt_Zouma"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q211271 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1994-10-27 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "antonio-rudiger-1993",
+  "field": "country",
+  "old": "england",
+  "new": "germany",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q96755",
+   "https://en.wikipedia.org/wiki/Antonio_R%C3%BCdiger"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q96755 gives one citizenship (P27): Germany; matched by exact English label (or alias), birth date 1993-03-03 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "davide-zappacosta-1992",
+  "field": "country",
+  "old": "england",
+  "new": "italy",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5241591",
+   "https://en.wikipedia.org/wiki/Davide_Zappacosta"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q5241591 gives one citizenship (P27): Italy; matched by exact English label (or alias), birth date 1992-06-11 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "kai-havertz-1999",
+  "field": "country",
+  "old": "england",
+  "new": "germany",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q27310755",
+   "https://en.wikipedia.org/wiki/Kai_Havertz"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q27310755 gives one citizenship (P27): Germany; matched by exact English label (or alias), birth date 1999-06-11 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "malang-sarr-1999",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q26405823",
+   "https://en.wikipedia.org/wiki/Malang_Sarr"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q26405823 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1999-01-23 equal to the staged one, and a club statement holding chelsea (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "gilles-grimandi-1970",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q722437",
+   "https://en.wikipedia.org/wiki/Gilles_Grimandi"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q722437 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1970-11-11 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "patrick-vieira-1976",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q46347",
+   "https://en.wikipedia.org/wiki/Patrick_Vieira"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q46347 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1976-06-23 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "freddie-ljungberg-1977",
+  "field": "country",
+  "old": "england",
+  "new": "sweden",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10560",
+   "https://en.wikipedia.org/wiki/Freddie_Ljungberg"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q10560 gives one citizenship (P27): Sweden; matched by exact English label (or alias), birth date 1977-04-16 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "stefan-malz-1972",
+  "field": "country",
+  "old": "england",
+  "new": "germany",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q749253",
+   "https://en.wikipedia.org/wiki/Stefan_Malz"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q749253 gives one citizenship (P27): Germany; matched by exact English label (or alias), birth date 1972-06-15 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "sylvain-wiltord-1974",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q217760",
+   "https://en.wikipedia.org/wiki/Sylvain_Wiltord"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q217760 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1974-05-10 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "alexander-hleb-1865",
+  "field": "country",
+  "old": "england",
+  "new": "belarus",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q188542",
+   "https://en.wikipedia.org/wiki/Alexander_Hleb"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q188542 gives one citizenship (P27): Belarus; matched by exact English label (or alias), birth date 1981-05-01 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "emmanuel-eboue-1983",
+  "field": "country",
+  "old": "england",
+  "new": "ivory-coast",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q192856",
+   "https://en.wikipedia.org/wiki/Emmanuel_Ebou%C3%A9"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q192856 gives one citizenship (P27): Ivory Coast; matched by exact English label (or alias), birth date 1983-06-04 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "gael-clichy-1985",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1929",
+   "https://en.wikipedia.org/wiki/Ga%C3%ABl_Clichy"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1929 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1985-07-26 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "jose-antonio-reyes-1983",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q276399",
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_Antonio_Reyes"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q276399 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1983-09-01 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "manuel-almunia-1977",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q10711",
+   "https://en.wikipedia.org/wiki/Manuel_Almunia"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q10711 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1977-05-19 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "philippe-senderos-1985",
+  "field": "country",
+  "old": "england",
+  "new": "switzerland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q187450",
+   "https://en.wikipedia.org/wiki/Philippe_Senderos"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q187450 gives one citizenship (P27): Switzerland; matched by exact English label (or alias), birth date 1985-02-14 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "bacary-sagna-1983",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1938",
+   "https://en.wikipedia.org/wiki/Bacary_Sagna"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1938 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1983-02-14 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "laurent-koscielny-1985",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1915",
+   "https://en.wikipedia.org/wiki/Laurent_Koscielny"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1915 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1985-09-10 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "yaya-sanogo-1993",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2245840",
+   "https://en.wikipedia.org/wiki/Yaya_Sanogo"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q2245840 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1993-01-27 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "wojciech-szczesny-1990",
+  "field": "country",
+  "old": "england",
+  "new": "poland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q188997",
+   "https://en.wikipedia.org/wiki/Wojciech_Szcz%C4%99sny"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q188997 gives one citizenship (P27): Poland; matched by exact English label (or alias), birth date 1990-04-18 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "thomas-vermaelen-1985",
+  "field": "country",
+  "old": "england",
+  "new": "belgium",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q184177",
+   "https://en.wikipedia.org/wiki/Thomas_Vermaelen"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q184177 gives one citizenship (P27): Belgium; matched by exact English label (or alias), birth date 1985-11-14 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "nacho-monreal-1986",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q342219",
+   "https://en.wikipedia.org/wiki/Nacho_Monreal"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q342219 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1986-02-26 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "nicklas-bendtner-1988",
+  "field": "country",
+  "old": "england",
+  "new": "denmark",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q167240",
+   "https://en.wikipedia.org/wiki/Nicklas_Bendtner"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q167240 gives one citizenship (P27): Kingdom of Denmark; matched by exact English label (or alias), birth date 1988-01-16 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "hector-bellerin-1995",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q14947422",
+   "https://en.wikipedia.org/wiki/H%C3%A9ctor_Beller%C3%ADn"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q14947422 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1995-03-19 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "francis-coquelin-1991",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q180193",
+   "https://en.wikipedia.org/wiki/Francis_Coquelin"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q180193 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1991-05-13 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "gabriel-paulista-1990",
+  "field": "country",
+  "old": "england",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q14602686",
+   "https://en.wikipedia.org/wiki/Gabriel_Paulista"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q14602686 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1990-11-26 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "mohamed-elneny-1992",
+  "field": "country",
+  "old": "england",
+  "new": "egypt",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3318533",
+   "https://en.wikipedia.org/wiki/Mohamed_Elneny"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q3318533 gives one citizenship (P27): Egypt; matched by exact English label (or alias), birth date 1992-07-11 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-perez-1988",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2586675",
+   "https://en.wikipedia.org/wiki/Lucas_P%C3%A9rez"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q2586675 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1988-09-10 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "alex-iwobi-1996",
+  "field": "country",
+  "old": "england",
+  "new": "nigeria",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q21091691",
+   "https://en.wikipedia.org/wiki/Alex_Iwobi"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q21091691 gives one citizenship (P27): Nigeria; matched by exact English label (or alias), birth date 1996-05-03 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "gabriel-jesus-1997",
+  "field": "country",
+  "old": "england",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q19708656",
+   "https://en.wikipedia.org/wiki/Gabriel_Jesus"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q19708656 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1997-04-03 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "alexandre-lacazette-1991",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q13306",
+   "https://en.wikipedia.org/wiki/Alexandre_Lacazette"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q13306 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1991-05-28 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "bernd-leno-1992",
+  "field": "country",
+  "old": "england",
+  "new": "germany",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q309966",
+   "https://en.wikipedia.org/wiki/Bernd_Leno"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q309966 gives one citizenship (P27): Germany; matched by exact English label (or alias), birth date 1992-03-04 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "dani-ceballos-1996",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q16972254",
+   "https://en.wikipedia.org/wiki/Dani_Ceballos"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q16972254 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1996-08-07 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "dejan-iliev-1995",
+  "field": "country",
+  "old": "england",
+  "new": "north-macedonia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q27267671",
+   "https://en.wikipedia.org/wiki/Dejan_Iliev"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q27267671 gives one citizenship (P27): North Macedonia; matched by exact English label (or alias), birth date 1995-02-25 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "emiliano-martinez-1992",
+  "field": "country",
+  "old": "england",
+  "new": "argentina",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3275904",
+   "https://en.wikipedia.org/wiki/Emiliano_Mart%C3%ADnez"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q3275904 gives one citizenship (P27): Argentina; matched by exact English label (or alias), birth date 1992-09-02 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "nicolas-pepe-1995",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q20641306",
+   "https://en.wikipedia.org/wiki/Nicolas_P%C3%A9p%C3%A9"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q20641306 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1995-05-29 equal to the staged one, and a club statement holding royal-arsenal (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "roy-keane-1971",
+  "field": "country",
+  "old": "england",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q188632",
+   "https://en.wikipedia.org/wiki/Roy_Keane"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q188632 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1971-08-10 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "dwight-yorke-1971",
+  "field": "country",
+  "old": "england",
+  "new": "trinidad-and-tobago",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q192175",
+   "https://en.wikipedia.org/wiki/Dwight_Yorke"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q192175 gives one citizenship (P27): Trinidad and Tobago; matched by exact English label (or alias), birth date 1971-11-03 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "mark-bosnich-1972",
+  "field": "country",
+  "old": "england",
+  "new": "australia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q350628",
+   "https://en.wikipedia.org/wiki/Mark_Bosnich"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q350628 gives one citizenship (P27): Australia; matched by exact English label (or alias), birth date 1972-01-13 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "jesper-blomqvist-1974",
+  "field": "country",
+  "old": "england",
+  "new": "sweden",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q342387",
+   "https://en.wikipedia.org/wiki/Jesper_Blomqvist"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q342387 gives one citizenship (P27): Sweden; matched by exact English label (or alias), birth date 1974-02-05 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "jordi-cruyff-1974",
+  "field": "country",
+  "old": "england",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q294593",
+   "https://en.wikipedia.org/wiki/Jordi_Cruyff"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q294593 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1974-02-09 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "massimo-taibi-1970",
+  "field": "country",
+  "old": "england",
+  "new": "italy",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q349011",
+   "https://en.wikipedia.org/wiki/Massimo_Taibi"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q349011 gives one citizenship (P27): Italy; matched by exact English label (or alias), birth date 1970-02-18 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "mikael-silvestre-1977",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q177343",
+   "https://en.wikipedia.org/wiki/Mika%C3%ABl_Silvestre"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q177343 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1977-08-09 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "ole-gunnar-solskjaer-1973",
+  "field": "country",
+  "old": "england",
+  "new": "norway",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q18976",
+   "https://en.wikipedia.org/wiki/Ole_Gunnar_Solskj%C3%A6r"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q18976 gives one citizenship (P27): Norway; matched by exact English label (or alias), birth date 1973-02-26 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "john-o-shea-1981",
+  "field": "country",
+  "old": "england",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q306351",
+   "https://en.wikipedia.org/wiki/John_O%27Shea"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q306351 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1981-04-30 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "louis-saha-1978",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q484968",
+   "https://en.wikipedia.org/wiki/Louis_Saha"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q484968 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1978-08-08 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "nemanja-vidic-1981",
+  "field": "country",
+  "old": "england",
+  "new": "serbia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q163564",
+   "https://en.wikipedia.org/wiki/Nemanja_Vidi%C4%87"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q163564 gives one citizenship (P27): Serbia; matched by exact English label (or alias), birth date 1981-10-21 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "ruud-van-nistelrooy-1976",
+  "field": "country",
+  "old": "england",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q45626",
+   "https://en.wikipedia.org/wiki/Ruud_van_Nistelrooy"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q45626 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1976-07-01 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "tim-howard-1979",
+  "field": "country",
+  "old": "england",
+  "new": "united-states",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q200785",
+   "https://en.wikipedia.org/wiki/Tim_Howard"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q200785 gives one citizenship (P27): United States; matched by exact English label (or alias), birth date 1979-03-06 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "anthony-martial-1995",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2091463",
+   "https://en.wikipedia.org/wiki/Anthony_Martial"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q2091463 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1995-12-05 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "eric-bailly-1994",
+  "field": "country",
+  "old": "england",
+  "new": "ivory-coast",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q18637352",
+   "https://en.wikipedia.org/wiki/Eric_Bailly"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q18637352 gives one citizenship (P27): Ivory Coast; matched by exact English label (or alias), birth date 1994-04-12 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "henrikh-mkhitaryan-1989",
+  "field": "country",
+  "old": "england",
+  "new": "armenia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q196219",
+   "https://en.wikipedia.org/wiki/Henrikh_Mkhitaryan"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q196219 gives one citizenship (P27): Armenia; matched by exact English label (or alias), birth date 1989-01-21 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "timothy-fosu-mensah-1998",
+  "field": "country",
+  "old": "england",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q22969552",
+   "https://en.wikipedia.org/wiki/Timothy_Fosu-Mensah"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q22969552 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1998-01-02 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "niko-kovac-1865",
+  "field": "country",
+  "old": "germany",
+  "new": "croatia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q154305",
+   "https://en.wikipedia.org/wiki/Niko_Kova%C4%8D"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q154305 gives one citizenship (P27): Croatia; matched by exact English label (or alias), birth date 1971-10-15 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "robert-kovac-1865",
+  "field": "country",
+  "old": "germany",
+  "new": "croatia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q271882",
+   "https://en.wikipedia.org/wiki/Robert_Kova%C4%8D"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q271882 gives one citizenship (P27): Croatia; matched by exact English label (or alias), birth date 1974-04-06 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "samuel-kuffour-1865",
+  "field": "country",
+  "old": "germany",
+  "new": "ghana",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q951342",
+   "https://en.wikipedia.org/wiki/Samuel_Kuffour"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q951342 gives one citizenship (P27): Ghana; matched by exact English label (or alias), birth date 1976-09-03 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "willy-sagnol-1865",
+  "field": "country",
+  "old": "germany",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q44513",
+   "https://en.wikipedia.org/wiki/Willy_Sagnol"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q44513 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1977-03-18 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "patrik-andersson-1971",
+  "field": "country",
+  "old": "germany",
+  "new": "sweden",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q312089",
+   "https://en.wikipedia.org/wiki/Patrik_Andersson"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q312089 gives one citizenship (P27): Sweden; matched by exact English label (or alias), birth date 1971-08-18 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "hasan-salihamidzic-1977",
+  "field": "country",
+  "old": "germany",
+  "new": "bosnia-and-herzegovina",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q153387",
+   "https://en.wikipedia.org/wiki/Hasan_Salihamid%C5%BEi%C4%87"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q153387 gives one citizenship (P27): Bosnia and Herzegovina; matched by exact English label (or alias), birth date 1977-01-01 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "lucio-1978",
+  "field": "country",
+  "old": "germany",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q156822",
+   "https://en.wikipedia.org/wiki/L%C3%BAcio"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q156822 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1978-05-08 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "danijel-pranjic-1981",
+  "field": "country",
+  "old": "germany",
+  "new": "croatia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q154512",
+   "https://en.wikipedia.org/wiki/Danijel_Pranji%C4%87"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q154512 gives one citizenship (P27): Croatia; matched by exact English label (or alias), birth date 1981-12-02 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "hamit-altntop-1982",
+  "field": "country",
+  "old": "germany",
+  "new": "turkey",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q44118",
+   "https://en.wikipedia.org/wiki/Hamit_Alt%C4%B1ntop"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q44118 gives one citizenship (P27): Turkey; matched by exact English label (or alias), birth date 1982-12-08 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "takashi-usami-1992",
+  "field": "country",
+  "old": "germany",
+  "new": "japan",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q367474",
+   "https://en.wikipedia.org/wiki/Takashi_Usami"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q367474 gives one citizenship (P27): Japan; matched by exact English label (or alias), birth date 1992-05-06 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "david-alaba-1992",
+  "field": "country",
+  "old": "germany",
+  "new": "austria",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q31981",
+   "https://en.wikipedia.org/wiki/David_Alaba"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q31981 gives one citizenship (P27): Austria; matched by exact English label (or alias), birth date 1992-06-24 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "javi-martinez-1988",
+  "field": "country",
+  "old": "germany",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q201752",
+   "https://en.wikipedia.org/wiki/Javi_Mart%C3%ADnez"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q201752 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1988-09-02 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "xherdan-shaqiri-1991",
+  "field": "country",
+  "old": "germany",
+  "new": "switzerland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q252190",
+   "https://en.wikipedia.org/wiki/Xherdan_Shaqiri"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q252190 gives one citizenship (P27): Switzerland; matched by exact English label (or alias), birth date 1991-10-10 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "robert-lewandowski-1988",
+  "field": "country",
+  "old": "germany",
+  "new": "poland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q151269",
+   "https://en.wikipedia.org/wiki/Robert_Lewandowski"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q151269 gives one citizenship (P27): Poland; matched by exact English label (or alias), birth date 1988-08-21 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "dante-1983",
+  "field": "country",
+  "old": "germany",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q80761",
+   "https://en.wikipedia.org/wiki/Dante_(footballer)"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q80761 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1983-10-18 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "luiz-gustavo-1987",
+  "field": "country",
+  "old": "germany",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q329451",
+   "https://en.wikipedia.org/wiki/Luiz_Gustavo"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q329451 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1987-07-23 equal to the staged one, and a club statement holding fc-bayern-muenchen (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "alex-telles-1992",
+  "field": "country",
+  "old": "england",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q15214940",
+   "https://en.wikipedia.org/wiki/Alex_Telles"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q15214940 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1992-12-15 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "amad-diallo-2002",
+  "field": "country",
+  "old": "england",
+  "new": "ivory-coast",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q72603655",
+   "https://en.wikipedia.org/wiki/Amad_Diallo"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q72603655 gives one citizenship (P27): Ivory Coast; matched by exact English label (or alias), birth date 2002-07-11 equal to the staged one, and a club statement holding newton-heath (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "dirk-lehmann-1971",
+  "field": "country",
+  "old": "scotland",
+  "new": "germany",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q218109",
+   "https://en.wikipedia.org/wiki/Dirk_Lehmann"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q218109 gives one citizenship (P27): Germany; matched by exact English label (or alias), birth date 1971-08-16 equal to the staged one, and a club statement holding hibernian (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "marc-libbra-1972",
+  "field": "country",
+  "old": "scotland",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1405220",
+   "https://en.wikipedia.org/wiki/Marc_Libbra"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1405220 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1972-08-05 equal to the staged one, and a club statement holding hibernian (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "nick-colgan-1973",
+  "field": "country",
+  "old": "scotland",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q771676",
+   "https://en.wikipedia.org/wiki/Nick_Colgan"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q771676 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1973-09-19 equal to the staged one, and a club statement holding hibernian (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "stuart-lovell-1972",
+  "field": "country",
+  "old": "scotland",
+  "new": "australia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q7626774",
+   "https://en.wikipedia.org/wiki/Stuart_Lovell"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q7626774 gives one citizenship (P27): Australia; matched by exact English label (or alias), birth date 1972-01-09 equal to the staged one, and a club statement holding hibernian (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "ulrik-laursen-1976",
+  "field": "country",
+  "old": "scotland",
+  "new": "denmark",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2425541",
+   "https://en.wikipedia.org/wiki/Ulrik_Laursen"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q2425541 gives one citizenship (P27): Kingdom of Denmark; matched by exact English label (or alias), birth date 1976-02-28 equal to the staged one, and a club statement holding hibernian (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "abdessalam-benjelloun-1985",
+  "field": "country",
+  "old": "scotland",
+  "new": "morocco",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2273810",
+   "https://en.wikipedia.org/wiki/Abdessalam_Benjelloun"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q2273810 gives one citizenship (P27): Morocco; matched by exact English label (or alias), birth date 1985-01-28 equal to the staged one, and a club statement holding hibernian (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "guillaume-beuzelin-1979",
+  "field": "country",
+  "old": "scotland",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3119690",
+   "https://en.wikipedia.org/wiki/Guillaume_Beuzelin"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q3119690 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1979-04-14 equal to the staged one, and a club statement holding hibernian (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "merouane-zemmama-1983",
+  "field": "country",
+  "old": "scotland",
+  "new": "morocco",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q774265",
+   "https://en.wikipedia.org/wiki/Merouane_Zemmama"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q774265 gives one citizenship (P27): Morocco; matched by exact English label (or alias), birth date 1983-10-07 equal to the staged one, and a club statement holding hibernian (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "shelton-martis-1982",
+  "field": "country",
+  "old": "scotland",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q477250",
+   "https://en.wikipedia.org/wiki/Shelton_Martis"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q477250 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1982-11-29 equal to the staged one, and a club statement holding hibernian (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "alan-maybury-1978",
+  "field": "country",
+  "old": "scotland",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1099944",
+   "https://en.wikipedia.org/wiki/Alan_Maybury"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1099944 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1978-08-08 equal to the staged one, and a club statement holding hibernian (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "eoin-doyle-1988",
+  "field": "country",
+  "old": "scotland",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3726695",
+   "https://en.wikipedia.org/wiki/Eoin_Doyle"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q3726695 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1988-03-12 equal to the staged one, and a club statement holding hibernian (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "matt-doherty-1992",
+  "field": "country",
+  "old": "scotland",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q4167438",
+   "https://en.wikipedia.org/wiki/Matt_Doherty_(footballer,_born_1992)"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q4167438 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1992-01-16 equal to the staged one, and a club statement holding hibernian (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "julien-escude-1979",
+  "field": "country",
+  "old": "spain",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q313172",
+   "https://en.wikipedia.org/wiki/Julien_Escud%C3%A9"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q313172 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1979-08-17 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "luis-fabiano-1980",
+  "field": "country",
+  "old": "spain",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q192963",
+   "https://en.wikipedia.org/wiki/Lu%C3%ADs_Fabiano"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q192963 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1980-11-08 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "andreas-hinkel-1982",
+  "field": "country",
+  "old": "spain",
+  "new": "germany",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q57217",
+   "https://en.wikipedia.org/wiki/Andreas_Hinkel"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q57217 gives one citizenship (P27): Germany; matched by exact English label (or alias), birth date 1982-03-26 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "aquivaldo-mosquera-1981",
+  "field": "country",
+  "old": "spain",
+  "new": "colombia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q516126",
+   "https://en.wikipedia.org/wiki/Aquivaldo_Mosquera"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q516126 gives one citizenship (P27): Colombia; matched by exact English label (or alias), birth date 1981-06-22 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "duda-1980",
+  "field": "country",
+  "old": "spain",
+  "new": "portugal",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q329533",
+   "https://en.wikipedia.org/wiki/Duda_(footballer,_born_1980)"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q329533 gives one citizenship (P27): Portugal; matched by exact English label (or alias), birth date 1980-06-27 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "morgan-de-sanctis-1977",
+  "field": "country",
+  "old": "spain",
+  "new": "italy",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q219618",
+   "https://en.wikipedia.org/wiki/Morgan_De_Sanctis"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q219618 gives one citizenship (P27): Italy; matched by exact English label (or alias), birth date 1977-03-26 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "tom-de-mul-1986",
+  "field": "country",
+  "old": "spain",
+  "new": "belgium",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q350431",
+   "https://en.wikipedia.org/wiki/Tom_De_Mul"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q350431 gives one citizenship (P27): Belgium; matched by exact English label (or alias), birth date 1986-03-04 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "carlos-bacca-1986",
+  "field": "country",
+  "old": "spain",
+  "new": "colombia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q74681",
+   "https://en.wikipedia.org/wiki/Carlos_Bacca"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q74681 gives one citizenship (P27): Colombia; matched by exact English label (or alias), birth date 1986-09-08 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "kevin-gameiro-1987",
+  "field": "country",
+  "old": "spain",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q314028",
+   "https://en.wikipedia.org/wiki/Kevin_Gameiro"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q314028 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1987-05-09 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "grzegorz-krychowiak-1990",
+  "field": "country",
+  "old": "spain",
+  "new": "poland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1354322",
+   "https://en.wikipedia.org/wiki/Grzegorz_Krychowiak"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1354322 gives one citizenship (P27): Poland; matched by exact English label (or alias), birth date 1990-01-29 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "mariano-barbosa-1984",
+  "field": "country",
+  "old": "spain",
+  "new": "argentina",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q937234",
+   "https://en.wikipedia.org/wiki/Mariano_Barbosa"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q937234 gives one citizenship (P27): Argentina; matched by exact English label (or alias), birth date 1984-07-27 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "steven-nzonzi-1988",
+  "field": "country",
+  "old": "spain",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q442492",
+   "https://en.wikipedia.org/wiki/Steven_Nzonzi"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q442492 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1988-12-15 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "yevhen-konoplyanka-1989",
+  "field": "country",
+  "old": "spain",
+  "new": "ukraine",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q284078",
+   "https://en.wikipedia.org/wiki/Yevhen_Konoplyanka"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q284078 gives one citizenship (P27): Ukraine; matched by exact English label (or alias), birth date 1989-09-29 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "jules-kounde-1998",
+  "field": "country",
+  "old": "spain",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q47170176",
+   "https://en.wikipedia.org/wiki/Jules_Kound%C3%A9"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q47170176 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1998-11-12 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "diego-carlos-1993",
+  "field": "country",
+  "old": "spain",
+  "new": "brazil",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q15830968",
+   "https://en.wikipedia.org/wiki/Diego_Carlos_(footballer,_born_1993)"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q15830968 gives one citizenship (P27): Brazil; matched by exact English label (or alias), birth date 1993-03-15 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "luuk-de-jong-1990",
+  "field": "country",
+  "old": "spain",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q313911",
+   "https://en.wikipedia.org/wiki/Luuk_de_Jong"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q313911 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1990-08-27 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "nemanja-gudelj-1991",
+  "field": "country",
+  "old": "spain",
+  "new": "serbia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q644989",
+   "https://en.wikipedia.org/wiki/Nemanja_Gudelj"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q644989 gives one citizenship (P27): Serbia; matched by exact English label (or alias), birth date 1991-11-16 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "tomas-vaclik-1989",
+  "field": "country",
+  "old": "spain",
+  "new": "czech-republic",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1556977",
+   "https://en.wikipedia.org/wiki/Tom%C3%A1%C5%A1_Vacl%C3%ADk"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1556977 gives one citizenship (P27): Czech Republic; matched by exact English label (or alias), birth date 1989-03-29 equal to the staged one, and a club statement holding sevilla-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "christian-kalvenes-1977",
+  "field": "country",
+  "old": "scotland",
+  "new": "norway",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q284090",
+   "https://en.wikipedia.org/wiki/Christian_Kalvenes"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q284090 gives one citizenship (P27): Norway; matched by exact English label (or alias), birth date 1977-03-08 equal to the staged one, and a club statement holding dundee-united (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "jon-daly-1983",
+  "field": "country",
+  "old": "scotland",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3433083",
+   "https://en.wikipedia.org/wiki/Jon_Daly_(footballer)"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q3433083 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1983-01-08 equal to the staged one, and a club statement holding dundee-united (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "mark-de-vries-1975",
+  "field": "country",
+  "old": "scotland",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q142907",
+   "https://en.wikipedia.org/wiki/Mark_de_Vries"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q142907 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1975-08-24 equal to the staged one, and a club statement holding dundee-united (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "morgaro-gomis-1985",
+  "field": "country",
+  "old": "scotland",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q3324031",
+   "https://en.wikipedia.org/wiki/Morgaro_Gomis"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q3324031 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1985-07-14 equal to the staged one, and a club statement holding dundee-united (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "noel-hunt-1982",
+  "field": "country",
+  "old": "scotland",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2624547",
+   "https://en.wikipedia.org/wiki/Noel_Hunt"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q2624547 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1982-12-26 equal to the staged one, and a club statement holding dundee-united (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "willo-flood-1985",
+  "field": "country",
+  "old": "scotland",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1399750",
+   "https://en.wikipedia.org/wiki/Willo_Flood"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1399750 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1985-04-10 equal to the staged one, and a club statement holding dundee-united (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "farid-el-alagui-1985",
+  "field": "country",
+  "old": "scotland",
+  "new": "morocco",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q5435249",
+   "https://en.wikipedia.org/wiki/Farid_El_Alagui"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q5435249 gives one citizenship (P27): Morocco; matched by exact English label (or alias), birth date 1985-08-28 equal to the staged one, and a club statement holding dundee-united (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "gavin-gunning-1991",
+  "field": "country",
+  "old": "scotland",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1008587",
+   "https://en.wikipedia.org/wiki/Gavin_Gunning"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1008587 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1991-01-26 equal to the staged one, and a club statement holding dundee-united (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "radoslaw-cierzniak-1983",
+  "field": "country",
+  "old": "scotland",
+  "new": "poland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q1969717",
+   "https://en.wikipedia.org/wiki/Rados%C5%82aw_Cierzniak"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q1969717 gives one citizenship (P27): Poland; matched by exact English label (or alias), birth date 1983-04-24 equal to the staged one, and a club statement holding dundee-united (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "sean-dillon-1983",
+  "field": "country",
+  "old": "scotland",
+  "new": "ireland",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q970979",
+   "https://en.wikipedia.org/wiki/Se%C3%A1n_Dillon"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q970979 gives one citizenship (P27): Ireland; matched by exact English label (or alias), birth date 1983-07-30 equal to the staged one, and a club statement holding dundee-united (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "christian-karembeu-1970",
+  "field": "country",
+  "old": "spain",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q286511",
+   "https://en.wikipedia.org/wiki/Christian_Karembeu"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q286511 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1970-12-03 equal to the staged one, and a club statement holding madrid-fc (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "john-arne-riise-1980",
+  "field": "country",
+  "old": "england",
+  "new": "norway",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q189827",
+   "https://en.wikipedia.org/wiki/John_Arne_Riise"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q189827 gives one citizenship (P27): Norway; matched by exact English label (or alias), birth date 1980-09-24 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "pegguy-arphexad-1973",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q2527909",
+   "https://en.wikipedia.org/wiki/Pegguy_Arphexad"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q2527909 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1973-05-18 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "sander-westerveld-1974",
+  "field": "country",
+  "old": "england",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q342572",
+   "https://en.wikipedia.org/wiki/Sander_Westerveld"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q342572 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1974-10-23 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "antonio-nunez-1979",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q603918",
+   "https://en.wikipedia.org/wiki/Antonio_N%C3%BA%C3%B1ez_(footballer)"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q603918 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1979-01-15 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "florent-sinama-pongolle-1984",
+  "field": "country",
+  "old": "england",
+  "new": "france",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q342690",
+   "https://en.wikipedia.org/wiki/Florent_Sinama_Pongolle"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q342690 gives one citizenship (P27): France; matched by exact English label (or alias), birth date 1984-10-20 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "harry-kewell-1978",
+  "field": "country",
+  "old": "england",
+  "new": "australia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q204429",
+   "https://en.wikipedia.org/wiki/Harry_Kewell"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q204429 gives one citizenship (P27): Australia; matched by exact English label (or alias), birth date 1978-09-22 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "jan-kromkamp-1980",
+  "field": "country",
+  "old": "england",
+  "new": "netherlands",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q313054",
+   "https://en.wikipedia.org/wiki/Jan_Kromkamp"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q313054 gives one citizenship (P27): Kingdom of the Netherlands; matched by exact English label (or alias), birth date 1980-08-17 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "josemi-1979",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q358214",
+   "https://en.wikipedia.org/wiki/Josemi"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q358214 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1979-11-15 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "kolo-toure-1981",
+  "field": "country",
+  "old": "england",
+  "new": "ivory-coast",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q147589",
+   "https://en.wikipedia.org/wiki/Kolo_Tour%C3%A9"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q147589 gives one citizenship (P27): Ivory Coast; matched by exact English label (or alias), birth date 1981-03-19 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "luis-garcia-1978",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q295416",
+   "https://en.wikipedia.org/wiki/Luis_Garc%C3%ADa_(footballer,_born_1978)"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q295416 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1978-06-24 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "pepe-reina-1982",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q163666",
+   "https://en.wikipedia.org/wiki/Pepe_Reina"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q163666 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1982-08-31 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "xabi-alonso-1981",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q208104",
+   "https://en.wikipedia.org/wiki/Xabi_Alonso"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q208104 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1981-11-25 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "martin-skrtel-1984",
+  "field": "country",
+  "old": "england",
+  "new": "slovakia",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q192913",
+   "https://en.wikipedia.org/wiki/Martin_%C5%A0krtel"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q192913 gives one citizenship (P27): Slovakia; matched by exact English label (or alias), birth date 1984-12-15 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "jose-enrique-1986",
+  "field": "country",
+  "old": "england",
+  "new": "spain",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q248890",
+   "https://en.wikipedia.org/wiki/Jos%C3%A9_Enrique_(footballer,_born_1986)"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q248890 gives one citizenship (P27): Spain; matched by exact English label (or alias), birth date 1986-01-23 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "luis-suarez-1987",
+  "field": "country",
+  "old": "england",
+  "new": "uruguay",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q26517",
+   "https://en.wikipedia.org/wiki/Luis_Su%C3%A1rez_(Uruguayan_footballer)"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q26517 gives one citizenship (P27): Uruguay; matched by exact English label (or alias), birth date 1987-01-24 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ },
+ {
+  "kind": "person",
+  "id": "christian-benteke-1990",
+  "field": "country",
+  "old": "england",
+  "new": "belgium",
+  "sources": [
+   "https://www.wikidata.org/wiki/Q60326",
+   "https://en.wikipedia.org/wiki/Christian_Benteke"
+  ],
+  "notes": "R-313 nationality pass: Wikidata Q60326 gives one citizenship (P27): Belgium; matched by exact English label (or alias), birth date 1990-12-03 equal to the staged one, and a club statement holding liverpool (full p:P54/ps:P54 list; read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's country (nationality not read)."
+ }
+]
