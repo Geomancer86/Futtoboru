@@ -1612,6 +1612,29 @@
   "notes": "R-302: AFCON 2015 (Equatorial Guinea), 2015-02-08: Ivory Coast 0-0 (a.e.t.; Ivory Coast won 9-8 on penalties) Ghana. Final. No goalscorers printed. Estadio de Bata, Bata. Att. 32,857. Ref. Bakary Gassama (Gambia). Ivory Coast champions, Ghana runners-up, DR Congo third, Equatorial Guinea fourth. Line-ups and cards not read (gap)."
  },
  {
+  "id": "press-20150501-israeli-premier-league-2014-15-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-05-01",
+  "effective": "2015-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20150501-israeli-premier-league-2014-15-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2014%E2%80%9315_Israeli_Premier_League"
+  ],
+  "notes": "R-302: Israeli Premier League 2014-15 tables (rows: pos team W-D-L, GF, GA, pts) as printed. Regular season (26 matches, as printed): 1 Maccabi Tel Aviv 17-5-4 (W-D-L), GF 53 GA 20, 54 pts; 2 Hapoel Be'er Sheva 14-7-5 (W-D-L), GF 47 GA 24, 49 pts; 3 Ironi Kiryat Shmona 13-8-5 (W-D-L), GF 40 GA 27, 47 pts; 4 Beitar Jerusalem 10-10-6 (W-D-L), GF 38 GA 29, 40 pts; 5 Maccabi Petah Tikva 10-9-7 (W-D-L), GF 28 GA 30, 39 pts; 6 Maccabi Haifa 11-4-11 (W-D-L), GF 38 GA 29, 37 pts; 7 Hapoel Ra'anana 9-7-10 (W-D-L), GF 24 GA 23, 34 pts; 8 Maccabi Netanya 9-6-11 (W-D-L), GF 37 GA 45, 33 pts; 9 Bnei Sakhnin 7-9-10 (W-D-L), GF 32 GA 37, 30 pts; 10 Hapoel Tel Aviv 8-7-11 (W-D-L), GF 27 GA 33, 29 pts; 11 F.C. Ashdod 6-9-11 (W-D-L), GF 29 GA 41, 27 pts; 12 Hapoel Haifa 7-5-14 (W-D-L), GF 20 GA 41, 26 pts; 13 Hapoel Petah Tikva 5-8-13 (W-D-L), GF 28 GA 43, 23 pts; 14 Hapoel Acre 4-10-12 (W-D-L), GF 20 GA 39, 22 pts. Championship round, first three rows only (36 matches; the rest was cut off in the read): 1 Maccabi Tel Aviv 21-9-6 (W-D-L), GF 67 GA 32, 72 pts; 2 Ironi Kiryat Shmona 18-10-8 (W-D-L), GF 53 GA 38, 64 pts; 3 Hapoel Be'er Sheva 17-11-8 (W-D-L), GF 63 GA 40, 62 pts. Points as printed; the printed points do not equal 3xW+D for Maccabi Tel Aviv (computed 56, printed 54), Hapoel Tel Aviv (computed 31, printed 29). Champions: Maccabi Tel Aviv (21st title). Relegated: F.C. Ashdod and Hapoel Petah Tikva. Table notes: one point deducted from each of Maccabi Tel Aviv and Hapoel Tel Aviv; the Hapoel Tel Aviv v Maccabi Tel Aviv match was abandoned at 1-1 after supporter violence and the IFA declared it a 0-0 draw with no points awarded and closed the stands for four matches. Note: the championship-round row for Maccabi Tel Aviv prints 70 pts but the 21-9-6 record gives 72, which the printed deductions may explain; staged as printed. Dates are not printed; season-level date (dateCertainty season)."
+ },
+ {
   "id": "press-20150707-gold-cup-2015-panama-haiti",
   "kind": "authority",
   "authority": "press",
@@ -2268,6 +2291,127 @@
    "https://en.wikipedia.org/wiki/2015_CONCACAF_Gold_Cup"
   ],
   "notes": "R-302: CONCACAF Gold Cup 2015 (United States/Canada), 2015-07-26: Jamaica 1-3 Mexico. Final. Goals: Jamaica: Mattocks 79'; Mexico: Guardado 31', Corona 46', Peralta 61'. Lincoln Financial Field, Philadelphia. Att. 68,930. Ref. Joel Aguilar (El Salvador). Kick-off 20:00 EDT delayed 30 minutes as printed. Mexico champions, Jamaica runners-up, Panama third, United States fourth. Starting XIs and cards not printed in the sections read (gap)."
+ },
+ {
+  "id": "press-20151107-afc-champions-league-2015-final-first-leg-al-ahli-guangzhou-evergrande",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-11-07",
+  "effective": "2015-11-07",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151107-afc-champions-league-2015-final-first-leg-al-ahli-guangzhou-evergrande",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2015_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2015 final, first leg, 2015-11-07: Al-Ahli (Dubai) 0-0 Guangzhou Evergrande at Al-Rashid Stadium, Dubai. Att. 9,480. Ref. Kim Jong-hyeok (South Korea). Managers Cosmin Olăroiu (Al-Ahli), Luiz Felipe Scolari (Guangzhou). Al-Ahli XI: 12 Ahmed Mahmoud; 26 Abdulaziz Haikel (red 84'); 2 Salmeen Khamis; 21 Kwon Kyung-won (yellow 90+3'); 62 Abdelaziz Sanqour (off 72'); 8 Everton Ribeiro (off 90'); 88 Majed Hassan; 4 Habib Fardan; 11 Ahmed Khalil (c, off 88'); 9 Lima; 7 Ismail Al Hammadi; subs on: Walid Abbas (72'), Humaid Abdulla (88'), Oussama Assaidi (90'). Guangzhou XI: 19 Zeng Cheng; 5 Zhang Linpeng; 3 Mei Fang (yellow 80'); 6 Feng Xiaoting; 35 Li Xuepeng (off 70'); 8 Paulinho; 10 Zheng Zhi (c); 16 Huang Bowen; 11 Ricardo Goulart (off 59'); 27 Zheng Long (off 46'); 9 Elkeson (yellow 36'); subs on: Gao Lin (46'), Yu Hanchao (59'), Zou Zheng (70'). Man of the match Zheng Zhi."
+ },
+ {
+  "id": "press-20151121-afc-champions-league-2015-final-second-leg-guangzhou-evergrande-al-ahli",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-11-21",
+  "effective": "2015-11-21",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "china",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151121-afc-champions-league-2015-final-second-leg-guangzhou-evergrande-al-ahli",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2015_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2015 final, second leg, 2015-11-21: Guangzhou Evergrande 1-0 Al-Ahli at Tianhe Stadium, Guangzhou (1-0 on aggregate; Guangzhou champions). Goal: Elkeson 54'. Att. 42,499. Ref. Ravshan Irmatov (Uzbekistan). Guangzhou XI: 19 Zeng Cheng (off 38', Li Shuai on); 5 Zhang Linpeng; 6 Feng Xiaoting; 28 Kim Young-gwon; 25 Zou Zheng (yellow 72'); 10 Zheng Zhi (c); 8 Paulinho; 11 Ricardo Goulart (off 90+1'); 16 Huang Bowen (yellow 76'); 27 Zheng Long (off 87'); 9 Elkeson; subs on: Li Shuai (38'), Liu Jian (87'), Gao Lin (90+1'). Al-Ahli XI: 12 Ahmed Mahmoud; 62 Abdelaziz Sanqour; 2 Salmeen Khamis (red 67'); 21 Kwon Kyung-won; 5 Walid Abbas; 8 Everton Ribeiro; 88 Majed Hassan (yellow 11', off 90+3'); 4 Habib Fardan (off 65'); 9 Lima; 11 Ahmed Khalil (c, off 63'); 7 Ismail Al Hammadi; subs on: Oussama Assaidi (63'), Humaid Abbas (65'), Mohamed Sebil (90+3'). Man of the match Elkeson. The page's team labels above the line-ups are misaligned; each XI was assigned by its players and manager."
+ },
+ {
+  "id": "press-20151206-mls-2015-mls-cup-columbus-crew-portland-timbers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-12-06",
+  "effective": "2015-12-06",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151206-mls-2015-mls-cup-columbus-crew-portland-timbers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MLS_Cup_2015"
+  ],
+  "notes": "R-302: MLS Cup 2015, 2015-12-06 (4:00 pm EST): Columbus Crew SC 1-2 Portland Timbers at Mapfre Stadium, Columbus, Ohio. Goals: Columbus: Kei Kamara 18'; Portland: Diego Valeri 1', Rodney Wallace 7'. Att. 21,747. Ref. Jair Marrufo (assistants Peter Manikowski, Corey Parker; fourth official Chris Penso; fifth James Conlee). MVP Diego Valeri. Extra time/penalties not printed. The page's team headings sit by the kit images, so the XIs follow the match narrative and managers. Columbus (manager Gregg Berhalter; captain Michael Parkhurst) XI: GK 1 Steve Clark; 25 Harrison Afful (yellow 34'); 4 Michael Parkhurst (c); 22 Gastón Sauro; 14 Waylon Francis; 6 Tony Tchani (off 72'); 20 Wil Trapp; 13 Ethan Finlay (off 63'); 10 Federico Higuaín; 9 Justin Meram (off 78'); 23 Kei Kamara. Subs: 41 Brad Stuver; 2 Tyson Wahl; 3 Chris Klute; 11 Cedrick Mabwati (on 63'); 30 Jack McInerney (on 72'); 16 Hector Jiménez; 8 Mohammed Saeid (on 78'). Portland (manager Caleb Porter; captain Liam Ridgewell) XI: GK 12 Adam Larsen Kwarasey; 2 Alvas Powell (yellow 65'); 7 Nat Borchers; 24 Liam Ridgewell (c); 19 Jorge Villafaña; 6 Darlington Nagbe; 21 Diego Chará; 8 Diego Valeri (yellow 90+3'); 26 Lucas Melano (off 59'); 9 Fanendo Adi (off 90+1'); 22 Rodney Wallace (off 90+4'). Subs: 90 Jake Gleeson; 23 Norberto Paparatto; 20 Taylor Peay; 4 Will Johnson; 13 Jack Jewsbury (on 90+4'); 37 Maximiliano Urruti (on 90+1'); 11 Dairon Asprilla (on 59', yellow 90+3'). The 2015 playoff bracket text prints its figures without leg labels, so no playoff scores are staged (gap)."
+ },
+ {
+  "id": "press-20151206-mls-2015-regular-season-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2015-12-06",
+  "effective": "2015-12-06",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20151206-mls-2015-regular-season-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015_Major_League_Soccer_season"
+  ],
+  "notes": "R-302: MLS 2015 regular season conference tables (rows: pos team W-D-L, GF, GA, pts) as printed. Eastern Conference: 1 New York Red Bulls 18-6-10 (W-D-L), GF 62 GA 43, 60 pts; 2 Columbus Crew SC 15-8-11 (W-D-L), GF 58 GA 53, 53 pts; 3 Montreal Impact 15-6-13 (W-D-L), GF 48 GA 44, 51 pts; 4 D.C. United 15-6-13 (W-D-L), GF 43 GA 45, 51 pts; 5 New England Revolution 14-8-12 (W-D-L), GF 48 GA 47, 50 pts; 6 Toronto FC 15-4-15 (W-D-L), GF 58 GA 58, 49 pts; 7 Orlando City SC 12-8-14 (W-D-L), GF 46 GA 56, 44 pts; 8 New York City FC 10-7-17 (W-D-L), GF 49 GA 58, 37 pts; 9 Philadelphia Union 10-7-17 (W-D-L), GF 42 GA 55, 37 pts; 10 Chicago Fire 8-6-20 (W-D-L), GF 43 GA 58, 30 pts. Western Conference: 1 FC Dallas 18-6-10 (W-D-L), GF 52 GA 39, 60 pts; 2 Vancouver Whitecaps FC 16-5-13 (W-D-L), GF 45 GA 36, 53 pts; 3 Portland Timbers 15-8-11 (W-D-L), GF 41 GA 39, 53 pts; 4 Seattle Sounders FC 15-6-13 (W-D-L), GF 44 GA 36, 51 pts; 5 LA Galaxy 14-9-11 (W-D-L), GF 56 GA 46, 51 pts; 6 Sporting Kansas City 14-9-11 (W-D-L), GF 48 GA 45, 51 pts; 7 San Jose Earthquakes 13-8-13 (W-D-L), GF 41 GA 39, 47 pts; 8 Houston Dynamo 11-9-14 (W-D-L), GF 42 GA 49, 42 pts; 9 Real Salt Lake 11-8-15 (W-D-L), GF 38 GA 48, 41 pts; 10 Colorado Rapids 9-10-15 (W-D-L), GF 33 GA 43, 37 pts. Points verified as 3xW+D. Supporters' Shield: New York Red Bulls (second shield). Final matchday date not printed in the read; the date used is the MLS Cup date (dateCertainty season)."
+ },
+ {
+  "id": "press-20160501-israeli-premier-league-2015-16-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-05-01",
+  "effective": "2016-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20160501-israeli-premier-league-2015-16-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2015%E2%80%9316_Israeli_Premier_League"
+  ],
+  "notes": "R-302: Israeli Premier League 2015-16 tables (rows: pos team W-D-L, GF, GA, pts) as printed. Regular season (26 matches): 1 Hapoel Be'er Sheva 20-4-2 (W-D-L), GF 48 GA 17, 64 pts; 2 Maccabi Tel Aviv 19-4-3 (W-D-L), GF 59 GA 20, 61 pts; 3 Beitar Jerusalem 15-6-5 (W-D-L), GF 38 GA 19, 51 pts; 4 Maccabi Haifa 10-8-8 (W-D-L), GF 33 GA 25, 38 pts; 5 Bnei Sakhnin 10-6-10 (W-D-L), GF 32 GA 25, 36 pts; 6 Hapoel Ra'anana 10-6-10 (W-D-L), GF 29 GA 31, 36 pts; 7 Bnei Yehuda 9-6-11 (W-D-L), GF 27 GA 35, 33 pts; 8 Maccabi Petah Tikva 8-6-12 (W-D-L), GF 23 GA 30, 30 pts; 9 Hapoel Kfar Saba 7-8-11 (W-D-L), GF 19 GA 31, 29 pts; 10 Hapoel Acre 8-5-13 (W-D-L), GF 18 GA 36, 29 pts; 11 Ironi Kiryat Shmona 6-10-10 (W-D-L), GF 25 GA 31, 28 pts; 12 Hapoel Tel Aviv 6-9-11 (W-D-L), GF 17 GA 31, 27 pts; 13 Hapoel Haifa 5-10-11 (W-D-L), GF 27 GA 37, 25 pts; 14 Maccabi Netanya 1-8-17 (W-D-L), GF 10 GA 37, 11 pts. Championship round, first four rows only (36 matches; rest cut off in the read): 1 Hapoel Be'er Sheva 25-8-3 (W-D-L), GF 66 GA 24, 83 pts; 2 Maccabi Tel Aviv 24-9-3 (W-D-L), GF 76 GA 24, 81 pts; 3 Beitar Jerusalem 18-6-12 (W-D-L), GF 46 GA 37, 58 pts; 4 Maccabi Haifa 14-11-11 (W-D-L), GF 45 GA 42, 53 pts. Points as printed; the printed points do not equal 3xW+D for Beitar Jerusalem (computed 60, printed 58). Champions: Hapoel Be'er Sheva (3rd title). Relegated: Hapoel Acre and Maccabi Netanya. A footnote on Beitar Jerusalem's championship-round entry was cut off (not read). Dates are not printed; season-level date (dateCertainty season)."
  },
  {
   "id": "press-20160804-olympics-2016-men-brazil-south-africa",
@@ -3076,6 +3220,104 @@
   "notes": "R-302: Rio 2016 Olympic men's football, 2016-08-20: Honduras 2-3 Nigeria. Bronze medal match. Goals: Honduras: Lozano 71', Pereira 86'; Nigeria: Sadiq 34', 56', Umar 49'. Mineirão, Belo Horizonte. Att. 9,091. Ref. Sandro Ricci (Brazil). Nigeria won bronze, Honduras fourth."
  },
  {
+  "id": "press-20161119-afc-champions-league-2016-final-first-leg-jeonbuk-hyundai-motors-al-ain",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-11-19",
+  "effective": "2016-11-19",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20161119-afc-champions-league-2016-final-first-leg-jeonbuk-hyundai-motors-al-ain",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2016_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2016 final, first leg, 2016-11-19: Jeonbuk Hyundai Motors 2-1 Al-Ain at Jeonju World Cup Stadium. Goals: Jeonbuk: Leonardo 70', 77' (pen.); Al-Ain: Danilo Asprilla 63'. Att. 36,158. Ref. Ahmed Al-Kaf (Oman). Jeonbuk (manager Choi Kang-hee) XI: 1 Kwon Sun-tae (c); 27 Kim Chang-soo; 15 Lim Jong-eun; 3 Kim Hyung-il (yellow 42'); 19 Park Won-jae; 25 Choi Chul-soon; 11 Ricardo Lopes; 13 Kim Bo-kyung (off 64'); 17 Lee Jae-sung; 10 Leonardo; 99 Kim Shin-wook (off 81'); subs on: 20 Lee Dong-gook (64'), 81 Edu (81'). Al-Ain (manager Zlatko Dalić as printed) XI: 17 Khalid Eisa; 5 Ismail Ahmed; 19 Mohanad Salem (yellow 76'); 21 Fawzi Fayez; 50 Mohammed Fayez; 7 Caio; 10 Omar Abdulrahman (c); 13 Ahmed Barman; 16 Mohamed Abdulrahman (off 77'); 29 Lee Myung-joo; 70 Danilo Asprilla (yellow 69', off 90+3'); subs on: 9 Dyanfres Douglas (77'), 18 Ibrahim Diaky (90+3'). Man of the match Leonardo. Team headings on the page are misaligned; XIs assigned by scorers and players."
+ },
+ {
+  "id": "press-20161126-afc-champions-league-2016-final-second-leg-al-ain-jeonbuk-hyundai-motors",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-11-26",
+  "effective": "2016-11-26",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "south-korea",
+    "united-arab-emirates"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20161126-afc-champions-league-2016-final-second-leg-al-ain-jeonbuk-hyundai-motors",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2016_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2016 final, second leg, 2016-11-26: Al-Ain 1-1 Jeonbuk Hyundai Motors at Hazza Bin Zayed Stadium, Al Ain (Jeonbuk won 3-2 on aggregate). Goals: Al-Ain: Lee Myung-joo 34'; Jeonbuk: Han Kyo-won 30'. Att. 23,239. Ref. Ryuji Sato (Japan). Al-Ain XI: 17 Khalid Eisa; 5 Ismail Ahmed; 19 Mohanad Salem (yellow 60', off 86'); 21 Fawzi Fayez; 50 Mohammed Fayez (off 71'); 7 Caio; 10 Omar Abdulrahman (c, yellow 90'); 13 Ahmed Barman; 29 Lee Myung-joo; 70 Danilo Asprilla; 9 Dyanfres Douglas (off 78'); subs on: 16 Mohamed Abdulrahman (71'), 18 Ibrahim Diaky (78'), 4 Saeed Mosabah (86'). Jeonbuk XI: 1 Kwon Sun-tae (c, yellow 90+5'); 27 Kim Chang-soo (yellow 90+5'); 3 Kim Hyung-il; 16 Cho Sung-hwan; 19 Park Won-jae (yellow 90+3'); 25 Choi Chul-soon (yellow 65'); 11 Ricardo Lopes (off 5'); 13 Kim Bo-kyung (off 90'); 17 Lee Jae-sung; 10 Leonardo; 20 Lee Dong-gook (off 58'); subs on: 7 Han Kyo-won (5', yellow 59'), 99 Kim Shin-wook (58', yellow 67'), 81 Edu (90'). Man of the match Choi Chul-soon."
+ },
+ {
+  "id": "press-20161210-mls-2016-mls-cup-toronto-fc-seattle-sounders-fc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-12-10",
+  "effective": "2016-12-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20161210-mls-2016-mls-cup-toronto-fc-seattle-sounders-fc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MLS_Cup_2016"
+  ],
+  "notes": "R-302: MLS Cup 2016, 2016-12-10: Toronto FC 0-0 Seattle Sounders FC after extra time; Seattle won 5-4 on penalties. BMO Field, Toronto. Att. 36,045. Ref. Alan Kelly (assistants Frank Anderson, Joe Fletcher; fourth official Allen Chapman; fifth Danny Thornberry). Managers Greg Vanney (Toronto) and Brian Schmetzer (Seattle); captains Michael Bradley and Osvaldo Alonso. Toronto XI: GK 1 Clint Irwin; 15 Eriq Zavaleta; 3 Drew Moor; 6 Nick Hagglund; 33 Steven Beitashour; 31 Armando Cooper (off 85'); 4 Michael Bradley (c, yellow 90+3'); 21 Jonathan Osorio (off 77'); 2 Justin Morrow; 17 Jozy Altidore; 10 Sebastian Giovinco (off 103'). Subs on: 7 Will Johnson (77'), 8 Benoît Cheyrou (85'), 87 Tosaint Ricketts (103'); unused 25 Alex Bono, 23 Josh Williams, 28 Mark Bloom, 9 Tsubasa Endoh. Seattle XI: GK 24 Stefan Frei; 4 Tyrone Mears; 29 Román Torres; 14 Chad Marshall (yellow 45+1'); 33 Joevin Jones (yellow 72'); 6 Osvaldo Alonso (c); 7 Cristian Roldan; 10 Nicolás Lodeiro; 8 Erik Friberg (off 66'); 13 Jordan Morris (off 108'); 16 Nelson Valdez (off 73'). Subs on: 21 Álvaro Fernández (66'), 23 Andreas Ivanschitz (73'), 3 Brad Evans (108'); unused 1 Tyler Miller, 20 Zach Scott, 91 Oniel Fisher, 9 Herculez Gomez. Shoot-out as printed: Toronto: Altidore scored, Bradley missed, Cheyrou scored, Johnson scored, Moor scored, Morrow missed; Seattle: Evans scored, Ivanschitz scored, Fernández missed, J. Jones scored, Lodeiro scored, Torres scored. Playoff results as printed: knockout round Toronto 3-1 Philadelphia; Seattle 1-0 Sporting KC (27 Oct); conference semi-finals Seattle 4-2 Dallas on aggregate (3-0, 1-2), Toronto 7-5 Montreal on aggregate (2-3 away, 5-2 a.e.t. home); conference finals Seattle 3-1 Colorado on aggregate (2-1, 1-0), Toronto v New York City 7-0 on aggregate as printed; dates not printed."
+ },
+ {
+  "id": "press-20161210-mls-2016-regular-season-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2016-12-10",
+  "effective": "2016-12-10",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20161210-mls-2016-regular-season-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016_Major_League_Soccer_season"
+  ],
+  "notes": "R-302: MLS 2016 regular season conference tables (rows: pos team W-D-L, GF, GA, pts) as printed. Eastern Conference: 1 New York Red Bulls 16-9-9 (W-D-L), GF 61 GA 44, 57 pts; 2 New York City FC 15-9-10 (W-D-L), GF 62 GA 57, 54 pts; 3 Toronto FC 14-11-9 (W-D-L), GF 51 GA 39, 53 pts; 4 D.C. United 11-13-10 (W-D-L), GF 53 GA 47, 46 pts; 5 Montreal Impact 11-12-11 (W-D-L), GF 49 GA 53, 45 pts; 6 Philadelphia Union 11-9-14 (W-D-L), GF 52 GA 55, 42 pts; 7 New England Revolution 11-9-14 (W-D-L), GF 44 GA 54, 42 pts; 8 Orlando City SC 9-14-11 (W-D-L), GF 55 GA 60, 41 pts; 9 Columbus Crew SC 8-12-14 (W-D-L), GF 50 GA 58, 36 pts; 10 Chicago Fire 7-10-17 (W-D-L), GF 42 GA 58, 31 pts. Western Conference: 1 FC Dallas 17-9-8 (W-D-L), GF 50 GA 40, 60 pts; 2 Colorado Rapids 15-13-6 (W-D-L), GF 39 GA 32, 58 pts; 3 LA Galaxy 12-16-6 (W-D-L), GF 54 GA 39, 52 pts; 4 Seattle Sounders FC 14-6-14 (W-D-L), GF 44 GA 43, 48 pts; 5 Sporting Kansas City 13-8-13 (W-D-L), GF 42 GA 41, 47 pts; 6 Real Salt Lake 12-10-12 (W-D-L), GF 44 GA 46, 46 pts; 7 Portland Timbers 12-8-14 (W-D-L), GF 48 GA 53, 44 pts; 8 Vancouver Whitecaps FC 10-9-15 (W-D-L), GF 45 GA 52, 39 pts; 9 San Jose Earthquakes 8-14-12 (W-D-L), GF 32 GA 40, 38 pts; 10 Houston Dynamo 7-13-14 (W-D-L), GF 39 GA 45, 34 pts. Points verified as 3xW+D. Supporters' Shield: FC Dallas (first shield). Final matchday date not printed in the read; the date used is the MLS Cup date (dateCertainty season)."
+ },
+ {
   "id": "press-20170114-afcon-2017-burkina-faso-cameroon",
   "kind": "authority",
   "authority": "press",
@@ -3882,6 +4124,29 @@
   "notes": "R-302: AFCON 2017 (Gabon), 2017-02-05: Egypt 1-2 Cameroon. Final. Goals (goal minutes listed as printed; the page does not label them by team): Elneny 22'; Nkoulou 59', Aboubakar 88'. Stade de l'Amitié, Libreville. Att. 38,250. Ref. Janny Sikazwe (Zambia). Cameroon champions, Egypt runners-up, Burkina Faso third, Ghana fourth. Line-ups not read (gap)."
  },
  {
+  "id": "press-20170501-israeli-premier-league-2016-17-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-05-01",
+  "effective": "2017-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20170501-israeli-premier-league-2016-17-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2016%E2%80%9317_Israeli_Premier_League"
+  ],
+  "notes": "R-302: Israeli Premier League 2016-17 tables (rows: pos team W-D-L, GF, GA, pts) as printed. Regular season (26 matches): 1 Hapoel Be'er Sheva 18-5-3 (W-D-L), GF 54 GA 13, 59 pts; 2 Maccabi Tel Aviv 17-5-4 (W-D-L), GF 45 GA 19, 56 pts; 3 Maccabi Petah Tikva 13-9-4 (W-D-L), GF 36 GA 23, 48 pts; 4 Beitar Jerusalem 10-10-6 (W-D-L), GF 34 GA 27, 40 pts; 5 Bnei Sakhnin 10-9-7 (W-D-L), GF 26 GA 26, 39 pts; 6 Maccabi Haifa 10-8-8 (W-D-L), GF 30 GA 25, 38 pts; 7 Ironi Kiryat Shmona 9-8-9 (W-D-L), GF 35 GA 33, 35 pts; 8 Hapoel Haifa 8-4-14 (W-D-L), GF 29 GA 36, 28 pts; 9 F.C. Ashdod 6-10-10 (W-D-L), GF 15 GA 26, 28 pts; 10 Hapoel Ra'anana 7-7-12 (W-D-L), GF 14 GA 29, 28 pts; 11 Bnei Yehuda 5-10-11 (W-D-L), GF 20 GA 32, 25 pts; 12 Hapoel Kfar Saba 4-9-13 (W-D-L), GF 17 GA 34, 21 pts; 13 Hapoel Ashkelon 3-9-14 (W-D-L), GF 15 GA 39, 18 pts; 14 Hapoel Tel Aviv 5-11-10 (W-D-L), GF 18 GA 26, 17 pts. Championship round (36 matches): 1 Hapoel Be'er Sheva 26-7-3 (W-D-L), GF 73 GA 18, 85 pts; 2 Maccabi Tel Aviv 22-6-8 (W-D-L), GF 61 GA 28, 72 pts; 3 Beitar Jerusalem 16-12-8 (W-D-L), GF 53 GA 36, 60 pts; 4 Maccabi Petah Tikva 15-11-10 (W-D-L), GF 42 GA 34, 56 pts; 5 Bnei Sakhnin 13-9-14 (W-D-L), GF 32 GA 46, 48 pts; 6 Maccabi Haifa 12-9-15 (W-D-L), GF 34 GA 41, 45 pts. Relegation round (33 matches): 1 Ironi Kiryat Shmona 10-9-14 (W-D-L), GF 44 GA 48, 39 pts; 2 Hapoel Haifa 10-7-16 (W-D-L), GF 39 GA 46, 37 pts; 3 F.C. Ashdod 7-15-11 (W-D-L), GF 22 GA 32, 36 pts; 4 Hapoel Ra'anana 9-9-15 (W-D-L), GF 22 GA 40, 36 pts; 5 Bnei Yehuda 8-11-14 (W-D-L), GF 26 GA 39, 35 pts; 6 Hapoel Ashkelon 7-11-15 (W-D-L), GF 24 GA 42, 32 pts; 7 Hapoel Kfar Saba 7-10-16 (W-D-L), GF 23 GA 40, 31 pts; 8 Hapoel Tel Aviv 8-14-11 (W-D-L), GF 29 GA 34, 29 pts. Points as printed; the printed points do not equal 3xW+D for Hapoel Tel Aviv (computed 26, printed 17), Hapoel Tel Aviv (computed 38, printed 29). Champions: Hapoel Be'er Sheva (4th title). Relegated: Hapoel Kfar Saba and Hapoel Tel Aviv. Hapoel Tel Aviv were deducted nine points for entering administration (as printed). Bnei Yehuda qualified for the Europa League second qualifying round by winning the 2016-17 Israel State Cup. Dates are not printed; season-level date (dateCertainty season)."
+ },
+ {
   "id": "press-20170707-gold-cup-2017-french-guiana-canada",
   "kind": "authority",
   "authority": "press",
@@ -4502,5 +4767,224 @@
    "https://en.wikipedia.org/wiki/2017_CONCACAF_Gold_Cup"
   ],
   "notes": "R-302: CONCACAF Gold Cup 2017 (United States), 2017-07-26: United States 2-1 Jamaica. Final. Goals: USA: Altidore 45', Morris 88'; Jamaica: Watson 50'. Levi's Stadium, Santa Clara. Att. 63,032. Ref. Walter López (Guatemala). The page states there was no third-place play-off. Starting XIs and cards not printed in the sections read (gap)."
+ },
+ {
+  "id": "press-20171118-afc-champions-league-2017-final-first-leg-al-hilal-urawa-red-diamonds",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-11-18",
+  "effective": "2017-11-18",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20171118-afc-champions-league-2017-final-first-leg-al-hilal-urawa-red-diamonds",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2017_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2017 final, first leg, 2017-11-18: Al-Hilal 1-1 Urawa Red Diamonds at King Fahd International Stadium, Riyadh. Goals: Al-Hilal: Omar Kharbin 37'; Urawa: Rafael Silva 7'. Att. 59,136. Ref. Adham Makhadmeh (Jordan). Managers as printed: Ramón Díaz (Al-Hilal), Takafumi Hori (Urawa). Al-Hilal XI: 1 Abdullah Al-Mayouf; 2 Mohammed Al-Breik (yellow 90+1'); 33 Osama Hawsawi (c); 70 Mohammed Jahfali (yellow 45+2'); 12 Yasser Al-Shahrani; 7 Salman Al-Faraj; 8 Abdullah Otayf (off 70'); 16 Nicolás Milesi (yellow 5', off 78'); 3 Carlos Eduardo (off 19'); 77 Omar Kharbin (yellow 37'); 29 Salem Al-Dawsari; subs on: 24 Nawaf Al Abed (19', yellow 66'), 44 Mukhtar Fallatah (70'), 27 Mohamed Kanno (78', yellow 80'). Urawa XI: 1 Shusaku Nishikawa; 6 Wataru Endo; 5 Tomoaki Makino; 22 Yuki Abe (c); 16 Takuya Aoki; 9 Yuki Muto; 10 Yōsuke Kashiwagi; 15 Kazuki Nagasawa (off 76'); 3 Tomoya Ugajin (yellow 12'); 30 Shinzo Koroki (off 86'); 8 Rafael Silva (off 64'); subs on: 21 Zlatan Ljubijankić (64'), 7 Tsukasa Umesaki (76'), 13 Toshiyuki Takagi (86'). Team assignment follows players and managers (page labels ambiguous)."
+ },
+ {
+  "id": "press-20171125-afc-champions-league-2017-final-second-leg-urawa-red-diamonds-al-hilal",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-11-25",
+  "effective": "2017-11-25",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "japan",
+    "saudi-arabia"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20171125-afc-champions-league-2017-final-second-leg-urawa-red-diamonds-al-hilal",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2017_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2017 final, second leg, 2017-11-25: Urawa Red Diamonds 1-0 Al-Hilal at Saitama Stadium 2002 (Urawa won 2-1 on aggregate). Goal: Rafael Silva 88'. Att. 57,727. Ref. Ravshan Irmatov (Uzbekistan). Carlos Eduardo was ruled out (ligament injury in the first leg). Urawa XI: 1 Shusaku Nishikawa; 6 Wataru Endo; 5 Tomoaki Makino (yellow 27'); 22 Yuki Abe (c); 16 Takuya Aoki; 9 Yuki Muto; 10 Yōsuke Kashiwagi (off 90+3'); 15 Kazuki Nagasawa (yellow 70'); 3 Tomoya Ugajin (yellow 13', off 74'); 30 Shinzo Koroki (off 84'); 8 Rafael Silva; subs on: 2 Maurício Antônio (74'), 21 Zlatan Ljubijankić (84'), 7 Tsukasa Umesaki (90+3'). Al-Hilal XI: 1 Abdullah Al-Mayouf; 2 Mohammed Al-Breik; 33 Osama Hawsawi (c); 70 Mohammed Jahfali; 12 Yasser Al-Shahrani; 7 Salman Al-Faraj (off 68'); 8 Abdullah Otayf (yellow 20', off 87'); 16 Nicolás Milesi; 24 Nawaf Al Abed (yellow 77'); 77 Omar Kharbin (off 62'); 29 Salem Al-Dawsari (yellow 72', sent off 79' after a second booking); subs on: 44 Mukhtar Fallatah (62'), 20 Yasser Al-Qahtani (68', yellow 80'), 10 Mohammad Al-Shalhoub (87')."
+ },
+ {
+  "id": "press-20171209-mls-2017-mls-cup-toronto-fc-seattle-sounders-fc",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-12-09",
+  "effective": "2017-12-09",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20171209-mls-2017-mls-cup-toronto-fc-seattle-sounders-fc",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MLS_Cup_2017"
+  ],
+  "notes": "R-302: MLS Cup 2017, 2017-12-09: Toronto FC 2-0 Seattle Sounders FC at BMO Field, Toronto. Goals: Jozy Altidore 67', Víctor Vázquez 90+4'. Att. 30,584. Ref. Allen Chapman (assistants Adam Wienckowski, Jeremy Hanson; fourth official Kevin Stott; VAR David Gantar). MVP Jozy Altidore. Managers Greg Vanney (Toronto) and Brian Schmetzer (Seattle); captains Michael Bradley and Nicolás Lodeiro. The page's XI headings are inconsistent; each XI is kept with the manager printed beside it. XI listed with Vanney: GK 25 Alex Bono; 33 Steven Beitashour; 3 Drew Moor; 23 Chris Mavinga; 2 Justin Morrow; 4 Michael Bradley (c); 18 Marky Delgado (off 90+3'); 21 Jonathan Osorio (off 85'); 7 Víctor Vázquez (yellow 90+5'); 10 Sebastian Giovinco; 17 Jozy Altidore (off 86'); subs on: Benoît Cheyrou (90+3'), Armando Cooper (85'), Nick Hagglund (86'). XI listed with Schmetzer: GK 24 Stefan Frei; 18 Kelvin Leerdam; 29 Román Torres; 14 Chad Marshall; 33 Joevin Jones (off 90+1'); 7 Cristian Roldan; 4 Gustav Svensson; 10 Nicolás Lodeiro (c); 2 Clint Dempsey; 8 Víctor Rodríguez (off 71'); 17 Will Bruin; subs on: Jordan Morris (71'), Nouhou Tolo (90+1'). Other cards and other substitute appearances not printed. Playoffs as printed (dates not printed): East semi-finals Toronto v New York Red Bulls 2-2 on aggregate (2-1 away, 0-1 home, away goals); West semi-finals Seattle v Vancouver 2-0 on aggregate (0-0, 2-0); East final Toronto v Columbus 1-0 on aggregate (0-0, 1-0); West final Seattle v Houston 5-0 on aggregate (2-0, 3-0)."
+ },
+ {
+  "id": "press-20171209-mls-2017-regular-season-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2017-12-09",
+  "effective": "2017-12-09",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20171209-mls-2017-regular-season-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017_Major_League_Soccer_season"
+  ],
+  "notes": "R-302: MLS 2017 regular season conference tables (rows: pos team W-D-L, GF, GA, pts) as printed. Eastern Conference: 1 Toronto FC 20-9-5 (W-D-L), GF 74 GA 37, 69 pts; 2 New York City FC 16-9-9 (W-D-L), GF 56 GA 43, 57 pts; 3 Chicago Fire 16-7-11 (W-D-L), GF 62 GA 48, 55 pts; 4 Atlanta United FC 15-10-9 (W-D-L), GF 70 GA 40, 55 pts; 5 Columbus Crew 16-6-12 (W-D-L), GF 53 GA 49, 54 pts; 6 New York Red Bulls 14-8-12 (W-D-L), GF 53 GA 47, 50 pts; 7 New England Revolution 13-6-15 (W-D-L), GF 53 GA 61, 45 pts; 8 Philadelphia Union 11-9-14 (W-D-L), GF 50 GA 47, 42 pts; 9 Montreal Impact 11-6-17 (W-D-L), GF 52 GA 58, 39 pts; 10 Orlando City SC 10-9-15 (W-D-L), GF 39 GA 58, 39 pts; 11 D.C. United 9-5-20 (W-D-L), GF 31 GA 60, 32 pts. Western Conference: 1 Portland Timbers 15-8-11 (W-D-L), GF 60 GA 50, 53 pts; 2 Seattle Sounders FC 14-11-9 (W-D-L), GF 52 GA 39, 53 pts; 3 Vancouver Whitecaps FC 15-7-12 (W-D-L), GF 50 GA 49, 52 pts; 4 Houston Dynamo 13-11-10 (W-D-L), GF 57 GA 45, 50 pts; 5 Sporting Kansas City 12-13-9 (W-D-L), GF 40 GA 29, 49 pts; 6 San Jose Earthquakes 13-7-14 (W-D-L), GF 39 GA 60, 46 pts; 7 FC Dallas 11-13-10 (W-D-L), GF 48 GA 48, 46 pts; 8 Real Salt Lake 13-6-15 (W-D-L), GF 48 GA 56, 45 pts; 9 Minnesota United FC 10-6-18 (W-D-L), GF 47 GA 70, 36 pts; 10 Colorado Rapids 9-6-19 (W-D-L), GF 31 GA 51, 33 pts; 11 LA Galaxy 8-8-18 (W-D-L), GF 45 GA 67, 32 pts. Points verified as 3xW+D. Supporters' Shield: Toronto FC (first shield). Final matchday date not printed in the read; the date used is the MLS Cup date (dateCertainty season)."
+ },
+ {
+  "id": "press-20180501-israeli-premier-league-2017-18-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-05-01",
+  "effective": "2018-05-01",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "israel"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20180501-israeli-premier-league-2017-18-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2017%E2%80%9318_Israeli_Premier_League"
+  ],
+  "notes": "R-302: Israeli Premier League 2017-18 tables (rows: pos team W-D-L, GF, GA, pts) as printed. Championship round (36 matches): 1 Hapoel Be'er Sheva 24-8-4 (W-D-L), GF 70 GA 27, 80 pts; 2 Maccabi Tel Aviv 21-8-7 (W-D-L), GF 60 GA 33, 71 pts; 3 Beitar Jerusalem 20-8-8 (W-D-L), GF 75 GA 51, 68 pts; 4 Hapoel Haifa 17-11-8 (W-D-L), GF 48 GA 39, 62 pts; 5 Maccabi Netanya 16-10-10 (W-D-L), GF 59 GA 54, 58 pts; 6 Bnei Yehuda Tel Aviv 13-10-13 (W-D-L), GF 47 GA 41, 49 pts. Relegation round (33 matches): 1 Ironi Kiryat Shmona 13-6-14 (W-D-L), GF 39 GA 36, 45 pts; 2 Maccabi Petah Tikva 12-7-14 (W-D-L), GF 40 GA 44, 43 pts; 3 Hapoel Ra'anana 11-7-15 (W-D-L), GF 36 GA 45, 40 pts; 4 Maccabi Haifa 10-8-15 (W-D-L), GF 38 GA 39, 38 pts; 5 Bnei Sakhnin 10-8-15 (W-D-L), GF 32 GA 47, 38 pts; 6 F.C. Ashdod 6-10-17 (W-D-L), GF 29 GA 48, 28 pts; 7 Hapoel Ashkelon 4-9-20 (W-D-L), GF 23 GA 51, 21 pts; 8 Hapoel Acre 6-4-23 (W-D-L), GF 26 GA 67, 20 pts. Points as printed; the printed points do not equal 3xW+D for Hapoel Acre (computed 22, printed 20). Champions: Hapoel Be'er Sheva (5th title). Relegated: Hapoel Ashkelon and Hapoel Acre. Hapoel Acre lost 2 points (reduced from an original 3-point penalty; contract-rule violations and fielding six foreign players against Maccabi Petah Tikva). The regular-season table was not read. Dates are not printed; season-level date (dateCertainty season)."
+ },
+ {
+  "id": "press-20181103-afc-champions-league-2018-final-first-leg-kashima-antlers-persepolis",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-11-03",
+  "effective": "2018-11-03",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181103-afc-champions-league-2018-final-first-leg-kashima-antlers-persepolis",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2018_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2018 final, first leg, 2018-11-03: Kashima Antlers 2-0 Persepolis at Kashima Soccer Stadium. Goals: Léo Silva 58', Serginho 70'. Att. 35,022. Ref. Ma Ning (China). Managers as printed: Go Oiwa (Kashima), Branko Ivanković (Persepolis). Kashima XI: 1 Kwoun Sun-tae; 22 Daigo Nishi; 35 Jung Seung-hyun; 3 Gen Shoji (c); 16 Shuto Yamamoto; 20 Kento Misao; 8 Shoma Doi (off 80'); 4 Léo Silva; 18 Serginho (off 90+2'); 9 Yuma Suzuki; 30 Hiroki Abe (yellow 11', off 68'); subs on: 32 Koki Anzai (68'), 6 Ryota Nagaki (80'), 14 Takeshi Kanamori (90+2'). Persepolis XI: 1 Alireza Beiranvand; 69 Shayan Mosleh; 4 Jalal Hosseini (c); 3 Shoja' Khalilzadeh (yellow 72'); 15 Mohammad Ansari; 88 Siamak Nemati (yellow 62', sent off 90+3' for a second yellow); 11 Kamal Kamyabinia; 5 Bashar Resan; 8 Ahmad Nourollahi (off 70'); 70 Ali Alipour; 90 Godwin Mensha; sub on: 22 Omid Alishah (70'). Man of the match Léo Silva."
+ },
+ {
+  "id": "press-20181110-afc-champions-league-2018-final-second-leg-persepolis-kashima-antlers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-11-10",
+  "effective": "2018-11-10",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "iran",
+    "japan"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181110-afc-champions-league-2018-final-second-leg-persepolis-kashima-antlers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_AFC_Champions_League_final",
+   "https://en.wikipedia.org/wiki/2018_AFC_Champions_League"
+  ],
+  "notes": "R-302: AFC Champions League 2018 final, second leg, 2018-11-10: Persepolis 0-0 Kashima Antlers at Azadi Stadium, Tehran (Kashima won 2-0 on aggregate). Att. 100,000. Ref. Ahmed Al-Kaf (Oman). Persepolis XI: 1 Alireza Beiranvand; 3 Shoja' Khalilzadeh; 4 Jalal Hosseini (c); 15 Mohammad Ansari (off 69'); 69 Shayan Mosleh; 11 Kamal Kamyabinia; 21 Adam Hemati (off 64'); 8 Ahmad Nourollahi; 5 Bashar Resan; 70 Ali Alipour; 90 Godwin Mensha; subs on: 18 Mohsen Rabiekhah (64'), 25 Ehsan Alvanzadeh (69'). Kashima XI: 1 Kwoun Sun-tae; 22 Daigo Nishi (yellow 70'); 35 Jung Seung-hyun; 3 Gen Shoji (c); 16 Shuto Yamamoto; 8 Shoma Doi (off 68'); 20 Kento Misao; 4 Léo Silva (yellow 43'); 30 Hiroki Abe (off 90+3'); 18 Serginho; 9 Yuma Suzuki (off 77'); subs on: 32 Koki Anzai (68'), 6 Ryota Nagaki (77', yellow 90+1'), 14 Takeshi Kanamori (90+3'). Man of the match Godwin Mensha."
+ },
+ {
+  "id": "press-20181208-mls-2018-mls-cup-atlanta-united-fc-portland-timbers",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-12-08",
+  "effective": "2018-12-08",
+  "dateCertainty": "day",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181208-mls-2018-mls-cup-atlanta-united-fc-portland-timbers",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MLS_Cup_2018"
+  ],
+  "notes": "R-302: MLS Cup 2018, 2018-12-08: Atlanta United FC 2-0 Portland Timbers at Mercedes-Benz Stadium, Atlanta. Goals: Josef Martínez 39', Franco Escobar 54'. Att. 73,019 (a later note gives 69,004). Ref. Alan Kelly (assistants Ian Anderson, Eric Weisbrod; fourth official Nima Saghafi; VAR Chris Penso). Managers Gerardo Martino (Atlanta) and Giovanni Savarese (Portland); captains Michael Parkhurst and Diego Valeri. Atlanta XI (heading not printed; attributed from the match text): GK 1 Brad Guzan; 18 Jeff Larentowicz; 3 Michael Parkhurst (c); 5 Leandro González Pírez; 2 Franco Escobar; 4 Greg Garza (off 90+2'); 6 Darlington Nagbe; 11 Eric Remedi; 24 Julian Gressel; 7 Josef Martínez (off 76'); 10 Miguel Almirón (off 90+1'). Subs on: 15 Héctor Villalba (76'), 8 Ezequiel Barco (90+1'), 16 Chris McCann (90+2', yellow 90+4'). Portland XI: GK 1 Jeff Attinella; 16 Zarek Valentin; 33 Larrys Mabiala; 24 Liam Ridgewell; 4 Jorge Villafaña; 21 Diego Chará (yellow 80'); 20 David Guzmán (off 82'); 11 Andy Polo (off 68'); 8 Diego Valeri (c); 10 Sebastián Blanco; 17 Jeremy Ebobisse (off 59'). Subs on: 26 Lucas Melano (59'), 27 Dairon Asprilla (68'), 2 Alvas Powell (82'). No red cards. Playoffs as printed (dates not printed): Atlanta beat New York City FC 4-1 on aggregate (1-0 away, 3-1 home) and New York Red Bulls 3-1 on aggregate (3-0 home, 0-1 away); Portland won at Dallas in the knockout round (2-1 as stated), beat Seattle 4-4 on aggregate, 4-2 on penalties (2-1 home, 2-3 away a.e.t.) and Sporting KC 3-2 on aggregate (0-0, 3-2)."
+ },
+ {
+  "id": "press-20181208-mls-2018-regular-season-tables",
+  "kind": "authority",
+  "authority": "press",
+  "announced": "2018-12-08",
+  "effective": "2018-12-08",
+  "dateCertainty": "season",
+  "scope": {
+   "countries": [
+    "canada",
+    "united-states"
+   ]
+  },
+  "effects": [],
+  "message": {
+   "key": "era.press-20181208-mls-2018-regular-season-tables",
+   "newsOnly": true
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/2018_Major_League_Soccer_season"
+  ],
+  "notes": "R-302: MLS 2018 regular season conference tables (rows: pos team W-D-L, GF, GA, pts) as printed. Eastern Conference: 1 New York Red Bulls 22-5-7 (W-D-L), GF 62 GA 33, 71 pts; 2 Atlanta United FC 21-6-7 (W-D-L), GF 70 GA 44, 69 pts; 3 New York City FC 16-8-10 (W-D-L), GF 59 GA 45, 56 pts; 4 D.C. United 14-9-11 (W-D-L), GF 60 GA 50, 51 pts; 5 Columbus Crew 14-9-11 (W-D-L), GF 43 GA 45, 51 pts; 6 Philadelphia Union 15-5-14 (W-D-L), GF 49 GA 50, 50 pts; 7 Montreal Impact 14-4-16 (W-D-L), GF 47 GA 53, 46 pts; 8 New England Revolution 10-11-13 (W-D-L), GF 49 GA 55, 41 pts; 9 Toronto FC 10-6-18 (W-D-L), GF 59 GA 64, 36 pts; 10 Chicago Fire 8-8-18 (W-D-L), GF 48 GA 61, 32 pts; 11 Orlando City SC 8-4-22 (W-D-L), GF 43 GA 74, 28 pts. Western Conference: 1 Sporting Kansas City 18-8-8 (W-D-L), GF 65 GA 40, 62 pts; 2 Seattle Sounders FC 18-5-11 (W-D-L), GF 52 GA 37, 59 pts; 3 Los Angeles FC 16-9-9 (W-D-L), GF 68 GA 52, 57 pts; 4 FC Dallas 16-9-9 (W-D-L), GF 52 GA 44, 57 pts; 5 Portland Timbers 15-9-10 (W-D-L), GF 54 GA 48, 54 pts; 6 Real Salt Lake 14-7-13 (W-D-L), GF 55 GA 58, 49 pts; 7 LA Galaxy 13-9-12 (W-D-L), GF 66 GA 64, 48 pts; 8 Vancouver Whitecaps FC 13-8-13 (W-D-L), GF 54 GA 67, 47 pts; 9 Houston Dynamo 10-8-16 (W-D-L), GF 58 GA 58, 38 pts; 10 Minnesota United FC 11-3-20 (W-D-L), GF 49 GA 71, 36 pts; 11 Colorado Rapids 8-7-19 (W-D-L), GF 36 GA 63, 31 pts; 12 San Jose Earthquakes 4-9-21 (W-D-L), GF 49 GA 71, 21 pts. Points verified as 3xW+D. Supporters' Shield: New York Red Bulls (third shield). Final matchday date not printed in the read; the date used is the MLS Cup date (dateCertainty season)."
  }
 ]
