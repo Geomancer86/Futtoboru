@@ -240,6 +240,340 @@
   "notes": "R-340: Fergana; founded 1962 as Neftyanik Fergana (Soviet Second League until 1991; year of the change to Neftchi not printed); won the Soviet Second League East 1990, 7th in the First League 1991; Uzbek top flight since 1992; Super League 1992-95, 2001, 2025; Uzbekistan Cup 1994, 1996; bronze at the 1995 Asian Club Championship. Istiqlol Stadium capacity 20,000; opening match 3 April 2015 and first league match 18 April 2018 as printed; construction date not printed. Page read to character 100,000 of 131,864. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
  },
  {
+  "id": "igdir-fk",
+  "name": "Iğdır",
+  "fullName": "Iğdır Futbol Kulübü",
+  "founded": 2016,
+  "country": "turkey",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/I%C4%9Fd%C4%B1r_F.K."
+  ],
+  "nameHistory": [
+   {
+    "name": "76 Iğdır Belediyespor",
+    "from": 2016,
+    "to": 2021,
+    "sources": [
+     "https://en.wikipedia.org/wiki/I%C4%9Fd%C4%B1r_F.K."
+    ]
+   }
+  ],
+  "notes": "R-340: Iğdır; founded 2016, early seasons as 76 Iğdır Belediyespor, renamed Iğdır FK in September 2021 (sponsor name Alagöz Holding Iğdır FK); promoted from the Regional Amateur League 2021, the TFF Third League 2023 and the TFF Second League 2024 (play-off), now in the TFF First League. Capacity 2,700, opening year not printed; nicknames not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "siwelele-fc",
+  "name": "Siwelele",
+  "fullName": "Siwelele Football Club",
+  "founded": 2025,
+  "country": "south-africa",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Siwelele_F.C."
+  ],
+  "notes": "R-340: Formed in 2025 after SuperSport United was bought for R50 million at the end of the 2024-25 Premiership season (the page does not say whether the two are one record; no SuperSport United club is staged under this alias check); started the season in Bloemfontein after first being scheduled to play in Pretoria (city not printed); coach Lehlohonolo Seema dismissed after a slow start to 2026-27. Siwelele is printed as the nickname of Bloemfontein Celtic. Capacity 22,000, opening year not printed; honours not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "us-monastirienne",
+  "name": "US Monastir",
+  "fullName": "Union Sportive Monastirienne",
+  "founded": 1923,
+  "country": "tunisia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/US_Monastir_(football)"
+  ],
+  "nicknames": [
+   {
+    "name": "The Blue & White",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/US_Monastir_(football)"
+    ]
+   }
+  ],
+  "notes": "R-340: Monastir; founded 17 March 1923; first top-flight season 1961-62; Tunisian Cup and Super Cup 2019-20 (first CAF qualification that season); Ligue 1 runner-up 2021-22, 2023-24, 2024-25; Ligue 2 1975-76, 1979-80, 1997-98, 2010-11. Capacity 20,000, opened 1958. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "pouso-alegre-fc",
+  "name": "Pouso Alegre",
+  "fullName": "Pouso Alegre Futebol Clube",
+  "founded": 1913,
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pouso_Alegre_Futebol_Clube"
+  ],
+  "nicknames": [
+   {
+    "name": "Pousão",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Pouso_Alegre_Futebol_Clube"
+    ]
+   },
+   {
+    "name": "Dragão do Mandu",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Pouso_Alegre_Futebol_Clube"
+    ]
+   }
+  ],
+  "notes": "R-340: Pouso Alegre, Minas Gerais; founded 15 November 1913, first match 1928, professional from 1967 with several periods of inactivity; Campeonato Mineiro Segunda Divisão 2019, Módulo II 2020; Série D runner-up 2022; Campeonato Mineiro do Interior 2026 and a 2026 Mineiro semi-final per R-337. Manduzão capacity 26,000, opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "al-kholood-club",
+  "name": "Al-Kholood",
+  "fullName": "Al-Kholood Football Club",
+  "founded": 1970,
+  "country": "saudi-arabia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Kholood_Club"
+  ],
+  "nicknames": [
+   {
+    "name": "Pride of Ar Rass",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Al-Kholood_Club"
+    ]
+   }
+  ],
+  "notes": "R-340: Ar Rass; founded 18 March 1970; mostly Second and Third Divisions, promoted to the Saudi Pro League in 2024 (first time in the top tier); acquired in July 2025 by businessman Ben Harburg, the first fully foreign-owned Saudi club; King's Cup runner-up 2025-26 (lost 2-1 to Al-Hilal). Capacity 8,000, opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "fc-cosmos-koblenz",
+  "name": "Cosmos Koblenz",
+  "fullName": "FC Cosmos Koblenz e. V.",
+  "founded": 2007,
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Cosmos_Koblenz"
+  ],
+  "notes": "R-340: Koblenz-Bubenheim; founded 5 June 2007 (German Wikipedia); Bezirksliga Rheinland-Mitte champions 2022, Rheinlandliga from 2022-23, promoted to the Oberliga Rheinland-Pfalz/Saar 2023, relegated after one season, Rheinlandliga champions 2024-25 and back in the Oberliga for 2025-26; Atatürk-Pokal 2008. Stadion Oberwerth capacity 9,500, opening year not printed. Source is the German page. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "al-ula-fc",
+  "name": "Al-Ula",
+  "fullName": "Al-Ula Football Club",
+  "founded": 1981,
+  "country": "saudi-arabia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Ula_FC"
+  ],
+  "nicknames": [
+   {
+    "name": "The Arabian leopards",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Al-Ula_FC"
+    ]
+   }
+  ],
+  "nameHistory": [
+   {
+    "name": "Wadi Al-Qura",
+    "from": 1981,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Al-Ula_FC"
+    ]
+   }
+  ],
+  "notes": "R-340: Al-Ula; registered 1981 as Wadi Al-Qura, later AlUla; roots in a 1978 friendly between two amateur sides that then merged; Royal Commission for AlUla took control in June 2023; Third Division 2023-24; Second Division runner-up 2024-25 (the page says promotion to the third tier, as printed). Capacity 24,000, opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "austin-fc",
+  "name": "Austin FC",
+  "fullName": "Austin FC",
+  "founded": 2018,
+  "country": "united-states",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austin_FC"
+  ],
+  "nicknames": [
+   {
+    "name": "The Verde and Black",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Austin_FC"
+    ]
+   },
+   {
+    "name": "Los Verdes",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Austin_FC"
+    ]
+   }
+  ],
+  "notes": "R-340: Austin, Texas; founded 12 October 2018, MLS expansion franchise announced January 2019, play from 2021, the first top-division major professional team in the Austin area; ownership group renamed Two Oak Ventures in July 2019; Western Conference runner-up 2022; U.S. Open Cup runner-up 2025; Copa Tejas 2022, 2023. Q2 Stadium capacity 20,738; first game there 19 June 2021 (the opening year is taken from that). Page read to character 100,000 of 171,634. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "braintree-town-fc",
+  "name": "Braintree Town",
+  "fullName": "Braintree Town Football Club",
+  "founded": 1898,
+  "country": "england",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Braintree_Town_F.C."
+  ],
+  "nicknames": [
+   {
+    "name": "The Iron",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Braintree_Town_F.C."
+    ]
+   }
+  ],
+  "nameHistory": [
+   {
+    "name": "Manor Works",
+    "from": 1898,
+    "to": 1921,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Braintree_Town_F.C."
+    ]
+   },
+   {
+    "name": "Crittall Athletic",
+    "from": 1921,
+    "to": 1968,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Braintree_Town_F.C."
+    ]
+   },
+   {
+    "name": "Braintree & Crittall Athletic",
+    "from": 1968,
+    "to": 1981,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Braintree_Town_F.C."
+    ]
+   },
+   {
+    "name": "Braintree FC",
+    "from": 1981,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Braintree_Town_F.C."
+    ]
+   }
+  ],
+  "notes": "R-340: Braintree, Essex; founded 24 September 1898 as Manor Works, the works team of the Crittall Window Company; Crittall Athletic 1921, Braintree & Crittall Athletic 1968, Braintree F.C. 1981, Braintree Town \"a year later\" (about 1982, exact year not printed); Cressing Road since 1923 (ground built by its parent company), capacity 4,222 (553 seated); Isthmian League Premier Division 2005-06, National League South 2010-11; relegated from the National League 2025-26. Eastern Counties League 1936-37, 1983-84, 1984-85. Opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "charlotte-fc",
+  "name": "Charlotte FC",
+  "fullName": "Charlotte Football Club",
+  "founded": 2019,
+  "country": "united-states",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charlotte_FC"
+  ],
+  "nicknames": [
+   {
+    "name": "The Crown",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Charlotte_FC"
+    ]
+   }
+  ],
+  "notes": "R-340: Charlotte, North Carolina; MLS expansion franchise awarded December 2019 (founded 17 December 2019) to David Tepper; name revealed 22 July 2020 from eight trademark-filed options; began play 2022 as the 28th MLS franchise; shares Bank of America Stadium with the Carolina Panthers (capacity 38,000 for most matches, expandable to 74,867; opening year not printed). Honours not printed. Page read to character 100,000 of 183,588. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "cultural-y-deportiva-leonesa",
+  "name": "Cultural Leonesa",
+  "fullName": "Cultural y Deportiva Leonesa",
+  "founded": 1923,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cultural_y_Deportiva_Leonesa"
+  ],
+  "nicknames": [
+   {
+    "name": "La Cultu",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Cultural_y_Deportiva_Leonesa"
+    ]
+   }
+  ],
+  "notes": "R-340: León; founded 5 August 1923; Castilla-León Championship 1925-26, 1927-28, 1928-29, 1929-30; second division 1929; La Liga 1955 (one season); relegated to the third tier in 2011 over unpaid player debts; Qatar's Aspire Academy bought 99% in 2015; Teide Trophy 2019. Estadio Reino de León (13,346) the home ground from 2001, opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "daejeon-hana-citizen-fc",
+  "name": "Daejeon Hana Citizen",
+  "fullName": "Daejeon Hana Citizen Football Club",
+  "founded": 1997,
+  "country": "south-korea",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daejeon_Hana_Citizen_FC"
+  ],
+  "nameHistory": [
+   {
+    "name": "Daejeon Citizen",
+    "from": 1997,
+    "to": 2019,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Daejeon_Hana_Citizen_FC"
+    ]
+   }
+  ],
+  "notes": "R-340: Daejeon; founded 1997 as South Korea's first community-owned club, K League that year; Korean FA Cup 2001; K League 2 2014; K League 1 runner-up 2025; renamed Daejeon Hana Citizen after Hana Financial Group acquired the operating rights in December 2019; K League 1 from 2023. Stadium capacity 40,535, completed 2001; club nickname not printed (the stadium is the Purple Arena). R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "fc-juarez",
+  "name": "FC Juárez",
+  "fullName": "Fútbol Club Juárez",
+  "founded": 2015,
+  "country": "mexico",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Ju%C3%A1rez"
+  ],
+  "nicknames": [
+   {
+    "name": "Los Bravos",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Ju%C3%A1rez"
+    ]
+   }
+  ],
+  "notes": "R-340: Ciudad Juárez, Chihuahua; founded 29 May 2015 by businesspeople including Alejandra de la Vega; Ascenso MX Apertura 2015 title; bought the Lobos BUAP franchise in June 2019 and entered Liga MX; Copa MX runner-up Clausura 2019. Estadio Olímpico Benito Juárez completed October 1980, inaugural match 1981, capacity 19,703. Page read to character 100,000 of 146,016. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "mazatlan-fc",
+  "name": "Mazatlán",
+  "fullName": "Mazatlán Futbol Club",
+  "founded": 2020,
+  "country": "mexico",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mazatl%C3%A1n_F.C."
+  ],
+  "nicknames": [
+   {
+    "name": "Cañoneros",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Mazatl%C3%A1n_F.C."
+    ]
+   }
+  ],
+  "notes": "R-340: Mazatlán, Sinaloa; created when the Monarcas Morelia franchise moved to Mazatlán and was rebranded on 2 June 2020; six Liga MX seasons; Atlante acquired the franchise and the club was dissolved after Clausura 2026 (25 April 2026 as printed), relocating to Mexico City; last match a 5-1 loss to Tigres UANL; Copa del Pacífico (friendly) 2022, 2023. Estadio El Encanto named, capacity and opening year not printed (no ground staged). No staged Monarcas Morelia record was matched. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
   "id": "colorado-springs-switchbacks-fc",
   "name": "Colorado Springs Switchbacks",
   "fullName": "Colorado Springs Switchbacks FC",
@@ -1149,5 +1483,648 @@
    "https://en.wikipedia.org/wiki/FC_Akron_Tolyatti"
   ],
   "notes": "R-340: Tolyatti; founded 2018, Russian Professional Football League 2019-20 (season abandoned for COVID-19) then the second-tier FNL, Russian Premier League through the play-offs in 2023-24, its first top-flight appearance. Kristall Stadium, Zhigulyovsk, capacity 3,065, opening year not printed. Honours not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "al-dhafra-fc",
+  "name": "Al Dhafra",
+  "fullName": "Al Dhafra Football Club",
+  "founded": 2000,
+  "country": "united-arab-emirates",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Dhafra_FC"
+  ],
+  "nicknames": [
+   {
+    "name": "The Western Knights",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Al_Dhafra_FC"
+    ]
+   }
+  ],
+  "notes": "R-340: Madinat Zayed; founded 2000 under a national policy to promote sport, as the Al Dhafra region of Abu Dhabi had no team; semi-professional for most of its history, AFC licences around 2020 after an appeal; First Division 2001-02, 2006-07, 2024-25; President's Cup runner-up 2018-19; Vice Presidents Cup 2012. Capacity 5,020, opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "al-fayha-club",
+  "name": "Al-Fayha",
+  "fullName": "Al-Fayha Club",
+  "founded": 1953,
+  "country": "saudi-arabia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Fayha_FC"
+  ],
+  "nicknames": [
+   {
+    "name": "The Orange",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Al-Fayha_FC"
+    ]
+   },
+   {
+    "name": "The Mills of Sudair",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Al-Fayha_FC"
+    ]
+   }
+  ],
+  "notes": "R-340: Al-Majma'ah; founded 1953, officially registered 15 August 1966, formed from a merger of Minikh and Al-Fayha; the city's oldest club; promoted to the top flight 2017, relegated 2020, back 2021; First Division 2016-17; King's Cup 2021-22 (beat Al Hilal on penalties). Capacity 7,000, opening year not printed. Page read to character 100,000 of 102,831. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "al-sailiya-sc",
+  "name": "Al-Sailiya",
+  "fullName": "Al-Sailiya Sports Club",
+  "founded": 1995,
+  "country": "qatar",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Sailiya_SC"
+  ],
+  "nicknames": [
+   {
+    "name": "The Peregrines",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Al-Sailiya_SC"
+    ]
+   }
+  ],
+  "nameHistory": [
+   {
+    "name": "Al-Qadsiyah",
+    "from": 1995,
+    "to": 2003,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Al-Sailiya_SC"
+    ]
+   }
+  ],
+  "notes": "R-340: Doha; founded 10 October 1995 as Al-Qadsiyah, Al Sailiya from 2003; Qatari Second Division Cup 1998; Second Division 2002-03, 2004-05, 2006-07, 2011-12, 2024-25; relegated 2006 and 2011; Qatari Stars Cup 2020-21, 2021-22; Qatar FA Cup 2021. Capacity 12,000, opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "ael-larissa-fc",
+  "name": "AEL Larissa",
+  "fullName": "Athlitiki Enosi Larissa Football Club",
+  "founded": 1964,
+  "country": "greece",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AEL_Larissa_F.C."
+  ],
+  "nicknames": [
+   {
+    "name": "Queen of the Plains",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/AEL_Larissa_F.C."
+    ]
+   },
+   {
+    "name": "The Crimsons",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/AEL_Larissa_F.C."
+    ]
+   }
+  ],
+  "nameHistory": [
+   {
+    "name": "AEL 1964 FC",
+    "from": 2004,
+    "sources": [
+     "https://en.wikipedia.org/wiki/AEL_Larissa_F.C."
+    ]
+   }
+  ],
+  "notes": "R-340: Larissa; founded 17 May 1964 by merging four Larissa clubs (Iraklis Larissa, Aris, Toxotis, Larissaikos); renamed AEL 1964 FC in 2004; Super League 1987-88 (the only club outside Athens and Thessaloniki to win the Greek title); Greek Cup 1984-85 and 2006-07; Super League 2 2024-25 and others. Moved from Alcazar Stadium to AEL FC Arena (17,118, expandable to 33,000) in late 2010; opening year not printed. Page read to character 100,000 of 290,541. The squad row string AEL (GRE) is matched by country; it is not `ael-limassol` (Cyprus). R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "cd-castellon",
+  "name": "Castellón",
+  "fullName": "Club Deportivo Castellón, S.A.D.",
+  "founded": 1922,
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CD_Castell%C3%B3n"
+  ],
+  "nicknames": [
+   {
+    "name": "Orelluts",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/CD_Castell%C3%B3n"
+    ]
+   },
+   {
+    "name": "Albinegros",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/CD_Castell%C3%B3n"
+    ]
+   }
+  ],
+  "notes": "R-340: Castellón de la Plana; founded 20 July 1922 in the infobox (22 July in the history section); earlier names Deportivo, Castalia, Gimnástico, Cultural and Cervantes; S.A.D. in 1991; inactive briefly in the 1930s, back 1939; fifth in the top flight 1972-73 and Copa del Rey runner-up that season; Segunda División 1940-41, 1980-81, 1988-89; back in the second division 2024, sixth in 2025-26 and lost the promotion play-off to Almería. Estadio SkyFi Castalia capacity 15,500, 1987. The squad strings CD Castellón (ESP) and Castellón (ESP) are both matched. Page read to character 100,000 of 118,310. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "fc-noah",
+  "name": "Noah",
+  "fullName": "Football Club Noah",
+  "founded": 2017,
+  "country": "armenia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Noah"
+  ],
+  "nameHistory": [
+   {
+    "name": "FC Artsakh",
+    "from": 2017,
+    "to": 2019,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Noah"
+    ]
+   }
+  ],
+  "notes": "R-340: Abovyan; founded 2017 as FC Artsakh, promoted to the Armenian Premier League in its first competitive season, sold and renamed FC Noah in 2019; Armenian Cup 2019-20, 2024-25, 2025-26; Premier League 2024-25; Supercup 2020, 2025; UEFA Conference League league phase 2024. Capacity 3,946, opening year not printed. Page read to character 100,000 of 108,494. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "baniyas-sc",
+  "name": "Baniyas",
+  "fullName": "Baniyas Sports & Cultural Club",
+  "founded": 1982,
+  "country": "united-arab-emirates",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baniyas_SC"
+  ],
+  "nicknames": [
+   {
+    "name": "The Sky Blues",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Baniyas_SC"
+    ]
+   }
+  ],
+  "notes": "R-340: Al Shamkha, Baniyas area of Abu Dhabi; founded 1982; short profile with no history section; UAE Pro League, 10th in 2025-26; chairman Sheikh Saif bin Zayed Al Nahyan; President's Cup 1991-92; Division One 1994-95, 2004-05, 2008-09, 2017-18; Gulf Cup 2012-13. Capacity 6,927, opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "fc-nizhny-novgorod",
+  "name": "Nizhny Novgorod",
+  "fullName": "Football Club Nizhny Novgorod",
+  "founded": 2015,
+  "country": "russia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Pari_Nizhny_Novgorod"
+  ],
+  "nameHistory": [
+   {
+    "name": "FC Volga-Olimpiyets Nizhny Novgorod",
+    "from": 2015,
+    "to": 2016,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Pari_Nizhny_Novgorod"
+    ]
+   },
+   {
+    "name": "FC Olimpiyets Nizhny Novgorod",
+    "from": 2016,
+    "to": 2018,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Pari_Nizhny_Novgorod"
+    ]
+   },
+   {
+    "name": "FC Nizhny Novgorod",
+    "from": 2018,
+    "to": 2022,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Pari_Nizhny_Novgorod"
+    ]
+   },
+   {
+    "name": "FC Pari Nizhny Novgorod",
+    "from": 2022,
+    "to": 2026,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Pari_Nizhny_Novgorod"
+    ]
+   }
+  ],
+  "notes": "R-340: Nizhny Novgorod; founded 2015 as a farm club of FC Volga Nizhny Novgorod in the third tier; Pari (bookmaker) sponsorship name 2022-2026, back to FC Nizhny Novgorod from 2026; Russian Third Division 2016-17; Premier League from 2021-22 after third in the First National League, relegated in May 2026 after five top-flight seasons. Capacity 44,899, opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "cd-plaza-amador",
+  "name": "Plaza Amador",
+  "fullName": "Club Deportivo Plaza Amador",
+  "founded": 1955,
+  "country": "panama",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/C.D._Plaza_Amador"
+  ],
+  "nicknames": [
+   {
+    "name": "Los Leones",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/C.D._Plaza_Amador"
+    ]
+   },
+   {
+    "name": "El Equipo del Pueblo",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/C.D._Plaza_Amador"
+    ]
+   }
+  ],
+  "notes": "R-340: Panama City; founded 25 April 1955 by León Cocoliso Tejada (1927-1982); first ANAPROF title 1988; Liga Panameña titles 1988, 1990, 1992, 2002, 2005, 2016 Clausura, Apertura 2021, Apertura 2025, Clausura 2025, Clausura 2026 as printed (ten); Copa JVC 1986. Capacity 6,000, opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "turan-tovuz-pfk",
+  "name": "Turan Tovuz",
+  "fullName": "Turan Tovuz PFK",
+  "founded": 1992,
+  "country": "azerbaijan",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turan_Tovuz_PFK"
+  ],
+  "nicknames": [
+   {
+    "name": "Gray Wolf",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Turan_Tovuz_PFK"
+    ]
+   }
+  ],
+  "nameHistory": [
+   {
+    "name": "Spartak Tovuz",
+    "from": 1992,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Turan_Tovuz_PFK"
+    ]
+   }
+  ],
+  "notes": "R-340: Tovuz; founded 23 February 1992 as Spartak Tovuz by Vidadi Ahmedov; the owners changed the name to Turan-T in 2013 and restored it a few months later; Azerbaijan Premier League 1993-94 (the lead gives 1994-95); First Division 2016-17; relegated 2012-13; third in 2025-26 but excluded from the UEFA Conference League in June 2026 over match-fixing dating to 2019. Capacity 6,800, opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "seinajoen-jk",
+  "name": "SJK",
+  "fullName": "Seinäjoen Jalkapallokerho",
+  "founded": 2007,
+  "country": "finland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seinäjoen_Jalkapallokerho"
+  ],
+  "nicknames": [
+   {
+    "name": "Kerho",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Seinäjoen_Jalkapallokerho"
+    ]
+   }
+  ],
+  "notes": "R-340: Seinäjoki; founded 5 November 2007 by merging the first teams of TP-Seinäjoki and Sepsi-78 (working name Seinäjoki Futis, registered 22 January 2008); Veikkausliiga 2015, runner-up 2014; Finnish Cup 2016; League Cup 2014. OmaSP Stadion capacity 5,817, completed June 2016. The page gives the promotion year as both 2013 and 2014. Page read to character 100,000 of 185,021. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "neom-sc",
+  "name": "Neom",
+  "fullName": "Neom Sports Club",
+  "founded": 1965,
+  "country": "saudi-arabia",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Neom_SC"
+  ],
+  "nameHistory": [
+   {
+    "name": "Al-Suqoor",
+    "from": 1965,
+    "to": 2023,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Neom_SC"
+    ]
+   }
+  ],
+  "notes": "R-340: Tabuk Province (city not printed); founded 1965 as Al-Suqoor, renamed Neom Sports Club on 24 December 2023 after ownership moved to NEOM; third and second divisions until promotion to the second tier 2011; Third Division 2021-22, Second Division 2023-24, First Division 2024-25 and promotion to the Saudi Pro League 2025. Capacity 12,000, opening year not printed. Page read to character 100,000 of 103,379. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "fk-buxoro",
+  "name": "Buxoro",
+  "fullName": "Futbol Klubi Buxoro",
+  "founded": 1960,
+  "country": "uzbekistan",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Bukhara"
+  ],
+  "nicknames": [
+   {
+    "name": "Steppe Warriors",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Bukhara"
+    ]
+   }
+  ],
+  "nameHistory": [
+   {
+    "name": "FC Bukhoro",
+    "from": 1960,
+    "to": 1967,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Bukhara"
+    ]
+   },
+   {
+    "name": "Fakel Bukhoro",
+    "from": 1967,
+    "to": 1980,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Bukhara"
+    ]
+   },
+   {
+    "name": "FC Bukhoro",
+    "from": 1980,
+    "to": 1988,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Bukhara"
+    ]
+   },
+   {
+    "name": "Nurafshon Buxoro",
+    "from": 1989,
+    "to": 1997,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Bukhara"
+    ]
+   },
+   {
+    "name": "FK Buxoro",
+    "from": 1997,
+    "to": 2021,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Bukhara"
+    ]
+   },
+   {
+    "name": "Nurafshon Buxoro",
+    "from": 2021,
+    "to": 2022,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_Bukhara"
+    ]
+   }
+  ],
+  "notes": "R-340: Bukhara; the infobox prints founded 1989, the history section 1960 as Bukhoro (1960 used here, with the 1989 Nurafshon renaming in the name history); first Oliy League season 1992, runner-up 1994; Uzbekistan First League 2010; three Uzbek Cup semi-finals. Capacity 22,700, opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "surkhon-termiz",
+  "name": "Surkhon Termiz",
+  "fullName": "Surkhon Termiz Futbol Klubi",
+  "founded": 1968,
+  "country": "uzbekistan",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Surkhon_Termez"
+  ],
+  "notes": "R-340: Termez (Termiz); founded 1968; owner Bakhtiyor Fazilov; 10th of 14 in the 2025 Uzbekistan Super League; league results listed from 1992. Capacity 10,600, opening year not printed; name changes, nicknames and honours not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "fk-agmk",
+  "name": "AGMK",
+  "fullName": "Football Club OKMK",
+  "founded": 2004,
+  "country": "uzbekistan",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_AGMK"
+  ],
+  "nicknames": [
+   {
+    "name": "Miners",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_AGMK"
+    ]
+   },
+   {
+    "name": "Metallurgists",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_AGMK"
+    ]
+   }
+  ],
+  "nameHistory": [
+   {
+    "name": "AGMK Olmaliq",
+    "from": 2004,
+    "to": 2008,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_AGMK"
+    ]
+   },
+   {
+    "name": "FK Olmaliq",
+    "from": 2009,
+    "to": 2017,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_AGMK"
+    ]
+   },
+   {
+    "name": "AGMK Olmaliq",
+    "from": 2018,
+    "sources": [
+     "https://en.wikipedia.org/wiki/FC_AGMK"
+    ]
+   }
+  ],
+  "notes": "R-340: Olmaliq (Almalyk), Tashkent Region; founded 2004 by the Almalyk mining and metallurgical plant, which owns it; First League 2004, top flight from 2007 after two invited clubs declined for financial reasons, best finish fourth in 2009; Uzbekistan Cup 2018, runner-up 2019, 2020, 2023; League Cup 2013. AGMK Stadium capacity 12,000, opening ceremony 16 March 2014 (the text names the OKMK Sport Majmuasi as the venue). R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "port-fc-thailand",
+  "name": "Port",
+  "fullName": "Port Football Club",
+  "founded": 1967,
+  "country": "thailand",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Port_F.C."
+  ],
+  "nicknames": [
+   {
+    "name": "Port Lions",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Port_F.C."
+    ]
+   }
+  ],
+  "nameHistory": [
+   {
+    "name": "Port Authority of Thailand FC",
+    "from": 1967,
+    "to": 2009,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Port_F.C."
+    ]
+   },
+   {
+    "name": "Thai Port FC",
+    "from": 2009,
+    "to": 2013,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Port_F.C."
+    ]
+   },
+   {
+    "name": "Singhtarua",
+    "from": 2013,
+    "to": 2015,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Port_F.C."
+    ]
+   }
+  ],
+  "notes": "R-340: Bangkok (Khlong Toei); founded 1967 by Major Prachuap Suntranakul of the Port Authority of Thailand; Thai Port FC 2009, Singhtarua 2013 after relegation, Port FC from 2015; Kor Royal Cup 1968 and seven more; Thai FA Cup 1982, 2009, 2019; League Cup 2010, 2025-26; Thai League 1 runner-up 1999 and 2025-26. PAT Stadium capacity 6,250 in the infobox (12,000 in the stadium table), in use since 2009. Page read to character 100,000 of 183,604. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "nashville-sc",
+  "name": "Nashville SC",
+  "fullName": "Nashville Soccer Club",
+  "founded": 2016,
+  "country": "united-states",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nashville_SC"
+  ],
+  "nicknames": [
+   {
+    "name": "Coyotes",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Nashville_SC"
+    ]
+   },
+   {
+    "name": "Boys in Gold",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Nashville_SC"
+    ]
+   }
+  ],
+  "notes": "R-340: Nashville, Tennessee; founded 19 May 2016, USL franchise 2016, MLS expansion team awarded December 2017, MLS debut February 2020; Nashville FC became Nashville SC (date not printed); U.S. Open Cup 2025; Leagues Cup runner-up 2023; the reading prints Eastern Conference regular season and Supporters Shield for 2026 (unverified). Geodis Park capacity 30,000, opened 2022. Page read to character 100,000 of 164,391. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "san-diego-fc",
+  "name": "San Diego FC",
+  "fullName": "San Diego Football Club",
+  "founded": 2023,
+  "country": "united-states",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/San_Diego_FC"
+  ],
+  "notes": "R-340: San Diego, California; MLS expansion team awarded 18 May 2023, owned by Mohamed Mansour and the Sycuan Band of the Kumeyaay Nation; full name unveiled 20 October 2023; began play 2025 as MLS's 30th club; first in the Western Conference in 2025, lost the conference final to Vancouver Whitecaps FC. Snapdragon Stadium capacity 35,000, opened 2022. Nicknames not printed. Page read to character 100,000 of 164,721. Not `san-diego-sockers`. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "fc-stade-nyonnais",
+  "name": "Stade Nyonnais",
+  "fullName": "Football Club Stade Nyonnais",
+  "founded": 1905,
+  "country": "switzerland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stade_Nyonnais"
+  ],
+  "nicknames": [
+   {
+    "name": "Les Nyonnais",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Stade_Nyonnais"
+    ]
+   }
+  ],
+  "nameHistory": [
+   {
+    "name": "Bluet",
+    "from": 1905,
+    "to": 1907,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Stade_Nyonnais"
+    ]
+   }
+  ],
+  "notes": "R-340: Nyon; founded 29 October 1905 by four teenagers as Bluet, FC Stade Nyonnais by 1907; Vaud second-tier title 1910, Swiss FA 1918, Swiss Cup quarter-finals 2007; relegated to the Promotion League 2012, Challenge League from 2023-24; Promotion League runner-up 2022-23. Stade de Colovray capacity 7,200 (860 seated), opened 1991. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
+ },
+ {
+  "id": "frosinone-calcio",
+  "name": "Frosinone",
+  "fullName": "Frosinone Calcio S.r.l.",
+  "founded": 1906,
+  "country": "italy",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frosinone_Calcio"
+  ],
+  "nicknames": [
+   {
+    "name": "I Canarini",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Frosinone_Calcio"
+    ]
+   },
+   {
+    "name": "I Giallazzurri",
+    "period": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Frosinone_Calcio"
+    ]
+   }
+  ],
+  "nameHistory": [
+   {
+    "name": "Unione Sportiva Frusinate",
+    "from": 1906,
+    "to": 1928,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Frosinone_Calcio"
+    ]
+   },
+   {
+    "name": "Gruppo Sportivo CXIX Legione M.V.S.N. Frosinone",
+    "from": 1928,
+    "to": 1945,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Frosinone_Calcio"
+    ]
+   },
+   {
+    "name": "Unione Sportiva Frosinone",
+    "from": 1945,
+    "to": 1990,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Frosinone_Calcio"
+    ]
+   }
+  ],
+  "notes": "R-340: Frosinone, Lazio; founded 5 March 1906 as Unione Sportiva Frusinate, refounded in 1959 and 1990 after the federation cancelled its registration; Frosinone Calcio from 1990; first Serie B 2006, first Serie A 2015, again 2018 and 2023; Serie B winners 2022-23; second in Serie B 2025-26 and in Serie A. Capacity 16,227, opening year not printed. Page read to character 100,000 of 211,186. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive)."
  }
 ]

@@ -64,6 +64,129 @@
   "capacity": 20000
  },
  {
+  "id": "igdir-city-stadium",
+  "name": "Iğdır City Stadium",
+  "description": "Iğdır City Stadium, Iğdır ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/I%C4%9Fd%C4%B1r_F.K."
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 2700
+ },
+ {
+  "id": "dr-petrus-molemela-stadium",
+  "name": "Dr. Petrus Molemela Stadium",
+  "description": "Dr. Petrus Molemela Stadium, Siwelele ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Siwelele_F.C."
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 22000
+ },
+ {
+  "id": "mustapha-ben-jannet-stadium",
+  "name": "Mustapha Ben Jannet Stadium",
+  "description": "Mustapha Ben Jannet Stadium, US Monastir ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/US_Monastir_(football)"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year as printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 20000,
+  "opened": 1958
+ },
+ {
+  "id": "manduzao-pouso-alegre",
+  "name": "Manduzão",
+  "description": "Manduzão, Pouso Alegre ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pouso_Alegre_Futebol_Clube"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 26000
+ },
+ {
+  "id": "al-hazem-stadium-ar-rass",
+  "name": "Al-Hazem Stadium",
+  "description": "Al-Hazem Stadium, Al-Kholood ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Kholood_Club"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 8000
+ },
+ {
+  "id": "stadion-oberwerth",
+  "name": "Stadion Oberwerth",
+  "description": "Stadion Oberwerth, Cosmos Koblenz ground.",
+  "sources": [
+   "https://de.wikipedia.org/wiki/Cosmos_Koblenz"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 9500
+ },
+ {
+  "id": "prince-mohammed-bin-abdulaziz-stadium-al-ula",
+  "name": "Prince Mohammed bin Abdulaziz Stadium",
+  "description": "Prince Mohammed bin Abdulaziz Stadium, Al-Ula ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Ula_FC"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 24000
+ },
+ {
+  "id": "q2-stadium",
+  "name": "Q2 Stadium",
+  "description": "Q2 Stadium, Austin FC ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Austin_FC"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year as printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 20738,
+  "opened": 2021
+ },
+ {
+  "id": "cressing-road",
+  "name": "Cressing Road",
+  "description": "Cressing Road, Braintree Town ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Braintree_Town_F.C."
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 4222
+ },
+ {
+  "id": "bank-of-america-stadium",
+  "name": "Bank of America Stadium",
+  "description": "Bank of America Stadium, Charlotte FC ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charlotte_FC"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 38000
+ },
+ {
+  "id": "estadio-reino-de-leon",
+  "name": "Estadio Reino de León",
+  "description": "Estadio Reino de León, Cultural Leonesa ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cultural_y_Deportiva_Leonesa"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 13346
+ },
+ {
+  "id": "estadio-olimpico-benito-juarez",
+  "name": "Estadio Olímpico Benito Juárez",
+  "description": "Estadio Olímpico Benito Juárez, FC Juárez ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Ju%C3%A1rez"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year as printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 19703,
+  "opened": 1980
+ },
+ {
   "id": "weidner-field",
   "name": "Weidner Field",
   "description": "Weidner Field, Colorado Springs Switchbacks ground.",
@@ -337,5 +460,201 @@
   ],
   "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
   "capacity": 3065
+ },
+ {
+  "id": "al-dhafra-stadium",
+  "name": "Al Dhafra Stadium",
+  "description": "Al Dhafra Stadium, Al Dhafra ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al_Dhafra_FC"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 5020
+ },
+ {
+  "id": "al-majmaah-sports-city-stadium",
+  "name": "Al-Majma'ah Sports City Stadium",
+  "description": "Al-Majma'ah Sports City Stadium, Al-Fayha ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Fayha_FC"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 7000
+ },
+ {
+  "id": "hamad-bin-khalifa-stadium-doha",
+  "name": "Hamad bin Khalifa Stadium",
+  "description": "Hamad bin Khalifa Stadium, Al-Sailiya ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Al-Sailiya_SC"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 12000
+ },
+ {
+  "id": "ael-fc-arena",
+  "name": "AEL FC Arena",
+  "description": "AEL FC Arena, AEL Larissa ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AEL_Larissa_F.C."
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 17118
+ },
+ {
+  "id": "estadio-castalia-castellon",
+  "name": "Nou Estadi Castàlia",
+  "description": "Nou Estadi Castàlia, Castellón ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/CD_Castell%C3%B3n"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year as printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 15500,
+  "opened": 1987
+ },
+ {
+  "id": "abovyan-city-stadium",
+  "name": "Abovyan City Stadium",
+  "description": "Abovyan City Stadium, Noah ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Noah"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 3946
+ },
+ {
+  "id": "baniyas-stadium",
+  "name": "Baniyas Stadium",
+  "description": "Baniyas Stadium, Baniyas ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baniyas_SC"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 6927
+ },
+ {
+  "id": "estadio-maracana-panama",
+  "name": "Estadio Maracaná",
+  "description": "Estadio Maracaná, Plaza Amador ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/C.D._Plaza_Amador"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 6000
+ },
+ {
+  "id": "tovuz-city-stadium",
+  "name": "Tovuz City Stadium",
+  "description": "Tovuz City Stadium, Turan Tovuz ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Turan_Tovuz_PFK"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 6800
+ },
+ {
+  "id": "omasp-stadion",
+  "name": "OmaSP Stadion",
+  "description": "OmaSP Stadion, SJK ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seinäjoen_Jalkapallokerho"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year as printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 5817,
+  "opened": 2016
+ },
+ {
+  "id": "king-khalid-sports-city-stadium-tabuk",
+  "name": "King Khalid Sports City Stadium",
+  "description": "King Khalid Sports City Stadium, Neom ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Neom_SC"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 12000
+ },
+ {
+  "id": "buxoro-arena",
+  "name": "Buxoro Arena",
+  "description": "Buxoro Arena, Buxoro ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Bukhara"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 22700
+ },
+ {
+  "id": "surkhon-arena-termiz",
+  "name": "Surkhon Arena",
+  "description": "Surkhon Arena, Surkhon Termiz ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Surkhon_Termez"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 10600
+ },
+ {
+  "id": "agmk-stadium-olmaliq",
+  "name": "AGMK Stadium",
+  "description": "AGMK Stadium, AGMK ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_AGMK"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year as printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 12000,
+  "opened": 2014
+ },
+ {
+  "id": "pat-stadium",
+  "name": "PAT Stadium",
+  "description": "PAT Stadium, Port ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Port_F.C."
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 6250
+ },
+ {
+  "id": "geodis-park",
+  "name": "Geodis Park",
+  "description": "Geodis Park, Nashville SC ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nashville_SC"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year as printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 30000,
+  "opened": 2022
+ },
+ {
+  "id": "snapdragon-stadium",
+  "name": "Snapdragon Stadium",
+  "description": "Snapdragon Stadium, San Diego FC ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/San_Diego_FC"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year as printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 35000,
+  "opened": 2022
+ },
+ {
+  "id": "stade-de-colovray",
+  "name": "Stade de Colovray",
+  "description": "Stade de Colovray, Stade Nyonnais ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stade_Nyonnais"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year as printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 7200,
+  "opened": 1991
+ },
+ {
+  "id": "stadio-benito-stirpe",
+  "name": "Stadio Benito Stirpe",
+  "description": "Stadio Benito Stirpe, Frosinone ground.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frosinone_Calcio"
+  ],
+  "notes": "R-340: capacity as printed on the club page; opening year not printed. R-340: record from the club page named in sources, read through the fetch tool (a small model summarised the page), so facts are unverified; items the reading did not print are marked not printed. Never a second id for an existing club: alias check against staged and core clubs done (accent-insensitive).",
+  "capacity": 16227
  }
 ]
