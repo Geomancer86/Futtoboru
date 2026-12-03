@@ -160,7 +160,11 @@
       "alfred-geddes-1865",
       "bob-crone-1870",
       "henry-boyd-1868",
-      "jack-banks-1865"
+      "jack-banks-1865",
+      "sammy-nicholls-1865",
+      "charlie-perry-1864",
+      "william-neale-1865",
+      "ben-hadley-1865"
     ],
     "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
   },
@@ -208,7 +212,12 @@
       "alf-farman-1869",
       "jack-peden-1863",
       "john-graham-1873",
-      "willie-stewart-1870"
+      "willie-stewart-1870",
+      "billy-hood-1873",
+      "william-davidson-1865-3",
+      "tommy-fitzsimmons-1870",
+      "william-mathieson-1865",
+      "john-clarkin-1865-2"
     ],
     "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
   },
@@ -299,6 +308,11 @@
       "joe-lofthouse-1864",
       "tom-bayley-1868"
     ],
+    "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
+  },
+  {
+    "club": "middlesbrough-ironopolis",
+    "players": [],
     "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record."
   }
 ]
