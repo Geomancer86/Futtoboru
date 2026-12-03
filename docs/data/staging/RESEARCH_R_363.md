@@ -30,3 +30,8 @@ The alias checker also lists several same-name stems (Arsenal, Rangers, Celtic, 
 ## Next
 1. Qualifying and play-off rounds of the three UEFA competitions 2025-26 (not staged).
 2. Scottish, Welsh, Irish and Northern Irish clubs' qualifying ties (R-331 not reached).
+
+## Fold (R-363, 2026-12-03)
+- `incoming/R-363/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
