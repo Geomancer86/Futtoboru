@@ -136,6 +136,13 @@ public final class HomeDashboard {
             if (today != null && match.getMatchDateTime().toLocalDate().isBefore(today.toLocalDate())) {
                 continue;
             }
+            // FIX-CLUBMSG (A-01): a drawn tie of a later round, listed by every entrant, is not our fixture unless we
+            // play in it. An undrawn tie (both ids null) may still be our own placeholder, so it is kept.
+            if (match.getHomeClubId() != null && match.getAwayClubId() != null
+                    && !match.getHomeClubId().equals(club.getId())
+                    && !match.getAwayClubId().equals(club.getId())) {
+                continue;
+            }
             if (next == null || match.getMatchDateTime().isBefore(next.getMatchDateTime())) {
                 next = match;
             }
