@@ -1,0 +1,47 @@
+[
+ {
+  "id": "churchfields-lane-radford",
+  "name": "Churchfields Lane (Churchville)",
+  "description": "Notts Olympic ground in Radford, Nottingham, used from 1884; capacity not printed.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notts_Olympic_F.C."
+  ],
+  "notes": "R-396: Opening 1884 as the club ground; capacity and coordinates not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "stadio-del-lido-locarno",
+  "name": "Stadio del Lido (Locarno)",
+  "description": "Home ground of FC Locarno in Locarno, Ticino; capacity 11,000 (1,000 seated).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Locarno"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "szojka-ferenc-stadion-salgotarjan",
+  "name": "Szojka Ferenc Stadion",
+  "description": "Home ground of Salgótarjáni BTC in Salgótarján; capacity 7,000 (2,500 seated).",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+  ],
+  "notes": "R-396: Opening date not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "stadion-an-der-gellertstrasse-chemnitz",
+  "name": "Stadion an der Gellertstraße",
+  "description": "Chemnitz stadium opened on 13 May 1934 with 25,000 spectators; the football home of the police club PSV Chemnitz, taken over by the city in 1950 and now the home of Chemnitzer FC.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+  ],
+  "notes": "R-396: Capacity not printed; coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "campo-de-bouzas-vigo",
+  "name": "Campo de Bouzas (Vigo)",
+  "description": "Old ground of Real Fortuna in Bouzas, Vigo, opened in 1908; capacity not printed.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Club_Fortuna_de_Vigo"
+  ],
+  "notes": "R-396: Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ }
+]

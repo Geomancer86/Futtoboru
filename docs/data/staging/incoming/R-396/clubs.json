@@ -1,0 +1,304 @@
+[
+ {
+  "id": "notts-olympic",
+  "name": "Notts Olympic",
+  "fullName": "Notts Olympic F.C.",
+  "country": "england",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Notts_Olympic_F.C."
+  ],
+  "founded": 1876,
+  "notes": "R-396: Radford, Nottingham; infobox founding 1876 (the club claimed 1884 and was playing as Notts Olympic from about 1882); founded as Radford Excelsior in the early 1870s (no year printed, so no nameHistory row). Nickname the Olympians. Colours changed often: white at first, dark and light blue halves 1884-85, red and green 1890, black and red stripes by February 1891. Grounds: the Forest recreation ground, Churchfields Lane (Churchville) from 1884, the Gregory Ground 1892-94, now Selhurst Street, Radford (capacities not printed). Founder member of the Midland Alliance in 1891; later Notts Amateur League, Notts Alliance, Notts League (1906). Nottinghamshire Senior Cup runners-up 1886-87 and 1892-93. FA Cup: lost 2-0 to Notts County 1884-85, beat Nottingham Wanderers 4-1 in a 1885-86 replay, lost 13-0 to Leicester Fosse 1894-95, last entry 1896-97. Defunct by May 1916 (infobox 1916 and 1959); revived 1948-1959 and again in 2023. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "attercliffe-fc",
+  "name": "Attercliffe",
+  "fullName": "Attercliffe F.C.",
+  "country": "england",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Attercliffe_F.C."
+  ],
+  "founded": 1870,
+  "nameHistory": [
+   {
+    "name": "Christchurch",
+    "from": 1870,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Attercliffe_F.C."
+    ]
+   }
+  ],
+  "notes": "R-396: Attercliffe, Sheffield; formed 1870 as Christchurch (also Attercliffe Christ Church), renamed Attercliffe in 1873. Nickname the Attercliffeites. Grounds: Shirland Lane (1872), Brightside Lane (1878), Newhall Grounds (by 1886), Old Forge Ground (1887), the Holmes/Carbrook cricket ground from 1890-91, a ground behind the Pheasant Inn from September 1899 (capacities not printed). Colours blue and white (hoops probably) in the 1870s, blue and black from 1878, blue and white stripes late 1880s, white by 1891. Debut lost 2-0 to The Wednesday on 30 November 1870. Sheffield Senior Cup runners-up 1877-78 (lost to The Wednesday at Bramall Lane before about 4,000); Sheffield Association Minor Cup winners 1883-84 to 1886-87; founder member of the Sheffield & District League 1889-90 (third in 1892-93). FA Cup first round 1886-87 (lost 7-0 at Staveley) and 1887-88 (lost 9-0 at Heeley); first FA Cup win 1897-98 over Wombwell Town. Seems to have disbanded after a 1903 defeat to Mexborough West End; revived at the Pheasant Inn 1923-27. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "schorne-college-fc",
+  "name": "Schorne College",
+  "fullName": "Schorne College (Past & Present) F.C.",
+  "country": "england",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Schorne_College_F.C."
+  ],
+  "founded": 1883,
+  "notes": "R-396: North Marston, Buckinghamshire; club of current and former pupils of Schorne College, formally and originally Schorne College (Past & Present) (no year printed). Founding: the club gave 1887, playing by 1883 at the latest (infobox 1883). Black and white shirts; nicknames the Schornians and the Collegians. Ground: Manor Field near the college; cup matches at the Vale of Aylesbury Cricket Ground, Aylesbury (capacity not printed). FA Cup: 1888-89 first qualifying round drew 2-2 with Old Foresters at Snaresbrook then lost in extra time; 1889-90 won 4-0 at Millwall Athletic, then lost to Watford Rovers; 1890-91 lost 6-1 at Windsor Phoenix. Berks & Bucks Senior Cup 1889-90 drew 6-6 with Chesham and lost the replay. Played at reportable level until 1906-07; infobox dissolved 1907; the college closed in 1910. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "great-bridge-unity",
+  "name": "Great Bridge Unity",
+  "fullName": "Great Bridge Unity F.C.",
+  "country": "england",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Great_Bridge_Unity_F.C."
+  ],
+  "founded": 1879,
+  "notes": "R-396: Great Bridge, then Staffordshire, now West Midlands; founded 1879; no other names printed. Nickname the Unity. Ground Horseley Heath (capacity not printed). Colours red and black at first, white shirts from 1889 (formally black and white). Co-founded the Birmingham and District League in 1889-90, dropped out, rejoined for 1891-92 but did not finish the season; last matches in the 1895-96 West Midland League. Honours: Dudley Charity Cup winners 1885-86; West Bromwich Charity Cup runners-up 1887-88 (lost the 1888 final 10-1 to West Bromwich Albion). FA Cup best 4th round 1887-88: beat Burton Swifts 5-2 away and Birmingham Excelsior, lost to Bootle amid protests over an offside winner. Disqualified from the 1890-91 FA Cup after beating Kidderminster, on a protest by Langley Green Victoria. Dissolved 1897; a 1910s namesake played in the Hill Top League, Birmingham. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "norwich-ceyms",
+  "name": "Norwich CEYMS",
+  "fullName": "Norwich CEYMS F.C.",
+  "country": "england",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Norwich_CEYMS_F.C."
+  ],
+  "founded": 1888,
+  "notes": "R-396: Founded 22 August 1888 by the local branch of the Church of England Young Men's Society (CEYMS); based in Norwich, now at Hilltops Sports Ground, Swardeston, Norfolk (from 1988; capacity not printed); earlier grounds The Rec on Earlham Road and Newmarket Road grounds. Known locally as Churches; no other names printed; colours not printed in words. Founder member of the Norfolk & Suffolk League 1897 (champions 1899-1900, 1906-07, 1910-11, 1935-36); Eastern Counties League from 1937; Anglian Combination from 1964. Norfolk Senior Cup winners 1891-92, 1896-97, 1899-1900, 1901-02, 1903-04. Best FA Cup run: fourth qualifying round 1906-07. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "fc-locarno",
+  "name": "FC Locarno",
+  "fullName": "Football Club Locarno",
+  "country": "switzerland",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Locarno",
+   "https://en.wikipedia.org/wiki/1949%E2%80%9350_Nationalliga_A"
+  ],
+  "founded": 1906,
+  "notes": "R-396: Locarno, Ticino; founded 1906 (infobox 1 July 1906); name history, colours and nickname not printed. Stadium Stadio del Lido, capacity 11,000 (1,000 seated). Swiss top flight in 1930-31, 1933-36, 1945-53 and 1986-87; Swiss Cup runners-up 1950-51. The 1949-50 Nationalliga A page links FC Locarno to this article (the 1950 Switzerland XI names a Locarno player). Bankruptcy and administration in 2018 with relegation to the ninth tier; bought by Mauro Cavalli and promoted four times; sold in 2023 to North Sixth Group. Now 2. Liga Interregional. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "salgotarjani-btc",
+  "name": "Salgótarjáni BTC",
+  "fullName": "Salgótarjáni Barátok Torna Club",
+  "country": "hungary",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC",
+   "https://en.wikipedia.org/wiki/1955_Nemzeti_Bajnoks%C3%A1g_I"
+  ],
+  "founded": 1920,
+  "nameHistory": [
+   {
+    "name": "Salgótarjáni Torna Club",
+    "from": 1920,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+    ]
+   },
+   {
+    "name": "Salgótarjáni Bányatelepi Torna Club",
+    "from": 1922,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+    ]
+   },
+   {
+    "name": "Salgótarjáni Tárna Sport Egyesület",
+    "from": 1949,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+    ]
+   },
+   {
+    "name": "Salgótarjáni Bányász Sport Kör",
+    "from": 1951,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+    ]
+   },
+   {
+    "name": "Salgótarjáni Torna Club",
+    "from": 1977,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+    ]
+   },
+   {
+    "name": "Salgótarjáni Bányász Torna Club",
+    "from": 1984,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+    ]
+   },
+   {
+    "name": "Salgótarjáni Barátság Torna Club",
+    "from": 1988,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+    ]
+   },
+   {
+    "name": "Salgótarjáni Barátság Torna Club-Salgglas Sport Egyesület",
+    "from": 1992,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+    ]
+   },
+   {
+    "name": "Salgótarjáni Barátság Torna Club",
+    "from": 1993,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+    ]
+   },
+   {
+    "name": "Salgótarjáni Barátok Torna Club",
+    "from": 2001,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Salg%C3%B3tarj%C3%A1ni_BTC"
+    ]
+   }
+  ],
+  "notes": "R-396: Salgótarján, Nógrád; founded 1920; nickname Stécé; colours not printed. The 1955 Nemzeti Bajnokság I table links the label Salgótarjáni BTC to this article; the 1955 Austria-Hungary match names the side Salgótarjáni Bányász (Salgótarjáni Bányász Sport Kör from 1951 on the page, end year not printed; later Bányász Torna Club until 1977, no start year printed, so no row). Names with years printed: Salgótarjáni Torna Club 1920-22, Salgótarjáni Bányatelepi Torna Club 1922-49, Salgótarjáni Tárna Sport Egyesület 1949-51, Salgótarjáni Torna Club 1977-84 (after a 1977 merger with Salgótarjáni Kohász SE), Bányász TC 1984-88, Barátság TC 1988-92, Barátság TC-Salgglas SE 1992-93, Barátság TC 1993-2001, Barátok TC from 2001 (Barátok TC-Puebla from 2012). Stadium Szojka Ferenc Stadion, capacity 7,000 (2,500 seated). Top flight 1935-36, 1940-49, 1949-50, 1950-57, 1957-63, 1965-77, 1978-80 (page season rows, loosely formatted). NB II champions 1939-40, 1964, 1977-78; NB III champions 1961-62, 1988-89, 1993-94; Magyar Kupa runners-up 1940-41 and 1955-58 (as printed). Page read to 100,000 of 105,741 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "vfl-benrath",
+  "name": "VfL Benrath",
+  "fullName": "Verein für Leibesübungen Benrath 1906",
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/VfL_Benrath",
+   "https://en.wikipedia.org/wiki/1932_German_football_championship"
+  ],
+  "founded": 1906,
+  "nameHistory": [
+   {
+    "name": "Benrather Fußball Club",
+    "from": 1906,
+    "sources": [
+     "https://en.wikipedia.org/wiki/VfL_Benrath"
+    ]
+   },
+   {
+    "name": "Benrather Fußball Verein",
+    "from": 1910,
+    "sources": [
+     "https://en.wikipedia.org/wiki/VfL_Benrath"
+    ]
+   },
+   {
+    "name": "Verein für Leibesübungen Benrath 1906",
+    "from": 1919,
+    "sources": [
+     "https://en.wikipedia.org/wiki/VfL_Benrath"
+    ]
+   }
+  ],
+  "notes": "R-396: Benrath, a southern district of Düsseldorf; founded 16 April 1906 as Benrather Fußball Club; 1910 merger with FC Hohenzollern Benrath-Hassels as Benrather Fußball Verein; 1919 joined Turnclub Benrath as VfL Benrath 1906; 1921-23 union with Turnverein 1881 Benrath as TSG 1881 Benrath (ended 1923, no row). Colours and nickname not printed. Ground Münchner Straße, capacity 15,000. West German Cup winners 1932 and 1933 (national round of 16: 1930 lost 0-1 to Eintracht Frankfurt, 1932 lost 1-3 to Hamburger SV, 1933 lost 0-2 to 1860 Munich); Gauliga Niederrhein champions 1934 and 1935; 1935 semi-final lost 2-4 to VfB Stuttgart; relegated 1939, back 1941-42, top flight to the end of the war; German amateur champions 1957 (4-2 against Alemannia 90 Berlin); 2. Liga West 1957-62; local football from 1973, now Kreisliga A Düsseldorf. The 1932 German championship page links VfL Benrath to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "chemnitzer-psv",
+  "name": "Chemnitzer PSV",
+  "fullName": "Chemnitzer Polizeisportverein e.V.",
+  "country": "germany",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/PSV_Chemnitz",
+   "https://en.wikipedia.org/wiki/1932_German_football_championship"
+  ],
+  "founded": 1920,
+  "nameHistory": [
+   {
+    "name": "PSV Chemnitz",
+    "from": 1920,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+    ]
+   },
+   {
+    "name": "SG OrPo Chemnitz",
+    "from": 1942,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+    ]
+   },
+   {
+    "name": "SV Police Chemnitz",
+    "from": 1948,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+    ]
+   },
+   {
+    "name": "SV Deutsche Volkspolizei Chemnitz",
+    "from": 1949,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+    ]
+   },
+   {
+    "name": "SG Dynamo Chemnitz",
+    "from": 1953,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+    ]
+   },
+   {
+    "name": "Chemnitzer Polizeisportverein",
+    "from": 1990,
+    "sources": [
+     "https://en.wikipedia.org/wiki/PSV_Chemnitz"
+    ]
+   }
+  ],
+  "notes": "R-396: Chemnitz, Saxony; founded 16 August 1920 by 37 police officers as PSV Chemnitz; colours green and white. Names: SG OrPo Chemnitz 1942; dissolved 1945 with the ban on clubs in the Soviet zone; SV Police Chemnitz founded 4 October 1948; SV Deutsche Volkspolizei Chemnitz 1 July 1949; SG Dynamo Chemnitz 1953, then SG Dynamo Karl-Marx-Stadt (year not printed, no row); refounded 12 June 1990 as Chemnitzer Polizeisportverein. Not the staged `chemnitzer-fc` (a separate club); the Stadion an der Gellertstraße (opened 13 May 1934, 25,000 at the opening, capacity not printed) was taken over by the city in 1950 and is now Chemnitzer FC's home. Central German champions 1932 (3-2 over Dresdner SC); Gauliga Sachsen champions 1935 and 1936; Saxon Cup 1935; national round: 1932 lost the quarter-final to Bayern Munich, 1933 lost 1-6 to FSV Frankfurt, 1935 lost the semi-final 2-3 to Schalke 04 (1934 not printed). Present ground Stadion an der Clausstraße, capacity 3,000 (opened 25 January 2002). German field-handball champions 1928 (as Polizei-Turnverein Chemnitz-Gablenz). The 1932 German championship page links PSV Chemnitz to this article. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "lfls-kaunas",
+  "name": "LFLS Kaunas",
+  "fullName": "Lietuvos fizinio lavinimosi sąjunga Kaunas",
+  "country": "lithuania",
+  "origin": "other",
+  "sources": [
+   "https://en.wikipedia.org/wiki/LFLS_Kaunas",
+   "https://en.wikipedia.org/wiki/A_Lyga"
+  ],
+  "founded": 1920,
+  "notes": "R-396: Kaunas; infobox founding 15 September 1920 (the lead text says 1919, so the page is inconsistent); full name Lietuvos fizinio lavinimosi sąjunga (alternate Lietuvos Fizinio Lavinimosi Sąjunga Kaunas); nickname the canaries (kanarėlės); name changes and colours not printed. Said to have installed the first football field and built the first stadium in Kaunas (no name or date) and to have established the Lithuanian league in 1924. Lithuanian champions 1922, 1923, 1927, 1932 and 1942 (the lead text says third place in 1922, which conflicts with the honours list); runners-up 1928, 1929, 1930, 1933, 1934, 1936; third 1924 and 1936-37; Kooperacijos Cup winners 1924 (cup finals 1924 and 1925 in the events); bronze at the 1938 Lithuanian National Olympics. Dissolved 1945; briefly revived 1997. Its second team was the only reserve side to play in the interwar top division. The A Lyga page links LFLS Kaunas to this article (LFLS Šančiai, the 1922 runner-up, links to the Kovas Kaunas article, so no record). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "real-fortuna-vigo",
+  "name": "Real Fortuna",
+  "fullName": "Real Club Fortuna de Vigo",
+  "country": "spain",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Club_Fortuna_de_Vigo",
+   "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Galicia"
+  ],
+  "founded": 1905,
+  "nameHistory": [
+   {
+    "name": "Fortuna Foot-Ball Club",
+    "from": 1905,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Real_Club_Fortuna_de_Vigo"
+    ]
+   },
+   {
+    "name": "Real Fortuna Foot-ball Club",
+    "from": 1908,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Real_Club_Fortuna_de_Vigo"
+    ]
+   }
+  ],
+  "notes": "R-396: Vigo, Galicia; founded 11 September 1905 as Fortuna Foot-Ball Club; Real Fortuna Foot-ball Club from 1908. Colours not printed. Ground the old Bouzas ground in Vigo, opened 1908 (capacity not printed). The page speaks of three official Galician championships and five more in the unofficial championship of the Vigo Football Club, and lists 1908 (Galicia and Asturias) and the regional titles of 1909, 1910, 1911 and 1912 (the count does not match); its 1917-18 title was annulled by the Galician federation in 1919. The Galician Regional Championship page links Real Fortuna F. C. to this article (champion 1914-15, runner-up 1918-19). It disappeared on 10 August 1923 in the merger with Real Vigo Sporting Club that formed Real Club Celta de Vigo (staged as `rc-celta-de-vigo`); Real Vigo SC has no record here. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ }
+]
