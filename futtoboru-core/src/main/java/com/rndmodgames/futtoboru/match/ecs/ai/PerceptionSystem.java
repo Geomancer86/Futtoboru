@@ -71,6 +71,8 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
     /** [history][6]: ball centre x, y, z (lowest point) and velocity. */
     private final double[][] pastBall;
     private long recorded;
+    /** E-19b-6: the noise factor in front (1) and behind ({@link AiParams#behindFactor}), indexed by {@link #side}. */
+    private final double[] kSide = {1, 1};
 
     public PerceptionSystem(MatchWorld world) {
         super(SystemPriority.PERCEPTION);
@@ -146,17 +148,25 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
         BodyComponent me = body[i];
         PerceptionComponent pc = perception[i];
         pc.seenTick = seen;
+        double lim = p.viewCosLimit;
+        double lim2 = lim * lim;
+        kSide[1] = p.behindFactor;
+        boolean fast = inline[i];
+        long st = state[i]; // E-19b-6: the fork's counter in a register for the refresh, stored back at the end
 
-        double d = dist(me, sb[0], sb[1]);
-        double k = behind(me, sb[0], sb[1], d);
+        double bx = sb[0] - me.x;
+        double by = sb[1] - me.y;
+        double bd2 = bx * bx + by * by;
+        double d = Math.sqrt(bd2);
+        double k = kSide[side(bx * me.fx + by * me.fy, bd2, d, lim, lim2)];
         double sp = (p.ballSigmaBaseM + p.ballSigmaPerM * d) * k;
         double sv = (p.velSigmaBase + p.velSigmaPerM * d) * k;
-        pc.ballX = sb[0] + u(i) * sp;
-        pc.ballY = sb[1] + u(i) * sp;
-        double z = sb[2] + u(i) * sp * 0.5;
+        pc.ballX = sb[0] + u(i, st += GAMMA, fast) * sp;
+        pc.ballY = sb[1] + u(i, st += GAMMA, fast) * sp;
+        double z = sb[2] + u(i, st += GAMMA, fast) * sp * 0.5;
         pc.ballZ = z < 0 ? 0 : z;
-        pc.ballVx = sb[3] + u(i) * sv;
-        pc.ballVy = sb[4] + u(i) * sv;
+        pc.ballVx = sb[3] + u(i, st += GAMMA, fast) * sv;
+        pc.ballVy = sb[4] + u(i, st += GAMMA, fast) * sv;
         pc.ballVz = sb[5];
 
         for (int j = 0; j < cached; j++) {
@@ -169,15 +179,19 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
             }
             double ox = snap[4 * j];
             double oy = snap[4 * j + 1];
-            double dj = dist(me, ox, oy);
-            double kj = behind(me, ox, oy, dj);
+            double dx = ox - me.x;
+            double dy = oy - me.y;
+            double dd = dx * dx + dy * dy;
+            double dj = Math.sqrt(dd);
+            double kj = kSide[side(dx * me.fx + dy * me.fy, dd, dj, lim, lim2)];
             double s = (p.playerSigmaBaseM + p.playerSigmaPerM * dj) * kj;
             double v = (p.velSigmaBase + p.velSigmaPerM * dj) * kj;
-            pc.x[j] = ox + u(i) * s;
-            pc.y[j] = oy + u(i) * s;
-            pc.vx[j] = snap[4 * j + 2] + u(i) * v;
-            pc.vy[j] = snap[4 * j + 3] + u(i) * v;
+            pc.x[j] = ox + u(i, st += GAMMA, fast) * s;
+            pc.y[j] = oy + u(i, st += GAMMA, fast) * s;
+            pc.vx[j] = snap[4 * j + 2] + u(i, st += GAMMA, fast) * v;
+            pc.vy[j] = snap[4 * j + 3] + u(i, st += GAMMA, fast) * v;
         }
+        state[i] = st;
     }
 
     /** E-19e: square distance from a man to the true ball (the same in perception and decision this tick). */
@@ -187,30 +201,93 @@ public final class PerceptionSystem extends EntitySystem implements SimSystem {
         return dx * dx + dy * dy;
     }
 
-    /** Uniform noise with unit standard deviation, from player i's fork. */
-    private double u(int i) {
-        double d;
-        if (inline[i]) {
-            long z = state[i] += SplittableRandomSource.GOLDEN_GAMMA; // SplittableRandomSource.nextDouble, inlined
-            d = (SplittableRandomSource.mix64(z) >>> 11) * 0x1.0p-53;
-        } else {
-            d = noise[i].nextDouble();
-        }
+    private static final long GAMMA = SplittableRandomSource.GOLDEN_GAMMA;
+
+    /**
+     * Uniform noise with unit standard deviation, from player i's fork: with {@code fast} (a SplittableRandomSource),
+     * {@code z} is the fork's advanced counter and this is its {@code nextDouble}, inlined; else the fork's own call.
+     */
+    private double u(int i, long z, boolean fast) {
+        return fast ? unit(SplittableRandomSource.mix64(z) >>> 11) : (2 * noise[i].nextDouble() - 1) * SQRT3;
+    }
+
+    /** {@link #SQRT3} times 2^-52, exact (a power-of-two scale). */
+    private static final double SQRT3_ULP = SQRT3 * 0x1.0p-52;
+
+    /**
+     * The noise of the 53 random bits {@code k}: {@code (2 * d - 1) * SQRT3} with {@code d = k * 2^-53}. E-19b-6:
+     * {@code 2 * d - 1} is {@code (k - 2^52) * 2^-52} exactly and a power-of-two scale commutes with the rounding of
+     * the product, so one subtraction and one product give the same double ({@link #unitBefore}).
+     */
+    static double unit(long k) {
+        return (double) (k - (1L << 52)) * SQRT3_ULP;
+    }
+
+    /** The noise as it was before E-19b-6 (the reference {@link #unit} must match). */
+    static double unitBefore(long k) {
+        double d = k * 0x1.0p-53;
         return (2 * d - 1) * SQRT3;
     }
 
-    private double behind(BodyComponent me, double x, double y, double d) {
-        if (d < 1e-6) {
-            return 1;
+    /** From the square distance {@link #NEAR_HI} up, the root is surely not under {@link #NEAR_M}. */
+    private static final double NEAR_M = 1e-6;
+    private static final double NEAR_HI = 1.01e-12;
+    /** Relative margin of the squared view test: far above its rounding error (a few 2^-53), so it never lies. */
+    private static final double SQ_MARGIN = 0x1p-40;
+
+    /**
+     * 1 when the target lies outside the view cone, else 0 (an index into {@link #kSide}): {@code dot / d < lim}, with
+     * {@code dot} the target vector on the facing, {@code d2} its square length and {@code d} the root of {@code d2};
+     * never behind closer than {@link #NEAR_M}. E-19b-6: for a negative limit (the field's) it is decided on squares
+     * and signs, with no division, no wait on the root and no branch on the answer (a mispredicted branch here was a
+     * quarter of the system's time); when the squares are within {@link #SQ_MARGIN} of the limit, or for other limits,
+     * by {@link #behind}. The answer is the old quotient's, bit for bit ({@link #behindExact}).
+     */
+    static int side(double dot, double d2, double d, double lim, double lim2) {
+        if (d2 >= NEAR_HI && lim < 0 && lim > -1e100 && lim2 > 1e-200) {
+            double a = dot * dot;
+            double b = lim2 * d2;
+            double t = b - a;
+            // settled unless the squares are within the margin (rare, so this branch is predicted) and dot < 0;
+            // then behind iff dot < 0 and a > b: both sign bits set (a dot of -0 gives a = 0 and t = b > 0, and t is
+            // never -0 here). Java compiles a comparison's value to a branch, hence the sign bits.
+            if (Math.abs(t) > b * SQ_MARGIN || dot >= 0) {
+                return (int) ((Double.doubleToRawLongBits(t) & Double.doubleToRawLongBits(dot)) >>> 63);
+            }
         }
-        double c = ((x - me.x) * me.fx + (y - me.y) * me.fy) / d;
-        return c < p.viewCosLimit ? p.behindFactor : 1;
+        return behind(dot, d2, d, lim, lim2) ? 1 : 0;
     }
 
-    private static double dist(BodyComponent me, double x, double y) {
-        double dx = x - me.x;
-        double dy = y - me.y;
-        return Math.sqrt(dx * dx + dy * dy);
+    /**
+     * True when the target lies outside the view cone ({@link #side}); squares settle it away from the limit, else the
+     * exact quotient.
+     */
+    static boolean behind(double dot, double d2, double d, double lim, double lim2) {
+        if (d2 >= NEAR_HI && lim < 0 && lim > -1e100 && lim2 > 1e-200) {
+            // a quotient of +-0 or more is not below a negative limit, else the squares settle it
+            double a = dot * dot;
+            double b = lim2 * d2;
+            double m = b * SQ_MARGIN;
+            boolean yes = dot < 0 & a > b + m;
+            if (yes | dot >= 0 | a < b - m) {
+                return yes;
+            }
+        } else if (d2 >= NEAR_HI && lim > 0 && lim < 1e100 && lim2 > 1e-200) {
+            // a quotient of +-0 or less is below a positive limit, else the squares settle it
+            double a = dot * dot;
+            double b = lim2 * d2;
+            double m = b * SQ_MARGIN;
+            boolean yes = dot <= 0 | a < b - m;
+            if (yes | a > b + m) {
+                return yes;
+            }
+        }
+        return behindExact(dot, d, lim);
+    }
+
+    /** The view test as it was before E-19b-6 (the reference {@link #behind} must match). */
+    static boolean behindExact(double dot, double d, double lim) {
+        return d >= NEAR_M && dot / d < lim;
     }
 
     private void cache() {
