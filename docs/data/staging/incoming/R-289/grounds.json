@@ -1,0 +1,106 @@
+[
+  {
+    "id": "estadio-castelao-fortaleza",
+    "name": "Estádio Castelão (Fortaleza)",
+    "opened": 1973,
+    "capacity": 63903,
+    "ownedByClub": false,
+    "description": "Governador Plácido Castelo stadium in Fortaleza, Ceará; opened 11 November 1973; renovated 2002 and 2013 (reopening ceremony 16 December 2012); owner and operator the Ceará state government; tenants Fortaleza and Ceará (and the Brazil team for selected matches); capacity 57,867 maximum, 63,903 all-seater after the 2014 redevelopment (the tournament page prints 60,348); coordinates 3°48′26″S 38°31′21″W (-3.80722, -38.52250) as the stadium page prints; credited architects José Liberal de Castro, Gehard Ernst Borman, Reginaldo Mendes Rangel, Marcílio Dias de Luna and Ivan da Silva Britto, the 2014 reconstruction led by Héctor Vigliecca; record attendance 118,496 on 27 August 1980 (Brazil v Uruguay); grass. Venue of 6 matches of the 2014 FIFA World Cup: 2014-06-14 Uruguay 1-3 Costa Rica (Group D, 58,679); 2014-06-17 Brazil 0-0 Mexico (Group A, 60,342); 2014-06-21 Germany 2-2 Ghana (Group G, 59,621); 2014-06-24 Greece 2-1 Ivory Coast (Group C, 59,095); 2014-06-29 Netherlands 2-1 Mexico (Round of 16, 58,817); 2014-07-04 Brazil 2-1 Colombia (Quarter-final, 60,342).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Est%C3%A1dio_Pl%C3%A1cido_Aderaldo_Castelo",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: facts from the stadium page and the 2014 FIFA World Cup tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified; the capacity field is the tournament-time figure where the stadium page prints one, else the stadium-page figure; the tournament page's own venue-table capacities are named in the description; matches from the group and knockout-stage pages as staged in the R-289 events."
+  },
+  {
+    "id": "arena-corinthians-sao-paulo",
+    "name": "Arena Corinthians (São Paulo)",
+    "opened": 2014,
+    "capacity": 68727,
+    "ownedByClub": true,
+    "description": "Stadium of Corinthians in São Paulo (official name Neo Química Arena, played as Arena de São Paulo at the 2014 World Cup); the infobox lists opening on 10 May 2014 while the text says it was inaugurated on 15 April 2014; owner and operator Corinthians; also used by the Brazil team for selected matches; capacity 68,727 for the 2014 World Cup, 48,905 afterwards in the infobox (a seating section gives 49,205; the tournament page prints 63,321); coordinates 23°32′43″S 46°28′27″W (-23.54528, -46.47417) as the stadium page prints; architects Aníbal Coutinho and Gensler; cost R$965 million (US$435 million); record attendance printed as 63,267 for Netherlands v Argentina on 9 July 2014; surface perennial ryegrass with artificial fibres (Desso GrassMaster). Venue of 6 matches of the 2014 FIFA World Cup: 2014-06-12 Brazil 3-1 Croatia (Group A, 62,103); 2014-06-19 Uruguay 2-1 England (Group D, 62,575); 2014-06-23 Netherlands 2-0 Chile (Group B, 62,996); 2014-06-26 South Korea 0-1 Belgium (Group H, 61,397); 2014-07-01 Argentina 1-0 Switzerland (after extra time) (Round of 16, 63,255); 2014-07-09 Netherlands 0-0 Argentina (after extra time; Argentina 4-2 on penalties) (Semi-final, 63,267).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arena_Corinthians",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: facts from the stadium page and the 2014 FIFA World Cup tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified; the capacity field is the tournament-time figure where the stadium page prints one, else the stadium-page figure; the tournament page's own venue-table capacities are named in the description; matches from the group and knockout-stage pages as staged in the R-289 events."
+  },
+  {
+    "id": "arena-fonte-nova-salvador",
+    "name": "Arena Fonte Nova (Salvador)",
+    "opened": 2013,
+    "capacity": 47902,
+    "ownedByClub": false,
+    "description": "Stadium in Nazaré, Salvador, Bahia (infobox name Arena Acelen Fonte Nova; the old Estádio Fonte Nova is listed for 1951-2007); the infobox lists opening on 7 April 2013 (the text says inaugurated 5 April 2013, first match 7 April); owner the State of Bahia; operator Fonte Nova Negócios e Participações S/A; tenants Bahia and Vitória (some matches); maximum capacity 47,902 (the tournament page prints 51,708); coordinates 12°58′43″S 38°30′15″W (-12.97861, -38.50417) as the stadium page prints; architects Marc Duwe and Claas Schulitz; cost R$591 million (US$267 million); no record attendance printed, the highest figure in its match tables is 51,227 (Belgium v United States, 1 July 2014); grass. Venue of 6 matches of the 2014 FIFA World Cup: 2014-06-13 Spain 1-5 Netherlands (Group B, 48,173); 2014-06-16 Germany 4-0 Portugal (Group G, 51,081); 2014-06-20 Switzerland 2-5 France (Group E, 51,003); 2014-06-25 Bosnia and Herzegovina 3-1 Iran (Group F, 48,011); 2014-07-01 Belgium 2-1 United States (after extra time) (Round of 16, 51,227); 2014-07-05 Netherlands 0-0 Costa Rica (after extra time; Netherlands 4-3 on penalties) (Quarter-final, 51,179).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arena_Fonte_Nova",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: facts from the stadium page and the 2014 FIFA World Cup tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified; the capacity field is the tournament-time figure where the stadium page prints one, else the stadium-page figure; the tournament page's own venue-table capacities are named in the description; matches from the group and knockout-stage pages as staged in the R-289 events."
+  },
+  {
+    "id": "arena-pernambuco-recife",
+    "name": "Arena Pernambuco (Recife)",
+    "opened": 2013,
+    "capacity": 45440,
+    "ownedByClub": false,
+    "description": "Estádio Governador Carlos Wilson Campos, in São Lourenço da Mata in the western suburbs of the Recife metropolitan area, Pernambuco; opened 22 May 2013; tenants Náutico (2013-2018) and the Brazil team for selected matches; capacity 45,440 (the tournament page prints 42,583); coordinates 8°02′26″S 35°00′30″W (-8.04056, -35.00833) as the stadium page prints; cost R$500 million (US$226 million); owner, operator, architect and surface not printed; no record attendance printed (its concerts table lists 56,000 for an October 2018 event). Venue of 5 matches of the 2014 FIFA World Cup: 2014-06-14 Ivory Coast 2-1 Japan (Group C, 40,267); 2014-06-20 Italy 0-1 Costa Rica (Group D, 40,285); 2014-06-23 Croatia 1-3 Mexico (Group A, 41,212); 2014-06-26 United States 0-1 Germany (Group G, 41,876); 2014-06-29 Costa Rica 1-1 Greece (after extra time; Costa Rica 5-3 on penalties) (Round of 16, 41,242).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arena_Pernambuco",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: facts from the stadium page and the 2014 FIFA World Cup tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified; the capacity field is the tournament-time figure where the stadium page prints one, else the stadium-page figure; the tournament page's own venue-table capacities are named in the description; matches from the group and knockout-stage pages as staged in the R-289 events."
+  },
+  {
+    "id": "arena-pantanal-cuiaba",
+    "name": "Arena Pantanal (Cuiabá)",
+    "opened": 2014,
+    "capacity": 41390,
+    "ownedByClub": false,
+    "description": "Stadium on Rua Tracaia in Cuiabá, Mato Grosso; the infobox lists opening on 2 April 2014 (the lead says completed on 26 April 2014); owner the State of Mato Grosso; tenants Cuiabá and Mixto (2015-) and the Brazil team for selected matches; capacity 41,390 for the World Cup, 42,788 now (the tournament page prints 41,112); cost R$646 million (US$293 million), public money; field 105 x 68 m; coordinates, operator, architect and record attendance not printed on the stadium page (the tournament page prints -15.35, -56.05). Venue of 4 matches of the 2014 FIFA World Cup: 2014-06-13 Chile 3-1 Australia (Group B, 40,275); 2014-06-17 Russia 1-1 South Korea (Group H, 37,603); 2014-06-21 Nigeria 1-0 Bosnia and Herzegovina (Group F, 40,499); 2014-06-24 Japan 1-4 Colombia (Group C, 40,340).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arena_Pantanal",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: facts from the stadium page and the 2014 FIFA World Cup tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified; the capacity field is the tournament-time figure where the stadium page prints one, else the stadium-page figure; the tournament page's own venue-table capacities are named in the description; matches from the group and knockout-stage pages as staged in the R-289 events."
+  },
+  {
+    "id": "arena-da-amazonia-manaus",
+    "name": "Arena da Amazônia (Manaus)",
+    "opened": 2014,
+    "capacity": 40549,
+    "ownedByClub": false,
+    "description": "Arena da Amazônia - Vivaldo Lima in Manaus, Amazonas; opened 9 March 2014; owner the Amazonas State Government; tenants Nacional FC (2014-), Amazonas FC (some games, 2023-) and Manaus FC (some games), and the Brazil team for selected matches; capacity 42,924 in the infobox (the text says around 44,300 seats and a limited 40,549 during the World Cup; the tournament page prints 40,549); coordinates 3°4′59″S 60°1′41″W (-3.08306, -60.02806) as the stadium page prints; architects Gerkan, Marg and Partners (gmp); cost R$605 million (US$270 million); operator and record attendance not printed; grass. Venue of 4 matches of the 2014 FIFA World Cup: 2014-06-14 England 1-2 Italy (Group D, 39,800); 2014-06-18 Cameroon 0-4 Croatia (Group A, 39,982); 2014-06-22 United States 2-2 Portugal (Group G, 40,123); 2014-06-25 Honduras 0-3 Switzerland (Group E, 40,322).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arena_da_Amaz%C3%B4nia",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: facts from the stadium page and the 2014 FIFA World Cup tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified; the capacity field is the tournament-time figure where the stadium page prints one, else the stadium-page figure; the tournament page's own venue-table capacities are named in the description; matches from the group and knockout-stage pages as staged in the R-289 events."
+  },
+  {
+    "id": "arena-das-dunas-natal",
+    "name": "Arena das Dunas (Natal)",
+    "opened": 2014,
+    "capacity": 42000,
+    "ownedByClub": false,
+    "description": "Stadium in Lagoa Nova, Natal, Rio Grande do Norte; opened 26 January 2014; owner and operator OAS Arenas; tenant América-RN; capacity 31,375 standard, 42,000 seating during the 2014 World Cup (the tournament page prints 39,971); coordinates 5°49′37″S 35°12′45″W as the stadium page prints; architect Populous (designer Christopher Lee); cost R$400 million; surface and record attendance not printed. Venue of 4 matches of the 2014 FIFA World Cup: 2014-06-13 Mexico 1-0 Cameroon (Group A, 39,216); 2014-06-16 Ghana 1-2 United States (Group G, 39,760); 2014-06-19 Japan 0-0 Greece (Group C, 39,485); 2014-06-24 Italy 0-1 Uruguay (Group D, 39,706).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arena_das_Dunas",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: facts from the stadium page and the 2014 FIFA World Cup tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified; the capacity field is the tournament-time figure where the stadium page prints one, else the stadium-page figure; the tournament page's own venue-table capacities are named in the description; matches from the group and knockout-stage pages as staged in the R-289 events."
+  },
+  {
+    "id": "estadio-nacional-mane-garrincha-brasilia",
+    "name": "Estádio Nacional Mané Garrincha (Brasília)",
+    "opened": 1974,
+    "capacity": 69910,
+    "ownedByClub": false,
+    "description": "National stadium in Brasília, Federal District (infobox name Arena Mané Garrincha; formerly Estádio Governador Hélio Prates da Silveira, Estádio Nacional de Brasília Mané Garrincha and Arena BRB Mané Garrincha); original opening printed as 10 January 1974 in the infobox (the history says the inaugural match was played on 10 March 1974, a chronology gives the official inauguration as 10 March 1975), re-inaugurated 18 May 2013; owner Terracap in the infobox (since December 2019 owned by the Arena BSB company, per the lead); tenants Brasília FC, Legião FC and the Brazil team for selected matches; capacity 69,910 in the infobox (the lead gives 45,200 for the original stadium and 72,788 rebuilt; the tournament page prints 69,432); coordinates 15°47′1″S 47°53′57″W (-15.78361, -47.89917) as the stadium page prints; original architect Ícaro de Castro Mello; cost R$2 billion (US$690 million) in the infobox, US$900 million against a US$300 million budget in the text; old stadium record 51,200 on 20 December 1998 (Gama v Londrina), the 2013 Confederations Cup match Brazil v Japan drew 67,423; grass. Venue of 7 matches of the 2014 FIFA World Cup: 2014-06-15 Switzerland 2-1 Ecuador (Group E, 68,351); 2014-06-19 Colombia 2-1 Ivory Coast (Group C, 68,748); 2014-06-23 Cameroon 1-4 Brazil (Group A, 69,112); 2014-06-26 Portugal 2-1 Ghana (Group G, 67,540); 2014-06-30 France 2-0 Nigeria (Round of 16, 67,882); 2014-07-05 Argentina 1-0 Belgium (Quarter-final, 68,551); 2014-07-12 Brazil 0-3 Netherlands (Match for third place, 68,034).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Est%C3%A1dio_Nacional_Man%C3%A9_Garrincha",
+      "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+    ],
+    "notes": "R-289: facts from the stadium page and the 2014 FIFA World Cup tournament page, read through the fetch tool (a small model summarised each page), so figures are unverified; the capacity field is the tournament-time figure where the stadium page prints one, else the stadium-page figure; the tournament page's own venue-table capacities are named in the description; matches from the group and knockout-stage pages as staged in the R-289 events."
+  }
+]
