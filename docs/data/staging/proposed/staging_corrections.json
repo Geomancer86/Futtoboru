@@ -94590,5 +94590,185 @@
     "old": "R-268: opening year not printed; coordinates not read.",
     "new": "R-268: opening year not printed; coordinates not read. R-297: Venue of 6 matches of the 2018 FIFA World Cup: 2018-06-16 France 2-1 Australia (Group C, 41,279); 2018-06-20 Iran 0-1 Spain (Group B, 42,718); 2018-06-24 Poland 0-3 Colombia (Group H, 42,873); 2018-06-27 South Korea 2-0 Germany (Group F, 41,835); 2018-06-30 France 4-3 Argentina (Round of 16, 42,873); 2018-07-06 Brazil 1-2 Belgium (Quarter-final, 42,873). Tournament capacity 42,873 as the tournament page prints it. Coordinates as printed on the stadium page (55|49|16|N|49|09|39|E); decimal 55.8211, 49.1608 (converted).",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "leandro-paredes-1994",
+    "field": "country",
+    "old": "france",
+    "new": "argentina",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q630170"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q630170 gives one citizenship (P27): Argentina; matched by exact English label, footballer occupation and birth date 1994-06-29 (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "lautaro-martinez-1997",
+    "field": "country",
+    "old": "italy",
+    "new": "argentina",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q21484126"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q21484126 gives one citizenship (P27): Argentina; matched by exact English label, footballer occupation and birth date 1997-08-22 (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "matias-vina-1997",
+    "field": "country",
+    "old": "italy",
+    "new": "uruguay",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q28663925"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q28663925 gives one citizenship (P27): Uruguay; matched by exact English label, footballer occupation and birth date 1997-11-09 (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "agustin-canobbio-1998",
+    "field": "country",
+    "old": "brazil",
+    "new": "uruguay",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q26838705"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q26838705 gives one citizenship (P27): Uruguay; matched by exact English label, footballer occupation and birth date 1998-10-01 (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "benjamin-kuscevic-1996",
+    "field": "country",
+    "old": "brazil",
+    "new": "chile",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18618525"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q18618525 gives one citizenship (P27): Chile; matched by exact English label, footballer occupation and birth date 1996-05-02 (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "erick-pulgar-1865",
+    "field": "country",
+    "old": "brazil",
+    "new": "chile",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16911636"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q16911636 gives one citizenship (P27): Chile; matched by exact English label, footballer occupation and 1865 placeholder: the only item of that label with a Wikidata club row among the finals clubs (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "gustavo-gomez-palmeiras-1865",
+    "field": "country",
+    "old": "brazil",
+    "new": "paraguay",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1033783"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q1033783 gives one citizenship (P27): Paraguay; matched by exact English label, footballer occupation and 1865 placeholder: the only item of that label with a Wikidata club row among the finals clubs (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "joaquin-piquerez-1998",
+    "field": "country",
+    "old": "brazil",
+    "new": "uruguay",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q35066458"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q35066458 gives one citizenship (P27): Uruguay; matched by exact English label, footballer occupation and birth date 1998-08-24 (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "luis-manuel-orejuela-1995",
+    "field": "country",
+    "old": "brazil",
+    "new": "colombia",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20015578"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q20015578 gives one citizenship (P27): Colombia; matched by exact English label, footballer occupation and birth date 1995-08-20 (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "nicolas-de-la-cruz-1997",
+    "field": "country",
+    "old": "argentina",
+    "new": "uruguay",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20994037"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q20994037 gives one citizenship (P27): Uruguay; matched by exact English label, footballer occupation and birth date 1997-06-01 (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "pablo-mari-1993",
+    "field": "country",
+    "old": "brazil",
+    "new": "spain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7121685"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q7121685 gives one citizenship (P27): Spain; matched by exact English label, footballer occupation and birth date 1993-08-31 (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "paulo-diaz-1865",
+    "field": "country",
+    "old": "argentina",
+    "new": "chile",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q17624699"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q17624699 gives one citizenship (P27): Chile; matched by exact English label, footballer occupation and 1865 placeholder: the only item of that label with a Wikidata club row among the finals clubs (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "rafael-santos-borre-1995",
+    "field": "country",
+    "old": "argentina",
+    "new": "colombia",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q18719633"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q18719633 gives one citizenship (P27): Colombia; matched by exact English label, footballer occupation and birth date 1995-09-15 (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "robert-rojas-1996",
+    "field": "country",
+    "old": "argentina",
+    "new": "paraguay",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q38252585"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q38252585 gives one citizenship (P27): Paraguay; matched by exact English label, footballer occupation and birth date 1996-04-30 (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "yeferson-soteldo-1865",
+    "field": "country",
+    "old": "brazil",
+    "new": "venezuela",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q20976280"
+    ],
+    "notes": "R-312 nationality pass: Wikidata Q20976280 gives one citizenship (P27): Venezuela; matched by exact English label, footballer occupation and 1865 placeholder: the only item of that label with a Wikidata club row among the finals clubs (read through the fetch tool, a small model copied the SPARQL result); the staged country was the club's or national side's country.",
+    "applied": true
   }
 ]

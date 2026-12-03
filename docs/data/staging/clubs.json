@@ -29122,5 +29122,56 @@
       "https://en.wikipedia.org/wiki/Ironi_Kiryat_Shmona_F.C."
     ],
     "notes": "R-306: Founded in 2000 by the merger of Hapoel Kiryat Shmona (Liga Alef) and Maccabi Kiryat Shmona (Liga Bet), taking Hapoel's place in Liga Alef; the merger was initiated by the businessman Izzy Sheratzky, owner of Ituran Location and Control (founding place and later name changes not printed; based in Kiryat Shmona). Home Kiryat Shmona Municipal Stadium (also Ironi Stadium), capacity 5,300 (opening year and coordinates not printed). Israeli Premier League champions 2011-12 (their only title); State Cup 2013-14; Toto Cup 2010-11 and 2011-12; Super Cup 2015. Avoided relegation on goal difference in 2020 (12th); relegated to Liga Leumit in May 2023 after 13 years in the Premier League. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified)."
+  },
+  {
+    "id": "deportivo-binacional",
+    "name": "Binacional",
+    "fullName": "Deportivo Binacional Fútbol Club",
+    "country": "peru",
+    "origin": "other",
+    "founded": 2010,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Deportivo_Binacional",
+      "https://en.wikipedia.org/wiki/Deportivo_Binacional"
+    ],
+    "notes": "R-312: Founded 18 December 2010 (both pages); the es page gives Desaguadero (Puno) as the founding town and says the decision came from the then mayor Juan Carlos Aquino, the en page names him as founder of the 'Club Deportivo Binacional de Desaguadero' (the en page prints no founding place; founders otherwise not printed). Sky-blue colours (es 'celeste y azul'; en sky blue with a darker blue away kit); nicknames El Poderoso del Sur and El Puma del Sur. Copa Perú 2017 and promotion to the first division (debut in the 2018 Torneo de Verano); 2019 Torneo Apertura winners (36 points) and the first Liga 1 title after the final against Alianza Lima (4-1 in Juliaca on 8 December, 0-2 in Lima on 15 December, 4-3 on aggregate); Copa Libertadores 2020 group stage; Copa Sudamericana 2019 and 2023; relegated to Liga 2 after 2023; excluded from the 2025 Liga 1 on 19 August 2025 (the en page also says it was reinstated, the pages conflict on 2025). Honours table (en): Copa Perú 2017, Región VIII 2012, Liga Departamental de Puno 2013 and 2014. Home ground Estadio Guillermo Briceño Rosamedina, Juliaca (capacity 18,030 es, 20,030 en; opened 24 October 1966 per the es page; coordinates not printed). First 100,000 of about 200,000 characters of each page read through the fetch tool (a small model summarised each page).",
+    "nicknames": [
+      {
+        "name": "El Poderoso del Sur",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_Binacional"
+        ]
+      },
+      {
+        "name": "El Puma del Sur",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Deportivo_Binacional"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "metropolitanos-fc",
+    "name": "Metropolitanos",
+    "fullName": "Metropolitanos Fútbol Club",
+    "country": "venezuela",
+    "origin": "other",
+    "founded": 2012,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Metropolitanos_F%C3%BAtbol_Club",
+      "https://en.wikipedia.org/wiki/Metropolitanos_F.C."
+    ],
+    "notes": "R-312: Founded 3 August 2012 (both pages; founding place and founders not printed; the es page says the club was founded using the place of Lara FC and the en page gives the former name Deportivo Metropolitano). Violet home kit (es), nickname Los Violetas. Promoted to the Primera División at the end of 2013-14 (es: first top-flight season 2014/15, 14th place; en: relegated in 2015); Segunda División champions 2016; Primera División 2022 champions, its first national title: the final against Monagas at the Estadio Olímpico de la UCV was 0-0 after 90 minutes (es text: Monagas led in extra time at minute 91, Charlis Ortiz equalised at minute 101) and Metropolitanos won the penalty shoot-out 4-3 (the date is not printed); Copa Venezuela runner-up 2024. Home ground Estadio Olímpico de la UCV, Caracas (capacity 20,900 in the es infobox, 24,900 in its text, 23,940 on the en page; opening 5 December 1951 in the es infobox v 1957 in its text; coordinates not printed); training pitch at the Universidad Santa María (inaugurated 1 November 2013, es). Read through the fetch tool (a small model summarised each page), so figures are unverified.",
+    "nicknames": [
+      {
+        "name": "Los Violetas",
+        "period": false,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Metropolitanos_F%C3%BAtbol_Club"
+        ]
+      }
+    ]
   }
 ]

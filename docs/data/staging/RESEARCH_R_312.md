@@ -37,3 +37,13 @@ Method: Wikidata SPARQL (exact English label, occupation footballer, `wdt:P27`, 
 1. R-312b: the other modern men whose notes say the country came from the club (about 5,100), Argentina, Uruguay, Paraguay, Colombia and Chile clubs first, by label + birth date.
 2. Unresolved 60 R-307 men by Wikipedia article pages or Wikidata items found through the finals club pages.
 3. Missing tails: Argentine 2019-22 knock-out detail, Ecuador 2019 second stage and finals, Venezuela and Paraguay title days, Peru 2019 second-leg detail, Bolivia 2020 final.
+
+## Fold (R-312, 2026-12-03)
+- `incoming/R-312/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 54 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

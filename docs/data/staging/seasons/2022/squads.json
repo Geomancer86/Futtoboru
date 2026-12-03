@@ -26,7 +26,7 @@
       "vitor-bueno-1865",
       "vitor-roque-1865"
     ],
-    "notes": "R-307: men of the 2022 finals XIs and benches printed for this club (Copa Libertadores 2022 finals); flagged as not a full squad; calendar-year season 2022."
+    "notes": "R-307: men of the 2022 finals XIs and benches printed for this club (Copa Libertadores 2022 finals); flagged as not a full squad; calendar-year season 2022. R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
   },
   {
     "club": "clube-de-regatas-do-flamengo",
@@ -53,8 +53,2261 @@
       "rodinei-1992",
       "santos-flamengo-1865",
       "thiago-maia-1997",
-      "victor-hugo-1865"
+      "victor-hugo-1865",
+      "everton-ribeiro-1989",
+      "guillermo-varela-1993",
+      "pedro-1997"
     ],
-    "notes": "R-307: men of the 2022 finals XIs and benches printed for this club (Copa Libertadores 2022 finals); flagged as not a full squad; calendar-year season 2022."
+    "notes": "R-307: men of the 2022 finals XIs and benches printed for this club (Copa Libertadores 2022 finals); flagged as not a full squad; calendar-year season 2022. R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "aucas",
+    "players": [
+      "hernan-galindez-1987"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "santos-laguna",
+    "players": [
+      "ayrton-preciado-1994",
+      "felix-torres-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "bayer-04-leverkusen",
+    "players": [
+      "exequiel-palacios-1998",
+      "jeremie-frimpong-2000",
+      "piero-hincapie-2002",
+      "sardar-azmoun-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "sao-paulo-futebol-clube",
+    "players": [
+      "robert-arboleda-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "los-angeles-fc",
+    "players": [
+      "diego-palacios-1999",
+      "gareth-bale-1989",
+      "jose-cifuentes-1999",
+      "kellyn-acosta-1995",
+      "sebas-mendez-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "antwerp-fc",
+    "players": [
+      "toby-alderweireld-1989",
+      "vincent-janssen-1994",
+      "willian-pacho-2001"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "brighton-and-hove-albion",
+    "players": [
+      "alexis-mac-allister-1998",
+      "jeremy-sarmiento-2002",
+      "kaoru-mitoma-1997",
+      "leandro-trossard-1994",
+      "moises-caicedo-2001",
+      "pervis-estupinan-1998",
+      "robert-sanchez-1997",
+      "tariq-lamptey-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-augsburg",
+    "players": [
+      "carlos-gruezo-1995",
+      "robert-gumny-1998",
+      "ruben-vargas-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "cf-pachuca",
+    "players": [
+      "kevin-alvarez-1999",
+      "luis-chavez-1996",
+      "romario-ibarra-1994"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "cruz-azul",
+    "players": [
+      "carlos-rodriguez-1997",
+      "michael-estrada-1996",
+      "uriel-antuna-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "independiente-del-valle",
+    "players": [
+      "moises-ramirez-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fenerbahce-sk",
+    "players": [
+      "enner-valencia-1989",
+      "michy-batshuayi-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "seattle-sounders-fc",
+    "players": [
+      "cristian-roldan-1995",
+      "jordan-morris-1994",
+      "nouhou-tolo-1997",
+      "xavier-arreaga-1994"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "club-leon",
+    "players": [
+      "angel-mena-1988",
+      "joel-campbell-1992",
+      "rodolfo-cota-1987"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "krc-genk",
+    "players": [
+      "angelo-preciado-1998",
+      "bilal-el-khannous-2004",
+      "gerardo-arteaga-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "real-valladolid",
+    "players": [
+      "gonzalo-plata-2000",
+      "jawad-el-yamiq-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "talleres-cordoba",
+    "players": [
+      "alan-franco-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "ldu-quito",
+    "players": [
+      "alexander-dominguez-1987"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "newells-old-boys",
+    "players": [
+      "djorkaeff-reasco-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "ajax-amsterdam",
+    "players": [
+      "daley-blind-1990",
+      "davy-klaassen-1993",
+      "dusan-tadic-1988",
+      "edson-alvarez-1997",
+      "jorge-sanchez-1997",
+      "jurrien-timber-2001",
+      "kenneth-taylor-2002",
+      "mohammed-kudus-2000",
+      "remko-pasveer-1983",
+      "steven-berghuis-1991",
+      "steven-bergwijn-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-bayern-muenchen",
+    "players": [
+      "alphonso-davies-2000",
+      "benjamin-pavard-1996",
+      "dayot-upamecano-1998",
+      "eric-maxim-choupo-moting-1989",
+      "jamal-musiala-2003",
+      "joshua-kimmich-1995",
+      "josip-stanisic-2000",
+      "kingsley-coman-1996",
+      "leon-goretzka-1995",
+      "leroy-sane-1996",
+      "lucas-hernandez-1996",
+      "manuel-neuer-1986",
+      "matthijs-de-ligt-1999",
+      "noussair-mazraoui-1997",
+      "serge-gnabry-1995",
+      "thomas-muller-1989"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "alisson-1992",
+      "darwin-nunez-1999",
+      "fabinho-1993",
+      "ibrahima-konate-1999",
+      "jordan-henderson-1990",
+      "trent-alexander-arnold-1998",
+      "virgil-van-dijk-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "ardwick",
+    "players": [
+      "aymeric-laporte-1994",
+      "bernardo-silva-1994",
+      "ederson-1993",
+      "ilkay-gundogan-1990",
+      "jack-grealish-1995",
+      "joao-cancelo-1994",
+      "john-stones-1994",
+      "julian-alvarez-2000",
+      "kalvin-phillips-1995",
+      "kevin-de-bruyne-1991",
+      "kyle-walker-1990",
+      "manuel-akanji-1995",
+      "nathan-ake-1995",
+      "phil-foden-2000",
+      "rodri-1996",
+      "ruben-dias-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "andre-onana-1996",
+      "denzel-dumfries-1996",
+      "lautaro-martinez-1997",
+      "marcelo-brozovic-1992",
+      "romelu-lukaku-1993",
+      "stefan-de-vrij-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "psv-eindhoven",
+    "players": [
+      "cody-gakpo-1999",
+      "erick-gutierrez-1995",
+      "luuk-de-jong-1990",
+      "xavi-simons-2003"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "alejandro-balde-2003",
+      "andreas-christensen-1996",
+      "ansu-fati-2002",
+      "eric-garcia-2001",
+      "ferran-torres-2000",
+      "frenkie-de-jong-1997",
+      "gavi-2004",
+      "jordi-alba-1989",
+      "jules-kounde-1998",
+      "marc-andre-ter-stegen-1992",
+      "memphis-depay-1994",
+      "ousmane-dembele-1997",
+      "pedri-2002",
+      "raphinha-1996",
+      "robert-lewandowski-1988",
+      "ronald-araujo-1999",
+      "sergio-busquets-1988"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "club-brugge",
+    "players": [
+      "andreas-skov-olsen-1999",
+      "cyle-larin-1995",
+      "denis-odoi-1988",
+      "hans-vanaken-1992",
+      "kamal-sowah-2000",
+      "noa-lang-1999",
+      "simon-mignolet-1988-0306",
+      "tajon-buchanan-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "feyenoord",
+    "players": [
+      "alireza-jahanbakhsh-1993",
+      "justin-bijlow-1998",
+      "sebastian-szymanski-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "atalanta-bc",
+    "players": [
+      "joakim-mhle-1997",
+      "mario-pasalic-1995",
+      "marten-de-roon-1991",
+      "teun-koopmeiners-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "antony-2000",
+      "bruno-fernandes-1994",
+      "casemiro-1992",
+      "christian-eriksen-1992",
+      "cristiano-ronaldo-1985",
+      "diogo-dalot-1999",
+      "facundo-pellistri-2001",
+      "fred-1993",
+      "harry-maguire-1993",
+      "lisandro-martinez-1998",
+      "luke-shaw-1995",
+      "marcus-rashford-1997",
+      "raphael-varane-1993",
+      "tyrell-malacia-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "besiktas-jk",
+    "players": [
+      "atiba-hutchinson-1983",
+      "georges-kevin-nkoudou-1995",
+      "romain-saiss-1990",
+      "wout-weghorst-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "sc-heerenveen",
+    "players": [
+      "andries-noppert-1994"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-sadd-sc",
+    "players": [
+      "abdelkarim-hassan-1993",
+      "akram-afif-1996",
+      "ali-assadalla-1993",
+      "andre-ayew-1989",
+      "boualem-khoukhi-1990",
+      "hassan-al-haydos-1990",
+      "jung-woo-young-1989",
+      "meshaal-barsham-1998",
+      "mohammed-waad-1999",
+      "mostafa-meshaal-2001",
+      "musab-kheder-1993",
+      "pedro-miguel-1990",
+      "saad-al-sheeb-1990",
+      "salem-al-hajri-1996",
+      "tarek-salman-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-rayyan-sc",
+    "players": [
+      "abdulaziz-hatem-1990",
+      "naif-al-hadhrami-2001"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-gharafa-sc",
+    "players": [
+      "ahmed-alaaeldin-1993",
+      "homam-ahmed-1999",
+      "yousef-hassan-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-arabi-qatar",
+    "players": [
+      "jassem-gaber-2002",
+      "youssef-msakni-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "queens-park-rangers",
+    "players": [
+      "ilias-chair-1997",
+      "seny-dieng-1994"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "cesar-azpilicueta-1989",
+      "christian-pulisic-1998",
+      "conor-gallagher-2000",
+      "denis-zakaria-1996",
+      "edouard-mendy-1992",
+      "hakim-ziyech-1993",
+      "kai-havertz-1999",
+      "kalidou-koulibaly-1991",
+      "mason-mount-1999",
+      "mateo-kovacic-1994",
+      "raheem-sterling-1994",
+      "thiago-silva-1984"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "olympiacos-fc",
+    "players": [
+      "hwang-in-beom-1996",
+      "hwang-ui-jo-1992",
+      "pape-abou-cisse-1995",
+      "pierre-kunde-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "everton",
+    "players": [
+      "amadou-onana-2001",
+      "conor-coady-1993",
+      "idrissa-gueye-1989",
+      "jordan-pickford-1994"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "daniel-amartey-1994",
+      "danny-ward-1993",
+      "james-maddison-1996",
+      "nampalys-mendy-1992",
+      "timothy-castagne-1995",
+      "wout-faes-1998",
+      "youri-tielemans-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "villarreal-cf",
+    "players": [
+      "geronimo-rulli-1992",
+      "juan-foyth-1998",
+      "nicolas-jackson-2001",
+      "pau-torres-1997",
+      "yeremy-pino-2002"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "brennan-johnson-2001",
+      "cheikhou-kouyate-1989",
+      "neco-williams-2001",
+      "remo-freuler-1992",
+      "wayne-hennessey-1987"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "rsc-anderlecht",
+    "players": [
+      "jan-vertonghen-1987",
+      "moussa-n-diaye-2002",
+      "zeno-debast-2003"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "rayo-vallecano",
+    "players": [
+      "pathe-ciss-1994"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "charles-de-ketelaere-2001",
+      "fode-ballo-toure-1997",
+      "olivier-giroud-1986",
+      "rafael-leao-1999",
+      "sergino-dest-2000",
+      "simon-kjaer-1989",
+      "theo-hernandez-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "adam-davies-1992",
+      "iliman-ndiaye-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "as-monaco-fc",
+    "players": [
+      "axel-disasi-1998",
+      "breel-embolo-1997",
+      "ismail-jakobs-1999",
+      "krepin-diatta-1999",
+      "takumi-minamino-1995",
+      "youssouf-fofana-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "ben-davies-1993",
+      "cristian-romero-1998",
+      "eric-dier-1994",
+      "harry-kane-1993",
+      "hugo-lloris-1986",
+      "ivan-perisic-1989",
+      "pape-matar-sarr-2002",
+      "pierre-emile-hojbjerg-1995",
+      "richarlison-1997",
+      "rodrigo-bentancur-1997",
+      "son-heung-min-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "watford",
+    "players": [
+      "ismaila-sarr-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "olympique-de-marseille",
+    "players": [
+      "bamba-dieng-2000",
+      "jordan-veretout-1993",
+      "matteo-guendouzi-1999",
+      "pape-gueye-1999",
+      "simon-ngapandouetnbu-2003"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "real-betis",
+    "players": [
+      "andres-guardado-1986",
+      "german-pezzella-1991",
+      "guido-rodriguez-1994",
+      "william-carvalho-1992",
+      "youssouf-sabaly-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "rb-leipzig",
+    "players": [
+      "abdou-diallo-1996",
+      "andre-silva-1995",
+      "dani-olmo-1998",
+      "david-raum-1998",
+      "josko-gvardiol-2002",
+      "lukas-klostermann-1996",
+      "yussuf-poulsen-1994"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "stade-rennais-fc",
+    "players": [
+      "alfred-gomis-1993",
+      "arthur-theate-2000",
+      "christopher-wooh-2001",
+      "jeremy-doku-2002",
+      "joe-rodon-1997",
+      "kamaldeen-sulemana-2002",
+      "lovro-majer-1998",
+      "steve-mandanda-1985"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "reading",
+    "players": [
+      "baba-rahman-1994",
+      "junior-hoilett-1990",
+      "mamadou-loum-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "west-ham-united",
+    "players": [
+      "alphonse-areola-1993",
+      "declan-rice-1999",
+      "lucas-paqueta-1997",
+      "nayef-aguerd-1996",
+      "thilo-kehrer-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "bruno-guimaraes-1997",
+      "callum-wilson-1992",
+      "fabian-schar-1991",
+      "kieran-trippier-1990",
+      "nick-pope-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "aaron-ramsdale-1998",
+      "ben-white-1997",
+      "bukayo-saka-2001",
+      "gabriel-jesus-1997",
+      "gabriel-martinelli-2001",
+      "granit-xhaka-1992",
+      "matt-turner-1994",
+      "takehiro-tomiyasu-1998",
+      "thomas-partey-1993",
+      "william-saliba-2001"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "borussia-dortmund",
+    "players": [
+      "giovanni-reyna-2002",
+      "gregor-kobel-1997",
+      "jude-bellingham-2003",
+      "julian-brandt-1996",
+      "karim-adeyemi-2002",
+      "nico-schlotterbeck-1999",
+      "niklas-sule-1995",
+      "raphael-guerreiro-1993",
+      "thomas-meunier-1991",
+      "thorgan-hazard-1993",
+      "youssoufa-moukoko-2004"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "persepolis-fc",
+    "players": [
+      "alireza-beiranvand-1992",
+      "mehdi-torabi-1994",
+      "morteza-pouraliganji-1992",
+      "vahid-amiri-1988"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "dinamo-zagreb",
+    "players": [
+      "bruno-petkovic-1994",
+      "dominik-livakovic-1995",
+      "josip-sutalo-2000",
+      "mislav-orsic-1992",
+      "sadegh-moharrami-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "aek-athens",
+    "players": [
+      "damian-szymanski-1995",
+      "domagoj-vida-1989",
+      "ehsan-hajsafi-1990",
+      "milad-mohammadi-1993",
+      "orbelin-pineda-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "vejle-boldklub",
+    "players": [
+      "saeid-ezatolahi-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "futebol-clube-do-porto",
+    "players": [
+      "diogo-costa-1999",
+      "marko-grujic-1996",
+      "mehdi-taremi-1992",
+      "otavio-1995",
+      "pepe-1983",
+      "stephen-eustaquio-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "omonia-nicosia",
+    "players": [
+      "karim-ansarifard-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "sepahan-sc",
+    "players": [
+      "payam-niazmand-1995",
+      "ramin-rezaeian-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "brentford",
+    "players": [
+      "bryan-mbeumo-1999",
+      "christian-nrgaard-1994",
+      "david-raya-1995",
+      "mathias-jensen-1996",
+      "mikkel-damsgaard-2000",
+      "saman-ghoddos-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "esteghlal-fc",
+    "players": [
+      "abolfazl-jalali-1998",
+      "hossein-hosseini-1992",
+      "rouzbeh-cheshmi-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "royal-charleroi-sc",
+    "players": [
+      "ali-gholizadeh-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "kayserispor",
+    "players": [
+      "ali-karimi-1994",
+      "majid-hosseini-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "shabab-al-ahli-dubai",
+    "players": [
+      "ahmad-nourollahi-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "brenden-aaronson-2000",
+      "rasmus-kristensen-1997",
+      "tyler-adams-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fulham",
+    "players": [
+      "aleksandar-mitrovic-1994",
+      "antonee-robinson-1997",
+      "daniel-james-1997",
+      "harry-wilson-1997",
+      "joao-palhinha-1995",
+      "tim-ream-1987"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "valencia-cf",
+    "players": [
+      "edinson-cavani-1987",
+      "eray-comert-1998",
+      "hugo-guillamon-2000",
+      "yunus-musah-2002"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "adrien-rabiot-1995",
+      "alex-sandro-1991",
+      "angel-di-maria-1988",
+      "arkadiusz-milik-1994",
+      "bremer-1997",
+      "danilo-1991",
+      "dusan-vlahovic-2000",
+      "filip-kostic-1992",
+      "leandro-paredes-1994",
+      "weston-mckennie-1998",
+      "wojciech-szczesny-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "luton-town",
+    "players": [
+      "ethan-horvath-1995",
+      "tom-lockyer-1994"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "rc-celta-de-vigo",
+    "players": [
+      "joseph-aidoo-1995",
+      "luca-de-la-torre-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "new-york-red-bulls",
+    "players": [
+      "aaron-long-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "antalyaspor",
+    "players": [
+      "haji-wright-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "aaron-mooy-1990",
+      "cameron-carter-vickers-1997",
+      "daizen-maeda-1997",
+      "josip-juranovic-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "lille-osc",
+    "players": [
+      "jonathan-david-2000",
+      "timothy-weah-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "norwich-city",
+    "players": [
+      "josh-sargent-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "new-york-city-fc",
+    "players": [
+      "sean-johnson-1989"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "borussia-monchengladbach",
+    "players": [
+      "joe-scally-2002",
+      "jonas-hofmann-1992",
+      "ko-itakura-1997",
+      "marcus-thuram-1997",
+      "nico-elvedi-1996",
+      "yann-sommer-1988"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "swansea-town",
+    "players": [
+      "ben-cabango-2000",
+      "joe-allen-1990",
+      "olivier-ntcham-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "ogc-nice",
+    "players": [
+      "aaron-ramsey-1990",
+      "kasper-schmeichel-1986"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "anass-zaroury-2000",
+      "connor-roberts-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "spezia-calcio",
+    "players": [
+      "ethan-ampadu-2000",
+      "jakub-kiwior-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "portsmouth",
+    "players": [
+      "joe-morrell-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "swindon-town",
+    "players": [
+      "jonny-williams-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "cardiff-city",
+    "players": [
+      "mark-harris-1998",
+      "rubin-colwill-2002"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "sorba-thomas-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "dundee-united",
+    "players": [
+      "aziz-behich-1990",
+      "dylan-levitt-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "players": [
+      "franco-armani-1986",
+      "nicolas-de-la-cruz-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "olympique-lyonnais",
+    "players": [
+      "karl-toko-ekambi-1992",
+      "nicolas-tagliafico-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "sevilla-fc",
+    "players": [
+      "alex-telles-1992",
+      "gonzalo-montiel-1997",
+      "kasper-dolberg-1997",
+      "marcos-acuna-1991",
+      "marko-dmitrovic-1992",
+      "nemanja-gudelj-1991",
+      "papu-gomez-1988",
+      "thomas-delaney-1991",
+      "yassine-bounou-1991",
+      "youssef-en-nesyri-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "alvaro-morata-1992",
+      "angel-correa-1995",
+      "antoine-griezmann-1991",
+      "axel-witsel-1989",
+      "ivo-grbic-1996",
+      "joao-felix-1999",
+      "jose-maria-gimenez-1995",
+      "koke-1992",
+      "marcos-llorente-1995",
+      "nahuel-molina-1998",
+      "rodrigo-de-paul-1994",
+      "yannick-carrasco-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "paris-saint-germain-fc",
+    "players": [
+      "achraf-hakimi-1998",
+      "carlos-soler-1997",
+      "danilo-pereira-1991",
+      "keylor-navas-1986",
+      "kylian-mbappe-1998",
+      "lionel-messi-1987",
+      "marquinhos-1994",
+      "neymar-1992",
+      "nuno-mendes-2002",
+      "pablo-sarabia-1992",
+      "vitinha-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "alexander-bah-1997",
+      "antonio-silva-2003",
+      "enzo-fernandez-2001",
+      "goncalo-ramos-2001",
+      "joao-mario-1993",
+      "nicolas-otamendi-1988"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "as-roma",
+    "players": [
+      "matias-vina-1997",
+      "nicola-zalewski-2002",
+      "paulo-dybala-1993",
+      "rui-patricio-1988"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "emiliano-martinez-1992",
+      "jan-bednarek-1996",
+      "leander-dendoncker-1995",
+      "matty-cash-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "club-america-mexico-city",
+    "players": [
+      "guillermo-ochoa-1985",
+      "henry-martin-1992",
+      "nestor-araujo-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "cf-monterrey",
+    "players": [
+      "cesar-montes-1997",
+      "hector-moreno-1988",
+      "jesus-gallardo-1994",
+      "luis-romo-1995",
+      "ramiro-funes-mori-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "us-cremonese",
+    "players": [
+      "johan-vasquez-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "hwang-hee-chan-1996",
+      "jose-sa-1993",
+      "matheus-nunes-1998",
+      "raul-jimenez-1991",
+      "ruben-neves-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "cd-guadalajara",
+    "players": [
+      "alexis-vega-1997",
+      "roberto-alvarado-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "houston-dynamo",
+    "players": [
+      "hector-herrera-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "ssc-napoli",
+    "players": [
+      "andre-frank-zambo-anguissa-1995",
+      "hirving-lozano-1995",
+      "kim-min-jae-1996",
+      "mathias-olivera-1997",
+      "piotr-zielinski-1994"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "legia-warszawa",
+    "players": [
+      "artur-jedrzejczyk-1987",
+      "filip-mladenovic-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "small-heath",
+    "players": [
+      "hannibal-mejbri-2003",
+      "krystian-bielik-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-shabab-riyadh",
+    "players": [
+      "grzegorz-krychowiak-1990",
+      "hassan-al-tambakti-1999",
+      "hattan-bahebri-1992",
+      "kim-seung-gyu-1990",
+      "nawaf-al-abed-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "pogon-szczecin",
+    "players": [
+      "kamil-grosicki-1988"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "bologna-fc-1909",
+    "players": [
+      "michel-aebischer-1997",
+      "ukasz-skorupski-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "vfl-wolfsburg",
+    "players": [
+      "jakub-kaminski-2002",
+      "jonas-wind-1999",
+      "koen-casteels-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "luka-jovic-1997",
+      "nikola-milenkovic-1997",
+      "sofyan-amrabat-1996",
+      "szymon-zurkowski-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "uc-sampdoria",
+    "players": [
+      "abdelhamid-sabiri-1996",
+      "bartosz-bereszynski-1992",
+      "filip-duricic-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-kobenhavn",
+    "players": [
+      "andreas-cornelius-1993",
+      "kamil-grabara-1999",
+      "mathew-ryan-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "rc-lens",
+    "players": [
+      "lois-openda-2000",
+      "przemysaw-frankowski-1995",
+      "salis-abdul-samed-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "lech-poznan",
+    "players": [
+      "micha-skoras-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-ahli-saudi-fc",
+    "players": [
+      "haitham-asiri-2001",
+      "mohammed-al-rubaie-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-nassr-fc",
+    "players": [
+      "abdulelah-al-amri-1997",
+      "abdullah-madu-1993",
+      "ali-al-hassan-1997",
+      "nawaf-al-aqidi-2000",
+      "sami-al-najei-1997",
+      "sultan-al-ghannam-1994",
+      "vincent-aboubakar-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-hilal-saudi-arabia",
+    "players": [
+      "abdulellah-al-malki-1994",
+      "abdullah-otayf-1992",
+      "ali-al-bulaihi-1989",
+      "mohamed-kanno-1994",
+      "mohammed-al-breik-1992",
+      "mohammed-al-owais-1991",
+      "nasser-al-dawsari-1998",
+      "saleh-al-shehri-1993",
+      "salem-al-dawsari-1991",
+      "salman-al-faraj-1989",
+      "saud-abdulhamid-1999",
+      "yasser-al-shahrani-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-fateh-sc",
+    "players": [
+      "firas-al-buraikan-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-ittihad-jeddah",
+    "players": [
+      "abderrazak-hamdallah-1990",
+      "abdulrahman-al-aboud-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "columbus-crew",
+    "players": [
+      "milos-degenek-1994"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "heart-of-midlothian",
+    "players": [
+      "cameron-devlin-1998",
+      "kye-rowles-1998",
+      "nathaniel-atkinson-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "melbourne-city-fc",
+    "players": [
+      "jamie-maclaren-1993",
+      "marco-tilio-2001",
+      "mathew-leckie-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "bailey-wright-1992",
+      "jewison-bennette-2004"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "hellas-verona-fbc",
+    "players": [
+      "ajdin-hrustic-1996",
+      "darko-lazovic-1990",
+      "ivan-ilic-2001",
+      "martin-hongla-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "sydney-fc",
+    "players": [
+      "andrew-redmayne-1989"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "riley-mcgree-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "central-coast-mariners",
+    "players": [
+      "danny-vukovic-1985",
+      "garang-kuol-2004",
+      "jason-cummings-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "stoke",
+    "players": [
+      "harry-souttar-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-st-pauli",
+    "players": [
+      "jackson-irvine-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "adelaide-united",
+    "players": [
+      "craig-goodwin-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "odense-boldklub",
+    "players": [
+      "issam-jebali-1991",
+      "joel-king-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "st-mirren",
+    "players": [
+      "keanu-baccus-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "crystal-palace",
+    "players": [
+      "joachim-andersen-1996",
+      "jordan-ayew-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "galatasaray-sk",
+    "players": [
+      "dries-mertens-1987",
+      "fernando-muslera-1986",
+      "haris-seferovic-1992",
+      "lucas-torreira-1996",
+      "victor-nelsson-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "rcd-espanyol",
+    "players": [
+      "martin-braithwaite-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "hertha-bsc",
+    "players": [
+      "oliver-christensen-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "trabzonspor",
+    "players": [
+      "jens-stryger-larsen-1991",
+      "maxi-gomez-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "brondby-if",
+    "players": [
+      "anis-ben-slimane-2001",
+      "daniel-wass-1989"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "tsg-hoffenheim",
+    "players": [
+      "andrej-kramaric-1991",
+      "robert-skov-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "eintracht-frankfurt",
+    "players": [
+      "daichi-kamada-1996",
+      "djibril-sow-1997",
+      "jesper-lindstrm-2000",
+      "kevin-trapp-1990",
+      "kristijan-jakic-1997",
+      "mario-gotze-1992",
+      "randal-kolo-muani-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "antonio-rudiger-1993",
+      "aurelien-tchouameni-2000",
+      "dani-carvajal-1992",
+      "eden-hazard-1991",
+      "eder-militao-1998",
+      "eduardo-camavinga-2002",
+      "federico-valverde-1998",
+      "karim-benzema-1987",
+      "luka-modric-1985",
+      "marco-asensio-1996",
+      "rodrygo-2001",
+      "thibaut-courtois-1992",
+      "vinicius-junior-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "etoile-sportive-du-sahel",
+    "players": [
+      "aymen-mathlouthi-1984"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "kuwait-sc",
+    "players": [
+      "bilel-ifa-1990",
+      "taha-yassine-khenissi-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-lorient",
+    "players": [
+      "montassar-talbi-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "esperance-de-tunis",
+    "players": [
+      "ghailene-chaalali-1994",
+      "mohamed-ali-ben-romdhane-1999",
+      "yassine-meriah-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "club-africain",
+    "players": [
+      "mouez-hassen-1995",
+      "nader-ghandri-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "montpellier-hsc",
+    "players": [
+      "jonas-omlin-1994",
+      "wahbi-khazri-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-ahly",
+    "players": [
+      "ali-maaloul-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "ferencvarosi-tc",
+    "players": [
+      "aissa-laidouni-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "cs-sfaxien",
+    "players": [
+      "aymen-dahmen-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "1-fc-koeln",
+    "players": [
+      "ellyes-skhiri-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "zamalek-sc",
+    "players": [
+      "seifeddine-jaziri-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-luzern",
+    "players": [
+      "ardon-jashari-2002",
+      "mohamed-drager-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-ettifaq-club",
+    "players": [
+      "naim-sliti-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "sm-caen",
+    "players": [
+      "ali-abdi-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "cs-cartagines",
+    "players": [
+      "daniel-chacon-2001"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "millonarios",
+    "players": [
+      "juan-pablo-vargas-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "cs-herediano",
+    "players": [
+      "anthony-contreras-2000",
+      "douglas-lopez-1998",
+      "esteban-alvarado-1989",
+      "gerson-torres-1997",
+      "keysher-fuller-1994",
+      "yeltsin-tejeda-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "la-alajuelense",
+    "players": [
+      "bryan-ruiz-1985",
+      "celso-borges-1988",
+      "johan-venegas-1988"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-wehda-mecca",
+    "players": [
+      "munir-mohamedi-1989",
+      "oscar-duarte-1989"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "real-salt-lake",
+    "players": [
+      "bryan-oviedo-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "deportivo-saprissa",
+    "players": [
+      "alvaro-zamora-2002",
+      "kendall-waston-1988",
+      "youstin-salas-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "konyaspor",
+    "players": [
+      "francisco-calvo-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "sc-freiburg",
+    "players": [
+      "christian-gunter-1993",
+      "daniel-kofi-kyereh-1996",
+      "jeong-woo-yeong-1999",
+      "matthias-ginter-1994",
+      "ritsu-doan-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "werder-bremen",
+    "players": [
+      "milos-veljkovic-1995",
+      "niclas-fullkrug-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "southampton",
+    "players": [
+      "armel-bella-kotchap-2001",
+      "mohammed-salisu-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "rc-strasbourg",
+    "players": [
+      "alexander-djiku-1994",
+      "eiji-kawashima-1983"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "kawasaki-frontale",
+    "players": [
+      "miki-yamane-1993",
+      "shogo-taniguchi-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-tokyo",
+    "players": [
+      "yuto-nagatomo-1986"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "vfb-stuttgart",
+    "players": [
+      "borna-sosa-1998",
+      "hiroki-ito-1999",
+      "wataru-endo-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "cd-leganes",
+    "players": [
+      "gaku-shibasaki-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "real-sociedad",
+    "players": [
+      "takefusa-kubo-2001"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "shimizu-s-pulse",
+    "players": [
+      "shuichi-gonda-1989"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "sporting-clube-de-portugal",
+    "players": [
+      "abdul-fatawu-issahaku-2004",
+      "hidemasa-morita-1995",
+      "manuel-ugarte-2001",
+      "sebastian-coates-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "stade-de-reims",
+    "players": [
+      "junya-ito-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fortuna-duesseldorf",
+    "players": [
+      "ao-tanaka-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "vfl-bochum",
+    "players": [
+      "takuma-asano-1994"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "urawa-red-diamonds",
+    "players": [
+      "hiroki-sakai-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "shonan-bellmare",
+    "players": [
+      "shuto-machino-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "cercle-brugge",
+    "players": [
+      "ayase-ueda-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "maya-yoshida-1988"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "sint-truidense-vv",
+    "players": [
+      "daniel-schmidt-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "nagoya-grampus-eight",
+    "players": [
+      "yuki-soma-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "athletic-club-bilbao",
+    "players": [
+      "inaki-williams-1994",
+      "nico-williams-2002",
+      "unai-simon-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "minnesota-united-fc",
+    "players": [
+      "dayne-st-clair-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "vancouver-whitecaps-nasl",
+    "players": [
+      "lucas-cavallini-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "toronto-fc",
+    "players": [
+      "jonathan-osorio-1992",
+      "mark-anthony-kaye-1994",
+      "richie-laryea-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "red-star-belgrade",
+    "players": [
+      "milan-borjan-1987",
+      "osman-bukari-1998",
+      "strahinja-erakovic-2001"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-basel",
+    "players": [
+      "fabian-frei-1989",
+      "liam-millar-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "st-johnstone",
+    "players": [
+      "david-wotherspoon-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "borna-barisic-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "us-sassuolo-calcio",
+    "players": [
+      "martin-erlic-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-zenit-saint-petersburg",
+    "players": [
+      "dejan-lovren-1989"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "torino-fc",
+    "players": [
+      "nemanja-radonjic-1996",
+      "nikola-vlasic-1997",
+      "ricardo-rodriguez-1992",
+      "sasa-lukic-1996",
+      "vanja-milinkovic-savic-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "hajduk-split",
+    "players": [
+      "marko-livaja-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "ca-osasuna",
+    "players": [
+      "abde-ezzalzouli-2001",
+      "ante-budimir-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "nk-osijek",
+    "players": [
+      "ivica-ivusic-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-red-bull-salzburg",
+    "players": [
+      "luka-sucic-2002",
+      "noah-okafor-2000",
+      "philipp-kohn-1998",
+      "strahinja-pavlovic-2001"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "angers-sco",
+    "players": [
+      "azzedine-ounahi-2000",
+      "sofiane-boufal-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "toulouse-fc",
+    "players": [
+      "zakaria-aboukhlal-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "standard-liege",
+    "players": [
+      "selim-amallah-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "stade-brestois-29",
+    "players": [
+      "achraf-dari-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "ssc-bari",
+    "players": [
+      "walid-cheddira-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "wydad-ac",
+    "players": [
+      "ahmed-reda-tagnaouti-1996",
+      "yahia-attiyat-allah-1995",
+      "yahya-jabrane-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "qatar-sc",
+    "players": [
+      "badr-benoun-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "palestra-italia-sao-paulo",
+    "players": [
+      "weverton-1987"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "pumas-unam",
+    "players": [
+      "dani-alves-1983"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "aris-thessaloniki",
+    "players": [
+      "nicolas-nkoulou-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "hannover-96",
+    "players": [
+      "gael-ondoua-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "dynamo-moscow",
+    "players": [
+      "moumi-ngamaleu-1994"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "young-boys-bern",
+    "players": [
+      "christian-fassnacht-1993",
+      "fabian-rieder-2002",
+      "jean-pierre-nsame-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "shanghai-shenhua",
+    "players": [
+      "christian-bassogog-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "kv-mechelen",
+    "players": [
+      "samuel-gouet-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "al-taee-fc",
+    "players": [
+      "collins-fai-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-nantes",
+    "players": [
+      "jean-charles-castelletto-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "udinese-calcio",
+    "players": [
+      "enzo-ebosse-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "coton-sport-garoua",
+    "players": [
+      "souaibou-marou-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "getafe-cf",
+    "players": [
+      "nemanja-maksimovic-1995",
+      "stefan-mitrovic-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "rcd-mallorca",
+    "players": [
+      "lee-kang-in-2001",
+      "predrag-rajkovic-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "paok-thessaloniki",
+    "players": [
+      "andrija-zivkovic-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "ud-almeria",
+    "players": [
+      "sran-babic-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "sc-braga",
+    "players": [
+      "ricardo-horta-1994",
+      "uros-racic-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "lazio",
+    "players": [
+      "matias-vecino-1991",
+      "sergej-milinkovic-savic-1995"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "1-fsv-mainz-05",
+    "players": [
+      "edimilson-fernandes-1996",
+      "lee-jae-sung-1992",
+      "silvan-widmer-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-lugano",
+    "players": [
+      "renato-steffen-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "chicago-fire-mls",
+    "players": [
+      "xherdan-shaqiri-1991"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-st-gallen",
+    "players": [
+      "lawrence-ati-zigi-1996"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "kaa-gent",
+    "players": [
+      "elisha-owusu-1997"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "asante-kotoko-sc",
+    "players": [
+      "ibrahim-danlad-2002"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "accra-hearts-of-oak-sc",
+    "players": [
+      "daniel-afriyie-2001"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "aj-auxerre",
+    "players": [
+      "gideon-mensah-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "bristol-city",
+    "players": [
+      "antoine-semenyo-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "fc-seoul",
+    "players": [
+      "na-sang-ho-1996",
+      "yoon-jong-gyu-1998"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "jeonbuk-hyundai-motors",
+    "players": [
+      "cho-gue-sung-1998",
+      "kim-jin-su-1992",
+      "kim-moon-hwan-1995",
+      "paik-seung-ho-1997",
+      "song-bum-keun-1997",
+      "song-min-kyu-1999"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "shandong-taishan",
+    "players": [
+      "son-jun-ho-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "ulsan-hyundai-horang-i",
+    "players": [
+      "jo-hyeon-woo-1991",
+      "kim-tae-hwan-1989",
+      "kim-young-gwon-1990"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "gamba-osaka",
+    "players": [
+      "kwon-kyung-won-1992"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "gimcheon-sangmu",
+    "players": [
+      "kwon-chang-hoon-1994"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "velez-sarsfield",
+    "players": [
+      "diego-godin-1986"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "nacional-uruguay",
+    "players": [
+      "jose-luis-rodriguez-1997",
+      "luis-suarez-1987",
+      "sergio-rochet-1993"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "club-atletico-independiente",
+    "players": [
+      "sebastian-sosa-1986"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "orlando-city-sc",
+    "players": [
+      "facundo-torres-2000"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
+  },
+  {
+    "club": "la-galaxy",
+    "players": [
+      "martin-caceres-1987"
+    ],
+    "notes": "R-310: men of the 2022 FIFA World Cup squads (26 per team) whose printed club is this club, as the squads page prints them (club as at the tournament); calendar-year season 2022; not a full club squad."
   }
 ]

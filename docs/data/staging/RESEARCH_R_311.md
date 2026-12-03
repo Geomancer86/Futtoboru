@@ -25,3 +25,19 @@ Every page read through the fetch tool (en.wikipedia.org only; a small model sum
 1. A-League 2018-19 to 2021-22 with grand finals; CONCACAF Champions League 2019-22 early rounds; Liga MX Guard1anes 2021 and Clausura 2022 liguillas (dedicated final articles).
 2. Wikidata births for the Olympic final XIs and the AFC/CAF/CONCACAF finals' men; club pages (en + es) for Wuhan Three Towns, Wydad AC, Seattle Sounders and other new champions.
 3. Saudi, Israeli and CSL cup finals; Olympic tournament squads of the other medallists (Mexico, Japan).
+
+## Fold (R-311, 2026-12-03)
+- `incoming/R-311/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 366 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 26 new, 0 identical, 10 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `gabriel-menino-2000` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bruno-guimaraes-1997` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `richarlison-1997` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `antony-2000` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `reinier-2002` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gabriel-martinelli-2001` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `unai-simon-1997` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `carlos-soler-1997` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `pedri-2002` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dani-olmo-1998` differs from the top-level record (top-level kept, sources/notes merged)
