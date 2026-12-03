@@ -9372,9 +9372,20 @@
     "origin": "other",
     "country": "norway",
     "sources": [
-      "https://en.wikipedia.org/wiki/Odds_Ballklubb"
+      "https://en.wikipedia.org/wiki/Odds_Ballklubb",
+      "https://en.wikipedia.org/wiki/Odds_BK"
     ],
-    "notes": "R-124: Skien club; the page gives 31 March 1894 as the founding date of the football department. Norwegian Cup winners 1903, 1904, 1905, 1906, 1913, 1915, 1919, 1922, 1924, 1926 and 1931 (the page lists none for 1900 or 1934). Home today Skagerak Arena (12,000); the 1930s ground is not on the page."
+    "notes": "R-124: Skien club; the page gives 31 March 1894 as the founding date of the football department. Norwegian Cup winners 1903, 1904, 1905, 1906, 1913, 1915, 1919, 1922, 1924, 1926 and 1931 (the page lists none for 1900 or 1934). Home today Skagerak Arena (12,000); the 1930s ground is not on the page.",
+    "nameHistory": [
+      {
+        "name": "Odd Grenland",
+        "from": 1994,
+        "to": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Odds_BK"
+        ]
+      }
+    ]
   },
   {
     "id": "pogon-lwow",
@@ -43217,5 +43228,1400 @@
       "https://en.wikipedia.org/wiki/Red_Bull_Bragantino"
     ],
     "notes": "R-346: the English Wikipedia page gives the founding as 1 January 2020 and treats the rebrand of Clube Atlético Bragantino (founded 8 January 1928, staged as clube-atletico-bragantino) as 'de facto becoming a new club' (hatnote: the club created by Red Bull in 2020). Red Bull GmbH took over the football assets in April 2019; the 2019 Série B side still played as Bragantino. Colours red and white since 2020 (black and white before). The page gives two grounds (Estádio Nabi Abi Chedid, 21,210; infobox Estádio Cícero de Souza Marques, 12,000) without reconciling them, so no ground is staged."
+  },
+  {
+    "id": "fc-dila-gori",
+    "name": "Dila Gori",
+    "fullName": "Football Club Dila Gori",
+    "country": "georgia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Dila_Gori"
+    ],
+    "founded": 1949,
+    "notes": "R-345: Gori; founded 1949 (day not printed); known as Dinamo Gori until 1961 (start year not printed). Ground Tengiz Burjanadze Stadium, capacity 5,000, opening not printed. Erovnuli Liga champions 2014-15, runners-up 2012-13 and 2025; Georgian Cup 2011-12 and 2025; Super Cup 2025. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-dinamo-batumi",
+    "name": "Dinamo Batumi",
+    "fullName": "Football Club Dinamo Batumi",
+    "country": "georgia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Dinamo_Batumi"
+    ],
+    "founded": 1923,
+    "nameHistory": [
+      {
+        "name": "FC Batumi",
+        "from": 1990,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Dinamo_Batumi"
+        ]
+      }
+    ],
+    "notes": "R-345: Batumi, Adjara; founded 30 November 1923; named FC Batumi in 1990 and reverted in 1994. Ground Batumi Arena, capacity 20,000, opened with a ceremony on 27 October 2020 (the page also calls it Batumi Stadium). Erovnuli Liga champions 2021 and 2023; Georgian Cup 1997-98; Super Cup 1997-98 and 2022; relegated after 2007-08 and again after a 2017 play-off, won Liga 2 in 2018. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-gagra",
+    "name": "Gagra",
+    "fullName": "Football Club Gagra",
+    "country": "georgia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Gagra"
+    ],
+    "founded": 2004,
+    "notes": "R-345: Tbilisi club with origins in Gagra, Abkhazia; founded 2004 (the page also lists 2006 without explaining). Ground David Petriashvili Arena in Tbilisi, capacity 2,500, opening not printed. Liga 2 winners 2007-08 and 2010-11; Georgian Cup 2010-11 and 2020; returned to the top flight in 2021 after ten years away. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-gareji-sagarejo",
+    "name": "Gareji",
+    "fullName": "FC Gareji 1960",
+    "country": "georgia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Gareji_Sagarejo"
+    ],
+    "founded": 1960,
+    "notes": "R-345: Sagarejo; page gives FC Gareji 1960 and the title FC Gareji Sagarejo; founded 1960. Ground Central Stadium, Sagarejo, capacity 2,000, opening not printed (major reconstruction in 2018). Liga 3 winners 2020, Liga 2 winners 2024; first top-flight season 2025, played at the Mikheil Meskhi Stadium in Tbilisi, relegated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-kolkheti-1913-poti",
+    "name": "Kolkheti-1913",
+    "fullName": "FC Kolkheti 1913",
+    "country": "georgia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Kolkheti-1913_Poti"
+    ],
+    "founded": 1913,
+    "notes": "R-345: Poti; founded 1913 (day not printed); called Kolkhida (Colchis) in the Soviet era until the early 1960s (years not printed). Ground Fazisi Stadium, capacity 6,000, built 1961, football back there in October 2019 after reconstruction. Georgian Soviet Championship 1978 and 1988; Umaglesi Liga runners-up 1993-94 and 1996-97; Liga 2 winners 2023; relegated again in 2025. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-samgurali-tskaltubo",
+    "name": "Samgurali Tskaltubo",
+    "fullName": "Football Club Samgurali Tskaltubo",
+    "country": "georgia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Samgurali_Tskaltubo"
+    ],
+    "founded": 1945,
+    "nameHistory": [
+      {
+        "name": "FC Medic",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Samgurali_Tskaltubo"
+        ]
+      },
+      {
+        "name": "Shadrevani 83",
+        "from": 1983,
+        "to": 1990,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FC_Samgurali_Tskaltubo"
+        ]
+      }
+    ],
+    "notes": "R-345: Tskaltubo; founded 1945 as FC Medic (end year not printed); Shadrevani 83 in 1983-1990; the year of the present name is not printed. Ground 26 May Stadium, capacity 3,500, opening not printed. Georgian Soviet Championship 1983, 1985, 1989; Liga 2 champion 1996; club dissolved 2005-2009; returned to the top flight in 2020 after eighteen years. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-telavi",
+    "name": "Telavi",
+    "fullName": "Football Club Telavi",
+    "country": "georgia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Telavi"
+    ],
+    "founded": 2016,
+    "notes": "R-345: Telavi, Kakheti; founded 19 July 2016. Ground Givi Chokheli Stadium (Municipal Stadium), capacity 12,000, opening not printed. Promoted to Liga 2 in 2017 and to the Erovnuli Liga in 2019 after beating Rustavi in the play-offs; relegated after finishing 8th in 2025. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ums-afturelding",
+    "name": "Afturelding",
+    "fullName": "Ungmennafélagið Afturelding",
+    "country": "iceland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Afturelding"
+    ],
+    "founded": 1909,
+    "notes": "R-345: Mosfellsbær; founded 11 April 1909. Ground Varmárvöllur, capacity 2,500, opening not printed. 2. deild winners 2018; promoted to the first division in 2008 and relegated in 2009; finished 12th of 12 in the 2025 Besta deild karla and was relegated. The page also covers other sports. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fh-hafnarfjordur",
+    "name": "FH",
+    "fullName": "Fimleikafélag Hafnarfjarðar",
+    "country": "iceland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fimleikafélag_Hafnarfjarðar"
+    ],
+    "founded": 1929,
+    "notes": "R-345: Hafnarfjörður; founded 15 October 1929 as a gymnastics club (the page covers all sports; football ground, capacity and men's honours not printed). The women won the league in 1972, 1974, 1975 and 1976. The page says the men have been a dominant power in Icelandic football since the early 2000s. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ka-akureyri",
+    "name": "KA",
+    "fullName": "Knattspyrnufélag Akureyrar",
+    "country": "iceland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Knattspyrnufélag_Akureyrar"
+    ],
+    "founded": 1928,
+    "notes": "R-345: Akureyri; founded 8 January 1928. Ground KA-Völlur (the page also names Greifavöllurinn and the former Akureyrarvöllur); capacity not printed. Icelandic champions 1989 (first title); Icelandic Cup 2024; Super Cup 1990; European Cup 1990-91; relegated from the Besta deild in 2026 (11th of 12, per the infobox). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ums-stjarnan",
+    "name": "Stjarnan",
+    "fullName": "Ungmennafélagið Stjarnan",
+    "country": "iceland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stjarnan"
+    ],
+    "founded": 1960,
+    "notes": "R-345: Garðabær; founded 30 October 1960 by Rev. Bragi Friðriksson and Vilberg Júlíusson; football ground and capacity not printed. Men won their first Úrvalsdeild title in 2014, unbeaten, equalling the 52-point record; women won the league in 2011 and 2013 and the Women's Cup in 2012. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "vestri-isafjordur",
+    "name": "Vestri",
+    "fullName": "Íþróttafélagið Vestri",
+    "country": "iceland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vestri_(football_club)"
+    ],
+    "founded": 1986,
+    "nameHistory": [
+      {
+        "name": "Badmintonfélag Ísafjarðar",
+        "from": 1986,
+        "to": 1988,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vestri_(football_club)"
+        ]
+      },
+      {
+        "name": "BÍ'88",
+        "from": 1988,
+        "to": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vestri_(football_club)"
+        ]
+      },
+      {
+        "name": "BÍ/Bolungarvík",
+        "from": 2006,
+        "to": 2016,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Vestri_(football_club)"
+        ]
+      }
+    ],
+    "notes": "R-345: Ísafjörður; football section founded 1986 under Badmintonfélag Ísafjarðar, BÍ'88 from 1988, BÍ/Bolungarvík from 2006, Vestri from the 2016 merger. Ground Kerecisvöllurinn (Torfnesvöllur), capacity 1,596, opening not printed. Withdrew in 1996 for money reasons; first place in the Besta deild by play-off win on 30 September 2023; Icelandic Cup final won 1-0 against Valur on 22 August 2025. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ia-akranes",
+    "name": "ÍA",
+    "fullName": "Íþróttabandalag Akraness",
+    "country": "iceland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ÍA_Akranes"
+    ],
+    "founded": 1946,
+    "notes": "R-345: Akranes; founded 1946 (day not printed). Ground Akranesvöllur, capacity 6,000 (852 seated), opening not printed. 18 Icelandic championships, the last in 2001; 9 Icelandic Cups (1978 to 2003); Division One 2011, 2018, 2023; 4th of 12 in the Besta deild in 2026; a 5-2 aggregate win over Omonia in the 1975-76 European Cup. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ibv-vestmannaeyjar",
+    "name": "ÍBV",
+    "fullName": "Íþróttabandalag Vestmannaeyja",
+    "country": "iceland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ÍBV"
+    ],
+    "founded": 1903,
+    "nameHistory": [
+      {
+        "name": "Knattspyrnufélag Vestmannaeyja",
+        "from": 1903,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/ÍBV"
+        ]
+      }
+    ],
+    "notes": "R-345: Vestmannaeyjar; the page treats the multi-sport body (football ground and capacity not printed); founded 1903 as Knattspyrnufélag Vestmannaeyja (KV), ÍBV from 1945. Men won the Icelandic championship in 1979, 1997 and 1998; women the Women's Cup in 2004 and 2017. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "nk-bravo",
+    "name": "Bravo",
+    "fullName": "Nogometni klub Bravo",
+    "country": "slovenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Bravo"
+    ],
+    "founded": 2006,
+    "notes": "R-345: Ljubljana; founded 2006 (day not printed). Ground Stožice Stadium, capacity 16,038, opening not printed. Slovenian Second League winners 2018-19; Slovenian Cup runners-up 2021-22; 2024-25 Conference League: beat Connah's Quay Nomads 2-1 on aggregate, lost 2-3 to Zrinjski Mostar. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "nk-primorje-ajdovscina",
+    "name": "Primorje",
+    "fullName": "Nogometni klub Primorje Ajdovščina",
+    "country": "slovenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Primorje"
+    ],
+    "founded": 1924,
+    "notes": "R-345: Ajdovščina; founded 1924 (day not printed). Ground Ajdovščina City Stadium, capacity 1,630, renovated 2009-10 and reopened September 2010. 18 seasons in the Slovenian First League; PrvaLiga runners-up 1996-97 and 2001-02; Cup runners-up 1995-96, 1996-97, 1997-98; Second League winners 2009-10; dissolved in 2011 after being denied a licence, a successor club formed in June 2011. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "nk-radomlje",
+    "name": "Radomlje",
+    "fullName": "Nogometni klub Radomlje",
+    "country": "slovenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Radomlje"
+    ],
+    "founded": 1972,
+    "notes": "R-345: Radomlje; legally founded 1972 by local workers (an informal club existed from 1934). Ground Domžale Sports Park, capacity 3,100, opening not printed. Second League 2015-16 and 2020-21; first PrvaLiga season 2014-15; 6th of 10 in the 2025-26 PrvaLiga. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fc-van",
+    "name": "Van",
+    "fullName": "Football Club Van",
+    "country": "armenia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Van"
+    ],
+    "founded": 2019,
+    "notes": "R-345: Charentsavan, Kotayk Province; founded 31 May 2019 by Oleg Ghukasov. Ground Charentsavan City Stadium, capacity 5,000, opening not printed. Won the 2019-20 Armenian First League and received a Premier League licence for 2020-21 (announced 30 July 2020). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "karvan-yevlakh",
+    "name": "Karvan",
+    "fullName": "Karvan İdman Klubu",
+    "country": "azerbaijan",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karvan_FK"
+    ],
+    "founded": 1990,
+    "nameHistory": [
+      {
+        "name": "FC Avtomobilchi",
+        "from": 1990,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Karvan_FK"
+        ]
+      },
+      {
+        "name": "FK Karvan",
+        "from": 2004,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Karvan_FK"
+        ]
+      },
+      {
+        "name": "FK Karvan-Yevlakh",
+        "from": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Karvan_FK"
+        ]
+      }
+    ],
+    "notes": "R-345: Yevlakh; founded 1990 as FC Avtomobilchi, FK Karvan from 2004, FK Karvan-Yevlakh from 2022. Ground Yevlakh Stadium, capacity 5,000, opening not printed. 3rd in 2004-05 and 2nd in 2005-06 of the Top League; Cup runners-up 2005-06; Intertoto Cup 2005; UEFA Cup second qualifying round 2006-07; dissolved 2012 and 2014 (reformed 2013); promoted in 2025 and relegated in 2025-26 (12th of 12). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sc-wiener-neustadt",
+    "name": "Wiener Neustadt",
+    "fullName": "1. Wiener Neustädter Sportclub",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SC_Wiener_Neustadt"
+    ],
+    "founded": 2008,
+    "notes": "R-345: Wiener Neustadt; founded 2008 (day not printed); the page says that in late 2008 the club decided to merge with FC Magna, which won the 2008 First League and was renamed SC Magna Wiener Neustadt on 1 July 2009 (the page does not say which later changes belong to this club). Ground Wiener Neustadt Arena, capacity 4,000, opening not printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sv-groedig",
+    "name": "Grödig",
+    "fullName": "Sportverein Grödig",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SV_Grödig"
+    ],
+    "founded": 1948,
+    "nameHistory": [
+      {
+        "name": "Union Sportklub Grödig",
+        "from": 1948,
+        "to": 1955,
+        "sources": [
+          "https://en.wikipedia.org/wiki/SV_Grödig"
+        ]
+      }
+    ],
+    "notes": "R-345: Grödig; founded 20 March 1948 as Union Sportklub Grödig until 4 September 1955. Ground THE GOLDBERG Stadium (linked as Untersberg-Arena), capacity 4,132, opening not printed. First League champions 2012-13 (3 May 2013); third in the 2013-14 Bundesliga, Europa League 2014-15; relegated in 2015-16, declined the First League licence; relegated to the Salzburger Liga after 2022-23; won it in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kapfenberger-sv",
+    "name": "Kapfenberger SV",
+    "fullName": "Kapfenberger Sportvereinigung 1919",
+    "country": "austria",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kapfenberger_SV"
+    ],
+    "founded": 1919,
+    "nameHistory": [
+      {
+        "name": "Kapfenberger SC",
+        "from": 1919,
+        "to": 1947,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kapfenberger_SV"
+        ]
+      }
+    ],
+    "notes": "R-345: Kapfenberg, Styria; founded 14 September 1919 as Kapfenberger SC, renamed Kapfenberger SV in 1947. Ground Franz Fekete Stadium, capacity 9,640, opening not printed. Won the 2007-08 First League and went up to the Bundesliga. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "pas-giannina",
+    "name": "PAS Giannina",
+    "fullName": "Panipirotikós Athlitikós Síllogos Giánnina",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PAS_Giannina_F.C."
+    ],
+    "founded": 1966,
+    "notes": "R-345: Ioannina; founded 8 July 1966 (predecessors AO Ioanninon, formed 1962, and PAS Averof). Ground Zosimades Stadium, capacity 7,652 (infobox) or 7,500 seats (stadium section), opening not printed. Second Division champions 1973-74, 1984-85, 2001-02, 2019-20; Third Division 1997-98; Balkans Cup runners-up 1993-94; Cup semi-finals 2006-07, 2009-10, 2020-21; relegated 2002-03 after a 90-point penalty and again in 2023-24 and 2025-26. Page read to 100,000 of 270,894 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "pas-lamia-1964",
+    "name": "Lamia",
+    "fullName": "PAS Lamia 1964",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/PAS_Lamia_1964"
+    ],
+    "founded": 1964,
+    "nameHistory": [
+      {
+        "name": "A.S. Lamia",
+        "from": 1964,
+        "to": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/PAS_Lamia_1964"
+        ]
+      }
+    ],
+    "notes": "R-345: Lamia; founded 1 June 1964 as A.S. Lamia (years of the name not printed), merged with Agrotis Leanokladi in 2012 and renamed PAS Lamia 1964. Ground Lamia Municipal Stadium, capacity 5,500, opened 1952. Gamma Ethniki 1972-73 and 2013-14; first Super League season 2016-17; finished last and relegated in 2024-25, then moved to Gamma Ethniki for financial reasons; Cup semi-finals 2018-19, 2021-22, 2022-23. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "platanias-fc",
+    "name": "Platanias",
+    "fullName": "Athlitikós Ómilos Plataniá Chaníon",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Platanias_F.C."
+    ],
+    "founded": 1931,
+    "notes": "R-345: Platanias, Chania, Crete; founded 15 March 1931 by Antonis Varouxakis; re-established 1958 and restored 1975. Ground Perivolia Municipal Stadium (Chania), capacity 4,527, opening not printed; the Maleme ground also used. Delta Ethniki 2008-09; first top-flight season 2012-13; relegated 2017-18; declared bankrupt and dissolved in 2020; two promotions in 2023-24 and 2024-25 after the revival. Page read to 100,000 of 128,440 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ao-kerkyra",
+    "name": "Kerkyra",
+    "fullName": "Athlitikos Omilos Kerkyra",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A.O._Kerkyra"
+    ],
+    "founded": 1968,
+    "nameHistory": [
+      {
+        "name": "Kerkyraikos F.C.",
+        "from": 1967,
+        "to": 1968,
+        "sources": [
+          "https://en.wikipedia.org/wiki/A.O._Kerkyra"
+        ]
+      }
+    ],
+    "notes": "R-345: Corfu; founded 1968 (the page also says formed in 1967) as A.O. Kerkyra after Kerkyraikos F.C. of 1967. Ground Kerkyra Stadium, capacity 2,685, opened 1961 (the page elsewhere gives 1955). Second Division 2003-04, Third Division 2001-02; top flight 2004-05, 2006-07, 2010-11 to 2012-13; ceased after a merger with A.O. Kassiopi (year not printed) and was revived by a court decision on 12 March 2020. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "veria-fc",
+    "name": "Veria",
+    "fullName": "Veria Football Club",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Veria_F.C."
+    ],
+    "founded": 1960,
+    "nameHistory": [
+      {
+        "name": "Veria NFC",
+        "from": 2018,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Veria_F.C."
+        ]
+      }
+    ],
+    "notes": "R-345: Veria, Imathia; founded 12 September 1960 by a merger of Hermes and Vermion (first named G.A.S. Veria); Veria NFC from 2018 after the dissolution. Ground Veria Stadium, capacity 7,000, opened 1925. Second Division 1966, 1970, 1977; Third Division 2005, 2010, 2021; Cup quarter-finals 1977-78 and 2012-13; relegated from the Super League in 2017. Page read to 100,000 of 239,285 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ael-kalloni",
+    "name": "AEL Kalloni",
+    "fullName": "Athlitikí Énosi Lekanopediou Kallonís",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AEL_Kalloni_F.C."
+    ],
+    "founded": 1994,
+    "notes": "R-345: Kalloni, Lesbos; founded 15 May 1994 by the merger of Arisvaios Kalloni (1954) and Apollon Dafia (1969). Ground Mytilene Municipal Stadium, capacity 3,000, opening not printed (earlier Kostas Kenteris Stadium in Kalloni, built 2002). Delta Ethniki 2009-10; first Super League season 2013-14 (12th); relegated 2015-16; relegated again in 2016-17; dissolved in 2017. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "panserraikos-fc",
+    "name": "Panserraikos",
+    "fullName": "Panserraikos Football Club",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panserraikos_F.C."
+    ],
+    "founded": 1964,
+    "notes": "R-345: Serres; formed in 1964 by merging Apollon and Iraklis (the page tags also say 1946, a conflict). Ground Serres Municipal Stadium, capacity 9,500, built 1926 (opening date not printed). Second Division champions 1964-65, 1971-72, 1979-80, 2007-08, 2022-23; Third Division 1993-94, 2014-15; Greek Cup semi-final in 2009 after beating Panathinaikos 3-2 on 4 March 2009; relegated to the amateur third tier in 2012-13; last of 14 in the 2025-26 Super League and relegated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "panthrakikos-fc",
+    "name": "Panthrakikos",
+    "fullName": "Athlitikós Podosfairikós Sýllogos Panthrakikós",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Panthrakikos_F.C."
+    ],
+    "founded": 1964,
+    "notes": "R-345: Komotini, Thrace; founded 1963 (infobox) or 1964 (text), from the merger of Athlitiki Enosis Komotini (1936) and Orpheus Komotini (1948); Panthrakikos Xylagani 1996-1998. Ground Komotini Municipal Stadium, capacity 6,198, built 1923 (club there since 1963). Football League champions 2011-12; first Super League season 2008-09 (11th); withdrew from the Football League on 25 January 2017; Gamma Ethniki Group 1 winners and promoted to Super League 2 in 2025-26. Page read to 100,000 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ergotelis-fc",
+    "name": "Ergotelis",
+    "fullName": "Gymnastikós Sýllogos «Ó Ergotélis» Iraklíou Krítis",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ergotelis_F.C."
+    ],
+    "founded": 1929,
+    "notes": "R-345: Heraklion, Crete; founded 7 August 1929 as Athlitiki Enosis O Ergotelis. Grounds conflict on the page: infobox Gazi Municipal Ground (700); Pankritio Stadium 2004-2022 (26,240 in the stadium table); Nikos Kazantzakis (Martinengo) Stadium from 2022 (about 1,000, built 1946). Beta Ethniki 2005-06; promoted to the top flight 30 May 2004; best Super League finish 7th in 2013-14; withdrew 19 January 2016; Gamma Ethniki 2016-17; withdrew from the national leagues on 29 September 2022; won the Heraklion FCA Championship in 2025-26. Page read to 100,000 of 180,394 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "niki-volos-fc",
+    "name": "Niki Volos",
+    "fullName": "Gymnastikos Syllogos Volou \"Niki\"",
+    "country": "greece",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Niki_Volos_F.C."
+    ],
+    "founded": 1924,
+    "notes": "R-345: Volos, Magnesia; founded 19 August 1924 as Gymnastikos Syllogos Prosfygon Volou, \"Niki\" from 1926. Ground Pantelis Magoulas Stadium, capacity 2,500, opening not printed. First Division 1961-66; Greek Cup semi-finals 1947 and 1965; Amateur Cup 1976; Football League champion 2013-14; promoted 2014 and withdrew from the Super League in 2014-15; finished 2nd in Super League 2 in 2025-26. The page never mentions Volos NFC, so no id is shared. Page read to 100,000 of 212,209 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "papai-fc",
+    "name": "Pápa",
+    "fullName": "Lombard Pápa Termál Futball Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pápai_FC"
+    ],
+    "founded": 1995,
+    "nameHistory": [
+      {
+        "name": "Pápai Egyesített Labdarúgó Club",
+        "from": 1995,
+        "to": 2003,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pápai_FC"
+        ]
+      },
+      {
+        "name": "Pápai Termál PELC",
+        "from": 2003,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pápai_FC"
+        ]
+      },
+      {
+        "name": "Lombard Pápa Termál FC",
+        "from": 2004,
+        "to": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pápai_FC"
+        ]
+      },
+      {
+        "name": "Pápai Perutz FC",
+        "from": 2015,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pápai_FC"
+        ]
+      }
+    ],
+    "notes": "R-345: Pápa; founded 1995 (day not printed). Ground Perutz Stadion, capacity 5,500 (3,108 seated), opening not printed. Second Division runners-up 2008-09; 16th in the 2014-15 top flight, relegated, and folded in 2015; 2005 Intertoto Cup second round (4-2 on aggregate to IFK Göteborg). Page read to 100,000 of 108,415 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "pecsi-mfc",
+    "name": "Pécsi MFC",
+    "fullName": "Pécsi Mecsek Football Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pécsi_MFC"
+    ],
+    "founded": 1950,
+    "nameHistory": [
+      {
+        "name": "Pécsi Dózsa",
+        "from": 1950,
+        "to": 1973,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pécsi_MFC"
+        ]
+      },
+      {
+        "name": "PMSC",
+        "from": 1973,
+        "to": 1995,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Pécsi_MFC"
+        ]
+      }
+    ],
+    "notes": "R-345: Pécs; founded 1950 as Pécsi Dózsa (infobox), established by merger on 16 February 1973 (lead); PMSC 1973, PMFC from 1995. Ground Stadion PMFC (Újmecsekalja), capacity 7,000, opened 1955. First Division runners-up 1985-86, third 1990-91; Hungarian Cup 1989-90; 1990-91 Cup Winners' Cup 3-0 aggregate against Manchester United; lost its licence in 2014-15 and was admitted to the fourth tier; NB III winners 2019-20. Page read to 100,000 of 134,585 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "bfc-siofok",
+    "name": "Siófok",
+    "fullName": "Bodajk Futball Club Siófok",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BFC_Siófok"
+    ],
+    "founded": 1921,
+    "nameHistory": [
+      {
+        "name": "Siófok SE",
+        "from": 1921,
+        "to": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BFC_Siófok"
+        ]
+      },
+      {
+        "name": "Siófok Bányász SK",
+        "from": 1956,
+        "to": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BFC_Siófok"
+        ]
+      },
+      {
+        "name": "Balaton FC",
+        "from": 2003,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BFC_Siófok"
+        ]
+      },
+      {
+        "name": "Bodajk FC Siófok",
+        "from": 2005,
+        "to": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/BFC_Siófok"
+        ]
+      }
+    ],
+    "notes": "R-345: Siófok; founded 1921 (day not printed); the page lists nine names, the main ones kept; BFC Siófok from 2006. Ground Révész Géza utcai Stadion, capacity 6,500 (infobox) or 10,500 (text), opening not printed. Hungarian Cup 1983-84 (2-1 against Rába Vasas ETO Győr); best top-flight place 4th (1991-92, 2003-04); Second Division 1995-96, 2001-02, 2006-07, 2009-10; relegated to NB III after 2023-24. Page read to 100,000 of 137,615 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "budafoki-mte",
+    "name": "Budafok",
+    "fullName": "Budafoki Munkás Testedző Egyesület",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Budafoki_MTE"
+    ],
+    "founded": 1912,
+    "nameHistory": [
+      {
+        "name": "Világosság Football Csapat",
+        "from": 1912,
+        "to": 1913,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Budafoki_MTE"
+        ]
+      },
+      {
+        "name": "Budafoki Atlétikai és Football Club",
+        "from": 1913,
+        "to": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Budafoki_MTE"
+        ]
+      },
+      {
+        "name": "Budafoki Műkedvelő Testedző Egyesület",
+        "from": 1922,
+        "to": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Budafoki_MTE"
+        ]
+      },
+      {
+        "name": "Budafoki MTE-Törley",
+        "from": 1988,
+        "to": 1992,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Budafoki_MTE"
+        ]
+      },
+      {
+        "name": "Budafoki LC",
+        "from": 1993,
+        "to": 2006,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Budafoki_MTE"
+        ]
+      },
+      {
+        "name": "Budafoki MTE",
+        "from": 2017,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Budafoki_MTE"
+        ]
+      }
+    ],
+    "notes": "R-345: Budafok, Budapest; founded 1912 (day not printed); the page lists thirteen names, the main ones kept. Ground Promontor utcai Stadion, capacity 1,200, opening not printed. Debut in the top division 1945-46 (ninth); promoted to NB I in 2020 and relegated after 2020-21; Hungarian Cup final 2022-23 (lost 2-0 to Zalaegerszeg); 15th of 16 in the 2025-26 NB II and relegated. Page read to 100,000 of 130,370 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "gyirmot-fc-gyor",
+    "name": "Gyirmót",
+    "fullName": "Gyirmót Futball Club Győr",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gyirmót_FC_Győr"
+    ],
+    "founded": 1993,
+    "nameHistory": [
+      {
+        "name": "Gyirmót SE",
+        "from": 1994,
+        "to": 2010,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gyirmót_FC_Győr"
+        ]
+      },
+      {
+        "name": "Gyirmót FC",
+        "from": 2010,
+        "to": 2012,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gyirmót_FC_Győr"
+        ]
+      }
+    ],
+    "notes": "R-345: Gyirmót, a suburb of Győr; founded 1993 (day not printed); Gyirmót FC Győr from 2012-13. Ground Ménfői úti Stadion, capacity 4,500, opening not printed. Second Division winners 2015-16 (14 May 2016, first promotion to NB I); runners-up 2020-21 and promoted. Page read to 100,000 of 120,490 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "balmazujvarosi-fc",
+    "name": "Balmazújváros",
+    "fullName": "Balmazújvárosi Football Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Balmazújvárosi_FC"
+    ],
+    "founded": 2011,
+    "notes": "R-345: Balmazújváros; founded 2011 (day not printed). Ground Városi Stadion, capacity 2,435 (infobox) or 2,400 (text), opened 2013. Second Division runners-up 2016-17 and promoted to NB I (confirmed 4 June 2017); 11th in the 2017-18 NB I; excluded from the 2019-20 NB II on 29 August 2019. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "bekescsaba-1912-elore",
+    "name": "Békéscsaba",
+    "fullName": "Békéscsaba 1912 Előre",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Békéscsaba_1912_Előre"
+    ],
+    "founded": 1912,
+    "nameHistory": [
+      {
+        "name": "Békéscsabai Előre Munkás Testedző Egyesület",
+        "from": 1912,
+        "to": 1948,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Békéscsaba_1912_Előre"
+        ]
+      },
+      {
+        "name": "Békéscsabai Előre SC",
+        "from": 1948,
+        "to": 1970,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Békéscsaba_1912_Előre"
+        ]
+      },
+      {
+        "name": "Békéscsabai Előre Spartacus SC",
+        "from": 1970,
+        "to": 1991,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Békéscsaba_1912_Előre"
+        ]
+      },
+      {
+        "name": "Békéscsabai Előre FC",
+        "from": 1991,
+        "to": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Békéscsaba_1912_Előre"
+        ]
+      },
+      {
+        "name": "Békéscsaba 1912 Előre SE",
+        "from": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Békéscsaba_1912_Előre"
+        ]
+      }
+    ],
+    "notes": "R-345: Békéscsaba, Békés county; founded 22 October 1912. Ground Kórház utcai Stadion, capacity 4,963, opened 1974. Hungarian Cup 1987-88 (3-2 against Budapest Honvéd, 13 June 1988); third in NB I 1993-94; first top-flight season after winning the 1973-74 Second Division; relegated to NB III in 2022-23 and won NB III Southwest in 2023-24. Page read to 100,000 of 151,586 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "dunaujvaros-fc",
+    "name": "Dunaújváros",
+    "fullName": "Dunaújváros Futball Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dunaújváros_PASE"
+    ],
+    "founded": 1998,
+    "nameHistory": [
+      {
+        "name": "Pálhalma",
+        "from": 1998,
+        "to": 2009,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dunaújváros_PASE"
+        ]
+      },
+      {
+        "name": "Dunaújváros PASE",
+        "from": 2018,
+        "to": 2021,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dunaújváros_PASE"
+        ]
+      },
+      {
+        "name": "Dunaújváros FC",
+        "from": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Dunaújváros_PASE"
+        ]
+      }
+    ],
+    "notes": "R-345: Dunaújváros; founded 1998; named Pálhalma 1998-99 to 2008-09, then several Dunaújváros Pálhalma forms (the page lists the seasons), Dunaújváros FC from 2022-23. Ground Eszperantó úti Stadion, capacity 12,000, opening not printed. NB III winners 2010-11 and 2012-13; excluded on 12 August 2026 from the 2026-27 NB III after being unable to play its first three matches. Page title Dunaújváros PASE (title of the 1998 club). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "egri-fc",
+    "name": "Eger",
+    "fullName": "Egri Futball Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Egri_FC"
+    ],
+    "founded": 2005,
+    "notes": "R-345: Eger, Heves County; founded 2005 after the dissolution of FC Eger in 2003. Ground Szentmarjay Tibor Városi Stadion, capacity 6,000, opening not printed. NB III winners 2010-11, Second Division winners 2011-12; last in the 2012-13 NB I and relegated, in a match-fixing scandal; licence terminated in 2014 and the club dissolved through insolvency. Page read to 100,000 of 102,139 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kazincbarcikai-sc",
+    "name": "Kazincbarcika",
+    "fullName": "Kolorcity Kazincbarcikai Sport Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kazincbarcikai_SC"
+    ],
+    "founded": 1957,
+    "notes": "R-345: Kazincbarcika; founded 1957 (day not printed). Ground Kolorcity Aréna, capacity 8,000, opening not printed. Second Division winners 1981-82; NB III winners 1976-77, 1986-87, 2016-17, 2021-22; first promotion to NB I after finishing second in 2024-25, first win 20 September 2025 against Újpest; last of 12 in 2025-26 and relegated; home matches to move to the Diósgyőri Stadion (announced 2026). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "szolnoki-mav-fc",
+    "name": "Szolnoki MÁV",
+    "fullName": "Szolnoki Magyar Államvasutak Futball Club",
+    "country": "hungary",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Szolnoki_MÁV_FC"
+    ],
+    "founded": 1910,
+    "notes": "R-345: Szolnok; founded 11 May 1910; the page lists a long run of names by season (Szolnoki MÁV SE, Lokomotív 1948-54, MÁV MTE 1979-92, and others), Szolnoki MÁV FC from 2000. Ground Tiszaligeti Stadion, capacity 4,000, opening not printed. Hungarian Cup 1940-41; Second Division 1937-38 and 2009-10; eleven consecutive top-flight seasons ending after 1947-48; back in NB I in 2010; relegated from the second division in 2021-22. Page read to 100,000 of 127,910 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "yeni-malatyaspor",
+    "name": "Yeni Malatyaspor",
+    "fullName": "Yeni Malatya Spor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yeni_Malatyaspor"
+    ],
+    "founded": 1986,
+    "nameHistory": [
+      {
+        "name": "Malatya Belediyespor",
+        "from": 1986,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Yeni_Malatyaspor"
+        ]
+      }
+    ],
+    "notes": "R-345: Malatya; founded 1986 (day not printed) as Malatya Belediyespor (end year not printed). Ground New Malatya Stadium, capacity 27,000, opening not printed. Second League champions 2014-15; First League runners-up 2016-17; Europa League third qualifying round 2019-20 (beat Olimpija Ljubljana, lost to Partizan); relegated in 2022; withdrew from the league after the February 2023 earthquake and missed 2023-24. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "gaziantepspor",
+    "name": "Gaziantepspor",
+    "fullName": "Gaziantepspor",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gaziantepspor"
+    ],
+    "founded": 1969,
+    "notes": "R-345: Gaziantep; founded 25 February 1969. Ground named three ways on the page (Gaziantep Stadium, New Gaziantep Stadium, Gaziantep Kamil Ocak Stadium), capacity 16,981, opened 1974. 1. Lig winners 1978-79 and 1989-90; Süper Lig third 1999-2000 and 2000-01; Spor Toto Cup 2011-12; top flight from 1990 to 2016-17; withdrew from the Second League in January 2019 after a 36-point deduction; bankrupt and dissolved on 31 July 2020. The page also mentions a new association of August 2024 without clear text. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kardemir-karabukspor",
+    "name": "Karabükspor",
+    "fullName": "Kardemir Demir Çelik Karabükspor",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kardemir_Karabükspor"
+    ],
+    "founded": 1969,
+    "notes": "R-345: Karabük; founded 1969 by the merger of Karabük Gençlikspor and Demir Çelik Spor (DÇ Gençlik Kulübü dates to 1938). Ground Dr. Necmettin Şeyhoğlu Stadium, capacity 11,378, opening not printed. Promoted to the Süper Lig in 1996-97 and 2009-10; Europa League play-off round 2014-15 (lost to Saint-Étienne on penalties); relegated in 2017-18; unable to field a team in October 2022; successor club Karabük İdman Yurdu formed in 2023. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "osmanlispor",
+    "name": "Osmanlıspor",
+    "fullName": "Ankaraspor Kulübü AŞ",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Osmanlıspor"
+    ],
+    "founded": 1978,
+    "nameHistory": [
+      {
+        "name": "Ankara Belediye Spor Kulübü",
+        "from": 1978,
+        "to": 1984,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Osmanlıspor"
+        ]
+      },
+      {
+        "name": "Ankara Büyükşehir Belediye Spor Kulübü",
+        "from": 1984,
+        "to": 1998,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Osmanlıspor"
+        ]
+      },
+      {
+        "name": "Büyükşehir Belediye Ankaraspor Kulübü",
+        "from": 1998,
+        "to": 2005,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Osmanlıspor"
+        ]
+      },
+      {
+        "name": "Ankaraspor A.Ş.",
+        "from": 2005,
+        "to": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Osmanlıspor"
+        ]
+      },
+      {
+        "name": "Osmanlıspor",
+        "from": 2014,
+        "to": 2020,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Osmanlıspor"
+        ]
+      }
+    ],
+    "notes": "R-345: Ankara; founded 1978 (21 March per the page navbox) as Ankara Belediye Spor Kulübü; Osmanlıspor from 29 June 2014 to 8 September 2020 when it took back the Ankaraspor name; refounded in 2020. Ground Etimesgut Belediyesi Atatürk Stadyumu per the infobox (the text says Yenikent Stadium), capacity 2,640, opened 1974, renovated 2008. First League champions 2014-15; expelled from the Turkish leagues on 4 August 2010 and readmitted for 2013-14; Europa League 2016-17 round of 32 (lost 3-0 on aggregate to Olympiacos). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "erzurumspor-fk",
+    "name": "Erzurumspor",
+    "fullName": "Erzurumspor Futbol Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Erzurumspor_FK"
+    ],
+    "founded": 1972,
+    "nameHistory": [
+      {
+        "name": "Erzurum Büyükşehir Belediyespor",
+        "from": 1972,
+        "to": 2014,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Erzurumspor_FK"
+        ]
+      },
+      {
+        "name": "Büyükşehir Belediye Erzurumspor",
+        "from": 2014,
+        "to": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Erzurumspor_FK"
+        ]
+      },
+      {
+        "name": "Erzurumspor Futbol Kulübü",
+        "from": 2022,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Erzurumspor_FK"
+        ]
+      }
+    ],
+    "notes": "R-345: Erzurum; founded 1972 (infobox and lead; the history section says 2005). Ground Kazım Karabekir Stadium, capacity 21,374, opened 1968. Third League winner 2015-16; Second League play-off 2016-17; First League play-off winner 2017-18 (5-4 on penalties against Gazişehir Gaziantep); first Süper Lig match 12 August 2018; relegated 2018-19; First League winner 2025-26. Page read to 100,000 of 115,982 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "hatayspor",
+    "name": "Hatayspor",
+    "fullName": "Hatayspor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hatayspor"
+    ],
+    "founded": 1967,
+    "notes": "R-345: Antakya, Hatay; founded 23 July 1967 by merging Kurtuluşspor, Esnafspor and Reyhanlı Gençlikspor. Ground the temporary Sarıseki Fuat Tosyalı Sports Complex, capacity 9,800 (New Hatay Stadium, 25,000, was the ground until 2023), opening not printed. Second League champions 2017-18; First League champions 2019-20; Süper Lig debut 2020-21 (6th); the February 2023 earthquake destroyed the club quarters and the club withdrew from the league; relegated from the Süper Lig in 2024-25. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "adana-demirspor",
+    "name": "Adana Demirspor",
+    "fullName": "Adana Demirspor Kulübü A.Ş.",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adana_Demirspor"
+    ],
+    "founded": 1940,
+    "notes": "R-345: Adana; founded 28 December 1940 by TCDD railway workers. Ground New Adana Stadium since March 2021, capacity 30,960, opening not printed (earlier the 5 Ocak Stadium). First League winners 1972-73, 1986-87, 1990-91, 2020-21; Second League winners 2001-02; Turkish Cup runners-up 1977-78; fourth in the Süper Lig in 2022-23 and first European qualification; relegated on 16 March 2025. Page read to 100,000 of 139,939 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "adanaspor",
+    "name": "Adanaspor",
+    "fullName": "Adanaspor Spor Faaliyetleri A.Ş.",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adanaspor"
+    ],
+    "founded": 1954,
+    "notes": "R-345: Adana; founded 23 January 1954 (an earlier amateur club of 1932 shared the name); merged with Akinspor and Torosspor in 1966 and turned professional. Ground Adana Stadium (New Adana Stadium since February 2021; 5 Ocak Stadium 1954 to 2021), capacity 30,960 (infobox) or 33,543 (text). Süper Lig runners-up 1980-81, third 1975-76; 1. Lig winners 1970-71, 1987-88, 2015-16; UEFA Cup 1976-77, 1978-79, 1981-82; bankruptcy declared 2005; relegated to the Second League in 2025 after a transfer ban. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "altay-sk",
+    "name": "Altay",
+    "fullName": "Altay Spor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Altay_S.K."
+    ],
+    "founded": 1914,
+    "nameHistory": [
+      {
+        "name": "Hilal İdman Yurdu",
+        "from": 1914,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Altay_S.K."
+        ]
+      },
+      {
+        "name": "Üçok",
+        "from": 1937,
+        "to": 1938,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Altay_S.K."
+        ]
+      }
+    ],
+    "notes": "R-345: İzmir; founded 16 January 1914 as Hilal İdman Yurdu (the year of the name Altay not printed); merged into Üçok with Altınordu and Bucaspor for the 1936-37 and 1937-38 national league. Ground Alsancak Mustafa Denizli Stadium, capacity 12,285, opening not printed. Süper Lig third 1956-57, 1969-70, 1976-77; Turkish Cup winners 1966-67 and 1979-80; First League winners 2001-02; 14 İzmir league titles. Page read to 100,000 of 119,330 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "balikesirspor",
+    "name": "Balıkesirspor",
+    "fullName": "Balıkesirspor Kulübü Derneği",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Balıkesirspor"
+    ],
+    "founded": 1966,
+    "notes": "R-345: Balıkesir; founded 6 June 1966. Ground Balıkesir Atatürk Stadium, capacity 15,800, opening not printed. Second League champion 1974-75 (promotion to the top flight, last in 1975-76); Third League 1991-92 and 2009-10; Second League 2012-13; First League runners-up 2013-14 and promoted; Süper Lig 2014-15; Third League from 2023. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "giresunspor",
+    "name": "Giresunspor",
+    "fullName": "Giresun Spor Kulübü",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giresunspor"
+    ],
+    "founded": 1967,
+    "notes": "R-345: Giresun; founded 1967 (infobox; the history section says 1925 and re-formed 1967 from Yeşiltepespor, Akıngençlikspor and Beşiktaşspor). Ground Çotanak Sports Complex, capacity 21,166, opening not printed. Top flight 1971-1977; won 2-1 at Tuzlaspor on 9 May 2021 to return after 44 years; two Süper Lig seasons 2021-2023; double relegation to the Second League; 16th of 16 in the 2025-26 Third League Group 3 and relegated. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "mersin-idman-yurdu",
+    "name": "Mersin İdman Yurdu",
+    "fullName": "Mersin Talim Yurdu Spor Kulübü Derneği",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mersin_İdman_Yurdu"
+    ],
+    "founded": 1925,
+    "nameHistory": [
+      {
+        "name": "Mersin Gençlerbirliği",
+        "from": 1925,
+        "to": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mersin_İdman_Yurdu"
+        ]
+      },
+      {
+        "name": "Çukurova İdmanyurdu",
+        "from": 1957,
+        "to": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mersin_İdman_Yurdu"
+        ]
+      }
+    ],
+    "notes": "R-345: Mersin; founded 16 August 1925 as Mersin Gençlerbirliği; Mersin İdman Yurdu from 1926; Çukurova İdmanyurdu from 1957 and Mersin İdman Yurdu again from June 1966 (R-338 strings Mersin İdman Yurdu and Mersin İdmanyurdu are this one club). Ground Mersin Arena, capacity 25,534, opened 2013 (Tevfik Sırrı Gür Stadium 10,125, opened 1952, the former ground). Prime Minister's Cup 1967; Turkish Cup runners-up 1982-83; First League champions 2010-11; top flight 1968 and from 2011-12; dissolved on 30 June 2019 per the infobox. Page read to 100,000 of 141,561 characters. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ts-podbeskidzie-bielsko-biala",
+    "name": "Podbeskidzie Bielsko-Biała",
+    "fullName": "Towarzystwo Sportowe Podbeskidzie Bielsko-Biała",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Podbeskidzie_Bielsko-Biała"
+    ],
+    "founded": 1997,
+    "notes": "R-345: Bielsko-Biała; founded 11 July 1997 by merging BBTS Bielsko, KS Włókniarz and DKS Komorowice (roots traced to 1907: Bielitzer Fussball Klub 1907, BBSV 1911, BBTS 1936). Ground Bielsko-Biała Stadium (Stadion Miejski), capacity 15,316, opening not printed. First Ekstraklasa club of the town 2011-2016; I liga runners-up 2010-11 and 2019-20; relegated to the third tier in 2023-24; won the II liga play-offs in 2025-26 to return to the I liga. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "miedz-legnica",
+    "name": "Miedź Legnica",
+    "fullName": "Miejski Klub Sportowy Miedź Legnica SA",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Miedź_Legnica"
+    ],
+    "founded": 1971,
+    "notes": "R-345: Legnica; founded 14 September 1971. Ground White Eagle Municipal Stadium, capacity 6,244, opening not printed. I liga champions 2017-18 and 2021-22; Polish Cup 1991-92; Super Cup runners-up 1992; lost 1-0 on aggregate to Monaco in the 1992-93 Cup Winners' Cup first round; first promotion to the top flight in 2018, relegated 2023. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "puszcza-niepolomice",
+    "name": "Puszcza Niepołomice",
+    "fullName": "Miejski Klub Sportowy Puszcza Niepołomice",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Puszcza_Niepołomice"
+    ],
+    "founded": 1923,
+    "nameHistory": [
+      {
+        "name": "Niepołomianka",
+        "from": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Puszcza_Niepołomice"
+        ]
+      }
+    ],
+    "notes": "R-345: Niepołomice; founded 1923 (day not printed) as the Sports Club Niepołomianka (year of renaming not printed). Ground Niepołomice Stadium, capacity 2,000, opening not printed. Won the 2022-23 I liga promotion play-off final on 11 June 2023, the first Ekstraklasa promotion; 12th in 2023-24; last and relegated in 2024-25; Polish Cup semi-final 2024-25. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sandecja-nowy-sacz",
+    "name": "Sandecja Nowy Sącz",
+    "fullName": "Miejski Klub Sportowy Sandecja Nowy Sącz",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandecja_Nowy_Sącz"
+    ],
+    "founded": 1910,
+    "nameHistory": [
+      {
+        "name": "Kolejowy Klub Przysposobienia Wojskowego Sandecja",
+        "from": 1933,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sandecja_Nowy_Sącz"
+        ]
+      }
+    ],
+    "notes": "R-345: Nowy Sącz; founded 1910 (day not printed) by Adam Bieda of the local Sokol movement; the page gives Rail Club of Military Training Sandecja from 1933, Rail Sports Club Sandecja until 1999 and Municipal Sports Club Sandecja from 27 June 1999. Ground Sandecja Stadium, capacity 8,111, opening not printed (the old stadium named after Ojciec Władysław Augustynek was renamed in 1998). I liga champions 2016-17; promoted to the Ekstraklasa for the first time in May 2017; promoted to the second division in 1986, 1992 and June 2009. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "zaglebie-sosnowiec",
+    "name": "Zagłębie Sosnowiec",
+    "fullName": "Zagłębie Sosnowiec Spółka Akcyjna",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zagłębie_Sosnowiec"
+    ],
+    "founded": 1906,
+    "nameHistory": [
+      {
+        "name": "Stal Sosnowiec",
+        "from": 1949,
+        "to": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Zagłębie_Sosnowiec"
+        ]
+      },
+      {
+        "name": "GKS Zagłębie",
+        "from": 1962,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Zagłębie_Sosnowiec"
+        ]
+      }
+    ],
+    "notes": "R-345: Sosnowiec; founded 1906 (infobox; the lead says established in 1945); RKS then RKU Sosnowiec 1945, Stal Sosnowiec 1949, GKS Zagłębie 1962; earlier Union Sosnowiec, Sports Association Sosnowiec (1919) and Unia Sosnowiec (1931 merger). Ground Zagłębie Sports Park, capacity 11,600, opening not printed. Ekstraklasa runners-up 1955, 1963-64, 1966-67, 1971-72; Polish Cup 1961-62, 1962-63, 1976-77, 1977-78; relegated 1986 after eleven years in the top flight, back in 1989 (record crowd 28,000); dissolved after 1992 relegation; relegated from the II liga in 2025-26. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "polonia-bytom",
+    "name": "Polonia Bytom",
+    "fullName": "Bytomski Sport Polonia Bytom Spółka z o.o.",
+    "country": "poland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Polonia_Bytom"
+    ],
+    "founded": 1920,
+    "notes": "R-345: Bytom, Upper Silesia; founded 4 January 1920 in the Silesian Uprisings; ceased in 1922 when Bytom stayed in Germany; revived in 1945 by men from Pogoń Lwów (first game 17 May 1945, 3-2 against Warta Poznań). Ground Polonia Bytom Stadium, capacity 2,220 (infobox) or 5,500 (text, named after Edward Szymkowiak), opening not printed. Ekstraklasa champions 1954 and 1962; runners-up 1952, 1958, 1959, 1961; Intertoto Cup 1964-65, 1967, 1970; International Soccer League 1965; Cup runners-up 1963-64, 1972-73, 1976-77; relegated in 2011. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kristiansund-bk",
+    "name": "Kristiansund",
+    "fullName": "Kristiansund Ballklubb",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kristiansund_BK"
+    ],
+    "founded": 2003,
+    "notes": "R-345: Kristiansund; formed on 2 September 2003 from Kristiansund FK and Clausenengen FK. Ground Kristiansund Stadion, capacity 4,444, club there since 2014, opening not printed. 2. divisjon group winners 2012; 1. divisjon winners 2016; Eliteserien debut 2017 (7th), best finish 5th in 2018; relegated 2022, back in 2023 after finishing fourth in the 1. divisjon. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "hamarkameratene",
+    "name": "HamKam",
+    "fullName": "Hamarkameratene",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hamarkameratene"
+    ],
+    "founded": 1918,
+    "nameHistory": [
+      {
+        "name": "Freidig",
+        "from": 1918,
+        "to": 1927,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hamarkameratene"
+        ]
+      },
+      {
+        "name": "Briskebyen Fotballag",
+        "from": 1927,
+        "to": 1946,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hamarkameratene"
+        ]
+      }
+    ],
+    "notes": "R-345: Hamar; founded 10 August 1918 as Freidig, Briskebyen Fotballag 1927-1946, merged in 1946 with Hamar Arbeideridrettslag to form Hamarkameratene. Ground Briskeby Arena, capacity 7,600 (infobox) or 8,068 (stadium section), opened 1936. Third in the top division 1970; 1. divisjon champions 2003 and 2021; Cup semi-finals 1969, 1970, 1971, 1973, 1987, 1989; relegated in 1998 and 2006; municipality bought the stadium in 1994 to clear debt. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "honefoss-bk",
+    "name": "Hønefoss",
+    "fullName": "Hønefoss Ballklubb",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hønefoss_BK"
+    ],
+    "founded": 1895,
+    "nameHistory": [
+      {
+        "name": "IF Liv",
+        "from": 1895,
+        "to": 1986,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hønefoss_BK"
+        ]
+      },
+      {
+        "name": "Liv/Fossekallen",
+        "from": 1986,
+        "to": 1997,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hønefoss_BK"
+        ]
+      },
+      {
+        "name": "L/F Hønefoss",
+        "from": 1997,
+        "to": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hønefoss_BK"
+        ]
+      },
+      {
+        "name": "Hønefoss Ballklub",
+        "from": 2002,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Hønefoss_BK"
+        ]
+      }
+    ],
+    "notes": "R-345: Hønefoss; founded 4 February 1895 as IF Liv; Hønefoss Ballklub from 2002. Ground AKA Arena, capacity 4,256 (3,500 seated), opening not printed. 1. divisjon winners 2011; promoted to Tippeligaen in 2009, relegated in 2010 after a play-off loss to Fredrikstad, back in 2011, relegated 2013 and again to the 2. divisjon in 2016; won 3. divisjon group 6 in 2024. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "sandnes-ulf",
+    "name": "Sandnes Ulf",
+    "fullName": "Sandnes Ulf",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandnes_Ulf"
+    ],
+    "founded": 1911,
+    "nameHistory": [
+      {
+        "name": "SK Ulf",
+        "from": 1911,
+        "to": 1987,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sandnes_Ulf"
+        ]
+      },
+      {
+        "name": "Ulf-Sandnes",
+        "from": 1987,
+        "to": 2004,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sandnes_Ulf"
+        ]
+      }
+    ],
+    "notes": "R-345: Sandnes; founded 1 June 1911 as SK Ulf; Ulf-Sandnes 1987; Sandnes Ulf from February 2004 after Sandnes FK (founded 1997 by eleven Sandnes clubs) merged into Ulf. Ground Øster Hus Arena since 2020, capacity 6,046; Sandnes stadion (opened 1927) before. Promoted to the second tier in 2007 and to the top flight on 23 October 2011; relegated to the 2. divisjon in 2024; promoted back to the 1. divisjon in 2025. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "ranheim-fotball",
+    "name": "Ranheim",
+    "fullName": "Ranheim Fotball",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ranheim_Fotball"
+    ],
+    "founded": 1901,
+    "notes": "R-345: Ranheim, Trondheim; founded 17 February 1901. Ground EXTRA Arena, capacity 3,000, club moved there on 10 July 2010, opening year not printed. Farm club for Rosenborg from 2006; promoted to the 1. divisjon after 2009; promoted to the Eliteserien in 2017 (play-off won 5-4 on penalties against Sogndal); 7th in 2018; 16th and relegated in 2019. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "fk-jerv",
+    "name": "Jerv",
+    "fullName": "Fotballklubben Jerv",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Jerv"
+    ],
+    "founded": 1921,
+    "nameHistory": [
+      {
+        "name": "Vestergatens FK",
+        "from": 1921,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Jerv"
+        ]
+      }
+    ],
+    "notes": "R-345: Grimstad; founded 5 August 1921 as Vestergatens FK, later Djerv, then Jerv (years of the changes not printed). Ground J.J. Ugland Stadion - Levermyr, capacity 3,300, opening not printed. Promoted to the Eliteserien in 2021 for the first time in the top division after a penalty shoot-out against Brann (8-7) in the play-off final following a 4-4 draw; the women's section split off in 1999 to form Amazon Grimstad FK. The page has no honours list. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+  },
+  {
+    "id": "kfum-oslo",
+    "name": "KFUM Oslo",
+    "fullName": "KFUM-Kameratene Oslo",
+    "country": "norway",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KFUM_Oslo"
+    ],
+    "founded": 1939,
+    "notes": "R-345: Oslo; founded 1 January 1939. Ground KFUM Arena (Ekeberg), capacity 3,300, opening not printed. 3. divisjon group win 2008 and promotion to the 2. divisjon via the play-off; 2. divisjon group win 2015; first promotion to the Eliteserien in 2023 after a 1-0 win over Skeid; futsal department won the Norwegian Futsal Premier League 2009-10. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
   }
 ]

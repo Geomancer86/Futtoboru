@@ -28,3 +28,12 @@ Parses the "Remaining" block of RESEARCH_R_338.md ("country N: A(n); B(n)" lines
 
 ## Sources (fetch tool)
 en.wikipedia club pages (URL in each record's `sources`).
+
+## Fold (R-345, 2026-12-03)
+- `incoming/R-345/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 68 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 63 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 68 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 68 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

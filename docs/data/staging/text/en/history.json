@@ -21341,6 +21341,686 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Red_Bull_Bragantino"
       ]
+    },
+    "fc-dila-gori": {
+      "hook": "A Gori club of 1949 that won the Georgian league in 2014-15.",
+      "history": [
+        "Dila Gori was founded in 1949 in Gori and was known as Dinamo Gori until 1961. It plays at the Tengiz Burjanadze Stadium, capacity 5,000.",
+        "The club won the Erovnuli Liga in 2014-15 and the Georgian Cup in 2011-12 and 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Dila_Gori"
+      ]
+    },
+    "fc-dinamo-batumi": {
+      "hook": "A Batumi club of 1923, Georgian champions in 2021 and 2023.",
+      "history": [
+        "Dinamo Batumi was founded on 30 November 1923 in Batumi and was called FC Batumi in 1990 until it reverted in 1994. It plays at the Batumi Arena, capacity 20,000, which opened in October 2020.",
+        "The club won the Erovnuli Liga in 2021 and 2023 and the Georgian Cup in 1997-98, after promotion from Liga 2 in 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Dinamo_Batumi"
+      ]
+    },
+    "fc-gagra": {
+      "hook": "A Tbilisi club of 2004 with its roots in Gagra, Abkhazia.",
+      "history": [
+        "Gagra was founded in 2004 and plays in Tbilisi at the David Petriashvili Arena, capacity 2,500.",
+        "The club won the Georgian Cup in 2010-11 and 2020 and returned to the top flight in 2021 after a ten-year absence."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Gagra"
+      ]
+    },
+    "fc-gareji-sagarejo": {
+      "hook": "A Sagarejo club of 1960 that rose from the fourth tier to the top flight in 2025.",
+      "history": [
+        "Gareji was founded in 1960 in Sagarejo and plays at the Central Stadium, capacity 2,000, rebuilt in 2018.",
+        "The club won Liga 3 in 2020 and Liga 2 in 2024, and in 2025 played its first top-flight season at the Mikheil Meskhi Stadium in Tbilisi before relegation."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Gareji_Sagarejo"
+      ]
+    },
+    "fc-kolkheti-1913-poti": {
+      "hook": "A Poti club of 1913, runners-up of the Georgian league in 1993-94 and 1996-97.",
+      "history": [
+        "Kolkheti-1913 was founded in 1913 in Poti and was called Kolkhida in the Soviet era. It plays at the Fazisi Stadium, capacity 6,000, built in 1961.",
+        "The club won the Georgian Soviet Championship in 1978 and 1988 and the second tier in 2023, and was relegated from the top flight in 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Kolkheti-1913_Poti"
+      ]
+    },
+    "fc-samgurali-tskaltubo": {
+      "hook": "A Tskaltubo club of 1945, back in the Georgian top flight in 2020.",
+      "history": [
+        "Samgurali was founded in 1945 in Tskaltubo as FC Medic, and was Shadrevani 83 in 1983-1990. It plays at the 26 May Stadium, capacity 3,500.",
+        "The club won the Georgian Soviet Championship in 1983, 1985 and 1989, was dissolved from 2005 to 2009 and returned to the top flight in 2020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Samgurali_Tskaltubo"
+      ]
+    },
+    "fc-telavi": {
+      "hook": "A Telavi club founded in 2016 that reached the Georgian top flight in 2019.",
+      "history": [
+        "Telavi was founded on 19 July 2016 in Telavi, Kakheti, and plays at the Givi Chokheli Stadium, capacity 12,000.",
+        "The club went up to Liga 2 in 2017 and to the Erovnuli Liga in 2019, and was relegated after finishing 8th in 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Telavi"
+      ]
+    },
+    "ums-afturelding": {
+      "hook": "A Mosfellsbær club of 1909 that played in the Icelandic top flight in 2025.",
+      "history": [
+        "Afturelding was founded on 11 April 1909 in Mosfellsbær and plays football at the Varmárvöllur, capacity 2,500.",
+        "The men won the third tier in 1986 and 1999 and the 2. deild in 2018, and were relegated from the Besta deild after finishing last in 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Afturelding"
+      ]
+    },
+    "fh-hafnarfjordur": {
+      "hook": "A Hafnarfjörður club of 1929 and a leading Icelandic side since the early 2000s.",
+      "history": [
+        "FH, Fimleikafélag Hafnarfjarðar, was founded on 15 October 1929 in Hafnarfjörður as a gymnastics club.",
+        "Its women won the Icelandic league in 1972, 1974, 1975 and 1976, and its men have been a dominant power since the early 2000s."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fimleikafélag_Hafnarfjarðar"
+      ]
+    },
+    "ka-akureyri": {
+      "hook": "An Akureyri club of 1928, Icelandic champions in 1989 and cup winners in 2024.",
+      "history": [
+        "KA was founded on 8 January 1928 in Akureyri and plays at the KA-Völlur.",
+        "The club won its first league title in 1989, played in the 1990-91 European Cup and won the Icelandic Cup in 2024."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Knattspyrnufélag_Akureyrar"
+      ]
+    },
+    "ums-stjarnan": {
+      "hook": "A Garðabær club of 1960, Icelandic men's champions in 2014.",
+      "history": [
+        "Stjarnan was founded on 30 October 1960 in Garðabær by Rev. Bragi Friðriksson and Vilberg Júlíusson.",
+        "Its men won their first Úrvalsdeild title in 2014 unbeaten, and its women won the league in 2011 and 2013."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stjarnan"
+      ]
+    },
+    "vestri-isafjordur": {
+      "hook": "An Ísafjörður club of 1986 that won the Icelandic Cup in 2025.",
+      "history": [
+        "Vestri began in 1986 as the football section of Badmintonfélag Ísafjarðar, became BÍ'88 in 1988 and BÍ/Bolungarvík in 2006, and took the name Vestri in 2016. It plays at the Kerecisvöllurinn, capacity 1,596.",
+        "The club reached the Besta deild for the first time through a play-off in September 2023 and won the Icelandic Cup 1-0 against Valur on 22 August 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Vestri_(football_club)"
+      ]
+    },
+    "ia-akranes": {
+      "hook": "An Akranes club of 1946 with 18 Icelandic league titles.",
+      "history": [
+        "ÍA, Íþróttabandalag Akraness, was founded in 1946 in Akranes and plays at the Akranesvöllur, capacity 6,000.",
+        "The club won eighteen Icelandic championships between 1951 and 2001 and nine Icelandic Cups between 1978 and 2003."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/ÍA_Akranes"
+      ]
+    },
+    "ibv-vestmannaeyjar": {
+      "hook": "A club of the Westman Islands, Icelandic men's champions in 1979, 1997 and 1998.",
+      "history": [
+        "ÍBV began in 1903 as Knattspyrnufélag Vestmannaeyja (KV) and became Íþróttabandalag Vestmannaeyja in 1945.",
+        "Its men won the Icelandic championship in 1979, 1997 and 1998, and its women won the Icelandic Women's Cup in 2004 and 2017."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/ÍBV"
+      ]
+    },
+    "nk-bravo": {
+      "hook": "A Ljubljana club of 2006 that reached the Slovenian Cup final in 2022.",
+      "history": [
+        "Bravo was founded in 2006 in Ljubljana and plays at the Stožice Stadium, capacity 16,038.",
+        "The club won the Second League in 2018-19, lost the 2021-22 Slovenian Cup final and played in the 2024-25 Conference League qualifying."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Bravo"
+      ]
+    },
+    "nk-primorje-ajdovscina": {
+      "hook": "An Ajdovščina club of 1924, Slovenian runners-up in 1996-97 and 2001-02.",
+      "history": [
+        "Primorje was founded in 1924 in Ajdovščina and played at the Ajdovščina City Stadium, capacity 1,630, reopened in 2010.",
+        "It spent eighteen seasons in the Slovenian First League and was dissolved in 2011 after being denied a licence; a successor club was formed in June 2011."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Primorje"
+      ]
+    },
+    "nk-radomlje": {
+      "hook": "A club from Radomlje founded in 1972 that first reached the Slovenian top flight in 2014.",
+      "history": [
+        "Radomlje was legally founded in 1972 by local workers, after an informal club from 1934, and plays at the Domžale Sports Park, capacity 3,100.",
+        "The club won the Second League in 2015-16 and 2020-21 and played its first PrvaLiga season in 2014-15."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/NK_Radomlje"
+      ]
+    },
+    "fc-van": {
+      "hook": "A Charentsavan club founded in 2019 that won the Armenian First League at once.",
+      "history": [
+        "Van was founded on 31 May 2019 in Charentsavan by Oleg Ghukasov and plays at the Charentsavan City Stadium, capacity 5,000.",
+        "The club won the 2019-20 First League and received a Premier League licence for 2020-21."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FC_Van"
+      ]
+    },
+    "karvan-yevlakh": {
+      "hook": "A Yevlakh club of 1990 that finished second in the Azerbaijani league in 2005-06.",
+      "history": [
+        "Karvan was founded in 1990 in Yevlakh as FC Avtomobilchi, took the name Karvan in 2004 and plays at the Yevlakh Stadium, capacity 5,000.",
+        "It finished third in 2004-05 and second in 2005-06, played the 2006-07 UEFA Cup, was dissolved in 2012 and 2014, and went up again in 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Karvan_FK"
+      ]
+    },
+    "sc-wiener-neustadt": {
+      "hook": "A Wiener Neustadt club of 2008 formed in a merger with FC Magna.",
+      "history": [
+        "The 1. Wiener Neustädter Sportclub dates its founding to 2008 and plays at the Wiener Neustadt Arena, capacity 4,000.",
+        "The page says it decided in late 2008 to merge with FC Magna, which won the Austrian First League in 2008 and went up to the Bundesliga."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SC_Wiener_Neustadt"
+      ]
+    },
+    "sv-groedig": {
+      "hook": "A Grödig club of 1948 that finished third in the Austrian Bundesliga in 2013-14.",
+      "history": [
+        "Grödig was founded on 20 March 1948 as Union Sportklub Grödig and plays at THE GOLDBERG Stadium, capacity 4,132.",
+        "The club won the First League in 2012-13, finished third in its first Bundesliga season, played in the 2014-15 Europa League and withdrew from professional football after relegation in 2015-16."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/SV_Grödig"
+      ]
+    },
+    "kapfenberger-sv": {
+      "hook": "A Styrian club of 1919 that won the Austrian First League in 2007-08.",
+      "history": [
+        "Kapfenberger SV was founded on 14 September 1919 in Kapfenberg as Kapfenberger SC and took its present name in 1947. It plays at the Franz Fekete Stadium, capacity 9,640.",
+        "The club won the First League in 2007-08 and was promoted to the Bundesliga."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kapfenberger_SV"
+      ]
+    },
+    "pas-giannina": {
+      "hook": "An Ioannina club of 1966, Greek second-tier champions four times.",
+      "history": [
+        "PAS Giannina was founded on 8 July 1966 in Ioannina and plays at the Zosimades Stadium, capacity about 7,500.",
+        "The club won the Second Division in 1973-74, 1984-85, 2001-02 and 2019-20, was runner-up in the 1993-94 Balkans Cup and reached three Greek Cup semi-finals."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PAS_Giannina_F.C."
+      ]
+    },
+    "pas-lamia-1964": {
+      "hook": "A Lamia club of 1964 that reached the Greek top flight in 2016-17.",
+      "history": [
+        "PAS Lamia 1964 was founded on 1 June 1964 as A.S. Lamia and took its present name after a 2012 merger with Agrotis Leanokladi. It plays at the Lamia Municipal Stadium, capacity 5,500, opened in 1952.",
+        "The club won the Gamma Ethniki in 2013-14, played its first Super League season in 2016-17 and reached the Greek Cup semi-finals in 2018-19, 2021-22 and 2022-23."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PAS_Lamia_1964"
+      ]
+    },
+    "platanias-fc": {
+      "hook": "A Chania club of 1931 that played in the Greek top flight in 2012-13.",
+      "history": [
+        "Platanias was founded on 15 March 1931 by Antonis Varouxakis and plays at the Perivolia Municipal Stadium in Chania, capacity 4,527.",
+        "The club won the Delta Ethniki in 2008-09, reached the Super League in 2012, was relegated in 2018 and was dissolved in 2020 before its revival."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Platanias_F.C."
+      ]
+    },
+    "ao-kerkyra": {
+      "hook": "A Corfu club of 1968 that played in the Greek top flight in 2004-05, 2006-07 and 2010-13.",
+      "history": [
+        "A.O. Kerkyra dates from 1968, after Kerkyraikos of 1967, and plays at the Kerkyra Stadium, capacity 2,685.",
+        "The club won the Second Division in 2003-04, was relegated from the top flight in 2013, ceased after a merger with A.O. Kassiopi and was revived by a court decision in March 2020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/A.O._Kerkyra"
+      ]
+    },
+    "veria-fc": {
+      "hook": "A Veria club founded in 1960 by a merger of Hermes and Vermion.",
+      "history": [
+        "Veria was founded on 12 September 1960 in Veria by merging Hermes and Vermion, and plays at the Veria Stadium, capacity 7,000, opened in 1925.",
+        "The club won the Second Division in 1966, 1970 and 1977, was relegated from the Super League in 2017 and became Veria NFC after a dissolution in 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Veria_F.C."
+      ]
+    },
+    "ael-kalloni": {
+      "hook": "A Lesbos club of 1994 that played in the Greek Super League in 2013-14 and 2015-16.",
+      "history": [
+        "AEL Kalloni was founded on 15 May 1994 in Kalloni by the merger of Arisvaios Kalloni and Apollon Dafia, and played at the Mytilene Municipal Stadium, capacity 3,000.",
+        "The club won the Delta Ethniki in 2009-10, finished 12th in its first Super League season in 2013-14, was relegated in 2016 and 2017 and was dissolved in 2017."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/AEL_Kalloni_F.C."
+      ]
+    },
+    "panserraikos-fc": {
+      "hook": "A Serres club of 1964, formed by the merger of Apollon and Iraklis.",
+      "history": [
+        "Panserraikos was formed in 1964 in Serres and plays at the Serres Municipal Stadium, capacity 9,500.",
+        "The club won the Second Division five times, the last in 2022-23, beat Panathinaikos 3-2 in the 2009 Greek Cup quarter-final and finished last in the 2025-26 Super League."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Panserraikos_F.C."
+      ]
+    },
+    "panthrakikos-fc": {
+      "hook": "A Komotini club of the early 1960s that played in the Greek top flight in 2008-09.",
+      "history": [
+        "Panthrakikos was founded in 1963 or 1964 in Komotini from the merger of Athlitiki Enosis Komotini and Orpheus Komotini, and plays at the Komotini Municipal Stadium, capacity 6,198.",
+        "The club won the Football League in 2011-12, withdrew from it in January 2017 and won promotion to Super League 2 in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Panthrakikos_F.C."
+      ]
+    },
+    "ergotelis-fc": {
+      "hook": "A Heraklion club of 1929 that reached the Greek top flight in 2004.",
+      "history": [
+        "Ergotelis was founded on 7 August 1929 in Heraklion, Crete, and played at the Pankritio Stadium from 2004 to 2022.",
+        "The club won promotion to the top flight on 30 May 2004, finished 7th in 2013-14, withdrew in January 2016 and again from the national leagues in September 2022."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ergotelis_F.C."
+      ]
+    },
+    "niki-volos-fc": {
+      "hook": "A Volos club of 1924 that played in the Greek First Division from 1961 to 1966.",
+      "history": [
+        "Niki Volos was founded on 19 August 1924 in Volos and plays at the Pantelis Magoulas Stadium, capacity 2,500.",
+        "The club won the Greek Amateur Cup in 1976 and the Football League in 2013-14, and finished second in Super League 2 in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Niki_Volos_F.C."
+      ]
+    },
+    "papai-fc": {
+      "hook": "A Pápa club of 1995 that played in the Hungarian top flight until 2015.",
+      "history": [
+        "Lombard Pápa was founded in 1995 in Pápa and played at the Perutz Stadion, capacity 5,500.",
+        "The club was runner-up in the Second Division in 2008-09, lost to IFK Göteborg in the 2005 Intertoto Cup and folded in 2015 after finishing 16th."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pápai_FC"
+      ]
+    },
+    "pecsi-mfc": {
+      "hook": "A Pécs club, Hungarian runners-up in 1985-86 and cup winners in 1989-90.",
+      "history": [
+        "Pécsi MFC began in 1950 as Pécsi Dózsa, was established by merger in 1973 and plays at the Stadion PMFC, capacity 7,000, opened in 1955.",
+        "The club won the Hungarian Cup in 1989-90, lost 3-0 on aggregate to Manchester United in the 1990-91 Cup Winners' Cup and lost its licence in 2014-15."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pécsi_MFC"
+      ]
+    },
+    "bfc-siofok": {
+      "hook": "A Siófok club of 1921, Hungarian Cup winners in 1983-84.",
+      "history": [
+        "BFC Siófok was founded in 1921 in Siófok as Siófok SE and has been called BFC Siófok since 2006. It plays at the Révész Géza utcai Stadion, capacity 6,500 or more.",
+        "The club won the Hungarian Cup in 1984, finished 4th in the top flight in 1991-92 and 2003-04, and was relegated to the third tier after 2023-24."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/BFC_Siófok"
+      ]
+    },
+    "budafoki-mte": {
+      "hook": "A Budafok club of 1912 that reached the Hungarian Cup final in 2023.",
+      "history": [
+        "Budafoki MTE was founded in 1912 as Világosság Football Csapat and plays at the Promontor utcai Stadion, capacity 1,200.",
+        "The club played in the top division in 1945-46 and 2020-21, lost the 2022-23 Hungarian Cup final 2-0 to Zalaegerszeg and was relegated from the Second Division in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Budafoki_MTE"
+      ]
+    },
+    "gyirmot-fc-gyor": {
+      "hook": "A club of the Győr suburb of Gyirmót, founded in 1993 and promoted to the Hungarian top flight in 2016.",
+      "history": [
+        "Gyirmót FC Győr was founded in 1993 and plays at the Ménfői úti Stadion, capacity 4,500.",
+        "The club won the Second Division in 2015-16 for its first promotion to NB I, and went up again after finishing second in 2020-21."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gyirmót_FC_Győr"
+      ]
+    },
+    "balmazujvarosi-fc": {
+      "hook": "A Balmazújváros club of 2011 that reached the Hungarian top flight in 2017.",
+      "history": [
+        "Balmazújvárosi FC was founded in 2011 and plays at the Városi Stadion, capacity about 2,400, opened in 2013.",
+        "The club was runner-up in the Second Division in 2016-17, finished 11th in the top flight in 2017-18 and was excluded from the 2019-20 Second Division."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Balmazújvárosi_FC"
+      ]
+    },
+    "bekescsaba-1912-elore": {
+      "hook": "A Békéscsaba club of 1912, Hungarian Cup winners in 1987-88.",
+      "history": [
+        "Békéscsaba Előre was founded on 22 October 1912 and plays at the Kórház utcai Stadion, capacity 4,963, opened in 1974.",
+        "The club won the Hungarian Cup in 1988 against Budapest Honvéd and finished third in the top flight in 1993-94."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Békéscsaba_1912_Előre"
+      ]
+    },
+    "dunaujvaros-fc": {
+      "hook": "A Dunaújváros club of 1998, third-tier winners in 2010-11 and 2012-13.",
+      "history": [
+        "Dunaújváros FC was founded in 1998 as Pálhalma and plays at the Eszperantó úti Stadion, capacity 12,000.",
+        "The club won the third tier in 2010-11 and 2012-13, and was excluded from the 2026-27 third tier in August 2026."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dunaújváros_PASE"
+      ]
+    },
+    "egri-fc": {
+      "hook": "An Eger club of 2005 that won promotion from Hungary's third tier to the first in two seasons.",
+      "history": [
+        "Egri FC was founded in 2005 after the dissolution of FC Eger in 2003 and played at the Szentmarjay Tibor Városi Stadion, capacity 6,000.",
+        "The club won the third division in 2011 and the second in 2012, finished last in the 2012-13 top flight and dissolved in 2014 after its licence was terminated."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Egri_FC"
+      ]
+    },
+    "kazincbarcikai-sc": {
+      "hook": "A Kazincbarcika club of 1957 that first reached the Hungarian top flight in 2025.",
+      "history": [
+        "Kazincbarcikai SC was founded in 1957 and plays at the Kolorcity Aréna, capacity 8,000.",
+        "The club won the Second Division in 1981-82, went up to the first division in 2025 and was relegated after finishing last in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kazincbarcikai_SC"
+      ]
+    },
+    "szolnoki-mav-fc": {
+      "hook": "A Szolnok railway club of 1910 that won the Hungarian Cup in 1940-41.",
+      "history": [
+        "Szolnoki MÁV FC was founded on 11 May 1910 in Szolnok and plays at the Tiszaligeti Stadion, capacity 4,000.",
+        "The club won the Hungarian Cup in 1940-41, spent eleven straight seasons in the top flight to 1948 and returned to it in 2010."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Szolnoki_MÁV_FC"
+      ]
+    },
+    "yeni-malatyaspor": {
+      "hook": "A Malatya club of 1986 that played in the Turkish Süper Lig and the 2019-20 Europa League qualifying.",
+      "history": [
+        "Yeni Malatyaspor was founded in 1986 as Malatya Belediyespor and plays at the New Malatya Stadium, capacity 27,000.",
+        "The club won the Second League in 2014-15, reached the Europa League third qualifying round in 2019-20 and withdrew from the league after the February 2023 earthquake."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yeni_Malatyaspor"
+      ]
+    },
+    "gaziantepspor": {
+      "hook": "A Gaziantep club of 1969 that finished third in the Turkish top flight in 1999-2000 and 2000-01.",
+      "history": [
+        "Gaziantepspor was founded on 25 February 1969 and played at the Kamil Ocak Stadium, capacity 16,981, opened in 1974.",
+        "The club was in the top flight from 1990 to 2017, played the UEFA Cup between 2000 and 2004, and was dissolved on 31 July 2020 after bankruptcy."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gaziantepspor"
+      ]
+    },
+    "kardemir-karabukspor": {
+      "hook": "A Karabük steelworks club of 1969 that reached the 2014-15 Europa League play-off round.",
+      "history": [
+        "Kardemir Karabükspor was founded in 1969 by the merger of Karabük Gençlikspor and Demir Çelik Spor, and played at the Dr. Necmettin Şeyhoğlu Stadium, capacity 11,378.",
+        "The club reached the top flight in 1996-97 and 2009-10, lost to Saint-Étienne in the 2014-15 Europa League play-off round and dissolved in October 2022, when a successor club followed in 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kardemir_Karabükspor"
+      ]
+    },
+    "osmanlispor": {
+      "hook": "An Ankara club of 1978, known as Osmanlıspor from 2014 to 2020.",
+      "history": [
+        "The club was founded in 1978 as Ankara Belediye Spor Kulübü, was called Ankaraspor A.Ş. from 2005 and Osmanlıspor from 2014, and plays at the Etimesgut Atatürk Stadium, capacity 2,640.",
+        "It won the First League in 2014-15, reached the round of 32 of the 2016-17 Europa League and was refounded in 2020."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Osmanlıspor"
+      ]
+    },
+    "erzurumspor-fk": {
+      "hook": "An Erzurum club that reached the Turkish Süper Lig for the first time in 2018.",
+      "history": [
+        "Erzurumspor was founded in 1972 (the history section says 2005) and plays at the Kazım Karabekir Stadium, capacity 21,374, opened in 1968.",
+        "The club won promotion through the 2017-18 First League play-off final, beating Gazişehir Gaziantep 5-4 on penalties, was relegated in 2019 and won the First League in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Erzurumspor_FK"
+      ]
+    },
+    "hatayspor": {
+      "hook": "An Antakya club of 1967 that played in the Turkish Süper Lig from 2020 to 2025.",
+      "history": [
+        "Hatayspor was founded on 23 July 1967 by merging Kurtuluşspor, Esnafspor and Reyhanlı Gençlikspor, and played at the New Hatay Stadium, capacity 25,000, until 2023.",
+        "The club won the First League in 2019-20, finished 6th in its first Süper Lig season, withdrew from the league after the February 2023 earthquake and was relegated in 2024-25."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hatayspor"
+      ]
+    },
+    "adana-demirspor": {
+      "hook": "An Adana railway club of 1940 that finished fourth in the Turkish Süper Lig in 2022-23.",
+      "history": [
+        "Adana Demirspor was founded on 28 December 1940 by TCDD railway workers and plays at the New Adana Stadium, capacity 30,960.",
+        "The club won the First League in 2020-21 to return to the Süper Lig after 26 years, qualified for Europe after finishing fourth in 2022-23 and was relegated in March 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adana_Demirspor"
+      ]
+    },
+    "adanaspor": {
+      "hook": "An Adana club of 1954, runners-up in the Turkish top flight in 1980-81.",
+      "history": [
+        "Adanaspor was founded on 23 January 1954 in Adana, merged with Akinspor and Torosspor in 1966, and shares the New Adana Stadium, capacity about 30,960.",
+        "The club finished second in the Süper Lig in 1980-81, played the UEFA Cup in 1976-77, 1978-79 and 1981-82, and was relegated to the Second League in 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adanaspor"
+      ]
+    },
+    "altay-sk": {
+      "hook": "An İzmir club of 1914 that won the Turkish Cup in 1966-67 and 1979-80.",
+      "history": [
+        "Altay was founded on 16 January 1914 as Hilal İdman Yurdu and plays at the Alsancak Mustafa Denizli Stadium, capacity 12,285.",
+        "The club won the Turkish Cup twice, finished third in the Süper Lig three times and holds a record 14 İzmir league titles."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Altay_S.K."
+      ]
+    },
+    "balikesirspor": {
+      "hook": "A Balıkesir club of 1966 that played in the Turkish top flight in 1975-76 and 2014-15.",
+      "history": [
+        "Balıkesirspor was founded on 6 June 1966 and plays at the Balıkesir Atatürk Stadium, capacity 15,800.",
+        "The club won the Second League in 1974-75 for its first promotion, finished second in the First League in 2013-14 and returned to the Süper Lig in 2014-15."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Balıkesirspor"
+      ]
+    },
+    "giresunspor": {
+      "hook": "A Giresun club of 1967 that returned to the Turkish top flight in 2021 after 44 years.",
+      "history": [
+        "Giresunspor was re-formed in 1967 from Yeşiltepespor, Akıngençlikspor and Beşiktaşspor and plays at the Çotanak Sports Complex, capacity 21,166.",
+        "The club played in the top flight from 1971 to 1977 and from 2021 to 2023, then fell through two divisions."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Giresunspor"
+      ]
+    },
+    "mersin-idman-yurdu": {
+      "hook": "A Mersin club of 1925 that reached the Turkish Cup final in 1982-83.",
+      "history": [
+        "Mersin İdman Yurdu was founded on 16 August 1925 as Mersin Gençlerbirliği, took its name in 1926 and plays at the Mersin Arena, capacity 25,534, opened in 2013.",
+        "The club won the Prime Minister's Cup in 1967, debuted in the top flight in 1968, won the First League in 2010-11 and was dissolved on 30 June 2019 according to the page."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mersin_İdman_Yurdu"
+      ]
+    },
+    "ts-podbeskidzie-bielsko-biala": {
+      "hook": "A Bielsko-Biała club of 1997 with roots to 1907, in the Polish Ekstraklasa from 2011 to 2016.",
+      "history": [
+        "Podbeskidzie was founded on 11 July 1997 by merging BBTS Bielsko, KS Włókniarz and DKS Komorowice, and plays at the Bielsko-Biała Stadium, capacity 15,316.",
+        "It was the first club of its town in the Ekstraklasa (2011-2016), went up again in 2020, fell to the third tier in 2024 and won the II liga play-offs in 2025-26."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Podbeskidzie_Bielsko-Biała"
+      ]
+    },
+    "miedz-legnica": {
+      "hook": "A Legnica club of 1971 that won the Polish Cup in 1991-92.",
+      "history": [
+        "Miedź Legnica was founded on 14 September 1971 and plays at the White Eagle Municipal Stadium, capacity 6,244.",
+        "The club won the Polish Cup in 1991-92, the I liga in 2017-18 and 2021-22, and reached the top flight for the first time in 2018."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Miedź_Legnica"
+      ]
+    },
+    "puszcza-niepolomice": {
+      "hook": "A Niepołomice club of 1923 that played in the Polish Ekstraklasa in 2023-24 and 2024-25.",
+      "history": [
+        "Puszcza was founded in 1923 in Niepołomice as Niepołomianka and plays at the Niepołomice Stadium, capacity 2,000.",
+        "The club won the I liga promotion play-off on 11 June 2023, finished 12th in its first Ekstraklasa season and was relegated in 2025 while reaching the Polish Cup semi-final."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Puszcza_Niepołomice"
+      ]
+    },
+    "sandecja-nowy-sacz": {
+      "hook": "A Nowy Sącz club of 1910 that first reached the Polish top flight in 2017.",
+      "history": [
+        "Sandecja was founded in 1910 in Nowy Sącz by Adam Bieda of the local Sokol movement and plays at the Sandecja Stadium, capacity 8,111.",
+        "The club won the I liga in 2016-17 and was promoted to the Ekstraklasa for the first time in May 2017."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sandecja_Nowy_Sącz"
+      ]
+    },
+    "zaglebie-sosnowiec": {
+      "hook": "A Sosnowiec club, four times Polish Cup winners between 1962 and 1978.",
+      "history": [
+        "Zagłębie Sosnowiec dates its founding to 1906 (the page also says 1945), took the name GKS Zagłębie in 1962 and plays at the Zagłębie Sports Park, capacity 11,600.",
+        "The club won the Polish Cup in 1961-62, 1962-63, 1976-77 and 1977-78 and finished second in the Ekstraklasa four times, the last in 1971-72."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zagłębie_Sosnowiec"
+      ]
+    },
+    "polonia-bytom": {
+      "hook": "A Bytom club of 1920, Polish champions in 1954 and 1962.",
+      "history": [
+        "Polonia Bytom was founded on 4 January 1920 in Bytom, ceased in 1922 and was revived in 1945 by men from Pogoń Lwów.",
+        "The club won the Polish title in 1954 and 1962, the International Soccer League in 1965 and the Intertoto Cup in 1964-65, 1967 and 1970, and was relegated from the Ekstraklasa in 2011."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Polonia_Bytom"
+      ]
+    },
+    "kristiansund-bk": {
+      "hook": "A Kristiansund club formed in 2003 that reached the Norwegian top flight in 2017.",
+      "history": [
+        "Kristiansund BK was formed on 2 September 2003 from Kristiansund FK and Clausenengen FK and plays at the Kristiansund Stadion, capacity 4,444.",
+        "The club won the 1. divisjon in 2016, finished 5th in the Eliteserien in 2018, was relegated in 2022 and came back in 2023."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kristiansund_BK"
+      ]
+    },
+    "hamarkameratene": {
+      "hook": "A Hamar club of 1918 that finished third in the Norwegian top flight in 1970.",
+      "history": [
+        "HamKam was founded on 10 August 1918 as Freidig and became Hamarkameratene in 1946 by merging with Hamar Arbeideridrettslag. It plays at the Briskeby Arena, capacity 7,600, opened in 1936.",
+        "The club went up for the first time in 1969, finished third in 1970 and won the 1. divisjon in 2003 and 2021."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hamarkameratene"
+      ]
+    },
+    "honefoss-bk": {
+      "hook": "A Hønefoss club of 1895 that played in the Norwegian top flight in 2010 and 2012-13.",
+      "history": [
+        "Hønefoss BK was founded on 4 February 1895 as IF Liv and has used its present name since 2002. It plays at the AKA Arena, capacity 4,256.",
+        "The club won the 1. divisjon in 2011, was relegated from the top flight in 2013 and fell to the 2. divisjon in 2016."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hønefoss_BK"
+      ]
+    },
+    "sandnes-ulf": {
+      "hook": "A Sandnes club of 1911 that played in the Norwegian top flight from 2012.",
+      "history": [
+        "Sandnes Ulf was founded on 1 June 1911 as SK Ulf and took its present name in 2004 after Sandnes FK merged into it. It plays at the Øster Hus Arena, capacity 6,046, since 2020.",
+        "The club reached the second tier in 2007 and the top flight in October 2011, was relegated to the 2. divisjon in 2024 and returned to the 1. divisjon in 2025."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sandnes_Ulf"
+      ]
+    },
+    "ranheim-fotball": {
+      "hook": "A Ranheim club of 1901 that finished seventh in the Norwegian top flight in 2018.",
+      "history": [
+        "Ranheim Fotball was founded on 17 February 1901 in Ranheim, Trondheim, and has played at the EXTRA Arena, capacity 3,000, since 10 July 2010.",
+        "The club was promoted to the Eliteserien in 2017 after a penalty shoot-out against Sogndal, finished 7th in 2018 and was relegated in 2019."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ranheim_Fotball"
+      ]
+    },
+    "fk-jerv": {
+      "hook": "A Grimstad club of 1921 that first reached the Norwegian top flight in 2021.",
+      "history": [
+        "Jerv was founded on 5 August 1921 in Grimstad as Vestergatens FK and plays at the J.J. Ugland Stadion - Levermyr, capacity 3,300.",
+        "The club went up to the Eliteserien in 2021, beating Brann on penalties in the play-off final after a 4-4 draw."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/FK_Jerv"
+      ]
+    },
+    "kfum-oslo": {
+      "hook": "An Oslo club of 1939 that first reached the Norwegian top flight in 2023.",
+      "history": [
+        "KFUM-Kameratene Oslo was founded on 1 January 1939 and plays at the KFUM Arena at Ekeberg, capacity 3,300.",
+        "The club won its 2. divisjon group in 2015 and earned its first promotion to the Eliteserien in 2023 with a 1-0 win over Skeid."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/KFUM_Oslo"
+      ]
     }
   },
   "person": {
