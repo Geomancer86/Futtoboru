@@ -12,6 +12,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.DelegationPolicy;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.engine.inbox.DelegateUndo;
 import com.rndmodgames.futtoboru.engine.inbox.InboxDelegate;
 import com.rndmodgames.futtoboru.engine.inbox.WhyLine;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
@@ -40,6 +41,14 @@ public final class InboxDelegationActions {
     public static final String WHY_NAME = "deleg-why";
     /** a delegate button is named this + the observer's key */
     public static final String DELEGATE_NAME = "deleg-to-";
+    /** DEL-01c: "Answer it myself instead" (the undo), the reason it cannot be undone, the taken-back note */
+    public static final String UNDO_NAME = "deleg-undo";
+    public static final String CANNOT_UNDO_NAME = "deleg-cannot-undo";
+    public static final String TAKEN_BACK_NAME = "deleg-taken-back";
+    /** DEL-01c: the "Why he chose" expander's toggle, its list, and each option row (+ its index) */
+    public static final String WHY_TOGGLE_NAME = "deleg-why-toggle";
+    public static final String WEIGHED_LIST_NAME = "deleg-weighed";
+    public static final String WEIGHED_ROW_NAME = "deleg-weighed-";
 
     private InboxDelegationActions() {
     }
@@ -76,6 +85,20 @@ public final class InboxDelegationActions {
                 whyLabel.setWrap(true);
                 t.add(whyLabel).left().growX().row();
             }
+            // DEL-01c: the options he weighed, words + stars, behind "Why he chose"
+            VisTable expander = whyExpander(letter);
+            if (expander != null) {
+                t.add(expander).left().growX().row();
+            }
+            // DEL-01c: take it back while the window is open and the engine can undo it; else say why not
+            t.add(undoControl(game, letter, refresh)).left().growX().row();
+            any = true;
+        } else if (Boolean.TRUE.equals(letter.getDelegationTakenBack())) {
+            VisLabel back = new VisLabel(LanguageModLoader.getValue("inbox_deleg_taken_back"));
+            back.setName(TAKEN_BACK_NAME);
+            back.setColor(UiTheme.color("text.secondary"));
+            back.setWrap(true);
+            t.add(back).left().growX().row();
             any = true;
         }
 
@@ -129,6 +152,94 @@ public final class InboxDelegationActions {
             }
         });
         return row;
+    }
+
+    /**
+     * DEL-01c: "Why he chose": a toggle that opens the options the delegate weighed, each in words + stars from his
+     * view, his pick marked. Null when the letter stored none (answered before DEL-01c).
+     */
+    static VisTable whyExpander(Message letter) {
+        List<InboxDelegate.Weighed> weighed = InboxDelegate.weighedOf(letter);
+        if (weighed.isEmpty()) {
+            return null;
+        }
+        VisTable box = new VisTable(true);
+        box.left();
+        VisTextButton toggle = new VisTextButton(LanguageModLoader.getValue("inbox_deleg_why_show"));
+        toggle.setName(WHY_TOGGLE_NAME);
+        VisTable list = new VisTable(true);
+        list.setName(WEIGHED_LIST_NAME);
+        list.left();
+        box.add(toggle).left().row();
+        com.badlogic.gdx.scenes.scene2d.ui.Cell<VisTable> listCell = box.add((VisTable) null).left().growX();
+        toggle.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                boolean open = listCell.getActor() == null;
+                if (open) {
+                    fillWeighed(list, weighed);
+                    listCell.setActor(list);
+                } else {
+                    listCell.clearActor();
+                }
+                String label = LanguageModLoader.getValue(open ? "inbox_deleg_why_hide" : "inbox_deleg_why_show");
+                toggle.setText(label);
+                box.invalidateHierarchy();
+            }
+        });
+        return box;
+    }
+
+    /** DEL-01c: one row per option he weighed: its words, its stars (when it has any), "his choice" on his pick */
+    static void fillWeighed(VisTable list, List<InboxDelegate.Weighed> weighed) {
+        list.clear();
+        int i = 0;
+        for (InboxDelegate.Weighed w : weighed) {
+            VisTable row = new VisTable(true);
+            row.setName(WEIGHED_ROW_NAME + i++);
+            row.left();
+            VisLabel words = new VisLabel(w.text());
+            words.setWrap(true);
+            words.setColor(UiTheme.color(w.chosen() ? "text.primary" : "text.secondary"));
+            row.add(words).left().growX().minWidth(UiTheme.space("none"));
+            if (w.rating() != null && w.rating().seen()) {
+                row.add(new StarRating(w.rating())).left().padLeft(UiTheme.space("xs"));
+            }
+            if (w.chosen()) {
+                VisLabel pick = new VisLabel(LanguageModLoader.getValue("inbox_deleg_why_his_pick"));
+                pick.setColor(UiTheme.color("selection"));
+                row.add(pick).left().padLeft(UiTheme.space("xs"));
+            }
+            list.add(row).left().growX().padLeft(UiTheme.space("sm")).row();
+        }
+    }
+
+    /** DEL-01c: "Answer it myself instead" inside the window where the engine can undo, else the reason it cannot */
+    static com.badlogic.gdx.scenes.scene2d.Actor undoControl(SaveGame game, Message letter, Runnable refresh) {
+        java.time.LocalDate today = game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
+        String why = DelegateUndo.whyNot(game, letter, today);
+        if (why == null) {
+            VisTextButton undo = new VisTextButton(LanguageModLoader.getValue("inbox_deleg_answer_myself"));
+            undo.setName(UNDO_NAME);
+            undo.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (DelegateUndo.undo(game, letter, today) && refresh != null) {
+                        refresh.run();
+                    }
+                }
+            });
+            VisTable wrap = new VisTable();
+            wrap.left();
+            wrap.add(undo).left();
+            return wrap;
+        }
+        VisLabel label = new VisLabel(LanguageModLoader.format("inbox_deleg_cannot_undo",
+                LanguageModLoader.getValue(why)));
+        label.setName(CANNOT_UNDO_NAME);
+        label.setColor(UiTheme.color("text.muted"));
+        label.setWrap(true);
+        return label;
     }
 
     /** the stamped line of an answered delegated letter: "Answered by Tom Watson, your trainer — Added to the list" */
