@@ -3338,7 +3338,7 @@
       "https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19180320.2.32",
       "https://en.wikipedia.org/wiki/1890%E2%80%9391_Eastville_Rovers_F.C._season"
     ],
-    "notes": "The great frost of 1890-91 is dated 25 November to 22 January by a 1918 recollection, mainly in the southern half of Britain (Thames frozen at Twickenham on 2 January 1891 per a contemporary report). Eastville Rovers: 'very little football was possible' in December-January, backed by a Met Office report. League postponement list not found."
+    "notes": "PROPOSED FROST-01 (Q-2 A, placeholder D30), to promote on 16 Dec with baseline weather.frostShare = 1 (the validator needs the baseline first): effect set weather.frostShare = 3 here. The great frost of 1890-91 is dated 25 November to 22 January by a 1918 recollection, mainly in the southern half of Britain (Thames frozen at Twickenham on 2 January 1891 per a contemporary report). Eastville Rovers: 'very little football was possible' in December-January, backed by a Met Office report. League postponement list not found."
   },
   {
     "id": "press-1891-great-frost-ends",
@@ -3356,7 +3356,7 @@
     "sources": [
       "https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19180320.2.32"
     ],
-    "notes": "End of the 1890-91 frost per the 1918 recollection (single source)."
+    "notes": "PROPOSED FROST-01, to promote on 16 Dec: effect set weather.frostShare = 1 here (window ends). End of the 1890-91 frost per the 1918 recollection (single source)."
   },
   {
     "id": "fa-1891-arsenal-rotherham-frost-claim",
