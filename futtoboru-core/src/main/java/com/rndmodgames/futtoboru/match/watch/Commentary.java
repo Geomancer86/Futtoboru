@@ -45,6 +45,8 @@ public final class Commentary {
     private final Map<MatchEvent, String> done = new HashMap<>();
     private final Map<String, Integer> lastVariant = new HashMap<>();
     private final Map<MatchEventType, Integer> lastFlavour = new EnumMap<>(MatchEventType.class);
+    /** ECS-PEN-TAKER: tick of the last saved penalty kick: its keeper's SAVE line is already told by the kick's. */
+    private long penaltySavedTick = Long.MIN_VALUE;
 
     public Commentary(String homeName, String awayName, IntFunction<String> surname) {
         this.homeName = homeName;
@@ -80,6 +82,11 @@ public final class Commentary {
     }
 
     private String build(MatchEvent e) {
+        if (e.type() == MatchEventType.PENALTY && e.penaltyResult() == MatchEvent.PENALTY_SAVED) {
+            penaltySavedTick = e.tick();
+        } else if (e.type() == MatchEventType.SAVE && e.tick() == penaltySavedTick) {
+            return null;
+        }
         String token = token(e);
         if (token == null) {
             return null;
@@ -127,6 +134,9 @@ public final class Commentary {
                 return "sent_off";
             case TOSS:
                 return e.data() == 0 ? "toss_west" : "toss_east";
+            case PENALTY: // ECS-PEN-TAKER: "Ross steps up..." and how it ended
+                return e.penaltyResult() == MatchEvent.PENALTY_SCORED ? "penalty_scored"
+                        : e.penaltyResult() == MatchEvent.PENALTY_SAVED ? "penalty_saved" : "penalty_missed";
             default:
                 return null;
         }

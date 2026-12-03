@@ -73,6 +73,7 @@ public final class MatchTickerText {
             case HALF_TIME:
             case FULL_TIME:
             case SENDING_OFF:
+            case PENALTY: // ECS-PEN-TAKER
                 return true;
             default:
                 return false;

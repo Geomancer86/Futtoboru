@@ -38,6 +38,8 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     public static final int MISS_OVER = 1;
     /** EV-POST: WOODWORK data: the crossbar (FrameMember.CROSSBAR ordinal); 0 and 1 are the posts. */
     public static final int WOODWORK_BAR = 2;
+    /** ECS-PEN-TAKER: PENALTY results. */
+    public static final int PENALTY_SCORED = 0, PENALTY_SAVED = 1, PENALTY_MISSED = 2;
     /** Injury severities. */
     public static final int KNOCK = 1, PASSENGER = 2, CARRIED_OFF = 3;
 
@@ -152,6 +154,11 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     /** CHARGE: {@link #CHARGE_FAIR}, {@link #CHARGE_FORBIDDEN} or {@link #BALL_WON}; 0 for other events. */
     public int chargeKind() {
         return type == MatchEventType.CHARGE ? data : 0;
+    }
+
+    /** ECS-PEN-TAKER: PENALTY: {@link #PENALTY_SCORED}, {@link #PENALTY_SAVED} or {@link #PENALTY_MISSED}; -1 otherwise. */
+    public int penaltyResult() {
+        return type == MatchEventType.PENALTY ? data : -1;
     }
 
     /** INJURY: {@link #KNOCK}, {@link #PASSENGER} or {@link #CARRIED_OFF}. */
