@@ -25,6 +25,8 @@ public final class SpriteScale {
     public static final double BASE_PIXELS_PER_METRE = 5.0;
     /** Screen pixels per metre of a 2x sheet at one screen pixel per texel: the default view's floor (D28). */
     public static final double FINE_PIXELS_PER_METRE = 10.0;
+    /** A choice packs the sheet in the bits above 8: a ball or man almost on the camera must not overflow the texel into them. */
+    public static final int MAX_TEXEL = 64;
 
     private SpriteScale() {
     }
@@ -47,7 +49,7 @@ public final class SpriteScale {
         int m = Math.max(1, magnification);
         double wanted = Math.max(1e-3, artPixelsPerMetre * m);
         if (viewPixelsPerMetre * m >= FINE_PIXELS_PER_METRE - 1e-9) {
-            int fine = Math.max(1, (int) Math.round(wanted / FINE_PIXELS_PER_METRE));
+            int fine = Math.max(1, Math.min(MAX_TEXEL, (int) Math.round(wanted / FINE_PIXELS_PER_METRE)));
             int s = Math.max(1, Math.min(2, maxSheet));
             return s * 256 + fine * (2 / s);
         }
@@ -77,7 +79,7 @@ public final class SpriteScale {
         int m = Math.max(1, magnification);
         if (viewPixelsPerMetre * m >= FINE_PIXELS_PER_METRE - 1e-9) {
             double wanted = Math.max(1e-3, artPixelsPerMetre * m);
-            return 256 + Math.max(1, (int) Math.round(wanted / FINE_PIXELS_PER_METRE));
+            return 256 + Math.max(1, Math.min(MAX_TEXEL, (int) Math.round(wanted / FINE_PIXELS_PER_METRE)));
         }
         return choose(artPixelsPerMetre, magnification, 1, viewPixelsPerMetre);
     }
