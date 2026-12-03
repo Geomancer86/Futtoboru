@@ -28,6 +28,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.FogPass;
 import com.rndmodgames.futtoboru.match.ecs.view.WeatherPass;
 import com.rndmodgames.futtoboru.match.ecs.view.InterpolationPass;
 import com.rndmodgames.futtoboru.match.ecs.view.MarksPass;
+import com.rndmodgames.futtoboru.match.ecs.view.OverheadPass;
 import com.rndmodgames.futtoboru.match.ecs.view.LabelPass;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
 import com.rndmodgames.futtoboru.match.ecs.view.ParticlePass;
@@ -141,7 +142,8 @@ public final class MatchSystems {
         frame.setCrowd(world.engine().getSystem(CrowdSystem.class));
         world.addDrawPass(new CrowdPass(frame));
         world.addDrawPass(new TouchlinePass(frame));
-        world.addDrawPass(new ActorPass(frame, interpolation));
+        ActorPass actors = world.addDrawPass(new ActorPass(frame, interpolation));
+        world.addDrawPass(new OverheadPass(frame, actors));
         world.addDrawPass(new LabelPass(frame, interpolation));
         world.addDrawPass(new CrowdPass.Near(frame));
         world.addDrawPass(new WeatherPass(frame));

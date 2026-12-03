@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.PitchConditions;
 import com.rndmodgames.futtoboru.match.ecs.SpawnRole;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
+import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 import com.rndmodgames.futtoboru.match.ecs.UniformPitch;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallSystem;
@@ -120,7 +121,8 @@ class ViewPassesTest {
             v.frame(1.0 / 60);
         }
         ActorPass actors = w.engine().getSystem(ActorPass.class);
-        assertEquals(26 + 8 + 2, actors.size(), "26 actors, 4 posts, 4 corner flags, 2 trainers");
+        int up = actors.overheadBall() != null ? 1 : 0; // VIEW-OVERHEAD: a lofted ball leaves the sort
+        assertEquals(26 + 8 + 2 - up, actors.size(), "26 actors, 4 posts, 4 corner flags, 2 trainers");
         double lastY = Double.POSITIVE_INFINITY;
         int balls = 0;
         for (int i = 0; i < actors.size(); i++) {
@@ -131,7 +133,49 @@ class ViewPassesTest {
                 balls += actors.kindAt(i) == ActorPass.BALL ? 1 : 0;
             }
         }
-        assertEquals(1, balls);
+        assertEquals(1, balls + up);
+    }
+
+    /** VIEW-OVERHEAD: a ball at 3 m leaves the depth sort for the overhead pass; a ball at 0.2 m stays in it. */
+    @Test
+    void aHighBallIsDrawnOverheadAndALowBallInTheDepthSort() {
+        assertTrue(ActorPass.overhead(3.0));
+        assertTrue(!ActorPass.overhead(0.2));
+        for (double z : new double[] { 3.0, 0.2 }) {
+            MatchWorld w = new MatchWorld(new PhysicsParams(), new UniformPitch(Surface.DRY, PitchConditions.DAMP),
+                    RandomSource.seeded(1888L).fork("match:view"));
+            MatchSystems.installSimulation(w);
+            for (int i = 0; i < 22; i++) {
+                w.spawn(i < 11 ? SpawnRole.HOME_PLAYER : SpawnRole.AWAY_PLAYER);
+            }
+            BallComponent b = BallComponent.atRest(0, 0, w.params().ballDryMassKg);
+            b.z = z;
+            w.spawn(SpawnRole.BALL).add(b);
+            MatchViewer v = viewer(w);
+            long hash = w.stateHash();
+            w.draw(0.0); // before the first tick the view shows the state as it is
+            assertEquals(hash, w.stateHash(), "view only");
+            ActorPass actors = w.engine().getSystem(ActorPass.class);
+            OverheadPass overhead = w.engine().getSystem(OverheadPass.class);
+            int balls = 0;
+            for (int i = 0; i < actors.size(); i++) {
+                balls += actors.kindAt(i) == ActorPass.BALL ? 1 : 0;
+            }
+            int shadow = ballShadow(v);
+            assertTrue(w.engine().getSystem(ShadowPass.class).quad(shadow, 2) > 0, "the shadow stays on the ground");
+            if (z > 2) {
+                assertEquals(0, balls, "a 3 m ball is not in the depth sort");
+                assertNotNull(actors.overheadBall());
+                assertTrue(overhead.drewBall());
+            } else {
+                assertEquals(1, balls, "a 0.2 m ball sorts with the actors");
+                assertTrue(actors.overheadBall() == null);
+                assertTrue(!overhead.drewBall());
+            }
+        }
+        assertTrue(SystemPriority.DRAW_ACTORS < SystemPriority.DRAW_OVERHEAD
+                && SystemPriority.DRAW_OVERHEAD < SystemPriority.DRAW_VFX
+                && SystemPriority.DRAW_OVERHEAD < SystemPriority.DRAW_GRADE, "after the actors; VFX and dusk over it");
     }
 
     @Test
