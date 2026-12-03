@@ -2043,6 +2043,53 @@
     "notes": "R-315: Euro 2020 qualifying, 2019-03-26, Aviva Stadium, Dublin, attendance 40,317, referee Serdar Gözübüyük (Netherlands): Republic of Ireland 1-0 Georgia. Scorers (as printed): Hourihane 36' (Republic of Ireland). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
   },
   {
+    "id": "press-2019-0519-a-league-2018-19-ladder-and-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-19",
+    "effective": "2019-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "new-zealand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0519-a-league-2018-19-ladder-and-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_A-League"
+    ],
+    "notes": "R-315: A-League (men) 2018-19 regular-season ladder as printed (Pos Team P W-D-L GF-GA Pts), dated by the Grand Final day because the page prints no single end date: 1 Perth Glory 27 18-6-3 56-23 60; 2 Sydney FC 27 16-4-7 43-29 52; 3 Melbourne Victory 27 15-5-7 50-32 50; 4 Adelaide United 27 12-8-7 37-32 44; 5 Melbourne City 27 11-7-9 39-32 40; 6 Wellington Phoenix 27 11-7-9 46-43 40; 7 Newcastle Jets 27 10-5-12 40-36 35; 8 Western Sydney Wanderers 27 6-6-15 42-54 24; 9 Brisbane Roar 27 4-6-17 38-71 18; 10 Central Coast Mariners 27 3-4-20 31-70 13. Checked in code (P = W+D+L, Pts = 3W+D, GD = GF-GA, order by points then goal difference then goals scored, wins = losses, GF = GA): all passed. Elimination-finals: 3 May 2019 Melbourne Victory 3-1 Wellington Phoenix (AAMI Park, Melbourne; Niedermeier 42', Barbarouses 53', Toivonen 71'; Krishna 64'; 16,010; referee Shaun Evans); 5 May 2019 Adelaide United 1-0 Melbourne City after extra time (Coopers Stadium, Adelaide; Halloran 119'; 13,232; referee Kurt Ams). Semi-finals: 10 May 2019 Perth Glory 3-3 Adelaide United after extra time, Perth won 5-4 on penalties (HBF Park, Perth; Castro 29', 74', Neville 104'; Diawara 81', Kitto 90+4', Marrone 115'; 17,868; referee Alex King); 12 May 2019 Sydney FC 6-1 Melbourne Victory (Jubilee Stadium, Sydney; Calver 3', Brosque 43', Broxham 45+2' own goal, Le Fondre 63' pen. and 68', Ninković 88'; Toivonen 90+1'; 12,141; referee Chris Beath). Grand Final 19 May 2019: Perth Glory 0-0 Sydney FC after extra time, Sydney won 4-1 on penalties (own event). Sydney FC champions (4th title), Perth Glory premiers (1st title). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2019-0519-a-league-grand-final-perth-glory-v-sydney-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-19",
+    "effective": "2019-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2019-0519-a-league-grand-final-perth-glory-v-sydney-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_A-League_Grand_Final"
+    ],
+    "notes": "R-315: A-League Grand Final, 2019-05-19, Optus Stadium, Perth (the page prints Perth Stadium), attendance 56,371, referee Shaun Evans (assistants Andrew Lindsay, Paul Cetrangolo; fourth official Chris Beath): Perth Glory 0-0 Sydney FC. Scorers (as printed): None; after extra time Sydney FC won 4-1 on penalties. Penalty takers as printed without side labels: scored Juande, Le Fondre, O'Neill, Grant, Ghoochannejhad; missed Keogh, Santalab (the league page lists Juande, Keogh, Santalab for Perth and Le Fondre, O'Neill, Grant, Ghoochannejhad for Sydney). Joe Marston Medal: Milos Ninković (Sydney FC). Cards: Perth Lowry 23', Kilkenny 69', Juande 90+1', Djulbic 116'; Sydney De Jong 55', Grant 88', manager Corica 31' as printed. Perth Glory (manager Tony Popovic): Liam Reddy; Dino Djulbic; Matthew Spiranovic; Shane Lowry; Ivan Franjic (off 90'); Neil Kilkenny (off 105'); Juande; Jason Davidson; Joel Chianese (off 73'); Diego Castro; Chris Ikonomidis (off 115'); substitutes Tando Velaphi, Scott Neville (90'), Jake Brimmer (105'), Andy Keogh (73'), Brendon Santalab (115'). Sydney FC (manager Steve Corica): Andrew Redmayne; Rhyan Grant; Alex Wilkinson; Aaron Calver; Michael Zullo; Siem de Jong (off 78'); Joshua Brillante; Brandon O'Neill; Milos Ninković; Alex Brosque (off 95'); Adam Le Fondre; substitutes Alex Cisak, Paulo Retre, Daniel De Silva, Anthony Cáceres (78'), Reza Ghoochannejhad (95'). The page's headings mix the two line-ups, matched here by the managers listed beneath each; captains not named. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
     "id": "press-2019-0607-denmark-v-republic-of-ireland-euro-2020-qualifying",
     "kind": "authority",
     "authority": "press",
@@ -2448,6 +2495,53 @@
       "https://en.wikipedia.org/wiki/UEFA_Euro_2020_qualifying_Group_D"
     ],
     "notes": "R-315: Euro 2020 qualifying, 2019-11-18, Aviva Stadium, Dublin, attendance 50,000, referee Felix Brych (Germany): Republic of Ireland 1-1 Denmark. Scorers (as printed): Doherty 85' (Republic of Ireland); Braithwaite 73' (Denmark). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0830-a-league-2019-20-ladder-and-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-08-30",
+    "effective": "2020-08-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "new-zealand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0830-a-league-2019-20-ladder-and-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_A-League"
+    ],
+    "notes": "R-315: A-League (men) 2019-20 regular-season ladder as printed (Pos Team P W-D-L GF-GA Pts), dated by the Grand Final day because the page prints no single end date: 1 Sydney FC 26 16-5-5 49-25 53; 2 Melbourne City 26 14-5-7 49-37 47; 3 Wellington Phoenix 26 12-5-9 38-33 41; 4 Brisbane Roar 26 11-7-8 29-28 40; 5 Western United 26 12-3-11 46-37 39; 6 Perth Glory 26 10-7-9 43-36 37; 7 Adelaide United 26 11-3-12 44-49 36; 8 Newcastle Jets 26 9-7-10 32-40 34; 9 Western Sydney Wanderers 26 9-6-11 35-40 33; 10 Melbourne Victory 26 6-5-15 33-44 23; 11 Central Coast Mariners 26 5-3-18 26-55 18. Checked in code (P = W+D+L, Pts = 3W+D, GD = GF-GA, order by points then goal difference then goals scored, wins = losses, GF = GA): all passed. The pandemic caused the FFA to suspend the season from 24 March to mid-July; it resumed on 17 July 2020 with almost all the remaining regular-season matches played in New South Wales (as printed). Elimination-finals: 22 Aug 2020 Wellington Phoenix 0-1 Perth Glory (Bankwest Stadium, Sydney; Chianese 18'; behind closed doors; referee Alex King); 23 Aug 2020 Brisbane Roar 0-1 Western United (Diamanti 21'; behind closed doors; referee Chris Beath). Semi-finals: 26 Aug 2020 Melbourne City 2-0 Western United (Maclaren 68' pen., Imai 84' own goal; 1,897; referee Alireza Faghani); 26 Aug 2020 Sydney FC 2-0 Perth Glory (Ninković 24', Le Fondre 28'; 3,477; referee Alex King). Grand Final 30 Aug 2020: Sydney FC 1-0 Melbourne City after extra time (own event). Sydney FC champions (5th title) and premiers (4th). The league page's bracket also shows a Perth Glory 1-1 Sydney FC entry for the final, which disagrees with the semi-final listings and the Grand Final page (page defect, not used). Wellington Phoenix could not qualify for the 2021 AFC Champions League as they are not recognised as an AFC club (footnote). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2020-0830-a-league-grand-final-sydney-fc-v-melbourne-city",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-08-30",
+    "effective": "2020-08-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2020-0830-a-league-grand-final-sydney-fc-v-melbourne-city",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_A-League_Grand_Final"
+    ],
+    "notes": "R-315: A-League Grand Final, 2020-08-30, Bankwest Stadium, Sydney (Parramatta), attendance 7,051, referee Chris Beath (assistants Scott Edeling, Kearney Robinson; fourth official Alex King; VAR Kris Griffiths-Jones): Sydney FC 1-0 Melbourne City. Scorers (as printed): Rhyan Grant 100' (Sydney FC), after extra time; no shoot-out. Joe Marston Medal: Rhyan Grant. Cards: Sydney Paulo Retre 53', Rhyan Grant 97' (the summary says Grant covered his face with his shirt unbooked, the table lists a yellow); Melbourne City Richard Windbichler 103', Nathaniel Atkinson 117'. Sydney FC (head coach Steve Corica): Andrew Redmayne; Rhyan Grant; Alex Wilkinson (captain); Ryan McGowan; Joel King; Anthony Cáceres (off 87'); Paulo Retre; Luke Brattan; Milos Ninković; Kosta Barbarouses (off 87'); Adam Le Fondre; substitutes Thomas Heward-Belle, Ben Warland, Harry Van Der Saag, Alexander Baumjohann (87'), Chris Zuvela, Trent Buhagiar (87'), Luke Ivanovic. Melbourne City (head coach Erick Mombaerts): Tom Glover; Harrison Delbridge (off 72'); Richard Windbichler (off 116'); Curtis Good; Nathaniel Atkinson; Adrián Luna (off 106'); Joshua Brillante (captain); Florin Berenguer (off 77'); Lachlan Wales (off 86'); Jamie Maclaren; Craig Noone (off 106'); substitutes Joe Gauci, Scott Galloway (72'), Connor Metcalfe (77'), Ramy Najjarine (86'), Moudi Najjar (106'), Stefan Colakovski (106'), Rostyn Griffiths (116'). The page prints Luke Brattan and Adam Le Fondre both with shirt 26 and Joshua Brillante in Melbourne City's list as printed. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
   },
   {
     "id": "press-2020-0903-bulgaria-v-republic-of-ireland-2020-21-nations-league-b",
@@ -3223,6 +3317,53 @@
     "notes": "R-315: UEFA Euro 2020 round of 16, 2021-06-26, Johan Cruyff Arena, Amsterdam, attendance 14,645, referee Daniel Siebert (Germany): Wales 0-4 Denmark. Scorers (as printed): Dolberg 27', 48', Mæhle 88', Braithwaite 90+4' (Denmark). Half-time not printed. Man of the match: Kasper Dolberg. Cards: Wales Joe Rodon 26', Kieffer Moore 40', David Brooks 80', Gareth Bale 90+3' (yellow), Harry Wilson 90' (red); none listed for Denmark. Wales (manager Rob Page, captain Gareth Bale): Danny Ward; Connor Roberts (off 40'); Joe Rodon; Chris Mepham; Ben Davies; Joe Morrell (off 59'); Joe Allen; Daniel James (off 78'); Aaron Ramsey; Gareth Bale; Kieffer Moore (off 78'); substitutes: Neco Williams (40'), Harry Wilson (59', sent off 90'), Tyler Roberts (78'), David Brooks (78'). Denmark (manager Kasper Hjulmand, captain Simon Kjær): Kasper Schmeichel; Andreas Christensen; Simon Kjær (off 77'); Jannik Vestergaard; Jens Stryger Larsen (off 77'); Pierre-Emile Højbjerg; Thomas Delaney (off 60'); Joakim Mæhle; Mikkel Damsgaard (off 60'); Kasper Dolberg (off 69'); Martin Braithwaite; substitutes: Mathias Jensen (60'), Christian Nørgaard (60'), Andreas Cornelius (69'), Nicolai Boilesen (77'), Joachim Andersen (77'). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
   },
   {
+    "id": "press-2021-0627-a-league-2020-21-ladder-and-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-27",
+    "effective": "2021-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "new-zealand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0627-a-league-2020-21-ladder-and-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_A-League"
+    ],
+    "notes": "R-315: A-League (men) 2020-21 regular-season ladder as printed (Pos Team P W-D-L GF-GA Pts), dated by the Grand Final day because the page prints no single end date: 1 Melbourne City 26 15-4-7 57-32 49; 2 Sydney FC 26 13-8-5 39-23 47; 3 Central Coast Mariners 26 12-6-8 35-31 42; 4 Brisbane Roar 26 11-7-8 36-28 40; 5 Adelaide United 26 11-6-9 39-41 39; 6 Macarthur FC 26 11-6-9 33-36 39; 7 Wellington Phoenix 26 10-8-8 44-34 38; 8 Western Sydney Wanderers 26 9-8-9 45-43 35; 9 Perth Glory 26 9-7-10 44-44 34; 10 Western United 26 8-4-14 30-47 28; 11 Newcastle Jets 26 5-6-15 24-38 21; 12 Melbourne Victory 26 5-4-17 31-60 19. Checked in code (P = W+D+L, Pts = 3W+D, GD = GF-GA, order by points then goal difference then goals scored, wins = losses, GF = GA): all passed. The season started later than usual because of the COVID-19 pandemic in Australia and New Zealand; Wellington Phoenix played most home matches at Wollongong Showground because of international travel restrictions (as printed). Top two enter at the semi-finals, 3rd-6th at the elimination-finals. Elimination-finals: 12 Jun 2021 Central Coast Mariners 0-2 Macarthur FC after extra time (Central Coast Stadium, Gosford; M'Mombwa 93', Ruhs 120+1'; 11,565; referee Shaun Evans); 13 Jun 2021 Brisbane Roar 1-2 Adelaide United (Dolphin Stadium, Brisbane; Parsons 56'; Juric 15', 19'; 7,782; referee Alex King). Semi-finals: 19 Jun 2021 Sydney FC 2-1 Adelaide United (Netstrata Jubilee Stadium, Sydney; Le Fondre 24' pen., Bobô 43'; Juande 64'; 7,500; referee Alireza Faghani); 20 Jun 2021 Melbourne City 2-0 Macarthur FC (Colakovski 54', Tilio 55'; 2,283; referee Daniel Elder). Grand Final 27 Jun 2021: Melbourne City 3-1 Sydney FC (own event). Melbourne City champions and premiers (first title in each). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2021-0627-a-league-grand-final-melbourne-city-v-sydney-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-27",
+    "effective": "2021-06-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2021-0627-a-league-grand-final-melbourne-city-v-sydney-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_A-League_Grand_Final"
+    ],
+    "notes": "R-315: A-League Grand Final, 2021-06-27, AAMI Park, Melbourne, attendance 14,017, referee Chris Beath: Melbourne City 3-1 Sydney FC. Scorers (as printed): Nathaniel Atkinson 23', Scott Jamieson 45+1' (pen.), Scott Galloway 90+3' (Melbourne City); Kosta Barbarouses 21' (Sydney FC); full time, no extra time. Joe Marston Medal: Nathaniel Atkinson. Cards: Melbourne City Marco Tilio 54', Stefan Colakovski 73'; Sydney Luke Brattan 25' then sent off (second booking) 35'. Melbourne City (head coach Patrick Kisnorbo): Tom Glover; Scott Galloway; Nuno Reis; Rostyn Griffiths; Scott Jamieson (captain); Florin Berenguer; Aiden O'Neill; Adrián Luna; Nathaniel Atkinson; Stefan Colakovski (off 74'); Marco Tilio; substitutes Matt Sutton, Ben Garuccio, Kerrin Stokes, Taras Gomulka, Craig Noone, Andrew Nabbout (74'), Raphael Borges Rodrigues. Sydney FC (head coach Steve Corica): Tom Heward-Belle; Paulo Retre; Alex Wilkinson (captain); Ben Warland; Joel King; Anthony Cáceres (off 86'); Luke Brattan (sent off 35'); Kosta Barbarouses; Alexander Baumjohann (off 72'); Bobô (off 38'); Adam Le Fondre; substitutes Adam Pavlesic, Patrick Flottmann, Harry Van Der Saag (38'), Callum Talbot, Milos Ninković (72'), Luke Ivanovic, Patrick Wood (86'). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
     "id": "press-2021-0901-finland-v-wales-friendly",
     "kind": "authority",
     "authority": "press",
@@ -3413,6 +3554,53 @@
       "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(2020%E2%80%93present)"
     ],
     "notes": "R-315: Friendly, 2022-03-29, Cardiff City Stadium, Cardiff, attendance 12,912: Wales 1-1 Czech Republic. Scorers (as printed): Colwill 34' (Wales); Souček 32' (Czech Republic). No line-ups printed on the page(s) read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0528-a-league-2021-22-ladder-and-finals",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-28",
+    "effective": "2022-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia",
+        "new-zealand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0528-a-league-2021-22-ladder-and-finals",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_A-League_Men"
+    ],
+    "notes": "R-315: A-League (men) 2021-22 regular-season ladder as printed (Pos Team P W-D-L GF-GA Pts), dated by the Grand Final day because the page prints no single end date: 1 Melbourne City 26 14-7-5 55-33 49; 2 Melbourne Victory 26 13-9-4 42-25 48; 3 Western United 26 13-6-7 40-30 45; 4 Adelaide United 26 12-7-7 38-31 43; 5 Central Coast Mariners 26 12-6-8 49-35 42; 6 Wellington Phoenix 26 12-3-11 34-49 39; 7 Macarthur FC 26 9-6-11 38-47 33; 8 Sydney FC 26 8-7-11 37-44 31; 9 Newcastle Jets 26 8-5-13 45-43 29; 10 Western Sydney Wanderers 26 6-9-11 30-38 27; 11 Brisbane Roar 26 7-5-14 29-39 26; 12 Perth Glory 26 4-6-16 20-43 18. Checked in code (P = W+D+L, Pts = 3W+D, GD = GF-GA, order by points then goal difference then goals scored, wins = losses, GF = GA): all passed. Played 19 Nov 2021 to 28 May 2022, twelve clubs. No points deductions or postponements are printed in the text read. Elimination-finals: 14 May 2022 Western United 1-0 Wellington Phoenix (AAMI Park, Melbourne; Prijović 10'; 3,376; referee Alex King); 15 May 2022 Adelaide United 3-1 Central Coast Mariners (Coopers Stadium, Adelaide; Goodwin 26', Yengi 67', Bernardo 90+2'; Roux 71'; 10,113; referee Daniel Elder). Semi-finals (two legs): Western United v Melbourne Victory 17 May 2022 0-1 (Brimmer 74'; 7,295; referee Alireza Faghani), 21 May 2022 Melbourne Victory 1-4 Western United (Brimmer 37'; Prijović 18', 49', Wales 78', Wenzel-Halls 90+9'; 15,349; referee Alex King), Western United won 4-2 on aggregate; Adelaide United v Melbourne City first leg 18 May 2022 0-0, second leg printed only as 2-1 after extra time in the summary table (match details not read), Melbourne City won 2-1 on aggregate. Grand Final 28 May 2022: Melbourne City 0-2 Western United (own event). Western United champions (first title), Melbourne City premiers (second premiership). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
+  },
+  {
+    "id": "press-2022-0528-a-league-grand-final-melbourne-city-v-western-united",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-28",
+    "effective": "2022-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2022-0528-a-league-grand-final-melbourne-city-v-western-united",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_A-League_Men_Grand_Final"
+    ],
+    "notes": "R-315: A-League Grand Final, 2022-05-28, AAMI Park, Melbourne, attendance 22,495, referee Chris Beath (assistants Anton Shchetinin, Ashley Beecham; fourth official Daniel Elder; fifth Andrej Giev; VAR Kris Griffiths-Jones, Kate Jacewicz, Kearney Robinson): Melbourne City 0-2 Western United. Scorers (as printed): Nuno Reis 2' (own goal, for Western United); Aleksandar Prijović 30' (Western United); no extra time or penalties reported. Joe Marston Medal: Aleksandar Prijović. Cards: Western United Lachlan Wales 84', Dylan Wenzel-Halls 65'. Melbourne City (head coach Patrick Kisnorbo): Tom Glover; Nuno Reis; Rostyn Griffiths (off 66'); Curtis Good; Carl Jenkinson (off 46'); Scott Jamieson (captain); Andrew Nabbout; Florin Berenguer; Connor Metcalfe (off 78'); Mathew Leckie; Jamie Maclaren; substitutes Matt Sutton, Scott Galloway (46'), Jordan Bos, Tsubasa Endoh, Taras Gomulka (78'), Stefan Colakovski, Marco Tilio (66'). Western United (head coach John Aloisi): Jamie Young; Josh Risdon (captain); Tomoki Imai; Léo Lacroix; Ben Garuccio; Neil Kilkenny; Steven Lustica (off 63'); Lachlan Wales (off 89'); Dylan Wenzel-Halls (off 89'); Connor Pain (off 82'); Aleksandar Prijović; substitutes Ryan Scott, Dylan Pierias (89'), Ben Collins, Nicolas Milanovic, Jerry Skotadis (63'), Adisu Bayew (82'), Rhys Bozinovski (89'). The page's line-up headings are placed inconsistently; attributed by the coach names, the scorers and the medal winner. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers, minutes and attendances are unverified."
   },
   {
     "id": "press-2022-0601-poland-v-wales-2022-23-nations-league-a",
