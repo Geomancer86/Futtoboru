@@ -33,3 +33,8 @@ Checked: 509 names (363 + 146), births found 3, placeholders left: 2291 of 2294.
 ## Next batch ideas
 1. Late-list names 146-1487 of the Scottish placeholder list (script `.scratch` order by first season): same query, window 1855-1935.
 2. Scottish placeholders via club-history pages the fetch tool can read (londonhearts.com player pages, Hibs/Queen's Park history sites) rather than Wikidata.
+
+## Fold (R-280, 2026-12-02)
+- `incoming/R-280/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/staging_corrections.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

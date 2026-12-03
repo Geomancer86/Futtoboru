@@ -8355,5 +8355,15 @@
     ],
     "notes": "PM scan: same name stem and same full birth date 1986-03-06 (placeholder id whose birth was corrected later).",
     "applied": true
+  },
+  {
+    "keep": "john-winning-murray-1865",
+    "drop": "john-murray-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q16031804"
+    ],
+    "notes": "R-280: both ids are Wikidata Q16031804 (John Winning Murray), same birth 1865-04-24.",
+    "applied": true
   }
 ]
