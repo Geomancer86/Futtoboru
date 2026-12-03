@@ -509,8 +509,18 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             if (armed != null && ballView != null) {
                 double dx = ballView.x - t.x;
                 double dy = ballView.y - t.y;
-                p.windup = PoseCues.windup(armed.intent, armed.result == ActionCommand.RESULT_PENDING,
-                        Math.sqrt(dx * dx + dy * dy));
+                double dist = Math.sqrt(dx * dx + dy * dy);
+                boolean pending = armed.result == ActionCommand.RESULT_PENDING;
+                p.windup = PoseCues.windup(armed.intent, pending, dist);
+                p.anticipation = PoseCues.anticipation(armed.intent, pending, dist);
+            }
+            if (id.index == 0 && ballView != null && p.anticipation == PoseCues.Anticipation.NONE) {
+                BallComponent flight = balls.get(ballView.entity);
+                PossessionComponent own = possessions.get(ballView.entity);
+                if (flight != null && PoseCues.keeperSet(t.x, t.y, ballView.x, ballView.y, flight.vx, flight.vy,
+                        own != null && own.held)) {
+                    p.anticipation = PoseCues.Anticipation.KEEPER_SET;
+                }
             }
             p.celebrate = view.celebration().celebrating(body.team, body.slot, view.viewSeconds());
             p.dejected = view.moment().dejected(body.team, body.slot, view.viewSeconds());
