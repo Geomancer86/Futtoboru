@@ -90594,5 +90594,115 @@
       "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
     ],
     "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "wydad-ac",
+    "field": "notes",
+    "old": "R-228: Casablanca club (Stade Mohamed V staged the home leg); African Cup of Champions Clubs winners 1992, their first CAF club title as printed.",
+    "new": "R-228: Casablanca club (Stade Mohamed V staged the home leg); African Cup of Champions Clubs winners 1992, their first CAF club title as printed. R-275: Wydad AC page: infobox founded 8 May 1937 by seven Moroccans of the independence movement led by haj Mohamed Benjelloun Touimi (founding place not printed; based in Casablanca); the football section was created by Benjelloun Touimi on 11 June 1939; red home kit 'since inception'. 1939-40 Botola runner-up and Supercup winner; first championship 1947-48 after 'over nine years'; 1969-70 Throne Cup; 'first team to win the Domestic Double (Botola, Throne Cup): 1978'; 1992 and 2017 CAF Champions League. Stade Mohammed V (shared with Raja).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wydad_AC"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "wydad-ac",
+    "field": "founded",
+    "old": null,
+    "new": 1937,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wydad_AC"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "raja-ca",
+    "field": "notes",
+    "old": "R-223: Casablanca club (Stade Mohamed V). 1989 African Cup of Champions Clubs winners, the club's first CAF title: beat MC Oran 1-0 at home (Diagne 50') and lost 0-1 in Oran, then won the shoot-out 4-2; semi-final 4-2 on aggregate over Tonnerre Yaounde. Founding date not read in this batch.",
+    "new": "R-223: Casablanca club (Stade Mohamed V). 1989 African Cup of Champions Clubs winners, the club's first CAF title: beat MC Oran 1-0 at home (Diagne 50') and lost 0-1 in Oran, then won the shoot-out 4-2; semi-final 4-2 on aggregate over Tonnerre Yaounde. Founding date not read in this batch. R-275: Raja CA page: founded 20 March 1949 in the district of Derb Sultan, Casablanca (founders not named); colours green and white 'since the first matches' (the page says the founders chose green for hope and growth, unsourced); Pere Jego wanted the eagle as emblem and was coach from 1957; first Casablanca derby won 10 February 1957; home games moved to Stade Mohammed V in 1955; six consecutive league titles 1995-96 to 2000-01; CAF Champions League 1989, 1997, 1999; lost the 2013 Club World Cup final to Bayern Munich.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raja_CA"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "raja-ca",
+    "field": "founded",
+    "old": null,
+    "new": 1949,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raja_CA"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "esperance-de-tunis",
+    "field": "notes",
+    "old": "R-228: Tunis club; African Cup of Champions Clubs winners 1994, their first African title as printed.",
+    "new": "R-228: Tunis club; African Cup of Champions Clubs winners 1994, their first African title as printed. R-275: Esperance de Tunis page: founded 15 January 1919 at the Cafe de l'Esperance in the Bab Souika district of Tunis by Muhamed Zouaoui and Hedi Kallel (Othman Ben Soltan advocated it); the authorities required a French president, Louis Montassier; first colours green and white, later red and yellow (year not printed; two accounts of the switch via Chedly Zouiten differ); 1936 promotion; 1939 Tunisian Cup 4-1 v Etoile du Sahel; 1971 supporters rioted at Stade El Menzah after a lost final and the club lost its first-division right; 1993 Arab Club Champions Cup; 1994 CAF Champions League; Hammadi Agrebi Stadium 65,000. The page names two different 1936 and 1955 opponents in different sections.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Esp%C3%A9rance_Sportive_de_Tunis"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "esperance-de-tunis",
+    "field": "founded",
+    "old": null,
+    "new": 1919,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Esp%C3%A9rance_Sportive_de_Tunis"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "club-africain",
+    "field": "notes",
+    "old": "R-228: Tunis club (Stade El Menzah staged the home leg); African Cup of Champions Clubs winners 1991.",
+    "new": "R-228: Tunis club (Stade El Menzah staged the home leg); African Cup of Champions Clubs winners 1991. R-275: Club Africain page: founded 4 October 1920 in the Bab Jdid district of Tunis, continuing Stade Africain (a local association active 1915-1918); founders not named; red and white vertical stripes 'since its founding'; 1937 promotion to the top division; first league titles 1946-47 and 1947-48; 1960s golden era under the Italian manager Fabio Roccheggiani; 1971 Maghreb Cup Winners Cup, the first Tunisian international trophy; 1991 African Cup of Champions Clubs (7-3 aggregate v Villa SC); 1991-92 quadruple (league, cup, African Champions League, Afro-Asian Club Championship); Hammadi Agrebi Stadium, Rades, 65,000 (home since 2001; earlier Stade El Menzah).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Africain"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "club-africain",
+    "field": "founded",
+    "old": null,
+    "new": 1920,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Africain"
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "shooting-stars-sc",
+    "field": "notes",
+    "old": "R-228: Nigerian club; CAF Cup winners 1992 (first title as printed).",
+    "new": "R-228: Nigerian club; CAF Cup winners 1992 (first title as printed). R-275: Shooting Stars page: infobox 'founded 1950s (as WNDC Ibadan)' (exact date and place not printed beyond Ibadan); Western Nigeria Development Corporation; later IICC (Industrial Investment and Credit Corporation) Shooting Stars; nickname suggested by founding members Jide Johnson and Niyi Omowon; won the 1971 Nigerian FA Cup as WNDC, the first club to win it on a club basis; 1972 a founder of the Nigerian Premier League; 1976 African Cup Winners' Cup, the first Nigerian club to win an international trophy; African Cup of Champions Clubs runners-up 1984 and 1996; Premier League titles 1976, 1980, 1983, 1995, 1998; West African Club Championship 1998; relegated 2006 and 2017; Lekan Salami Stadium, 10,000 (earlier Liberty Stadium).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shooting_Stars_S.C."
+    ],
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "asec-mimosas",
+    "field": "notes",
+    "old": "R-237: Abidjan club; finalist in 1995 and CAF Champions League winners 1998 (R-237). Robert Champroux Stadium, capacity 10,000 as printed.",
+    "new": "R-237: Abidjan club; finalist in 1995 and CAF Champions League winners 1998 (R-237). Robert Champroux Stadium, capacity 10,000 as printed. R-275: ASEC Mimosas page (R-275 read): founded 29 April 1948 by businessmen from West Africa, Lebanon and France, from the Sol-beni site in Abidjan-M'pouto (no individual founders named, no name changes printed); 1954 first professional coach, the Frenchman Guy Fabre; first Premier Division title 1963; five titles in 1970-1975; Roger Ouegnin elected president 19 November 1989; six in a row 1990-1995; 1993 Jean-Marc Guillou joins and the academy is founded; 1998 CAF Champions League; 1999 CAF Super Cup (3-1 v Esperance de Tunis); seven in a row 2000-2006; 2001 Guillou moves to KSK Beveren; 2006 link with Charlton Athletic; Stade Robert Champroux, 10,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASEC_Mimosas"
+    ],
+    "applied": true
   }
 ]

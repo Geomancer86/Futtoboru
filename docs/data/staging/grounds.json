@@ -11960,5 +11960,261 @@
     ],
     "notes": "R-273: Opening not printed; coordinates not read.",
     "capacity": 3782
+  },
+  {
+    "id": "hrazdan-stadium-yerevan",
+    "name": "Hrazdan Stadium",
+    "description": "Home ground of Ararat Yerevan between 1971 and 2015 as printed; capacity not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Ararat_Yerevan"
+    ],
+    "notes": "R-274: Only the years of use are printed on the club page; capacity, opening and coordinates not read. The Vazgen Sargsyan Republican Stadium (capacity 14,403) is the club's current ground."
+  },
+  {
+    "id": "ramaz-shengelia-stadium-kutaisi",
+    "name": "Ramaz Shengelia Stadium",
+    "description": "Ground of Torpedo Kutaisi in Kutaisi, capacity 10,400 as printed; named Givi Kiladze Stadium until 2015.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Torpedo_Kutaisi"
+    ],
+    "notes": "R-274: Opening not printed; coordinates not read; the capacity is today's figure, not that of the Soviet years.",
+    "capacity": 10400
+  },
+  {
+    "id": "zalgiris-stadium-vilnius",
+    "name": "Žalgiris Stadium",
+    "description": "Previous home ground of Žalgiris Vilnius in Vilnius, capacity 15,029 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_%C5%BDalgiris"
+    ],
+    "notes": "R-274: Opening and years of use not printed on the club page; coordinates not read; the club now plays at the LFF Stadium (5,067, opened 2004).",
+    "capacity": 15029
+  },
+  {
+    "id": "pakhtakor-central-stadium-tashkent",
+    "name": "Pakhtakor Central Stadium",
+    "description": "Home ground of Pakhtakor Tashkent; built 1956 with 55,000 seats as the body text prints, capacity 35,000 in the infobox after the 2009 reconstruction.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Pakhtakor_Tashkent"
+    ],
+    "notes": "R-274: Opening year 1956 as printed; capacity is the infobox figure after 2009 (55,000 in 1956 per the text); coordinates not read.",
+    "capacity": 35000
+  },
+  {
+    "id": "almaty-central-stadium",
+    "name": "Almaty Central Stadium",
+    "description": "Ground of Kairat in Almaty (Alma-Ata), capacity 23,804 as printed; commissioned in 1958, first official match there 10 April 1960.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Kairat"
+    ],
+    "notes": "R-274: Capacity is today's printed figure; coordinates not read.",
+    "capacity": 23804
+  },
+  {
+    "id": "asim-ferhatovic-hase-stadium-sarajevo",
+    "name": "Asim Ferhatović Hase Stadium",
+    "description": "Koševo stadium in Sarajevo, home of FK Sarajevo, capacity 34,700 as printed, opened 1947.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Sarajevo"
+    ],
+    "notes": "R-274: Opening year 1947 as printed (citation on the page); capacity is today's printed figure; coordinates not read.",
+    "capacity": 34700
+  },
+  {
+    "id": "grbavica-stadium-sarajevo",
+    "name": "Grbavica Stadium",
+    "description": "Home ground of Željezničar in Sarajevo, 13,057 seats as printed, officially opened 13 September 1951.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_%C5%BDeljezni%C4%8Dar_Sarajevo"
+    ],
+    "notes": "R-274: Opening as printed (page gives no citation number); the club played at Kosevo from 1968 and returned later; coordinates not read.",
+    "capacity": 13057
+  },
+  {
+    "id": "bijeli-brijeg-stadium-mostar",
+    "name": "Bijeli Brijeg Stadium",
+    "description": "Historic ground of Velež Mostar, capacity 9,000 as listed; first match there 7 September 1958 (2-1 v Željezničar); built largely through youth work actions and completed in the late 1950s.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Vele%C5%BE_Mostar"
+    ],
+    "notes": "R-274: Opening year not explicitly printed, the first match date is; the club lost access in 1992 and the ground later went to Zrinjski; coordinates not read.",
+    "capacity": 9000
+  },
+  {
+    "id": "banja-luka-city-stadium",
+    "name": "Banja Luka City Stadium",
+    "description": "Home ground of Borac Banja Luka, capacity 10,030 as printed; opening ceremony 5 September 1937.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Borac_Banja_Luka"
+    ],
+    "notes": "R-274: Capacity is today's printed figure; coordinates not read.",
+    "capacity": 10030
+  },
+  {
+    "id": "stadion-tusanj-tuzla",
+    "name": "Stadion Tušanj",
+    "description": "Home ground of Sloboda Tuzla, capacity 7,200 as printed, 1957 to present.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Sloboda_Tuzla"
+    ],
+    "notes": "R-274: Opening given as 1957 in the sidebar; capacity today's figure; coordinates not read.",
+    "capacity": 7200
+  },
+  {
+    "id": "cair-stadium-nis",
+    "name": "Čair Stadium",
+    "description": "Home ground of Radnički Niš in Niš; construction finished in 1963 with a capacity of 40,000, reduced to 18,151 after the 2011-12 renovation.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Radni%C4%8Dki_Ni%C5%A1"
+    ],
+    "notes": "R-274: Capacity 18,151 is today's figure; the Yugoslav-era capacity is the 40,000 printed for 1963; coordinates not read.",
+    "capacity": 18151
+  },
+  {
+    "id": "bezigrad-stadium-ljubljana",
+    "name": "Bežigrad Stadium",
+    "description": "Home ground of NK Olimpija Ljubljana (1945) in Ljubljana, capacity 8,211 as printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NK_Olimpija_Ljubljana_(1945)"
+    ],
+    "notes": "R-274: Opening year not printed; capacity is the figure printed today; coordinates not read.",
+    "capacity": 8211
+  },
+  {
+    "id": "omar-hamadi-stadium",
+    "name": "Omar Hamadi Stadium",
+    "capacity": 10000,
+    "ownedByClub": false,
+    "description": "Home ground of USM Alger in Algiers until 2022, capacity 10,000 as the page's grounds section prints it; the page's infobox instead names the Stade du 5 Juillet (64,000) as the ground, and the two statements are not reconciled. Read through the fetch tool (a small model summarised the page); capacity as the infobox prints it today, not the figure of the years the club played there; coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/USM_Alger"
+    ],
+    "notes": "R-275: Facts from the USM Alger page only."
+  },
+  {
+    "id": "hedi-enneifer-stadium",
+    "name": "Hedi-Enneifer Stadium",
+    "capacity": 12000,
+    "ownedByClub": false,
+    "description": "Home ground of Stade Tunisien in Le Bardo, Tunis, capacity 12,000 as the page prints it; opening date not printed. Read through the fetch tool (a small model summarised the page); capacity as the infobox prints it today, not the figure of the years the club played there; coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stade_Tunisien"
+    ],
+    "notes": "R-275: Facts from the Stade Tunisien page only."
+  },
+  {
+    "id": "stade-26-mars-bamako",
+    "name": "Stade du 26 Mars",
+    "capacity": 50000,
+    "ownedByClub": false,
+    "description": "Stadium in the centre of Bamako used by Djoliba AC and Stade Malien, capacity 50,000 as both clubs' infoboxes print it (the Stade Malien page flags its figure as uncited). Read through the fetch tool (a small model summarised the page); capacity as the infobox prints it today, not the figure of the years the club played there; coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Djoliba_AC",
+      "https://en.wikipedia.org/wiki/Stade_Malien"
+    ],
+    "notes": "R-275: Facts from the two club pages only; opening date not printed."
+  },
+  {
+    "id": "stade-de-la-mission-conakry",
+    "name": "Stade de la Mission",
+    "capacity": 1000,
+    "ownedByClub": false,
+    "description": "Home ground of AS Kaloum Star in Conakry, capacity 1,000 as printed on the club page, where the figure is tagged citation needed. Read through the fetch tool (a small model summarised the page); capacity as the infobox prints it today, not the figure of the years the club played there; coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AS_Kaloum_Star"
+    ],
+    "notes": "R-275: Facts from the AS Kaloum Star page only."
+  },
+  {
+    "id": "stade-du-28-septembre-conakry",
+    "name": "Stade du 28 Septembre",
+    "capacity": 25000,
+    "ownedByClub": false,
+    "description": "Home ground of Horoya AC in Conakry, capacity 25,000 as printed on the club page. Read through the fetch tool (a small model summarised the page); capacity as the infobox prints it today, not the figure of the years the club played there; coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Horoya_AC"
+    ],
+    "notes": "R-275: Facts from the Horoya AC page only."
+  },
+  {
+    "id": "tripoli-stadium",
+    "name": "Tripoli Stadium",
+    "capacity": 50000,
+    "ownedByClub": false,
+    "description": "Stadium in Tripoli shared by Al Ahli Tripoli, Al Ittihad and Al Madina; capacity 50,000 in both club infoboxes (the Al Ittihad page's stadium section says 45,000). Read through the fetch tool (a small model summarised the page); capacity as the infobox prints it today, not the figure of the years the club played there; coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Al-Ittihad_Club_(Tripoli)",
+      "https://en.wikipedia.org/wiki/Al_Ahli_SC_(Tripoli)"
+    ],
+    "notes": "R-275: Facts from the two club pages only; opening date not printed."
+  },
+  {
+    "id": "accra-sports-stadium",
+    "name": "Accra Sports Stadium",
+    "capacity": 40000,
+    "ownedByClub": false,
+    "description": "Home ground of Accra Great Olympics, capacity 40,000 as the club page's infobox prints it (unsourced there). Read through the fetch tool (a small model summarised the page); capacity as the infobox prints it today, not the figure of the years the club played there; coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accra_Great_Olympics"
+    ],
+    "notes": "R-275: Facts from the Great Olympics page only."
+  },
+  {
+    "id": "dan-anyiam-stadium",
+    "name": "Dan Anyiam Stadium",
+    "capacity": 10000,
+    "ownedByClub": false,
+    "description": "Ground of Heartland FC (earlier Iwuanyanwu Nationale) in Owerri, capacity 10,000 as the infobox prints it without tying it to a venue in the text; Okigwe Stadium was used temporarily during renovations. Read through the fetch tool (a small model summarised the page); capacity as the infobox prints it today, not the figure of the years the club played there; coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heartland_F.C."
+    ],
+    "notes": "R-275: Facts from the Heartland page only."
+  },
+  {
+    "id": "lekan-salami-stadium",
+    "name": "Lekan Salami Stadium",
+    "capacity": 10000,
+    "ownedByClub": false,
+    "description": "Home ground of Shooting Stars in Ibadan, named after a deceased supporter of the club, capacity 10,000 as the infobox prints it; the club previously played at Liberty Stadium, Ibadan (capacity not printed). Read through the fetch tool (a small model summarised the page); capacity as the infobox prints it today, not the figure of the years the club played there; coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shooting_Stars_S.C."
+    ],
+    "notes": "R-275: Facts from the Shooting Stars page only."
+  },
+  {
+    "id": "stade-robert-champroux",
+    "name": "Stade Robert Champroux",
+    "capacity": 10000,
+    "ownedByClub": false,
+    "description": "Abidjan stadium used by ASEC Mimosas and Africa Sports, capacity 10,000 as the ASEC page's infobox prints it (the Stade d'Abidjan page prints 5,000 for it; the Stade d'Abidjan history section names the Stade Municipal d'Abidjan). Read through the fetch tool (a small model summarised the page); capacity as the infobox prints it today, not the figure of the years the club played there; coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ASEC_Mimosas",
+      "https://en.wikipedia.org/wiki/Stade_d%27Abidjan"
+    ],
+    "notes": "R-275: Africa Sports (R-222) was staged with the same 10,000 figure; opening date not printed."
+  },
+  {
+    "id": "hammadi-agrebi-stadium",
+    "name": "Hammadi Agrebi Stadium",
+    "capacity": 65000,
+    "ownedByClub": false,
+    "description": "Stadium at Rades, Tunis, home of Esperance de Tunis and, 'since 2001', of Club Africain (who played earlier at Stade El Menzah); capacity 65,000 in both club infoboxes. Read through the fetch tool (a small model summarised the page); capacity as the infobox prints it today, not the figure of the years the club played there; coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Esp%C3%A9rance_Sportive_de_Tunis",
+      "https://en.wikipedia.org/wiki/Club_Africain"
+    ],
+    "notes": "R-275: Facts from the two club pages only; opening date not printed."
+  },
+  {
+    "id": "stade-mohammed-v-casablanca",
+    "name": "Stade Mohammed V",
+    "capacity": 45000,
+    "ownedByClub": false,
+    "description": "Casablanca stadium shared by Wydad AC and Raja CA (Raja moved its home games there in 1955); capacity printed variously: Raja infobox 45,000 and body 45,891 seats, Wydad infobox 48,000 and body 67,000 (reduced to more than 80,000 in 2000, as garbled on the page); 45,000 staged. Read through the fetch tool (a small model summarised the page); capacity as the infobox prints it today, not the figure of the years the club played there; coordinates not read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raja_CA",
+      "https://en.wikipedia.org/wiki/Wydad_AC"
+    ],
+    "notes": "R-275: Figures not reconciled on the pages; opening date not printed."
   }
 ]

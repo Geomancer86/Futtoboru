@@ -25,3 +25,12 @@ Soviet Top League 1936-50, 1954-82, 1991 and Yugoslav First League 1923-40 (one 
 1. Soviet and Yugoslav champions' squads (Dnipro 1983/1988, Dinamo Minsk 1982, Zenit 1984, Partizan 1983/86/87, Sarajevo 1985, Vojvodina 1989) from club/season pages.
 2. Remaining clubs listed above and Soviet Cup / Yugoslav Cup final pages (runners-up, venues, dates); Soviet First League champions.
 3. Dinamo Tbilisi, Dinamo Minsk, Dnipro deepen from the facts listed; Soviet Union and Yugoslavia period countries (STAGING_SCHEMA_PROPOSALS section 8).
+
+## Fold (R-274, 2026-12-02)
+- `incoming/R-274/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 30 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 15 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

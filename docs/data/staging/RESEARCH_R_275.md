@@ -35,3 +35,15 @@ Validated: `python tools/data/staging.py validate --incoming R-275` -> 0 errors.
 1. Clubs not staged: Hafia history deepening, Real Bamako/AS Real, Cercle Olympique, Onze Freres de Bassam, SC Gagnoa, Ashanti Gold, Sekondi Hasaacas, Real Republicans, Stationery Stores, Julius Berger, Racing Club de Tunis, CA Bizertin, CS Hammam-Lif, AS Marsa, MAS Fes, FUS Rabat, Kenitra AC, MC Oujda, USM Casablanca, Al Madina, Al Tahaddi, Al Ahly Benghazi (football page), RC Kouba, USM El Harrach, CS Constantine.
 2. Football in Tunisia/Morocco/Ghana/Nigeria/Mali/Guinea pages for colonial first clubs; season pages for the first seasons (Egypt 1948-49, Algeria 1962-63, Tunisia 1907, Libya 1963-64).
 3. League tables of the first seasons and cup final venues; stadium pages for coordinates.
+
+## Fold (R-275, 2026-12-02)
+- `incoming/R-275/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 34 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/en_history_fixes.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/es_history_fixes.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 12 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
