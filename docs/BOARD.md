@@ -11,7 +11,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
 | R-06 (FUT-03 card 5): R-06a-c trial scenes (scenario setup + view using existing drills) | WORKSTATION | `ws/R-06` | 2026-12-03 |
 | DAY-PERF: profile + cut the non-match day-loop cost (E19-SOAK: 3.8 s CPU/match incl. day processing vs 1000 ms budget); no ECS internals | WORKSTATION | `ws/DAY-PERF` | 2026-12-03 |
-| ECS-INJ (D31): on ECS matches the engine's contact injuries become the stored injury list (days out, trainer lines, hurt list) so stats and list agree; instant matches unchanged | WORKSTATION | `ws/ECS-INJ` | 2026-12-03 |
 | STAT-01 (FUT-03 handed, MATCH-06 consumer): per-man and per-side match stats from ECS events on the result/report/player pages (passes, tackles, shots, saves, distance if logged), words + stars; instant matches keep today's view | WORKSTATION | `ws/STAT-01` | 2026-12-03 |
 | ECS-SAVE (FUT-03 handed): save size with ECS event logs over 4 seasons (probe in an ECS world) + prune/compact logs keeping replay-free stats | WORKSTATION | `ws/ECS-SAVE` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
