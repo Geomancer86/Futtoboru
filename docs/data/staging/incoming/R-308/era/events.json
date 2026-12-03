@@ -1,5 +1,2264 @@
 [
   {
+    "id": "press-20190515-italy-coppa-italia-final-2018-19-lazio-atalanta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-15",
+    "effective": "2019-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190515-italy-coppa-italia-final-2018-19-lazio-atalanta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_Coppa_Italia_final"
+    ],
+    "notes": "R-308: 2018-19 Coppa Italia final, single match: Atalanta 0-2 Lazio (Lazio won). 15 May 2019, kick-off 20:45 CEST, Stadio Olimpico, Rome. Attendance 57,059. Referee Luca Banti. Scorers: Milinkovic-Savic 82', Correa 90' (both Lazio). Extra time/penalties and half-time score not printed. Atalanta XI: Gollini 95, Masiello 5, Palomino 6, Djimsiti 19, Hateboer 33, de Roon 15, Freuler 11, Castagne 21, Gomez 10 (captain), Ilicic 72, Zapata 91; manager Gian Piero Gasperini; subs used Gosens 84', Pasalic 85', Barrow 84'. Lazio XI: Strakosha 1, Luiz Felipe 3, Acerbi 33, Bastos 15, Marusic 77, Parolo 16, Leiva 6, Luis Alberto 10, Lulic 19 (captain), Immobile 17, Correa 11; manager Simone Inzaghi; subs used Radu 36', Caicedo 66', Milinkovic-Savic 78'. Page defect: club headings sit beside kit images; XIs tied to clubs by printed managers and captains. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200617-italy-coppa-italia-final-2019-20-napoli-juventus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-06-17",
+    "effective": "2020-06-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200617-italy-coppa-italia-final-2019-20-napoli-juventus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_Coppa_Italia_final"
+    ],
+    "notes": "R-308: 2019-20 Coppa Italia final, single match, played late: Napoli 0-0 Juventus, Napoli won 4-2 on penalties (Napoli: Insigne, Politano, Maksimovic, Milik scored; Juventus: Dybala and Danilo missed, Bonucci and Ramsey scored). 17 June 2020, kick-off 21:00 CEST, Stadio Olimpico, Rome. Attendance printed as 0 (behind closed doors). Referee Daniele Doveri. No goals in normal time; no extra time per the page. Half-time score not printed. Napoli XI: Meret 1, Di Lorenzo 22, Maksimovic 19, Koulibaly 26, Mario Rui 6, Fabian Ruiz 8, Demme 4, Zielinski 20, Callejon 7, Mertens 14, Insigne 24 (captain); manager Gennaro Gattuso; subs used Politano 21, Milik 99, Allan 5, Hysaj 23, Elmas 12. Juventus XI: Buffon 77, Cuadrado 16, de Ligt 4, Bonucci 19 (captain), Alex Sandro 12, Bentancur 30, Pjanic 5, Matuidi 14, Douglas Costa 11, Dybala 10, Cristiano Ronaldo 7; manager Maurizio Sarri; subs used Danilo 13, Bernardeschi 33, Ramsey 8. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210519-italy-coppa-italia-final-2020-21-atalanta-juventus",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-19",
+    "effective": "2021-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210519-italy-coppa-italia-final-2020-21-atalanta-juventus",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_Coppa_Italia_final"
+    ],
+    "notes": "R-308: 2020-21 Coppa Italia final, single match: Atalanta 1-2 Juventus (Juventus won). 19 May 2021, kick-off 21:00 CEST, Mapei Stadium - Citta del Tricolore, Reggio Emilia. Attendance 4,300 as printed. Referee Davide Massa. Scorers: Kulusevski 31' (Juventus), Malinovskyi 41' (Atalanta), Chiesa 73' (Juventus). Half-time score and extra time/penalties not printed. Atalanta XI: Gollini 95, Tolói 2 (captain), Romero 17, Palomino 6, Hateboer 33, Freuler 11, de Roon 15, Gosens 8, Malinovskyi 18, Pessina 32, Zapata 91; manager Gian Piero Gasperini; subs used Muriel and Pasalic (68'), Ilicic 76', Djimsiti 77', Miranchuk 83'. Juventus XI: Buffon 77 (captain), Cuadrado 16, de Ligt 4, Chiellini 3, Danilo 13, McKennie 14, Bentancur 30, Rabiot 25, Chiesa 22, Kulusevski 44, Cristiano Ronaldo 7; manager Andrea Pirlo; subs used Dybala 74', Bonucci 83'. Page defects: club headings sit beside kit images, XIs tied by captains and managers; Tolói shown with both a red card 88' and a substitution marker 77'; last 637 characters of the page not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220511-italy-coppa-italia-final-2021-22-juventus-inter",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-11",
+    "effective": "2022-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220511-italy-coppa-italia-final-2021-22-juventus-inter",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_Coppa_Italia_final"
+    ],
+    "notes": "R-308: 2021-22 Coppa Italia final, single match: Juventus 2-4 Internazionale after extra time (Internazionale won). 11 May 2022, kick-off 21:00 CEST, Stadio Olimpico, Rome. Attendance 67,944. Referee Paolo Valeri. Scorers: Barella 7' (Inter), Alex Sandro 50' (Juventus), Vlahovic 52' (Juventus), Calhanoglu 80' pen (Inter), Perisic 99' pen and 102' (Inter). Half-time score not printed; no shoot-out. Juventus XI: Perin 36, Danilo 6, de Ligt 4, Chiellini 3 (captain), Alex Sandro 12, Cuadrado 11, Zakaria 28, Rabiot 25, Bernardeschi 20, Dybala 10, Vlahovic 7; manager Massimiliano Allegri; subs used Morata 41', Locatelli 67', Bonucci 67', Arthur 84', Pellegrini 91', Kean 99'. Internazionale XI: Handanovic 1 (captain), Skriniar 37, de Vrij 6, D'Ambrosio 33, Darmian 36, Barella 23, Brozovic 77, Calhanoglu 20, Perisic 14, Lautaro Martinez 10, Dzeko 9; manager Simone Inzaghi; subs used Correa 63', Dumfries 64', Dimarco 64', Vidal 90+1', Sanchez 90+1', Bastoni 116'. Page defect: club headings sit beside kit images; XIs tied by player identity; last 16,796 characters of the page not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190525-spain-copa-del-rey-final-2018-19-valencia-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-25",
+    "effective": "2019-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190525-spain-copa-del-rey-final-2018-19-valencia-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_Copa_del_Rey_final"
+    ],
+    "notes": "R-308: 2018-19 Copa del Rey final, single match: Valencia 2-1 Barcelona (Valencia won; no extra time or penalties printed). 25 May 2019, kick-off 21:00 (UTC+2), Estadio Benito Villamarin, Seville. Attendance 53,698. Referee Alberto Undiano Mallenco. Scorers: Gameiro 21' (Valencia), Rodrigo 33' (Valencia), Messi 73' (Barcelona). Half-time score not printed. Valencia XI: Domenech 13, Wass 18, Garay 24, Gabriel Paulista 5, Gaya 14, Soler 8, Parejo 10 (captain), Coquelin 17, Guedes 7, Rodrigo 19, Gameiro 9; manager Marcelino; subs used Kondogbia and Ferran Torres (65'), Piccini 72', Diakhaby 88'. Barcelona XI: Cillessen 1, Semedo 2, Pique 3, Lenglet 15, Alba 18, Arthur 8, Busquets 5, Rakitic 4, Sergi Roberto 20, Messi 10 (captain), Coutinho 7; manager Ernesto Valverde; subs used Malcom 46', Arturo Vidal 46', Alenya 76'. Page defect: the bold club labels sit above the wrong XIs; each XI is tied to its club by the manager lines and players. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210403-spain-copa-del-rey-final-2019-20-athletic-real-sociedad",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-04-03",
+    "effective": "2021-04-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210403-spain-copa-del-rey-final-2019-20-athletic-real-sociedad",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_Copa_del_Rey_final"
+    ],
+    "notes": "R-308: 2019-20 Copa del Rey final, single match, played late (3 April 2021, postponed by the pandemic; not stated in the part read): Athletic Bilbao 0-1 Real Sociedad (Real Sociedad won; no extra time or penalties printed). Kick-off 21:30 CEST, La Cartuja, Seville. Attendance printed as 0 (behind closed doors). Referee Xavier Estrada Fernandez. Scorer: Mikel Oyarzabal 63' pen (Real Sociedad). Half-time score not printed. Athletic XI: Unai Simon 1, de Marcos 18, Yeray Alvarez 5, Inigo Martinez 4, Berchiche 17, Berenguer 12, Dani Garcia 14, Vencedor 27, Muniain 10 (captain), Inaki Williams 9, Raul Garcia 22; manager Marcelino; subs used Capa, Vesga 76', Unai Lopez 68', Villalibre 76'. Real Sociedad XI: Remiro 1, Gorosabel 18, Zubeldia 5, Le Normand 24, Monreal 20, Zubimendi 36, David Silva 21, Merino 8, Portu 7, Isak 19, Oyarzabal 10 (captain); manager Imanol Alguacil; subs used Elustondo, Guevara 85', Carlos Fernandez 89', Barrenetxea 89'. Page defect: the XI blocks are not cleanly labelled; tied to clubs by the manager rows placed after each block. Last 15,360 characters of the page not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210417-spain-copa-del-rey-final-2020-21-athletic-barcelona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-04-17",
+    "effective": "2021-04-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210417-spain-copa-del-rey-final-2020-21-athletic-barcelona",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_Copa_del_Rey_final"
+    ],
+    "notes": "R-308: 2020-21 Copa del Rey final, single match: Athletic Bilbao 0-4 Barcelona (Barcelona won; no extra time or penalties printed). 17 April 2021, kick-off 21:30 CEST, La Cartuja, Seville. Attendance printed as 0 (behind closed doors). Referee Juan Martinez Munuera. Scorers: Griezmann 60', De Jong 63', Messi 68' and 72' (all Barcelona). Half-time score not printed. Athletic XI: Unai Simon 1, de Marcos 18, Yeray Alvarez 5, Inigo Martinez 4, Balenziaga 24, Berenguer 12, Dani Garcia 14, Unai Lopez 8, Muniain 10 (captain), Inaki Williams 9, Raul Garcia 22; manager Marcelino; subs used Lekue 46', Vesga 54', Berchiche 67', Unai Nunez 67', Villalibre 67'. Barcelona XI: ter Stegen 1, Mingueza 28, Pique 3, Lenglet 15, Busquets 5, Dest 2, de Jong 21, Pedri 16, Alba 18, Messi 10 (captain), Griezmann 7; manager Ronald Koeman; subs used Sergi Roberto 74', Ilaix Moriba 81', Araujo 82', Braithwaite 87', Dembele 88'. Page defect: the club labels and kit images sit above the wrong XIs; tied by players and managers. Last 15,907 characters of the page not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220423-spain-copa-del-rey-final-2021-22-betis-valencia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-04-23",
+    "effective": "2022-04-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220423-spain-copa-del-rey-final-2021-22-betis-valencia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_Copa_del_Rey_final"
+    ],
+    "notes": "R-308: 2021-22 Copa del Rey final, single match: Real Betis 1-1 Valencia after extra time, Real Betis won 5-4 on penalties (Betis scored: Willian Jose, Joaquin, Guardado, Tello, Miranda; Valencia scored: Soler, Racic, Guedes, Gaya; Musah missed). 23 April 2022, kick-off 22:00 CEST, La Cartuja, Seville. Attendance 53,387. Referee Alejandro Hernandez Hernandez. Scorers: Iglesias 11' (Betis), Duro 30' (Valencia). Half-time score not printed. Betis XI: Bravo 25, Bellerin 19, Pezzella 16, Bartra 5, Alex Moreno 15, Guido Rodriguez 21, William Carvalho 14, Canales 10 (captain), Fekir 8, Juanmi 7, Borja Iglesias 9; manager Manuel Pellegrini; subs used Joaquin 86', Guardado 102', Willian Jose 102', Miranda 106', Tello 111', Ruibal 111'. Valencia XI: Mamardashvili 28, Diakhaby 12, Gabriel Paulista 5, Alderete 15, Foulquier 20, Gaya 14 (captain), Guillamon 6, Ilaix Moriba 23, Soler 10, Guedes 7, Duro 19; manager Jose Bordalas; subs used Correia 79', Racic 85', Bryan Gil 85', Musah 100'. Page defect: the club headings sit above the wrong XIs; tied by players and managers. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190525-germany-dfb-pokal-final-2018-19-leipzig-bayern",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-25",
+    "effective": "2019-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190525-germany-dfb-pokal-final-2018-19-leipzig-bayern",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_DFB-Pokal_final"
+    ],
+    "notes": "R-308: 2018-19 DFB-Pokal final, single match: RB Leipzig 0-3 Bayern Munich (Bayern won; no extra time or penalties printed). 25 May 2019, kick-off 20:00 CEST, Olympiastadion, Berlin. Attendance 74,322. Referee Tobias Stieler. Scorers: Lewandowski 29' and 85', Coman 78' (all Bayern). Half-time score not printed. RB Leipzig XI: Gulacsi 1, Klostermann 16, Konate 6, Orban 4 (captain), Halstenberg 23, Adams 14, Sabitzer 7, Kampl 44, Forsberg 10, Poulsen 9, Werner 11; manager Ralf Rangnick; subs used Laimer 65', Upamecano 70', Haidara 82'. Bayern XI: Neuer 1 (captain), Kimmich 32, Suele 4, Hummels 5, Alaba 27, Javi Martinez 8, Thiago 6, Gnabry 22, Mueller 25, Coman 29, Lewandowski 9; manager Niko Kovac; subs used Tolisso 24 (65'), Robben 10 (73'), Ribery 7 (87'), Renato Sanches 35 (no minute marked). Page defect: the lineup headings are swapped against the managers; XIs tied to clubs by managers, players and scorers. Last 11,473 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200704-germany-dfb-pokal-final-2019-20-leverkusen-bayern",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-07-04",
+    "effective": "2020-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200704-germany-dfb-pokal-final-2019-20-leverkusen-bayern",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_DFB-Pokal_final"
+    ],
+    "notes": "R-308: 2019-20 DFB-Pokal final, single match, played late: Bayer Leverkusen 2-4 Bayern Munich (Bayern won; no extra time or penalties printed). 4 July 2020, kick-off 20:00 CEST, Olympiastadion, Berlin. Attendance printed as 0 (behind closed doors). Referee Tobias Welz. Scorers: Alaba 16', Gnabry 24', Lewandowski 59' and 89' (Bayern); S. Bender 64', Havertz 90+5' pen (Leverkusen). Half-time score not printed. Leverkusen XI: Hradecky 1, Lars Bender 8 (captain), Sven Bender 5, Tapsoba 12, Wendell 18, Aranguiz 20, Baumgartlinger 15, Diaby 19, Amiri 11, Bailey 9, Havertz 29; manager Peter Bosz; subs used Demirbay 46', Volland 46', Bellarabi 76', Weiser 82'. Bayern XI: Neuer 1 (captain), Pavard 5, Boateng 17, Alaba 27, Davies 19, Kimmich 32, Goretzka 18, Gnabry 22, Mueller 25, Coman 29, Lewandowski 9; manager Hansi Flick; subs used Perisic 64', Lucas Hernandez 69', Thiago 87', Coutinho 87', Cuisance 11 (listed as a sub, no minute shown). Page defect: Bayern substitution data incomplete. Last 6,427 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210513-germany-dfb-pokal-final-2020-21-leipzig-dortmund",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-13",
+    "effective": "2021-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210513-germany-dfb-pokal-final-2020-21-leipzig-dortmund",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_DFB-Pokal_final"
+    ],
+    "notes": "R-308: 2020-21 DFB-Pokal final, single match: RB Leipzig 1-4 Borussia Dortmund (Dortmund won; no extra time or penalties printed). 13 May 2021, kick-off 20:45 CEST, Olympiastadion, Berlin. Attendance printed as 0 (behind closed doors). Referee Felix Brych. Scorers: Sancho 5' and 45+1', Haaland 28' and 87' (Dortmund); Olmo 71' (Leipzig). Half-time score not printed. Leipzig XI: Gulacsi 1, Klostermann 16, Upamecano 5, Halstenberg 23, Kampl 44, Mukiele 22, Olmo 25, Sabitzer 7 (captain), Haidara 8, Soerloth 19, Hwang Hee-chan 11; manager Julian Nagelsmann; subs used Poulsen 9 and Nkunku 18 (46'), Forsberg 10 and Laimer 27 (62'), Henrichs 39 (70'). Dortmund XI: Buerki 1, Piszczek 26, Akanji 16, Hummels 15, Guerreiro 13, Emre Can 23, Bellingham 22, Dahoud 8, Sancho 7, Haaland 9, Reus 11 (captain); manager Edin Terzic; subs used Hazard 10 (46'), Delaney 6 (74'), Meunier 24 (89'), Brandt 19 and Reyna 32 (90+2'). Page defect: the lineup headings and club labels are inconsistent; XIs tied to clubs by managers, captains and scorers. Last characters of the page not checked beyond the first 100,000 summary. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220521-germany-dfb-pokal-final-2021-22-freiburg-leipzig",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-21",
+    "effective": "2022-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "germany"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220521-germany-dfb-pokal-final-2021-22-freiburg-leipzig",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_DFB-Pokal_final"
+    ],
+    "notes": "R-308: 2021-22 DFB-Pokal final, single match: SC Freiburg 1-1 RB Leipzig after extra time, RB Leipzig won 4-2 on penalties (Leipzig scored: Nkunku, Orban, Olmo, Henrichs; Freiburg scored: Petersen, K. Schlotterbeck; Guenter and Demirovic missed). 21 May 2022, kick-off 20:00 CEST, Olympiastadion, Berlin. Attendance 74,322. Referee Sascha Stegemann. Scorers: Eggestein 19' (Freiburg), Nkunku 76' (Leipzig). Halstenberg (Leipzig) sent off 57'. Half-time score not printed. Freiburg XI: Flekken 26, Gulde 5, Lienhart 3, Nico Schlotterbeck 4, Kuebler 17, Eggestein 8, Hoefler 27, Guenter 30 (captain), Sallai 22, Grifo 32, Hoeler 9; manager Christian Streich; subs used Schmid 7 and Haberer 19 (86'), Demirovic 11 and Petersen 18 (79'), Keven Schlotterbeck 31 (106'). Leipzig XI: Gulacsi 1 (captain), Simakan 2, Orban 4, Halstenberg 23, Klostermann 16, Laimer 27, Kampl 44, Henrichs 39, Forsberg 10, Nkunku 18, Andre Silva 33; manager Domenico Tedesco; subs used Mukiele 22 and Szoboszlai 17 (61'), Olmo 25 (69'), Adams 14 (99'), Gvardiol 32 (113'). Page defect: the headings are misaligned with the lineup blocks; XIs tied to clubs by managers, captains and scorers. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190427-france-coupe-de-france-final-2018-19-rennes-psg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-04-27",
+    "effective": "2019-04-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190427-france-coupe-de-france-final-2018-19-rennes-psg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_Coupe_de_France_final"
+    ],
+    "notes": "R-308: 2018-19 Coupe de France final, single match: Rennes 2-2 Paris Saint-Germain after extra time, Rennes won 6-5 on penalties (Rennes scored: Niang, Ben Arfa, Grenier, Siliki, Bensebaini, Sarr; PSG scored: Cavani, Dani Alves, Paredes, Bernat, Neymar; Nkunku missed). 27 April 2019, kick-off 21:00 CEST, Stade de France, Saint-Denis. Attendance 75,000. Referee Ruddy Buquet. Scorers: Dani Alves 13' (PSG), Neymar 21' (PSG), Kimpembe own goal 40' (for Rennes), Mexer 66' (Rennes). Half-time score not printed. Mbappe (PSG) shown with a red card 118'. Rennes XI: Koubek 40, Hamari Traore 27, Da Silva 3, Mexer 4, Bensebaini 15, Andre 21 (captain), Grenier 8, Sarr 7, Ben Arfa 18, Bourigeaud 14, Niang 11; manager Julien Stephan; sub used Siliki 106'. PSG XI: Areola 16, Dagba 31, Marquinhos 5 (captain), Kimpembe 3, Bernat 14, Verratti 6, Dani Alves 13, Draxler 23, Di Maria 11, Mbappe 7, Neymar 10; manager Thomas Tuchel; subs used Paredes 75', Cavani 91', Diaby 106', Nkunku 120+1'. Page defects: headings misplaced, XIs tied by managers and captains; substitute list and on/off markers not fully consistent. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200724-france-coupe-de-france-final-2019-20-psg-saint-etienne",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-07-24",
+    "effective": "2020-07-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200724-france-coupe-de-france-final-2019-20-psg-saint-etienne",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_Coupe_de_France_final"
+    ],
+    "notes": "R-308: 2019-20 Coupe de France final, single match, played late: Paris Saint-Germain 1-0 Saint-Etienne (PSG won; no extra time or penalties printed). The page prints the date as 24 July 2020 in the infobox, lead and match box (lead: originally scheduled for 25 April, postponed to 24 July due to COVID-19; the FFF announced the new date on 26 June); the page does not mention 31 July, which the brief gave as the date, so the printed date is used. Kick-off 21:10 CEST, Stade de France, Saint-Denis. Attendance printed as 2,805 (played behind closed doors per the page). Referee Amaury Delerue. Scorer: Neymar 14' (PSG). Half-time score not printed. Perrin (Saint-Etienne) red card 31'. PSG XI: Navas 1, Kehrer 4, Thiago Silva 2 (captain), Marquinhos 5, Bakker 25, Di Maria 11, Paredes 8, Gueye 27, Neymar 10, Icardi 18, Mbappe 7; manager Thomas Tuchel; subs used Dagba 31 (20'), Sarabia 19 (33'), Verratti 6 (75'). Saint-Etienne XI: Moulin 30, Debuchy 26, Fofana 3, Perrin 24 (captain), Kolodziejczak 5, Camara 8, M'Vila 6, Macon 27, Boudebouz 7, Bouanga 20, Hamouma 21; manager Claude Puel; subs used Moukoudi 2 (34'), Neyou 19 and Khazri 10 (46'), Nordin 18 (75'), Krasso 14 (83'). Page defect: headings sit over the wrong XIs; XIs tied by players and managers. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210519-france-coupe-de-france-final-2020-21-monaco-psg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-19",
+    "effective": "2021-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210519-france-coupe-de-france-final-2020-21-monaco-psg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_Coupe_de_France_final"
+    ],
+    "notes": "R-308: 2020-21 Coupe de France final, single match: Monaco 0-2 Paris Saint-Germain (PSG won; no extra time or penalties printed). 19 May 2021, kick-off 21:15 CEST, Stade de France, Saint-Denis. Attendance printed as 0 (behind closed doors, COVID-19). Referee Francois Letexier. Scorers: Icardi 19', Mbappe 81' (both PSG). Half-time score not printed. Monaco XI: Majecki 1, Sidibe 29, Disasi 20, Maripan 3, Caio Henrique 12, Tchouameni 8, Golovin 17, Fofana 22, Aguilar 26, Volland 31, Ben Yedder 9 (captain); manager Niko Kovac; subs used Diatta 27 (46'), Jovetic 10 and Gelson Martins 11 (60'), Badiashile 32 and Fabregas 4 (74'). PSG XI: Navas 1, Florenzi 24, Marquinhos 5 (captain), Kehrer 4, Diallo 22, Paredes 8, Danilo Pereira 15, Gueye 27, Di Maria 11, Icardi 9, Mbappe 7; manager Mauricio Pochettino; subs used Dagba 31 (68'), Herrera 21 and Kean 18 (79'), Sarabia 19 (90'). Page defect: heading order misleading; XIs tied by players, managers and captains. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220507-france-coupe-de-france-final-2021-22-nice-nantes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-07",
+    "effective": "2022-05-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220507-france-coupe-de-france-final-2021-22-nice-nantes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_Coupe_de_France_final"
+    ],
+    "notes": "R-308: 2021-22 Coupe de France final, single match: Nice 0-1 Nantes (Nantes won; no extra time or penalties printed). 7 May 2022 (page: moved from 8 May), kick-off 21:00 CEST, Stade de France, Saint-Denis. Attendance 78,961. Referee Stephanie Frappart. Scorer: Ludovic Blas 47' pen (Nantes). Half-time score not printed. Nice XI: Bulka 1, Lotomba 23, Todibo 25, Dante 4 (captain), Bard 26, Boudaoui 28, Rosario 8, Thuram 19, Gouiri 11, Delort 7, Dolberg 9; manager Christophe Galtier; subs used Kluivert 21 (57'), Brahimi 14 and Lemina 18 (63'), Guessand 24 (86'). Nantes XI: Lafont 1, Castelletto 21, Girotto 3, Pallois 4, Coco 11, Moutoussamy 18, Chirivella 5, Merlin 29, Blas 10 (captain), Kolo Muani 23, Simon 27; manager Antoine Kombouare; subs used Cyprien 8 (72'), Bukari 26 (73'), Fabio 2 (83'). Page defect: the XI headings are inconsistent; XIs tied by players and managers. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190505-netherlands-knvb-cup-final-2018-19-willem-ii-ajax",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-05",
+    "effective": "2019-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190505-netherlands-knvb-cup-final-2018-19-willem-ii-ajax",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_KNVB_Cup_final"
+    ],
+    "notes": "R-308: 2018-19 KNVB Cup final, single match: Willem II 0-4 Ajax (Ajax won; no extra time or penalties printed). 5 May 2019, kick-off 18:00 CEST, De Kuip, Rotterdam. Attendance 45,709. Referee Serdar Gozubuyuk. Scorers: Blind 38', Huntelaar 39' and 67', Rasmus Nissen Kristensen 76' (all Ajax). Half-time score not printed. Ajax XI: Onana 24, Kristensen 2, de Ligt 4 (captain), Blind 17, Tagliafico 31, Mazraoui 12, van de Beek 6, de Jong 21, Ziyech 22, Huntelaar 9, Tadic 10; manager Erik ten Hag; subs used Neres 58', Labyad 73', Schoene 79'. Willem II XI not staged: the page labels that XI as Ajax and its heading conflicts with the manager Adrie Koster (captain Jordens Peters); the second club's XI is not tied to its club by the page. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200424-netherlands-knvb-cup-final-2019-20-cancelled-utrecht-feyenoord",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-04-24",
+    "effective": "2020-04-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200424-netherlands-knvb-cup-final-2019-20-cancelled-utrecht-feyenoord",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_KNVB_Cup_final"
+    ],
+    "notes": "R-308: 2019-20 KNVB Cup final: not played. The page prints that the final, planned for 19 April 2020 at 18:00 CEST at De Kuip, Rotterdam between FC Utrecht and Feyenoord, was cancelled due to the COVID-19 pandemic in the Netherlands; the date given here (24 April 2020) is the cancellation date as printed. No score, scorers, attendance, referee or XIs; no winner. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210418-netherlands-knvb-cup-final-2020-21-ajax-vitesse",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-04-18",
+    "effective": "2021-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210418-netherlands-knvb-cup-final-2020-21-ajax-vitesse",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_KNVB_Cup_final"
+    ],
+    "notes": "R-308: 2020-21 KNVB Cup final, single match: Ajax 2-1 Vitesse (Ajax won; no extra time or penalties printed). 18 April 2021, kick-off 18:00 (UTC+02:00), De Kuip, Rotterdam. Attendance printed as 0 (behind closed doors). Referee Bjoern Kuipers. Scorers: Gravenberch 23' (Ajax), Openda 30' (Vitesse), Neres 90+1' (Ajax). Half-time score not printed. Rasmussen (Vitesse) sent off 86'. Ajax XI: Stekelenburg 1, Rensch 15, Timber 2, Lisandro Martinez 21, Tagliafico 31, Alvarez 4, Klaassen 6, Gravenberch 8, Antony 39, Haller 22, Tadic 10 (captain); manager Erik ten Hag; subs used Schuurs 75', Ekkelenkamp 87', Neres 87'. Vitesse XI: Pasveer 22 (captain), Doekhi 3, Bazoer 10, Rasmussen 6, Dasa 2, Wittek 32, Tronstad 8, Tannane 14, Bero 21, Openda 7, Broja 11; manager Thomas Letsch; subs used Oroz 46', Toure 65', Hajek 89', Darfalou 89'. Page defect: header positions confusing; XIs tied by managers, captains and scorers. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220417-netherlands-knvb-cup-final-2021-22-psv-ajax",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-04-17",
+    "effective": "2022-04-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "netherlands"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220417-netherlands-knvb-cup-final-2021-22-psv-ajax",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_KNVB_Cup_final"
+    ],
+    "notes": "R-308: 2021-22 KNVB Cup final, single match: PSV Eindhoven 2-1 Ajax (PSV won; no extra time or penalties printed). 17 April 2022, kick-off 18:00 (UTC+02:00), De Kuip, Rotterdam. Attendance 42,824. Referee Danny Makkelie. Scorers: Gravenberch 23' (Ajax), Gutierrez 48' (PSV), Gakpo 50' (PSV). Half-time score not printed. PSV XI: Mvogo 38, Mauro Junior 17, Teze 3, Ramalho 5, Max 31, Sangare 6, Gutierrez 15, Veerman 23, Goetze 27, Zahavi 7, Gakpo 11 (captain); manager Roger Schmidt; subs used Doan 25 and Bruma 19 (69'), Vertessen 32 (81'), van Ginkel 8 (90+2'). Ajax XI: Stekelenburg 1, Mazraoui 12, Timber 2, Lisandro Martinez 21, Blind 17, Klaassen 6, Alvarez 4, Gravenberch 8, Berghuis 23, Brobbey 18, Tadic 10 (captain); manager Erik ten Hag; subs used Schuurs 3 and Haller 22 (72'), Kudus 20 and Ihattaren 27 (86'). Page defect: the XI headings conflict with the lineups; XIs tied by players, managers and scorers. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190525-portugal-taca-de-portugal-final-2018-19-sporting-porto",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-25",
+    "effective": "2019-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190525-portugal-taca-de-portugal-final-2018-19-sporting-porto",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-308: 2018-19 Taca de Portugal final, single match: Sporting CP 2-2 Porto after extra time, Sporting won 5-4 on penalties (Sporting scored: Bruno Fernandes, Mathieu, Raphinha, Coates, Luiz Phellype; Dost missed; Porto scored: Soares, Danilo Pereira, Adrian, Hernani; Pepe and Fernando missed). 25 May 2019, kick-off 17:15 WEST, Estadio Nacional, Oeiras. Attendance 38,000. Referee Jorge Sousa. Scorers: Soares 40' (Porto), Danilo Pereira own goal 45' (for Sporting), Dost 101' (Sporting), Felipe 120+1' (Porto). Half-time score not printed. Sporting XI: Renan Ribeiro 40, Bruno Gaspar 76, Coates 4, Mathieu 22, Acuna 9, Gudelj 86, Wendel 37, Raphinha 21, Bruno Fernandes 8 (captain), Diaby 23, Luiz Phellype 29; manager Marcel Keizer; subs used Ilori 65', Dost 74', Doumbia 90+3', Jefferson 106'. Porto XI: Vana 26, Militao 3, Felipe 28, Pepe 33, Alex Telles 13, Herrera 16 (captain), Danilo Pereira 22, Otavio 25, Marega 11, Tiquinho Soares 29, Brahimi 8; manager Sergio Conceicao; subs used Manafa 77', Adrian Lopez 99', Hernani 102', Fernando 106'. Page defect: the Sporting XI sits under a Porto heading and the Porto XI has no heading; XIs tied by players, managers and the shoot-out data. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200801-portugal-taca-de-portugal-final-2019-20-benfica-porto",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-08-01",
+    "effective": "2020-08-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200801-portugal-taca-de-portugal-final-2019-20-benfica-porto",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-308: 2019-20 Taca de Portugal final, single match, played late: Benfica 1-2 Porto (Porto won; no extra time or penalties printed). 1 August 2020, kick-off 20:45 WEST, Estadio Cidade de Coimbra, Coimbra. Attendance printed as 0 (behind closed doors). Referee Artur Soares Dias. Scorers: Mbemba 47' and 58' (Porto), Carlos Vinicius 84' pen (Benfica). Half-time score not printed. Benfica XI: Vlachodimos 99, Andre Almeida 34, Ruben Dias 6, Jardel 33 (captain), Nuno Tavares 71, Pizzi 21, Weigl 28, Gabriel 8, Cervi 11, Chiquinho 19, Seferovic 14; manager Nelson Verissimo; subs used Rafa Silva 27 (46'), Taarabt 49 (60'), Carlos Vinicius 95 (60'), Dyego Sousa 20 (76'), Jota 73 (76'). Porto XI: Diogo Costa 31, Manafa 18, Mbemba 19, Pepe 3, Alex Telles 13, Otavio 25, Danilo Pereira 22 (captain), Uribe 16, Corona 17, Marega 11, Luis Diaz 7; manager Sergio Conceicao; subs used Diogo Leite 4 (73'), Sergio Oliveira 27 (80'), Loum 15 (88'). Page defect: headings out of line with the lineup blocks; XIs tied to clubs by players and scorers. Last 5,285 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210523-portugal-taca-de-portugal-final-2020-21-braga-benfica",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-23",
+    "effective": "2021-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210523-portugal-taca-de-portugal-final-2020-21-braga-benfica",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-308: 2020-21 Taca de Portugal final, single match: Braga 2-0 Benfica (Braga won; no extra time or penalties printed). 23 May 2021, kick-off 20:30 WEST, Estadio Cidade de Coimbra, Coimbra. Attendance printed as 0 (behind closed doors, COVID-19). Referee Nuno Almeida. Scorers: Piazon 45+3', Ricardo Horta 85' (both Braga). Half-time score not printed. Managers: Carlos Carvalhal (Braga), Jorge Jesus (Benfica). XIs not staged: the page's headings conflict with the player lists and kit captions, so the clubs of the XIs are known only by inference from players and managers (the summary also returned a garbled first table). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220522-portugal-taca-de-portugal-final-2021-22-porto-tondela",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-22",
+    "effective": "2022-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220522-portugal-taca-de-portugal-final-2021-22-porto-tondela",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_Ta%C3%A7a_de_Portugal_final"
+    ],
+    "notes": "R-308: 2021-22 Taca de Portugal final, single match: Porto 3-1 Tondela (Porto won; no extra time or penalties printed). 22 May 2022, kick-off 17:15 WEST, Estadio Nacional, Oeiras. Attendance not printed. Referee Rui Costa. Scorers: Taremi 22' pen (Porto), Vitinha 52' (Porto), Neto Borges 73' (Tondela), Taremi 74' (Porto). Half-time score not printed. Porto XI: Marchesin 1, Joao Mario 23, Mbemba 19, Pepe 3 (captain), Zaidu 12, Otavio 25, Grujic 16, Vitinha 20, Pepe 11, Evanilson 30, Taremi 9; manager Sergio Conceicao. Tondela XI: Niasse 99, Tiago Almeida 19, Quaresma 72, Marcelo Alves 33, Sagnan 5, Neto Borges 3, Agra 7 (captain), Pedro Augusto 6, Undabarrena 21, Rafael Barbosa 70, Daniel dos Anjos 29; manager Nuno Campos. Page defect: club headings inconsistent, XIs tied by players and managers; substitute lists partly garbled and left out. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190501-belgium-belgian-cup-final-2018-19-gent-mechelen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-01",
+    "effective": "2019-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190501-belgium-belgian-cup-final-2018-19-gent-mechelen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_Belgian_Cup_final"
+    ],
+    "notes": "R-308: 2018-19 Belgian Cup final, single match: Gent 1-2 KV Mechelen (Mechelen won in 90 minutes; no extra time or penalties). 1 May 2019, kick-off 14:30, King Baudouin Stadium, Brussels. Attendance 44,771. Referee Erik Lambrechts. Scorers: Dompe 32' (Gent), Storm 38' (Mechelen), Mera 62' (Mechelen). Half-time score not printed (1-1 follows from the scorer minutes). Gent XI: Kaminski 1, Souquet 2, Bronn 28, Derijck 76, Nana Asare 21 (captain), Soerloth 10, Odjidja-Ofoe 8, Jonathan David 16, Verstraete 6, Dompe 11, Kvilitaia 13; manager Jess Thorup; subs used Dejaegere 19 (64'), Bezus 18 (68'). Mechelen XI: Verrips 34, Peyre 23, Swinkels 5, Mera 6, Bijker 3, De Witte 4 (captain), Schoofs 16, Van Damme 13, Storm 11, De Camargo 10, Tainmont 21; manager Wouter Vrancken; subs used Engvall 20 (71'), Corryn 22 (71'), Matthys 7 (83'). Page defect: header labels oddly placed in the markup; XIs tied by the prose. Last 107 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200801-belgium-belgian-cup-final-2019-20-club-brugge-antwerp",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-08-01",
+    "effective": "2020-08-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200801-belgium-belgian-cup-final-2019-20-club-brugge-antwerp",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_Belgian_Cup_final"
+    ],
+    "notes": "R-308: 2019-20 Belgian Cup final, single match, played late (originally scheduled for 22 March 2020): Club Brugge 0-1 Antwerp (Antwerp won; no extra time or penalties noted). 1 August 2020, kick-off 20:30, King Baudouin Stadium, Brussels. Attendance printed as 0 (behind closed doors). Referee Nicolas Laforge. Scorer: Lior Refaelov 25' (Antwerp). Half-time score not printed. Club Brugge XI: Mignolet 88, Mata 77, Mechele 44, Deli 17, Diatta 11, Vormer 25 (captain), Vanaken 20, Eder Alvarez Balanta 3, Sobol 2, De Ketelaere 90, Okereke 14; manager Philippe Clement; subs used Badji 27 (52'), Schrijvers 16 (72'), Rits 26 (75'). Antwerp XI: Matijas 60, Seck 3, Pius 40, De Laet 2, Lamkel Ze 7, Buta 30, Haroun 38 (captain), Hongla 18, Jukleroed 6, Refaelov 11, Mbokani 70; manager Ivan Leko; subs used Ivo Rodrigues 8 (90'), Nsimba 22 (90+1'). Page defect: club headings sit beside kit images, not above the lineups; XIs tied by managers and the scorer. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210425-belgium-belgian-cup-final-2020-21-standard-genk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-04-25",
+    "effective": "2021-04-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210425-belgium-belgian-cup-final-2020-21-standard-genk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_Belgian_Cup_final"
+    ],
+    "notes": "R-308: 2020-21 Belgian Cup final, single match: Standard Liege 1-2 Genk (Genk won in 90 minutes; no extra time or penalties). 25 April 2021, kick-off 20:45 CEST, King Baudouin Stadium, Brussels. Attendance printed as 0 (behind closed doors, COVID-19). Referee Bram Van Driessche. Scorers: Ito 48' (Genk), Bongonda 80' (Genk), Muleka 83' (Standard). Sissako (Standard) sent off 90+2'. Half-time score not printed. Captains not printed. Standard XI: Bodart 16, Siquet 41, Sissako 5, Laifis 34, Gavory 24, Amallah 19, Bastien 28, Cimirot 8, Raskin 26, Klauss 14, Balikwisha 32; manager Mbaye Leye; subs used Muleka 17 (57'), Carcela 10 (66'), Lestienne 22 (75'). Genk XI: Vandevoordt 26, Munoz 23, Cuesta 46, Lucumi 33, Arteaga 5, Ito 7, Hrosovsky 17, Thorstvedt 42, Heynen 8, Bongonda 10, Onuachu 18; manager John van den Brom; sub used McKenzie 2 (87'; other Genk sub times not given). Page defect: team headings placed inconsistently; XIs tied by the match summary and scorers. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220418-belgium-belgian-cup-final-2021-22-gent-anderlecht",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-04-18",
+    "effective": "2022-04-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220418-belgium-belgian-cup-final-2021-22-gent-anderlecht",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_Belgian_Cup_final"
+    ],
+    "notes": "R-308: 2021-22 Belgian Cup final, single match: Gent 0-0 Anderlecht after extra time, Gent won 4-3 on penalties as printed (the two penalty lists are not labelled by club on the page). 18 April 2022, kick-off 15:00 CEST, King Baudouin Stadium, Brussels. Attendance not printed. Referee Lawrence Visser. No goals. Half-time score not printed. Managers: Hein Vanhaezebrouck (Gent), Vincent Kompany (Anderlecht). Gent captain Vadis Odjidja-Ofoe (pre-match section); Anderlecht captain not printed. XIs not staged: the club headers are misplaced, the XIs carry no explicit club label and the substitution lists exceed the stated limit. Last 9,876 characters not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190511-greece-greek-cup-final-2018-19-paok-aek",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-11",
+    "effective": "2019-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190511-greece-greek-cup-final-2018-19-paok-aek",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_Greek_Football_Cup_final"
+    ],
+    "notes": "R-308: 2018-19 Greek Football Cup final (75th), single match: PAOK 1-0 AEK Athens (PAOK won; no extra time or penalties printed). 11 May 2019, kick-off 20:30 EEST, Olympic Stadium, Marousi, Athens. Attendance printed as 1,040 (behind closed doors as printed). Referee Felix Zwayer (Germany). Scorer: Chuba Akpom 45+1' (PAOK). Half-time score not printed (1-0 follows from the goal minute). PAOK XI: Paschalakis 31, Leo Matos 3, Crespo 15, Varela 5, Giannoulis 23, Canas 87, Shakhov 28, Leo Jaba 98, Biseswar 21, Pelkas 10 (captain), Akpom 47; manager Razvan Lucescu; subs used Limnios 18 (66'), Sergio Oliveira 26 (80'), Ingason 4 (90+3'). AEK XI: Barkas 1, Bakakis 2, Oikonomou 4, Chyhrynskyi 19, Hult 23, Andre Simoes 8, Krsticic 6, Bakasetas 14, Mantalos 20 (captain), Livaja 10, Ponce 22; manager Manolo Jimenez; subs used Galo 12 (71'), Boye 31 (76'), Galanopoulos 25 (80'). Page defect: the club headings sit in misplaced positions; XIs tied to clubs by the manager entries after each XI and the scorer. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200912-greece-greek-cup-final-2019-20-aek-olympiacos",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-09-12",
+    "effective": "2020-09-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200912-greece-greek-cup-final-2019-20-aek-olympiacos",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_Greek_Football_Cup_final"
+    ],
+    "notes": "R-308: 2019-20 Greek Football Cup final, single match, played late: AEK Athens 0-1 Olympiacos (Olympiacos won; no extra time or penalties printed). 12 September 2020, kick-off 21:00 EEST, Panthessaliko Stadium, Volos. Attendance printed as behind closed doors. Referee Bjoern Kuipers (Netherlands). Scorer: Lazar Randjelovic 9' (Olympiacos). Half-time score not printed. Olympiacos XI (tied by the scorer Randjelovic): Tzolakis 88, Bruno 18, Cisse 66, Ba 24, Torosidis 35 (captain), Camara 4, Bouchalakis 5, Randjelovic 97, Masouras 19, Valbuena 28, El-Arabi 11; subs used Cafu 26 (76'), Ruben Semedo 3 (79'), Fortounis 7 (90+1'). AEK XI not staged: the page's heading over the other block reads Olympiacos and the page does not label it as AEK. The page prints the managers Massimo Carrera and Pedro Martins without saying which belongs to which club. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210522-greece-greek-cup-final-2020-21-olympiacos-paok",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-22",
+    "effective": "2021-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210522-greece-greek-cup-final-2020-21-olympiacos-paok",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_Greek_Football_Cup_final"
+    ],
+    "notes": "R-308: 2020-21 Greek Football Cup final (77th), single match: Olympiacos 1-2 PAOK (PAOK won; no extra time or penalties printed). 22 May 2021, kick-off 21:00 EEST, Olympic Stadium, Marousi, Athens. Attendance printed as behind closed doors. Referee Danny Makkelie (Netherlands). Scorers: Vieirinha 36' pen (PAOK), M'Vila 50' (Olympiacos), Krmencik 90' (PAOK). Half-time score not printed. XIs not staged: the club headings sit beside kit images and the XIs are tied to clubs only by inference from players and managers. Managers printed: Pedro Martins (Olympiacos), Pablo Garcia (PAOK). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220521-greece-greek-cup-final-2021-22-panathinaikos-paok",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-21",
+    "effective": "2022-05-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "greece"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220521-greece-greek-cup-final-2021-22-panathinaikos-paok",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_Greek_Football_Cup_final"
+    ],
+    "notes": "R-308: 2021-22 Greek Football Cup final, single match: Panathinaikos 1-0 PAOK (Panathinaikos won; no extra time or penalties printed). 21 May 2022, kick-off 20:00 EEST, Olympic Stadium, Marousi, Athens. Attendance 45,409. Referee Antonio Mateu Lahoz (Spain). Scorer: Aitor Cantalapiedra 34' pen (Panathinaikos). Half-time score not printed. PAOK shown with a red card for Vieirinha 90+8' and Zivkovic sent off 90+8'. XIs not staged: the club labels are misplaced and neither XI is tied to its club by the page layout (inferred only from players and managers Ivan Jovanovic and Razvan Lucescu). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190515-turkey-turkish-cup-final-2018-19-akhisarspor-galatasaray",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-15",
+    "effective": "2019-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190515-turkey-turkish-cup-final-2018-19-akhisarspor-galatasaray",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_Turkish_Cup"
+    ],
+    "notes": "R-308: 2018-19 Turkish Cup final, single match: Akhisarspor 1-3 Galatasaray (Galatasaray won; no extra time or penalties printed). 15 May 2019, kick-off 20:45, 4 Eylul Stadium, Sivas. Attendance not printed. Referee Suat Arslanboga. Scorers: Manu 57' (Akhisarspor); Gumus 80' pen, Feghouli 88', Diagne 90+4' (Galatasaray). Half-time score not printed. XIs not staged: the season page prints no lineups (read from the page's Final section via offset). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200729-turkey-turkish-cup-final-2019-20-trabzonspor-alanyaspor",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-07-29",
+    "effective": "2020-07-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200729-turkey-turkish-cup-final-2019-20-trabzonspor-alanyaspor",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_Turkish_Cup"
+    ],
+    "notes": "R-308: 2019-20 Turkish Cup final, single match, played late: Trabzonspor 2-0 Alanyaspor (Trabzonspor won; no extra time or penalties printed). 29 July 2020, kick-off 21:30 local time, Ataturk Olympic Stadium, Istanbul. Attendance not printed (the page does not state it, including whether the match was behind closed doors). Referee Ali Palabiyik. Scorers: Omur 25', Soerloth 90+10' (both Trabzonspor). Half-time score not printed. XIs not staged: the season page prints no lineups. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210518-turkey-turkish-cup-final-2020-21-antalyaspor-besiktas",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-18",
+    "effective": "2021-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210518-turkey-turkish-cup-final-2020-21-antalyaspor-besiktas",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_Be%C5%9Fikta%C5%9F_J.K._season",
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_Turkish_Cup"
+    ],
+    "notes": "R-308: 2020-21 Turkish Cup final, single match: Antalyaspor 0-2 Besiktas (Besiktas won; no extra time or penalties printed). 18 May 2021, kick-off 20:45 TRT, Gursel Aksel Stadium, Izmir. Attendance not printed. Referee Ali Palabiyik. Scorers (Besiktas): Josef de Souza 3', Valentin Rosier 30'. Half-time score not printed. XIs not staged: lineups not printed. Source note: the 2020-21 Turkish Cup season page window did not show its Final section (several offsets tried), so the match details were read from the Besiktas 2020-21 season page; the cup page itself confirms Besiktas as champions and Antalyaspor as runners-up, final on 18 May 2021. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220526-turkey-turkish-cup-final-2021-22-kayserispor-sivasspor",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-26",
+    "effective": "2022-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220526-turkey-turkish-cup-final-2021-22-kayserispor-sivasspor",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_Turkish_Cup"
+    ],
+    "notes": "R-308: 2021-22 Turkish Cup final, single match: Kayserispor 2-3 Sivasspor after extra time (Sivasspor won; no shoot-out). 26 May 2022, kick-off 20:45 TRT, Ataturk Olympic Stadium, Istanbul. Attendance 27,798. Referee Halil Umut Meler. Scorers as printed (club column not printed on the page): Civelek 33', Appindangoye 60', Gradel 95', Parlak 107', Konate 113'. By the score line Appindangoye, Gradel and Konate were three goals for Sivasspor, Civelek and Parlak two for Kayserispor (not stated by the page). Half-time score not printed. XIs not staged: lineups not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190522-russia-russian-cup-final-2018-19-lokomotiv-ural",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-22",
+    "effective": "2019-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190522-russia-russian-cup-final-2018-19-lokomotiv-ural",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_Russian_Cup_final"
+    ],
+    "notes": "R-308: 2018-19 Russian Cup final, single match: Lokomotiv Moscow 1-0 Ural Yekaterinburg (no extra time or penalties printed). 22 May 2019, kick-off 19:30 SAMT, Samara Arena, Samara. Attendance 38,018. Referee Sergey Lapochkin. Scorer: Dmitri Barinov 27' (Lokomotiv). Half-time score not printed. Captains Vedran Corluka (Lokomotiv) and Artyom Fidler (Ural). XIs not staged: the lineup headings are out of order and the Ural XI is tied to its club only by elimination; manager pairing (Yuri Semin, Dmytro Parfenov) not confirmed by the page. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200725-russia-russian-cup-final-2019-20-zenit-khimki",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-07-25",
+    "effective": "2020-07-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200725-russia-russian-cup-final-2019-20-zenit-khimki",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_Russian_Cup_final"
+    ],
+    "notes": "R-308: 2019-20 Russian Cup final, single match, played late: Zenit St. Petersburg 1-0 Khimki (no extra time or penalties printed). 25 July 2020, kick-off 19:00 YEKT, Yekaterinburg Arena, Yekaterinburg. Attendance printed as 3,408. Referee Vladimir Moskalyov. Scorer: Artem Dzyuba 84' pen (Zenit). Half-time score not printed. Zenit XI: Kerzhakov 1, Ivanovic 6 (captain), Karavayev 15, Rakitskiy 44, Douglas Santos 3, Ozdoyev 27, Kuzyayev 14, Barrios 5, Dzyuba 22, Azmoun 7, Malcom 8; manager Sergei Semak; subs used Zhirkov 18 and Driussi 11 (76'), Shatov 17 and Sutormin 91 (88'), Smolnikov 19 (90'). Khimki XI: Lantratov 22, Gapon 33 (captain), Tikhiy 6, Danilkin 15, Smirnov 96, Martusevich 9, Koryan 23, Troshechkin 5, Bozhenov 87, Polyarus 14, Dyadyun 64; manager Sergei Yuran; subs used Kukharchuk 44, Malyarov 20 and Barkov 11 (64'), Aliyev 10 (81'), Konate 24 (88'). Page defect: the Khimki heading sits above the Zenit XI; XIs tied by managers and players (partly). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210512-russia-russian-cup-final-2020-21-lokomotiv-krylia-sovetov",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-12",
+    "effective": "2021-05-12",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210512-russia-russian-cup-final-2020-21-lokomotiv-krylia-sovetov",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_Russian_Cup_final"
+    ],
+    "notes": "R-308: 2020-21 Russian Cup final, single match: Lokomotiv Moscow 3-1 Krylia Sovetov Samara (no extra time or penalties printed). 12 May 2021, kick-off 20:00 MSK, Nizhny Novgorod Stadium, Nizhny Novgorod. Attendance 20,800. Referee Sergey Ivanov. Scorers: Kamano 14', Smolov 48' pen, Murilo 84' (Lokomotiv); Sarveli 23' (Krylia Sovetov). Half-time score not printed. Lokomotiv XI: Guilherme 1, Rybus 31, Corluka 14 (captain), Pablo 3, Barinov 6, Zhemaletdinov 17, Rybchinsky 94, Mukhin 76, Krychowiak 7, Smolov 9, Kamano 25; manager Marko Nikolic; subs used Kulikov 69 (46'), Magkeyev 37 (66'), Murilo 27 and A. Miranchuk 11 (76'), Eder 87 (87'), Titkov 38 (no minute). Krylia Sovetov XI: Lomayev 1, Bozhin 47 (captain), Gorshkov 5, Soldatenkov 4, Zeffane 18, Zinkovsky 17, Yakuba 6, Ricardo Alves 16, Yezhov 11, Sergeyev 33, Sarveli 10; manager Igor Osinkin; subs used Vityugov 8 (44'), Kabutov 77 and Golenkov 69 (79'), Chernov 3 and Yefremov 22 (90'). Page defect: the headings sit inconsistently around the kit images; XIs tied by managers and players. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220529-russia-russian-cup-final-2021-22-spartak-dynamo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-29",
+    "effective": "2022-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220529-russia-russian-cup-final-2021-22-spartak-dynamo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_Russian_Cup_final"
+    ],
+    "notes": "R-308: 2021-22 Russian Cup final, single match: Spartak Moscow 2-1 Dynamo Moscow (no extra time; the page says a shoot-out only if level). 29 May 2022, kick-off 17:00 MSK, Luzhniki Stadium, Moscow. Attendance 69,306. Referee Kirill Levnikov. Scorers: Sobolev 10' (Spartak), Zakharyan 55' (Dynamo), Promes 72' (Spartak). Half-time score not printed. Captains Georgi Dzhikiya (Spartak) and Sergei Parshivlyuk (Dynamo); managers Paolo Vanoli (Spartak) and Sandro Schwarz (Dynamo). XIs not staged: the club labels sit between kit images; the page does not state which XI is which club, and the attribution is by the goal table only. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190515-ukraine-ukrainian-cup-final-2018-19-shakhtar-inhulets",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-15",
+    "effective": "2019-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190515-ukraine-ukrainian-cup-final-2018-19-shakhtar-inhulets",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018%E2%80%9319_Ukrainian_Cup"
+    ],
+    "notes": "R-308: 2018-19 Ukrainian Cup final, single match: Shakhtar Donetsk (Premier League) 4-0 Inhulets Petrove (First League) (no extra time or penalties printed). 15 May 2019, kick-off 21:00 LST, Slavutych-Arena, Zaporizhzhia. Attendance 11,100. Referee Yevhen Aranovskyi. Scorers: Tete 27' and 39', Junior Moraes 45+1', Manor Solomon 64' (the page lists them without confirming the clubs in the text read; the 4-0 score is as printed). Half-time score not printed. XIs not staged: not in the text read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200708-ukraine-ukrainian-cup-final-2019-20-dynamo-kyiv-vorskla",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-07-08",
+    "effective": "2020-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200708-ukraine-ukrainian-cup-final-2019-20-dynamo-kyiv-vorskla",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019%E2%80%9320_Ukrainian_Cup"
+    ],
+    "notes": "R-308: 2019-20 Ukrainian Cup final, single match, played late (originally 13 May 2020, postponed by COVID-19): Dynamo Kyiv 1-1 Vorskla Poltava after extra time, Dynamo Kyiv won 8-7 on penalties (the penalty lists are printed without club labels). 8 July 2020, kick-off 21:30, OSC Metalist, Kharkiv (Ternopil was first set to host). Attendance printed as 0 (behind closed doors). Referee Kateryna Monzul. Scorers: Stepanyuk 11' (Vorskla Poltava), Verbic 28' (Dynamo Kyiv). Half-time score not printed. XIs not staged: not in the text read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210513-ukraine-ukrainian-cup-final-2020-21-dynamo-kyiv-zorya",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-13",
+    "effective": "2021-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210513-ukraine-ukrainian-cup-final-2020-21-dynamo-kyiv-zorya",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020%E2%80%9321_Ukrainian_Cup"
+    ],
+    "notes": "R-308: 2020-21 Ukrainian Cup final, single match: Dynamo Kyiv 1-0 Zorya Luhansk after extra time (no shoot-out). 13 May 2021, kick-off 19:00, Ternopil City Stadium, Ternopil. Attendance printed as 3,000. Referee Yuriy Ivanov. Scorer: Tsyhankov 98' (the page does not name his club in the text read; Dynamo Kyiv won). Half-time score not printed. XIs not staged: not in the text read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220426-ukraine-ukrainian-cup-final-2021-22-abandoned",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-04-26",
+    "effective": "2022-04-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220426-ukraine-ukrainian-cup-final-2021-22-abandoned",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_Ukrainian_Cup"
+    ],
+    "notes": "R-308: 2021-22 Ukrainian Cup: no final was played. The page prints that the competition was abandoned at an extraordinary general meeting on 26 April 2022 due to the Russian invasion of Ukraine; the quarter-finals had been suspended earlier; the final had been planned for 11 May 2022 (venue TBA). The infobox lists no champions or runners-up. No score, scorers or XIs. Only the first 100,000 characters of the page were read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190519-switzerland-swiss-cup-final-2018-19-basel-thun",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-19",
+    "effective": "2019-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190519-switzerland-swiss-cup-final-2018-19-basel-thun",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018–19_Swiss_Cup"
+    ],
+    "notes": "R-308: 2018-19 Swiss Cup final, single match. FC Basel 2-1 FC Thun, 19 May 2019, kick-off 15:00, Stade de Suisse Wankdorf, Bern, attendance 20,500, referee Fedayi San. Scorers: Ajeti 24', Frei 77' (Basel); Sorgic 81' (Thun). Half-time score, extra time, penalties and shirt numbers not printed. Bookings printed: Okafor 13', Alvarez 26', Riveros 65', Omlin 87', Ajeti 90+4' (Basel); Stillhart 23', Costanzo 90+3' (Thun). Basel XI (manager Marcel Koller, captain Marek Suchy): Jonas Omlin; Taulant Xhaka, Marek Suchy (c), Carlos Zambrano; Blas Riveros, Eder Alvarez Balanta, Fabian Frei (off 90+1'), Valentin Stocker (off 67'), Luca Zuffi (off 72'); Noah Okafor, Albian Ajeti. Substitutes used: Ricky van Wolfswinkel (on 90+1'), Kevin Bua (on 67'), Zdravko Kuzmanovic (on 72'). Thun XI (manager Marc Schneider, captain Guillaume Faivre): Guillaume Faivre (c); Sven Joss, Roy Gelmi, Nicola Sutter (off 26'), Chris Kablan; Kenan Fatkic, Matteo Tosetti (off 78'), Moreno Costanzo, Basil Stillhart, Marvin Spielmann (off 90+4'); Dejan Sorgic. Substitutes used: Gregory Karlen (on 26'), Dennis Salanovic (on 76'), Dominik Schwizer (on 90+4'). Caveat: the fetched text carried no club heading over the two XIs; they are tied to the clubs by the manager names and the scorers, so check before use. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200830-switzerland-swiss-cup-final-2019-20-basel-young-boys",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-08-30",
+    "effective": "2020-08-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200830-switzerland-swiss-cup-final-2019-20-basel-young-boys",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019–20_Swiss_Cup"
+    ],
+    "notes": "R-308: 2019-20 Swiss Cup final, single match (postponed to August 2020). FC Basel 1-2 BSC Young Boys, 30 August 2020, kick-off 17:30, Stadion Wankdorf, Bern, attendance 1,000, referee Sandro Schaerer. Scorers: Omar Alderete 42' (Basel); Jean-Pierre Nsame 50', Marvin Spielmann 89' (Young Boys). Half-time score, extra time, penalties and shirt numbers not printed. Basel XI (manager Marcel Koller): Dorde Nikolic; Silvan Widmer, Jasper van der Werff, Omar Alderete, Raoul Petretta; Fabian Frei, Yannick Marchand (off 80'), Valentin Stocker (c, off 86'), Ricky van Wolfswinkel; Afimico Pululu, Kemal Ademi. Substitutes used: Eray Comert (on 80'), Samuele Campo (on 86'). Young Boys XI (manager Gerardo Seoane): David von Ballmoos; Jordan Lefort, Mohamed Ali Camara, Fabian Lustenberger (c, off 49'), Ulisses Garcia (off 82'); Miralem Sulejmani (off 66'), Michel Aebischer, Christopher Martins (off 66'), Moumi Ngamaleu (off 82'), Christian Fassnacht; Jean-Pierre Nsame. Substitutes used: Cedric Zesiger (on 49'), Gianluca Gaudino (on 66'), Vincent Sierro (on 66'), Marvin Spielmann (on 82'), Guillaume Hoarau (on 82'). Caveat: the XI blocks carried no club heading in the text read; tied to the clubs by the order on the page, the scorers and the manager names. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210524-switzerland-swiss-cup-final-2020-21-st-gallen-luzern",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-24",
+    "effective": "2021-05-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210524-switzerland-swiss-cup-final-2020-21-st-gallen-luzern",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020–21_Swiss_Cup"
+    ],
+    "notes": "R-308: 2020-21 Swiss Cup final, single match. St. Gallen 1-3 FC Luzern (Luzern the cup winners), 24 May 2021, kick-off 15:00, Stadion Wankdorf, Bern, referee Lionel Tschudi. Goals printed in this order, without club labels: Adamu 42', Ndiaye 27', Wehrmann 31', Schuerpf 71'; scorers not tied to clubs here. Attendance, half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220515-switzerland-swiss-cup-final-2021-22-lugano-st-gallen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-15",
+    "effective": "2022-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220515-switzerland-swiss-cup-final-2021-22-lugano-st-gallen",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021–22_Swiss_Cup"
+    ],
+    "notes": "R-308: 2021-22 Swiss Cup final, single match. FC Lugano 4-1 FC St. Gallen, 15 May 2022, kick-off 14:00, Stadion Wankdorf, Bern, attendance 28,500, referee Urs Schnyder. Goals printed without club labels: Celar 5', Custodio 44', Bottani 58', Haile-Selassie 70', Maglica 21' (four Lugano goals and one St. Gallen goal by the score; clubs of scorers not printed). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190501-austria-austrian-cup-final-2018-19-salzburg-rapid",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-01",
+    "effective": "2019-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190501-austria-austrian-cup-final-2018-19-salzburg-rapid",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018–19_Austrian_Cup"
+    ],
+    "notes": "R-308: 2018-19 Austrian Cup final, single match. Red Bull Salzburg 2-0 Rapid Wien, 1 May 2019, kick-off 17:30, Worthersee Stadion, Klagenfurt, attendance 24,200, referee Manuel Schuettengruber. Scorers printed: Farkas 37', Dabbur 39' (both in the Salzburg XI). Half-time score, extra time, penalties not printed. Farkas booked 45+2' and sent off (second yellow) 83'. Salzburg XI (captain Alexander Walke; manager not printed): 1 Alexander Walke (c); 22 Stefan Lainer; 6 Jerome Onguene; 15 Andre Ramalho; 25 Patrick Farkas; 42 Xaver Schlager; 8 Diadie Samassekou; 16 Zlatko Junuzovic (off 72'); 13 Hannes Wolf (off 67'); 9 Mu'nas Dabbur; 21 Fredrik Gulbrandsen (off 76'). Substitutes read: 1 Cican Stankovic (GK), 5 Albert Vallci; the rest of the bench and entry minutes not read. Rapid Wien XI (manager Dietmar Kuehbauer, captain Stefan Schwab): 1 Richard Strebinger; 3 Mert Muldur; 20 Maximilian Hofmann; 6 Mario Sonnleitner (off 86'); 5 Boli Bolingoli; 14 Srdjan Grahovac; 39 Dejan Ljubicic (off 64'); 8 Stefan Schwab (c); 10 Thomas Murg; 22 Andrija Pavlovic (off 70'); 7 Philipp Schobesberger. Substitutes used: 27 Aliou Badji (on 70'), 28 Christoph Knasmuellner (on 64'), 97 Andrei Ivan (on 86'). Unused: 17 Christopher Dibon, 19 Marvin Potzmann, 21 Tobias Knoflach, 24 Stephan Auer. Caveat: the two XI blocks carried no club heading in the text read; they are tied to the clubs by page order (home first), the scorers and the manager name. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200529-austria-austrian-cup-final-2019-20-salzburg-austria-lustenau",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-05-29",
+    "effective": "2020-05-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200529-austria-austrian-cup-final-2019-20-salzburg-austria-lustenau",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019–20_Austrian_Cup"
+    ],
+    "notes": "R-308: 2019-20 Austrian Cup final, single match (played after the pandemic break). Red Bull Salzburg 5-0 SC Austria Lustenau, 29 May 2020, kick-off 20:45, Worthersee Stadion, Klagenfurt, attendance printed as 0, referee Dieter Muckenhammer. Goals printed without club labels: Szoboszlai 19', Stumberger 21' (own goal, Stumberger is in the Lustenau XI), Okafor 53', Ashimeru 65', Koita 79'. Half-time score, extra time not printed. Salzburg XI (manager Jesse Marsch, captain Andreas Ulmer): 1 Cican Stankovic; 5 Albert Vallci; 15 Andre Ramalho; 39 Maximilian Woeber (off 78'); 17 Andreas Ulmer (c, off 86'); 4 Majeed Ashimeru; 16 Zlatko Junuzovic (off 68'); 77 Noah Okafor (off 68'); 14 Dominik Szoboszlai; 20 Patson Daka (off 78'); 9 Hwang Hee-chan. Substitutes used: 6 Jerome Onguene (on 78'), 25 Patrick Farkas (on 86'), 28 Antoine Bernede (on 68'), 7 Sekou Koita (on 68'), 27 Karim Adeyemi (on 78'). Unused: 31 Carlos Miguel Coronel, 8 Mergim Berisha. Lustenau XI (manager Roman Maehlich, captain Ronivaldo): 98 Florian Eres; 29 Michael Lageder; 24 Sebastian Feyrer; 5 Dominik Stumberger; 18 Christian Schilling; 16 Christoph Freitag; 55 Thomas Mayer (off 55'); 33 Daniel Tiefenbach (off 55'); 23 Pius Grabher (off 62'); 14 Alexander Ranacher; 9 Ronivaldo (c). Substitutes used: 10 Daniel Steinwender (on 62'), 20 Wallace (on 55'), 11 Lukas Katnik (on 55'). Unused: 77 Marcel Stumberger, 26 Darijo Grujcic, 22 Bojan Avramovic, 99 Andy Reyes. Caveat: neither block carried a club heading in the text read; tied to the clubs by page order and the players' clubs shown elsewhere on the page. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210501-austria-austrian-cup-final-2020-21-lask-salzburg",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-01",
+    "effective": "2021-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210501-austria-austrian-cup-final-2020-21-lask-salzburg",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020–21_Austrian_Cup"
+    ],
+    "notes": "R-308: 2020-21 Austrian Cup final, single match. Printed as LASK 0-3 Red Bull Salzburg (Salzburg the winners), 1 May 2021, kick-off 20:30, Worthersee Stadion, Klagenfurt, attendance printed as 0, referee Walter Altmann. Goals printed without club labels: Berisha 45', Aaronson 66', Mwepu 88' (all three goals by the score were Salzburg's). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220501-austria-austrian-cup-final-2021-22-salzburg-ried",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-01",
+    "effective": "2022-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220501-austria-austrian-cup-final-2021-22-salzburg-ried",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021–22_Austrian_Cup"
+    ],
+    "notes": "R-308: 2021-22 Austrian Cup final, single match. Red Bull Salzburg 3-0 SV Ried, 1 May 2022, kick-off 17:00, Worthersee Stadion, Klagenfurt, attendance 7,800, referee Alexander Harkam. Goals printed without club labels: Sucic 27', Woeber 52', Sesko 87'. Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190517-denmark-danish-cup-final-2018-19-midtjylland-brondby",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-17",
+    "effective": "2019-05-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190517-denmark-danish-cup-final-2018-19-midtjylland-brondby",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018–19_Danish_Cup"
+    ],
+    "notes": "R-308: 2018-19 Danish Cup final, single match. FC Midtjylland 1-1 Brondby IF after extra time, penalties 4-3 (printed; Midtjylland the cup winners by the page), 17 May 2019, kick-off 20:00, Parken, Copenhagen, attendance 31,340, referee Peter Kjaersgaard-Andersen. Goals printed without club labels: K. Hansen 6', Kaiser 21'. Shoot-out takers printed in two unlabelled columns: Poulsen, Thychosen, Dal Hende, Mabil, Scholz; Kaiser, Jung, Wilczek, Radosevic, Halimi (not tied to clubs here). Half-time score not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200701-denmark-danish-cup-final-2019-20-sonderjyske-aab",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-07-01",
+    "effective": "2020-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200701-denmark-danish-cup-final-2019-20-sonderjyske-aab",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019–20_Danish_Cup"
+    ],
+    "notes": "R-308: 2019-20 Danish Cup final, single match (played after the pandemic break). SonderjyskE 2-0 AaB, 1 July 2020, kick-off 20:00, Blue Water Arena, Esbjerg, attendance 1,750, referee Joergen Daugbjerg Burchardt. Scorer: Jacobsen 38' and 56' (SonderjyskE). Cards printed: SonderjyskE: Eskesen yellow 23' and sent off on a second yellow 65'; Joensson 32', Bah 46', Jakobsen 49', Banggaard 75' booked; AaB: Okore 13', Christensen 21', Ross 71' booked. Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210513-denmark-danish-cup-final-2020-21-randers-sonderjyske",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-13",
+    "effective": "2021-05-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210513-denmark-danish-cup-final-2020-21-randers-sonderjyske",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020–21_Danish_Cup"
+    ],
+    "notes": "R-308: 2020-21 Danish Cup final, single match. Randers FC 4-0 SonderjyskE, 13 May 2021, kick-off 15:00, Ceres Park, Aarhus, attendance 7,981, referee Morten Krogh. Scorers: Marxen 2', Greve 7' and 81', Piesinger 52' (Randers). Cards: Kallesoe 71' (Randers); Eskesen 19', Albaek 83', Dal Hende 86' (SonderjyskE), all yellow. Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220526-denmark-danish-cup-final-2021-22-midtjylland-ob",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-26",
+    "effective": "2022-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "denmark"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220526-denmark-danish-cup-final-2021-22-midtjylland-ob",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021–22_Danish_Cup"
+    ],
+    "notes": "R-308: 2021-22 Danish Cup final, single match. OB v Midtjylland 0-0 after extra time, 26 May 2022, kick-off 15:00, Brondby Stadium, Brondbyvester, attendance 23,328, referee Sandi Putros. Penalties: Midtjylland won 4-3 (OB 3, Midtjylland 4 scored by the lists read). Takers: OB Thomasen scored, Okosun missed, Jebali scored, Kadrii scored, Larsen missed; Midtjylland Dreyer scored, Sviatchenko missed, Sisto scored, Onyedika scored, Evander scored (club labels of the two lists inferred from the layout). Yellow cards (Midtjylland): Ivancevic 48', Onyedika 67', Thychosen 72', Dreyer 105+3'. No goals. Half-time score not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190530-sweden-svenska-cupen-final-2018-19-hacken-eskilstuna",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-30",
+    "effective": "2019-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190530-sweden-svenska-cupen-final-2018-19-hacken-eskilstuna",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_Svenska_Cupen_final",
+      "https://en.wikipedia.org/wiki/2018–19_Svenska_Cupen"
+    ],
+    "notes": "R-308: 2018-19 Svenska Cupen final, single match. BK Hacken 3-0 AFC Eskilstuna, 30 May 2019, kick-off 15:00, Bravida Arena, Gothenburg, attendance 4,958, referee Kristoffer Karlsson (assistants Fredrik Nilsson, Magnus Sjoeblom). Scorers: Alexander Faltsetas 10', Joona Toivio 76', Viktor Lundberg 90+3' (Hacken). Half-time score not printed. Eskilstuna yellow cards: Jose Leon 21', Anel Raskaj 42', Felix Michel 72'. Hacken XI (coach Andreas Alm, captain Rasmus Lindgren): 26 Peter Abrahamsson; 22 Joona Toivio; 12 Godswill Ekpolo; 21 Rasmus Lindgren (c); 8 Erik Friberg; 99 Ahmed Yasin; 6 Alexander Faltsetas; 28 Adam Andersson; 19 Daleho Irandust; 10 Paulinho; 9 Alexander Jeremejeff. Bench: 17 Gustav Berggren, 23 Viktor Lundberg, 7 Mervan Celik, 1 Christoffer Kaellqvist, 36 Johan Hammar, 11 Nasiru Mohammed, 14 Oskar Sverrisson (entry minutes printed on the page, not read in full). Eskilstuna XI (coach Nemanja Miljanovic, captain Anel Raskaj): 1 Ole Soederberg; 6 Jesper Bjoerkman; 19 Felix Michel; 15 Jose Leon; 2 Adnan Kojic; 3 Kadir Hodzic; 21 Anel Raskaj (c); 10 Ferid Ali; 7 Ivan Bobko; 5 Gustav Jarl; 16 Samuel Nnamani. Bench: 13 Wilhelm Loeper, 11 Daniel Miljanovic, 25 Jacob Lackell, 91 Ihor Levchenko, 12 Medi Dresevic, 14 Kristijan Miljevic, 66 Wille Jakobsson. Caveat: the XI blocks are tied to the clubs by the scorers and coach placement (the section headings sit in an unclear order); also the first fetch of the season page printed the scorers as Faltsetas, Toivio and Lundberg (Lundberg minute not printed there). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200730-sweden-svenska-cupen-final-2019-20-goteborg-malmo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-07-30",
+    "effective": "2020-07-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200730-sweden-svenska-cupen-final-2019-20-goteborg-malmo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020_Svenska_Cupen_final",
+      "https://en.wikipedia.org/wiki/2019–20_Svenska_Cupen"
+    ],
+    "notes": "R-308: 2019-20 Svenska Cupen final, single match (played after the pandemic break). IFK Goeteborg 2-1 Malmo FF after extra time, 30 July 2020, kick-off 17:45, Gamla Ullevi, Gothenburg, attendance printed as 0 (behind closed doors), referee Glenn Nyberg (assistants Mahbod Beigi, Daniel Waernmark; fourth official Bojan Pandzic). Scorers: Karlsson Lagemyr 86', Farnerud 94' (Goeteborg); Toivonen 40' (Malmo). Half-time score not printed; no shoot-out. Goeteborg XI (coach Poya Asbaghi, captain August Erlingmark): 1 Giannis Anestis; 5 Alexander Jallow; 15 Jakob Johansson; 30 Mattias Bjaersmyr; 20 Victor Wernersson; 19 August Erlingmark (c, off 68'); 28 Alhassan Yusuf; 8 Hosam Aiesh; 89 Tobias Sana (off 117'); 10 Patrik Karlsson Lagemyr (off 106'); 16 Sargon Abraham (off 82'). Substitutes used: 17 Alexander Farnerud (on 68'), 23 Emil Holm (on 82'), 26 Andre Calisir (on 106'), 3 Adil Titi (on 117'). Unused: 31 Tom Amos, 4 Kristopher Da Graca, 11 Amin Affane. Malmo XI (coach Jon Dahl Tomasson, captain Anders Christiansen): 27 Johan Dahlin; 2 Eric Larsson; 15 Anel Ahmedhodzic; 6 Oscar Lewicki (off 23'); 3 Jonas Knudsen; 10 Anders Christiansen (c); 20 Bonke Innocent (off 84'); 32 Jo Inge Berget; 11 Ola Toivonen; 5 Soeren Rieks (off 13'); 7 Isaac Kiese Thelin. Substitutes used: 23 Marcus Antonsson (on 13', off 106'), 4 Behrang Safari (on 23'), 19 Erdal Rakip (on 84'), 9 Guillermo Molins (on 106'). Unused: 30 Marko Johansson, 8 Arnor Ingvi Traustason, 39 Amin Sarr. Caveat: the page does not label the XI blocks with club names (headings sit over kit images); tied to the clubs by the scorers and statistics, so check before use. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210530-sweden-svenska-cupen-final-2020-21-hammarby-hacken",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-30",
+    "effective": "2021-05-30",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210530-sweden-svenska-cupen-final-2020-21-hammarby-hacken",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_Svenska_Cupen_final",
+      "https://en.wikipedia.org/wiki/2020–21_Svenska_Cupen"
+    ],
+    "notes": "R-308: 2020-21 Svenska Cupen final, single match. Hammarby IF 0-0 BK Hacken after extra time, Hammarby won 5-4 on penalties, 30 May 2021, kick-off 14:30, Tele2 Arena, Stockholm, attendance printed as 0, referee Kaspar Sjoeberg (assistants Mikael Hallin, Niclas Ivarsson; fourth official Victor Wolf). Shoot-out takers (club lists inferred from layout and the 5-4 result): Hammarby Paulinho, Accam, Fenger, Sher, Selmani all scored; Hacken Faltsetas, Bengtsson, Toivio, Youssef scored, Traore missed. No goals. Half-time score not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220526-sweden-svenska-cupen-final-2021-22-hammarby-malmo",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-26",
+    "effective": "2022-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220526-sweden-svenska-cupen-final-2021-22-hammarby-malmo",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022_Svenska_Cupen_final",
+      "https://en.wikipedia.org/wiki/2021–22_Svenska_Cupen"
+    ],
+    "notes": "R-308: 2021-22 Svenska Cupen final, single match. Hammarby IF 0-0 Malmo FF after extra time, Malmo won 4-3 on penalties, 26 May 2022, kick-off 15:00 CEST, Tele2 Arena, Stockholm, attendance 29,214, referee Andreas Ekberg (assistants Mehmet Culum, Fredrik Klyver; fourth official Fredrik Klitte). No goals. Shoot-out: Hammarby Fenger, Trawally, Khalili scored, Besara and Selmani missed; Malmo Birmancevic, Berget, Olsson, Toivonen scored, Pena missed. Half-time score not printed. Hammarby XI (coach Marti Cifuentes): 25 Davor Blazevic; 13 Mads Fenger; 2 Simon Sandberg (off 83'); 5 Mohanad Jeahze; 21 Edvin Kurtulus; 20 Nahir Besara; 18 Loret Sadiku (off 99'); 6 Darijan Bojanic (off 90'); 44 Williot Swedberg (off 83'); 9 Astrit Selmani; 16 Gustav Ludwigson (off 83'). Substitutes used: 14 Dennis Collander (on 83'), 11 Bubacarr Trawally (on 83'), 17 Abdul Khalili (on 90', booked 93'), 8 Jeppe Andersen (on 99'), 42 Bjoern Paulsen (on 99', booked 103'). Unused: 4 Richard Magyar, 27 Sebastian Selin. Malmo XI (coach Milos Milojevic): 30 Ismael Diawara; 13 Martin Olsson; 24 Lasse Nielsen; 21 Dennis Hadzikadunic; 14 Felix Beijmo (off 46'); 5 Soeren Rieks (off 66'); 32 Jo Inge Berget (booked 84'); 6 Oscar Lewicki (off 30'); 7 Erdal Rakip (off 105'); 19 Veljko Birmancevic; 9 Isaac Kiese Thelin (off 66'). Substitutes used: 31 Hugo Larsson (on 30'), 2 Eric Larsson (on 46'), 11 Ola Toivonen (on 66', booked 76'), 8 Sergio Pena (on 66'), 17 Malik Abubakari (on 105'). Unused: 23 Matej Chalus, 39 Viktor Andersson. Caveat: the XI blocks are tied to the clubs by the coach names and the penalty-taker lists (no club headings in the text read). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20181202-norway-norwegian-football-cup-final-2018-rosenborg-stromsgodset",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2018-12-02",
+    "effective": "2018-12-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20181202-norway-norwegian-football-cup-final-2018-rosenborg-stromsgodset",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_Norwegian_Football_Cup_Final"
+    ],
+    "notes": "R-308: 2018 Norwegian Football Cup final, single match. Rosenborg 4-1 Stromsgodset, 2 December 2018, kick-off 13:15 CET, Ullevaal Stadion, Oslo, attendance 22,182, referee Trond Ivar Doevle (Fjellhamar), assistants Morten Jensen and Eivin Christofer Moellerud Hansen, fourth official Kristoffer Horne Hagenes. Scorers: Jensen 18', Konradsen 40', Bendtner 52', Bendtner 90+4' (Rosenborg); Abdellaoue 13' (Stromsgodset). Half-time score not printed. Rosenborg XI (head coach Rini Coolen, captain Mike Jensen): 1 Andre Hansen; 2 Vegar Eggen Hedenstad; 4 Tore Reginiussen; 16 Even Hovland; 3 Birger Meling; 7 Mike Jensen (c); 8 Anders Konradsen; 15 Anders Trondsen; 23 Paal Andre Helland; 9 Nicklas Bendtner; 28 Samuel Adegbenro. Bench: 24 Arild Oestboe, 10 Matthias Vilhjalmsson, 11 Yann-Erik de Lanlay, 14 Alexander Soederlund, 17 Jonathan Levi, 25 Marius Lundemo, 26 Besim Serbecic (substitutions used not printed). Stromsgodset XI (head coach Bjoern Petter Ingebretsen, captain Jakob Glesnes): 40 Morten Saetra; 26 Lars Christopher Vilsvik; 2 Mounir Hamoud; 5 Jakob Glesnes (c); 3 Jonathan Parr; 6 Henning Hauger; 7 Herman Stengel; 90 Amahl Pellegrino; 93 Tokmac Nguen; 23 Eirik Ulland Andersen; 30 Mustafa Abdellaoue. Bench: 1 Espen Bugge Pettersen, 8 Johan Hove, 11 Kristoffer Tokstad, 17 Christoffer Lindquist, 18 Martin Ronning Ovenstad, 19 Francisco Junior, 39 Lars Saetra. Both XIs carry club headings on the page. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20191208-norway-norwegian-football-cup-final-2019-haugesund-viking",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-12-08",
+    "effective": "2019-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20191208-norway-norwegian-football-cup-final-2019-haugesund-viking",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019_Norwegian_Football_Cup_Final"
+    ],
+    "notes": "R-308: 2019 Norwegian Football Cup final, single match. Haugesund 0-1 Viking, 8 December 2019, kick-off 13:15 CET, Ullevaal Stadion, Oslo, attendance 21,895, referee Espen Eskaas (Baekkelaget), assistants Anders Olav Dale and Runar Langseth, fourth official Rohit Saggi. Scorer: Zlatko Tripic 51' (penalty, Viking). Half-time score, extra time, penalties not printed. Haugesund XI (head coach Jostein Grindhaug, captain Christian Grindheim): 12 Helge Sandvik; 19 Mikkel Desler; 2 Doug Bergqvist; 5 Benjamin Hansen; 23 Thore Baardsen Pedersen; 7 Christian Grindheim (c); 8 Sondre Tronstad; 16 Bruno Leite; 10 Niklas Sandberg; 11 Martin Samuelsen; 33 Kristoffer Velde. Bench: 82 Oskar Snorre, 13 Kristoffer Gunnarshaug, 14 Torbjoern Kallevaag, 18 Pascal Gregor, 20 Ibrahima Kone, 25 Stian Ringstad, 34 Kevin Martin Krygaard. Viking XI (head coach Bjarne Berntsen, captain Zlatko Tripic): 1 Iven Austboe; 18 Sondre Bjoershol; 6 Runar Hove; 3 Viljar Vevatne; 30 Adrian Pereira; 28 Kristian Thorstvedt; 24 Kristoffer Loekberg; 8 Johnny Furdal; 20 Ylldren Ibrahimaj; 29 Benjamin Kaellman; 11 Zlatko Tripic (c). Bench: 15 Amund Wichne, 4 Tord Salte, 7 Zymer Bytyqi, 9 Fredrik Torsteinboe, 10 Tommy Hoiland, 23 Rolf Daniel Vikstoel, 27 Samuel Fridjonsson. Both XIs carry club headings on the page; substitutions used not printed. The page for the whole cup lists the same result (Viking 1-0 Haugesund). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220501-norway-norwegian-football-cup-final-2021-bodo-glimt-molde",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-01",
+    "effective": "2022-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "norway"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220501-norway-norwegian-football-cup-final-2021-bodo-glimt-molde",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021_Norwegian_Football_Cup"
+    ],
+    "notes": "R-308: 2021 Norwegian Football Cup final (the 2020 cup was not played: the list of finals prints \"Cancelled due to the COVID-19 pandemic\"; the 2021 final was played in spring 2022), single match. Bodoe/Glimt 0-1 Molde, 1 May 2022, kick-off 16:00 CEST, Ullevaal Stadion, Oslo, referee Rohit Saggi (Drafn). Scorer: Sivert Mannsverk 76' (penalty), in the Molde column. Attendance printed as 19,657 on the 2021 season page and as 19,567 on the page listing all finals (conflict, not resolved). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190502-poland-polish-cup-final-2018-19-lechia-gdansk-jagiellonia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-02",
+    "effective": "2019-05-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190502-poland-polish-cup-final-2018-19-lechia-gdansk-jagiellonia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018–19_Polish_Cup"
+    ],
+    "notes": "R-308: 2018-19 Polish Cup final, single match. Jagiellonia Bialystok 0-1 Lechia Gdansk, 2 May 2019, kick-off 16:00 CEST, Stadion Narodowy, Warsaw, attendance 44,158, referee Bartosz Frankowski (Torun), assistants Jakub Winkler and Adam Kupsik, fourth official Pawel Raczkowski, VAR Tomasz Kwiatkowski and Marcin Borkowski. Scorer: Artur Sobiech 90+6' (club not printed beside the name; Sobiech is a substitute in the second XI block, on 69'). Half-time score, extra time, penalties not printed. XIs not staged: the page's block headings are ambiguous (the manager and captain placement does not clearly match the headings). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200724-poland-polish-cup-final-2019-20-cracovia-lechia-gdansk",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-07-24",
+    "effective": "2020-07-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200724-poland-polish-cup-final-2019-20-cracovia-lechia-gdansk",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019–20_Polish_Cup"
+    ],
+    "notes": "R-308: 2019-20 Polish Cup final, single match (postponed from 2 May 2020 at the National Stadium; moved to Arena Lublin because of the pandemic). Cracovia 3-2 Lechia Gdansk after extra time, 24 July 2020, kick-off 20:00 CEST, Arena Lublin, Lublin, attendance 3,478 (25 percent of seats allowed), referee Pawel Raczkowski (Warsaw), assistants Michal Obukowicz and Paulina Baranowska, fourth official Tomasz Kwiatkowski, VAR Pawel Gil and Marcin Borkowski. Scorers (clubs not printed beside the names): Van Amersfoort 65', Jablonsky 88', Wdowiak 117'; Haydary 21', Lipski 85' (Cracovia three goals, Lechia two by the score). Maloca sent off 81'. Half-time score not printed; no shoot-out. XIs not staged: the club headings sit between the kit images, so the blocks are tied to clubs only by manager names and scorers (Probierz, Stokowiec). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210502-poland-polish-cup-final-2020-21-rakow-arka-gdynia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-02",
+    "effective": "2021-05-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210502-poland-polish-cup-final-2020-21-rakow-arka-gdynia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020–21_Polish_Cup"
+    ],
+    "notes": "R-308: 2020-21 Polish Cup final, single match (moved to Arena Lublin from Stadion Energa Gdansk because of the pandemic). Rakow Czestochowa 2-1 Arka Gdynia, 2 May 2021, kick-off 16:00 CEST, Arena Lublin, Lublin, attendance 0 (behind closed doors), referee Pawel Gil (Lublin), assistants Konrad Sapela and Marcin Borkowski, fourth official Damian Sylwestrzak, VAR Tomasz Kwiatkowski and Tomasz Listkiewicz. Scorers (clubs not printed beside the names): Ivi 81', Tijanic 89', Zebrowski 57'. Half-time score, extra time, penalties not printed. XIs not staged: the first XI block sits under an \"Arka Gdynia\" heading but its manager (Marek Papszun) and scorers point to Rakow, so the club tie conflicts on the page. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220502-poland-polish-cup-final-2021-22-lech-poznan-rakow",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-02",
+    "effective": "2022-05-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220502-poland-polish-cup-final-2021-22-lech-poznan-rakow",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021–22_Polish_Cup"
+    ],
+    "notes": "R-308: 2021-22 Polish Cup final, single match. Lech Poznan 1-3 Rakow Czestochowa, 2 May 2022, kick-off 16:00 CEST, Stadion Narodowy, Warsaw, attendance 35,694, referee Szymon Marciniak (Plock). Goals printed without club labels: Amaral 52'; Gutkovskis 6', Wdowiak 36', Ivi 77'. Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190522-czech-republic-czech-cup-final-2018-19-banik-ostrava-slavia-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-22",
+    "effective": "2019-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190522-czech-republic-czech-cup-final-2018-19-banik-ostrava-slavia-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018–19_Czech_Cup"
+    ],
+    "notes": "R-308: 2018-19 Czech Cup (MOL Cup) final, single match. Banik Ostrava 0-2 Slavia Prague (Slavia the winners, fifth title), 22 May 2019, kick-off 19:15 CEST, Andruv stadion, Olomouc, attendance 11,661, referee Petr Ardeleanu. Goals printed without club labels: Tomas Soucek 36' (penalty), Lukas Masopust 78'. Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200701-czech-republic-czech-cup-final-2019-20-liberec-sparta-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-07-01",
+    "effective": "2020-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200701-czech-republic-czech-cup-final-2019-20-liberec-sparta-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019–20_Czech_Cup"
+    ],
+    "notes": "R-308: 2019-20 Czech Cup (MOL Cup) final, single match (played after the pandemic break). FC Slovan Liberec 1-2 AC Sparta Prague (Sparta the winners, seventh title), 1 July 2020, kick-off 20:15, Stadion u Nisy, Liberec, attendance not printed, referee Pavel Kralovec. Goals printed without club labels: Pesek 50', Moberg Karlsson 65', Kanga 74' (penalty). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210520-czech-republic-czech-cup-final-2020-21-viktoria-plzen-slavia-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-20",
+    "effective": "2021-05-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210520-czech-republic-czech-cup-final-2020-21-viktoria-plzen-slavia-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020–21_Czech_Cup"
+    ],
+    "notes": "R-308: 2020-21 Czech Cup (MOL Cup) final, single match. FC Viktoria Plzen 0-1 SK Slavia Prague, 20 May 2021, kick-off 17:00, Doosan Arena, Plzen, attendance not printed, referee Roman Hrubes. Scorer: Abdallah Sima 73' (club not printed beside the name; the score shows Slavia scored). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220518-czech-republic-czech-cup-final-2021-22-slovacko-sparta-prague",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-18",
+    "effective": "2022-05-18",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220518-czech-republic-czech-cup-final-2021-22-slovacko-sparta-prague",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021–22_Czech_Cup"
+    ],
+    "notes": "R-308: 2021-22 Czech Cup (MOL Cup) final, single match. 1. FC Slovacko 3-1 AC Sparta Prague, 18 May 2022, kick-off 17:00, Mestsky fotbalovy stadion Miroslava Valenty, Uherske Hradiste, attendance 7,991, referee Ladislav Szikszay. Goals printed: Jurecka 11' (pen.), Reinberk 33', Reinberk 43' (three goals grouped as Slovacko's); Hancko 42' (Sparta's by the score; clubs not printed beside the names). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190501-slovakia-slovak-cup-final-2018-19-spartak-trnava-zilina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-01",
+    "effective": "2019-05-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190501-slovakia-slovak-cup-final-2018-19-spartak-trnava-zilina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018–19_Slovak_Cup"
+    ],
+    "notes": "R-308: 2018-19 Slovak Cup final, single match. Spartak Trnava 3-3 Zilina after extra time, Spartak Trnava won 4-1 on penalties, 1 May 2019, kick-off 18:00 (UTC+2), Stadion pod Zoborom, Nitra, attendance 6,053, referee Jozef Pavlik. Goals (listed in two groups, clubs inferred from order and earlier matches): Miesenboeck 20', Markoski 45+4', Markoski 48' (Spartak Trnava); Balaj 50', Bozenik 68', Balaj 71' (Zilina). Shoot-out: Spartak Trnava Kosut, Depetris, Lovat, Abena scored; Zilina Holubek scored, Kacer and Bozenik missed. Half-time score not read. XIs not staged: not in the page text read (the page links to a separate final article). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200708-slovakia-slovak-cup-final-2019-20-slovan-bratislava-ruzomberok",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-07-08",
+    "effective": "2020-07-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200708-slovakia-slovak-cup-final-2019-20-slovan-bratislava-ruzomberok",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019–20_Slovak_Cup"
+    ],
+    "notes": "R-308: 2019-20 Slovak Cup final, single match (played after the pandemic break). Slovan Bratislava 1-0 Ruzomberok, 8 July 2020, kick-off 18:00 (UTC+2), Tehelne pole, Bratislava, attendance 3,624, referee Filip Glova. Scorer: Alen Ozbolt 48' (penalty; listed in the Slovan column). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210519-slovakia-slovak-cup-final-2020-21-zilina-slovan-bratislava",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-19",
+    "effective": "2021-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210519-slovakia-slovak-cup-final-2020-21-zilina-slovan-bratislava",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020–21_Slovak_Cup"
+    ],
+    "notes": "R-308: 2020-21 Slovak Cup final, single match. Zilina 1-2 Slovan Bratislava after extra time, 19 May 2021, kick-off 18:00 (UTC+2), Tehelne pole, Bratislava, attendance 0 (behind closed doors because of the pandemic), referee Peter Kralovic. Scorers (placed in the club columns of the match box): Kiwior 30' (Zilina); Henty 61', Weiss 105+4' (penalty) (Slovan Bratislava). Half-time score not printed; no shoot-out. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220508-slovakia-slovak-cup-final-2021-22-slovan-bratislava-spartak-trnava",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-08",
+    "effective": "2022-05-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "slovakia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220508-slovakia-slovak-cup-final-2021-22-slovan-bratislava-spartak-trnava",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021–22_Slovak_Cup"
+    ],
+    "notes": "R-308: 2021-22 Slovak Cup final, single match. Slovan Bratislava 1-2 Spartak Trnava after extra time, 8 May 2022, kick-off 17:30 (UTC+2), Tehelne pole, Bratislava, attendance 10,411, referee Peter Ziemba. Scorers (clubs inferred from the match box layout): Mustafic 49' (Slovan); Bukata 52', Azevedo 114' (Spartak Trnava). Half-time score not printed; no shoot-out. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190522-croatia-croatian-cup-final-2018-19-dinamo-zagreb-rijeka",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-22",
+    "effective": "2019-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190522-croatia-croatian-cup-final-2018-19-dinamo-zagreb-rijeka",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018–19_Croatian_Football_Cup"
+    ],
+    "notes": "R-308: 2018-19 Croatian Cup final, single match (not two-legged). Dinamo Zagreb 1-3 Rijeka, 22 May 2019, kick-off 18:00, Stadion Aldo Drosina, Pula, attendance 6,742, referee Damir Batinic (Osijek). Scorers (clubs inferred from list order and the score): Orsic 63' (Dinamo); Colak 13', Halilovic 39', Kvrzic 84' (Rijeka). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200801-croatia-croatian-cup-final-2019-20-rijeka-lokomotiva",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-08-01",
+    "effective": "2020-08-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200801-croatia-croatian-cup-final-2019-20-rijeka-lokomotiva",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019–20_Croatian_Football_Cup"
+    ],
+    "notes": "R-308: 2019-20 Croatian Cup final, single match (played after the pandemic break). Rijeka 1-0 Lokomotiva, 1 August 2020, kick-off 20:30 CEST, Stadion Subicevac, Sibenik, attendance 0 (played behind closed doors because of the pandemic), referee Tihomir Pejin (Donji Miholjac). Scorer: Halilovic 76' (club not printed beside the name; the score shows Rijeka scored). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210519-croatia-croatian-cup-final-2020-21-dinamo-zagreb-istra-1961",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-19",
+    "effective": "2021-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210519-croatia-croatian-cup-final-2020-21-dinamo-zagreb-istra-1961",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020–21_Croatian_Football_Cup"
+    ],
+    "notes": "R-308: 2020-21 Croatian Cup final, single match. Dinamo Zagreb 6-3 Istra 1961, 19 May 2021, kick-off 20:00 CEST, Stadion Radnik, Velika Gorica, attendance 0 (played behind closed doors because of the pandemic), referee Duje Strukan (Split). Scorers: Orsic 5' and 75', Ademi 9', Majer 33', Sutalo 59' (own goal), Gavranovic 84' (Dinamo, Sutalo's goal counted for Dinamo by the score); Hara 52' and 53', Grzan 63' (penalty) (Istra 1961). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220526-croatia-croatian-cup-final-2021-22-rijeka-hajduk-split",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-26",
+    "effective": "2022-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220526-croatia-croatian-cup-final-2021-22-rijeka-hajduk-split",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021–22_Croatian_Football_Cup"
+    ],
+    "notes": "R-308: 2021-22 Croatian Cup final, single match. Rijeka 1-3 Hajduk Split, 26 May 2022, kick-off 19:00 CEST, Stadion Poljud, Split, attendance 29,411, referee Fran Jovic (Zagreb). Scorers: Drmic 13' (Rijeka); Ferro 24', Melnjak 36' and 56' (Hajduk Split). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190523-serbia-serbian-cup-final-2018-19-red-star-partizan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-23",
+    "effective": "2019-05-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190523-serbia-serbian-cup-final-2018-19-red-star-partizan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018–19_Serbian_Cup"
+    ],
+    "notes": "R-308: 2018-19 Serbian Cup final, single match. Red Star 0-1 Partizan, 23 May 2019, kick-off 20:00 EEST, Rajko Mitic Stadium, Belgrade, attendance 20,000, referee Novak Simovic. Scorer: Bojan Ostojic 14' (club not printed beside the name; the score shows Partizan scored). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block (the page's last 3,570 characters were not read). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200624-serbia-serbian-cup-final-2019-20-vojvodina-partizan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-06-24",
+    "effective": "2020-06-24",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200624-serbia-serbian-cup-final-2019-20-vojvodina-partizan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019–20_Serbian_Cup"
+    ],
+    "notes": "R-308: 2019-20 Serbian Cup final, single match (played after the pandemic break). Vojvodina 2-2 Partizan after 90 minutes, Vojvodina won 4-2 on penalties (the page: \"Vojvodina defeated the defending champions Partizan on penalties\"), 24 June 2020, kick-off 19:00 CEST, Cair Stadium, Nis, attendance 5,000, referee Danilo Grujic. Goals in two unlabelled groups (clubs inferred by layout): Vukadinovic 38', Bojic 56' (Vojvodina); Stevanovic 80', S. Pavlovic 96' (Partizan). Shoot-out takers, half-time score not printed; XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210525-serbia-serbian-cup-final-2020-21-red-star-partizan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-25",
+    "effective": "2021-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210525-serbia-serbian-cup-final-2020-21-red-star-partizan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020–21_Serbian_Cup"
+    ],
+    "notes": "R-308: 2020-21 Serbian Cup final, single match. Red Star 0-0 Partizan, Red Star won 4-3 on penalties (per the page introduction), 25 May 2021, kick-off 19:00 CEST, Rajko Mitic Stadium, Belgrade, attendance printed as 0, referee Srdjan Jovanovic. No goals. Scoring takers printed in two unlabelled groups: Rodic, Pankov, Krstovic, Nikolic; Natcho, Zivkovic, Stevanovic scored with Jojic and Stulic missing (the page does not label the groups; not tied to clubs here). Half-time score, extra time not printed. Red Star XI (manager Dejan Stankovic): 82 Milan Borjan; 2 Milan Gajic (off 72'); 19 Nemanja Milunovic; 6 Radovan Pankov; 23 Milan Rodic; 35 Sekou Sanogo; 31 El Fardou Ben Nabouhane (booked 61', off 100'); 4 Mirko Ivanic (off 91'); 8 Guelor Kanga (off 66'); 10 Aleksandar Katai (off 72'); 16 Diego Falcinelli (off 91'). Substitutes used: 22 Veljko Nikolic (on 66'), 77 Marko Gobeljic (on 72'), 55 Slavoljub Srnic (on 72'), 5 Milos Degenek (on 91'), 92 Aleksa Vukanovic (on 91'), 99 Nikola Krstovic (on 100'). Unused: 1 Zoran Popovic, 20 Njegos Petrovic, 24 Zeljko Gavric. Partizan XI (manager Aleksandar Stanojevic): 88 Vladimir Stojkovic; 26 Aleksandar Miljkovic (booked 85'); 4 Svetozar Markovic (off 46'); 5 Igor Vujacic; 72 Slobodan Urosevic (off 111'); 16 Sasa Zdjelar (booked 84', off 106'); 19 Aleksandar Scekic; 50 Lazar Markovic (booked 60', off 72'); 39 Milos Jojic; 77 Nemanja Jovic (off 72'); 8 Filip Holender (off 87'). Substitutes used: 23 Bojan Ostojic (on 46'), 6 Bibars Natcho (on 72'), 97 Aleksandar Lutovac (on 72'), 32 Nikola Stulic (on 87'), 80 Filip Stevanovic (on 106'), 17 Marko Zivkovic (on 111'). Unused: 41 Aleksandar Popovic, 3 Macky Bagnack, 10 Lazar Pavlovic, 14 Samed Bazdar, 99 Milan Smiljanic. Both XIs printed with club and manager names; the last 24,000 characters of the page were not read. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220526-serbia-serbian-cup-final-2021-22-red-star-partizan",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-26",
+    "effective": "2022-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "serbia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220526-serbia-serbian-cup-final-2021-22-red-star-partizan",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021–22_Serbian_Cup"
+    ],
+    "notes": "R-308: 2021-22 Serbian Cup final, single match. Red Star 2-1 Partizan, 26 May 2022, kick-off 16:30, Red Star Stadium, Belgrade, attendance 26,000, referee Milos Milanovic. Scorers: Aleksandar Katai 26' and 73' (Red Star); Slobodan Urosevic 62' (listed as a Partizan scorer). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block (the last 3,957 characters were not read). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190525-romania-cupa-romaniei-final-2018-19-astra-giurgiu-viitorul-constanta",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-25",
+    "effective": "2019-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190525-romania-cupa-romaniei-final-2018-19-astra-giurgiu-viitorul-constanta",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018–19_Cupa_României"
+    ],
+    "notes": "R-308: 2018-19 Cupa Romaniei final, single match. Astra Giurgiu 1-2 Viitorul Constanta after extra time (Viitorul the winners), 25 May 2019, kick-off 20:00 EEST, Ilie Oana Stadium, Ploiesti, attendance 11,968, referee Radu Petrescu (Bucharest). Goals printed without club labels: Alibec 41', Ghita 76', Eric 105+2' (one Astra goal and two Viitorul goals by the score). Half-time score, penalties not printed. XIs not staged: the page has no line-up block (the page links to a separate final article). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200722-romania-cupa-romaniei-final-2019-20-sepsi-osk-fcsb",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-07-22",
+    "effective": "2020-07-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200722-romania-cupa-romaniei-final-2019-20-sepsi-osk-fcsb",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019–20_Cupa_României"
+    ],
+    "notes": "R-308: 2019-20 Cupa Romaniei final, single match (played after the pandemic break). Sepsi OSK 0-1 FCSB (FCSB the winners, 24th title), 22 July 2020, kick-off 20:00 EET, Ilie Oana Stadium, Ploiesti, attendance 0, referee Sebastian Coltescu. Scorer: Dennis Man 65' (club not printed beside the name; the score shows FCSB scored). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210522-romania-cupa-romaniei-final-2020-21-astra-giurgiu-universitatea-craiova",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-22",
+    "effective": "2021-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210522-romania-cupa-romaniei-final-2020-21-astra-giurgiu-universitatea-craiova",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020–21_Cupa_României"
+    ],
+    "notes": "R-308: 2020-21 Cupa Romaniei final, single match. Astra Giurgiu 2-3 Universitatea Craiova after extra time (Craiova the winners), 22 May 2021, kick-off 20:30 EET, Ilie Oana Stadium, Ploiesti, attendance 1,500, referee Horatiu Fesnic. Goals in two groups without club labels: Valerica Gaman 17', Yann Boe-Kane 93'; Andrei Ivan 14', Dan Nistor 100', Vladimir Screciu 113' (two and three goals, matching the 2-3 score). Half-time score, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220519-romania-cupa-romaniei-final-2021-22-sepsi-osk-voluntari",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-19",
+    "effective": "2022-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "romania"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220519-romania-cupa-romaniei-final-2021-22-sepsi-osk-voluntari",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021–22_Cupa_României"
+    ],
+    "notes": "R-308: 2021-22 Cupa Romaniei final, single match. Sepsi OSK 2-1 Voluntari, 19 May 2022, kick-off 20:30 (printed as EET (UTC+3); the page's own note says EEST applies, a label inconsistency), Stadionul Rapid-Giulesti, Bucharest, attendance printed as 8.128, referee Sebastian Coltescu. Goals printed without club labels: Stefanescu 22' and 38', Dumitrescu 90+5' (own goal). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190525-hungary-magyar-kupa-final-2018-19-honved-vidi",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-25",
+    "effective": "2019-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190525-hungary-magyar-kupa-final-2018-19-honved-vidi",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018–19_Magyar_Kupa"
+    ],
+    "notes": "R-308: 2018-19 Magyar Kupa final, single match. Honved 1-2 Vidi (Vidi the winners, second title), 25 May 2019, kick-off 19:30, Groupama Arena, Budapest, attendance 12,777, referee Zoltan Ivanyi. Goals printed in the match block without club labels: Filip Holender 14' (penalty), Marko Scepovic 79', Anel Hadzic 90+1' (one Honved goal and two Vidi goals by the score). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200603-hungary-magyar-kupa-final-2019-20-honved-mezokovesd",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-06-03",
+    "effective": "2020-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200603-hungary-magyar-kupa-final-2019-20-honved-mezokovesd",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019–20_Magyar_Kupa"
+    ],
+    "notes": "R-308: 2019-20 Magyar Kupa final, single match (played after the pandemic break). Honved 2-1 Mezokovesd (Honved the winners, eighth title), 3 June 2020, kick-off 20:00, Puskas Arena, Budapest, attendance 10,000, referee Tamas Bognar. Goals printed without club labels: Lovric 33', Kamber 56', Pekar 37' (clubs of the scorers not printed; two Honved goals and one Mezokovesd goal by the score). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210503-hungary-magyar-kupa-final-2020-21-fehervar-ujpest",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-03",
+    "effective": "2021-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210503-hungary-magyar-kupa-final-2020-21-fehervar-ujpest",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020–21_Magyar_Kupa"
+    ],
+    "notes": "R-308: 2020-21 Magyar Kupa final, single match. Fehervar 0-1 Ujpest after extra time (Ujpest the winners, eleventh title), 3 May 2021, kick-off 20:00 CEST, Puskas Arena, Budapest, referee Gergo Bogar. Scorer: Lirim Kastrati 101' (club not printed beside the name; the score shows Ujpest scored). Attendance, half-time score, penalties not printed. XIs not staged: the page has no line-up block (the last 32,739 characters were not read). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220511-hungary-magyar-kupa-final-2021-22-ferencvaros-paks",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-11",
+    "effective": "2022-05-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "hungary"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220511-hungary-magyar-kupa-final-2021-22-ferencvaros-paks",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021–22_Magyar_Kupa"
+    ],
+    "notes": "R-308: 2021-22 Magyar Kupa final, single match. Ferencvaros 3-0 Paks, 11 May 2022, kick-off 19:30 CEST, Puskas Arena, Budapest, attendance 38,979, referee Tamas Bognar. Goals printed without club labels: Zachariassen 16', Boli 83' and 86' (all three are Ferencvaros goals by the score). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190515-bulgaria-bulgarian-cup-final-2018-19-botev-plovdiv-lokomotiv-plovdiv",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-15",
+    "effective": "2019-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190515-bulgaria-bulgarian-cup-final-2018-19-botev-plovdiv-lokomotiv-plovdiv",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018–19_Bulgarian_Cup"
+    ],
+    "notes": "R-308: 2018-19 Bulgarian Cup final, single match. Botev Plovdiv 0-1 Lokomotiv Plovdiv, 15 May 2019, kick-off 19:00 EEST, Vasil Levski National Stadium, Sofia, attendance 20,500, referee Nikolay Yordanov (Sofia). Scorer: Ozbolt 73' (listed in the Lokomotiv column). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20200701-bulgaria-bulgarian-cup-final-2019-20-lokomotiv-plovdiv-cska-sofia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2020-07-01",
+    "effective": "2020-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20200701-bulgaria-bulgarian-cup-final-2019-20-lokomotiv-plovdiv-cska-sofia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2019–20_Bulgarian_Cup"
+    ],
+    "notes": "R-308: 2019-20 Bulgarian Cup final, single match (played after the pandemic break). Lokomotiv Plovdiv 0-0 CSKA Sofia after extra time, Lokomotiv won 5-3 on penalties (the bracket shows CSKA Sofia 0 (3), Lokomotiv Plovdiv 0 (5); Lokomotiv the champions, second title), 1 July 2020, kick-off 19:15 EEST, Vasil Levski National Stadium, Sofia, attendance 12,000, referee Georgi Kabakov (Plovdiv). No goals. Shoot-out (club lists inferred from order and the bracket totals): CSKA Sofia Zanev, Geferson, Carey scored, Sowe missed; Lokomotiv Plovdiv Iliev, Almeida, Karagaren, Malonga, Tsvetanov scored. Half-time score not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210519-bulgaria-bulgarian-cup-final-2020-21-cska-sofia-arda-kardzhali",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-19",
+    "effective": "2021-05-19",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210519-bulgaria-bulgarian-cup-final-2020-21-cska-sofia-arda-kardzhali",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020–21_Bulgarian_Cup"
+    ],
+    "notes": "R-308: 2020-21 Bulgarian Cup final, single match. Arda Kardzhali 0-1 CSKA Sofia (CSKA the winners, 21st title), 19 May 2021, kick-off 19:30 EEST, Vasil Levski National Stadium, Sofia, attendance 22,000, referee Volen Chinkov (Sofia). Scorer: Charles 85' (CSKA Sofia). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220515-bulgaria-bulgarian-cup-final-2021-22-cska-sofia-levski-sofia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-15",
+    "effective": "2022-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "bulgaria"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220515-bulgaria-bulgarian-cup-final-2021-22-cska-sofia-levski-sofia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021–22_Bulgarian_Cup"
+    ],
+    "notes": "R-308: 2021-22 Bulgarian Cup final, single match. CSKA Sofia 0-1 Levski Sofia (Levski the winners, 26th title), 15 May 2022, kick-off 17:00 EEST, Vasil Levski National Stadium, Sofia, attendance 40,600, referee Nikola Popov (Sofia). Scorer: Iliyan Stefanov 57' (Levski Sofia). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20190522-cyprus-cypriot-cup-final-2018-19-apoel-ael-limassol",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2019-05-22",
+    "effective": "2019-05-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20190522-cyprus-cypriot-cup-final-2018-19-apoel-ael-limassol",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018–19_Cypriot_Cup"
+    ],
+    "notes": "R-308: 2018-19 Cypriot Cup final, single match. APOEL 0-2 AEL Limassol (AEL the winners, seventh title), 22 May 2019, kick-off 19:00 EEST, GSP Stadium, Nicosia, attendance 8,980, referee Giorgos Nicolaou. Goals printed without club labels: Dossa 10', Adamovic 65' (both AEL goals by the score). Half-time score, extra time, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210515-cyprus-cypriot-cup-final-2020-21-anorthosis-olympiakos-nicosia",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-05-15",
+    "effective": "2021-05-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210515-cyprus-cypriot-cup-final-2020-21-anorthosis-olympiakos-nicosia",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2020–21_Cypriot_Cup"
+    ],
+    "notes": "R-308: 2020-21 Cypriot Cup final, single match (the 2019-20 cup was abandoned: the Final section reads \"Cancelled.\" and the page says \"On 15 May 2020, the cup was abandoned due to COVID-19 pandemic\", with no champion). Anorthosis Famagusta 2-1 Olympiakos Nicosia after extra time, 15 May 2021, kick-off 20:30 EEST, GSP Stadium, Nicosia, referee Ovidiu Hategan (Romania). Scorers: Artymatas 59', Kvilitaia 110' (Anorthosis); Sarfo 61' (Olympiakos, club not printed beside the name). Attendance, half-time score, penalties not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20220525-cyprus-cypriot-cup-final-2021-22-omonia-ethnikos-achna",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-05-25",
+    "effective": "2022-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "cyprus"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20220525-cyprus-cypriot-cup-final-2021-22-omonia-ethnikos-achna",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2021–22_Cypriot_Cup"
+    ],
+    "notes": "R-308: 2021-22 Cypriot Cup final, single match. Omonia Nicosia 0-0 Ethnikos Achna after extra time, Omonia won 5-4 on penalties (the page lead: Omonia won the Cup for the 15th time), 25 May 2022, kick-off 19:00 EEST, GSP Stadium, Nicosia, attendance 17,095, referee Marco Di Bello (Italy). No goals. Shoot-out (the page does not label the two lists by club; layout order matches the 5-4): Omonia Scepovic missed, Yuste scored, Lang scored, Kakoullis missed, Bachirou scored, Loizou scored, Charalampous scored; Ethnikos Zakpa missed, Abraham scored, Khudobyak missed, Elia scored, Tarasovs scored, Adoni scored, Peratikos missed. Half-time score not printed. XIs not staged: the page has no line-up block. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
     "id": "press-20191119-euro-2020-qualifying-group-a",
     "kind": "authority",
     "authority": "press",
