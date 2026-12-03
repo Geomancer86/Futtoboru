@@ -40521,19 +40521,6 @@
     "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality unsourced: no flag shown, club country used."
   },
   {
-    "id": "william-townley-1865",
-    "firstName": "William",
-    "lastName": "Townley",
-    "born": "1866-02-14",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season",
-      "https://en.wikipedia.org/wiki/William_Townley"
-    ],
-    "notes": "R-62: name as printed on the 1896-97 page for this club; birth not given, placeholder 1865; nationality from the page flag. Unsure: same name staged elsewhere, not merged (william-townley-1866)."
-  },
-  {
     "id": "fred-williams-1865",
     "firstName": "Fred",
     "lastName": "Williams",
