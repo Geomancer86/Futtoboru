@@ -1,0 +1,57 @@
+[
+ {
+  "id": "estadio-gildo-francisco-ghersinich-gerli",
+  "name": "Estadio Gildo Francisco Ghersinich",
+  "description": "Estadio Gildo Francisco Ghersinich, Gerli (Lanus Partido), Greater Buenos Aires, home of El Porvenir; capacity 14,000; the current stadium opened 24 April 1971.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Club_El_Porvenir",
+   "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-391: Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 14000,
+  "opened": 1971
+ },
+ {
+  "id": "caledonian-park-holloway",
+  "name": "Caledonian Park",
+  "description": "Caledonian Park, Monnery Road, Holloway, London, home of London Caledonians.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/London_Caledonians_F.C.",
+   "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds"
+  ],
+  "notes": "R-391: Opening date not printed. Capacity not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "estadio-municipal-de-san-isidro-lima",
+  "name": "Estadio Municipal de San Isidro",
+  "description": "Estadio Municipal de San Isidro, Lima, listed as Mariscal Sucre's ground; capacity 1,000.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mariscal_Sucre_FC",
+   "https://en.wikipedia.org/wiki/1953_Peruvian_Primera_Divisi%C3%B3n"
+  ],
+  "notes": "R-391: Opening date not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 1000
+ },
+ {
+  "id": "dolphin-park-dublin",
+  "name": "Dolphin Park",
+  "description": "Dolphin Park, Dolphin's Barn, Dublin, home of Dolphin throughout its League of Ireland years.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dolphin_F.C._(Dublin)",
+   "https://en.wikipedia.org/wiki/1931-32_FAI_Cup"
+  ],
+  "notes": "R-391: Opening date not printed. Capacity not printed. Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed."
+ },
+ {
+  "id": "campo-de-torrero-zaragoza",
+  "name": "Campo de Torrero",
+  "description": "Campo de Torrero, Torrero district, Zaragoza, home of Iberia Sport Club; capacity 8,000, opened 7 October 1923.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Iberia_Sport_Club",
+   "https://es.wikipedia.org/wiki/Campeonato_Regional_de_Arag%C3%B3n"
+  ],
+  "notes": "R-391: Coordinates not read. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so facts are unverified; items the reading did not print are marked not printed.",
+  "capacity": 8000,
+  "opened": 1923
+ }
+]
