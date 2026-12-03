@@ -148,6 +148,42 @@ final class AiReading {
         return ky > 0 ? -inside : inside;
     }
 
+    /** B-02: the opposing keeper (AI player order) as {@code i} counts him, -1 when the slot is empty. */
+    int opponentKeeper(int i) {
+        TeamTacticsComponent opp = c.tactics[1 - c.side[i]];
+        int k = opp.playerIn(0);
+        return k < 0 ? -1 : c.member[1 - c.side[i]][k];
+    }
+
+    /**
+     * B-02: {@link #laneGathered} leaving out the gathered opponent standing exactly at (skipX, skipY) (the keeper, as
+     * the same belief gave his place): only the bodies that can block a shot before he can.
+     */
+    double laneGatheredSkip(double x0, double y0, double x1, double y1, double skipX, double skipY) {
+        double sx = x1 - x0;
+        double sy = y1 - y0;
+        double len2 = sx * sx + sy * sy;
+        double best = Double.POSITIVE_INFINITY;
+        for (int k = 0; k < oppN; k++) {
+            double ox = oppX[k];
+            double oy = oppY[k];
+            if (ox == skipX && oy == skipY) {
+                continue;
+            }
+            double t = ((ox - x0) * sx + (oy - y0) * sy) / len2;
+            if (t <= 0 || t > 1.05) {
+                continue;
+            }
+            double qx = x0 + sx * t - ox;
+            double qy = y0 + sy * t - oy;
+            double d2 = qx * qx + qy * qy;
+            if (d2 < best) {
+                best = d2;
+            }
+        }
+        return AiGeometry.rootOrInf(best);
+    }
+
     // ---- estimates ---------------------------------------------------------------------------------------------------
 
     /** Quick time for a man at (px, py) running at {@code speed} to reach the believed ball (one quadratic). */

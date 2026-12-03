@@ -247,7 +247,7 @@ class MatchWorldTest {
      * clock back in the draw band; the clock itself changes no bit at 30 Hz); E-21-PUSH (ecs-0.17): men on the ground
      * are not shoved.
      */
-    static final long GOLDEN_SHORT_PLAY = 0x952a620c65a51715L; // ENG-PERF3 (ecs-0.23): counter-based perception noise (A-06)
+    static final long GOLDEN_SHORT_PLAY = 0x012df75fc51f219bL; // ENG-SHOT (ecs-0.25): keeper dive, shot aims, contact passes
 
     @Test
     void shortPlayIsDeterministicAndPinnedByAGoldenHash() {

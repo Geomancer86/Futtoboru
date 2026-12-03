@@ -74,6 +74,10 @@ final class AiGeometry {
         return v < lo ? lo : (v > hi ? hi : v);
     }
 
+    static double lerp(double a, double b, double t) {
+        return a + (b - a) * t;
+    }
+
     static double clamp01(double v) {
         return clamp(v, 0, 1);
     }

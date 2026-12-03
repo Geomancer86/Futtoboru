@@ -125,6 +125,13 @@ public final class AiParams {
     /** Shots from inside this distance to the goal centre, m (CAL-01b: 27 to 26 m once CALM keeps its range; FIX-CORNERS: 26.5 m, shots now meet blocking bodies). */
     public double shotRangeM = 26.5;
     /**
+     * B-02 shot aims (D, placeholder D30): candidates this far inside a post; low and high aim heights at the goal line,
+     * m; the power of a placed shot; the reaction time the shooter allows the keeper before he moves, s.
+     */
+    public double shotPostInsideM = 0.5, shotLowZ = 0.3, shotHighZ = 1.8;
+    public double shotPlacedPower = 0.6;
+    public double shotKeeperReactS = 0.15;
+    /**
      * FIX-DEADBALL (D, placeholder D30): a clearance is aimed to land at least this far inside the goal line it is
      * kicked toward (it bounces and rolls on ~20-30 m), m; a throw-in never goes to a man within this distance of his
      * own goal line, nor further back than this from where it is taken in his own half, m.
@@ -156,6 +163,11 @@ public final class AiParams {
     public double keeperReleaseSteps = 1.2;
     /** He comes off his line for a loose ball within this distance of the goal line, m. */
     public double keeperRushM = 18;
+    /**
+     * B-01 (D, placeholder D30): he dives when a shot will cross his line within this many seconds and he cannot stand
+     * and reach it; with a shorter flight he would land before the ball, with a longer one go too soon.
+     */
+    public double keeperDiveLeadS = 0.5;
 
     /**
      * E-19e (placeholder D30): perception and decision rates by distance to the ball, for a clock nobody watches
@@ -221,7 +233,9 @@ public final class AiParams {
         req(runStartChance >= 0 && runStartChance <= 1 && runCarrierRangeM >= 0 && runFromBehindM >= 0
                 && runSeconds >= 0 && runBeyondM >= 0 && throughMinSpeedMps >= 0 && throughLeadS >= 0
                 && wThrough >= 0, "forward runs");
-        req(keeperHoldTicks >= 0 && keeperReleaseSteps > 0, "keeper");
+        req(shotPostInsideM >= 0 && shotLowZ >= 0 && shotHighZ >= shotLowZ && shotPlacedPower >= 0
+                && shotPlacedPower <= 1 && shotKeeperReactS >= 0, "shot aims");
+        req(keeperHoldTicks >= 0 && keeperReleaseSteps > 0 && keeperDiveLeadS > 0, "keeper");
         return this;
     }
 

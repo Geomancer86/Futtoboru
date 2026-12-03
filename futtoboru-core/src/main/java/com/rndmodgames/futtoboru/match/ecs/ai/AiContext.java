@@ -44,6 +44,8 @@ final class AiContext {
     /** E-19d: the tick counts and per-think chance at this match's tick rate (tuned at 30 Hz, 10 Hz AI). */
     final int armTicks, keeperHoldTicks;
     final double hl, hw, postY;
+    /** B-02: underside of the crossbar, m. */
+    final double barZ;
     final double cruiseShare;
     /** B-06H stage 1: phase thresholds, confirm and recover time. */
     final TeamPhase.Limits phaseLimits;
@@ -114,6 +116,7 @@ final class AiContext {
         this.hl = pitch.halfLength();
         this.hw = pitch.halfWidth();
         this.postY = pitch.postCentreY();
+        this.barZ = pitch.crossbarUndersideZ();
         this.cruiseShare = Math.sqrt(bp.aerobicPowerShare) * 0.95;
         BrainProfiles brains = p.brains;
         this.tunings = new BrainTuning[brains.profiles().size()];
@@ -262,7 +265,7 @@ final class AiContext {
     void gatherLying() {
         lyingCount = 0;
         for (int j = 0; j < cached; j++) {
-            if (body[j].isDown() || injury[j] != null && injury[j].liesOnField()) {
+            if (body[j].onGround() || injury[j] != null && injury[j].liesOnField()) {
                 lying[lyingCount++] = j;
             }
         }
