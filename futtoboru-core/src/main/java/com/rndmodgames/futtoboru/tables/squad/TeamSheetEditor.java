@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.morale.SpiritsWords;
 import com.rndmodgames.futtoboru.engine.team.ConditionWords;
+import com.rndmodgames.futtoboru.engine.team.SecondEleven;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.training.Training;
@@ -82,6 +83,13 @@ public class TeamSheetEditor extends VisTable {
         return com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.inForce(lawsDate, null);
     }
 
+    /** RES-01: a club's name by id (the second eleven's last opponent); null: names not shown */
+    private java.util.function.Function<Long, String> clubNames;
+
+    public void setClubNames(java.util.function.Function<Long, String> clubNames) {
+        this.clubNames = clubNames;
+    }
+
     public TeamSheetEditor() {
         super(true);
     }
@@ -102,6 +110,7 @@ public class TeamSheetEditor extends VisTable {
     /** After an edit: rebuilt on the next frame, so the select box that fired is not torn down in its own event. */
     private void changed() {
         Runnable refresh = () -> {
+            SecondEleven.dropFirstTeamMen(club); // RES-01: a man put in the first eleven leaves the second
             rebuild();
             if (onChange != null) {
                 onChange.run();
@@ -289,6 +298,17 @@ public class TeamSheetEditor extends VisTable {
         main.add(eleven).growX().top().left();
         main.row();
         main.add(reserves).growX().top().left().padTop(UiTheme.space("sm"));
+        // RES-01: the second eleven of the player's club, picked by the committee unless he takes it over
+        if (editable) {
+            main.row();
+            main.add(new SecondElevenCard(club, lawsDate, clubNames, () -> {
+                sheet = TeamSheets.standing(club);
+                rebuild();
+                if (onChange != null) {
+                    onChange.run();
+                }
+            })).growX().top().left().padTop(UiTheme.space("sm"));
+        }
 
         add(main).top().left();
         add(tactics).top().left().padLeft(UiTheme.space("sm"));

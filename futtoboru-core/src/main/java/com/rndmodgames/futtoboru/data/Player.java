@@ -222,6 +222,17 @@ public class Player implements Serializable {
     /** MOR-04: when the secretary last had a word with him (one a week); null when never. Optional in saves. */
     private java.time.LocalDateTime lastWordOn;
 
+    /** RES-01: the day his last injury or illness ended (he needs minutes in the second eleven); optional in saves. */
+    private java.time.LocalDateTime fitAgainOn;
+
+    public java.time.LocalDateTime getFitAgainOn() {
+        return fitAgainOn;
+    }
+
+    public void setFitAgainOn(java.time.LocalDateTime fitAgainOn) {
+        this.fitAgainOn = fitAgainOn;
+    }
+
     public java.time.LocalDateTime getLastWordOn() {
         return lastWordOn;
     }

@@ -126,6 +126,7 @@ public final class InjuryManager {
                     continue;
                 }
                 p.setInjury(null);
+                p.setFitAgainOn(today); // RES-01: back from injury, he needs minutes in the second eleven
                 if (messages != null && club == game.getCurrentClub()) {
                     // FLU-01: a man up from influenza is told apart from one over an injury
                     boolean ill = injury.getKindEnum() != null && injury.getKindEnum().isIllness();
