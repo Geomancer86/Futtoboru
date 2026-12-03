@@ -1,0 +1,289 @@
+[
+ {
+  "id": "estadio-victor-antonio-legrotaglie",
+  "name": "Estadio Víctor Antonio Legrotaglie",
+  "description": "Ground of Gimnasia y Esgrima de Mendoza in Mendoza; capacity 14,000, opened 25 March 1934.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 14000,
+  "opened": 1934
+ },
+ {
+  "id": "estadio-ciudad-de-rio-cuarto-antonio-candini",
+  "name": "Estadio Ciudad de Río Cuarto Antonio Candini",
+  "description": "Ground of Estudiantes de Río Cuarto, Avenida España 251, Río Cuarto; capacity 12,000 in the infobox (11,000 in the text), opened 12 October 1938.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 12000,
+  "opened": 1938
+ },
+ {
+  "id": "estadio-do-cafe-londrina",
+  "name": "Estádio do Café (Jacy Scaff)",
+  "description": "Ground of Londrina in Londrina, Paraná; capacity about 40,000 in the body and 36,000 in the lead, opened 22 August 1976.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Londrina_Esporte_Clube"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 36000,
+  "opened": 1976
+ },
+ {
+  "id": "estadio-abel-sastre",
+  "name": "Estadio Abel Sastre",
+  "description": "Ground of Madryn in Puerto Madryn, Chubut (Avenida Juan XXIII Norte and Avenida Kenneth Woodley); capacity 25,000, opened 19 November 2006.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Madryn"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 25000,
+  "opened": 2006
+ },
+ {
+  "id": "estadio-25-de-noviembre-moquegua",
+  "name": "Estadio 25 de Noviembre (Moquegua)",
+  "description": "Ground of Deportivo Moquegua in Moquegua; capacity 21,000, opened 31 May 2009, owned by the Instituto Peruano del Deporte.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Moquegua"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 21000,
+  "opened": 2009
+ },
+ {
+  "id": "estadio-municipal-de-cocharcas",
+  "name": "Estadio Municipal de Cocharcas",
+  "description": "Ground of Deportivo Coopsol in Chorrillos, Lima; capacity 8,500.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Coopsol"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 8500
+ },
+ {
+  "id": "estadio-municipal-de-huamachuco",
+  "name": "Estadio Municipal de Huamachuco",
+  "description": "Ground of Deportivo Llacuabamba in Huamachuco, La Libertad; capacity 8,000.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Llacuabamba"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 8000
+ },
+ {
+  "id": "estadio-juan-alberto-garcia",
+  "name": "Estadio Juan Alberto García",
+  "description": "Ground of Chaco For Ever, Avenida 9 de Julio 2222, Resistencia; capacity 25,000; opened 18 October 1986 in the infobox (the history section says 1960).",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 25000,
+  "opened": 1986
+ },
+ {
+  "id": "estadio-ofelia-rosenzuaig",
+  "name": "Estadio Ofelia Rosenzuaig",
+  "description": "Ground of Agropecuario Argentino in Carlos Casares; capacity 8,000, opened 2012, named on 31 May 2017.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Agropecuario_Argentino"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 8000,
+  "opened": 2012
+ },
+ {
+  "id": "estadio-fragata-presidente-sarmiento",
+  "name": "Estadio Fragata Presidente Sarmiento",
+  "description": "Ground of Almirante Brown; capacity 25,000, opened 14 June 1969.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Almirante_Brown"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 25000,
+  "opened": 1969
+ },
+ {
+  "id": "estadio-omar-higinio-sperdutti",
+  "name": "Estadio Omar Higinio Sperdutti",
+  "description": "Ground of Deportivo Maipú in Maipú, Mendoza; capacity 9,260, opened 8 March 1932.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Maip%C3%BA"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 9260,
+  "opened": 1932
+ },
+ {
+  "id": "estadio-nuevo-francisco-urbano",
+  "name": "Estadio Nuevo Francisco Urbano",
+  "description": "Ground of Deportivo Morón in Morón; capacity 32,500 (infobox), opened 26 July 2013; the old Estadio Francisco Urbano (20,000) was used 1956-2013.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Mor%C3%B3n"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 32500,
+  "opened": 2013
+ },
+ {
+  "id": "estadio-arturo-jiya-miranda",
+  "name": "Estadio Arturo \"Jiya\" Miranda",
+  "description": "Ground of Güemes in Santiago del Estero (La Isla); capacity 12,000.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_G%C3%BCemes"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 12000
+ },
+ {
+  "id": "estadio-doctores-jose-y-antonio-castiglione",
+  "name": "Estadio Doctores José y Antonio Castiglione",
+  "description": "Ground of Mitre in Santiago del Estero; capacity 21,000, opened 10 June 1919 (infobox).",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Mitre_(Santiago_del_Estero)"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 21000,
+  "opened": 1919
+ },
+ {
+  "id": "estadio-la-ciudadela",
+  "name": "Estadio La Ciudadela",
+  "description": "Ground of San Martín de Tucumán, Bolívar 1960, San Miguel de Tucumán; capacity 30,250, opened 24 March 1932.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 30250,
+  "opened": 1932
+ },
+ {
+  "id": "estadio-dr-osvaldo-baletto",
+  "name": "Estadio Dr. Osvaldo Baletto",
+  "description": "Ground of San Telmo in Dock Sud, Avellaneda; capacity 10,500 in the infobox (the history section gives 6,500 now and 15,000 once), opened 16 November 1929 (infobox; 24 November in the stadium section).",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Telmo"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 10500,
+  "opened": 1929
+ },
+ {
+  "id": "estadio-maria-lamas-farache",
+  "name": "Estádio Maria Lamas Farache (Frasqueirão)",
+  "description": "Ground of ABC in Natal; capacity 18,000, opened 22 January 2006 with a 1-1 friendly against Alecrim.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/ABC_Futebol_Clube"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 18000,
+  "opened": 2006
+ },
+ {
+  "id": "estadio-antonio-accioly",
+  "name": "Estádio Antônio Accioly",
+  "description": "Ground of Atlético Goianiense in Goiânia; capacity 12,500 after the 2020 expansion; rebuilt after demolition in 2001.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Atl%C3%A9tico_Clube_Goianiense"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 12500
+ },
+ {
+  "id": "estadio-aderbal-ramos-da-silva",
+  "name": "Estádio Aderbal Ramos da Silva (Ressacada)",
+  "description": "Ground of Avaí in Florianópolis; capacity 17,800, inaugurated 15 November 1983.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Avai_Futebol_Clube"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 17800,
+  "opened": 1983
+ },
+ {
+  "id": "estadio-rei-pele-maceio",
+  "name": "Estádio Rei Pelé (Maceió)",
+  "description": "Ground of CRB in Maceió; capacity 17,126 (infobox); opening year not printed.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Clube_de_Regatas_Brasil"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 17126
+ },
+ {
+  "id": "arena-pantanal",
+  "name": "Arena Pantanal",
+  "description": "Ground of Cuiabá in Cuiabá, Mato Grosso; capacity 44,097, opened in 2014.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Cuiab%C3%A1_Esporte_Clube"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 44097,
+  "opened": 2014
+ },
+ {
+  "id": "estadio-onesio-brasileiro-alvarenga",
+  "name": "Estádio Onésio Brasileiro Alvarenga (OBA)",
+  "description": "Ground of Vila Nova in Goiânia; capacity 11,788; opening not printed.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Vila_Nova_Futebol_Clube"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 11788
+ },
+ {
+  "id": "estadio-banpara-baenao",
+  "name": "Estádio Banpará Baenão (Evandro Almeida)",
+  "description": "Ground of Remo in Belém; capacity 13,792; opening not printed.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Clube_do_Remo"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 13792
+ },
+ {
+  "id": "estadio-augusto-bauer",
+  "name": "Estádio Augusto Bauer",
+  "description": "Ground of Brusque in Brusque, Santa Catarina; capacity 6,000.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Brusque_Futebol_Clube"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 6000
+ },
+ {
+  "id": "estadio-antonio-guimaraes-de-almeida",
+  "name": "Estádio Antônio Guimarães de Almeida (Almeidão)",
+  "description": "Ground of Tombense in Tombos, Minas Gerais; capacity 6,555.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Tombense_Futebol_Clube"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 6555
+ },
+ {
+  "id": "estadio-germano-kruger",
+  "name": "Estádio Germano Krüger",
+  "description": "Ground of Operário Ferroviário in Ponta Grossa; capacity 10,632, opened 12 October 1941.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Oper%C3%A1rio_Ferrovi%C3%A1rio_Esporte_Clube"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 10632,
+  "opened": 1941
+ },
+ {
+  "id": "estadio-carlos-zamith",
+  "name": "Estádio Carlos Zamith",
+  "description": "Ground of Amazonas in Manaus; capacity 10,000; opening not printed.",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Amazonas_Futebol_Clube"
+  ],
+  "notes": "R-357: capacity and opening only as printed on the club page; coordinates not read.",
+  "capacity": 10000
+ }
+]

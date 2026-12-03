@@ -1,0 +1,542 @@
+[
+ {
+  "id": "gimnasia-y-esgrima-de-mendoza",
+  "name": "Gimnasia y Esgrima de Mendoza",
+  "fullName": "Club Atlético Gimnasia y Esgrima",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+  ],
+  "notes": "R-357: es Wikipedia: football club founded 30 August 1908 in the city of Mendoza by members of the Club de Pelota (founders printed: Pedro and Vicente Elorza, Máximo Sartori, Facundo and Salvador Civit, Facundo and Roberto Levalle, Fernando Menéndez, Juan A. Moyano, César and Jorge Ortiz, R. Cass, Reinaldo Young, W. Hooden, F. G. Wood, Luciano Chabrié); white and black; Lobo del Parque, Mensana, Los 33. Predecessors printed: Club de Esgrima (1890), Club de Pelota (1893), Club Social de Gimnasia y Esgrima (renaming decided 1902) (no nameHistory: not names of this club id). Ground Estadio Víctor Antonio Legrotaglie, capacity 14,000, opened 25 March 1934. Liga Mendocina 20 titles (1922 to 2001 printed); Campeonato Nacional/Primera División 1967-85 (nine appearances); Torneo Argentino B 2005-06 and 2013-14; Federal A promotion 2014. The 2025 Primera Nacional title is staged as an event but not printed in the first 100,000 of 312,923 characters read. Earlier staged Argentine tables call it Gimnasia y Esgrima (M).",
+  "founded": 1908
+ },
+ {
+  "id": "estudiantes-de-rio-cuarto",
+  "name": "Estudiantes de Río Cuarto",
+  "fullName": "Asociación Atlética Estudiantes",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
+  ],
+  "notes": "R-357: es Wikipedia: founded 21 September 1912 in Río Cuarto, Córdoba, by students of the Colegio Nacional N.º 1 as Centro de Estudiantes y Biblioteca Bernardino Rivadavia (founder names not printed; Juan Francisco Remedi first president of the Centro); the sports section split off on 27 August 1918 as Centro Sportivo Estudiantes and was renamed Asociación Atlética Estudiantes on 30 September 1918; celeste adopted in 1917, black as the alternate; Celeste, León del Imperio. Ground Estadio Ciudad de Río Cuarto Antonio Candini, Avenida España 251, capacity 12,000 (infobox; the text says 11,000), opened 12 October 1938. Champion of the first Río Cuarto federation tournament 1917; Nacional tournaments 1983-85; Torneo Federal A champion 5 May 2019 (promoted to the second tier); Primera Nacional promotion play-off won 30 November 2025 (to the Primera División). Honours section not read: first 100,000 of 184,144 characters.",
+  "founded": 1912,
+  "nameHistory": [
+   {
+    "name": "Centro de Estudiantes y Biblioteca Bernardino Rivadavia",
+    "from": 1912,
+    "to": 1918,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
+    ]
+   },
+   {
+    "name": "Centro Sportivo Estudiantes",
+    "from": 1918,
+    "to": 1918,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "londrina-esporte-clube",
+  "name": "Londrina",
+  "fullName": "Londrina Esporte Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Londrina_Esporte_Clube"
+  ],
+  "notes": "R-357: pt Wikipedia: founded 5 April 1956 in Londrina, Paraná (first board elected at the Hotel Monções; the page lists the men who met at a restaurant, Wallid Kauss, Pietro Calloni, José Luciano de Andrade and others, without calling them founders; Paulo Schmidt suggested the name); registered as Londrina F.C. on 25 June 1956; blue and white; Tubarão. Estádio do Café (Jacy Scaff), opened 22 August 1976, capacity about 40,000 in the body and 36,000 in the lead; Estádio VGD (built 1947) as the other ground. Série B 1980; Campeonato Paranaense 1962, 1981, 1992, 2014, 2021; Primeira Liga 2017; Série C to Série B promotion 2015. First 100,000 of 109,400 characters read.",
+  "founded": 1956
+ },
+ {
+  "id": "club-social-y-deportivo-madryn",
+  "name": "Madryn",
+  "fullName": "Club Social y Deportivo Madryn",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Madryn"
+  ],
+  "notes": "R-357: es Wikipedia: Puerto Madryn, Chubut; founded 7 May 1924 as a football club (founding place not printed) with Rafael Cosentino as first president; it traces a Madryn Football Club of 1916 (Valentín Simpson, Pablo Caminoa, Atilio Giménez, Isaac Helmann among others); original colours red and black, yellow and black stripes approved 24 September 1926; Aurinegro, Depo. Became Club Atlético Madryn in 1924 and Club Social y Deportivo Madryn in 1939 after merging with Centro Artístico Madryn. Ground Estadio Abel Sastre, capacity 25,000, opened 19 November 2006. Torneo Argentino B 2013-14; Torneo Federal A 2021 (final v Racing de Córdoba, promoted to the Primera Nacional); runner-up of the 2025 Reducido (page). Liga del Valle titles from 1935. First 100,000 of 312,978 characters read. The tables call it Deportivo Madryn.",
+  "founded": 1924,
+  "nameHistory": [
+   {
+    "name": "Madryn Football Club",
+    "from": 1916,
+    "to": 1924,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Madryn"
+    ]
+   },
+   {
+    "name": "Club Atlético Madryn",
+    "from": 1924,
+    "to": 1939,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Madryn"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-cajamarca",
+  "name": "FC Cajamarca",
+  "fullName": "Fútbol Club Cajamarca",
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/F%C3%BAtbol_Club_Cajamarca"
+  ],
+  "notes": "R-357: es Wikipedia: founded 5 January 2023 in the city of Cajamarca (founders not printed); blue and yellow; Azul y Oro. Copa Perú 2023-24 (runner-up 2024), Departamental de Cajamarca 2024; Liga 2 champion 2025, promoted to the Liga 1 for 2026. Played the 2025 Liga 2 at the Estadio Cristo el Señor (Baños del Inca, capacity 20,000) and has the Estadio Héroes de San Ramón (capacity 18,000, opened 1942) as home from 2026. DECISION: the tables' Cajamarca is this club, NOT utc-cajamarca (UTC is not in the 2025 Liga 2 list on the es Liga 2 page; UTC is Universidad Técnica de Cajamarca, founded 1964).",
+  "founded": 2023
+ },
+ {
+  "id": "club-deportivo-moquegua",
+  "name": "Deportivo Moquegua",
+  "fullName": "Club Deportivo Moquegua",
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Moquegua"
+  ],
+  "notes": "R-357: es Wikipedia: founded 17 December 2021 in Moquegua as Club Deportivo Universidad César Vallejo de Moquegua (UCV Moquegua), a branch of the Universidad César Vallejo club (founders not printed); renamed Club Deportivo Moquegua on 19 December 2024; white shirt with a horizontal stripe, black and gold away; La Fuerza del Sur, La Serpiente Yarará. Ground Estadio 25 de Noviembre, capacity 21,000, opened 31 May 2009 (owned by the Instituto Peruano del Deporte). Liga Distrital de Moquegua 2023; Liga 2 2024 (survived through the relegation group) and 2025 runner-up, promoted to the Liga 1 after a play-off against UCV. The tables' Moquegua is this club; the tables' UCV is the Trujillo club Universidad César Vallejo (a different club).",
+  "founded": 2021,
+  "nameHistory": [
+   {
+    "name": "Club Deportivo Universidad César Vallejo de Moquegua",
+    "from": 2021,
+    "to": 2024,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Deportivo_Moquegua"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-deportivo-coopsol",
+  "name": "Deportivo Coopsol",
+  "fullName": "Club Deportivo Coopsol S.A.",
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Coopsol"
+  ],
+  "notes": "R-357: es Wikipedia: founded 10 January 2004 when Grupo Coopsol absorbed and dissolved Deportivo Aviación (founding place not printed); yellow, black and red; Submarino Amarillo. Aviación-Coopsol in 2004, officially Deportivo Coopsol from mid-May 2009 (no day). Ground Estadio Municipal de Cocharcas, Chorrillos, capacity 8,500 (opening not printed). Segunda División 2004-2025 (21 seasons; runner-up 2005, 2011, 2012, 2014); Liga 3 in 2026. First 100,000 of 146,319 characters read.",
+  "founded": 2004,
+  "nameHistory": [
+   {
+    "name": "Aviación-Coopsol",
+    "from": 2004,
+    "to": 2009,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Deportivo_Coopsol"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deportivo-llacuabamba",
+  "name": "Deportivo Llacuabamba",
+  "fullName": "Club Social Cultural Deportivo Llacuabamba",
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Llacuabamba"
+  ],
+  "notes": "R-357: es Wikipedia: founded 15 February 2011 (place and founders not printed), based in Huamachuco, La Libertad (Llacuabamba, province of Pataz); white, turquoise blue and black; Mineros, La Resistencia Celeste. Estadio Municipal de Huamachuco, capacity 8,000 (opening not printed); earlier Estadio Comunal de Llacuabamba (about 500). Copa Perú 2011-19 (2019 runner-up, the title later awarded to Carlos Stein after a protest); Liga 1 in 2020 (20th, one season); Liga 2 from 2021. Page is a redirect from Club Deportivo Llacuabamba.",
+  "founded": 2011
+ },
+ {
+  "id": "pirata-futbol-club",
+  "name": "Pirata",
+  "fullName": "Pirata Fútbol Club",
+  "country": "peru",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Pirata_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-357: es Wikipedia: founded in 2015 (the infobox says 23 November, the club-data section 15 November) in the Moshoqueque sector, José Leonardo Ortiz district, Chiclayo, Lambayeque, by associates of the company G&B Molinos S.A.C. with local neighbours (individuals not printed), as Molinos el Pirata Fútbol Club; renamed Pirata Fútbol Club in 2019 (no day); Piratas del Norte, Bucaneros. Kit colours printed inconsistently (black with green stripes; white with green stripes elsewhere). Copa Perú champion 2018; Liga 1 2019 (18th, one season); Liga 2 from 2020. Ground not settled on the page (Estadio Francisco Mendoza Pizarro, Olmos, in 2019). First 100,000 of 113,951 characters read.",
+  "founded": 2015,
+  "nameHistory": [
+   {
+    "name": "Molinos el Pirata Fútbol Club",
+    "from": 2015,
+    "to": 2019,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Pirata_F%C3%BAtbol_Club"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-atletico-alvarado",
+  "name": "Alvarado",
+  "fullName": "Club Atlético Alvarado",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Alvarado"
+  ],
+  "notes": "R-357: es Wikipedia: Mar del Plata; founded 21 June 1928 by a group of young men who met at the bar and grocery Puente Alvarado (place not printed); first committee Francisco Rojo (president), Pedro Blasche (secretary), Damián Álvarez (treasurer); blue and white; Torito, Matadero. Ground Estadio José María Minella (staged ground estadio-jose-maria-minella-mar-del-plata), capacity 35,180 in the infobox (about 36,000 in the text), opened 21 May 1978; earlier Estadio General San Martín. Liga Marplatense top division 1977; Nacional 1978; Argentino A 1995-97; Primera B Nacional from 2019; relegated to the Federal A in 2025. First 100,000 of 168,570 characters read.",
+  "founded": 1928
+ },
+ {
+  "id": "chaco-for-ever",
+  "name": "Chaco For Ever",
+  "fullName": "Club Atlético Chaco For Ever",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+  ],
+  "notes": "R-357: es Wikipedia: Resistencia, Chaco; founded 27 July 1913 by Alfredo López Lotero, Humberto Brignole and Justino Soto as main promoters, splitting from Club Atlético Sarmiento (the name For Ever was chosen over San Fernando); black and white; Albinegro, Negro. Ground Estadio Juan Alberto García, Avenida 9 de Julio 2222, capacity 25,000, opened 18 October 1986 (infobox; the history section says 1960, inconsistent). Primera División 1989-90 and 1990-91; Nacional B 1988-89; Argentino A 1995-96; promotion to the Primera B Nacional December 2021 (final v Gimnasia y Tiro, 1-0). First 100,000 of 149,843 characters read.",
+  "founded": 1913
+ },
+ {
+  "id": "club-agropecuario-argentino",
+  "name": "Agropecuario Argentino",
+  "fullName": "Club Agropecuario Argentino",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Agropecuario_Argentino"
+  ],
+  "notes": "R-357: es Wikipedia: Carlos Casares (Liga Casarense); founded 23 August 2011 by Bernardo Grobocopatel (founding place not printed); red and green; Sojero, Agro. Ground Estadio Ofelia Rosenzuaig, capacity 8,000, opened 2012 (built 2011; named 31 May 2017). Torneo Federal C 2012, Federal B 2012-16, Federal A champion 2016-17, Primera Nacional from 2017-18. First 100,000 of 110,220 characters read.",
+  "founded": 2011
+ },
+ {
+  "id": "club-almirante-brown",
+  "name": "Almirante Brown",
+  "fullName": "Club Almirante Brown",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Almirante_Brown"
+  ],
+  "notes": "R-357: es Wikipedia: founded 1 July 1912 in San Justo, La Matanza (page names Juan Sábas Nicolini and Alejandro Guzzoni in the founding-act draft; first president Carlos E. Massa); refounded 17 January 1922; yellow-orange and black; Mirasol, Fragata. Names: Club Atlético Almirante Brown 1912; Atletic Club, Almirante Brown 21 May 1915; Centro Atlético y Recreativo, Almirante Brown 17 January 1922; Club Almirante Brown 29 July 1967. Ground Estadio Fragata Presidente Sarmiento, capacity 25,000, opened 14 June 1969. Primera División once, 1970; Primera B Metropolitana champion 2006-07, 2010 and 2020; Primera Nacional. First 100,000 of 349,877 characters read (the page puts the club in the current Primera Nacional; the Arrecifes club of the same name was not read).",
+  "founded": 1912,
+  "nameHistory": [
+   {
+    "name": "Club Atlético Almirante Brown",
+    "from": 1912,
+    "to": 1915,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Almirante_Brown"
+    ]
+   },
+   {
+    "name": "Atletic Club, Almirante Brown",
+    "from": 1915,
+    "to": 1922,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Almirante_Brown"
+    ]
+   },
+   {
+    "name": "Centro Atlético y Recreativo, Almirante Brown",
+    "from": 1922,
+    "to": 1967,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Almirante_Brown"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-deportivo-maipu",
+  "name": "Deportivo Maipú",
+  "fullName": "Club Deportivo Maipú",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Maip%C3%BA"
+  ],
+  "notes": "R-357: es Wikipedia: Maipú, Mendoza; founded officially 16 December 1927 (active since 1926; founding place and founders not printed); predecessors Sportivo Maipú (1912) and Pedal Club Maipú; red shirt with a white band; Botellero, Cruzado. Ground Estadio Omar Higinio Sperdutti, capacity 9,260, opened 8 March 1932. Liga Mendocina 1953, 1958, 1985, 2003; Primera B Nacional 1986-92; Federal A from 2007-08; Primera Nacional from 2021 (promoted 2020). First 100,000 of 137,584 characters read.",
+  "founded": 1927
+ },
+ {
+  "id": "club-deportivo-moron",
+  "name": "Deportivo Morón",
+  "fullName": "Club Deportivo Morón",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Mor%C3%B3n"
+  ],
+  "notes": "R-357: es Wikipedia: Morón, Buenos Aires province; founded 20 June 1947 (meeting at the bar El Argentino; Carlos Ismael Pagano, Filiberto Ferrante, Zenón Céspedes; Ferrante first president) as Sportivo Morón; renamed Deportivo Morón after the AFA objected to the foreign-sounding Sportivo (the page dates it 1952, and also says it came when AFA competition began in 1951); white and red; Gallo. Ground Estadio Nuevo Francisco Urbano, capacity 32,500, opened 26 July 2013; Estadio Francisco Urbano, 20,000, used 1956-2013. Primera División 1969; Primera C champion 1980; Primera B Metropolitana champion 1989-90 and 2016-17 (promoted to the Primera B Nacional). First 100,000 of 308,984 characters read.",
+  "founded": 1947,
+  "nameHistory": [
+   {
+    "name": "Sportivo Morón",
+    "from": 1947,
+    "to": 1952,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Deportivo_Mor%C3%B3n"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "club-atletico-guemes",
+  "name": "Güemes",
+  "fullName": "Club Atlético Güemes",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_G%C3%BCemes"
+  ],
+  "notes": "R-357: es Wikipedia: Santiago del Estero; founded 12 October 1932 at the house of Carmelo Ávila, calle Güemes 443, named for Martín Miguel de Güemes (founders not printed; Jesús Domínguez was elected first president but declined, Tomás Santillán became first president); home shirt blue with a red stripe, white away; Gauchos, Azulgranas. Ground Estadio Arturo \"Jiya\" Miranda (La Isla), capacity 12,000 (opening not printed). Liga Santiagueña 25 titles to 2020; Torneo del Interior 2014; Federal B 2015; Federal A promotion 2020; Primera Nacional from 2021 (promoted 18 January 2021). First 100,000 of 131,999 characters read.",
+  "founded": 1932
+ },
+ {
+  "id": "club-atletico-mitre-santiago-del-estero",
+  "name": "Mitre",
+  "fullName": "Club Atlético Mitre",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Mitre_(Santiago_del_Estero)"
+  ],
+  "notes": "R-357: es Wikipedia: Santiago del Estero; founded 2 April 1907 in a house on calle Mitre 167, named for General Bartolomé Mitre; the page names Dr José Francisco Castiglione (Leones de calle Mendoza) and Dr Humberto Palumbo (Tigres de calle Mitre) as leaders of the sides whose friendly created the club; yellow and black; Aurinegro, Tigre de la Roca. Ground Estadio Doctores José y Antonio Castiglione, capacity 21,000, opened 10 June 1919 (infobox). Liga Santiagueña first title 1913 (30, 35 and 65 titles printed in different places); Campeonato Argentino 1928; Federal A 2016-17 (promoted); Primera Nacional from 2017-18. The tables call it Mitre (SdE). First 100,000 of 239,106 characters read.",
+  "founded": 1907
+ },
+ {
+  "id": "club-atletico-san-martin-tucuman",
+  "name": "San Martín de Tucumán",
+  "fullName": "Club Atlético San Martín",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+  ],
+  "notes": "R-357: es Wikipedia: San Miguel de Tucumán; founding act signed 2 November 1909 by 14 young men of the south of the city (Romelio Castro, Ezequiel Riquelme, Secundino Torossi, Medardo Figueroa, Ramón Méndez, Zacarías Robles, Segundo Medina, Manuel Reynoso, Justo González, Alberto Muruaga, Segundo Rivero, Amado Pereyra, Ángel Suárez, Ramón Romano); red and white; El Santo, El Ciruja. Ground La Ciudadela, Bolívar 1960, capacity 30,250, opened 24 March 1932. Copa de la República 1944 (AFA recognition 2013 or 2014, both printed); Torneo Argentino B 2004-05; Primera B Nacional 2007-08; four Primera División spells (1988-89, 1992-93, 2008-09, 2018-19 printed). The tables call it San Martín (T). First 100,000 of 307,065 characters read.",
+  "founded": 1909
+ },
+ {
+  "id": "club-atletico-san-telmo",
+  "name": "San Telmo",
+  "fullName": "Club Atlético San Telmo",
+  "country": "argentina",
+  "origin": "other",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Telmo"
+  ],
+  "notes": "R-357: es Wikipedia: founded 5 March 1904 in the city of Buenos Aires (first seat an old house on Paseo Colón 1400) as San Telmo Football Club, first president Francisco Pantarotto (other founders not printed); Club Atlético San Telmo from 23 May 1923; blue and sky blue; El Candombero. Seat Perú 1362, Buenos Aires; ground Estadio Dr. Osvaldo Baletto in Dock Sud, Avellaneda, capacity 10,500 in the infobox (6,500 now and 15,000 once in the history section), opened 16 November 1929 (infobox; 24 November in the stadium section). Primera División 1975 to 1976 (promoted 1975, relegated 1976); Tercera 1949; Primera C champion 2015; promoted to the Primera Nacional 2021 (third-place play-off). First 100,000 of 261,907 characters read.",
+  "founded": 1904,
+  "nameHistory": [
+   {
+    "name": "San Telmo Football Club",
+    "from": 1904,
+    "to": 1923,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Telmo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "abc-futebol-clube",
+  "name": "ABC",
+  "fullName": "ABC Futebol Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/ABC_Futebol_Clube"
+  ],
+  "notes": "R-357: pt Wikipedia: founded 29 June 1915 in the Ribeira neighbourhood of Natal, Rio Grande do Norte, by young Natal residents (first board João Emílio Freire, president; José Potiguar Pinheiro, vice-president and suggester of the name; Manoel Dantas Moura, Solon Rufino Aranha, Avelino Freire Filho, José dos Santos); legal personality 13 December 1927; black and white from the founding meeting; Alvinegro, O Mais Querido. Ground Estádio Maria Lamas Farache (Frasqueirão), capacity 18,000, opened 22 January 2006 (1-1 friendly v Alecrim). Série C 2010; Campeonato Potiguar 57 titles from 1920 to 2022 (ten in a row 1932-41). First 100,000 of 184,434 characters read.",
+  "founded": 1915
+ },
+ {
+  "id": "atletico-clube-goianiense",
+  "name": "Atlético Goianiense",
+  "fullName": "Atlético Clube Goianiense",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Atl%C3%A9tico_Clube_Goianiense"
+  ],
+  "notes": "R-357: pt Wikipedia: founded 2 April 1937 in Goiânia, Goiás, with roots in the Campinas neighbourhood (founders include Nicanor Gordo, Alberto Alves Gordo, Afonso Gordo, Edson Hermano, João de Brito Guimarães, João Batista Gonçalves, Ondomar Sarti and Benjamim Roriz; Antônio Accioly first president); red and black, inspired by Flamengo; Dragão. Ground Estádio Antônio Accioly, capacity 12,500 (expanded 2020), original opening not printed; the club returned in 2018 after it was demolished in 2001 and rebuilt. Série B 2016; Série C 1990 and 2008; Campeonato Goiano 18 titles (1944 to 2024). First 100,000 of 164,278 characters read. The earlier list name Atlético Goianiense is not atletico-clube-de-portugal.",
+  "founded": 1937
+ },
+ {
+  "id": "avai-futebol-clube",
+  "name": "Avaí",
+  "fullName": "Avaí Futebol Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Avai_Futebol_Clube"
+  ],
+  "notes": "R-357: pt Wikipedia: founded 1 September 1923 in Florianópolis, Santa Catarina, as Avahy Foot-ball Club (the page names Amadeu Horn, merchant who gave the first kit, and Arnaldo Pinto de Oliveira, who proposed the name; no founder list); later Avaí (year not printed, so no nameHistory); blue and white; Leão da Ilha. Ground Estádio Aderbal Ramos da Silva (Ressacada), capacity 17,800, inaugurated 15 November 1983. Campeonato Catarinense 19 titles (1924 to 2025); Série C 1998. First 100,000 of 229,833 characters read.",
+  "founded": 1923
+ },
+ {
+  "id": "clube-de-regatas-brasil",
+  "name": "CRB",
+  "fullName": "Clube de Regatas Brasil",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Clube_de_Regatas_Brasil"
+  ],
+  "notes": "R-357: pt Wikipedia: founded 20 September 1912 on Rua Jasmim, Pajuçara, Maceió, Alagoas (signatories of the minute: Lafaiete Pacheco, Antônio Vianna, João Luiz Albuquerque, Waldomiro, Pedro Cláudio Duarte, Tenente Julião, Agostinho Monteiro, Francisco Azevedo Bahia, João Viana de Souza), after the 1911 Clube Alagoano de Regatas; shield white with a red border; Galo, Galo de Campina, fans Regatianos. Ground Estádio Rei Pelé, capacity 17,126 (opening year not printed); earlier Estádio Severiano Gomes Filho, first stand 7 September 1921. Campeonato Alagoano from 1927 (the page counts titles inconsistently; CBF recognised nine titles 1918-27); Série C runner-up 2011, promoted 2014; Copa do Nordeste runner-up 1994. First 100,000 of 185,703 characters read.",
+  "founded": 1912,
+  "nameHistory": [
+   {
+    "name": "Clube Alagoano de Regatas",
+    "from": 1911,
+    "to": 1912,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Clube_de_Regatas_Brasil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cuiaba-esporte-clube",
+  "name": "Cuiabá",
+  "fullName": "Cuiabá Esporte Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Cuiab%C3%A1_Esporte_Clube"
+  ],
+  "notes": "R-357: pt Wikipedia: founded 12 December 2001 by Luís Carlos Tóffoli, Gaúcho (place not printed; it began as his training school, the Escolinha do Gaúcho; the Nepomuceno brothers were partners); the name changed in 2003 (previous name not printed); yellow and green; Dourado. Ground Arena Pantanal, capacity 44,097, opened 2014 (exact date not printed). Campeonato Mato-Grossense 13 titles (2003 to 2024); Copa Verde 2015 and 2019. First 100,000 of 145,459 characters read.",
+  "founded": 2001
+ },
+ {
+  "id": "vila-nova-futebol-clube",
+  "name": "Vila Nova",
+  "fullName": "Vila Nova Futebol Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Vila_Nova_Futebol_Clube"
+  ],
+  "notes": "R-357: pt Wikipedia: founded 29 July 1943 in the Vila Nova neighbourhood of Goiânia, Goiás, by Coronel Francisco Ferraz de Lima (the idea credited to Padre José Balestiere and his Associação Mariana of 1938; other pioneers Boaventura Moreira de Andrade, Luiz Rasmussem, Pedro Cavalcante, Garibalde Teixeira, José Balduíno); red and white; Tigre, Colorado. Names printed: Operário Futebol Clube 1946, Araguaia 1949, Fênix Futebol Clube 1950, Vila Nova again 1955. Ground Estádio Onésio Brasileiro Alvarenga (OBA), capacity 11,788 (opening not printed). Série C 1996, 2015, 2020; Campeonato Goiano 16 titles (1961 to 2025). First 100,000 of 164,334 characters read.",
+  "founded": 1943,
+  "nameHistory": [
+   {
+    "name": "Operário Futebol Clube",
+    "from": 1946,
+    "to": 1949,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Vila_Nova_Futebol_Clube"
+    ]
+   },
+   {
+    "name": "Araguaia",
+    "from": 1949,
+    "to": 1950,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Vila_Nova_Futebol_Clube"
+    ]
+   },
+   {
+    "name": "Fênix Futebol Clube",
+    "from": 1950,
+    "to": 1955,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Vila_Nova_Futebol_Clube"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clube-do-remo",
+  "name": "Remo",
+  "fullName": "Clube do Remo",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Clube_do_Remo"
+  ],
+  "notes": "R-357: pt Wikipedia: Belém, Pará; founded 5 February 1905 as Grupo do Remo by seven rowers who left Sport Club do Pará (José Henrique Danin, Victor and Raul Engelhard, Vasco Abreu, Eugênio Soares, Narciso Borges, and Eduardo Cruz or Jean Marechal); the statute published 9 June 1905 names 20 founders, Narciso F. Borges first president; Clube do Remo from 1914 (adopted after a 1911 proposal); navy blue; Leão Azul. Ground Estádio Banpará Baenão (Evandro Almeida), capacity 13,792 (opening not printed); Mangueirão (53,635) as the second venue. 48 Campeonato Paraense titles (the page prints a total, with runs 1913-19 and 1993-97); Série C 2005; Copa Verde 2021; Norte-Nordeste 1971. First 100,000 of 386,350 characters read.",
+  "founded": 1905,
+  "nameHistory": [
+   {
+    "name": "Grupo do Remo",
+    "from": 1905,
+    "to": 1914,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Clube_do_Remo"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brusque-futebol-clube",
+  "name": "Brusque",
+  "fullName": "Brusque Futebol Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Brusque_Futebol_Clube"
+  ],
+  "notes": "R-357: pt Wikipedia: founded 12 October 1987 (place and founders not printed), Brusque, Santa Catarina; yellow, red, green and white (Quadricolor); Maior do Vale, Marreco. Ground Estádio Augusto Bauer, capacity 6,000 (opening not printed). Série D 2019; Campeonato Catarinense 1992 and 2022; Copa Santa Catarina five times; Catarinense Série B 1997, 2008, 2015. Only the lead of the page was summarised.",
+  "founded": 1987
+ },
+ {
+  "id": "associacao-desportiva-confianca",
+  "name": "Confiança",
+  "fullName": "Associação Desportiva Confiança",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Desportiva_Confian%C3%A7a"
+  ],
+  "notes": "R-357: pt Wikipedia: Aracaju, Sergipe; founded 1 May 1936 at the Confiança textile factory in the Bairro Industrial as a multi-sport club (basketball and volleyball) by factory workers; the athletes Epaminondas Vital and Isnard Cantalice conceived it and the factory owner Joaquim Sabino Ribeiro Chaves backed it; colours not printed; Dragão do Bairro Industrial, Trovão Azul. Estádio Proletário Sabino Ribeiro, built by the club in 1955 (capacity not printed); the page lists the Arena Batistão (15,500) as the home venue. Campeonato Sergipano 23 titles (1951 to 2025, 2000 disputed); promoted to the Série B in 2019. First 100,000 characters read.",
+  "founded": 1936
+ },
+ {
+  "id": "tombense-futebol-clube",
+  "name": "Tombense",
+  "fullName": "Tombense Futebol Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Tombense_Futebol_Clube"
+  ],
+  "notes": "R-357: pt Wikipedia: based in Tombos, Minas Gerais; founded 7 September 1914 by a group of boys of 13 and 14 led by the father of one of them (Senhor Vieira is considered the founder; place not printed); red and white; Gavião-Carcará, Valente de Tombos. Ground Estádio Antônio Guimarães de Almeida (Almeidão), capacity 6,555 (opening not printed). Série D 2014; Campeonato Mineiro do Interior 2013, 2020, 2021, 2024, 2025; Troféu Inconfidência 2023.",
+  "founded": 1914
+ },
+ {
+  "id": "operario-ferroviario-esporte-clube",
+  "name": "Operário Ferroviário",
+  "fullName": "Operário Ferroviário Esporte Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Oper%C3%A1rio_Ferrovi%C3%A1rio_Esporte_Clube"
+  ],
+  "notes": "R-357: pt Wikipedia: Ponta Grossa, Paraná; founded 1 May 1912 (the adopted date; the origin is disputed) by railway workers of Vila Oficinas; first board (reported 7 April 1913) Raul Lara, Oscar Wanke, Antônio Joaquim Dantas, João Gotardello and others; black and white decided 15 May 1933; Fantasma. Names: Foot Ball Clube Operário Pontagrossense (1913), Operário Sport Club (before 1933, year not printed), Operário Ferroviário Esporte Clube (1933, after merging with Club Athlético Ferroviário). Ground Estádio Germano Krüger, capacity 10,632, opened 12 October 1941. Série D 2017; Série C 2018; Campeonato Paranaense 2015 and 2025; Copa Paraná 2016. First 100,000 of 201,159 characters read.",
+  "founded": 1912,
+  "nameHistory": [
+   {
+    "name": "Foot Ball Clube Operário Pontagrossense",
+    "from": 1913,
+    "to": 1933,
+    "sources": [
+     "https://pt.wikipedia.org/wiki/Oper%C3%A1rio_Ferrovi%C3%A1rio_Esporte_Clube"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "amazonas-futebol-clube",
+  "name": "Amazonas",
+  "fullName": "Amazonas Futebol Clube",
+  "country": "brazil",
+  "origin": "other",
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Amazonas_Futebol_Clube"
+  ],
+  "notes": "R-357: pt Wikipedia: founded 23 May 2019 in the Zona Leste of Manaus, Amazonas; the idea led by Wesley Couto with Willian Abreu and Roberto Peggy (not named as founders); yellow and black; Onça-pintada. Estádio Carlos Zamith, capacity 10,000, and the Arena da Amazônia, 45,000 (openings not printed). Campeonato Amazonense Série B 2019, Série A 2023 and 2025; Série C 2023. First 100,000 of 152,478 characters read. The tables' Amazonas is this club (there is also staged tucanes-de-amazonas-fc, a Venezuelan club, other country).",
+  "founded": 2019
+ }
+]
