@@ -1,0 +1,5282 @@
+[
+ {
+  "kind": "person",
+  "id": "gabriel-brazao-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-10-05",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gabriel_Brazão",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-10-05 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gabriel-brazao-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gabriel_Brazão",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "mayke-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1992-11-10",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mayke",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1992-11-10 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "mayke-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mayke",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "joao-basso-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-01-13",
+  "sources": [
+   "https://en.wikipedia.org/wiki/João_Basso",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-01-13 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "joao-basso-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/João_Basso",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "luan-peres-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1994-07-19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luan_Peres",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1994-07-19 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "luan-peres-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luan_Peres",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "igor-vinicius-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-04-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Igor_Vinícius",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-04-01 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "igor-vinicius-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Igor_Vinícius",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "alexis-duarte-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-03-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexis_Duarte",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-03-12 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "alexis-duarte-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexis_Duarte",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "luisao-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-09-09",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luisão_(footballer,_born_2003)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-09-09 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "luisao-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luisão_(footballer,_born_2003)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "ze-ivaldo-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-02-21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zé_Ivaldo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-02-21 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "ze-ivaldo-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zé_Ivaldo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "vinicius-lira-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2007-10-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vinicius_Lira",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2007-10-12 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "vinicius-lira-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vinicius_Lira",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "gonzalo-escobar-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-03-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gonzalo_Escobar_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-03-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gonzalo-escobar-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gonzalo_Escobar_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "souza-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-06-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Souza_(footballer,_born_2006)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-06-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "souza-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Souza_(footballer,_born_2006)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "jp-chermont-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-01-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/JP_Chermont",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-01-18 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "jp-chermont-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/JP_Chermont",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "adonis-frias-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1998-03-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adonis_Frías",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1998-03-17 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "adonis-frias-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adonis_Frías",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "joao-schmidt-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1993-05-19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/João_Schmidt",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1993-05-19 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "joao-schmidt-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/João_Schmidt",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "ze-rafael-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1993-06-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zé_Rafael",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1993-06-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "ze-rafael-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zé_Rafael",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "tomas-rincon-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1988-01-13",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tomás_Rincón",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1988-01-13 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "tomas-rincon-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tomás_Rincón",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "thaciano-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1995-05-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thaciano",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1995-05-12 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "thaciano-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thaciano",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "hyan-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-03-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hyan_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-03-24 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "hyan-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hyan_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "alvaro-barreal-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-08-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Álvaro_Barreal",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-08-17 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "alvaro-barreal-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Álvaro_Barreal",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "victor-hugo-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-05-11",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Hugo_(footballer,_born_11_May_2004)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-05-11 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "victor-hugo-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Hugo_(footballer,_born_11_May_2004)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "benjamin-rollheiser-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-03-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Benjamín_Rollheiser",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-03-24 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "benjamin-rollheiser-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Benjamín_Rollheiser",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "gabriel-bontempo-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2005-01-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gabriel_Bontempo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2005-01-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gabriel-bontempo-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gabriel_Bontempo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "robinho-junior-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2007-12-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Robinho_Júnior",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2007-12-17 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "robinho-junior-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Robinho_Júnior",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "tiquinho-soares-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1991-01-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiquinho_Soares",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1991-01-17 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "tiquinho-soares-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiquinho_Soares",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "guilherme-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1995-04-13",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Guilherme_(footballer,_born_1995)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1995-04-13 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "guilherme-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Guilherme_(footballer,_born_1995)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lautaro-diaz-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1998-05-21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautaro_Díaz",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1998-05-21 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lautaro-diaz-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautaro_Díaz",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "billal-brahimi-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-03-14",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billal_Brahimi",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-03-14 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "billal-brahimi-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Billal_Brahimi",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "mateus-xavier-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2007-06-29",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mateus_Xavier",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2007-06-29 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "mateus-xavier-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mateus_Xavier",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "diogenes-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2001-01-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Diógenes_(footballer,_born_2001)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2001-01-06 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "diogenes-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Diógenes_(footballer,_born_2001)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "luiz-felipe-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1993-09-09",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luiz_Felipe_(footballer,_born_1993)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1993-09-09 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "luiz-felipe-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luiz_Felipe_(footballer,_born_1993)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "rodrigo-ferreira-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1995-03-29",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rodrigo_Ferreira_(footballer,_born_1995)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1995-03-29 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "rodrigo-ferreira-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rodrigo_Ferreira_(footballer,_born_1995)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "hayner-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1995-10-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hayner",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1995-10-02 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "hayner-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hayner",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "gil-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1987-06-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gil_(footballer,_born_June_1987)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1987-06-12 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gil-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gil_(footballer,_born_June_1987)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "aderlan-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1990-08-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aderlan",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1990-08-18 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "aderlan-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aderlan",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "nicola-profeta-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-02-27",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nicola_Profeta",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-02-27 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "nicola-profeta-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nicola_Profeta",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "deivid-washington-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2005-06-05",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Deivid_Washington",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2005-06-05 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "deivid-washington-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Deivid_Washington",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "yeferson-soteldo-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-06-30",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yeferson_Soteldo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-06-30 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "yeferson-soteldo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yeferson_Soteldo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "willian-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1986-11-19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Willian_(footballer,_born_1986)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1986-11-19 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "willian-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Willian_(footballer,_born_1986)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "wendel-silva-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-08-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wendel_Silva",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-08-02 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "wendel-silva-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wendel_Silva",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "luca-meirelles-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2007-03-15",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luca_Meirelles",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2007-03-15 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "luca-meirelles-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luca_Meirelles",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "miguel-terceros-santos-futebol-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-04-25",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miguel_Terceros",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-04-25 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "miguel-terceros-santos-futebol-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miguel_Terceros",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "leo-jardim-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1995-03-20",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léo_Jardim",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1995-03-20 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "leo-jardim-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léo_Jardim",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "paulo-henrique-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-07-25",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paulo_Henrique_(footballer,_born_July_1996)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-07-25 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "paulo-henrique-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paulo_Henrique_(footballer,_born_July_1996)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "robert-renan-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-10-11",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Robert_Renan",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-10-11 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "robert-renan-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Robert_Renan",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "cauan-barros-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-05-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cauan_Barros",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-05-06 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "cauan-barros-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cauan_Barros",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "thiago-mendes-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1992-03-15",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thiago_Mendes",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1992-03-15 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "thiago-mendes-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thiago_Mendes",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "victor-luis-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1993-06-23",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Luis",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1993-06-23 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "victor-luis-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Luis",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-oliveira-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-02-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Oliveira_(footballer,_born_1996)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-02-02 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-oliveira-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Oliveira_(footballer,_born_1996)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-freitas-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2001-01-20",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Freitas",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2001-01-20 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-freitas-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Freitas",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "tche-tche-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1992-08-30",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tchê_Tchê",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1992-08-30 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "tche-tche-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tchê_Tchê",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "paulinho-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-01-08",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paulinho_(footballer,_born_January_1997)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-01-08 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "paulinho-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paulinho_(footballer,_born_January_1997)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "hugo-moura-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1998-01-03",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hugo_Moura",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1998-01-03 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "hugo-moura-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hugo_Moura",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "david-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1995-10-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_(footballer,_born_October_1995)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1995-10-17 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "david-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_(footballer,_born_October_1995)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "matheus-franca-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-04-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Matheus_França",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-04-01 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "matheus-franca-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Matheus_França",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "gb-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2005-01-05",
+  "sources": [
+   "https://en.wikipedia.org/wiki/GB_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2005-01-05 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gb-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/GB_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "pablo-vegetti-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1988-10-15",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pablo_Vegetti",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1988-10-15 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "pablo-vegetti-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pablo_Vegetti",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "pablo-vegetti-vasco-da-gama-1865",
+  "field": "country",
+  "old": "brazil",
+  "new": "argentina",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pablo_Vegetti",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+ },
+ {
+  "kind": "person",
+  "id": "alexander-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1999-05-31",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_(footballer,_born_1999)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1999-05-31 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "alexander-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_(footballer,_born_1999)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "mauricio-lemos-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1995-12-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mauricio_Lemos",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1995-12-28 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "mauricio-lemos-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mauricio_Lemos",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-piton-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-10-09",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Piton",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-10-09 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-piton-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Piton",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "leandrinho-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2005-03-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leandrinho_(footballer,_born_2005)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2005-03-17 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "leandrinho-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leandrinho_(footballer,_born_2005)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "jean-meneses-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1993-03-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Meneses",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1993-03-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "jean-meneses-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Meneses",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "adson-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-10-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adson_(footballer,_born_2000)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-10-06 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "adson-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adson_(footballer,_born_2000)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "mateus-carvalho-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-03-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mateus_Carvalho",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-03-18 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "mateus-carvalho-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mateus_Carvalho",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lukas-zuccarello-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-12-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lukas_Zuccarello",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-12-02 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lukas-zuccarello-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lukas_Zuccarello",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "bruno-lopes-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2007-07-25",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruno_Lopes_(footballer,_born_2007)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2007-07-25 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "bruno-lopes-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruno_Lopes_(footballer,_born_2007)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lyncon-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2005-05-07",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyncon_(footballer,_born_2005)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2005-05-07 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lyncon-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lyncon_(footballer,_born_2005)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "maicon-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1988-09-14",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maicon_(footballer,_born_September_1988)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1988-09-14 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "maicon-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maicon_(footballer,_born_September_1988)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "juan-sforza-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-02-14",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Sforza",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-02-14 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "juan-sforza-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Sforza",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "maxime-dominguez-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-02-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maxime_Dominguez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-02-01 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "maxime-dominguez-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maxime_Dominguez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "loide-augusto-vasco-da-gama-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-02-26",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Loide_Augusto",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-02-26 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "loide-augusto-vasco-da-gama-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Loide_Augusto",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "kaiki-bruno-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-03-08",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaiki_Bruno",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-03-08 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "kaiki-bruno-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaiki_Bruno",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "marquinhos-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-04-07",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marquinhos_(footballer,_born_2003)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-04-07 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "marquinhos-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marquinhos_(footballer,_born_2003)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "mateo-gamarra-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-10-20",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mateo_Gamarra",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-10-20 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "mateo-gamarra-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mateo_Gamarra",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "fabricio-bruno-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-02-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fabrício_Bruno",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-02-12 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "fabricio-bruno-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fabrício_Bruno",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "ryan-guilherme-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-12-07",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ryan_Guilherme",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-12-07 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "ryan-guilherme-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ryan_Guilherme",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "carlos-eduardo-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1989-10-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlos_Eduardo_(footballer,_born_1989)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1989-10-17 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "carlos-eduardo-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlos_Eduardo_(footballer,_born_1989)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "jonathan-jesus-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-05-27",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jonathan_Jesus",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-05-27 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "jonathan-jesus-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jonathan_Jesus",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "leo-aragao-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-04-19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léo_Aragão",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-04-19 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "leo-aragao-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léo_Aragão",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "joao-marcelo-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-06-13",
+  "sources": [
+   "https://en.wikipedia.org/wiki/João_Marcelo_(footballer,_born_2000)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-06-13 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "joao-marcelo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/João_Marcelo_(footballer,_born_2000)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "japa-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-01-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Japa_(footballer,_born_2004)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-01-02 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "japa-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Japa_(footballer,_born_2004)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "christian-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-12-19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_(footballer,_born_2000)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-12-19 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "christian-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christian_(footballer,_born_2000)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "wanderson-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1994-10-07",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wanderson_(footballer,_born_7_October_1994)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1994-10-07 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "wanderson-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wanderson_(footballer,_born_7_October_1994)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "keny-arroyo-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-02-14",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Keny_Arroyo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-02-14 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "keny-arroyo-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Keny_Arroyo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "weverton-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-02-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Weverton_(footballer,_born_2003)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-02-17 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "weverton-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Weverton_(footballer,_born_2003)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "ze-ivaldo-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-02-21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zé_Ivaldo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-02-21 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "ze-ivaldo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zé_Ivaldo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "ian-luccas-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-02-11",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ian_Luccas",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-02-11 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "ian-luccas-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ian_Luccas",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "jhosefer-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-03-09",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jhosefer",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-03-09 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "jhosefer-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jhosefer",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "rodriguinho-cruzeiro-esporte-clube-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-06-05",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rodriguinho_(footballer,_born_2003)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-06-05 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "rodriguinho-cruzeiro-esporte-clube-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rodriguinho_(footballer,_born_2003)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lautaro-diaz-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1998-05-21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautaro_Díaz",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1998-05-21 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lautaro-diaz-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautaro_Díaz",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lautaro-diaz-1865",
+  "field": "country",
+  "old": "brazil",
+  "new": "argentina",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautaro_Díaz",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+ },
+ {
+  "kind": "person",
+  "id": "leandro-brey-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-09-21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leandro_Brey",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-09-21 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "leandro-brey-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leandro_Brey",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "frank-fabra-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1991-02-22",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frank_Fabra",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1991-02-22 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "frank-fabra-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frank_Fabra",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "frank-fabra-1865",
+  "field": "country",
+  "old": "argentina",
+  "new": "colombia",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Frank_Fabra",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+ },
+ {
+  "kind": "person",
+  "id": "lautaro-blanco-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1999-02-19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautaro_Blanco",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1999-02-19 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lautaro-blanco-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautaro_Blanco",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "juan-barinaga-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-10-10",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Barinaga_(footballer,_born_October_2000)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-10-10 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "juan-barinaga-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Barinaga_(footballer,_born_October_2000)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "marco-pellegrino-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-07-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marco_Pellegrino",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-07-18 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "marco-pellegrino-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marco_Pellegrino",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "ayrton-costa-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1999-07-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ayrton_Costa",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1999-07-12 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "ayrton-costa-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ayrton_Costa",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lautaro-di-lollo-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-03-10",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautaro_Di_Lollo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-03-10 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lautaro-di-lollo-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautaro_Di_Lollo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-blondel-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-09-14",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Blondel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-09-14 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-blondel-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Blondel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "carlos-palacios-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-07-20",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlos_Palacios_(Chilean_footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-07-20 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "carlos-palacios-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlos_Palacios_(Chilean_footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "ignacio-miramon-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-06-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ignacio_Miramón",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-06-12 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "ignacio-miramon-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ignacio_Miramón",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "williams-alarcon-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-11-29",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Williams_Alarcón",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-11-29 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "williams-alarcon-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Williams_Alarcón",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "kevin-zenon-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2001-07-30",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kevin_Zenón",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2001-07-30 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "kevin-zenon-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kevin_Zenón",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "malcom-braida-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-05-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Malcom_Braida",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-05-17 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "malcom-braida-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Malcom_Braida",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "tomas-belmonte-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1998-05-27",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tomás_Belmonte",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1998-05-27 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "tomas-belmonte-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tomás_Belmonte",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "camilo-rey-domenech-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-03-10",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Camilo_Rey_Domenech",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-03-10 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "camilo-rey-domenech-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Camilo_Rey_Domenech",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "milton-delgado-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2005-06-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Milton_Delgado",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2005-06-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "milton-delgado-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Milton_Delgado",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "exequiel-zeballos-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-04-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Exequiel_Zeballos",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-04-24 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "exequiel-zeballos-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Exequiel_Zeballos",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "milton-gimenez-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-08-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Milton_Giménez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-08-12 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "milton-gimenez-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Milton_Giménez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-janson-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1994-08-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Janson",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1994-08-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-janson-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Janson",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "miguel-merentiel-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-02-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miguel_Merentiel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-02-24 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "miguel-merentiel-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miguel_Merentiel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "miguel-merentiel-1865",
+  "field": "country",
+  "old": "argentina",
+  "new": "uruguay",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miguel_Merentiel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+ },
+ {
+  "kind": "person",
+  "id": "alan-velasco-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-07-27",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alan_Velasco",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-07-27 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "alan-velasco-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alan_Velasco",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "brian-aguirre-boca-juniors-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-01-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brian_Aguirre",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-01-06 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "brian-aguirre-boca-juniors-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brian_Aguirre",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "conan-ledesma-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1993-02-13",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Conan_Ledesma",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1993-02-13 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "conan-ledesma-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Conan_Ledesma",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "santiago-beltran-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-10-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santiago_Beltrán",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-10-04 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "santiago-beltran-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santiago_Beltrán",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lautaro-rivero-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-11-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautaro_Rivero",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-11-01 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lautaro-rivero-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lautaro_Rivero",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "sebastian-boselli-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-12-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sebastián_Boselli",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-12-04 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "sebastian-boselli-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sebastián_Boselli",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "fabricio-bustos-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-04-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fabricio_Bustos",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-04-28 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "fabricio-bustos-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fabricio_Bustos",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "ulises-gimenez-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-01-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ulises_Giménez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-01-01 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "ulises-gimenez-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ulises_Giménez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "juan-portillo-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-05-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Portillo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-05-18 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "juan-portillo-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juan_Portillo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "pity-martinez-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1993-06-13",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pity_Martínez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1993-06-13 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "pity-martinez-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pity_Martínez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "santiago-simon-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-06-13",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santiago_Simón",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-06-13 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "santiago-simon-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santiago_Simón",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "santiago-lencina-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2005-09-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santiago_Lencina",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2005-09-04 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "santiago-lencina-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Santiago_Lencina",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "facundo-colidio-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-01-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Facundo_Colidio",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-01-04 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "facundo-colidio-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Facundo_Colidio",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "agustin-ruberto-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-01-14",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agustín_Ruberto",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-01-14 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "agustin-ruberto-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Agustín_Ruberto",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "ian-subiabre-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2007-01-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ian_Subiabre",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2007-01-01 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "ian-subiabre-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ian_Subiabre",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-lavagnino-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-08-22",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Lavagnino",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-08-22 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-lavagnino-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Lavagnino",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "leandro-gonzalez-pirez-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1992-02-26",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leandro_González_Pírez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1992-02-26 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "leandro-gonzalez-pirez-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leandro_González_Pírez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "rodrigo-aliendro-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1991-02-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rodrigo_Aliendro",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1991-02-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "rodrigo-aliendro-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rodrigo_Aliendro",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "adam-bareiro-river-plate-buenos-aires-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-07-26",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adam_Bareiro",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-07-26 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "adam-bareiro-river-plate-buenos-aires-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adam_Bareiro",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "tiago-volpi-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1990-12-19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiago_Volpi",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1990-12-19 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "tiago-volpi-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tiago_Volpi",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "joao-lucas-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1998-03-09",
+  "sources": [
+   "https://en.wikipedia.org/wiki/João_Lucas_(footballer,_born_1998)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1998-03-09 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "joao-lucas-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/João_Lucas_(footballer,_born_1998)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "wagner-leonardo-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1999-07-23",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wagner_Leonardo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1999-07-23 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "wagner-leonardo-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wagner_Leonardo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "rodrigo-ely-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1993-11-03",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rodrigo_Ely",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1993-11-03 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "rodrigo-ely-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rodrigo_Ely",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "gustavo-cuellar-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1992-10-14",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustavo_Cuéllar",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1992-10-14 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gustavo-cuellar-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustavo_Cuéllar",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "edenilson-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1989-12-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edenilson",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1989-12-18 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "edenilson-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edenilson",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "francis-amuzu-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1999-08-23",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Francis_Amuzu",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1999-08-23 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "francis-amuzu-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Francis_Amuzu",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "franco-cristaldo-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-08-15",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franco_Cristaldo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-08-15 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "franco-cristaldo-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Franco_Cristaldo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "miguel-monsalve-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-02-27",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miguel_Monsalve",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-02-27 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "miguel-monsalve-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Miguel_Monsalve",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "gabriel-grando-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-03-29",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gabriel_Grando",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-03-29 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gabriel-grando-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gabriel_Grando",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "camilo-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1999-02-23",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Camilo_(footballer,_born_1999)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1999-02-23 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "camilo-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Camilo_(footballer,_born_1999)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "alexander-aravena-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-09-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_Aravena",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-09-06 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "alexander-aravena-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_Aravena",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "dodi-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-04-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dodi_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-04-17 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "dodi-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dodi_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "erick-noriega-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2001-10-22",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Erick_Noriega",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2001-10-22 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "erick-noriega-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Erick_Noriega",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "jemerson-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1992-08-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jemerson",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1992-08-24 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "jemerson-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jemerson",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "marlon-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-05-20",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marlon_(footballer,_born_May_1997)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-05-20 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "marlon-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marlon_(footballer,_born_May_1997)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "thiago-beltrame-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-07-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thiago_Beltrame",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-07-02 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "thiago-beltrame-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thiago_Beltrame",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-esteves-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-06-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Esteves",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-06-24 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lucas-esteves-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucas_Esteves",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "viery-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2005-01-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Viery",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2005-01-02 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "viery-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Viery",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "alysson-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-05-05",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alysson_(footballer,_born_2006)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-05-05 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "alysson-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alysson_(footballer,_born_2006)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "gustavo-martins-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-08-11",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustavo_Martins",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-08-11 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gustavo-martins-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustavo_Martins",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "riquelme-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-08-13",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Riquelme_(footballer,_born_August_2006)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-08-13 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "riquelme-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Riquelme_(footballer,_born_August_2006)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "andre-henrique-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2001-12-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/André_Henrique",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2001-12-17 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "andre-henrique-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/André_Henrique",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "carlos-vinicius-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1995-03-25",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlos_Vinícius",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1995-03-25 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "carlos-vinicius-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Carlos_Vinícius",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "gabriel-mec-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2008-04-11",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gabriel_Mec",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2008-04-11 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gabriel-mec-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gabriel_Mec",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "jardiel-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2005-03-21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jardiel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2005-03-21 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "jardiel-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jardiel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "luis-eduardo-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2008-01-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luis_Eduardo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2008-01-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "luis-eduardo-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luis_Eduardo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "pedro-gabriel-gremio-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2007-06-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pedro_Gabriel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2007-06-06 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "pedro-gabriel-gremio-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pedro_Gabriel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "vitao-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-02-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vitão_(footballer,_born_February_2000)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-02-02 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "vitao-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vitão_(footballer,_born_February_2000)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "johan-carbonero-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1999-07-20",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Carbonero",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1999-07-20 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "johan-carbonero-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Johan_Carbonero",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "bruno-henrique-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1989-10-21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruno_Henrique_(footballer,_born_1989)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1989-10-21 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "bruno-henrique-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruno_Henrique_(footballer,_born_1989)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "alan-patrick-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1991-05-13",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alan_Patrick_(footballer,_born_1991)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1991-05-13 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "alan-patrick-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alan_Patrick_(footballer,_born_1991)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "oscar-romero-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1992-07-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Óscar_Romero_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1992-07-04 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "oscar-romero-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Óscar_Romero_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "alan-rodriguez-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-01-25",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alan_Rodríguez_(Uruguayan_footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-01-25 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "alan-rodriguez-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alan_Rodríguez_(Uruguayan_footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "bruno-gomes-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2001-04-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruno_Gomes_(footballer,_born_2001)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2001-04-04 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "bruno-gomes-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruno_Gomes_(footballer,_born_2001)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "ronaldo-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-10-23",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ronaldo_(footballer,_born_October_1996)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-10-23 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "ronaldo-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ronaldo_(footballer,_born_October_1996)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "bruno-tabata-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-03-30",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruno_Tabata",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-03-30 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "bruno-tabata-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bruno_Tabata",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "juninho-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1995-02-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juninho_(footballer,_born_February_1995)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1995-02-01 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "juninho-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Juninho_(footballer,_born_February_1995)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "clayton-sampaio-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-04-04",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clayton_Sampaio",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-04-04 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "clayton-sampaio-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clayton_Sampaio",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "alan-benitez-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1994-01-25",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alan_Benítez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1994-01-25 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "alan-benitez-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alan_Benítez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "alexandro-bernabei-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-09-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexandro_Bernabei",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-09-24 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "alexandro-bernabei-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexandro_Bernabei",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "vitinho-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1999-04-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vitinho_(footballer,_born_April_1999)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1999-04-01 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "vitinho-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vitinho_(footballer,_born_April_1999)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "braian-aguirre-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2000-07-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Braian_Aguirre",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2000-07-28 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "braian-aguirre-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Braian_Aguirre",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "victor-gabriel-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-04-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Gabriel_(footballer,_born_2004)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-04-28 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "victor-gabriel-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Victor_Gabriel_(footballer,_born_2004)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "gustavo-prado-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2005-06-06",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustavo_Prado",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2005-06-06 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gustavo-prado-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustavo_Prado",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "ricardo-mathias-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-07-25",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ricardo_Mathias",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-07-25 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "ricardo-mathias-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ricardo_Mathias",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "marlon-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2005-06-19",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marlon_(footballer,_born_2005)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2005-06-19 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "marlon-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marlon_(footballer,_born_2005)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "joao-dalla-corte-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-06-07",
+  "sources": [
+   "https://en.wikipedia.org/wiki/João_Dalla_Corte",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-06-07 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "joao-dalla-corte-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/João_Dalla_Corte",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "lucca-drummond-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-01-12",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucca_Drummond",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-01-12 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "lucca-drummond-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lucca_Drummond",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "matheus-dias-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-05-09",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Matheus_Dias",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-05-09 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "matheus-dias-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Matheus_Dias",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "kaique-rocha-sport-club-internacional-porto-alegre-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2001-02-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaique_Rocha",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2001-02-28 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "kaique-rocha-sport-club-internacional-porto-alegre-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kaique_Rocha",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "gustavo-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1993-03-10",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustavo_(footballer,_born_1993)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1993-03-10 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gustavo-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gustavo_(footballer,_born_1993)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "adriano-martins-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-04-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adriano_Martins_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-04-01 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "adriano-martins-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Adriano_Martins_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "wilker-angel-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1993-03-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wilker_Ángel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1993-03-18 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "wilker-angel-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wilker_Ángel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "cipriano-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-11-09",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cipriano_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-11-09 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "cipriano-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cipriano_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "mauricio-garcez-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-03-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurício_Garcez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-03-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "mauricio-garcez-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maurício_Garcez",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "daniel-giraldo-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1992-07-01",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daniel_Giraldo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1992-07-01 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "daniel-giraldo-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Daniel_Giraldo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "gilberto-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1989-06-05",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gilberto_(footballer,_born_1989)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1989-06-05 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gilberto-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gilberto_(footballer,_born_1989)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "kelvi-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-10-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kelvi",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-10-17 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "kelvi-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kelvi",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "jadson-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1993-08-30",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jadson_(footballer,_born_1993)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1993-08-30 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "jadson-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jadson_(footballer,_born_1993)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "matheus-babi-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-07-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Matheus_Babi",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-07-18 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "matheus-babi-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Matheus_Babi",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "gabriel-taliari-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1997-04-13",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gabriel_Taliari",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1997-04-13 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gabriel-taliari-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gabriel_Taliari",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "jean-carlos-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1992-02-15",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Carlos_(footballer,_born_1992)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1992-02-15 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "jean-carlos-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jean_Carlos_(footballer,_born_1992)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "emerson-batalla-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2001-06-30",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emerson_Batalla",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2001-06-30 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "emerson-batalla-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emerson_Batalla",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "alan-ruschel-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1989-08-23",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alan_Ruschel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1989-08-23 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "alan-ruschel-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alan_Ruschel",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "luis-mandaca-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2001-10-02",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luis_Mandaca",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2001-10-02 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "luis-mandaca-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luis_Mandaca",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "marcos-paulo-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-01-18",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcos_Paulo_(footballer,_born_2003)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-01-18 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "marcos-paulo-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcos_Paulo_(footballer,_born_2003)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "ronie-carrillo-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-09-08",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ronie_Carrillo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-09-08 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "ronie-carrillo-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ronie_Carrillo",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "reginaldo-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1993-02-22",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reginaldo_(footballer,_born_1993)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1993-02-22 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "reginaldo-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Reginaldo_(footballer,_born_1993)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "enio-esporte-clube-juventude-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2001-03-03",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ênio_(footballer,_born_2001)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2001-03-03 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "enio-esporte-clube-juventude-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ênio_(footballer,_born_2001)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "alexander-barboza-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1995-03-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_Barboza",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1995-03-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "alexander-barboza-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_Barboza",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "alexander-barboza-1865",
+  "field": "country",
+  "old": "brazil",
+  "new": "argentina",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alexander_Barboza",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+ },
+ {
+  "kind": "person",
+  "id": "artur-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1998-02-15",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Artur_(footballer,_born_1998)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1998-02-15 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "artur-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Artur_(footballer,_born_1998)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "cuiabano-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-02-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cuiabano",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-02-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "cuiabano-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cuiabano",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "danilo-barbosa-botafogo-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1996-02-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danilo_Barbosa",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1996-02-28 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "danilo-barbosa-botafogo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Danilo_Barbosa",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "kaue-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2004-10-22",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kauê_(footballer,_born_October_2004)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2004-10-22 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "kaue-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kauê_(footballer,_born_October_2004)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "marlon-freitas-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1995-03-27",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marlon_Freitas",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1995-03-27 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "marlon-freitas-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marlon_Freitas",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "mateo-ponte-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-05-24",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mateo_Ponte",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-05-24 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "mateo-ponte-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mateo_Ponte",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "mateo-ponte-1865",
+  "field": "country",
+  "old": "brazil",
+  "new": "uruguay",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mateo_Ponte",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: country for sport (P1532) or single citizenship (P27) on the player's Wikidata item."
+ },
+ {
+  "kind": "person",
+  "id": "matheus-martins-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2003-07-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Matheus_Martins",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2003-07-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "matheus-martins-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Matheus_Martins",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "rwan-cruz-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2001-05-20",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rwan_Cruz",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2001-05-20 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "rwan-cruz-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rwan_Cruz",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "vitinho-botafogo-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1999-07-23",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vitinho_(footballer,_born_July_1999)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1999-07-23 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "vitinho-botafogo-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vitinho_(footballer,_born_July_1999)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "alvaro-montoro-botafogo-football-club-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2007-04-17",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Álvaro_Montoro",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2007-04-17 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "alvaro-montoro-botafogo-football-club-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Álvaro_Montoro",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "jordan-barrera-botafogo-football-club-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-04-11",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jordan_Barrera",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-04-11 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "jordan-barrera-botafogo-football-club-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jordan_Barrera",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "nathan-fernandes-botafogo-football-club-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2005-02-16",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nathan_Fernandes",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2005-02-16 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "nathan-fernandes-botafogo-football-club-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nathan_Fernandes",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "leo-linck-botafogo-football-club-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2001-03-03",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léo_Linck",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2001-03-03 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "leo-linck-botafogo-football-club-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Léo_Linck",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "gonzalo-mastriani-botafogo-football-club-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1993-04-28",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gonzalo_Mastriani",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1993-04-28 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "gonzalo-mastriani-botafogo-football-club-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gonzalo_Mastriani",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "cristhian-loor-botafogo-football-club-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-03-09",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cristhian_Loor",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-03-09 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "cristhian-loor-botafogo-football-club-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cristhian_Loor",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "david-ricardo-botafogo-football-club-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2002-12-21",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Ricardo_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2002-12-21 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "david-ricardo-botafogo-football-club-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/David_Ricardo_(footballer)",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "yarlen-botafogo-football-club-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "2006-02-20",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yarlen",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 2006-02-20 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "yarlen-botafogo-football-club-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yarlen",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ },
+ {
+  "kind": "person",
+  "id": "arthur-cabral-botafogo-football-club-1865",
+  "field": "born",
+  "old": "1865-01-01",
+  "new": "1998-04-25",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arthur_Cabral",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: the article is linked from the player table of the club season page on en.wikipedia; its Wikidata item prints the birth date 1998-04-25 (day precision)."
+ },
+ {
+  "kind": "person",
+  "id": "arthur-cabral-botafogo-football-club-1865",
+  "field": "confidence",
+  "old": "placeholder",
+  "new": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Arthur_Cabral",
+   "https://query.wikidata.org/sparql"
+  ],
+  "notes": "R-351: birth date from the player's own Wikidata item, linked from the club's season page."
+ }
+]
