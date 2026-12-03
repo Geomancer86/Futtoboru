@@ -32,7 +32,17 @@ public final class VfxCatalog {
     public enum Event {
         BOUNCE, HEADER, BREATH, WOODWORK,
         /** VIEW-SURFACE: the ball landed in a puddle ({@link MarksPass#ballLanded}). */
-        PUDDLE
+        PUDDLE,
+        /** C-10: a hard brake or slide on the turf (MarksPass brake detector). */
+        SLIDE,
+        /** C-10: a shoulder charge (the contact records). */
+        CHARGE,
+        /** C-10: a shot struck (the action records). */
+        SHOT,
+        /** C-10: a stride into standing water (MarksPass puddles). */
+        STEP_WET,
+        /** C-10: the keeper goes to ground for the ball (the action records). */
+        SAVE_DIVE
     }
 
     /** The ground an effect lands on. */

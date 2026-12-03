@@ -282,6 +282,7 @@ public final class MatchWatchView {
         frame.setCupClimax(com.rndmodgames.futtoboru.match.ecs.view.CrowdMoments.bigCupTie(match.getRound(),
                 lastRoundOf(game.getCurrentGame(), match),
                 com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match)));
+        setTossEra(frame, fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime());
         IndexActorSprites sprites = new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, homeClub.getDataId(),
                 awayClub.getDataId());
         frame.setSprites(sprites);
@@ -1359,6 +1360,20 @@ public final class MatchWatchView {
     }
 
     /** The last round of a cup match's edition (0 for a league match or when unknown). */
+    /** C-09: what the crowd may throw on the match's day, from the era table (default deny: no day, no data, no throw). */
+    private void setTossEra(com.rndmodgames.futtoboru.match.ecs.view.ViewFrame view, java.time.LocalDateTime kickOff) {
+        var data = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData();
+        if (data == null || kickOff == null) {
+            return;
+        }
+        var era = data.atmosphere();
+        java.time.LocalDate day = kickOff.toLocalDate();
+        java.util.Set<String> kinds = java.util.Set.of(match.getRound() != null ? "cup" : "league");
+        view.setTossEra(era.share("goal-toss-hats", day, "england", kinds),
+                era.share("goal-toss-sticks", day, "england", kinds),
+                era.share("goal-toss-handkerchiefs", day, "england", kinds));
+    }
+
     static int lastRoundOf(com.rndmodgames.futtoboru.system.SaveGame game, Match match) {
         if (game == null || match == null || match.getRound() == null || match.getCompetitionEditionId() == null
                 || game.getAllClubs() == null) {
