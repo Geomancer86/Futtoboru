@@ -27,8 +27,9 @@ public final class ClubDetailData {
     public static final int RESULTS_MAX = 5;
     public static final int LEGENDS_MAX = 8;
 
-    /** One finished match of the club: {@code outcome} is W, D or L. */
-    public record Result(String opponent, boolean home, int goalsFor, int goalsAgainst, char outcome) {
+    /** One finished match of the club: {@code outcome} is W, D or L. {@code opponentClub} may be null (LINK-04). */
+    public record Result(String opponent, Club opponentClub, boolean home, int goalsFor, int goalsAgainst,
+            char outcome) {
     }
 
     /** A historic player; {@code nickname} may be null. */
@@ -115,7 +116,7 @@ public final class ClubDetailData {
             Club other = clubById.apply(home ? m.getAwayClubId() : m.getHomeClubId());
             int mine = home ? m.getHomeGoals() : m.getAwayGoals();
             int theirs = home ? m.getAwayGoals() : m.getHomeGoals();
-            out.add(new Result(other == null ? "?" : other.getName(), home, mine, theirs,
+            out.add(new Result(other == null ? "?" : other.getName(), other, home, mine, theirs,
                     mine > theirs ? 'W' : mine == theirs ? 'D' : 'L'));
         }
         return out;

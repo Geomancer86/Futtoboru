@@ -45,13 +45,13 @@ public final class ClubFrontPage {
                         .findFirst().orElse(null),
                 game.getSession().database().getGameData());
         VisTable page = new VisTable(true);
-        page.add(header(club, data, game, save)).left().row();
+        page.add(header(club, data, game, save, menu)).left().row();
         if (!data.strip.isEmpty()) {
             page.add(heading(LanguageModLoader.getValue("club_front_squad"))).left().row();
             page.add(strip(data, club, menu)).left().row();
         }
         page.add(heading(LanguageModLoader.getValue("club_front_results"))).left().row();
-        page.add(results(data)).left().row();
+        page.add(results(data, menu)).left().row();
         if (!data.legends.isEmpty()) {
             page.add(heading(LanguageModLoader.getValue("club_front_legends"))).left().row();
             page.add(legends(data)).left().row();
@@ -59,7 +59,13 @@ public final class ClubFrontPage {
         return page;
     }
 
-    private static VisTable header(Club club, ClubDetailData data, Futtoboru game, SaveGame save) {
+    /** F-18: the name of the current-league link on the front page, for the links test (LINK-04). */
+    public static final String LEAGUE_LINK_NAME = "club-front-league";
+    /** LINK-04: the name of a result row's opponent link. */
+    public static final String RESULT_OPPONENT_NAME = "club-front-result-opponent";
+
+    private static VisTable header(Club club, ClubDetailData data, Futtoboru game, SaveGame save,
+            MainMenuManager menu) {
         VisTable header = new VisTable(true);
         // U-20 lane D: the ground picture in a thin rim (its name and capacity are in the facts beside it)
         header.add(Cards.framed(game.getGroundArt().picture(com.rndmodgames.futtoboru.ui.GroundArt.groundId(
@@ -99,7 +105,14 @@ public final class ClubFrontPage {
         }
         com.rndmodgames.futtoboru.data.League inLeague = com.rndmodgames.futtoboru.engine.season.Leagues.of(save, club);
         if (inLeague != null && inLeague.getName() != null && com.rndmodgames.futtoboru.engine.season.Leagues.all(save).size() > 1) {
-            line(info, "club_league", inLeague.getName()); // ALL-01f: only where the game has more than one league
+            // ALL-01f: only where the game has more than one league. LINK-04: the league name opens its page.
+            VisLabel k = new VisLabel(LanguageModLoader.getValue("club_league"));
+            k.setColor(UiTheme.color("text.secondary"));
+            info.add(k).left().minWidth(UiTheme.size("col.value")).padRight(UiTheme.space("sm"));
+            VisLabel leagueLink = com.rndmodgames.futtoboru.tables.widgets.EntityLink.toLeague(menu, inLeague,
+                    inLeague.getName());
+            leagueLink.setName(LEAGUE_LINK_NAME);
+            info.add(leagueLink).left().row();
         }
         if (data.position > 0) {
             VisLabel pos = new VisLabel(LanguageModLoader.format("club_front_position", data.position, data.leagueSize));
@@ -141,7 +154,7 @@ public final class ClubFrontPage {
         return strip;
     }
 
-    private static VisTable results(ClubDetailData data) {
+    private static VisTable results(ClubDetailData data, MainMenuManager menu) {
         VisTable t = new VisTable(true);
         if (data.results.isEmpty()) {
             VisLabel none = new VisLabel(LanguageModLoader.getValue("club_front_no_results"));
@@ -155,7 +168,14 @@ public final class ClubFrontPage {
         }
         t.add(LeagueDetailScreenTable.formChips(form)).left().row();
         for (ClubDetailData.Result r : data.results) {
-            t.add(new VisLabel(r.opponent() + "  " + r.goalsFor() + "-" + r.goalsAgainst())).left().row();
+            // LINK-04: the opponent's name opens its club page; the score follows as plain text
+            VisTable row = new VisTable();
+            VisLabel opponent = com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menu, r.opponentClub(),
+                    r.opponent());
+            opponent.setName(RESULT_OPPONENT_NAME);
+            row.add(opponent).left().padRight(UiTheme.space("sm"));
+            row.add(new VisLabel(r.goalsFor() + "-" + r.goalsAgainst())).left();
+            t.add(row).left().row();
         }
         return t;
     }
