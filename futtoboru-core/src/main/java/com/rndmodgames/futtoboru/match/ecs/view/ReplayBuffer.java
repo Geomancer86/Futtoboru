@@ -40,6 +40,10 @@ public final class ReplayBuffer {
     private static final PoseCues.Cue[] CUES = PoseCues.Cue.values();
     private int entities;
     private long written;
+    /** ANIM-02: the two trainers per frame, {@link #TRAINER} floats each (x, y, animation, direction). */
+    private float[] trainers;
+    public static final int TRAINER = 4;
+    public static final int T_X = 0, T_Y = 1, T_ANIM = 2, T_DIR = 3;
 
     /** Floats of pose state per entity per frame. */
     public static final int VIEW = 11;
@@ -71,6 +75,9 @@ public final class ReplayBuffer {
             data = new float[capacity * entities * 3];
             view = new float[capacity * entities * VIEW];
         }
+        if (frame != null && trainers == null) {
+            trainers = new float[capacity * 2 * TRAINER];
+        }
         int slot = (int) (written % capacity);
         int base = slot * entities * 3;
         int n = Math.min(entities, interpolation.size());
@@ -81,6 +88,16 @@ public final class ReplayBuffer {
             data[base + i * 3 + 2] = (float) t.currZ();
         }
         recordView(interpolation, frame, slot, n);
+        if (frame != null) {
+            TrainerLife life = frame.trainers();
+            for (int team = 0; team < 2; team++) {
+                int o = (slot * 2 + team) * TRAINER;
+                trainers[o + T_X] = (float) life.x(team);
+                trainers[o + T_Y] = (float) life.y(team);
+                trainers[o + T_ANIM] = life.anim(team);
+                trainers[o + T_DIR] = life.dir(team);
+            }
+        }
         ticks[slot] = tick;
         written++;
     }
@@ -161,6 +178,13 @@ public final class ReplayBuffer {
                 // officials without a body: the drawn velocity comes from the positions
                 view[o + VX] = (float) ((t.currX() - t.prevX()) / dt);
                 view[o + VY] = (float) ((t.currY() - t.prevY()) / dt);
+                if (frame != null) {
+                    // ANIM-02: an umpire's flag, the referee's signal
+                    int key = ids.get(t.entity).index;
+                    double now = frame.viewSeconds();
+                    view[o + CUE] = frame.cues().cue(key, now).ordinal();
+                    view[o + CUE_AGE] = (float) frame.cues().age(key, now);
+                }
             }
         }
     }
@@ -192,7 +216,21 @@ public final class ReplayBuffer {
             p.cue = CUES[(int) view[o + CUE]];
             p.cueAge = view[o + CUE_AGE] + (k - k0) * tickSeconds;
             p.cueHeading = view[o + CUE_HEADING];
+        } else if ((flags & F_BALL) == 0) {
+            p.cue = CUES[(int) view[o + CUE]];
+            p.cueAge = view[o + CUE_AGE] + (k - k0) * tickSeconds;
         }
+    }
+
+    /** Whether the trainers were recorded with the frames. */
+    boolean hasTrainers() {
+        return trainers != null && size() > 0;
+    }
+
+    /** Trainer {@code team}'s field ({@link #T_X} ...) at frame position {@code k} (nearest earlier frame). */
+    float trainerAt(double k, int team, int field) {
+        int k0 = (int) Math.max(0, Math.min(size() - 1, Math.floor(k)));
+        return trainers[(slotOf(k0) * 2 + team) * TRAINER + field];
     }
 
     /** Recorded pose value ({@link #FACING} ...) of entity {@code e} at frame {@code k}. */
@@ -267,6 +305,9 @@ public final class ReplayBuffer {
             view = new float[capacity * other.entities * VIEW];
             entities = other.entities;
         }
+        if (other.trainers != null && trainers == null) {
+            trainers = new float[capacity * 2 * TRAINER];
+        }
         int n = Math.max(0, Math.min(frames, other.size()));
         int skip = other.size() - n;
         int stride = entities * 3;
@@ -274,6 +315,9 @@ public final class ReplayBuffer {
             int s = other.slotOf(skip + k);
             System.arraycopy(other.data, s * stride, data, k * stride, stride);
             System.arraycopy(other.view, s * entities * VIEW, view, k * entities * VIEW, entities * VIEW);
+            if (other.trainers != null) {
+                System.arraycopy(other.trainers, s * 2 * TRAINER, trainers, k * 2 * TRAINER, 2 * TRAINER);
+            }
             ticks[k] = other.ticks[s];
         }
         written = n;

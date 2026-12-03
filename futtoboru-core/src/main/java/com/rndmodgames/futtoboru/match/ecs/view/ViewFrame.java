@@ -66,6 +66,7 @@ public final class ViewFrame implements FrameContext {
     private boolean cupClimax;
     private final GoalMoment moment = new GoalMoment();
     private final PoseCues cues = new PoseCues();
+    private final TrainerLife trainers = new TrainerLife();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
     private ActorLabels.Names names;
     private LabelPass.Mode labelMode = LabelPass.Mode.BALL;
@@ -319,6 +320,11 @@ public final class ViewFrame implements FrameContext {
     /** Action poses (kick, header, throw-in, keeper dive ...): view state fed from the tick's records (F-20). */
     public PoseCues cues() {
         return cues;
+    }
+
+    /** ANIM-02: the two trainers (view state; walk on to a man who is down and help him off). */
+    public TrainerLife trainers() {
+        return trainers;
     }
 
     /** The camera shake of goals and big charges. */

@@ -307,6 +307,16 @@ public final class IndexActorSprites implements ActorSprites {
         int dir = direction(p, lastDir[p.key], facingMove[p.key]);
         lastDir[p.key] = dir;
         facingMove[p.key] = speed > (facingMove[p.key] ? IDLE_SPEED_MPS : FACE_MOVE_MPS);
+        if (official && p.cue != PoseCues.Cue.NONE) {
+            // ANIM-02: an umpire's flag, the referee's signal (a missing frame set, e.g. a flag for the referee, is ignored)
+            String overName = OFFICIALS[Math.floorMod(p.index, OFFICIALS.length)] + "/" + p.cue.anim;
+            Anim over = sheet.animations.get(overName);
+            if (over != null) {
+                anim = over;
+                name = overName;
+                f = cueFrame(p.cue, p.cueAge, over.info.fps(), over.info.frames());
+            }
+        }
         if (!official && !down) {
             // F-20: action poses over run / idle, from view-side cues only
             Anim over = null;
