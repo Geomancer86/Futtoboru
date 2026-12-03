@@ -562273,5 +562273,345 @@
       "https://www.englandstats.com/matches.php?mid=1072"
     ],
     "notes": "R-314: Friendly, 2025-06-10: England 1-3 Senegal (HT England 1-1 Senegal; City Ground, Nottingham, attendance 26,322 as printed). Scorers as printed: Harry Kane 7' (England); Ismaïla Sarr 40', Habib Diarra 62', Cheikh Sabaly 90+3' (Senegal). Referee Stéphanie Frappart (France). England XI (the starters on englandstats, shirt order, captain Harry Kane): Kyle Walker; Declan Rice; Levi Colwill; Harry Kane; Anthony Gordon; Dean Henderson; Eberechi Eze; Myles Lewis-Skelly; Trevoh Chalobah; Conor Gallagher; Bukayo Saka. Substitutions as printed (minute; off-names where the page pairs them): Morgan Gibbs-White 58 (for Anthony Gordon); Morgan Rogers 59 (for Harry Kane); Curtis Jones 59 (for Conor Gallagher); Jude Bellingham 71 (for Declan Rice); Noni Madueke 71 (for Bukayo Saka); Ivan Toney 88 (for Myles Lewis-Skelly). England manager and opponent manager: Thomas Tuchel; Pape Thiaw (Senegal). Cards as printed: Levi Colwill 30' and Kyle Walker 44' (England); Krépin Diatta 17' (Senegal). Unused substitutes are not listed on englandstats. Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and attendances are unverified."
+  },
+  {
+    "id": "press-1889-alliance-founding-ballot",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-05-01",
+    "effective": "1889-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-alliance-founding-ballot",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance",
+      "https://the1888letter.com/the-football-alliance-teams-who-didnt-make-the-league/"
+    ],
+    "notes": "Founding ballot, May 1889. Nine founder clubs agreed to form the league (which nine is not printed); Crewe Alexandra, Nottingham Forest and Walsall Town Swifts were elected by ballot for the last places over Long Eaton Rangers, Halliwell and Witton; Sunderland Albion missed the meeting and was assumed not to be playing; Long Eaton Rangers and Witton tied and chairman Harry Mitchell (Birmingham St George's) gave his casting vote to Long Eaton; Albion still played. The Wikipedia text is internally uneven about Long Eaton (unsuccessful vs given a place). Meeting place: Midland Hotel, Derby (Wikipedia Football_Alliance) but the1888letter names the Douglas Hotel, Manchester for the post-Combination meeting: unresolved. Exact date not found (placeholder 1 May 1889). Contemporary press cited by Wikipedia but not read: Derby Daily Telegraph 10 May 1889 \"A Rival Football League\"; Nottinghamshire Guardian 18 May 1889; Sheffield Independent 29 May 1889 \"The Football Alliance\"; Sheffield & Rotherham Independent 14 May 1889 p. 8 \"Cricket & Football Notes\". President: John Holmes (also president of The Wednesday)."
+  },
+  {
+    "id": "press-1889-alliance-albion-points-award",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1889-09-01",
+    "effective": "1889-09-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-alliance-albion-points-award",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
+      "https://rsssf.org/tablese/engfootalliancehist.html"
+    ],
+    "notes": "1889-90: Birmingham St George's beat Sunderland Albion 5-3 but the Alliance ruled the referee improperly appointed and ordered a replay; St George's refused and the two points went to Albion (28 pts, 21 played each). Match date not found."
+  },
+  {
+    "id": "press-1890-alliance-reelection-seven-applied",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-05-01",
+    "effective": "1890-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-alliance-reelection-seven-applied",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
+    ],
+    "notes": "End of 1889-90: the bottom four (Walsall Town Swifts, Small Heath, Long Eaton Rangers, Nottingham Forest) sought re-election and could not vote; seven clubs applied; Stoke (out of the League) was admitted and the other three were re-elected; Long Eaton went to the Midland League. Meeting date not found. Existing press-1890-alliance-stoke-joins covers Stoke. Same spring the League refused five Alliance applicants (Bootle, Darwen, Grimsby, Newton Heath, Sunderland Albion): https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League."
+  },
+  {
+    "id": "press-1890-alliance-forest-points-deducted",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-09-01",
+    "effective": "1890-09-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-alliance-forest-points-deducted",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance"
+    ],
+    "notes": "1890-91: Nottingham Forest lost two points for fielding an unregistered player (25 to 23). Date not found."
+  },
+  {
+    "id": "press-1891-alliance-elects-ardwick-burton-lincoln",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-05-01",
+    "effective": "1891-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-alliance-elects-ardwick-burton-lincoln",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    ],
+    "notes": "End of 1890-91: with Stoke and Darwen elected to the League and Sunderland Albion gone, the bottom four were re-elected and eight clubs applied for three places; Ardwick, Burton Swifts and Lincoln City were elected, Lincoln by one vote over Sheffield United. Meeting date and the other vote totals not found."
+  },
+  {
+    "id": "press-1891-sunderland-albion-leave-alliance",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-05-01",
+    "effective": "1891-09-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-sunderland-albion-leave-alliance",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance",
+      "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C."
+    ],
+    "notes": "Sunderland Albion left the Alliance for the Northern League after 1890-91. Reason: the Alliance wanted half the visitors' train fares paid (Wikipedia Football_Alliance) or 75% with a 50% offer refused (Wikipedia Sunderland_Albion_F.C.): the two pages differ. The club wound up in May 1892 for want of a 500 pound guarantee."
+  },
+  {
+    "id": "press-1891-alliance-grimsby-st-georges-points-deducted",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1891-09-01",
+    "effective": "1891-09-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-alliance-grimsby-st-georges-points-deducted",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    ],
+    "notes": "1891-92: Grimsby Town and Birmingham St George's each lost two points for fielding ineligible players (Grimsby 18 to 16, St George's 13 to 11). Date not found. St George's did not apply to the League and was wound up in debt."
+  },
+  {
+    "id": "press-1890-alliance-stoke-friendly-fine",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1890-09-01",
+    "effective": "1891-05-01",
+    "dateCertainty": "season",
+    "effects": [],
+    "message": {
+      "key": "era.press-1890-alliance-stoke-friendly-fine",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance"
+    ],
+    "notes": "Stoke arranged a friendly with Notts County on the date of an Alliance match at Nottingham Forest; the Alliance fined Stoke 10 pounds, Stoke refused to pay and was threatened with expulsion. Date and outcome not found (the Wikipedia text gives no date; 1890-91 is the one Alliance season Stoke played, so the season is placed there)."
+  },
+  {
+    "id": "league-1892-alliance-second-division-resolved",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1892-03-23",
+    "effective": "1892-03-23",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1892-alliance-second-division-resolved",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://the1888letter.com/the-football-alliance-teams-who-didnt-make-the-league/"
+    ],
+    "notes": "League meeting in Birmingham, 23 March 1892: 'it was resolved that the Alliance would form the new Second Division for the next season' (Dave Twydell, quoted by the1888letter; Twydell's book not read). Proposer and vote not found. A decision in principle: the clubs themselves were still elected at the May annual meeting (league-1892-first-division-sixteen)."
+  },
+  {
+    "id": "league-1892-first-division-sixteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1892-05-13",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.topDivisionClubs",
+        "op": "set",
+        "value": 16
+      }
+    ],
+    "message": {
+      "key": "era.league-1892-first-division-sixteen"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance",
+      "https://www.stevesfootballstats.uk/football_league_history.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "notes": "The 1892 annual meeting enlarged the League (from 1892-93 the First Division) from 14 to 16 clubs and formed a Second Division of 12 (Steve's Football Stats: 'it was agreed to have a 16-club First Division and a 12-strong Second Division'). Day: the meeting was reported by the Sheffield Independent of Saturday 14 May 1892 p. 7 'The Football League' (cited by Wikipedia Football_Alliance, not read) and playupliverpool files its Field Sports item under 13 May 1892, so Friday 13 May 1892 is inferred, certainty month. Place not found. The Second Division size (12) and test matches need baseline params that core lacks (league.secondDivisionClubs, league.testMatchPairs: see proposed/league_1892_reference.json); core league-1892-second-division already sets league.divisions 2 and league.promotion TEST_MATCHES."
+  },
+  {
+    "id": "league-1892-wba-excused-reelection",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1892-05-13",
+    "effective": "1892-05-13",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1892-wba-excused-reelection",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "notes": "West Bromwich Albion finished in the bottom four of 1891-92 but were excused re-election as FA Cup holders, so three clubs retired (Accrington, Stoke, Darwen) and five First Division places were filled at the vote (3 retiring + 2 new). Reference only (D17): in the game the exemption is a rule (LEAGUE_1892.md), never this outcome."
+  },
+  {
+    "id": "league-1893-first-test-matches",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1893-04-22",
+    "effective": "1893-04-22",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1893-first-test-matches",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_test_matches",
+      "https://the1888letter.com/test-matches-the-first-football-league-play-offs/"
+    ],
+    "notes": "First test matches, 22 April 1893, one-off games on neutral grounds between the bottom three of the First Division and the top three of the Second: Small Heath 1-1 Newton Heath (Victoria Ground; replay 27 Apr at Olive Grove, Newton Heath 5-2), Darwen 3-2 Notts County (Hyde Road), Sheffield United 1-0 Accrington (Castle Ground per the season page, Trent Bridge per the test-match pages). Winners 'considered for election' to the First Division (Wikipedia test matches page, no inline citation) or 'politely invited' (the1888letter). Darwen and Sheffield United went up, Notts County down; Accrington resigned from the League. Who proposed the system and when: not found. Same rule to 1895; a four-club mini league 1896-98; ended 1898. Reference outcomes are never read by play (D17)."
+  },
+  {
+    "id": "league-1891-sunderland-points-deducted",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1891-01-01",
+    "effective": "1891-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1891-sunderland-points-deducted",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League"
+    ],
+    "notes": "RS-90: Sunderland, in their first League season, were deducted two points for fielding an unregistered player (Wikipedia, citing Rothmans Football Yearbook 1970-71); they finished 7th on 23 points (25 before the deduction, which docs/data/results_1890-91.csv reproduces). The date of the ruling is not sourced: year placeholder."
+  },
+  {
+    "id": "league-1891-election-ballot-votes",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1891-06-01",
+    "effective": "1891-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1891-election-ballot-votes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_League"
+    ],
+    "notes": "RS-90: the summer 1891 ballot (four League clubs seeking re-election, six outsiders applying): Accrington 8, Aston Villa 8, Darwen 7, Stoke 7, Derby County 6, West Bromwich Albion 6, Ardwick 4, Nottingham Forest 1, Sunderland Albion 1, Newton Heath 0. All four League clubs re-elected; Darwen and Stoke elected; the League grew to 14. Companion to core league-1891-fourteen-clubs and staged league-1891-stoke-darwen-elected. Day of the meeting not sourced. Single source (Wikipedia): check against Athletic News / Field Sports before promotion."
+  },
+  {
+    "id": "league-1892-sunderland-first-title",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1892-04-23",
+    "effective": "1892-04-23",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1892-sunderland-first-title",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
+      "https://stevesfootballstats.uk/football_league_1891-92.html"
+    ],
+    "notes": "RS-91: Sunderland, in their second League season, won the 1891-92 title with 42 points (21 wins, 5 defeats, no draws, 93 goals; John Campbell 32 league goals, the season's top scorer), five points ahead of Preston; the last match was Darwen 1-7 Sunderland on 23 Apr 1892. The day the title was clinched is not sourced: month certainty."
+  },
+  {
+    "id": "press-1892-darwen-112-goals-against",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-04-23",
+    "effective": "1892-04-23",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1892-darwen-112-goals-against",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "notes": "RS-91: Darwen conceded 112 goals in 26 matches (4.3 a game, 34 more than the next worst, Accrington 78), won 4 and finished with 11 points, last. Final-table fact (the table is the source, the CSV reproduces it); the date is the last matchday, 23 Apr 1892."
   }
 ]

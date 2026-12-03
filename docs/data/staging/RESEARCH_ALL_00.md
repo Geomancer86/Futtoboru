@@ -53,3 +53,24 @@ historicalkits (403), darwenfc.co.uk history (404), newspapers (cited by Wikiped
 1. Club-history sites for Darwen, Lincoln, Burton, Grimsby, Crewe, Walsall squads; a Darwen 1888-89 line-up from a newspaper transcription.
 2. The Football Alliance Match by Match (SoccerData) if any excerpt or the Owl Football Historian pages are readable: dates, gates, line-ups.
 3. Wages and signing-on fees (Dec 1891 League/Alliance limit of 10 pounds, the1888letter) for RS-89.
+
+## Fold (ALL-00, 2026-12-03)
+- `incoming/ALL-00/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/competition_football-alliance.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1888-89/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- `seasons/1889-90/squads.json`: 0 new, 0 identical, 3 differing, 3 squads unioned
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 3 differing, 3 squads unioned
+- `seasons/1891-92/squads.json`: 0 new, 0 identical, 2 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1888-89/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1888-89/squads.json: `darwen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `darwen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `sunderland-albion` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1889-90/squads.json: `birmingham-st-georges` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `darwen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `sunderland-albion` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `birmingham-st-georges` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `darwen` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `birmingham-st-georges` differs from the top-level record (top-level kept, sources/notes merged)

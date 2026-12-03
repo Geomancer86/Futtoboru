@@ -369095,5 +369095,83 @@
       "https://en.wikipedia.org/wiki/2025_UEFA_Europa_League_final"
     ],
     "notes": "R-314: birth 1996-08-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of the club a page places him at: Wikidata citizenship is Ivory Coast, Mali (no single constituent country). Named in press-2025-0521-europa-league-final-tottenham-hotspur-manchester-united."
+  },
+  {
+    "id": "timothy-marsden-1865",
+    "firstName": "Timothy",
+    "lastName": "Marsden",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7668513",
+      "https://en.wikipedia.org/wiki/Timothy_Marsden"
+    ],
+    "notes": "ALL-00: Darwen 1891-94 (Wikidata Q7668513, infobox years of his Wikipedia article); birth is a year only (Wikidata 1865-01-01). Country is not stated by the source and is set from the club (England): check."
+  },
+  {
+    "id": "william-marsden-1871",
+    "firstName": "William",
+    "lastName": "Marsden",
+    "born": "1871-06-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7945827",
+      "https://en.wikipedia.org/wiki/William_Marsden_(footballer,_born_1871)"
+    ],
+    "notes": "ALL-00: Darwen 1891-92 (Wikidata Q7945827). Not Joe Marsden (joe-marsden-1868, Darwen 1891) nor Timothy Marsden. Country is not stated by the source and is set from the club (England): check."
+  },
+  {
+    "id": "john-leach-1866",
+    "firstName": "John",
+    "lastName": "Leach",
+    "born": "1866-05-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q6244299",
+      "https://en.wikipedia.org/wiki/John_Leach_(footballer)"
+    ],
+    "notes": "ALL-00: Darwen 1891-98 (Wikidata Q6244299). Country is not stated by the source and is set from the club (England): check."
+  },
+  {
+    "id": "james-nightingale-1865",
+    "firstName": "James",
+    "lastName": "Nightingale",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q10552363",
+      "https://en.wikipedia.org/wiki/James_Nightingale_(English_footballer)"
+    ],
+    "notes": "ALL-00: Darwen 1891-92 (Wikidata Q10552363). No birth found, 1865 is a placeholder (Burnley precedent). A \"Nightingale\" is named among Darwen scorers in 1886 (https://londonhearts.com/scores/games/188610301.html, line-up empty), not tied to this man."
+  },
+  {
+    "id": "david-owen-1865",
+    "firstName": "David",
+    "lastName": "Owen",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q5238276",
+      "https://en.wikipedia.org/wiki/David_Owen_(footballer)"
+    ],
+    "notes": "ALL-00: Darwen 1891-94 (Wikidata Q5238276). No birth found, 1865 is a placeholder (Burnley precedent). Country is not stated by the source and is set from the club (England): check."
+  },
+  {
+    "id": "robert-smith-1865-2",
+    "firstName": "Robert",
+    "lastName": "Smith",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q7349871",
+      "https://en.wikipedia.org/wiki/Robert_Smith_(Darwen_footballer)"
+    ],
+    "notes": "ALL-00: Darwen 1891-94 (Wikidata Q7349871). No birth found, 1865 is a placeholder (Burnley precedent). Not robert-smith-1865 (a Scot named in a Hearts line-up). Country is not stated by the source and is set from the club (England): check."
   }
 ]
