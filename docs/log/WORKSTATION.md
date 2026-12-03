@@ -871,3 +871,4 @@
 - 2026-12-03 · MERGE · R-352 @ 6f8bfccf, folded · 55 European clubs, Astra nameHistory; validate 0 errors; branch deleted (D49). CLAIM R-354 South American second divisions 2025.
 - 2026-12-03 · MERGE · R-351 @ b4846a96, R-353 @ 5dc30200, folded · 425 births, 22 second-division clubs; split 2 era-reused placeholder ids; ages 0; validate 0 errors; branches deleted (D49). CLAIM R-355 births part 3, R-356 second-division clubs part 2.
 - 2026-12-03 · MERGE · R-354 @ b7e5ed46, folded · 11 South American second divisions 2025; validate 0 errors; branch deleted (D49). CLAIM R-357 South American second-division clubs.
+- 2026-12-03 · MERGE · R-356 @ 9da077b7, R-355 @ 8e9e7c98, folded · 94 second-division clubs, 1,085 births; 46 dupes merged; ages 0; validate 0 errors; branches deleted (D49). CLAIM R-358 births part 4, R-359 European club gap 9.

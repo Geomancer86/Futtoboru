@@ -232,3 +232,9 @@ Fluminense, Fortaleza, Bahia, Vitoria, Ceara, Sport Recife, Mirassol, Red Bull B
 - rc-strasbourg: 1
 - sc-braga: 1
 - stade-rennais-fc: 1
+
+## Fold (R-355, 2026-12-03)
+- `incoming/R-355/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 4 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 2488 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

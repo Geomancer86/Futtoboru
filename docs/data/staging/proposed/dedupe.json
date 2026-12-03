@@ -9376,5 +9376,511 @@
     ],
     "notes": "PM scan: same last name and same full birth date 2006-06-16 (placeholder id with a club suffix whose birth was set later).",
     "applied": true
+  },
+  {
+    "keep": "brenno-1999",
+    "drop": "brenno-fortaleza-esporte-clube-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brenno_(footballer)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-355: same name and the same birth date 1999-04-01 as the staged dated man (Wikidata, day precision).",
+    "applied": true
+  },
+  {
+    "keep": "erick-1997",
+    "drop": "erick-esporte-clube-bahia-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Erick_(footballer,_born_November_1997)",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-355: same name and the same birth date 1997-11-14 as the staged dated man (Wikidata, day precision).",
+    "applied": true
+  },
+  {
+    "keep": "joao-moutinho-1986",
+    "drop": "joao-moutinho-sc-braga-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moutinho",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-355: same name and the same birth date 1986-09-08 as the staged dated man (Wikidata, day precision).",
+    "applied": true
+  },
+  {
+    "keep": "lucas-cepeda-2002",
+    "drop": "lucas-cepeda-elche-cf-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lucas_Cepeda",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "R-355: same name and the same birth date 2002-10-31 as the staged dated man (Wikidata, day precision).",
+    "applied": true
+  },
+  {
+    "keep": "franco-watson-1865",
+    "drop": "franco-watson-club-atletico-huracan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Atlético_Huracán_season",
+      "https://en.wikipedia.org/wiki/Franco_Watson"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2002-07-25 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "pedro-augusto-1865",
+    "drop": "pedro-augusto-sport-club-do-recife-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Sport_Club_do_Recife_season",
+      "https://en.wikipedia.org/wiki/Pedro_Augusto"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1997-03-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "vitor-hugo-1865",
+    "drop": "vitor-hugo-esporte-clube-bahia-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Esporte_Clube_Bahia_season",
+      "https://en.wikipedia.org/wiki/Vitor_Hugo_(footballer,_born_1991)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1991-05-20 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "kota-takai-kawasaki-frontale-1865",
+    "drop": "kota-takai-borussia-monchengladbach-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_M%C3%B6nchengladbach_season",
+      "https://en.wikipedia.org/wiki/K%C5%8Dta_Takai"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2004-09-04 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "tomas-guidara-club-atletico-lanus-1865",
+    "drop": "tomas-guidara-club-atletico-huracan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Atlético_Huracán_season",
+      "https://en.wikipedia.org/wiki/Tom%C3%A1s_Guidara"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1996-03-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "franco-petroli-club-atletico-lanus-1865",
+    "drop": "franco-petroli-godoy-cruz-antonio-tomba-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Godoy_Cruz_Antonio_Tomba_season",
+      "https://en.wikipedia.org/wiki/Franco_Petroli"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1998-06-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "lucas-besozzi-club-atletico-lanus-1865",
+    "drop": "lucas-besozzi-club-atletico-tigre-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Atlético_Tigre_season",
+      "https://en.wikipedia.org/wiki/Lucas_Besozzi"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2003-01-22 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "everaldo-esporte-clube-bahia-1865",
+    "drop": "everaldo-fluminense-football-club-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2025_FIFA_Club_World_Cup_knockout_stage"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1991-07-05 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "pedro-raul-ceara-sporting-club-1865",
+    "drop": "pedro-raul-sport-club-corinthians-paulista-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://query.wikidata.org/sparql",
+      "https://en.wikipedia.org/wiki/2026_Supercopa_do_Brasil"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1996-11-05 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "kosta-nedeljkovic-rb-leipzig-1865",
+    "drop": "kosta-nedeljkovic-aston-villa-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Aston_Villa_F.C._season",
+      "https://en.wikipedia.org/wiki/Kosta_Nedeljković"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2005-12-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "enzo-barrenechea-aston-villa-1865",
+    "drop": "enzo-barrenechea-sport-lisboa-e-benfica-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_S.L._Benfica_season",
+      "https://en.wikipedia.org/wiki/Enzo_Barrenechea"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2001-05-22 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "jenson-seelt-sunderland-1865",
+    "drop": "jenson-seelt-vfl-wolfsburg-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_VfL_Wolfsburg_season",
+      "https://en.wikipedia.org/wiki/Jenson_Seelt"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2003-05-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "luca-netz-nottingham-forest-1865",
+    "drop": "luca-netz-borussia-monchengladbach-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Borussia_M%C3%B6nchengladbach_season",
+      "https://en.wikipedia.org/wiki/Luca_Netz"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2003-05-15 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "andreas-hountondji-burnley-1865",
+    "drop": "andreas-hountondji-fc-st-pauli-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_FC_St._Pauli_season",
+      "https://en.wikipedia.org/wiki/Andr%C3%A9as_Hountondji"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2002-07-11 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "karl-hein-royal-arsenal-1865",
+    "drop": "karl-hein-werder-bremen-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_SV_Werder_Bremen_season",
+      "https://en.wikipedia.org/wiki/Karl_Hein_(footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2002-04-13 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "hamed-traore-afc-bournemouth-1865",
+    "drop": "hamed-traore-olympique-de-marseille-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_Olympique_de_Marseille_season",
+      "https://en.wikipedia.org/wiki/Hamed_Traor%C3%A8"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2000-02-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "felipe-jonatan-mirassol-futebol-clube-1865",
+    "drop": "felipe-jonatan-fortaleza-esporte-clube-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Fortaleza_Esporte_Clube_season",
+      "https://en.wikipedia.org/wiki/Felipe_Jonatan"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1998-02-15 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "santiago-ramos-mingo-defensa-y-justicia-1865",
+    "drop": "santiago-ramos-mingo-esporte-clube-bahia-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Esporte_Clube_Bahia_season",
+      "https://en.wikipedia.org/wiki/Santiago_Ramos_Mingo"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2001-11-21 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "marcos-victor-ceara-sporting-club-1865",
+    "drop": "marcos-victor-esporte-clube-bahia-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Esporte_Clube_Bahia_season",
+      "https://en.wikipedia.org/wiki/Marcos_Victor"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2001-12-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "vitinho-clube-atletico-bragantino-1865",
+    "drop": "vitinho-sport-club-internacional-porto-alegre-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Sport_Club_Internacional_season",
+      "https://en.wikipedia.org/wiki/Vitinho_(footballer,_born_April_1999)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1999-04-01 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "isac-silvestre-sao-paulo-futebol-clube-1865",
+    "drop": "isac-silvestre-clube-atletico-bragantino-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Red_Bull_Bragantino_season",
+      "https://en.wikipedia.org/wiki/Isac_Silvestre"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2006-04-02 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "erick-esporte-clube-vitoria-1865",
+    "drop": "erick-sao-paulo-futebol-clube-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_São_Paulo_FC_season",
+      "https://en.wikipedia.org/wiki/Erick_(footballer,_born_December_1997)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1997-12-10 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "alan-rodriguez-argentinos-juniors-1865",
+    "drop": "alan-rodriguez-sport-club-internacional-porto-alegre-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Sport_Club_Internacional_season",
+      "https://en.wikipedia.org/wiki/Alan_Rodríguez_(Uruguayan_footballer)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2000-01-25 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "matheus-dias-cd-nacional-madeira-1865",
+    "drop": "matheus-dias-sport-club-internacional-porto-alegre-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Sport_Club_Internacional_season",
+      "https://en.wikipedia.org/wiki/Matheus_Dias"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2002-05-09 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "aderlan-santos-futebol-clube-1865",
+    "drop": "aderlan-sport-club-do-recife-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Sport_Club_do_Recife_season",
+      "https://en.wikipedia.org/wiki/Aderlan"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1990-08-18 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "renato-kayzer-esporte-clube-vitoria-1865",
+    "drop": "renato-kayzer-fortaleza-esporte-clube-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Fortaleza_Esporte_Clube_season",
+      "https://en.wikipedia.org/wiki/Renato_Kayzer"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1996-02-17 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "calebe-deportivo-alaves-1865",
+    "drop": "calebe-fortaleza-esporte-clube-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Fortaleza_Esporte_Clube_season",
+      "https://en.wikipedia.org/wiki/Calebe"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2000-04-30 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "gonzalo-goni-platense-1865",
+    "drop": "gonzalo-goni-barracas-central-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Barracas_Central_season",
+      "https://en.wikipedia.org/wiki/Gonzalo_Go%C3%B1i"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1998-08-16 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "marco-pellegrino-boca-juniors-1865",
+    "drop": "marco-pellegrino-club-atletico-huracan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Atlético_Huracán_season",
+      "https://en.wikipedia.org/wiki/Marco_Pellegrino"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2002-07-18 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "malcom-braida-boca-juniors-1865",
+    "drop": "malcom-braida-san-lorenzo-de-almagro-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_San_Lorenzo_de_Almagro_season",
+      "https://en.wikipedia.org/wiki/Malcom_Braida"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1997-05-17 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "sebastian-boselli-getafe-cf-1865",
+    "drop": "sebastian-boselli-river-plate-buenos-aires-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Atlético_River_Plate_season",
+      "https://en.wikipedia.org/wiki/Sebastián_Boselli"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2003-12-04 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "sebastian-boselli-getafe-cf-1865",
+    "drop": "sebastian-boselli-estudiantes-la-plata-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Estudiantes_de_La_Plata_season",
+      "https://en.wikipedia.org/wiki/Sebasti%C3%A1n_Boselli"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2003-12-04 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "leandro-gonzalez-pirez-estudiantes-la-plata-1865",
+    "drop": "leandro-gonzalez-pirez-river-plate-buenos-aires-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Atlético_River_Plate_season",
+      "https://en.wikipedia.org/wiki/Leandro_González_Pírez"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1992-02-26 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "federico-fattori-argentinos-juniors-1865",
+    "drop": "federico-fattori-club-atletico-huracan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Atlético_Huracán_season",
+      "https://en.wikipedia.org/wiki/Federico_Fattori"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1992-07-22 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "franco-romero-defensa-y-justicia-1865",
+    "drop": "franco-romero-club-sportivo-independiente-rivadavia-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Independiente_Rivadavia_season",
+      "https://en.wikipedia.org/wiki/Franco_Romero_(footballer,_born_2000)"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2000-04-23 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "ezequiel-ham-club-atletico-union-santa-fe-1865",
+    "drop": "ezequiel-ham-club-sportivo-independiente-rivadavia-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Independiente_Rivadavia_season",
+      "https://en.wikipedia.org/wiki/Ezequiel_Ham"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1994-03-10 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "mauro-mendez-estudiantes-la-plata-1865",
+    "drop": "mauro-mendez-banfield-athletic-club-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_Atlético_Banfield_season",
+      "https://en.wikipedia.org/wiki/Mauro_M%C3%A9ndez"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1999-01-17 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "dylan-glaby-barracas-central-1865",
+    "drop": "dylan-glaby-club-atletico-central-cordoba-santiago-del-estero-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Central_Córdoba_de_Santiago_del_Estero_season",
+      "https://en.wikipedia.org/wiki/Dylan_Glaby"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1996-04-07 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "thiago-cardozo-club-atletico-belgrano-1865",
+    "drop": "thiago-cardozo-club-atletico-union-santa-fe-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Unión_de_Santa_Fe_season",
+      "https://en.wikipedia.org/wiki/Thiago_Cardozo"
+    ],
+    "notes": "PM scan: same last name and same full birth date 1996-07-31 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "juan-jose-perez-godoy-cruz-antonio-tomba-1865",
+    "drop": "juan-jose-perez-gimnasia-y-esgrima-la-plata-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Club_de_Gimnasia_y_Esgrima_La_Plata_season",
+      "https://en.wikipedia.org/wiki/Juan_Jos%C3%A9_P%C3%A9rez"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2004-07-25 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "david-odogu-ac-milan-1865",
+    "drop": "david-odogu-vfl-wolfsburg-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_VfL_Wolfsburg_season",
+      "https://en.wikipedia.org/wiki/David_Odogu"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2006-06-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
+  },
+  {
+    "keep": "leonidas-stergiou-vfb-stuttgart-1865",
+    "drop": "leonidas-stergiou-1-fc-heidenheim-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025%E2%80%9326_1._FC_Heidenheim_season",
+      "https://en.wikipedia.org/wiki/Leonidas_Stergiou"
+    ],
+    "notes": "PM scan: same last name and same full birth date 2002-03-03 (placeholder id with a club suffix whose birth was set later).",
+    "applied": true
   }
 ]
