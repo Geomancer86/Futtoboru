@@ -32,3 +32,22 @@ Names the script could not bridge although a club is staged under another spelli
 1. R-330B: qualifying for AFC, CAF, CONCACAF, CONMEBOL and OFC as group-level events with every printed match, the UEFA play-off matches (26 and 31 March 2026) and the inter-confederation play-offs; Scotland, Wales, Northern Ireland and Republic of Ireland play-off ties.
 2. Club records for the squad clubs above and a second pass mapping the ones that are staged under another spelling.
 3. The unread tails of the main, knockout and final pages (statistics, discipline), and the referees of the 2026 World Cup as officials.
+
+## Fold (R-330, 2026-12-03)
+- `incoming/R-330/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 125 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 752 new, 0 identical, 11 differing, 0 squads unioned
+- `seasons/2026/squads.json`: 342 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `johan-manzambi-2005` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gabriel-magalhaes-1997` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tijjani-reijnders-1998` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jorrel-hato-2006` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `viktor-gyokeres-1998` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sebastian-tounekti-2002` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `rayan-cherki-2003` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `martin-odegaard-1998` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `philipp-lienhart-1996` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `igor-matanovic-2003` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-trafford-2002` differs from the top-level record (top-level kept, sources/notes merged)
