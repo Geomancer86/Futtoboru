@@ -52,6 +52,8 @@ import com.rndmodgames.futtoboru.engine.simulation.TickProfiles;
  * Re-pinned by ENG-MEN2 (FUT-03 "between men" part 2, ecs-0.29): B-14 all 21 ratings + real condition (hashed skill
  * shares, set-piece tag, previous touch), A-07 one shared ball ranking per side (hashed on the brain), B-07 steering;
  * all five matches move. No tuning.
+ * Re-pinned by CAL-MEN2 (FUT-03 CAL pass, ecs-0.30): worst keeper dive reach 0.10 to 0.22 m and trip appeal 0.2 to
+ * 0.17 in engine/ticks.json; the two unwatched matches move, play-dry/rain/gale run the engine defaults and keep theirs.
  * Re-pinned by CAL-MEN1 (FUT-03 CAL pass, ecs-0.28): trip/push appeals 0.2/0.1, dribbleSpaceM 4.7 and awayNoiseGain
  * 0.55 in engine/ticks.json; the two unwatched matches move (dry now 7-0, rain 5-1);
  * play-dry/rain/gale run the engine defaults and keep their hashes.
@@ -66,8 +68,8 @@ class EcsPlayGoldenTest {
     static final long GOLDEN_PLAY_DRY = 0xb837c0779778bdfcL;
     static final long GOLDEN_PLAY_RAIN = 0x23456a2cf4fe4df6L;
     /** A-02: the same two matches on the unwatched clock (ENG-30HZ: the data's one 30 Hz clock), pinned at last. */
-    static final long GOLDEN_UNWATCHED_DRY = 0x93bc3c14b7b6f79eL;
-    static final long GOLDEN_UNWATCHED_RAIN = 0x5514570d7b560215L;
+    static final long GOLDEN_UNWATCHED_DRY = 0xc660605ded827ad6L;
+    static final long GOLDEN_UNWATCHED_RAIN = 0x987b7c24774426afL;
 
     /**
      * A-02: each golden match also has a per-minute hash trail (src/test/resources/ecs-golden), so a failure names the

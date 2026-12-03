@@ -68,7 +68,8 @@ public final class LawsParams {
     /**
      * B-16 (FUT-03 "between men", D, placeholder D30): appeal on a trip (a tackle's lunge into the man), and on a man
      * upset from behind without a charge (a push) when the ball is within {@code pushBallRangeM} of the contact.
-     * CAL-MEN1 (placeholder D30): the data's clock (engine/ticks.json) plays trip 0.2, push 0.1 (fouls 82 to ~37 a match).
+     * CAL-MEN1 (placeholder D30): the data's clock (engine/ticks.json) plays trip 0.2, push 0.1 (fouls 82 to ~37 a match);
+     * CAL-MEN2: trip 0.17 (fouls ~40 to ~38 after ENG-MEN2).
      */
     public double appealTrip = 0.9, appealPush = 0.5, pushBallRangeM = 4.0;
     /** A keeper forced to let the ball go at the carrying limit. */

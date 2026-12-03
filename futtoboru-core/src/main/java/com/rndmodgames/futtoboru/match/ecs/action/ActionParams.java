@@ -146,6 +146,8 @@ public final class ActionParams {
     /**
      * B-01 keeper dive (D, placeholder D30): extra hand reach in the air, worst / best handling, m; a ball met in a
      * dive is held up to this share of the standing catchable speed (more go off the hands: parries).
+     * CAL-SHOT / CAL-MEN2 (placeholder D30): the data's clock (engine/ticks.json) plays reach 0.22-0.45 m (CAL-MEN2 raised
+     * the worst from 0.10: with the B-14 keeper traits the rating gap ran mismatches into 10+ goal games).
      */
     public double diveReachMinM = 0.25, diveReachMaxM = 0.55;
     public double diveCatchFactor = 0.75;
