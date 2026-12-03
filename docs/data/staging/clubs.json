@@ -69562,9 +69562,11 @@
     "country": "england",
     "sources": [
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds",
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds"
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/Greenhalgh%27s_F.C.",
+      "https://en.wikipedia.org/wiki/Nottinghamshire_Senior_Cup"
     ],
-    "notes": "R-431: Place not stated. Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder."
+    "notes": "R-431: Place not stated. Placeholder: no club page found; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. | R-445: same club as `mansfield-greenhalghs` (decided, merge the two at promotion keeping this id, the name the FA Cup pages and Nottinghamshire Senior Cup winners list print): Wikipedia Greenhalgh's F.C. = Greenhalgh's of Mansfield, founded by E. H. Greenhalgh (claims 1870), Midland League 1893-94, voted 7 May 1894 to amalgamate with Mansfield Town; the Nottinghamshire Senior Cup page prints winners 'Greenhalgh's' 1891-92 and 1892-93 with 'Dissolved in 1894'. No other Greenhalgh's club is named by any page; the FA Cup ties (Heanor Town 1891, Eckington Works and Lincoln City 1892, Hucknall St Johns 1893) fit the East Midlands. The FA Cup link itself is by name and region (no page prints Greenhalgh's FA Cup entries): probable."
   },
   {
     "id": "ironbridge",
@@ -70022,9 +70024,10 @@
     "name": "Mansfield Greenhalgh's",
     "country": "england",
     "sources": [
-      "https://www.rsssf.org/tablese/engmidlandhist.html"
+      "https://www.rsssf.org/tablese/engmidlandhist.html",
+      "https://en.wikipedia.org/wiki/Greenhalgh%27s_F.C."
     ],
-    "notes": "R-433: Mansfield, Nottinghamshire. RSSSF prints 'Mansfield Greenhaigh's' with the note '(Greenhalgh's ?)'; 1893-94 Midland League, 9th of 11 (noted 'merge'). RSSSF note (b): 'Mansfield Town FC and Mansfield Greenhaigh's merged to form Mansfield Town FC from 1894-95 onward'. See `mansfield-town-1890s`. Confidence: placeholder. Founding year, ground, colours not printed."
+    "notes": "R-433: Mansfield, Nottinghamshire. RSSSF prints 'Mansfield Greenhaigh's' with the note '(Greenhalgh's ?)'; 1893-94 Midland League, 9th of 11 (noted 'merge'). RSSSF note (b): 'Mansfield Town FC and Mansfield Greenhaigh's merged to form Mansfield Town FC from 1894-95 onward'. See `mansfield-town-1890s`. Confidence: placeholder. Founding year, ground, colours not printed. | R-445: same club as `greenhalghs` (see there); Wikipedia Greenhalgh's F.C. prints 5th of 11 in the 1893-94 Midland League, RSSSF 9th of 11 - the table position conflicts and is left as printed in each source."
   },
   {
     "id": "mansfield-town-1890s",

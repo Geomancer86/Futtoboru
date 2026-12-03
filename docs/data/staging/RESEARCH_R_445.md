@@ -31,3 +31,14 @@ Pages read through the fetch tool (Wikipedia articles, Wikidata, londonhearts.co
 ## Gaps and next
 - englandstats.com and the Welsh Soccer Archive were not tried (Wikipedia/Wikidata decided every certain pair); the Wolves 1894-95 season page was a 404. No birth was changed on a secondary site alone.
 - Next: Wolves 1894-95 results (Black); Preston 1893-95 squad page (Russell 1865-3); an Arbroath 1900-02 page (Willocks).
+
+## Fold (R-445, 2026-12-03)
+- `incoming/R-445/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 8 new, 0 identical, 5 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/dedupe.json: `('dedupe', 'seth-powell-1862', 'seth-powell-1861', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'robert-roberts-1866', 'robert-roberts-crewe-alexandra-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'bob-roberts-1864', 'robert-roberts-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'robert-smillie-1866', 'robert-smellie-walsall-1865', None)` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/dedupe.json: `('dedupe', 'david-willocks-1865', 'david-willocks-1865-2', None)` differs from the top-level record (top-level kept, sources/notes merged)

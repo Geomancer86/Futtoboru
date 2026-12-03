@@ -421,23 +421,6 @@
     "notes": "national-football-teams.com 1889/90 squad."
   },
   {
-    "id": "david-black-1870",
-    "firstName": "David",
-    "lastName": "Black",
-    "born": "1870-01-22",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.national-football-teams.com/club/712/1889/Grimsby_Town.html",
-      "https://www.national-football-teams.com/club/712/1890/Grimsby_Town.html",
-      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18890309.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
-    ],
-    "notes": "national-football-teams.com 1889/90 squad. | R-11: Scotland caps in the 1888-92 Home Championship (1): 9 Mar 1889 v Ireland (7-0, Glasgow). Debut for Scotland on 9 Mar 1889."
-  },
-  {
     "id": "sammy-holmes-1865",
     "firstName": "Sammy",
     "lastName": "Holmes",
@@ -902,19 +885,6 @@
       "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
     ],
     "notes": "Named on the season page; no birth year found, estimated."
-  },
-  {
-    "id": "james-weir-1865",
-    "firstName": "James",
-    "lastName": "Weir",
-    "born": "1865-01-10",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season",
-      "https://en.wikipedia.org/wiki/John_Weir_(footballer)"
-    ],
-    "notes": "Named on the season page; no birth year found, estimated. Born Crossmyloof, Glasgow. Resolves the unsure pair in RESEARCH_1889-90: the man is John Weir (Everton 1887-90, 19 apps; arm broken in 1889-90), so first name James is probably wrong. Identity is probable, not certain. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated."
   },
   {
     "id": "james-pittaway-1865",
@@ -2344,9 +2314,10 @@
     "country": "wales",
     "confidence": "unverified",
     "sources": [
-      "https://www.national-football-teams.com/club/699/1890/West_Bromwich_Albion.html"
+      "https://www.national-football-teams.com/club/699/1890/West_Bromwich_Albion.html",
+      "https://en.wikipedia.org/wiki/Robert_Roberts_(footballer,_born_1865)"
     ],
-    "notes": "national-football-teams.com club-season page (birth date, land of origin)."
+    "notes": "national-football-teams.com club-season page (birth date, land of origin). Merged duplicate robert-roberts-crewe-alexandra-1865. R-424: Wikipedia \"Robert Roberts (footballer, born 1865)\": Welsh outside-left born 1865 in Rhosllannerchrugog, Crewe Alexandra 1892-94 (38 league apps, 17 goals over two seasons; no per-season split), retired summer 1894, died 1 Oct 1945 in Crewe; 2 Wales caps (1891, 1893). Club-suffixed id: staged robert-roberts-1866 (WBA 1891, wales, born 1866-08-06 from national-football-teams.com) may be the same man but the birth years differ, so not merged."
   },
   {
     "id": "david-haddow-1867",
@@ -2510,9 +2481,10 @@
       "https://www.londonhearts.com/scotland/games/18900329.html",
       "https://www.londonhearts.com/scotland/games/18910404.html",
       "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.wikidata.org/wiki/Q10514084"
     ],
-    "notes": "national-football-teams.com club-season page (birth date, land of origin). | R-11: Scotland caps in the 1888-92 Home Championship (2): 29 Mar 1890 v Ireland (4-1, Belfast); 4 Apr 1891 v England (1-2, Blackburn). Debut for Scotland on 29 Mar 1890."
+    "notes": "national-football-teams.com club-season page (birth date, land of origin). | R-11: Scotland caps in the 1888-92 Home Championship (2): 29 Mar 1890 v Ireland (4-1, Belfast); 4 Apr 1891 v England (1-2, Blackburn). Debut for Scotland on 29 Mar 1890. Merged duplicate john-mcpherson-1867-2. R-405: Wikidata P54 member-of statement places him at nottingham-forest with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label."
   },
   {
     "id": "david-mitchell-1866",
@@ -15757,19 +15729,6 @@
     "notes": "Debutant 1892-93 (no position given); Aston Villa 1892-93. No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name. Named as a 1892-93 debutant on the Wikipedia season page (no appearances given)."
   },
   {
-    "id": "davie-russell-1865",
-    "firstName": "Davie",
-    "lastName": "Russell",
-    "born": "1862",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Ardwick_A.F.C._season",
-      "https://en.wikipedia.org/wiki/David_Russell_(Scottish_footballer)"
-    ],
-    "notes": "Defender; Ardwick 1892-93 (19 apps). No birth year found, so 1865 is an estimate (placeholder). Not staged davie-russell-1871 (Hearts): identity unchecked."
-  },
-  {
     "id": "edward-mettam-1865",
     "firstName": "Edward",
     "lastName": "Mettam",
@@ -16133,9 +16092,12 @@
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sunderland_A.F.C._season",
-      "https://en.wikipedia.org/wiki/James_Gillespie_(footballer)"
+      "https://en.wikipedia.org/wiki/James_Gillespie_(footballer)",
+      "https://londonhearts.com/scores/games/189711131.html",
+      "https://londonhearts.com/scores/games/189712111.html",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
     ],
-    "notes": "Outside right; Sunderland 1892-93 (26 apps). No birth year found, so 1865 is an estimate (placeholder). Not the same man as John Gillespie (separate squad row)."
+    "notes": "Outside right; Sunderland 1892-93 (26 apps). No birth year found, so 1865 is an estimate (placeholder). Not the same man as John Gillespie (separate squad row). Merged duplicate james-gillespie-1865-2. R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: james-gillespie-1865. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 19 Mar 1898 v Wales (Fir Park) for Third Lanark."
   },
   {
     "id": "james-gresham-1865",
@@ -16592,18 +16554,6 @@
       "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
     ],
     "notes": "Half back; Lincoln City 1892-93 (2 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name."
-  },
-  {
-    "id": "robert-roberts-1865-2",
-    "firstName": "Robert",
-    "lastName": "Roberts",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
-    ],
-    "notes": "Half back; Lincoln City 1892-93 (17 apps). No birth year found, so 1865 is an estimate (placeholder). Nationality not given by the source, guessed from the name. Not staged robert-roberts-1866 (WBA, Wales): identity unchecked."
   },
   {
     "id": "robert-thompson-1865",
@@ -29993,21 +29943,6 @@
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
   {
-    "id": "james-gillespie-1865-2",
-    "firstName": "James",
-    "lastName": "Gillespie",
-    "born": "1870",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://londonhearts.com/scores/games/189711131.html",
-      "https://londonhearts.com/scores/games/189712111.html",
-      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/James_Gillespie_(footballer)"
-    ],
-    "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from same-name men staged at other clubs, never merged by name alone: james-gillespie-1865. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 19 Mar 1898 v Wales (Fir Park) for Third Lanark."
-  },
-  {
     "id": "herbert-ernest-banks-1865",
     "firstName": "Herbert Ernest",
     "lastName": "Banks",
@@ -39511,15 +39446,21 @@
     "id": "david-black-1865-2",
     "firstName": "David",
     "lastName": "Black",
-    "born": "1868-03-22",
+    "born": "1868-03-29",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1895%E2%80%9396_Port_Vale_F.C._season",
       "https://www.wikidata.org/wiki/Q10449393",
-      "https://en.wikipedia.org/wiki/David_Black_(footballer,_born_1868)"
+      "https://en.wikipedia.org/wiki/David_Black_(footballer,_born_1868)",
+      "https://www.national-football-teams.com/club/712/1889/Grimsby_Town.html",
+      "https://www.national-football-teams.com/club/712/1890/Grimsby_Town.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/18890309.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html"
     ],
-    "notes": "R-60: name as printed on the 1895-96 Port Vale season page; one man at Burslem Port Vale and Wolves 1895-96 (the Vale page lists him as leaving during the season); not matched to staged david-black-1870 (that record rests on national-football-teams.com) or david-black-1865 (Hearts)."
+    "notes": "R-60: name as printed on the 1895-96 Port Vale season page; one man at Burslem Port Vale and Wolves 1895-96 (the Vale page lists him as leaving during the season); not matched to staged david-black-1870 (that record rests on national-football-teams.com) or david-black-1865 (Hearts). Merged duplicate david-black-1870. national-football-teams.com 1889/90 squad. | R-11: Scotland caps in the 1888-92 Home Championship (1): 9 Mar 1889 v Ireland (7-0, Glasgow). Debut for Scotland on 9 Mar 1889."
   },
   {
     "id": "joseph-sandham-1865",
@@ -438952,30 +438893,6 @@
     "notes": "RS-SQ93: name, birth date and nationality as printed on the national-football-teams.com 1892/93 page of the club (secondary, to be checked)."
   },
   {
-    "id": "seth-powell-1861",
-    "firstName": "Seth",
-    "lastName": "Powell",
-    "born": "1861-11-30",
-    "country": "wales",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.national-football-teams.com/club/16071/1892_1/Burton_Swifts.html"
-    ],
-    "notes": "RS-SQ93: name, birth date and nationality as printed on the national-football-teams.com 1892/93 page of the club (secondary, to be checked)."
-  },
-  {
-    "id": "teddy-brayshaw-1863",
-    "firstName": "Teddy",
-    "lastName": "Brayshaw",
-    "born": "1863-10-06",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.national-football-teams.com/club/712/1892_1/Grimsby_Town.html"
-    ],
-    "notes": "RS-SQ93: name, birth date and nationality as printed on the national-football-teams.com 1892/93 page of the club (secondary, to be checked)."
-  },
-  {
     "id": "jack-yates-1861",
     "firstName": "Jack",
     "lastName": "Yates",
@@ -454402,18 +454319,6 @@
     "notes": "R-405: Wikidata P54 member-of statement places him at aston-villa with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label."
   },
   {
-    "id": "john-mcpherson-1867-2",
-    "firstName": "John",
-    "lastName": "McPherson",
-    "born": "1867-02-28",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q10514084"
-    ],
-    "notes": "R-405: Wikidata P54 member-of statement places him at nottingham-forest with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label."
-  },
-  {
     "id": "arthur-littleford-1868",
     "firstName": "Arthur",
     "lastName": "Littleford",
@@ -456325,14 +456230,15 @@
     "id": "david-russell-1862",
     "firstName": "David",
     "lastName": "Russell",
-    "born": "1862-01-01",
-    "country": "england",
+    "born": "1863-07-06",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/David_Russell_(Scottish_footballer)",
-      "https://query.wikidata.org/"
+      "https://query.wikidata.org/",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Ardwick_A.F.C._season"
     ],
-    "notes": "R-409: Wikidata P54 span notts-county 1895-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article David_Russell_(Scottish_footballer))."
+    "notes": "R-409: Wikidata P54 span notts-county 1895-1896 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article David_Russell_(Scottish_footballer)). Merged duplicate davie-russell-1865. Defender; Ardwick 1892-93 (19 apps). No birth year found, so 1865 is an estimate (placeholder). Not staged davie-russell-1871 (Hearts): identity unchecked."
   },
   {
     "id": "david-skea-1871",
@@ -458049,19 +457955,6 @@
     "notes": "R-420: printed with his full name in the walsall line-up of the Liverpool 1893-94 Second Division match(es) of 11 Nov 1893 (lfchistory.net, free). No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Not merged with joseph-obrien-1865 (Aberdeen) or joe-obrien-1875."
   },
   {
-    "id": "robert-smellie-walsall-1865",
-    "firstName": "Robert",
-    "lastName": "Smellie",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.lfchistory.net/games/4458",
-      "https://www.lfchistory.net/games/4484"
-    ],
-    "notes": "R-420: printed with his full name in the walsall line-up of the Liverpool 1893-94 Second Division match(es) of 11 Nov 1893, 9 Dec 1893 (lfchistory.net, free). No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Not merged with robert-smellie-1867 (Queen's Park/Sunderland): no page read places him at Walsall."
-  },
-  {
     "id": "james-graham-grimsby-town-1865",
     "firstName": "James",
     "lastName": "Graham",
@@ -458566,18 +458459,6 @@
     "notes": "R-424: Wikipedia \"Tommy Tierney\" (Thomas Timothy Tierney, born 1875 in Chester): Northwich Victoria 1893-94 (4 league apps, 1 goal), then Chorley, Blackburn Rovers 1895-97. Year of birth only."
   },
   {
-    "id": "robert-roberts-crewe-alexandra-1865",
-    "firstName": "Robert",
-    "lastName": "Roberts",
-    "born": "1865",
-    "country": "wales",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Robert_Roberts_(footballer,_born_1865)"
-    ],
-    "notes": "R-424: Wikipedia \"Robert Roberts (footballer, born 1865)\": Welsh outside-left born 1865 in Rhosllannerchrugog, Crewe Alexandra 1892-94 (38 league apps, 17 goals over two seasons; no per-season split), retired summer 1894, died 1 Oct 1945 in Crewe; 2 Wales caps (1891, 1893). Club-suffixed id: staged robert-roberts-1866 (WBA 1891, wales, born 1866-08-06 from national-football-teams.com) may be the same man but the birth years differ, so not merged."
-  },
-  {
     "id": "james-stothert-lincoln-city-1865",
     "firstName": "James",
     "lastName": "Stothert",
@@ -458864,9 +458745,11 @@
     "country": "scotland",
     "confidence": "verified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Robert_Smillie_(footballer)"
+      "https://en.wikipedia.org/wiki/Robert_Smillie_(footballer)",
+      "https://www.lfchistory.net/games/4458",
+      "https://www.lfchistory.net/games/4484"
     ],
-    "notes": "R-437: Wikipedia: born 9 November 1866 Annbank, left back, Sunderland 1892-93 (22 League apps), Walsall Town Swifts 1893-94 (14 apps); often confused with Bob Smellie of Queen's Park (two men: reports have them playing for different clubs on the same day). Spelled Smellie in some staged sources (Sunderland 1892-93 squad, Walsall line-ups on lfchistory.net)."
+    "notes": "R-437: Wikipedia: born 9 November 1866 Annbank, left back, Sunderland 1892-93 (22 League apps), Walsall Town Swifts 1893-94 (14 apps); often confused with Bob Smellie of Queen's Park (two men: reports have them playing for different clubs on the same day). Spelled Smellie in some staged sources (Sunderland 1892-93 squad, Walsall line-ups on lfchistory.net). Merged duplicate robert-smellie-walsall-1865. R-420: printed with his full name in the walsall line-up of the Liverpool 1893-94 Second Division match(es) of 11 Nov 1893, 9 Dec 1893 (lfchistory.net, free). No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Not merged with robert-smellie-1867 (Queen's Park/Sunderland): no page read places him at Walsall."
   },
   {
     "id": "reuben-crowther-1865",

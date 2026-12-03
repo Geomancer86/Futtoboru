@@ -371,7 +371,7 @@
       "alex-higgins-1863",
       "alexander-barbour-1862",
       "arthur-shaw-1865",
-      "john-mcpherson-1867-2",
+      "john-mcpherson-1863",
       "tom-mcinnes-1873",
       "john-brodie-nottingham-forest-1865",
       "william-smith-1868"
@@ -902,7 +902,7 @@
       "walter-cartwright-crewe-alexandra-1865",
       "james-peake-crewe-alexandra-1865",
       "john-jones-crewe-alexandra-1865",
-      "robert-roberts-crewe-alexandra-1865"
+      "robert-roberts-1866"
     ],
     "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-420: Crewe XIs of Liverpool v Crewe 28 Dec 1893 and 24 Mar 1894 (lfchistory.net 4466, 4478), full names only; initials (E Hickton, J Burrows, S Barnett, A Hall, R Roberts, D McDonald, A Bayman, JB Sproston, J Woolfe, IB Sandham) skipped. R-424: Robert Roberts (Wikipedia: Crewe 1892-94, 38 league apps over the two seasons). Source: https://en.wikipedia.org/wiki/Robert_Roberts_(footballer,_born_1865)"
   },
@@ -934,7 +934,7 @@
     "club": "ardwick",
     "players": [
       "bob-milarvie-1864",
-      "davie-russell-1865",
+      "david-russell-1862",
       "james-cairns-1872",
       "joe-davies-1870",
       "john-mcvicker-1868",
@@ -943,7 +943,6 @@
       "walter-bowman-1865",
       "william-egan-1872",
       "wilmot-turner-1865",
-      "david-russell-1862",
       "hugh-morris-1865",
       "william-douglas-1865",
       "fred-steele-1865",
@@ -999,13 +998,12 @@
       "joe-lofthouse-1864",
       "tom-bayley-1868",
       "tom-hawkins-1865",
-      "robert-smellie-walsall-1865",
+      "robert-smillie-1866",
       "norman-forsyth-1865",
       "sammy-holmes-1865",
       "walter-mcwhinnie-1865",
       "joe-obrien-walsall-1865",
-      "billy-dunn-1865",
-      "robert-smillie-1866"
+      "billy-dunn-1865"
     ],
     "notes": "R-405 (PACK A, start season 1893-94): men a Wikidata P54 statement (query.wikidata.org, full statements, start year <= 1893 and end year >= 1894 or open) places at the club; spans are year-level, so a man may have left or joined within the 1893 or 1894 calendar year. Not a full squad. Each man's Wikidata item is in his people record. R-409: men whose Wikidata P54 span for this club covers 1893-94 and who have an English Wikipedia article (year-resolution spans, unverified; not a full squad, no appearance data). Sources: https://query.wikidata.org/ and each man's article. R-420: Walsall XIs of Liverpool v Walsall 11 Nov and 9 Dec 1893 (lfchistory.net 4458, 4484), full names only; Billy Dunn reuses billy-dunn-1865 (Wikidata span Walsall 1893). R-437: Robert Smillie (Walsall Town Swifts 1893-94, 14 apps, last appearance December 1893) added.",
     "moves": [
