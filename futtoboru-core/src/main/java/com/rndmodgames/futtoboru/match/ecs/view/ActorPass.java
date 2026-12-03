@@ -377,22 +377,38 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private void post(Batch batch, TextureRegion white, int k) {
         PitchGeometry p = view.pitch();
         ViewCamera cam = view.viewCamera();
-        double gx = postX(p, k);
-        double gy = postY(p, k);
-        double barTop = p.crossbarUndersideZ() + 2 * p.params().crossbarRadiusM();
-        float w = (float) Math.max(1, Math.round(2 * p.params().postRadiusM() * cam.scale(gy) * 1.5));
-        float x = (float) Math.round(cam.screenX(gx, gy) - w / 2);
-        float bottom = (float) Math.round(cam.screenY(gy, 0));
-        float top = (float) Math.round(cam.screenY(gy, barTop));
+        float[] post = postRect(cam, p, k);
+        float x = post[0];
+        float bottom = post[1];
+        float w = post[2];
+        float top = post[3];
         ViewColors.set(batch, FRAME_PAINT, 1f);
         batch.draw(white, x, bottom, w, top - bottom);
         if (k % 2 == 0) {
             // the near post carries the crossbar back to the far post's top
-            double fy = -gy;
-            float fx = (float) Math.round(cam.screenX(gx, fy) - w / 2);
-            float ftop = (float) Math.round(cam.screenY(fy, barTop));
-            line(batch, white, fx, ftop - 1, x, top - 1, w);
+            float[] far = postRect(cam, p, k + 1);
+            line(batch, white, far[0], far[3] - 1, x, top - 1, w);
         }
+    }
+
+    /**
+     * Screen rectangle of post {@code k} (headless, TOP-3): {@code {left x, bottom row, width, top row}} in art pixels;
+     * the post stands on the goal line at its own depth, up to the top of the crossbar. The foot row is the row that
+     * holds the foot point (floor, like the touchlines) and the post's column is the goal line's column at that row's
+     * depth, exactly as {@link PitchPass} draws the line there: rounding the foot to the nearest row put it up to one
+     * row deeper than the column it was drawn at, so on the slanted goal line both posts (and the bar) stood beside
+     * the chalk, behind the line (2 px in the wide view).
+     */
+    static float[] postRect(ViewCamera cam, PitchGeometry p, int k) {
+        double gx = postX(p, k);
+        double gy = postY(p, k);
+        double barTop = p.crossbarUndersideZ() + 2 * p.params().crossbarRadiusM();
+        float w = (float) Math.max(1, Math.round(2 * p.params().postRadiusM() * cam.scale(gy) * 1.5));
+        float bottom = (float) Math.floor(cam.screenY(gy, 0));
+        double footY = cam.groundYAtRow(bottom + 0.5);
+        float x = (float) Math.floor(cam.screenX(gx, footY) - w / 2f + 0.5f);
+        float top = (float) Math.round(cam.screenY(gy, barTop));
+        return new float[] { x, bottom, w, top };
     }
 
     /** A pixel line (Bresenham) of square dots {@code size} wide. */
