@@ -23,23 +23,23 @@ class ViewerBenchmarkTest {
     static final int FRAMES = 600;
 
     /**
-     * Mean draw calls per frame, per group (measured 5 / 2 / 34 / 1 and 42 in all, plus about 25 percent margin).
-     * Per pass, measured: Skyline, Pitch, Marks, Shadow, Buildings, Crowd, Crowd.Near, Fog 1 each, Touchline 6,
-     * ActorPass 28 (sprites alternate between the two kit sheets and the ball page in depth order); Interpolation,
+     * Mean draw calls per frame, per group (measured 6 / 2 / 2 / 2 and about 15 in all with the match atlas on one 4096 page, plus margin;
+     * VIEW-DRAWCALLS: on 2048 pages the actors' kit and head-overlay sheets sat on different pages and alternated, 52).
+     * Per pass, measured: Skyline, Pitch, Marks, Shadow, Buildings, Crowd, Crowd.Near, Fog 1 each, Touchline 1,
+     * ActorPass 1; Interpolation,
      * Camera, Label, Weather 0.
      */
     static final double CEILING_PITCH = 7;
     static final double CEILING_CROWD = 3;
-    static final double CEILING_ACTORS = 43;
+    static final double CEILING_ACTORS = 4;
     static final double CEILING_OVERLAYS = 2;
-    static final double CEILING_TOTAL = 55;
+    static final double CEILING_TOTAL = 22;
     /** per pass unless listed in {@link #passCeiling} */
     static final double CEILING_PASS = 2;
 
     static double passCeiling(String pass) {
         return switch (pass) {
-            case "ActorPass" -> 36;
-            case "TouchlinePass" -> 8;
+            case "ActorPass" -> 3;
             default -> CEILING_PASS;
         };
     }
