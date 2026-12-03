@@ -325002,5 +325002,17 @@
       "https://en.wikipedia.org/wiki/1921_German_football_championship"
     ],
     "notes": "PM split (age check): the BFC Vorwärts 90 man of 1920-21, kept apart from walter-probst-1865, whose birth (1918) R-281 set from the Austrian Walter Probst. Birth unknown — placeholder."
+  },
+  {
+    "id": "thomas-pendergast-1870",
+    "firstName": "Thomas",
+    "lastName": "Pendergast",
+    "born": "1870-01-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Pendergast_(footballer)"
+    ],
+    "notes": "RS-89: born Oswaldtwistle; inside left; Accrington 1889-92 (16 League apps, 6 goals in 1889-90). Not the Argentine j-pendergast-1865."
   }
 ]
