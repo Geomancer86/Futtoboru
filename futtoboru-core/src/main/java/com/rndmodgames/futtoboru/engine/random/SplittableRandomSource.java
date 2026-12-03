@@ -31,7 +31,7 @@ public final class SplittableRandomSource implements RandomSource {
     private static final long FNV_PRIME = 0x100000001b3L;
 
     /** SplitMix64 increment (the golden gamma of {@code SplittableRandom(long)}). */
-    private static final long GOLDEN_GAMMA = 0x9e3779b97f4a7c15L;
+    public static final long GOLDEN_GAMMA = 0x9e3779b97f4a7c15L;
 
     private final long seed;
     /** The SplitMix64 state, advanced by {@link #GOLDEN_GAMMA} per 64-bit draw. */
@@ -166,7 +166,8 @@ public final class SplittableRandomSource implements RandomSource {
         return hash;
     }
 
-    static long mix64(long z) {
+    /** The SplitMix64 finalizer: {@code nextLong()} is {@code mix64(state += GOLDEN_GAMMA)} (hot loops may inline it). */
+    public static long mix64(long z) {
         z = (z ^ (z >>> 30)) * 0xbf58476d1ce4e5b9L;
         z = (z ^ (z >>> 27)) * 0x94d049bb133111ebL;
         return z ^ (z >>> 31);

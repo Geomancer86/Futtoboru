@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.17";
+    public static final String ENGINE_VERSION = "ecs-0.19";
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -143,6 +143,10 @@ public final class EcsMatchEngine {
         /** F-16: these sides' AI talks are given by the engine itself at the break (headless AI matches). */
         private final java.util.Set<Team> autoTalks = java.util.EnumSet.noneOf(Team.class);
         private boolean talked;
+        /** A-14A: ticks with the ball dead (restart pending) and throw-ins awarded; read after each tick, never hashed. */
+        private long deadBallTicks;
+        private int throwIns;
+        private boolean wasDead;
         /** F-12b: the live count behind the watched stats panel (the result's stats come from the log, MD-02h). */
         private final com.rndmodgames.futtoboru.engine.report.MatchStats.Tally tally;
 
@@ -176,6 +180,18 @@ public final class EcsMatchEngine {
         /** E-23: the end the toss winner chose to defend. */
         public PitchEnd tossWinnerDefends() {
             return firstHalfEnds().endDefendedBy(tossWinner());
+        }
+
+        /** ECS-WIND: the air the ball flies through, m/s along x (toward EAST); 0 on a still day. */
+        public double windX() {
+            return s.world().engine().getSystem(com.rndmodgames.futtoboru.match.ecs.ball.BallSystem.class).physics()
+                    .windX();
+        }
+
+        /** ECS-WIND: the air the ball flies through, m/s along y; 0 on a still day or down the ground. */
+        public double windY() {
+            return s.world().engine().getSystem(com.rndmodgames.futtoboru.match.ecs.ball.BallSystem.class).physics()
+                    .windY();
         }
 
         /** The ends of the first half as the engine set them (valid before the first tick). */
@@ -271,6 +287,23 @@ public final class EcsMatchEngine {
             return tally;
         }
 
+        /** A-14A: ticks so far with the ball out of play or a restart pending (kick-offs and goal pauses included). */
+        public long deadBallTicks() {
+            return deadBallTicks;
+        }
+
+        /** A-14A: throw-ins awarded so far. */
+        public int throwIns() {
+            return throwIns;
+        }
+
+        /** A-14A: the tick profile's clock and how much of it the ball was dead, one line for logs and reports. */
+        public String tickStats() {
+            long t = s.world().tickCount();
+            return String.format(java.util.Locale.ROOT, "%s: %d ticks, %d dead-ball (%.1f %%)",
+                    TickProfile.of(s.world().params()), t, deadBallTicks, t == 0 ? 0.0 : 100.0 * deadBallTicks / t);
+        }
+
         /** The events so far (grows while the match is played). */
         public MatchEventLog events() {
             return s.events().log();
@@ -295,6 +328,14 @@ public final class EcsMatchEngine {
             s.events().afterTick();
             tally.afterTick();
             done++;
+            boolean dead = play.phase == PlayStateComponent.STOPPED;
+            if (dead) {
+                deadBallTicks++;
+                if (!wasDead && play.restartType() == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.THROW_IN) {
+                    throwIns++;
+                }
+            }
+            wasDead = dead;
             if (!autoTalks.isEmpty() && !talked && s.play().half == 2) {
                 talked = true;
                 for (Team t : autoTalks) {
@@ -340,11 +381,18 @@ public final class EcsMatchEngine {
         PitchGeometry pitch = new PitchGeometry(pitchParams);
         MatchWorld world = new MatchWorld(params, input.pitch(), rng);
         MatchSystems.installSimulation(world, pitch);
-        // E-23: the captains toss, from its own sub-stream so no other draw moves. The winner chooses ends (no wind or
-        // slope in the input to weigh, so the choice is a coin), the loser kicks off (1888 laws).
+        // E-23: the captains toss, from its own sub-stream so no other draw moves. The winner chooses ends, the loser
+        // kicks off (1888 laws). ECS-WIND: the toss the game drew (MATCH-04) names the winner and his choice; the end
+        // is then drawn on "toss:ends", and the wind blows toward the end he attacks first (WIND_FIRST) or his own
+        // (WIND_LATER). Without a drawn toss the engine's own coin decides as before.
         RandomSource tossRng = rng.fork("toss");
-        Team tossWinner = tossRng.nextBoolean() ? Team.HOME : Team.AWAY;
-        PitchEnd winnerDefends = tossRng.nextBoolean() ? PitchEnd.WEST : PitchEnd.EAST;
+        boolean coinWinner = tossRng.nextBoolean();
+        boolean coinEnd = tossRng.nextBoolean();
+        EcsMatchInput.Toss call = input.toss();
+        Team tossWinner = call != null ? call.winner() : coinWinner ? Team.HOME : Team.AWAY;
+        PitchEnd winnerDefends = (call != null ? rng.fork("toss:ends").nextBoolean() : coinEnd) ? PitchEnd.WEST
+                : PitchEnd.EAST;
+        windOver(world, input, call, winnerDefends, rng);
         Team kickingOff = tossWinner.other();
         MatchEnds ends = new MatchEnds(winnerDefends == PitchEnd.WEST ? tossWinner : kickingOff);
         BodySpawner.spawnTeams(world, pitch, input.home().sheet(), input.away().sheet(), kit, ends,
@@ -373,6 +421,31 @@ public final class EcsMatchEngine {
                 input.halfMinutes(), params.ballDryMassKg);
         events.logToss(tossWinner, winnerDefends);
         return new Setup(world, ballEntity, ball, play, teamOf, slotOf, events);
+    }
+
+    /**
+     * ECS-WIND: sets the air the ball flies through. Down the ground the toss gives its direction: toward the end the
+     * winner attacks in the first half when he took the wind first, toward his own end when he faced it first; with
+     * no such choice (a stub input) and across the ground the direction is drawn on {@code "wind"}. The speed is the
+     * input's times {@link PhysicsParams#windDriftShare}. A still day sets nothing.
+     */
+    private void windOver(MatchWorld world, EcsMatchInput input, EcsMatchInput.Toss call, PitchEnd winnerDefends,
+            RandomSource rng) {
+        EcsMatchInput.Wind wind = input.wind();
+        if (wind.calm() || params.windDriftShare <= 0) {
+            return;
+        }
+        double speed = wind.speedMs() * params.windDriftShare;
+        double sign;
+        if (!wind.across() && call != null && call.choice() == EcsMatchInput.Toss.Choice.WIND_FIRST) {
+            sign = winnerDefends.opposite().sign();
+        } else if (!wind.across() && call != null && call.choice() == EcsMatchInput.Toss.Choice.WIND_LATER) {
+            sign = winnerDefends.sign();
+        } else {
+            sign = rng.fork("wind").nextBoolean() ? 1 : -1;
+        }
+        world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.ball.BallSystem.class).physics()
+                .setWind(wind.across() ? 0.0 : sign * speed, wind.across() ? sign * speed : 0.0);
     }
 
     private static AiSetup.Side side(EcsMatchInput.Side s) {

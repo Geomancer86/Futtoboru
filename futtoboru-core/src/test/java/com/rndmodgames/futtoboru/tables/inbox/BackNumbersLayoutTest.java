@@ -238,6 +238,7 @@ class BackNumbersLayoutTest extends BaseTest {
                     assertFits(stage, screen, where + " " + p.id() + " open");
                     assertEveryButtonListens(screen, where + " " + p.id() + " open");
                     assertTokensApplied(page, p, where);
+                    assertReliability(screen, page, p, where);
                 }
 
                 // a number closes; the Newspaper tab brings the tray back
@@ -274,6 +275,33 @@ class BackNumbersLayoutTest extends BaseTest {
             }
         }
         assertTrue(sawHeading, where + " " + p.id());
+    }
+
+    /**
+     * PRESS-FIN (D46): the paper's reliability word, the reader's stars and a why, under its masthead and under the
+     * back-numbers head; the club keeps {@code ISSUES} numbers of each paper, so the stars are its narrowed judgement.
+     */
+    private void assertReliability(InboxScreenTable screen, Group page, Press.Paper p, String where) {
+        com.rndmodgames.futtoboru.engine.messages.PaperReliability.Reading r =
+                com.rndmodgames.futtoboru.engine.messages.PaperReliability.of(p);
+        Group row = page.findActor("paper-reliability-" + p.id());
+        assertNotNull(row, where + ": reliability under the masthead of " + p.id());
+        Label word = row.findActor("paper-reliability-word");
+        assertEquals(LanguageModLoader.getValue(r.wordKey()), word.getText().toString(), where + " " + p.id());
+        Label why = row.findActor("paper-reliability-why");
+        assertTrue(why.getText().toString().contains(LanguageModLoader.getValue(r.whyKeys().get(0))),
+                where + " " + p.id() + ": " + why.getText());
+        com.rndmodgames.futtoboru.tables.recruitment.StarRating stars = row.findActor("paper-reliability-stars");
+        assertEquals(com.rndmodgames.futtoboru.engine.messages.PaperReliability.judged(p,
+                com.rndmodgames.futtoboru.engine.messages.PaperReliability.numbersRead(world.game, press, p.id())),
+                stars.rating(), where + " " + p.id() + ": the reader's own stars");
+        // the back-numbers page names it too (two rows: the list head and the opened number)
+        int rows = 0;
+        for (Actor a : collect(screen, Actor.class)) {
+            rows += ("paper-reliability-" + p.id()).equals(a.getName()) ? 1 : 0;
+        }
+        assertEquals(2, rows, where + " " + p.id());
+        assertTrue(text(screen).contains(LanguageModLoader.getValue(r.wordKey())), where);
     }
 
     private static Actor find(Group root, String name) {

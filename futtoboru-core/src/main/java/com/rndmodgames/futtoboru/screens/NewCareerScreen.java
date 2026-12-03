@@ -42,12 +42,14 @@ import com.rndmodgames.futtoboru.system.newgame.NewManagerForm;
 import com.rndmodgames.futtoboru.system.newgame.ResearchDepth;
 import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
+import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.shell.Motion;
+import com.rndmodgames.futtoboru.ui.shell.ShellChoice;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -111,6 +113,10 @@ public class NewCareerScreen implements Screen {
 
     // NG-WORLD (DIV-02): the world seed (kept across rebuilds): the drawn one by default, rolled or typed
     private final VisTextField seedField = new VisTextField();
+    // SET-PRESET: the Realism preset dial, its why line and the inflation row it governs (rebuilt with the step)
+    private ShellChoice presetChoice;
+    private Label presetWhy;
+    private ShellChoice inflationChoice;
     /** the seed shown without a hand typing it: the one the session drew, then each roll of the dice */
     private long untypedSeed;
 
@@ -161,6 +167,9 @@ public class NewCareerScreen implements Screen {
         seedField.setName("seed-field");
         choices.seed(untypedSeed).seedTyped(false);
         seedField.addListener(changed(() -> seedEdited(seedField.getText())));
+        // SET-PRESET (D48): a new career starts on Historical, with the rows it sets
+        choices.preset(RealismPreset.DEFAULT);
+        RealismPreset.DEFAULT.apply();
 
         // Esc = Back, Enter = Next (not while a dialog is open: it has its own keys)
         stage.addListener(new InputListener() {
@@ -518,16 +527,30 @@ public class NewCareerScreen implements Screen {
             grid.addActor(card);
         }
         content.add(grid).growX().left().row();
+        // SET-PRESET: the Realism preset dial sets the world options below it; a hand change turns it to Custom
+        content.add(caption("newgame_preset")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
+        RealismPreset[] presets = RealismPreset.values();
+        String[] presetLabels = new String[presets.length];
+        for (int i = 0; i < presets.length; i++) {
+            presetLabels[i] = text(presets[i].labelKey());
+        }
+        presetChoice = skin.segmented(presetLabels, choices.preset().ordinal(), this::pickPreset);
+        presetChoice.setName("preset-dial");
+        content.add(presetChoice).left().row();
+        presetWhy = new Label(text(choices.preset().whyKey()), skin.smallDimStyle);
+        presetWhy.setName("preset-why");
+        presetWhy.setWrap(true);
+        shareWidth(content.add(presetWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
         // CRAM-INFLATION: money and inflation, a world option fixed at New Game
         content.add(caption("inflation")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         String[] modes = new String[Inflation.MODES.length];
         for (int i = 0; i < modes.length; i++) {
             modes[i] = text(Inflation.labelKey(Inflation.MODES[i]));
         }
-        content.add(skin.segmented(modes, java.util.Arrays.asList(Inflation.MODES).indexOf(Inflation.selectedId()), i -> {
-            Inflation.select(Inflation.MODES[i]);
-            refresh();
-        })).left().row();
+        inflationChoice = skin.segmented(modes, java.util.Arrays.asList(Inflation.MODES).indexOf(Inflation.selectedId()),
+                this::pickInflation);
+        inflationChoice.setName("inflation-choice");
+        content.add(inflationChoice).left().row();
         Label inflationHint = new Label(text("inflation_hint"), skin.smallDimStyle);
         inflationHint.setWrap(true);
         shareWidth(content.add(inflationHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
@@ -544,6 +567,36 @@ public class NewCareerScreen implements Screen {
         Label seedHint = new Label(text("newcareer_seed_hint"), skin.smallDimStyle);
         seedHint.setWrap(true);
         shareWidth(content.add(seedHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+    }
+
+    /** SET-PRESET: a preset picked on the dial sets the rows it governs (Custom keeps them) and shows its why line */
+    void pickPreset(int index) {
+        RealismPreset preset = RealismPreset.values()[index];
+        choices.preset(preset);
+        preset.apply();
+        if (inflationChoice != null) {
+            inflationChoice.select(java.util.Arrays.asList(Inflation.MODES).indexOf(Inflation.selectedId()));
+        }
+        showPreset();
+    }
+
+    /** SET-PRESET: the inflation row changed by hand: the dial turns to Custom */
+    void pickInflation(int index) {
+        Inflation.select(Inflation.MODES[index]);
+        choices.preset(RealismPreset.afterHandChange());
+        showPreset();
+    }
+
+    private void showPreset() {
+        if (presetChoice != null) {
+            presetChoice.select(choices.preset().ordinal());
+        }
+        if (presetWhy != null) {
+            presetWhy.setText(text(choices.preset().whyKey()));
+        }
+        if (summary != null) {
+            refresh();
+        }
     }
 
     /** NG-WORLD: the dice: a fresh seed in the field (not a typed one: no badge) */
@@ -790,6 +843,13 @@ public class NewCareerScreen implements Screen {
         summaryRow("newcareer_sum_clubs", choices.countries().isEmpty() ? null
                 : LanguageModLoader.format("newcareer_clubs_players", builder.clubCount(choices.countries()),
                         builder.estimatePlayers(choices.countries())));
+        // SET-PRESET: a preset other than Historical is badged
+        if (choices.preset().nonDefault()) {
+            summaryRow("newgame_preset", text(choices.preset().labelKey()));
+            Label badge = new Label(text("newcareer_sum_badge_preset"), skin.smallAccentStyle);
+            badge.setName("preset-badge");
+            summary.add(badge).colspan(2).left().row();
+        }
         if (Inflation.nonDefault(Inflation.selectedId())) {
             summaryRow("inflation", text(Inflation.labelKey(Inflation.selectedId())));
             summary.add(new Label(text("newcareer_sum_badge_inflation"), skin.smallAccentStyle)).colspan(2).left().row();

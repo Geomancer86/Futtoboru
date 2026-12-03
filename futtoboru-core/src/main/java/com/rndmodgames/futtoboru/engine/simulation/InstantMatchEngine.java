@@ -43,6 +43,8 @@ import com.rndmodgames.futtoboru.match.ecs.Surface;
  * - MATCH-04: the captains toss ({@link MatchToss}, its own {@code "toss"} fork) and the winner chooses ends; a wind
  *   down the ground lifts the goals of the side with it at its back in each half and lowers the other's; heavy mud
  *   lowers both sides' goals and widens the form on the day a little, frost widens it more (placeholders, D30)
+ * - MATCH-05: from the 1891 laws ({@code rules.penaltyKick}) each half may bring each side a penalty kick, taken by
+ *   its penalty man against the other keeper ({@link PenaltyKicks}, its own {@code "penalties"} fork)
  *
  * @author Geomancer86
  */
@@ -130,6 +132,13 @@ public final class InstantMatchEngine implements MatchEngine {
         double firstShare = GoalMinutes.FIRST_HALF_SHARE;
         Half first = half(fixture, home, away, 0, HALF, firstShare, 0, 0, ground * wind(toss, 1, true),
                 ground * wind(toss, 1, false), random.fork("half:1"));
+        // MATCH-05: from the 1891 laws each half may bring a penalty kick, drawn on its own fork (nothing is drawn
+        // before the laws have it, so a match of 1888-89 is the same draw for draw)
+        RandomSource penalties = PenaltyKicks.inForce(fixture) ? random.fork("penalties") : null;
+        List<PenaltyKicks.Kick> kicks = new ArrayList<>();
+        if (penalties != null) {
+            first = penalties(first, home, away, 0, HALF, 0, 0, 0, 0, kicks, penalties);
+        }
         HalfTime state = new HalfTime(fixture, first.homeGoals, first.awayGoals, first.homeScorers, first.awayScorers,
                 hurtBy(fixture.homeInjuries(), HALF), hurtBy(fixture.awayInjuries(), HALF), home.condition,
                 away.condition);
@@ -150,6 +159,10 @@ public final class InstantMatchEngine implements MatchEngine {
         Half second = half(fixture, home2, away2, HALF, FULL_TIME, 1 - firstShare, first.homeGoals, first.awayGoals,
                 decisions.homeGoalFactor() * ground * wind(toss, 2, true),
                 decisions.awayGoalFactor() * ground * wind(toss, 2, false), random.fork("half:2"));
+        if (penalties != null) {
+            second = penalties(second, home2, away2, HALF, FULL_TIME, first.homeGoals, first.awayGoals,
+                    first.homeScorers.size(), first.awayScorers.size(), kicks, penalties);
+        }
 
         List<Long> homeScorers = new ArrayList<>(first.homeScorers);
         homeScorers.addAll(second.homeScorers);
@@ -159,7 +172,7 @@ public final class InstantMatchEngine implements MatchEngine {
                 homeScorers, awayScorers, List.of(), List.of(), null, null, null, null,
                 new MatchOutcome.HalfScore(first.homeGoals, first.awayGoals), decisions,
                 homeAfter != fixture.homeInjuries() ? homeAfter : null,
-                awayAfter != fixture.awayInjuries() ? awayAfter : null, null, toss);
+                awayAfter != fixture.awayInjuries() ? awayAfter : null, null, toss, kicks);
         return new Halves(state, outcome);
     }
 
@@ -292,6 +305,50 @@ public final class InstantMatchEngine implements MatchEngine {
         List<Long> homeScorers = scorers(home.sheet, home.club, home.injuries, to, homeGoals, random);
         List<Long> awayScorers = scorers(away.sheet, away.club, away.injuries, to, awayGoals, random);
         return new Half(homeGoals, awayGoals, homeScorers, awayScorers);
+    }
+
+    /**
+     * MATCH-05: a half with its penalty kicks: one chance each side (home first), a scored kick is one more goal for
+     * the side with its taker as the scorer, unless the side is at {@link #MAX_GOALS} (then no kick is given).
+     *
+     * @param homeBase the home side's goals before this half's scorers (the index of its first goal in the match)
+     */
+    private static Half penalties(Half half, Side home, Side away, int from, int to, int homeBefore, int awayBefore,
+            int homeBase, int awayBase, List<PenaltyKicks.Kick> kicks, RandomSource stream) {
+        List<Long> homeScorers = new ArrayList<>(half.homeScorers);
+        List<Long> awayScorers = new ArrayList<>(half.awayScorers);
+        int homeGoals = half.homeGoals + kick(true, home, away, to, from, homeBefore + half.homeGoals,
+                half.homeGoals, homeScorers, homeBase, kicks, stream);
+        int awayGoals = half.awayGoals + kick(false, away, home, to, from, awayBefore + half.awayGoals,
+                half.awayGoals, awayScorers, awayBase, kicks, stream);
+        return new Half(homeGoals, awayGoals, homeScorers, awayScorers);
+    }
+
+    /** One side's chance of a penalty kick in a half; the goals it adds (0 or 1). */
+    private static int kick(boolean home, Side side, Side other, int to, int from, int goalsSoFar, int halfGoals,
+            List<Long> scorers, int base, List<PenaltyKicks.Kick> kicks, RandomSource stream) {
+        PenaltyKicks.Kick k = PenaltyKicks.draw(home, side.sheet, canScore(side.club, side.injuries, to),
+                other.sheet, TeamSheets.squadById(other.club), from, to, stream);
+        if (k == null || goalsSoFar >= MAX_GOALS || scorers.size() != halfGoals) {
+            return 0;
+        }
+        if (k.result() != PenaltyKicks.Result.SCORED) {
+            kicks.add(k);
+            return 0;
+        }
+        scorers.add(k.takerId());
+        kicks.add(new PenaltyKicks.Kick(k.minute(), home, k.takerId(), k.result(), base + scorers.size() - 1));
+        return 1;
+    }
+
+    /** The side's men who can still score by the end of a half (not carried off for good, not taken off). */
+    private static Map<Long, Player> canScore(Club club, List<MatchInjury> injuries, int halfEnd) {
+        Map<Long, Player> squad = TeamSheets.squadById(club);
+        if (injuries != null && !injuries.isEmpty()) {
+            squad.values().removeIf(p -> p.getPerson() != null && injuries.stream().anyMatch(
+                    in -> HurtMen.offBy(in, halfEnd) && p.getPerson().getId().equals(in.getPersonId())));
+        }
+        return squad;
     }
 
     /** The men hurt by the minute {@code minute} (the state at the change of ends). */

@@ -46,6 +46,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.IndexActorSprites;
 import com.rndmodgames.futtoboru.match.ecs.view.LabelPass;
 import com.rndmodgames.futtoboru.match.ecs.view.MatchViewer;
 import com.rndmodgames.futtoboru.match.ecs.view.PitchArt;
+import com.rndmodgames.futtoboru.match.ecs.view.PostMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.PreMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.ReplayBuffer;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
@@ -130,6 +131,9 @@ public final class MatchWatchView {
     /** F-21: the pre-match scene (card, walk-out, toss), view only; shown again on "Watch again". */
     private final PreMatchScene intro;
     private PreMatchCard introCard;
+    /** ANIM-04: the full-time scene; set on the viewer when full time is seen, never before. */
+    private PostMatchScene outro;
+    private boolean outroStarted;
     private final VisLabel tossLine = new VisLabel();
     private final VisTable tossBox = new VisTable();
     private final VisTable lines = new VisTable();
@@ -150,6 +154,12 @@ public final class MatchWatchView {
     private StatsMode statsMode = StatsMode.LIVE;
     /** MD-02e: whether the match was paused before the live stats opened (closing them gives that back) */
     private boolean pausedBeforeStats;
+    /** D-11: the menu Esc opens (the match is paused behind it), its page, and the pause state to give back */
+    private final VisTable pauseMenu = new VisTable();
+    private PauseMenu.Page menuPage = PauseMenu.Page.MAIN;
+    private boolean pausedBeforeMenu;
+    /** C-14: view seconds of hold left after a goal (the picture stands still; the simulation is not touched) */
+    private double holdLeft;
     private final VisTextButton statsButton;
     /** MD-02b: cycles the name labels (key L) */
     private final VisTextButton labelsButton = new VisTextButton("");
@@ -246,6 +256,7 @@ public final class MatchWatchView {
                 : preferences.prefs.getString(key, null);
         Log.info(Log.UI_MATCH, "MatchWatchView", "picture quality " + MatchGraphics.apply(gfx, saved, glRenderer()));
         shakeAllowed = MatchGraphics.shakeAllowed(saved, ShellOptions.reducedMotion());
+        frame.juice().setStrength(shakeAllowed ? 1.0 : 0.0); // C-14: the one setting that scales the juice to 0
         frame.setPitch(pitch, PitchArt.Style.of1888(), fixture.matchKey().hashCode());
         // CROWD-MOMENTS: the same match always draws the same crowd; a cup final or semi-final ends in a pitch invasion
         frame.setCrowdSeed(fixture.matchKey().hashCode());
@@ -257,6 +268,26 @@ public final class MatchWatchView {
         IndexActorSprites sprites = new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, homeClub.getDataId(),
                 awayClub.getDataId());
         frame.setSprites(sprites);
+        // SPR-01: each man's look follows his player id (and age for grey hair), so he looks the same every match
+        sprites.setRoster(new com.rndmodgames.futtoboru.match.ecs.view.ActorSprites.Roster() {
+            private com.rndmodgames.futtoboru.data.Player man(int team, int slot) {
+                return MatchEvents.player(game.getCurrentGame(), match, MatchEvent.ref(team, slot));
+            }
+
+            @Override
+            public long id(int team, int slot) {
+                var p = man(team, slot);
+                return p == null || p.getId() == null ? 0 : p.getId();
+            }
+
+            @Override
+            public int age(int team, int slot) {
+                var p = man(team, slot);
+                return p == null || p.getPerson() == null || p.getPerson().getBirthDate() == null
+                        || match.getMatchDateTime() == null ? 0
+                        : Math.max(0, match.getMatchDateTime().getYear() - p.getPerson().getBirthDate().getYear());
+            }
+        });
         frame.setLabelMode(GameOptions.labelMode());
         // E-21i: the daylight grade from the kick-off; grounds store no place coordinates yet (northern England)
         frame.setDaylight(fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime(), Double.NaN,
@@ -268,6 +299,7 @@ public final class MatchWatchView {
         speed = preferences == null || preferences.prefs == null ? GameOptions.DEFAULT_WATCH_SPEED
                 : preferences.getWatchSpeed();
         viewer.setSpeed(speed);
+        frame.juice().setSpeed(speed);
         frame.viewCamera().setWide(MatchGraphics.WIDE.equals(MatchGraphics.camera(saved.apply(MatchGraphics.prefKey(MatchGraphics.CAMERA)))));
         int magnification = MatchGraphics.magnification(saved.apply(MatchGraphics.prefKey(MatchGraphics.PIXEL_SIZE)));
         if (magnification > 0) {
@@ -294,6 +326,7 @@ public final class MatchWatchView {
         buildMinuteCard();
         intro = buildIntro(game);
         statsPanel.setVisible(false);
+        pauseMenu.setVisible(false);
         frame.setNames(new ActorLabels.Names() {
             private final String[] surnames = new String[32];
             private final String[] positions = new String[32];
@@ -360,6 +393,9 @@ public final class MatchWatchView {
                 com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match), match.getVenue(),
                 id -> com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGroundByDataId(id),
                 homeClub.getStadium()));
+        scene.setStands(frame.stands()); // POLISH-01: walk out from the ground's own pavilion
+        outro = new PostMatchScene(frame.pitch());
+        outro.setStands(frame.stands()); // ANIM-04: and off through it at full time
         String[] homeXi = new String[11];
         String[] awayXi = new String[11];
         for (int k = 0; k < 11; k++) {
@@ -390,6 +426,32 @@ public final class MatchWatchView {
             intro.skip();
             Log.info(Log.UI_MATCH, "MatchWatchView", "pre-match scene skipped");
         }
+    }
+
+    /** ANIM-04: starts the full-time scene once, when the match is over and no replay is up; never after a skip. */
+    private void startOutroIfDue() {
+        if (outro == null || !outroDue(outroStarted, over(), skipping, viewer.replaying(), autoReplayTick >= 0)) {
+            return;
+        }
+        outroStarted = true;
+        viewer.setOutro(outro);
+    }
+
+    /** ANIM-04: the scene starts once, at full time only, not over a replay (or one about to start) and never after a skip. */
+    static boolean outroDue(boolean started, boolean over, boolean skipping, boolean replaying, boolean replayPending) {
+        return !started && over && !skipping && !replaying && !replayPending;
+    }
+
+    /** ANIM-04: ends the full-time scene now (Esc, SPACE, ENTER, a click, Skip). */
+    public void skipOutro() {
+        outroStarted = true;
+        if (outro != null) {
+            outro.skip();
+        }
+    }
+
+    public boolean outroActive() {
+        return outro != null && outroStarted && outro.active();
     }
 
     public boolean introActive() {
@@ -886,6 +948,7 @@ public final class MatchWatchView {
     public void setSpeed(double speed) {
         this.speed = speed;
         viewer.setSpeed(speed);
+        frame.juice().setSpeed(speed);
         if (speedButtons != null) {
             speedButtons.getButtons().get(speedIndex(speed)).setChecked(true);
         }
@@ -915,6 +978,9 @@ public final class MatchWatchView {
             return;
         }
         skipIntro();
+        pauseMenu.setVisible(false);
+        holdLeft = 0;
+        skipOutro();
         skipping = true;
         stopReplay();
         // MD-02d: no more clips; the pitch stays frozen while the rest is played
@@ -995,16 +1061,32 @@ public final class MatchWatchView {
                     skipIntro(); // a click anywhere off the buttons
                     return true;
                 }
+                if (outroActive()) {
+                    skipOutro();
+                    return true;
+                }
                 return false;
             }
 
             @Override
             public boolean keyDown(int keycode) {
+                if (outroActive() && (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER
+                        || keycode == Input.Keys.ESCAPE)) {
+                    skipOutro();
+                    return true;
+                }
                 if (over()) {
                     return false;
                 }
                 if (intro.active() && (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER)) {
                     skipIntro();
+                    return true;
+                }
+                if (pauseMenu.isVisible()) {
+                    String id = PauseMenu.idForKey(menuPage, keycode);
+                    if (id != null) {
+                        pressMenu(id);
+                    }
                     return true;
                 }
                 if (statsPanel.isVisible()) {
@@ -1046,7 +1128,11 @@ public final class MatchWatchView {
                         stopReplay();
                         return true;
                     }
-                    skip();
+                    if (intro.active()) {
+                        skipIntro();
+                        return true;
+                    }
+                    openPauseMenu();
                     return true;
                 default:
                     return false;
@@ -1099,7 +1185,12 @@ public final class MatchWatchView {
             drawViewer(viewerFrameSeconds(true, delta));
             viewer.setPaused(wasPaused);
         } else {
+            startOutroIfDue();
             boolean frozen = advancePlayback(delta); // MD-02d: between clips the world runs ahead, not drawn
+            if (!frozen && holdLeft > 0 && !viewer.paused()) { // C-14: the hold on a goal, view clock only
+                holdLeft -= delta;
+                frozen = true;
+            }
             if (autoReplayTick >= 0 && !viewer.replaying() && playback.phase() == ClipPlayback.Phase.LIVE
                     && (live.world().tickCount() >= autoReplayTick || live.finished())) {
                 autoReplayTick = -1;
@@ -1131,6 +1222,7 @@ public final class MatchWatchView {
         layoutMinuteCard();
         layoutIntro();
         layoutStats();
+        layoutPauseMenu();
         layoutScoreboard();
         layoutPanels(delta);
         dressDock();
@@ -1227,6 +1319,7 @@ public final class MatchWatchView {
             MatchEvent e = log.get(eventsRead);
             feedOrders(e.tick());
             added = print(voices.upTo(e.tick())) || added;
+            holdLeft = Math.max(holdLeft, frame.juice().onEvent(e, frame.viewSeconds(), frame.shake()));
             if (frame.moment().onEvent(e, frame.viewSeconds(), shakeAllowed ? frame.shake() : null)) {
                 String who = e.ownGoal() ? null : surnameOf.apply(e.actor());
                 bannerSub.setText(who == null ? e.minute() + "'" : who + "  " + e.minute() + "'");
@@ -1480,6 +1573,105 @@ public final class MatchWatchView {
         } else {
             setPaused(statsMode == StatsMode.LIVE && pausedBeforeStats);
         }
+    }
+
+    /** D-11: Esc pauses the match and opens the menu; not before kick-off, while skipping or after full time. */
+    void openPauseMenu() {
+        if (pauseMenu.isVisible() || skipping || over() || intro.active() || statsPanel.isVisible()) {
+            return;
+        }
+        pausedBeforeMenu = viewer.paused();
+        setPaused(true);
+        menuPage = PauseMenu.Page.MAIN;
+        buildPauseMenu();
+        Log.info(Log.UI_MATCH, "MatchWatchView", "pause menu shown");
+    }
+
+    public boolean pauseMenuShown() {
+        return pauseMenu.isVisible();
+    }
+
+    /** a button of the menu (or its key) */
+    void pressMenu(String id) {
+        switch (id) {
+            case PauseMenu.RESUME:
+                pauseMenu.setVisible(false);
+                setPaused(pausedBeforeMenu);
+                return;
+            case PauseMenu.SKIP:
+                pauseMenu.setVisible(false);
+                skip();
+                return;
+            case PauseMenu.SETTINGS:
+                menuPage = PauseMenu.Page.SETTINGS;
+                break;
+            case PauseMenu.BACK:
+                menuPage = PauseMenu.Page.MAIN;
+                break;
+            case PauseMenu.NAMES:
+                cycleLabels();
+                break;
+            default:
+                double picked = PauseMenu.speedOf(id);
+                if (picked > 0) {
+                    setSpeed(picked);
+                }
+                break;
+        }
+        buildPauseMenu();
+    }
+
+    private void buildPauseMenu() {
+        pauseMenu.clear();
+        pauseMenu.setBackground(tinted("ticker.paper"));
+        pauseMenu.pad(UiTheme.space("md"));
+        VisLabel title = new VisLabel(LanguageModLoader.getValue("watch_menu_title"));
+        title.setFontScale(UiTheme.fontScale("heading"));
+        title.setColor(UiTheme.color("ticker.ink"));
+        pauseMenu.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).row();
+        pauseMenu.add(title).center().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
+        pauseMenu.add(rule()).growX().height(UiTheme.size("ticker.rule")).padBottom(UiTheme.space("xs")).row();
+        for (PauseMenu.Row row : PauseMenu.rows(menuPage)) {
+            String words;
+            double rowSpeed = PauseMenu.speedOf(row.id());
+            if (row.labelKey() != null) {
+                words = LanguageModLoader.getValue(row.labelKey());
+            } else if (rowSpeed > 0) {
+                words = (int) rowSpeed + "x";
+            } else {
+                words = LanguageModLoader.getValue(labelsText(frame.labelMode()));
+            }
+            VisTextButton b = new VisTextButton(PauseMenu.buttonText(words, row.hint()));
+            if (rowSpeed > 0) {
+                b.setProgrammaticChangeEvents(false);
+                b.setChecked(rowSpeed == speed);
+            }
+            String id = row.id();
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    pressMenu(id);
+                }
+            });
+            pauseMenu.add(b).growX().minWidth(UiTheme.size("ticker.w") * 0.8f).padBottom(UiTheme.space("xs")).row();
+        }
+        if (pauseMenu.getStage() == null) {
+            stage.addActor(pauseMenu);
+        }
+        pauseMenu.setVisible(true);
+        pauseMenu.pack();
+    }
+
+    /** Keeps the menu centred over the pitch. */
+    private void layoutPauseMenu() {
+        if (!pauseMenu.isVisible()) {
+            return;
+        }
+        pauseMenu.pack();
+        float[] at = PauseMenu.position(stage.getViewport().getWorldWidth(), stage.getViewport().getWorldHeight(),
+                UiTheme.size("ticker.w"), pauseMenu.getWidth(), pauseMenu.getHeight());
+        pauseMenu.setPosition(at[0], at[1]);
+        pauseMenu.toFront();
     }
 
     /** Keeps the panel centred over the pitch (left of the ticker column). */

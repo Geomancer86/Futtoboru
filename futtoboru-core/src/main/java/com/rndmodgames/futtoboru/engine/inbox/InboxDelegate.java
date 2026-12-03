@@ -13,6 +13,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.StaffJudgement;
 import com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
@@ -36,6 +37,11 @@ import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
  * {@link ClubJudges#quality}) and <b>Friendly invitations</b> (the opponent's strength on a star scale). Only the
  * player's delegation is routed here this month; the existing AI paths ({@link FriendlyArranger}, recruitment AI) are
  * left as they are (brief; design §11.5).
+ *
+ * <p>DEL-01a adds <b>Discipline</b> ({@link DisciplineScorer}: a man's conduct, drink, missed training, weighed with an
+ * FA commission pending from DIS-02) and <b>Supporters' petitions</b> ({@link PetitionScorer}), both through the
+ * delegate's own eyes ({@link DelegateEyes}) so a poor judge picks worse. AI clubs get no such letters (DIS-01 and the
+ * petitions answer an AI club's case at once), so these two run for the player's desk only.
  */
 public final class InboxDelegate {
 
@@ -54,13 +60,29 @@ public final class InboxDelegate {
     static final double WIDEST = 6.0;
     static final double NARROWEST = 0.5;
 
-    private static final List<OptionScorer> SCORERS = List.of(new RecruitmentScorer(), new FriendlyScorer());
+    /** DEL-01a: discipline options (the three buttons of a discipline letter) */
+    public static final String OPT_PARDON = "pardon";
+    public static final String OPT_FINE = "fine";
+    public static final String OPT_LEAVE_OUT = "leave_out";
+    /** DEL-01a: supporters' petition options */
+    public static final String OPT_HEAR = "hear";
+    public static final String OPT_PROMISE = "promise";
+    public static final String OPT_STAND = "stand";
+
+    private static final List<OptionScorer> SCORERS = List.of(new RecruitmentScorer(), new FriendlyScorer(),
+            new DisciplineScorer(), new PetitionScorer());
 
     private InboxDelegate() {
     }
 
-    /** A delegate's pick: the option, its rating in words+stars from his view, and the bundle key of the "why" line. */
-    public record Choice(String optionId, PerceptionStars.Rating score, String whyKey) {
+    /**
+     * A delegate's pick: the option, its rating in words+stars from his view, the bundle key of the chosen option, and
+     * (DEL-01a) his one-line reason as a stored spec ({@link WhyLine}), null when the scorer gives none.
+     */
+    public record Choice(String optionId, PerceptionStars.Rating score, String whyKey, String why) {
+        public Choice(String optionId, PerceptionStars.Rating score, String whyKey) {
+            this(optionId, score, whyKey, null);
+        }
     }
 
     /** One category's scorer: enumerates the letter's options and rates each from the delegate's view (design §5). */
@@ -69,8 +91,12 @@ public final class InboxDelegate {
 
         Choice choose(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root);
 
-        /** Applies the chosen answer by the same engine call the human button makes (design §5 "Applying"). */
-        void apply(SaveGame game, Club club, Message letter, Choice choice, RandomSource root);
+        /**
+         * Applies the chosen answer by the same engine call the human button makes (design §5 "Applying").
+         * {@code messages} delivers the follow-up letter that call writes (null in tests: none is delivered).
+         */
+        void apply(SaveGame game, Club club, Message letter, Choice choice, RandomSource root,
+                MessageManager messages);
 
         /**
          * DELEG-02: the club this letter belongs to (whose secretary's desk it sits on), so one day step can route
@@ -135,12 +161,18 @@ public final class InboxDelegate {
      * @return his pick, or null when nothing could be done
      */
     public static Choice handleNow(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root) {
+        return handleNow(game, club, delegate, letter, root, null);
+    }
+
+    /** DEL-01a: as {@link #handleNow(SaveGame, Club, Observer, Message, RandomSource)}, delivering the follow-up. */
+    public static Choice handleNow(SaveGame game, Club club, Observer delegate, Message letter, RandomSource root,
+            MessageManager messages) {
         OptionScorer s = scorerFor(game, letter);
         if (s == null || delegate == null || club == null) {
             return null;
         }
         Choice c = s.choose(game, club, delegate, letter, root);
-        s.apply(game, club, letter, c, root);
+        s.apply(game, club, letter, c, root, messages);
         stamp(letter, delegate, c);
         letter.setIsRead(true);
         Log.info(Log.ENGINE_GAME, "InboxDelegate", delegate.name() + " (" + delegate.role() + ") answered \""
@@ -236,6 +268,12 @@ public final class InboxDelegate {
      * @return how many letters were auto-handled
      */
     public static int applyStandingPolicies(SaveGame game, LocalDate today, RandomSource root) {
+        return applyStandingPolicies(game, today, root, null);
+    }
+
+    /** DEL-01a: the day step with the game's {@link MessageManager}, so a delegated answer's follow-up arrives. */
+    public static int applyStandingPolicies(SaveGame game, LocalDate today, RandomSource root,
+            MessageManager messages) {
         if (game == null || today == null || game.getAllMessages() == null) {
             return 0;
         }
@@ -268,7 +306,7 @@ public final class InboxDelegate {
                             + "\" has no live delegate; left for the secretary");
                     continue;
                 }
-                handleNow(game, club, d, m, root);
+                handleNow(game, club, d, m, root, messages);
                 handled++;
             }
         }
@@ -359,6 +397,7 @@ public final class InboxDelegate {
         letter.setHandledByPersonId(personId);
         letter.setHandledByRole(roleOf(delegate));
         letter.setHandledChoiceKey(choice != null ? choice.whyKey() : null);
+        letter.setHandledWhy(choice != null ? choice.why() : null);
     }
 
     private static Long parseLong(String s) {
@@ -427,7 +466,8 @@ public final class InboxDelegate {
         }
 
         @Override
-        public void apply(SaveGame game, Club club, Message letter, Choice choice, RandomSource root) {
+        public void apply(SaveGame game, Club club, Message letter, Choice choice, RandomSource root,
+                MessageManager messages) {
             ClubJudges judges = ClubJudges.of(game, club, root);
             LocalDateTime now = game.getGameDate();
             for (ShortlistEntry e : Shortlists.ofLetter(game, letter.getId())) {
@@ -484,7 +524,8 @@ public final class InboxDelegate {
         }
 
         @Override
-        public void apply(SaveGame game, Club club, Message letter, Choice choice, RandomSource root) {
+        public void apply(SaveGame game, Club club, Message letter, Choice choice, RandomSource root,
+                MessageManager messages) {
             long matchId = ((Number) letter.getActionData()).longValue();
             // DELEG-02: settle for the invited club itself (the player's or an AI club's), not always the current club
             FriendlyArranger.answerInvitation(game, club, matchId, OPT_ACCEPT.equals(choice.optionId()));

@@ -66,7 +66,21 @@ public final class DelegationCatalog {
         return r != null ? r.str("default") : null;
     }
 
-    /** @return every delegation rule (December slice: the two live ones), in load order */
+    /**
+     * DEL-01a: a scorer's weight from its rule's {@code weights} object ({@code placeholder}, D30), or {@code def}
+     * when the data has no such rule or weight.
+     */
+    public static double weight(String ruleId, String name, double def) {
+        for (DataRecord r : rules()) {
+            if (ruleId.equals(r.id()) && r.has("weights")) {
+                com.badlogic.gdx.utils.JsonValue w = r.raw("weights");
+                return w != null && w.has(name) ? w.getDouble(name) : def;
+            }
+        }
+        return def;
+    }
+
+    /** @return every delegation rule (recruitment, friendlies, discipline, supporters' petitions), in load order */
     public static List<DataRecord> rules() {
         GameData data = DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null;
         if (data == null) {

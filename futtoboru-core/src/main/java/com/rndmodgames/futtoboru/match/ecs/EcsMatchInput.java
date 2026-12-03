@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.match.ecs;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
 import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.match.ecs.body.TeamSheet;
+import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 
 /**
  * Input of {@link EcsMatchEngine#play}. Stand-in for the V2 {@code MatchInput} (docs/design/MATCH_ENGINE_V2.md §3,
@@ -16,9 +17,59 @@ import com.rndmodgames.futtoboru.match.ecs.body.TeamSheet;
  * @param away           away side
  * @param neutral        played at a neutral ground (cup semi-final or final): no home advantage (E-20)
  * @param attendance     spectators expected (E-18: the crowd's density); 0 or less: {@link CrowdSystem#DEFAULT_ATTENDANCE}
+ * @param wind           ECS-WIND: the wind of the day ({@link Wind#CALM}: the ball flies as before it existed)
+ * @param toss           ECS-WIND: the toss the game drew (MATCH-04, {@code MatchToss}); null: the engine tosses its own
+ *                       coin (E-23)
  */
 public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballCarryShare, int halfMinutes, Side home,
-        Side away, boolean neutral, int attendance) {
+        Side away, boolean neutral, int attendance, Wind wind, Toss toss) {
+
+    /**
+     * ECS-WIND: the wind over the ground, constant through the match. Down the ground it blows along the pitch toward
+     * one goal (which one the toss decides, {@link Toss}); across it, toward one touchline.
+     *
+     * @param speedMs metres per second, 0 for a still day
+     * @param across  it blows across the ground (no end has it at its back)
+     */
+    public record Wind(double speedMs, boolean across) {
+
+        /** A still day. */
+        public static final Wind CALM = new Wind(0.0, false);
+
+        public Wind {
+            if (!(speedMs >= 0 && speedMs < 60)) {
+                throw new IllegalArgumentException("wind " + speedMs);
+            }
+        }
+
+        /** True on a still day. */
+        public boolean calm() {
+            return speedMs == 0;
+        }
+    }
+
+    /**
+     * ECS-WIND: the toss the game drew before kick-off: the winner, and whether he took the wind at his back first,
+     * faced it first, or chose his end for something else (sun, slope: the engine draws which end).
+     */
+    public record Toss(Team winner, Choice choice) {
+
+        /** What the winner chose. */
+        public enum Choice {
+            /** the wind at his men's backs in the first half */
+            WIND_FIRST,
+            /** against the wind first, to have it after the interval */
+            WIND_LATER,
+            /** an end for some other reason: the engine draws which */
+            OTHER
+        }
+
+        public Toss {
+            if (winner == null || choice == null) {
+                throw new IllegalArgumentException(winner + " " + choice);
+            }
+        }
+    }
 
     /** One side: its eleven in their shape and its style (E-15). */
     public record Side(TeamSheet sheet, TeamStyle style) {
@@ -42,6 +93,20 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
         if (!(ballCarryShare >= 0 && ballCarryShare <= 1) || halfMinutes < 0) {
             throw new IllegalArgumentException("carry " + ballCarryShare + ", half " + halfMinutes);
         }
+        if (wind == null) {
+            wind = Wind.CALM;
+        }
+    }
+
+    /** On a still day, the engine tossing its own coin (E-23). */
+    public EcsMatchInput(String matchKey, PitchConditions pitch, double ballCarryShare, int halfMinutes, Side home,
+            Side away, boolean neutral, int attendance) {
+        this(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, Wind.CALM, null);
+    }
+
+    /** ECS-WIND: the same match with this wind and toss. */
+    public EcsMatchInput withWind(Wind w, Toss t) {
+        return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, w, t);
     }
 
     /** With the default attendance. */

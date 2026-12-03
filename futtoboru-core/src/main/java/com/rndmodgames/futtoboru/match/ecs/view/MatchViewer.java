@@ -24,6 +24,7 @@ public final class MatchViewer {
     /** MD-02d: the replay follows the match speed (a lead-in clip) instead of normal speed (the goal replay) */
     private boolean replayAtMatchSpeed;
     private PreMatchScene intro;
+    private PostMatchScene outro;
 
     /** A viewer with the default clock and the shipped quality knobs. */
     public MatchViewer(MatchWorld world) {
@@ -78,6 +79,10 @@ public final class MatchViewer {
         if (introOn) {
             this.intro.advance(frameSeconds);
         }
+        boolean outroOn = outro != null && outro.active();
+        if (outroOn && replayClip == null) {
+            outro.advance(frameSeconds);
+        }
         if (replayClip != null && !paused) {
             replayAt += frameSeconds * (replayAtMatchSpeed ? clock.speed() : 1.0) / world.tickSeconds();
             if (replayAt >= replayClip.size() - 1) {
@@ -85,14 +90,14 @@ public final class MatchViewer {
             }
         }
         boolean replaying = replayClip != null;
-        int steps = paused || replaying || introOn ? 0 : clock.runFrame(frameSeconds, step);
+        int steps = paused || replaying || introOn || outroOn ? 0 : clock.runFrame(frameSeconds, step);
         interpolation.setReplay(replayClip, replayAt);
         frame.setPaused(paused);
         frame.setReplaying(replaying);
         frame.setMatchSpeed(clock.speed());
         frame.setWetness(world.pitch().wetness());
         frame.setSurface(world.pitch().surfaceAt(0, 0));
-        frame.begin(frameSeconds, paused || replaying || introOn ? 1.0 : clock.alpha(), world.tickCount());
+        frame.begin(frameSeconds, paused || replaying || introOn || outroOn ? 1.0 : clock.alpha(), world.tickCount());
         world.draw(frame);
         return steps;
     }
@@ -110,6 +115,21 @@ public final class MatchViewer {
 
     public PreMatchScene intro() {
         return intro;
+    }
+
+    /**
+     * ANIM-04: shows the full-time scene: no ticks run and the scene overrides the drawn positions of the players,
+     * officials and trainers until it ends or is skipped. It never touches the simulation or the replay buffer.
+     * {@code null} for none.
+     */
+    public void setOutro(PostMatchScene scene) {
+        this.outro = scene;
+        frame.setOutro(scene);
+        interpolation.setOutro(scene);
+    }
+
+    public PostMatchScene outro() {
+        return outro;
     }
 
     /** The poses of the last ~20 s of ticks run through this viewer. */

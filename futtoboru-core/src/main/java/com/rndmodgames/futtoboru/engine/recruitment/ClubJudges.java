@@ -38,10 +38,10 @@ public final class ClubJudges {
     public static final float PRACTICE_MINUTES = Perception.MATCH_MINUTES;
 
     /** the attributes of {@code ContractTerms.ability}: outfield men */
-    static final List<String> OUTFIELD = List.of("acceleration", "speed", "stamina", "strength", "passing", "kicking",
+    public static final List<String> OUTFIELD = List.of("acceleration", "speed", "stamina", "strength", "passing", "kicking",
             "dribbling", "tackling", "heading", "positioning", "teamwork", "determination");
     /** the attributes of {@code ContractTerms.ability}: goalkeepers */
-    static final List<String> KEEPER = List.of("shot_stopping", "area_control", "punching", "hand_to_hand",
+    public static final List<String> KEEPER = List.of("shot_stopping", "area_control", "punching", "hand_to_hand",
             "rushing_out", "area_positioning", "concentration", "courage");
 
     private final SaveGame game;

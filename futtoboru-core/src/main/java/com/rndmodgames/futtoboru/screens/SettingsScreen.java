@@ -32,6 +32,7 @@ import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
+import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
@@ -542,6 +543,10 @@ public class SettingsScreen implements Screen {
         String help = LanguageModLoader.format("settings_world_set", began);
         Map<String, String> world = current.getWorld();
 
+        // SET-PRESET: the Realism preset the world was made with
+        RealismPreset preset = WorldOptions.preset(current);
+        worldRow(pane, text("newgame_preset"), preset == null ? text("settings_world_unknown")
+                : text(preset.labelKey()), help);
         String year = world.get(WorldOptions.START_SEASON);
         worldRow(pane, text("newcareer_sum_season"),
                 year != null ? Season.label(Integer.parseInt(year)) : text("settings_world_unknown"), help);
@@ -615,7 +620,7 @@ public class SettingsScreen implements Screen {
         final VisSelectBox<Language> box = new VisSelectBox<>();
         box.setItems(LanguageModLoader.getAllAvailableLanguages());
         for (Language language : LanguageModLoader.getAllAvailableLanguages()) {
-            if (language.getId().equals(model.get(LANGUAGE))) {
+            if (language.getId().equalsIgnoreCase(model.get(LANGUAGE))) {
                 box.setSelected(language);
             }
         }
@@ -626,6 +631,16 @@ public class SettingsScreen implements Screen {
         }));
         row(pane, LANGUAGE, text("language"), box, text("language_help"));
         pane.getCell(box).width(UiTheme.size("settings.select.w"));
+        // MOD-01: where the player drops a language pack (the folder read at start)
+        if (LanguageModLoader.loadedFolder() != null) {
+            Label folder = new Label(LanguageModLoader.format("language_mods_folder",
+                    LanguageModLoader.loadedFolder().getPath()), skin.smallDimStyle);
+            folder.setWrap(true);
+            pane.add();
+            pane.add();
+            pane.add(folder).width(UiTheme.size("settings.help.w")).padBottom(UiTheme.space("sm"));
+            pane.row();
+        }
     }
 
     private void buildDeveloper(Table pane) {

@@ -860,6 +860,9 @@ public class FuttoboruGameEngine {
         // MOR-02: Mondays, a man long low in spirits asks for his release or says he will go home; men come back
         step("unrest", () -> com.rndmodgames.futtoboru.engine.morale.UnrestRequests.daily(gameInstance.getCurrentGame(),
                 newDate, Futtoboru.randomOf(gameInstance), messageManager));
+        // DEL-01a: Mondays, unhappy supporters petition the committee (AI clubs answer at once); old petitions lapse
+        step("supporters.petitions", () -> com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.daily(
+                gameInstance.getCurrentGame(), newDate, messageManager));
 
         /**
          * STEP 5: Deliver scheduled messages AFTER advancing date
@@ -874,7 +877,7 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame()));
         // DELEG-01: the player's standing delegation policies answer the matching letters of the day (design §6.3)
         step("inbox.delegation", () -> com.rndmodgames.futtoboru.engine.inbox.InboxDelegate.applyStandingPolicies(
-                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance)));
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
         // NP-03: the week's informational letters past the cap fold into one digest; a quiet week gets one line
         step("inbox.budget", () -> com.rndmodgames.futtoboru.engine.messages.InboxBudget.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate()));

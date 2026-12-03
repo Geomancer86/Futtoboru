@@ -30,7 +30,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * report without minutes or half-time score.
  *
  * Era: no penalty kicks, no cards; each club's umpire appeals and the referee settles; no goal nets before 1891-92,
- * so now and then a goal is disputed (an appeal that the ball went over the bar or outside the post).
+ * so now and then a goal is disputed (an appeal that the ball went over the bar or outside the post). MATCH-05: from
+ * the 1891 laws a match may have penalty kicks; the first is told (scored, saved or put wide), on its own stream.
  */
 public final class MatchReport {
 
@@ -94,6 +95,10 @@ public final class MatchReport {
         VARIANTS.put("report_toss_slope", 2);
         VARIANTS.put("report_wind_told", 2);
         VARIANTS.put("report_wind_little", 2);
+        // MATCH-05: a penalty kick (from the 1891 laws)
+        VARIANTS.put("report_penalty_scored", 2);
+        VARIANTS.put("report_penalty_saved", 2);
+        VARIANTS.put("report_penalty_missed", 2);
     }
 
     /** E-17: most sentences a report from events may have (one without events has 3 to 6). */
@@ -166,7 +171,8 @@ public final class MatchReport {
 
     /** @param text the language: key to template ({@code LanguageModLoader::getValue}, or one bundle in tests) */
     public static MatchReport of(SaveGame game, Match match, Function<String, String> text) {
-        return write(MatchFacts.of(game, match), MatchToss.decode(match.getToss()), text);
+        return write(MatchFacts.of(game, match), MatchToss.decode(match.getToss()), MatchFacts.penalties(game, match),
+                text);
     }
 
     public static MatchReport write(MatchFacts facts, Function<String, String> text) {
@@ -175,7 +181,13 @@ public final class MatchReport {
 
     /** MATCH-04: with the toss the instant result recorded (null: none, no toss sentence). */
     public static MatchReport write(MatchFacts facts, MatchToss toss, Function<String, String> text) {
-        return new Writer(facts, toss, text).write();
+        return write(facts, toss, List.of(), text);
+    }
+
+    /** MATCH-05: with the match's penalty kicks (empty: none, no penalty sentence). */
+    public static MatchReport write(MatchFacts facts, MatchToss toss, List<MatchFacts.Penalty> penalties,
+            Function<String, String> text) {
+        return new Writer(facts, toss, penalties, text).write();
     }
 
     /** Every language key a report can use (for the bundle tests). */
@@ -244,7 +256,7 @@ public final class MatchReport {
     }
 
     /** True when the report tells of a disputed goal (tests). */
-    boolean hasDisputedGoal() {
+    public boolean hasDisputedGoal() {
         return disputed;
     }
 
@@ -257,13 +269,18 @@ public final class MatchReport {
         private final MatchToss toss;
         /** MATCH-04: the toss sentence's own stream, so the other sentences read as before */
         private final RandomSource tossRandom;
+        /** MATCH-05: the penalty kicks and their sentence's own stream */
+        private final List<MatchFacts.Penalty> penalties;
+        private final RandomSource penaltyRandom;
 
-        Writer(MatchFacts facts, MatchToss toss, Function<String, String> text) {
+        Writer(MatchFacts facts, MatchToss toss, List<MatchFacts.Penalty> penalties, Function<String, String> text) {
             this.f = facts;
             this.text = text;
             this.random = RandomSource.seeded(facts.seed()).fork("report:" + facts.matchKey());
             this.toss = toss;
             this.tossRandom = RandomSource.seeded(facts.seed()).fork("report-toss:" + facts.matchKey());
+            this.penalties = penalties != null ? penalties : List.of();
+            this.penaltyRandom = RandomSource.seeded(facts.seed()).fork("report-penalty:" + facts.matchKey());
         }
 
         MatchReport write() {
@@ -371,6 +388,10 @@ public final class MatchReport {
             if (f.motm() != null) {
                 sentences.add(format(variant("report_motm"), f.motm()));
             }
+            // MATCH-05: the first penalty kick, before the close, while the report has room for it
+            if (!penalties.isEmpty() && sentences.size() < (play != null ? MAX_SENTENCES_WITH_EVENTS : 6)) {
+                sentences.add(penaltySentence(penalties.get(0)));
+            }
             sentences.add(close(s, winner, loser));
             // MATCH-04: who won the toss and why it mattered, second, while the report has room for it
             if (toss != null && sentences.size() < (play != null ? MAX_SENTENCES_WITH_EVENTS : 6)) {
@@ -415,6 +436,15 @@ public final class MatchReport {
                         : "report_wind_little"), num(with), num(against))));
             }
             return out.toString();
+        }
+
+        /** MATCH-05: a penalty kick: who was given it, who took it and how it ended. */
+        private String penaltySentence(MatchFacts.Penalty p) {
+            String side = p.home() ? f.home() : f.away();
+            String other = p.home() ? f.away() : f.home();
+            String taker = p.taker() != null ? p.taker() : format("report_a_man_of", side);
+            String group = "report_penalty_" + p.result().name().toLowerCase(java.util.Locale.ROOT);
+            return format(group + "_" + (1 + penaltyRandom.nextInt(VARIANTS.get(group))), side, taker, other);
         }
 
         private String tossVariant(String group) {

@@ -177,6 +177,29 @@ pipeline {
                     junit testResults: '**/target/surefire-reports/TEST-*.xml, **/target/failsafe-reports/TEST-*.xml', allowEmptyResults: true
                     // Q-01: the UI playthrough's own log (smoke tier)
                     archiveArtifacts artifacts: 'futtoboru-desktop/target/playthrough.log', allowEmptyArchive: true
+                    // Sonar: here in post/always so a red test run is still analysed (a stage after a failed one is skipped).
+                    // SonarQube Community analyses one branch only: develop. Coverage = the JaCoCo data of a coverage tier
+                    // (slow/full/daily), turned into the XML report here because a failed surefire stops before 'report'.
+                    script {
+                        if (isUnix() && env.BRANCH == 'develop' && !env.BRANCH_NAME &&
+                                (env.TIER == 'daily' || (params.RUN_SONAR && env.TIER in ['slow', 'full']))) {
+                            // advisory: a Sonar outage or a scanner error never changes the verdict
+                            catchError(buildResult: null, stageResult: null, message: 'Sonar analysis failed (advisory)') {
+                                timeout(time: 30, unit: 'MINUTES') {
+                                    // server + token from Jenkins (Manage Jenkins -> System -> SonarQube servers "SonarQube")
+                                    withSonarQubeEnv('SonarQube') {
+                                        sh '''
+                                            ./mvnw -B -ntp -Djacoco.skip=false \
+                                                org.jacoco:jacoco-maven-plugin:0.8.10:report \
+                                                org.sonarsource.scanner.maven:sonar-maven-plugin:5.1.0.4751:sonar \
+                                                -Dsonar.projectKey=futtoboru -Dsonar.projectName=Futtoboru \
+                                                -Dsonar.projectVersion=$GIT_COMMIT_SHORT -Dsonar.scm.revision=$GIT_COMMIT_FULL
+                                        '''
+                                    }
+                                }
+                            }
+                        }
+                    }
                 }
                 success {
                     archiveArtifacts artifacts: 'futtoboru-desktop/target/*-jar-with-dependencies.jar', fingerprint: true
@@ -199,31 +222,6 @@ pipeline {
             post {
                 always {
                     junit testResults: 'futtoboru-core/target/surefire-reports/TEST-*ViewerShotRegressionTest.xml', allowEmptyResults: true
-                }
-            }
-        }
-
-        stage('Sonar') {
-            // SonarQube Community analyses one branch only: develop. Needs the JaCoCo XML of a coverage tier (slow/full/daily).
-            when {
-                expression {
-                    isUnix() && env.BRANCH == 'develop' && !env.BRANCH_NAME &&
-                        (env.TIER == 'daily' || (params.RUN_SONAR && env.TIER in ['slow', 'full']))
-                }
-            }
-            steps {
-                // advisory: a Sonar outage or a scanner error marks this stage UNSTABLE, never the verdict
-                catchError(buildResult: 'SUCCESS', stageResult: 'UNSTABLE') {
-                    timeout(time: 30, unit: 'MINUTES') {
-                        // the SonarQube server + token come from Jenkins (Manage Jenkins -> System -> SonarQube servers)
-                        withSonarQubeEnv('SonarQube') {
-                            sh '''
-                                ./mvnw -B -ntp org.sonarsource.scanner.maven:sonar-maven-plugin:5.1.0.4751:sonar \
-                                    -Dsonar.projectKey=futtoboru -Dsonar.projectName=Futtoboru \
-                                    -Dsonar.projectVersion=$GIT_COMMIT_SHORT -Dsonar.scm.revision=$GIT_COMMIT_FULL
-                            '''
-                        }
-                    }
                 }
             }
         }

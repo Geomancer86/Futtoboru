@@ -54,6 +54,13 @@ public final class PhysicsParams {
     public double gravity = 9.81;
     /** Air density, kg/m^3: ISA sea level, 15 C (H). A cold winter day is ~1.27; from temperature later. */
     public double airDensity = 1.225;
+    /**
+     * ECS-WIND: share of the wind's speed the ball in flight feels as moving air (drag on the velocity relative to
+     * it): placeholder (D30), kept low so the wind drifts a lofted ball a few yards, not the whole ground, until CAL-01
+     * weighs it. 0 turns the wind off. At 0.5 the windy days took the robust E-20 run from 4.49 to 4.67 goals a game
+     * (band 4.45 +- 0.25), so it starts at 0.35.
+     */
+    public double windDriftShare = 0.35;
 
     // ---- ball (BKP §1) -------------------------------------------------------------------------------------------
 
@@ -313,6 +320,7 @@ public final class PhysicsParams {
         require(tickHz > 0 && ballSubsteps > 0 && thinkEveryTicks > 0, "tick rates must be positive");
         require(thinksPerCycle > 0 && thinksPerCycle <= thinkEveryTicks, "thinks per cycle");
         require(gravity > 0 && airDensity >= 0, "gravity/air");
+        require(windDriftShare >= 0 && windDriftShare <= 1, "wind drift share");
         require(ballRadiusM > 0 && ballDryMassKg > 0, "ball size/mass");
         require(ballDragCoefficient >= 0 && ballMagnusLiftSlope >= 0, "ball aero");
         require(ballWaterUptakeMax >= 0 && ballUptakeTauMin > 0, "ball soak");

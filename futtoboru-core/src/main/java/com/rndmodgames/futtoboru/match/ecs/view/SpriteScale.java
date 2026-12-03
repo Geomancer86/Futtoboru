@@ -141,10 +141,17 @@ public final class SpriteScale {
 
     /** As {@link #draw(Batch, ActorSprites.Sprite, double, double, int, int)} at a fractional texel size ({@link #size}). */
     public static void draw(Batch batch, ActorSprites.Sprite s, double sx, double sy, float texel, int magnification) {
+        draw(batch, s, sx, sy, texel, 1f, magnification);
+    }
+
+    /** As above with the sprite stretched across by {@code widthScale} about its feet pivot (SPR-01: a man's build). */
+    public static void draw(Batch batch, ActorSprites.Sprite s, double sx, double sy, float texel, float widthScale,
+            int magnification) {
         int m = Math.max(1, magnification);
         float k = texel / (float) m;
+        float kx = k * widthScale;
         float px = snap(sx, m);
         float py = snap(sy, m);
-        batch.draw(s.region, px - s.pivotX * k, py - s.footY * k, s.width * k, s.height * k);
+        batch.draw(s.region, px - s.pivotX * kx, py - s.footY * k, s.width * kx, s.height * k);
     }
 }

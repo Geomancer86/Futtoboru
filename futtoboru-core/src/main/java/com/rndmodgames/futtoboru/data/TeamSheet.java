@@ -46,6 +46,8 @@ public class TeamSheet implements Serializable {
     private Long ordersCaptainId;
     /** MATCH-02: the standing order for the change of ends (null: none, as {@link StandingOrder#NONE}). */
     private StandingOrder standingOrder;
+    /** MATCH-05: the man the secretary names to take penalty kicks (optional; null: the best by attributes) */
+    private Long penaltyTakerId;
 
     public TeamSheet() {
     }
@@ -76,6 +78,7 @@ public class TeamSheet implements Serializable {
         c.ordersStyle = ordersStyle;
         c.ordersCaptainId = ordersCaptainId;
         c.standingOrder = standingOrder;
+        c.penaltyTakerId = penaltyTakerId;
         return c;
     }
 
@@ -286,6 +289,18 @@ public class TeamSheet implements Serializable {
 
     public void setStandingOrder(StandingOrder standingOrder) {
         this.standingOrder = standingOrder;
+    }
+
+    /**
+     * MATCH-05: the man named to take penalty kicks, or null (the side's best by attributes takes them,
+     * {@code PenaltyKicks.taker}); a man named who is not on the sheet on the day leaves it to the best too.
+     */
+    public Long getPenaltyTakerId() {
+        return penaltyTakerId;
+    }
+
+    public void setPenaltyTakerId(Long penaltyTakerId) {
+        this.penaltyTakerId = penaltyTakerId;
     }
 
     /** MD-01c: records the orders given for {@code matchId}: the sheet's shape, style and captain as they are now. */

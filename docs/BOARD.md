@@ -9,10 +9,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | SEASON-DEC gameplay + QoL season (Fable): analysis, Council FUT-02, design, plan to 15 Dec (WS) / 23 Dec (B3) — PM, docs only | WORKSTATION | `ws/SEASON-DEC-plan` | 2026-12-01 |
-| FIX-CAL-DRAWS (D31): ECS calibration contract red on develop (draws 21.2% vs band) — bisect + fix | WORKSTATION | `ws/FIX-CAL-DRAWS` | 2026-12-03 |
-| SET-PRESET: realism preset dial on the New Career World step (Historical default, D48), per SETTINGS_V2 §3 | WORKSTATION | `ws/SET-PRESET` | 2026-12-03 |
-| DEL-01a: inbox delegation scorers for discipline + supporters' unrest letters (InboxDelegate, word+stars), per INBOX_DELEGATION §10 item 6 / GAP_1.0 §5 | WORKSTATION | `ws/DEL-01a` | 2026-12-03 |
-| POLISH-01 (D31 leftovers): pre-match officials walk out from the ground's own pavilion (STANDS-01); world-seed badge on save header + load list (NG-WORLD); inbox letter action button to ChangeListener (NP-03) | WORKSTATION | `ws/POLISH-01` | 2026-12-03 |
+| DEL-01b: delegation for trainer-applicant letters + a player's own unrest (MOR-02) letters, through InboxDelegate/DelegateEyes, per INBOX_DELEGATION §10 item 6 | WORKSTATION | `ws/DEL-01b` | 2026-12-03 |
+| UX-SWEEP: headless walk of every screen (v0.6.1 save) at 1280x720 / 1920x1080 / 2560x1440 — actors off-window, clipped labels, overlaps, dead buttons — fix what it finds, keep the walker as a test (D46) | WORKSTATION | `ws/UX-SWEEP` | 2026-12-03 |
+| CAL-WATCHED: bring the ECS watched-clock draws (20.6% on 528 matches) back toward 17 within the E-20 bands, robust run, placeholder knobs (D45 CAL) | WORKSTATION | `ws/CAL-WATCHED` | 2026-12-03 |
+| ECS-REF-NAMES: the watched (ECS) match shows REF-01's named referee + umpires (officials' labels/kit in the viewer, watched-feed lines), view/text only | WORKSTATION | `ws/ECS-REF-NAMES` | 2026-12-03 |
 | WS research track (D42): three Sonnet lanes run continuously from `docs/data/staging/PLAN.md` (D43: lane 3 = South America R-16..18) | WORKSTATION | `ws/R-*` | 2026-12-01 |
 | DSN-SETTINGS design pack (Fable): settings & world-setup v2 + world divergence, era economy/inflation/commodities, founder-institution clubs, match audio/graphics — PM, docs only | WORKSTATION | `ws/SET-DESIGN` (+ ws/DSN-*) | 2026-12-02 |
 | CRAM-CLUBS (design-review, PO favourite): research the 12 League clubs' founding institutions/patrons → docs/data/staging (D42, no core edit), per FOUNDER_INSTITUTION_CLUBS Dec slice | WORKSTATION | `ws/R-CLUBS-founders` | 2026-12-02 |
@@ -23,9 +23,13 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | DELEG-DESIGN (playtest, producer HIGH): design the staff delegation / inbox auto-reply system (read/reply/delegate to committee-trainer-negotiator; standing policy; delegate picks best option by word+stars; managed on person detail; AI clubs too) — PM, docs only | WORKSTATION | `ws/DELEG-DESIGN` | 2026-12-02 |
 | AGE-01 ageing + retirement at the 1 May rollover (WS handover; blocks season 2 / PK-01): yearly age curve on attributes, retirements (player + AI clubs, one path), "Retired" in the close-season letter | BOOK3PRO | `b3/AGE-01` | 2026-12-02 |
 | STAT-WIDGETS watch screen: movable, persistent match-stat panels (producer pick; WS named it open) | BOOK3PRO | `b3/STAT-WIDGETS` | 2026-12-02 |
-| B3 engine/graphics: SPR-01 per-player look variety (moustache/beard, hair colour, cap, build/height; stable per player, 1888 style), then ANIM-04 full-time scene (three cheers, walk off) | BOOK3PRO | `b3/SPR-01`, `b3/ANIM-04` | 2026-12-03 |
+| B3 engine/graphics: ANIM-05 half-time scene (gather/leave, return, change ends) + 1888 goal celebration (handshakes, back-slaps, walk back for the restart) — view-only actors | BOOK3PRO | `b3/ANIM-05` | 2026-12-03 |
 | QOL-PLAYERLINK (playtest, producer HIGH): a reusable clickable player-name link that opens the player's detail screen, wired across the high-traffic screens (squad, candidates/shortlist, match lineup/report, inbox mentions) | WORKSTATION | `ws/QOL-PLAYERLINK` | 2026-12-02 |
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
+| FUT-03 batch 1 docs (council FUT-03 match-engine review, producer picks 2026-12-02): FUT03-DOCS (public summary, ROADMAP D50, drop "paper"), DSN-AI-HYBRID (B-06H + Football IQ attribute), DSN-VOICES (B-19), DSN-ERA-ATMO (E-02 era table + exhibition night) — docs only | WORKSTATION | `ws/FUT03-DOCS`, `ws/DSN-AI-HYBRID`, `ws/DSN-VOICES`, `ws/DSN-ERA-ATMO` | 2026-12-03 |
+| FUT-03 batch 1 engine, seed-neutral: ENG-SPLIT (B-06 DecisionSystem into role classes, bit-identical), ENG-TRAIL (A-02 per-minute hash trail + first-bad-minute reporter), ENG-BANDS (B-18 per-action stat bands + micro-drills, A-14A dead-ball count), ENG-PERF1 (A-05 inline perception noise, A-08 hoist locomotion constants) | WORKSTATION | `ws/ENG-SPLIT`, `ws/ENG-TRAIL`, `ws/ENG-BANDS`, `ws/ENG-PERF1` | 2026-12-03 |
+| FUT-03 batch 1 viewer, view-only: VIEW-ESC-JUICE (D-11 ESC pause, C-14 juice + labels-under-dusk fix), VIEW-POSES (D-16 poses as data, D-01 pass pose), VIEW-BALL (D-06 followable ball, D-04/D-05 carrier marker + colour-blind) | WORKSTATION | `ws/VIEW-ESC-JUICE`, `ws/VIEW-POSES`, `ws/VIEW-BALL` | 2026-12-03 |
+| ERA-ATMO-1: FUT-03 E-02 era gate table + AtmosphereEra resolver (MATCH_ERA_ATMOSPHERE.md first slices) | WORKSTATION | `ws/ERA-ATMO-1` | 2026-12-02 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

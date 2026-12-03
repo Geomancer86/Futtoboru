@@ -8497,5 +8497,62 @@
     ],
     "notes": "R-284: same Wikidata man, same birth 1950-02-01 (Francisco Javier Uría).",
     "applied": true
+  },
+  {
+    "keep": "dante-1983",
+    "drop": "dante-bayern-munich-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dante_(footballer)"
+    ],
+    "notes": "PM (R-287 flag): the single-name Bayern Munich Dante of 2013 (R-270 placeholder) is Dante Bonfim Costa Santos, b. 1983-10-18, whose Wikidata club list holds Bayern; one Dante at Bayern in those seasons.",
+    "applied": true
+  },
+  {
+    "keep": "tinga-1978",
+    "drop": "tinga-internacional-1865",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-288 unsure pair: Internacional single-name Tinga is probably the dated man; not confirmed by a page — probable only."
+  },
+  {
+    "keep": "emerson-sheik-1978",
+    "drop": "emerson-corinthians-1865",
+    "confidence": "probable",
+    "sources": [],
+    "notes": "R-288 unsure pair: Corinthians single-name Emerson (2012) is probably the dated man; not confirmed by a page — probable only."
+  },
+  {
+    "keep": "mario-yepes-1976",
+    "drop": "mario-yepes-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1999_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1976-01-13 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "guillermo-marino-1981",
+    "drop": "guillermo-marino-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_2007",
+      "https://en.wikipedia.org/wiki/2007_Copa_Libertadores_Finals"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1981-02-02 (placeholder id whose birth was corrected later).",
+    "applied": true
+  },
+  {
+    "keep": "juan-manuel-salgueiro-1983",
+    "drop": "juan-manuel-salgueiro-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Recopa_Sudamericana_2010",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "PM scan: same name stem and same full birth date 1983-04-03 (placeholder id whose birth was corrected later).",
+    "applied": true
   }
 ]

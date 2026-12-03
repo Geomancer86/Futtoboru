@@ -87,8 +87,10 @@ public class Match implements Serializable {
     /** MATCH-02: the word each captain carried into the second half ({@link IntervalWord} name); null: none. */
     private String homeIntervalWord;
     private String awayIntervalWord;
-    /** MATCH-04: the toss and the ends chosen ({@code MatchToss.encode}); null: not recorded (ECS, or older). */
+    /** MATCH-04: the toss and the ends chosen ({@code MatchToss.encode}); null: not recorded (older). */
     private String toss;
+    /** MATCH-05: the penalty kicks ({@code PenaltyKicks.encode}); null: none (before 1891, ECS, or older). */
+    private String penalties;
 
     private java.util.List<String> homeWhy;
     private java.util.List<String> awayWhy;
@@ -344,6 +346,15 @@ public class Match implements Serializable {
 
     public void setToss(String toss) {
         this.toss = toss;
+    }
+
+    /** MATCH-05: the penalty kicks of the match in their saved form ({@code PenaltyKicks.decode}); null for none. */
+    public String getPenalties() {
+        return penalties;
+    }
+
+    public void setPenalties(String penalties) {
+        this.penalties = penalties;
     }
 
     public String getAwayIntervalWord() {

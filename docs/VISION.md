@@ -17,7 +17,10 @@ plan, no sales target. Marketing and business notes stay in the private reposito
    can watch (D5, D20, D30), not from an author's dice.
 
 ## What 1.0 is
-**Playable seasons 1888-89 to 1891-92**, ending at the 1891 laws: penalty kick, goal nets, the referee on the pitch.
+**Playable seasons 1888-89 to 1892-93**: the 1891 laws (penalty kick, goal nets, the referee on the pitch), then the
+1892 annual meeting decided by the game's own vote (First Division of 16, a Second Division of 12) and its first
+two-division season with the April 1893 test matches (producer, D-1 amended to A', 2026-12-02; docs/design/LEAGUE_1892.md).
+After that the career plays on "beyond the packs".
 Later seasons ship as packs after 1.0 (Phase 5, "seasons as releases"). 1.0 is not a feature list; it is a game a
 person can start, play through four seasons and want to continue.
 

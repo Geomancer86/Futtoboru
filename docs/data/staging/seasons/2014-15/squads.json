@@ -1,0 +1,50 @@
+[
+  {
+    "club": "madrid-fc",
+    "players": [
+      "iker-casillas-1981",
+      "dani-carvajal-1992",
+      "sergio-ramos-1986",
+      "pepe-1983",
+      "fabio-coentrao-1988",
+      "toni-kroos-1990",
+      "luka-modric-1985",
+      "james-rodriguez-1991",
+      "gareth-bale-1989",
+      "karim-benzema-1987",
+      "cristiano-ronaldo-1985",
+      "marcelo-real-madrid-1865",
+      "isco-1992",
+      "asier-illarramendi-1990",
+      "keylor-navas-1986",
+      "raphael-varane-1993",
+      "alvaro-arbeloa-1983",
+      "angel-di-maria-1988"
+    ],
+    "notes": "R-287: the XI, substitutes used and named unused substitutes of the match sc-2014 as printed on https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup. Players listed once even if in several matches; one entry per club per season."
+  },
+  {
+    "club": "sevilla-fc",
+    "players": [
+      "beto-1982",
+      "coke-sevilla-fc-1865",
+      "nicolas-pareja-1984",
+      "federico-fazio-1987",
+      "fernando-navarro-1982",
+      "grzegorz-krychowiak-1990",
+      "daniel-carrico-1988",
+      "aleix-vidal-1989",
+      "denis-suarez-sevilla-fc-1865",
+      "vitolo-1989",
+      "carlos-bacca-1986",
+      "iago-aspas-1987",
+      "jose-antonio-reyes-1983",
+      "diogo-figueiras-sevilla-fc-1865",
+      "mariano-barbosa-1984",
+      "jairo-samperio-1993",
+      "vicente-iborra-1988",
+      "luismi-1992"
+    ],
+    "notes": "R-287: the XI, substitutes used and named unused substitutes of the match sc-2014 as printed on https://en.wikipedia.org/wiki/2014_UEFA_Super_Cup. Players listed once even if in several matches; one entry per club per season."
+  }
+]

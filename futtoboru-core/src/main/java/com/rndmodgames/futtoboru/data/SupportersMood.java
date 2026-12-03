@@ -21,7 +21,53 @@ public class SupportersMood implements Serializable {
     private Integer mood;
     private List<CommitteeMover> causes = new ArrayList<>();
 
+    /** DEL-01a: the day the supporters' last petition reached the committee (null: never). */
+    private java.time.LocalDateTime petitionOn;
+    /** DEL-01a: the last day the petition waits for an answer. */
+    private java.time.LocalDateTime petitionReplyBy;
+    /** DEL-01a: the answer ({@code HEAR}, {@code PROMISE}, {@code STAND}, {@code LAPSED}); null while open. */
+    private String petitionAnswer;
+    /** DEL-01a: the inbox letter of the player's club; null for an AI club's petition. */
+    private Long petitionLetter;
+
     public SupportersMood() {
+    }
+
+    public java.time.LocalDateTime getPetitionOn() {
+        return petitionOn;
+    }
+
+    public void setPetitionOn(java.time.LocalDateTime petitionOn) {
+        this.petitionOn = petitionOn;
+    }
+
+    public java.time.LocalDateTime getPetitionReplyBy() {
+        return petitionReplyBy;
+    }
+
+    public void setPetitionReplyBy(java.time.LocalDateTime petitionReplyBy) {
+        this.petitionReplyBy = petitionReplyBy;
+    }
+
+    public String getPetitionAnswer() {
+        return petitionAnswer;
+    }
+
+    public void setPetitionAnswer(String petitionAnswer) {
+        this.petitionAnswer = petitionAnswer;
+    }
+
+    public Long getPetitionLetter() {
+        return petitionLetter;
+    }
+
+    public void setPetitionLetter(Long petitionLetter) {
+        this.petitionLetter = petitionLetter;
+    }
+
+    /** DEL-01a: true while a petition waits for the committee's answer. */
+    public boolean isPetitionOpen() {
+        return petitionOn != null && petitionAnswer == null;
     }
 
     public int getMood() {

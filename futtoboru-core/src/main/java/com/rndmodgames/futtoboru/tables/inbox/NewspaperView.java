@@ -12,16 +12,23 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.engine.messages.BackNumbers;
+import com.rndmodgames.futtoboru.engine.messages.PaperReliability;
 import com.rndmodgames.futtoboru.engine.messages.Press;
 import com.rndmodgames.futtoboru.engine.messages.WeeklyPaper;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * F-09 / NP-04: a paper in the inbox, set in newsprint. Each paper is drawn from its own design tokens (its palette's
  * colours, the rule style under the masthead, the masthead's size and alignment, one or two columns, capital or plain
  * headings), all from the UiTheme tokens: the masthead over its rules and its tagline and date, then each section's
  * heading over a thin rule and its lines in ink. A paper the data does not know is drawn in the fallback look.
+ * PRESS-FIN (D46): under the masthead, the reader's judgement of the paper: its reliability word, stars as wide as
+ * the numbers the club has read of it, and a one-line why ({@link PaperReliability}).
  */
 final class NewspaperView {
 
@@ -39,10 +46,19 @@ final class NewspaperView {
     }
 
     static VisTable of(Message message) {
-        return of(message, press());
+        return of(message, press(), null);
+    }
+
+    /** the paper as the club reads it: the reliability's spread follows the numbers it keeps of the paper */
+    static VisTable of(Message message, SaveGame game) {
+        return of(message, press(), game);
     }
 
     static VisTable of(Message message, Press press) {
+        return of(message, press, null);
+    }
+
+    static VisTable of(Message message, Press press, SaveGame game) {
         Press.Paper paper = press.byId(BackNumbers.paperIdOf(message, press));
         if (paper == null) {
             paper = press.forRegion(null);
@@ -54,6 +70,8 @@ final class NewspaperView {
         page.pad(UiTheme.space("sm"));
 
         masthead(page, message, paper, palette);
+        page.add(reliability(paper, PaperReliability.numbersRead(game, press, paper.id()), palette)).growX()
+                .minWidth(none()).prefWidth(none()).padBottom(UiTheme.space("xs")).row();
 
         // the sections: a heading line opens one; its lines follow
         List<VisTable> sections = new ArrayList<>();
@@ -132,6 +150,37 @@ final class NewspaperView {
                     .padBottom(UiTheme.space("xs")).row();
             break;
         }
+    }
+
+    /**
+     * PRESS-FIN: "Reliability: Given to gossip (stars) writes for its own towns, prints the gossip it hears", the
+     * stars the reader's own (wide when he has read few numbers); {@code palette} null draws it in the screen's colours.
+     */
+    static VisTable reliability(Press.Paper paper, int numbersRead, String palette) {
+        PaperReliability.Reading r = PaperReliability.of(paper);
+        PerceptionStars.Rating judged = PaperReliability.judged(paper, numbersRead);
+        VisTable row = new VisTable();
+        row.setName("paper-reliability-" + paper.id());
+        row.left();
+        VisLabel title = new VisLabel(LanguageModLoader.getValue("paper_reliability_title"));
+        title.setFontScale(UiTheme.fontScale("small"));
+        title.setColor(UiTheme.color(palette == null ? "text.secondary" : palette + ".soft"));
+        row.add(title).left().padRight(UiTheme.space("xs"));
+        VisLabel word = new VisLabel(LanguageModLoader.getValue(r.wordKey()));
+        word.setName("paper-reliability-word");
+        word.setColor(UiTheme.color(palette == null ? "text.primary" : palette + ".ink"));
+        row.add(word).left().padRight(UiTheme.space("xs"));
+        StarRating stars = new StarRating(judged);
+        stars.setName("paper-reliability-stars");
+        row.add(stars).left().padRight(UiTheme.space("xs"));
+        VisLabel why = new VisLabel(LanguageModLoader.format("paper_reliability_why",
+                PaperReliability.why(r, LanguageModLoader::getValue)));
+        why.setName("paper-reliability-why");
+        why.setFontScale(UiTheme.fontScale("small"));
+        why.setColor(UiTheme.color(palette == null ? "text.secondary" : palette + ".soft"));
+        why.setWrap(true);
+        row.add(why).left().growX().minWidth(none()).prefWidth(none());
+        return row;
     }
 
     /** one column, or two: the first section (the results) across, the rest in two even columns */

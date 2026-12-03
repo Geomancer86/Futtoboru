@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.finances;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -158,6 +159,13 @@ class FinancesScreenLayoutTest extends BaseTest {
                 assertTrue(stars.get(0).getWidth() > 0, where + ": stars drawn in words-and-stars");
                 assertFitsSideways(stage, screen, where);
                 assertTrue(text(screen).contains("£500 5s 6d"), where + ": the ledger style by default");
+                // PRESS-FIN: prices since the start season under the head line (a world with no option holds)
+                Label prices = screen.findActor("finance-prices");
+                assertNotNull(prices, where + ": the prices line");
+                assertEquals(com.rndmodgames.futtoboru.engine.messages.PriceLine.since(world.game,
+                        world.game.getGameDate().toLocalDate(), LanguageModLoader::getValue),
+                        prices.getText().toString(), where);
+                assertFalse(prices.getText().toString().contains("{"), where);
             } finally {
                 stage.dispose();
             }

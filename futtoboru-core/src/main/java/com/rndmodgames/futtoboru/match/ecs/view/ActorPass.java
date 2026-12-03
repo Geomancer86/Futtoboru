@@ -81,6 +81,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private ViewTransform ballView;
     private ViewTransform overheadBall;
     private final TrainerFigures trainers = new TrainerFigures();
+    private final PostMatchScene.Placement trainerPlace = new PostMatchScene.Placement();
     private final DepthSort sort = new DepthSort();
     private int[] kinds = new int[64];
     private int[] refs = new int[64];
@@ -327,6 +328,16 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             anim = life.anim(team);
             dir = life.dir(team);
         }
+        PostMatchScene outro = view.outro();
+        if (outro != null && clip == null && outro.trainer(team, x, y, trainerPlace)) {
+            // ANIM-04: the trainers follow the sides off after full time
+            x = trainerPlace.x;
+            y = trainerPlace.y;
+            if (trainerPlace.vx != 0 || trainerPlace.vy != 0) {
+                anim = TrainerLife.WALK;
+                dir = IndexActorSprites.direction(trainerPlace.heading);
+            }
+        }
         trainers.draw(batch, art, view, x, y, anim, dir);
     }
 
@@ -453,6 +464,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
             }
+            if (view.outro() != null) {
+                view.outro().override(id.index, p);
+            }
             return p;
         }
         BodyComponent body = bodies.get(t.entity);
@@ -491,6 +505,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
             }
+            if (view.outro() != null) {
+                view.outro().override(id.index, p);
+            }
         } else if (ball != null) {
             p.vx = ball.vx;
             p.vy = ball.vy;
@@ -509,6 +526,9 @@ public final class ActorPass extends EntitySystem implements DrawPass {
             if (view.intro() != null) {
                 view.intro().override(id.index, p);
             }
+            if (view.outro() != null) {
+                view.outro().override(id.index, p);
+            }
         }
         return p;
     }
@@ -516,10 +536,26 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     /** A chosen frame (and its overlay) with the feet pivot at (sx, sy), texels on whole screen pixels. */
     static void drawFrame(Batch batch, ActorSprites.Frame f, double sx, double sy, int magnification) {
         ViewColors.white(batch);
-        SpriteScale.draw(batch, f.sprite, sx, sy, f.texel, magnification);
+        SpriteScale.draw(batch, f.sprite, sx, sy, f.texel, f.widthScale, magnification);
         if (f.overlay != null && f.overlayAlpha > 0) {
             ViewColors.white(batch, f.overlayAlpha);
-            SpriteScale.draw(batch, f.overlay, sx, sy, f.texel, magnification);
+            SpriteScale.draw(batch, f.overlay, sx, sy, f.texel, f.widthScale, magnification);
+            ViewColors.white(batch);
+        }
+        // SPR-01: this man's own hair, moustache or beard and cap, grey masks tinted over the bare head
+        if (f.hair != null) {
+            ViewColors.set(batch, f.hairRgb, 1f);
+            SpriteScale.draw(batch, f.hair, sx, sy, f.texel, f.widthScale, magnification);
+        }
+        if (f.facial != null) {
+            ViewColors.set(batch, f.hairRgb, 1f);
+            SpriteScale.draw(batch, f.facial, sx, sy, f.texel, f.widthScale, magnification);
+        }
+        if (f.cap != null) {
+            ViewColors.set(batch, f.capRgb, 1f);
+            SpriteScale.draw(batch, f.cap, sx, sy, f.texel, f.widthScale, magnification);
+        }
+        if (f.hair != null || f.facial != null || f.cap != null) {
             ViewColors.white(batch);
         }
     }

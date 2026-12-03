@@ -1,0 +1,599 @@
+{
+  "description": "Which atmosphere effects are accurate when. Default deny: no row, no effect. Design: docs/design/MATCH_ERA_ATMOSPHERE.md 1.2.",
+  "rows": [
+    {
+      "id": "goal-toss-hats",
+      "effect": "goal-toss-hats",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "Archie Hunter, 1880: hats, sticks and umbrellas flying",
+        "Sunderland Daily Echo, 1889-90"
+      ],
+      "note": "hats waved and thrown on a goal"
+    },
+    {
+      "id": "goal-toss-sticks",
+      "effect": "goal-toss-sticks",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "sparse",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "Archie Hunter, 1880",
+        "Sunderland Daily Echo, 1889-90"
+      ],
+      "note": "big goals, cup wins"
+    },
+    {
+      "id": "goal-toss-handkerchiefs",
+      "effect": "goal-toss-handkerchiefs",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "sparse",
+      "status": "active",
+      "confidence": "low",
+      "sources": [
+        "inference, unsourced (MATCH_ERA_ATMOSPHERE 1.6)"
+      ],
+      "note": "stand only; plausible"
+    },
+    {
+      "id": "crowd-favours",
+      "effect": "crowd-favours",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": "cup-tie-big",
+      "share": null,
+      "rarity": "rare",
+      "status": "active",
+      "confidence": "low",
+      "sources": [
+        "FourFourTwo (secondary); rosettes c.1920s, kept rare"
+      ],
+      "note": "a few colour dots"
+    },
+    {
+      "id": "crowd-rattles",
+      "effect": "crowd-rattles",
+      "from": "1900",
+      "to": "1914-12-31",
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "rare",
+      "status": "active",
+      "confidence": "medium",
+      "sources": [
+        "National Football Museum: rattle circa 1900"
+      ],
+      "note": "rare 1900-14"
+    },
+    {
+      "id": "crowd-rattles-2",
+      "effect": "crowd-rattles",
+      "from": "1915",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "sparse",
+      "status": "active",
+      "confidence": "medium",
+      "sources": [
+        "National Football Museum: rattle circa 1900"
+      ],
+      "note": "sparse after 1914"
+    },
+    {
+      "id": "pipe-haze",
+      "effect": "pipe-haze",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "Science Museum: pipes synonymous with the era"
+      ],
+      "note": "scales with gate"
+    },
+    {
+      "id": "cigarette-embers",
+      "effect": "cigarette-embers",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": [
+        [
+          1888,
+          0.05
+        ],
+        [
+          1895,
+          0.15
+        ],
+        [
+          1900,
+          0.25
+        ],
+        [
+          1914,
+          0.5
+        ]
+      ],
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [
+        "machine-made cigarettes from 1883; Woodbine 1888; overtake pipes c.1914-20"
+      ],
+      "note": "existence high, curve values placeholder"
+    },
+    {
+      "id": "cigars-stand",
+      "effect": "cigars-stand",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "sparse",
+      "status": "active",
+      "confidence": "low",
+      "sources": [
+        "inference, unsourced (MATCH_ERA_ATMOSPHERE 1.6)"
+      ],
+      "note": "stand side"
+    },
+    {
+      "id": "match-flares",
+      "effect": "match-flares",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "sparse",
+      "status": "active",
+      "confidence": "low",
+      "sources": [
+        "inference, unsourced (MATCH_ERA_ATMOSPHERE 1.6)"
+      ],
+      "note": "pipe lighting; only after dusk (viewer rule)"
+    },
+    {
+      "id": "breath-vapour",
+      "effect": "breath-vapour",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "physics"
+      ],
+      "note": "by temperature"
+    },
+    {
+      "id": "chimney-smoke",
+      "effect": "chimney-smoke",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "medium",
+      "sources": [
+        "GROUNDS_1888-89"
+      ],
+      "note": "per-ground list"
+    },
+    {
+      "id": "train-steam",
+      "effect": "train-steam",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "medium",
+      "sources": [
+        "GROUNDS_1888-89: Crewe Alexandra ground"
+      ],
+      "note": "per-ground flag"
+    },
+    {
+      "id": "fog",
+      "effect": "fog",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "London 63-75 foggy days a year, 1886-90"
+      ],
+      "note": "weighting by town and month is E-07, not here"
+    },
+    {
+      "id": "darkness-cue",
+      "effect": "darkness-cue",
+      "from": "1889-06-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "IFAB 1889: referee may stop for darkness"
+      ],
+      "note": "the light is going"
+    },
+    {
+      "id": "town-lamps",
+      "effect": "town-lamps",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "medium",
+      "sources": [
+        "pavilion windows, pub, gas lamps beyond the fence"
+      ],
+      "note": "only after sunset (viewer rule)"
+    },
+    {
+      "id": "pitch-lamps",
+      "effect": "pitch-lamps",
+      "from": "1888-04-01",
+      "to": "1900-12-31",
+      "region": [
+        "england"
+      ],
+      "event": "exhibition",
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "medium",
+      "sources": [
+        "Bramall Lane 1878",
+        "Gregory Ground 25 Mar 1889",
+        "Hyde Road 10 Mar 1890",
+        "Thames Ironworks 16 Dec 1895"
+      ],
+      "note": "by lamp kind (section 3.2); `to` pending day-sourced dates"
+    },
+    {
+      "id": "lamp-moths",
+      "effect": "lamp-moths",
+      "from": "1888-04-01",
+      "to": "1900-12-31",
+      "region": [
+        "england"
+      ],
+      "event": "exhibition",
+      "share": null,
+      "rarity": "rare",
+      "status": "active",
+      "confidence": "medium",
+      "sources": [
+        "winter and autumn moths come to light"
+      ],
+      "note": "mild evenings"
+    },
+    {
+      "id": "whitewashed-ball",
+      "effect": "whitewashed-ball",
+      "from": "1888-04-01",
+      "to": "1900-12-31",
+      "region": [
+        "england"
+      ],
+      "event": "exhibition",
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "medium",
+      "sources": [
+        "Blackburn 1878",
+        "Thames Ironworks 1895"
+      ],
+      "note": "always on exhibition"
+    },
+    {
+      "id": "fireworks-display",
+      "effect": "fireworks-display",
+      "from": "1888-04-01",
+      "to": "1900-12-31",
+      "region": [
+        "england"
+      ],
+      "event": "ground-opening",
+      "share": null,
+      "rarity": "rare",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "Goodison Park opening, 24 Aug 1892"
+      ],
+      "note": "ground opening"
+    },
+    {
+      "id": "fireworks-display-2",
+      "effect": "fireworks-display",
+      "from": "1888-04-01",
+      "to": "1900-12-31",
+      "region": [
+        "england"
+      ],
+      "event": "gala",
+      "share": null,
+      "rarity": "rare",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "Goodison Park opening, 24 Aug 1892"
+      ],
+      "note": "gala evening"
+    },
+    {
+      "id": "fireworks-squibs",
+      "effect": "fireworks-squibs",
+      "from": "1893",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": "away-excursion",
+      "share": null,
+      "rarity": "rare",
+      "status": "later",
+      "confidence": "low",
+      "sources": [
+        "claimed 1893, firm 1904-08"
+      ],
+      "note": "later row"
+    },
+    {
+      "id": "umpires-with-flags",
+      "effect": "umpires-with-flags",
+      "from": "1888-04-01",
+      "to": "1891-08-31",
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "referee on the pitch from 1891"
+      ],
+      "note": "two umpires with flags"
+    },
+    {
+      "id": "referee-linesmen",
+      "effect": "referee-linesmen",
+      "from": "1891-09-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "umpires became linesmen 1891"
+      ],
+      "note": "must agree with era/baseline rules.officials changeover"
+    },
+    {
+      "id": "reporter-pigeon",
+      "effect": "reporter-pigeon",
+      "from": "1892-01-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "sparse",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "Pall Mall Gazette, 13 Jun 1892"
+      ],
+      "note": "at half and full time"
+    },
+    {
+      "id": "wall-watchers",
+      "effect": "wall-watchers",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "Bramall Lane 1878",
+        "Pike's Lane"
+      ],
+      "note": "by gate fill"
+    },
+    {
+      "id": "women-in-crowd",
+      "effect": "women-in-crowd",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": [
+        [
+          1888,
+          0.05
+        ],
+        [
+          1900,
+          0.1
+        ]
+      ],
+      "rarity": "common",
+      "status": "active",
+      "confidence": "medium",
+      "sources": [
+        "estimate: Lewis"
+      ],
+      "note": "share 0.05-0.10, stand-weighted"
+    },
+    {
+      "id": "band",
+      "effect": "band",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": "ground-opening",
+      "share": null,
+      "rarity": "rare",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "Castle Ground 1889",
+        "Goodison Park 1892"
+      ],
+      "note": "on a ground opening"
+    },
+    {
+      "id": "band-2",
+      "effect": "band",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": "gala",
+      "share": null,
+      "rarity": "rare",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "Castle Ground 1889",
+        "Goodison Park 1892"
+      ],
+      "note": "on a gala"
+    },
+    {
+      "id": "band-3",
+      "effect": "band",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": "cup-tie-big",
+      "share": null,
+      "rarity": "rare",
+      "status": "active",
+      "confidence": "high",
+      "sources": [
+        "Castle Ground 1889",
+        "Goodison Park 1892"
+      ],
+      "note": "on a big cup tie"
+    },
+    {
+      "id": "goal-handshake",
+      "effect": "goal-handshake",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "low",
+      "sources": [
+        "D-08 restrained celebrations"
+      ],
+      "note": "restrained celebrations"
+    }
+  ]
+}

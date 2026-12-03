@@ -82,6 +82,13 @@ public class FinancesScreenTable extends VisTable {
         // FIN-WORDS (D46): the head line, health and wage bill in words + stars with a why
         this.add(FinanceReadout.card(FinanceWords.of(club, getCurrentSeasonStart()), true)).left().growX().pad(gap)
                 .row();
+        if (currentGame != null && currentGame.getGameDate() != null) { // PRESS-FIN: prices since the start season
+            VisLabel prices = Cards.tinted(com.rndmodgames.futtoboru.engine.messages.PriceLine.since(currentGame,
+                    currentGame.getGameDate().toLocalDate(), LanguageModLoader::getValue), "text.secondary");
+            prices.setName("finance-prices");
+            prices.setWrap(true);
+            this.add(prices).left().growX().padLeft(gap).padRight(gap).row();
+        }
         this.add(summaryCard(club)).left().growX().pad(gap).row();
         this.add(forecastCard(club)).left().growX().pad(gap).row(); // FIN-02
 

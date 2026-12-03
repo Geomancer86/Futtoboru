@@ -300,7 +300,9 @@ class WeeklyPaperTests {
         assertTrue(body.contains("The committee of Burnley is pleased with its secretary."), body);
         assertTrue(body.contains("Talk in the room was of the win"), body);
         assertTrue(body.contains(WeeklyPaper.HEADING + "Elsewhere"), body);
-        assertTrue(body.contains("Preston North End are said to have signed Robertson this week."), body);
+        // PRESS-FIN: a signing heard of is a rumour, with the reader's judgement of the paper (no numbers read yet)
+        assertTrue(body.contains("Preston North End are said to have signed Robertson this week \u2014 a rumour; you count "
+                + "this paper trustworthy (3 to 5 stars)."), body);
         assertFalse(body.contains("{") || body.contains("paper_"), body);
         // deterministic: the same week prints the same paper
         assertEquals(body, WeeklyPaper.build(game, MONDAY, text("BaseBundle_en_uk")).getPlainTextMessage());
@@ -456,8 +458,44 @@ class WeeklyPaperTests {
         List<String> chatty = List.of(section(all.get(2).getPlainTextMessage(), "Elsewhere").split("\n"));
         assertEquals(2, quiet.size(), quiet.toString()); // the heading and one line
         assertEquals(3, chatty.size(), chatty.toString()); // the heading and two lines
-        assertTrue(chatty.containsAll(quiet), "the quiet paper's line is one of the chatty paper's: " + chatty);
-        assertTrue(chatty.contains("Preston North End are said to have signed Robertson this week."), chatty.toString());
+        assertTrue(bare(chatty).containsAll(bare(quiet)), "the quiet paper's line is one of the chatty paper's: " + chatty);
+        assertTrue(chatty.get(1).startsWith("Preston North End are said to have signed Robertson this week \u2014 a rumour;"),
+                chatty.toString());
+        assertTrue(chatty.get(1).contains("not to be trusted"), "the sensational paper's own word: " + chatty);
+    }
+
+    /** the lines without the rumour mark (each paper adds its own reliability to it) */
+    private static List<String> bare(List<String> lines) {
+        List<String> out = new ArrayList<>();
+        for (String l : lines) {
+            int at = l.indexOf(" \u2014 a rumour");
+            out.add(at < 0 ? l : l.substring(0, at));
+        }
+        return out;
+    }
+
+    @Test
+    void aRumourIsMarkedWithTheReadersJudgementWhichNarrowsWithEveryNumberKept() {
+        play(LocalDate.of(1888, 10, 6), week());
+        game.getRegistrations().add(new Registration(preston.getPlayers().get(3).getId(), preston.getId(), 1888,
+                LocalDateTime.of(1888, 10, 4, 11, 0)));
+        Press press = threePapers();
+        Press.Paper loud = press.byId("loud-two");
+        String first = section(WeeklyPaper.buildAll(game, MONDAY, text("BaseBundle_en_uk"), press, loud).get(0)
+                .getPlainTextMessage(), "Elsewhere");
+        assertTrue(first.contains("signed Robertson this week \u2014 a rumour; you count this paper fair (1.5 to "
+                + "4.5 stars)."), first);
+        // a season of numbers of the same paper kept: the reader knows it, the stars are exact
+        for (int w = 0; w < 20; w++) {
+            Message old = new Message();
+            old.setMessageType(WeeklyPaper.MSG_TYPE);
+            old.setActionData("loud-two");
+            old.setMessageTime(MONDAY.minusWeeks(w + 1L).atStartOfDay());
+            game.getAllMessages().add(old);
+        }
+        String later = section(WeeklyPaper.buildAll(game, MONDAY, text("BaseBundle_en_uk"), press, loud).get(0)
+                .getPlainTextMessage(), "Elsewhere");
+        assertTrue(later.contains("a rumour; you count this paper fair (3 stars)."), later);
     }
 
     @Test
