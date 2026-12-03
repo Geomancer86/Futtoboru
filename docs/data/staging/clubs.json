@@ -28823,5 +28823,111 @@
     ],
     "notes": "R-299: Founded 28 May 1967 as Carolinos UAP, based in Puebla; dissolved 11 June 2019. Nicknames Los Lobos, La Manada, Los Licántropos; club colours from 2011 red, black and white. Home Estadio Universitario BUAP, Puebla (the page says it was to expand from 9,000 to 20,700, opening set for January 2012, without confirming completion). Ascenso MX champions Clausura 2017 (runners-up Clausura 2012); Segunda División Profesional champions Apertura 2003. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
     "founded": 1967
+  },
+  {
+    "id": "apollon-limassol",
+    "name": "Apollon Limassol",
+    "fullName": "Apollon Lemesou (Apollon Limassol FC)",
+    "country": "cyprus",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Apollon_Limassol"
+    ],
+    "notes": "R-303: Founded 14 April 1954, based in Limassol (founding place not printed); a general assembly led by Christakis Pavlides proposed the athletic association. Blue and white; nicknames Thrylos, Kyanolefki, O Fygas. League titles 1990-91, 1993-94, 2005-06, 2021-22 (2005-06 won unbeaten with a club-record 64 points); Cypriot Cup 1965-66, 1966-67, 1985-86, 1991-92, 2000-01, 2009-10, 2012-13, 2015-16, 2016-17 (the staged finals: 2015-16 over Omonia and 2016-17 over APOEL; lost the 2017-18 final to AEK Larnaca). Europa League group stage 2013-14 and 2014-15; second in 2017-18 on 82 points. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 1954
+  },
+  {
+    "id": "aek-larnaca",
+    "name": "AEK Larnaca",
+    "fullName": "Athletic Union Kition of Larnaca",
+    "country": "cyprus",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AEK_Larnaca_FC"
+    ],
+    "notes": "R-303: Founded 18 July 1994 by the merger of EPA Larnaca and Pezoporikos (no individual founders named); yellow and green. The page says a 2025 CFA decision recognised titles won by EPA and Pezoporikos under the AEK name (league 1944-45, 1945-46, 1953-54, 1969-70, 1987-88; Cup 1944-45 to 1954-55, 1969-70 and others), so honours before 1994 are the predecessors'; Cup 2003-04 and 2017-18 (the 2017-18 final, 2-1 over Apollon Limassol, is staged). First relegation 2008-09; first Cypriot club in the Europa League group stage 2011-12; second in the league 2014-15. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 1994
+  },
+  {
+    "id": "as-trencin",
+    "name": "AS Trencin",
+    "fullName": "Asociacia Sportov Trencin a.s.",
+    "country": "slovakia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AS_Tren%C4%8D%C3%ADn"
+    ],
+    "notes": "R-303: Football team of Trencin; the infobox gives 1992 as TJ Ozeta Dukla Trencin while the history section says the football team was established in 1990 (not reconciled, so no founded year staged). Slovak league champions 2014-15 and 2015-16; Slovak Cup 1978, 2014-15 (final v Senica, see the staged final) and 2015-16 (3-1 over Slovan Bratislava); Slovak second division 2010-11; Czechoslovak First League runners-up 1962-63; Mitropa Cup runners-up 1966. Renamed FK Ozeta Dukla Trencin (1995), Laugaricio Trencin (2002), FK AS Trencin (2003); merged with handball club HK Start Trencin in 2015 into Asociacia sportov Trencin; relegated after 2007-08; runners-up 2013-14. Colours, nickname and founders not printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified)."
+  },
+  {
+    "id": "astra-giurgiu",
+    "name": "Astra Giurgiu",
+    "fullName": "Asociatia Fotbal Club Astra Giurgiu",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Astra_Giurgiu"
+    ],
+    "notes": "R-303: Founded 18 September 1921 in Ploiesti as Clubul Sportiv Astra-Romana by the Astra-Romana oil company (owner Henri Deterding; no individual founders named); white and black; nicknames Astralii, Giurgiuvenii, earlier Dracii negri. Moved from Ploiesti to Giurgiu in 2012 (Marin Anastasovici Stadium, first match there 23 September 2012; capacity 8,500 in the text and 8,200 in the infobox). Liga I 2015-16 (runners-up 2013-14), Cupa Romaniei 2013-14, Supercupa 2014 and 2016; Europa League round of 32 in 2016-17; lost the Cupa Romaniei final 2017 (the final v Voluntari is staged). Owner Ioan Niculae sentenced in February 2021; relegated after 2020-21; withdrew from Liga III on 18 October 2022 and was dissolved (infobox 19 October 2022). Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 1921
+  },
+  {
+    "id": "viitorul-constanta",
+    "name": "Viitorul Constanta",
+    "fullName": "Fotbal Club Viitorul Constanta",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Viitorul_Constan%C8%9Ba"
+    ],
+    "notes": "R-303: Founded in summer 2009 by Gheorghe Hagi (owner since creation), based in Ovidiu, Constanta County, after acquiring the playing rights of CSO Ovidiu in Liga III; blue and black; nicknames Pustii lui Hagi, Constantenii. Liga III 2009-10, Liga I 2016-17 (first Dobruja champion, youngest champion in Europe that season by average age), Cupa Romaniei 2018-19, Supercupa 2019; Champions League 2017-18 qualification. Merged with Farul Constanta in June 2021; attributing the honours to Farul is disputed. Home Stadionul Viitorul in Ovidiu, capacity 4,500 (opening year not printed). Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 2009
+  },
+  {
+    "id": "fc-voluntari",
+    "name": "FC Voluntari",
+    "fullName": "Fotbal Club Voluntari",
+    "country": "romania",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Voluntari"
+    ],
+    "notes": "R-303: Founded 26 July 2010 (infobox); the text says in summer 2010 it took over the place of Petrolul Berca in Liga III; based in Voluntari, Ilfov County, first home Viscofil Stadium in Popesti-Leordeni. Nicknames Voluntarenii, Ilfovenii; colours and founders not printed. Home Anghel Iordanescu Stadium, Voluntari, capacity 4,600 (opening year not printed). Liga III 2013-14, Liga II 2014-15, Cupa Romaniei 2016-17 (on penalties against Astra Giurgiu, staged), Supercupa 2017; nine consecutive Liga I seasons 2015-2024. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 2010
+  },
+  {
+    "id": "fc-tosno",
+    "name": "FC Tosno",
+    "fullName": "Football Club Tosno",
+    "country": "russia",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_Tosno"
+    ],
+    "notes": "R-303: Professional club of Tosno, Leningrad Oblast; infobox year 2013, while the history section says it was registered in 2008 by Leonid Khomenko (director of FC Era) and merged with amateur club Ruan in 2009 (Ruan name used until late 2013); backed by the sponsor Fort Group. Russian Professional Football League West champions 2013-14; second in the National Football League 2016-17 and promoted; Russian Cup 2017-18 (final v Avangard Kursk, 9 May 2018, staged); no Europa League place (missed UEFA licensing deadlines); relegated on the final day of 2017-18 and dissolved in 2018 (date not printed). Played at Petrovsky Stadium, Saint Petersburg, from 2017-18 (capacity 21,405 infobox, 20,985 text); a planned Tosno stadium was never built. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified)."
+  },
+  {
+    "id": "cd-aves",
+    "name": "CD Aves",
+    "fullName": "Clube Desportivo das Aves",
+    "country": "portugal",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C.D._Aves"
+    ],
+    "notes": "R-303: Founded 12 November 1930 in Vila das Aves, Santo Tirso (founders and colours not printed). Reached the top flight for 1985-86, 2000-01 and 2006-07 and was promoted again from the LigaPro in 2016-17; Taca de Portugal 2017-18 (2-1 over Sporting CP on 20 May 2018, its first trophy; the final is staged). Failed to obtain a licence for European competition, relegated 2019-20, withdrew before 2020-21 (23 September 2020); the infobox gives a dissolution date of 8 October 2020 and a new entity, Clube Desportivo das Aves 1930, was founded that October; the SAD was declared insolvent in April 2021; the trophy was auctioned in October 2022 and bought by the Santo Tirso municipality for 30,000 euros. Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 1930
+  },
+  {
+    "id": "akhisarspor",
+    "name": "Akhisarspor",
+    "fullName": "Akhisarspor Kulubu",
+    "country": "turkey",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akhisar_Belediyespor"
+    ],
+    "notes": "R-303: Founded 8 April 1970 in Manisa (History section), based in Akhisar, by merging Gunesspor, Genclikspor and Doganspor; Yilmaz Atabarut founder and first president; green and black with yellow and white; nickname Akigo. TFF First League 2011-12, promoted to the Super Lig in 2012; best Super Lig finish 7th in 2016-17; Turkish Cup 2017-18 (final v Fenerbahce, 10 May 2018, staged; first professional trophy) and Super Cup 2018 (5 August 2018, on penalties against Galatasaray); Europa League group stage 2018-19; relegated 2018-19. Home Spor Toto Akhisar Stadium, capacity 12,139, used since 2018 (construction began 2014). Source: the page named in sources, read through the fetch tool (a small model summarised the page, so figures are unverified).",
+    "founded": 1970
   }
 ]
