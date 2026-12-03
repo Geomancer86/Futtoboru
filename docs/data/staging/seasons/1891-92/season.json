@@ -69,7 +69,9 @@
         "sunderland-albion",
         "birmingham-st-georges",
         "small-heath",
-        "royal-arsenal"
+        "royal-arsenal",
+        "heanor-town",
+        "crusaders"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/1891%E2%80%9392_FA_Cup"
@@ -90,7 +92,7 @@
         ],
         "notes": "Qualifying rounds: 4 is a placeholder (facup_1891-92.csv holds the proper rounds only; SEASON_1891-92.md says 160 clubs entered). Round 1 proper has 32 clubs (16 ties), then R2 (8 ties), R3 (quarter-finals), SF, F. Five R1 ties and one R2 tie were declared void and replayed a week later (reference CSV)."
       },
-      "notes": "Participants are the 30 clubs of round 1 proper that have a club record; not staged yet: heanor-town, crusaders. The full real entry stays in docs/data/facup_1891-92.csv (reference, D17)."
+      "notes": "Participants are the 32 clubs of round 1 proper (club records added by CLUB-STAGE). The full real entry stays in docs/data/facup_1891-92.csv (reference, D17)."
     }
   ],
   "calendar": {
