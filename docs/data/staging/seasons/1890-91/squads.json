@@ -34,7 +34,6 @@
       "john-campbell-1869",
       "john-winning-murray-1865",
       "jimmy-millar-1871",
-      "james-gillespie-1865",
       "john-scott-1865",
       "john-harvey-1865",
       "john-oliver-1865",
@@ -43,7 +42,7 @@
       "william-kirkley-1865",
       "john-spence-1865"
     ],
-    "notes": "First League season. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season. Gaps: William Kirkley, John Oliver, John Murray, Will Gibson, John Spence, John Harvey, John Smith, Jimmy Millar (two birth dates conflict), James Gillespie, John Scott. core john-campbell-1869 matched by name/nationality (Celtic and Sunderland man), unverified. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1890/Sunderland_Afc.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): James Gillespie; John Harvey; John Scott. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): John Oliver 1887-92 (Q6251234, born 1867; staged john-oliver-1865 is the Wikipedia 'John Oliver (footballer, born 1867)' man). Year span only, unverified. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: John Murray (1890-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865). R-385b: the 1890-91 season page squad table (16 men, Wikipedia, read 2026-12-03: https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season) also names Will Gibson (will-gibson-1865, same man as the 1891-92 entry by name and club), William Kirkley (goalkeeper, 2 apps; william-kirkley-1865) and John Spence (wing half, 8 apps; placeholder birth). John Smith (inside right, 15 apps) not added (ambiguous ids)."
+    "notes": "First League season. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season. Gaps: William Kirkley, John Oliver, John Murray, Will Gibson, John Spence, John Harvey, John Smith, Jimmy Millar (two birth dates conflict), James Gillespie, John Scott. core john-campbell-1869 matched by name/nationality (Celtic and Sunderland man), unverified. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1890/Sunderland_Afc.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): James Gillespie; John Harvey; John Scott. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): John Oliver 1887-92 (Q6251234, born 1867; staged john-oliver-1865 is the Wikipedia 'John Oliver (footballer, born 1867)' man). Year span only, unverified. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: John Murray (1890-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865). R-385b: the 1890-91 season page squad table (16 men, Wikipedia, read 2026-12-03: https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season) also names Will Gibson (will-gibson-1865, same man as the 1891-92 entry by name and club), William Kirkley (goalkeeper, 2 apps; william-kirkley-1865) and John Spence (wing half, 8 apps; placeholder birth). John Smith (inside right, 15 apps) not added (ambiguous ids). | PREP-DEDUPE3: removed james-gillespie-1865 (wrong listing for 1890-91: Sunderland Albion 1890-92, joined Sunderland in 1892). Source: https://en.wikipedia.org/wiki/James_Gillespie_(footballer)"
   },
   {
     "club": "burnley",
@@ -847,10 +846,8 @@
   {
     "club": "long-eaton-rangers",
     "ground": "recreation-ground",
-    "players": [
-      "james-thraves-1869"
-    ],
-    "notes": "James Thraves, goalkeeper, Long Eaton Rangers 1890-92 per his infobox (years not cleanly tied to the club). Sources: https://en.wikipedia.org/wiki/James_Thraves"
+    "players": [],
+    "notes": "James Thraves, goalkeeper, Long Eaton Rangers 1890-92 per his infobox (years not cleanly tied to the club). Sources: https://en.wikipedia.org/wiki/James_Thraves | PREP-DEDUPE3: removed james-thraves-1869 (wrong listing for 1890-91: infobox: Notts County 1890-92; the Long Eaton Rangers line follows Leicester Fosse 1894-97, so it is later). Source: https://en.wikipedia.org/wiki/James_Thraves"
   },
   {
     "club": "rotherham-town",

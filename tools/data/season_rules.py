@@ -113,17 +113,30 @@ def covered_moves(squads: list) -> set:
     return out
 
 
-def double_squad_men(squads: list, dual_clubs=frozenset()) -> dict[str, list[str]]:
+def promoted_clubs(season) -> set:
+    """Clubs the pack plays: members of every edition of the season (League, Alliance, Second Division, FA Cup entrants)."""
+    out = set()
+    if isinstance(season, dict):
+        for ed in season.get("editions") or []:
+            if isinstance(ed, dict):
+                out.update(c for c in ed.get("participants") or [] if isinstance(c, str))
+    return out
+
+
+def double_squad_men(squads: list, dual_clubs=frozenset(), promoted=None) -> dict[str, list[str]]:
     """Men in 2+ squads of the season. A club marked `amateurDual` (an amateur touring/old-boys/university side such
     as Corinthians: men hold a League or Alliance place AND play for it, era-true) never makes a double on its own:
-    a man is listed only if two or more of his clubs are NOT marked. The mark is on the club record or the squad."""
+    a man is listed only if two or more of his clubs are NOT marked. The mark is on the club record or the squad.
+    `promoted` (PREP-DEDUPE3): when given, only clubs in that set count (cap-source clubs outside the pack's editions
+    are a note, not a conflict)."""
     dual_clubs = set(dual_clubs) | {sq.get("club") for sq in squads if isinstance(sq, dict) and sq.get("amateurDual")}
     seen: dict[str, list[str]] = defaultdict(list)
     for sq in squads:
         if isinstance(sq, dict):
             for pid in sq.get("players") or []:
                 seen[pid].append(sq.get("club"))
-    return {p: c for p, c in seen.items() if len(c) > 1 and sum(1 for x in c if x not in dual_clubs) > 1}
+    return {p: c for p, c in seen.items() if len(c) > 1
+            and sum(1 for x in c if x not in dual_clubs and (promoted is None or x in promoted)) > 1}
 
 
 def check_calendar(sid: str, cal: dict, rep, where: str):
@@ -258,10 +271,16 @@ def check_season_packs(rep, seasons: dict, manifests: list, squads_by_season: di
                         by_club.get(mv.get("to"), set()):
                     rep.error(f"season {sid} `{sq.get('club')}`.moves", f"`{mv.get('person')}` is in neither squad of the move")
         if strict and y_in_range(sid):
+            promoted = promoted_clubs(seasons.get(sid)) or None
+            scoped = double_squad_men(squads, dual_clubs, promoted)
             for pid, clubs in sorted(double_squad_men(squads, dual_clubs).items()):
-                if pid.lower() not in ok:
-                    rep.error(f"season {sid} `{pid}`", f"in {len(clubs)} squads ({', '.join(map(str, clubs))}) "
-                              "with no sourced `moves` entry")
+                if pid.lower() in ok:
+                    continue
+                msg = f"in {len(clubs)} squads ({', '.join(map(str, clubs))}) with no sourced `moves` entry"
+                if pid in scoped:
+                    rep.error(f"season {sid} `{pid}`", msg)
+                else:
+                    rep.warn(f"season {sid} `{pid}`", msg + " (a club outside the pack's editions: a note)")
 
 
 def y_in_range(sid: str) -> bool:

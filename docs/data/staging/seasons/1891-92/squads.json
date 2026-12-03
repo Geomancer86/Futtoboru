@@ -45,7 +45,16 @@
       "harry-bradshaw-1873",
       "james-mcmillan-1869"
     ],
-    "notes": "Last season at Anfield. Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season. Core bob-kelso-1863 and david-jardine-1867 matched by name only (unverified). Wylie and Maxwell are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/665/1891/Everton_Fc.html (only the players that page lists)."
+    "notes": "Last season at Anfield. Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season. Core bob-kelso-1863 and david-jardine-1867 matched by name only (unverified). Wylie and Maxwell are placeholders. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/665/1891/Everton_Fc.html (only the players that page lists).",
+    "moves": [
+      {
+        "person": "bob-howarth-1865",
+        "from": "preston-north-end",
+        "to": "everton",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/Bob_Howarth"
+      }
+    ]
   },
   {
     "club": "burnley",
@@ -277,7 +286,6 @@
       "bob-howarth-1865",
       "bob-roberts-1864",
       "frank-becton-1873",
-      "tinsley-lindley-1865",
       "nick-ross-1863",
       "jack-gordon-1861",
       "moses-sanders-1873",
@@ -287,7 +295,15 @@
       "thomas-towie-1865",
       "hugh-gallacher-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1891/Preston_North_End.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Moses Sanders; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-91, unverified: Wikipedia 'List of Preston North End F.C. players' gives career spans covering 1891-92 (Jimmy Ross 1883-94, top scorer 1891-92 with 18 goals; George Drummond 1883-99; Fred Dewhurst 1888-95). Ids reused from core/staging. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Thomas Towie 1891-92 (Q16198137, birth 1868-11-21 matches staged thomas-towie-1865); Hugh Gallacher 1890-92 (Q10551136). Year spans only, unverified."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1891/Preston_North_End.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Moses Sanders; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-91, unverified: Wikipedia 'List of Preston North End F.C. players' gives career spans covering 1891-92 (Jimmy Ross 1883-94, top scorer 1891-92 with 18 goals; George Drummond 1883-99; Fred Dewhurst 1888-95). Ids reused from core/staging. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Thomas Towie 1891-92 (Q16198137, birth 1868-11-21 matches staged thomas-towie-1865); Hugh Gallacher 1890-92 (Q10551136). Year spans only, unverified. | PREP-DEDUPE3: removed tinsley-lindley-1865 (wrong listing for 1891-92: only a guest game for Preston at Sunderland in 1892, not a squad place). Source: https://en.wikipedia.org/wiki/Tinsley_Lindley",
+    "moves": [
+      {
+        "person": "bob-roberts-1864",
+        "from": "bolton-wanderers",
+        "to": "preston-north-end",
+        "source": "https://en.wikipedia.org/wiki/Robert_Roberts_(footballer,_born_1864)"
+      }
+    ]
   },
   {
     "club": "derby-county",
@@ -333,7 +349,16 @@
       "joseph-irvine-1865",
       "william-shuttleworth-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/18974/1891/Accrington_Fc.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John McLellan (1888-1893); John Stevenson (1888-1892); Pat Gallocher (1889-1892); James Tattersall (1888-1893); Tom Pendergast (1889-1892). Items: https://www.wikidata.org/wiki/Q6144029 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6248086 https://www.wikidata.org/wiki/Q6259113 https://www.wikidata.org/wiki/Q7143475 https://www.wikidata.org/wiki/Q7817208 RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Arthur Elliott (1891-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Arthur_Elliott_(footballer). R-388: Wikipedia player-page table rows / infobox spans (en.wikipedia.org API read 2026-12-03; a page naming the man with his season at the club). 1891-92: Joe Barr (table row, 12 League apps), Joseph Irvine (infobox 1891-92, 16 apps); Joe Clegg (infobox Accrington 1891-94) and William Shuttleworth (Accrington 1890-93) are spans only (unverified). Sources: https://en.wikipedia.org/wiki/Joe_Barr_(footballer), https://en.wikipedia.org/wiki/Joseph_Irvine, https://en.wikipedia.org/wiki/Joe_Clegg, https://en.wikipedia.org/wiki/William_Shuttleworth_(footballer)"
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/18974/1891/Accrington_Fc.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John McLellan (1888-1893); John Stevenson (1888-1892); Pat Gallocher (1889-1892); James Tattersall (1888-1893); Tom Pendergast (1889-1892). Items: https://www.wikidata.org/wiki/Q6144029 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6248086 https://www.wikidata.org/wiki/Q6259113 https://www.wikidata.org/wiki/Q7143475 https://www.wikidata.org/wiki/Q7817208 RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Arthur Elliott (1891-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Arthur_Elliott_(footballer). R-388: Wikipedia player-page table rows / infobox spans (en.wikipedia.org API read 2026-12-03; a page naming the man with his season at the club). 1891-92: Joe Barr (table row, 12 League apps), Joseph Irvine (infobox 1891-92, 16 apps); Joe Clegg (infobox Accrington 1891-94) and William Shuttleworth (Accrington 1890-93) are spans only (unverified). Sources: https://en.wikipedia.org/wiki/Joe_Barr_(footballer), https://en.wikipedia.org/wiki/Joseph_Irvine, https://en.wikipedia.org/wiki/Joe_Clegg, https://en.wikipedia.org/wiki/William_Shuttleworth_(footballer)",
+    "moves": [
+      {
+        "person": "john-mcvicker-1868",
+        "from": "birmingham-st-georges",
+        "to": "accrington",
+        "date": "1891",
+        "source": "https://en.wikipedia.org/wiki/John_McVicker"
+      }
+    ]
   },
   {
     "club": "nottingham-forest",
@@ -341,14 +366,13 @@
     "players": [
       "archie-ritchie-1872",
       "thomas-hamilton-1872",
-      "albert-smith-1869",
       "john-mcpherson-1863",
       "alex-higgins-1863",
       "tinsley-lindley-1865",
       "frank-burton-1865",
       "david-russel-1863"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/694/1891/Nottingham_Forest.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): David Russell (1890-1892). Items: https://www.wikidata.org/wiki/Q5239310"
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/694/1891/Nottingham_Forest.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): David Russell (1890-1892). Items: https://www.wikidata.org/wiki/Q5239310 | PREP-DEDUPE3: removed albert-smith-1869 (wrong listing for 1891-92: infobox: Notts County 1889-90, Nottingham Forest 1892-94). Source: https://en.wikipedia.org/wiki/Albert_Smith_(footballer,_born_1869)"
   },
   {
     "club": "rangers",
@@ -452,7 +476,22 @@
       "fred-wheldon-1869",
       "frederick-wilkes-1865"
     ],
-    "notes": "Appearances table of the 1891-92 season page (Alliance + FA Cup)."
+    "notes": "Appearances table of the 1891-92 season page (Alliance + FA Cup).",
+    "moves": [
+      {
+        "person": "chris-charsley-1864",
+        "from": "west-bromwich-albion",
+        "to": "small-heath",
+        "date": "1891-12",
+        "source": "https://en.wikipedia.org/wiki/Chris_Charsley"
+      },
+      {
+        "person": "wilbert-harrison-1865",
+        "from": "birmingham-st-georges",
+        "to": "small-heath",
+        "source": "https://en.wikipedia.org/wiki/Wilbert_Harrison_(footballer)"
+      }
+    ]
   },
   {
     "club": "ardwick",
@@ -470,10 +509,9 @@
       "hugh-morris-1865",
       "robert-robinson-1865",
       "archie-ferguson-1865",
-      "john-mcvicker-1868",
       "bob-milarvie-1864"
     ],
-    "notes": "Appearances table of the 1891-92 Ardwick season page; Joe Davies, Jack Angus, Charlie Parry, and surname-only entries not added (identity unclear)."
+    "notes": "Appearances table of the 1891-92 Ardwick season page; Joe Davies, Jack Angus, Charlie Parry, and surname-only entries not added (identity unclear). | PREP-DEDUPE3: removed john-mcvicker-1868 (wrong listing for 1891-92: infobox: Accrington 1891-92, Ardwick 1892-94). Source: https://en.wikipedia.org/wiki/John_McVicker"
   },
   {
     "club": "walsall",
