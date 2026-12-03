@@ -64,7 +64,8 @@ def test_index_regions_fit_their_sheets(index, baked):
         assert [w, h] == lay["size"], sh["file"]
         for name, (x, y, rw, rh, pvx, pvy) in lay["regions"].items():
             assert 0 <= x and 0 <= y and x + rw <= w and y + rh <= h, (sh["file"], name)
-            assert 0 <= pvx <= rw and 0 <= pvy <= rh, (sh["file"], name)
+            if sh["kind"] != "look":  # look overlays are trimmed to the head: the feet pivot lies below the region
+                assert 0 <= pvx <= rw and 0 <= pvy <= rh, (sh["file"], name)
 
 
 def test_animations_have_all_frames_and_directions(index):
@@ -133,3 +134,63 @@ def test_dive_flies_low_and_wide():
     s = doll.render("idle", 0, 2, 10, look).bbox()
     assert (x1 - x0) > (s[2] - s[0])  # stretched along the heading
     assert (y1 - y0) < (s[3] - s[1])  # lower than standing
+
+
+# ---------------------------------------------------------------- SPR-01: per-man look overlays
+def test_look_sheets_exist_and_share_the_dolls_animations(index):
+    for scale in m.SCALES:
+        doll_anims = index["layouts"][f"doll_{scale}x"]["animations"]
+        for part in m.LOOK_PARTS:
+            sheet = next(s for s in index["sheets"] if s["id"] == f"look_{part}_{scale}x")
+            assert sheet["kind"] == "look" and sheet["part"] == part and sheet["scale"] == scale
+            assert index["layouts"][sheet["layout"]]["animations"] == doll_anims
+
+
+def test_look_overlays_line_up_with_the_body_in_every_anim_and_direction():
+    """A head-part pixel sits at the same offset from the feet pivot in the overlay as in the doll."""
+    for scale in m.SCALES:
+        geo = m.geos(scale)
+        for part in m.LOOK_PARTS:
+            lay = m.look_layout(part, scale)
+            checked = 0
+            for actor, states in (("player", m.PLAYER_STATES), ("keeper", m.KEEPER_STATES)):
+                for st in states:
+                    for f in range(doll.FRAMES[st]):
+                        for d in range(8):
+                            name = f"{actor}/{st}/{doll.DIRS[d]}/{f}"
+                            g = geo[(st, f, d)]
+                            fr, dx, dy = lay.place[name]
+                            rx, ry, rw, rh, pvx, pvy = lay.regions[name]
+                            want = {(i % g.w - g.ox, i // g.w - g.oy) for i, p in enumerate(g.px)
+                                    if p is not None and m.look_part(p[0], part) is not None}
+                            got = {(i % fr.w + dx - rx - pvx, i // fr.w + dy - ry - pvy)
+                                   for i, p in enumerate(fr.px) if p is not None}
+                            assert got == want, (scale, part, name)
+                            assert all(0 <= x + pvx < rw and 0 <= y + pvy < rh for x, y in got), name
+                            checked += 1
+            assert checked > 500
+
+
+def test_every_part_has_pixels_for_a_standing_man_and_the_kit_head_is_bare():
+    for scale in m.SCALES:
+        g = doll.render("idle", 0, 0, m.PPM * scale, {"role": "player"})
+        for part in m.LOOK_PARTS:
+            if scale == 1 and part in ("tache", "beard"):
+                continue  # the 1x head is two pixels wide: facial hair shows at 2x (the default view) only
+            assert any(p is not None and m.look_part(p[0], part) is not None for p in g.px), (scale, part)
+    kit = m.kit_look("derby-county", m.load_kits()["1888-89"]["derby-county"])
+    skin = m.player_colour(("head", "", "skin"), 1, kit, False, 10)
+    for base in ("tache", "beard"):
+        assert m.player_colour(("head", "", base), 1, kit, False, 10) == skin
+    assert m.player_colour(("head", "cap", "hair"), 1, kit, True, 10) == m.player_colour(
+        ("head", "", "hair"), 1, kit, False, 10)  # no cap in the kit sheet, not even the keeper's
+
+
+def test_clubs_with_caps_say_so_in_the_index(index):
+    kits = m.load_kits()
+    for s in index["sheets"]:
+        if s["kind"] == "kit":
+            raw = kits[s["season"]][s["club"]]
+            assert s.get("caps", False) == bool(raw.get("caps")), s["id"]
+            if raw.get("caps"):
+                assert len(s["cap"]) == 7 and s["cap"][0] == "#"

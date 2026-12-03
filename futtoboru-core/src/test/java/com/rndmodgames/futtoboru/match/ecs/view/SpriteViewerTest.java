@@ -66,7 +66,7 @@ class SpriteViewerTest {
                     for (int f = 0; f < a.frames(); f++) {
                         int[] r = layout.regions().get(index.regionName(a, d, f));
                         assertNotNull(r, s.id() + " " + index.regionName(a, d, f));
-                        assertTrue(r[4] >= 0 && r[4] < r[2] && r[5] >= 0 && r[5] < r[3], "pivot inside the region");
+                        assertTrue("look".equals(s.kind()) || r[4] >= 0 && r[4] < r[2] && r[5] >= 0 && r[5] < r[3], "pivot inside the region");
                     }
                 }
             }
@@ -154,7 +154,7 @@ class SpriteViewerTest {
             assertEquals("player/run", f.animation);
             assertEquals(2, f.direction);
             assertEquals(2, f.sprite.scale);
-            assertEquals(1.03, f.texel, 1e-5, "E-21n: the exact perspective size, 10.3 px/m on a 10 px/m sheet");
+            assertEquals(1.03 * ManLook.heightScale(f.look), f.texel, 1e-5, "E-21n: the exact perspective size, 10.3 px/m on a 10 px/m sheet");
             assertNotNull(f.overlay, "mud on a wet pitch");
             assertEquals(IndexActorSprites.MUD_MAX_ALPHA, f.overlayAlpha, 1e-6);
             int before = f.frame;
@@ -174,7 +174,7 @@ class SpriteViewerTest {
             assertEquals("keeper/idle", f.animation);
             assertEquals(6, f.direction);
             assertEquals(2, f.sprite.scale);
-            assertEquals(0.66, f.texel, 1e-5, "E-21n: far side smaller, by depth only");
+            assertEquals(0.66 * ManLook.heightScale(f.look), f.texel, 1e-5, "E-21n: far side smaller, by depth only");
             p.viewPixelsPerMetre = ViewCamera.WIDE_PIXELS_PER_METRE;
             p.pixelsPerMetre = 3.3;
             assertEquals(1, sprites.actor(p).sprite.scale, "wide view: 1x");

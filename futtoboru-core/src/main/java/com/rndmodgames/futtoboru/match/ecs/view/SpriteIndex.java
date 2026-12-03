@@ -26,9 +26,10 @@ public final class SpriteIndex {
     /**
      * One sheet (a PNG with one layout). Kit sheets carry their shirt {@code colours} (0xRRGGBB, pattern order; empty
      * for other kinds) and {@code change} when the sheet is a club's change kit ({@code "variant": "change"}, MD-02b).
+     * {@code cap} (SPR-01) is the cap colour (0xRRGGBB) the whole outfield side wears, -1 when it wears none.
      */
     public record Sheet(String id, String file, String kind, String layout, int scale, double pixelsPerMetre,
-            String club, String season, List<Integer> colours, String pattern, boolean change) {
+            String club, String season, List<Integer> colours, String pattern, boolean change, int cap) {
     }
 
     /** One animation of a layout: {@code dirs} 8 for directional animations, else 0. */
@@ -102,7 +103,8 @@ public final class SpriteIndex {
             sheets.add(new Sheet(s.getString("id"), s.getString("file"), s.getString("kind"), s.getString("layout"),
                     s.getInt("scale", 1), s.getDouble("pixelsPerMetre", 5), s.getString("club", null),
                     s.getString("season", null), colours(s.get("colours")),
-                    s.getString("pattern", null), "change".equals(s.getString("variant", null))));
+                    s.getString("pattern", null), "change".equals(s.getString("variant", null)),
+                    s.getBoolean("caps", false) ? KitColours.parse(s.getString("cap", "#000000")) : -1));
         }
         Map<String, Layout> layouts = new LinkedHashMap<>();
         for (JsonValue l = root.get("layouts").child; l != null; l = l.next) {

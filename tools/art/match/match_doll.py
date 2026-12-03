@@ -477,8 +477,10 @@ def render(state: str, frame: int, direction: int, S: int, look: dict) -> Geo:
         cap = "cap" if u > 0.2 else ("peak" if (f > 0.55 and -0.05 < u < 0.35) else "")
         if u > 0.38 or (f < -0.25 and u > -0.55):
             base = "hair"
-        elif f > 0.8 and -0.48 < u < -0.15 and abs(s) < 0.48:
+        elif f > 0.5 and -0.8 < u < -0.05 and abs(s) < 0.5:
             base = "tache"
+        elif f > 0.2 and -1.0 < u < -0.05:
+            base = "beard"  # SPR-01: jaw and chin; kits draw it as skin, the look overlay as a full beard
         else:
             base = "skin"
         if hat == "cap":
