@@ -15,6 +15,8 @@ import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.CommitteeMotion;
 import com.rndmodgames.futtoboru.data.GroundWork;
 import com.rndmodgames.futtoboru.engine.grounds.GroundLeases;
+import com.rndmodgames.futtoboru.engine.grounds.GroundMoves;
+import com.rndmodgames.futtoboru.engine.grounds.LimitedCompanies;
 import com.rndmodgames.futtoboru.engine.grounds.GroundWorks;
 import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.Match;
@@ -149,6 +151,9 @@ public class CommitteeScreenTable extends VisTable {
             add(leaseCard).colspan(2).top().left().growX().pad(gap).row();
         }
 
+        // GRD-03b: the limited company (the annual meeting's proposal, the shares, the directors)
+        add(companyCard(currentGame, club)).colspan(2).top().left().growX().pad(gap).row();
+
         // members: a table of their own (header, bands)
         add(Cards.heading(LanguageModLoader.getValue("committee_members"), "subheading")).colspan(2).left()
                 .padLeft(gap).padTop(gap).row();
@@ -265,6 +270,17 @@ public class CommitteeScreenTable extends VisTable {
                     GameFormat.mediumDate(lease.getSearchOn().plusDays(GroundLeases.SEARCH_DAYS).toLocalDate())), "text.primary"))
                     .colspan(2).left().width(wide).row();
         }
+        if (GroundMoves.underWay(club)) {
+            card.add(Cards.prose(GroundMoves.underWayLine(club), "text.primary")).colspan(2).left().width(wide).row();
+        }
+        String crowdLine = GroundMoves.crowdLine(club, now);
+        if (crowdLine != null) {
+            card.add(Cards.prose(crowdLine, "text.secondary")).colspan(2).left().width(wide).row();
+            VisTable welcome = new VisTable();
+            welcome.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                    LanguageModLoader.getValue("ground_move_welcome"), GroundMoves.welcome(club, now), null, false)).left();
+            card.add(welcome).colspan(2).left().padLeft(indent).row();
+        }
         if (GroundLeases.owned(club)) {
             return card;
         }
@@ -310,6 +326,59 @@ public class CommitteeScreenTable extends VisTable {
                 LanguageModLoader.format("ground_seek_line", Money.format(Shortlists.pounds(GroundLeases.SEARCH_PENCE)),
                         GameFormat.integer(GroundLeases.SEARCH_DAYS), GameFormat.integer(
                                 (int) Math.round(GroundLeases.searchChance(club) * 100))));
+        // GRD-03b: a ground found may be leased, or a new one built
+        if (lease.isSearchFound() && !GroundMoves.underWay(club)) {
+            card.add(Cards.prose(LanguageModLoader.getValue("ground_move_found"), "text.primary")).colspan(2).left().width(wide).row();
+        }
+        for (String path : new String[] { com.rndmodgames.futtoboru.data.GroundMove.LEASE,
+                com.rndmodgames.futtoboru.data.GroundMove.BUILD }) {
+            leaseRow(card, "ground_move_" + path, GroundMoves.whyNot(club, path, now), wide, indent, null,
+                    () -> {
+                        com.rndmodgames.futtoboru.tables.recruitment.SpendConfirm.spend(getStage(), club,
+                                GroundMoves.costPence(club, path), () -> {
+                                    GroundMoves.start(club, path, currentGame.getGameDate());
+                                    updateDynamicComponents();
+                                });
+                    }, GroundMoves.offerLine(club, path));
+        }
+        return card;
+    }
+
+    /** GRD-03b: the limited company: what the members think of it (words + stars), the shares, the directors. */
+    VisTable companyCard(SaveGame currentGame, Club club) {
+        java.time.LocalDateTime now = currentGame.getGameDate();
+        float indent = UiTheme.space("lg");
+        float wide = UiTheme.size("text.wrap.narrow");
+        VisTable card = Cards.card();
+        Cards.section(card, LanguageModLoader.getValue("company_heading"), 2);
+        com.rndmodgames.futtoboru.data.LimitedCompany co = LimitedCompanies.of(club);
+        if (co != null) {
+            card.add(Cards.prose(LanguageModLoader.format("company_is", GameFormat.mediumDate(co.getIncorporatedOn().toLocalDate())),
+                    "text.primary")).colspan(2).left().width(wide).row();
+            card.add(Cards.prose(LimitedCompanies.line(co), "text.primary")).colspan(2).left().width(wide).row();
+            card.add(Cards.prose(LanguageModLoader.getValue("company_liability"), "text.secondary")).colspan(2).left().width(wide).row();
+            if (co.getLastElection() != null) {
+                card.add(Cards.prose(LanguageModLoader.format("company_last_election", GameFormat.integer(co.getLastElectionYear()),
+                        LanguageModLoader.format(co.getLastElection(), "")), "text.secondary")).colspan(2).left().width(wide).row();
+            }
+            return card;
+        }
+        card.add(Cards.prose(LanguageModLoader.getValue("company_members_club"), "text.primary")).colspan(2).left().width(wide).row();
+        double support = LimitedCompanies.support(club, now);
+        VisTable row = new VisTable();
+        row.add(new VisLabel(LanguageModLoader.getValue("company_support_label"))).left().padRight(UiTheme.space("xs"));
+        row.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                LanguageModLoader.getValue(LimitedCompanies.supportKey(support)), LimitedCompanies.supportStars(support), null, false)).left();
+        card.add(row).colspan(2).left().padLeft(indent).row();
+        leaseRow(card, "company_propose", LimitedCompanies.proposeWhyNot(club, now), wide, indent,
+                () -> LimitedCompanies.propose(club, currentGame.getGameDate()), LanguageModLoader.format("company_offer", GameFormat.integer(LimitedCompanies.SHARES_ISSUED),
+                Money.format(Shortlists.pounds(LimitedCompanies.SHARE_PENCE)),
+                GameFormat.integer(LimitedCompanies.expectedShares(club, now))));
+        com.rndmodgames.futtoboru.data.LimitedCompany tried = club.getCommittee().getCompany();
+        if (tried != null && tried.getRefusedOn() != null) {
+            card.add(Cards.prose(LanguageModLoader.format("company_refused", GameFormat.mediumDate(tried.getRefusedOn().toLocalDate())),
+                    "text.secondary")).colspan(2).left().width(wide).row();
+        }
         return card;
     }
 

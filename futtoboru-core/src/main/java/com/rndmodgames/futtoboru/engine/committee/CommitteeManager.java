@@ -611,7 +611,8 @@ public final class CommitteeManager {
     /** BUG-08: what the club's debt level costs in a week's confidence (0 to 2), read directly, for every club. */
     static int debtWeight(Club club) {
         int level = BudgetManager.debtLevel(club);
-        return level >= 3 ? 2 : level == 2 ? 1 : 0;
+        // GRD-03b: a limited company's committee men are not personally on the hook: one step less
+        return com.rndmodgames.futtoboru.engine.grounds.LimitedCompanies.easeDebt(club, level >= 3 ? 2 : level == 2 ? 1 : 0);
     }
 
     /** Impatient committees take bad news harder: 0.75 (all patient) to 1.25. */
