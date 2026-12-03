@@ -420,6 +420,13 @@ The single-seed contract is noisy (draw σ ≈ 3.3 pp; any bit change reshuffles
 Roadmap mapping: E-02 → E-10..E-15 + E-17; E-03 → E-12, E-14, E-16; E-04 ticker/report consumes E-17; E-05 = E-20;
 E-06 = switch `MatchSimulator` to the ECS engine after E-20 passes.
 
+**E-06 status (2026-12-03, `ecs-0.37`).** The switch is built: `MatchSimulator` asks `MatchEngines.forGame` (ECS world,
+Settings option or `-D` flag), an ECS failure falls back to the instant result on the same stream, New Career has
+"Match engine of this world", and `WorldOptions.ECS_BY_DEFAULT` (false) is the producer's flip (E06-PLUMB). Gate:
+`python tools/dev/verdict.py --gate` (GATE-36); season soak E19-SOAK on 2 seeds plus a four-season nightly (ECS-SOAK2);
+E-19 budget on wall time (DAY-PERF, PERF-1/2). Left: the calibration contract, red since ENG-FIX1 (home wins low),
+goes back in the bands with **CAL-D**; then **7 green daily verdicts in a row (0/7 today)**; then the flip.
+
 **Can start now on WORKSTATION without touching BOOK3PRO areas:** E-10, E-11, E-12, E-13, E-14, E-16, and the
 E-19 benchmark (all in new `match/ecs` packages, test data in code). Wait for: E-01 data (E-15 real ratings),
 `MatchSimulator` hook-up (E-17, coordinate), data-pack JSON + validator (E-20), saves (E-22).
