@@ -1,0 +1,234 @@
+{
+  "club": {
+    "south-melbourne-hellas": {
+      "hook": "El club griego-australiano de Albert Park, miembro fundador de la NSL.",
+      "history": [
+        "South Melbourne se formó en 1959 como South Melbourne Hellas al fusionar tres clubes en apuros de Melbourne, el South Melbourne United, el Yarra Park Aias y el Hellenic; Theo Marmaras, presidente del Hellenic, propuso la fusión y fue el primer presidente. Jugó al principio en el Middle Park Stadium.",
+        "Ganó su primer título de Victoria en 1960, fue miembro fundador de la National Soccer League en 1977 y jugó todas las temporadas de la NSL hasta 2004. Ganó el título de la NSL en 1984, 1990-91, 1997-98 y 1998-99, y se mudó al Lakeside Stadium a mediados de los años noventa."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/South_Melbourne_FC"
+      ]
+    },
+    "marconi-stallions": {
+      "hook": "El club de la comunidad italiana de Bossley Park, cuatro veces campeón de la NSL.",
+      "history": [
+        "El Marconi nació del Club Marconi, un club de bochas fundado por 106 miembros de la comunidad italiana de Sídney en los suburbios del oeste; los hermanos Sartor ofrecieron el terreno de Bossley Park, y el primer equipo senior de fútbol ganó el campeonato amateur de Nueva Gales del Sur de 1961.",
+        "Ganó la Primera División de Nueva Gales del Sur en 1972 y 1973, fue miembro fundador de la National Soccer League en 1977 (como Marconi Fairfield, luego Marconi Stallions) y ganó la NSL en 1979, 1988, 1989 y 1992-93. Su campo es el Marconi Stadium, apodado el Palacio."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Marconi_Stallions_FC"
+      ]
+    },
+    "sydney-olympic": {
+      "hook": "El club panhelénico de la comunidad griega de Sídney, campeón de la NSL en 1990 y 2002.",
+      "history": [
+        "El Sydney Olympic se fundó el 28 de noviembre de 1957 en casa de Christos Giannakoulias, en Alexandria (Sídney), como Pan-Hellenic Soccer Club para la comunidad griega, con camiseta a rayas azules y blancas.",
+        "Llegó a la primera división de Nueva Gales del Sur en 1961 y se unió como miembro fundador a la National Soccer League en 1977, con el nombre de Sydney Olympic. Ganó la NSL en 1989-90 (2-0 al Marconi) y en 2001-02, y jugó 27 temporadas de la NSL."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sydney_Olympic_FC"
+      ]
+    },
+    "adelaide-city": {
+      "hook": "El Juventus de Adelaida, tres veces campeón de la NSL.",
+      "history": [
+        "El Adelaide City nació en 1946 como Juventus, fundado por el comerciante Mario Bailetti y antiguos miembros del Savoia en la trastienda de su tienda de deportes de Hindley Street; pasó a llamarse Adelaide Juventus en 1960 y Adelaide City en 1977, y conservó las rayas blancas y negras del club italiano.",
+        "Miembro fundador de la National Soccer League en 1977, ganó la NSL en 1986, 1991-92 y 1993-94 y el Campeonato de Clubes de Oceanía de 1987, el primer título continental de un club australiano, antes de retirarse por motivos económicos antes de 2003-04."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Adelaide_City_FC"
+      ]
+    },
+    "sydney-city": {
+      "hook": "El Hakoah que ganó cuatro de los seis primeros títulos de la NSL.",
+      "history": [
+        "El Sydney Hakoah se formó en 1939 por inmigrantes judíos que jugaban en Rushcutters Bay. En 1977 era el Eastern Suburbs Hakoah cuando ganó la primera tabla de la National Soccer League, y poco después pasó a llamarse Sydney City y jugó en el ES Marks Field.",
+        "Ganó la NSL en 1977, 1980, 1981 y 1982 y fue subcampeón en 1983 y 1985; en 1987 se retiró una jornada después del inicio de la temporada."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sydney_Hakoah"
+      ]
+    },
+    "heidelberg-united": {
+      "hook": "El club griego de Melbourne, de Heidelberg West.",
+      "history": [
+        "El Heidelberg United se formó en 1958 por inmigrantes griegos de Florina con el nombre de Alexander The Great-Melbourne Soccer Club, con colores amarillo y negro, y entró en la Provisional League de Victoria en 1959; ganó su primer título en 1960.",
+        "Miembro fundador de la National Soccer League en 1977, se trasladó al campo de la Villa Olímpica de Heidelberg West, fue subcampeón en 1979 y 1980 y ganó la Copa de la NSL en 1992-93 y 1996-97. Fue excluido de la NSL en 1995."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Heidelberg_United_FC"
+      ]
+    },
+    "melbourne-knights": {
+      "hook": "El club croata-australiano del oeste de Melbourne, campeón en 1995 y 1996.",
+      "history": [
+        "El club se fundó en 1953 como Croatia por inmigrantes croatas en los suburbios del oeste de Melbourne y jugó su primer partido el 10 de abril de 1953; en 1976 pasó a llamarse Essendon Croatia y en 1982 Melbourne Croatia.",
+        "Entró en la National Soccer League en 1984 y, como Melbourne Knights, ganó la NSL en 1994-95 y 1995-96; Mark Viduka marcó 16 y 18 goles en dos temporadas. Es propietario del Knights Stadium desde 1989."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Melbourne_Knights_FC"
+      ]
+    },
+    "perth-glory": {
+      "hook": "El club de Australia Occidental que ganó los dos últimos títulos de la NSL.",
+      "history": [
+        "El Perth Glory se presentó el 1 de diciembre de 1995, después de que un consorcio liderado por Nick Tana solicitara una plaza en la National Soccer League; obtuvo la licencia para 1996-97 y jugó su primer partido de la NSL en octubre de 1996.",
+        "Con Bernd Stange y Mich d'Avray ganó la NSL en 2002-03 y 2003-04, los dos últimos campeonatos, y fue uno de los ocho equipos originales de la A-League en 2004."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Perth_Glory_FC"
+      ]
+    },
+    "mount-wellington-afc": {
+      "hook": "El club de Auckland que ganó seis veces la liga nacional en los años setenta y ochenta.",
+      "history": [
+        "El Mount Wellington, de Panmure (Auckland), fue un equipo fuerte en los años setenta y ochenta: ganó la liga nacional de Nueva Zelanda en 1972, 1974, 1979, 1980, 1982 y 1986 y la Chatham Cup en 1973, 1980, 1982, 1983 y 1990.",
+        "Conocido más tarde como University-Mount Wellington, volvió a ganar la Chatham Cup en 2001 y 2003. Varios All Whites de la plantilla del Mundial de 1982 jugaron en el club o en sus predecesores, entre ellos Ricki Herbert, Glen Adam y Billy McClure."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mount_Wellington_AFC"
+      ]
+    },
+    "christchurch-united": {
+      "hook": "El club de la Isla Sur que ganó seis ligas nacionales.",
+      "history": [
+        "El Christchurch United se formó en 1970 por la fusión de varios clubes de Christchurch y fue el único aspirante de la Isla Sur en la primera National Soccer League de Nueva Zelanda.",
+        "Ganó la liga en 1973, 1975, 1978, 1987, 1988 y 1991 y la Chatham Cup en 1972, 1974, 1975, 1976, 1989 y 1991, y logró el doblete de liga y copa en 1975."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Christchurch_United"
+      ]
+    },
+    "gisborne-city": {
+      "hook": "Los Sky Blues de Gisborne, campeones de Nueva Zelanda en 1984.",
+      "history": [
+        "El Gisborne City nació en 1939 como Eastern Union y adoptó el nombre de Gisborne City en 1968; ganó catorce campeonatos consecutivos de Poverty Bay entre 1953 y 1966 y fue miembro fundador de la National Soccer League en 1970.",
+        "En 1984 se convirtió en el primer club de fuera de Auckland, Wellington y Christchurch que ganó la liga nacional, y ganó la Chatham Cup en 1987. En 1989 llegaron los problemas económicos y deportivos, y su sociedad se disolvió en 2014."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gisborne_City_AFC"
+      ]
+    },
+    "al-quwa-al-jawiya": {
+      "hook": "El club más antiguo de Irak, fundado por oficiales de la Fuerza Aérea en el RAF Hinaidi en 1931.",
+      "history": [
+        "El Al-Quwa Al-Jawiya se fundó el 4 de julio de 1931 por oficiales de la Fuerza Aérea iraquí en la base británica de RAF Hinaidi con el nombre de Gipsy Moth, por los aviones de la primera flota, y pronto pasó a llamarse Al-Quwa Al-Jawiya Al-Malakiya. Se le describe como el club más antiguo de Irak y ganó su primer trofeo en 1933.",
+        "Dominó la liga regional de la Asociación Central (1957-58, 1961-62, 1963-64, 1972-73), ganó la Primera División Nacional de 1973-74 y la primera liga de clubes de 1974-75, jugó como Al-Tayaran de 1974 a 1991 y en 1996-97 ganó la liga, la Copa, la Supercopa y el Campeonato de Bagdad."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Quwa_Al-Jawiya"
+      ]
+    },
+    "al-zawraa": {
+      "hook": "El club más laureado de Irak, fundado en 1969 como Al-Muwasalat.",
+      "history": [
+        "El Al-Zawraa nació el 29 de junio de 1969 como Al-Muwasalat, el club deportivo del transporte, y adoptó el nombre de Al-Zawraa el 16 de noviembre de 1972. Su equipo, creado por el ministro de Transportes con jugadores del disuelto Al-Naqil, pasó de la cuarta división a la máxima categoría en 1975.",
+        "Ganó la liga en su primera temporada en Primera, 1975-76, y de nuevo en 1976-77 y 1978-79; los años noventa fueron su mejor década, con títulos en 1990-91, 1993-94, 1994-95, 1995-96 y 1998-99 y tres dobletes seguidos. Tiene 14 ligas, el máximo de Irak."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Zawraa_SC"
+      ]
+    },
+    "al-shorta-baghdad": {
+      "hook": "El club de la Policía de Bagdad, campeón en 1980 y ganador de la primera Copa de Clubes Campeones Árabes.",
+      "history": [
+        "El equipo del Al-Shorta data de 1932, cuando las Escuelas de Policía de Bagdad, bajo su director Mudhafar Ahmed, formaron un conjunto; tras la época de las selecciones (1948-1974), el club se constituyó en 1974 con la nueva liga de clubes y se registró como club deportivo en 1978.",
+        "Ganó su primer título de liga en 1979-80 y la primera Copa de Clubes Campeones Árabes en 1982, y ha ganado la liga ocho veces, la mayoría desde 2012."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Shorta_SC"
+      ]
+    },
+    "al-talaba": {
+      "hook": "El club de la Universidad de Bagdad, cinco veces campeón de Irak.",
+      "history": [
+        "El Al-Talaba se fundó formalmente el 17 de diciembre de 1969 como Jami'at Baghdad, de la Universidad de Bagdad, y su origen se remonta a una selección universitaria de 1961; ascendió a Primera en 1974-75. Antes de 1978-79 se fusionó con un club nuevo del mismo nombre y pasó a llamarse Al-Talaba (los Estudiantes).",
+        "Ganó su primera liga en 1980-81 y sumó las de 1981-82, 1985-86, 1992-93 y 2001-02."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Talaba_SC"
+      ]
+    },
+    "al-arabi-kuwait": {
+      "hook": "El primer gran equipo de Kuwait, fundado en 1953 como Al-Uruba.",
+      "history": [
+        "El Al-Arabi se fundó a mediados de 1953 como Al-Uruba, uno de los primeros equipos de Kuwait, y adoptó el nombre de Al-Arabi el 20 de octubre de 1960. Fue el primer equipo kuwaití que jugó amistosos en el extranjero y ganó 1-0 a la Lazio en 1974.",
+        "Ganó la Liga Premier de Kuwait en sus tres primeras temporadas oficiales desde 1961-62 y de nuevo en 1965-66, 1966-67, 1969-70, 1979-80 y cuatro años seguidos desde 1981-82, y ganó la primera Copa de Clubes Campeones del Golfo en 1982."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Al-Arabi_SC_(Kuwait)"
+      ]
+    },
+    "kuwait-sc": {
+      "hook": "El club de la ciudad de Kuwait, campeón cinco veces en los años sesenta y setenta.",
+      "history": [
+        "El Kuwait Sports Club se fundó el 20 de octubre de 1960 y tiene su sede en la ciudad de Kuwait, en el barrio de Kaifan. Ganó la Liga Premier de Kuwait en 1964-65, 1967-68, 1971-72, 1973-74, 1976-77 y 1978-79.",
+        "Volvió a la cima en 2000-01 y ganó cuatro títulos en la década de 2000 junto al Qadsia, y ganó la Copa AFC en 2009, 2012 y 2013."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kuwait_SC"
+      ]
+    },
+    "qadsia-sc": {
+      "hook": "El Castillo Amarillo de Hawalli, fundado en 1953 como Al-Jazira.",
+      "history": [
+        "El Qadsia se fundó en 1953 como Al-Jazira, uno de los primeros clubes kuwaitíes junto al Al-Arabi y el Kuwait SC, y pasó a llamarse Qadsia el 20 de octubre de 1960. Ganó su primera liga en 1968-69.",
+        "Volvió a ganarla en 1970-71, 1972-73, 1974-75, 1975-76 y 1977-78 y fue campeón en 2002-03, 2003-04 y 2004-05, y llegó a las semifinales de la Liga de Campeones de la AFC en 2006."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Qadsia_SC"
+      ]
+    },
+    "april-25-sc": {
+      "hook": "El club del ejército en Pionyang, el más laureado de Corea del Norte.",
+      "history": [
+        "El April 25 Sports Club pertenece al Ministerio de Defensa Nacional y sus jugadores profesionales se consideran oficiales del Ejército Popular de Corea. La página lo sitúa en marzo de 1947 o julio de 1949 como Central Sports Training School Sports Club, rebautizado April 25 en 1971 o 1972.",
+        "Ganó el campeonato norcoreano todos los años de 1984 a 1988 y de nuevo en 1990, 1992-95, 2002-03 y 2010-13, y llegó a la final de la Copa AFC de 2019."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/April_25_Sports_Club"
+      ]
+    },
+    "persija-jakarta": {
+      "hook": "Los Tigres de Kemayoran, club fundador de la federación indonesia de fútbol.",
+      "history": [
+        "El Persija se remonta al club fundado en Batavia el 28 de noviembre de 1928 como el club de los residentes indonesios de Yakarta bajo dominio holandés (VIJ); junto con otros seis clubes constituyó la PSSI el 19 de abril de 1930 y adoptó el nombre de Persija en 1950.",
+        "Conocido como Macan Kemayoran, dominó la era de la Perserikatan con títulos en 1953-54, 1962-64, 1971-73, 1973-75 (compartido con el PSMS) y 1978-79, después de los cuatro del VIJ entre 1931 y 1938."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Persija_Jakarta"
+      ]
+    },
+    "persib-bandung": {
+      "hook": "El Príncipe Azul de Bandung, nacido de clubes locales en 1919.",
+      "history": [
+        "El Persib se remonta a la Bandoeng Inlandsche Voetbal Bond, creada el 5 de enero de 1919 al fusionar clubes locales de Bandung; fue club fundador de la PSSI en 1930 y adoptó los nombres PSIB y luego Persib a comienzos de los años treinta (las fuentes difieren en la fecha).",
+        "Ganó la Perserikatan en 1937, 1959-61, 1986, 1989-90 y 1993-94, y fue el primer campeón de la Liga Indonesia profesional en 1994-95."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Persib_Bandung"
+      ]
+    },
+    "psms-medan": {
+      "hook": "Los Gallos de Medan, cinco veces campeón de la Perserikatan.",
+      "history": [
+        "El PSMS se fundó el 21 de abril de 1950 por representantes de seis clubes aficionados de Medan, que coordinaron 23 clubes de la ciudad. Creció en los años cincuenta y sesenta con el apodo de los Killers.",
+        "Ganó la Perserikatan en 1966-67, 1969-71, 1973-75 (compartida con el Persija), 1983 y 1985, y representó a Indonesia en el Torneo Asiático de Clubes Campeones de 1970."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSMS_Medan"
+      ]
+    },
+    "persebaya-surabaya": {
+      "hook": "Los Cocodrilos Verdes de Surabaya, fundados en 1927.",
+      "history": [
+        "El Persebaya nació el 18 de junio de 1927 como Soerabajasche Indonesische Voetbal Bond, fundado por M. Pamoedji y Paidjo para que los jugadores indonesios nativos pudieran competir contra la Soerabajasche Voetbal Bond, dominada por los holandeses; pasó a llamarse Persibaja en 1938 y más tarde Persebaya.",
+        "Ganó sus primeras Perserikatan en 1951 y 1952 y de nuevo en 1978 y 1987-88, y la Primera División de la Liga Indonesia en 1996-97 y 2004."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Persebaya_Surabaya"
+      ]
+    }
+  }
+}
