@@ -25,3 +25,9 @@ Clubs: Olympiacos, PAOK, AEK, Panathinaikos, Salzburg, Rapid, Basel, Copenhagen,
 ## Next
 1. Wikidata births for the Aberdeen/Galatasaray/Fenerbahce/Celtic/Rangers men that R-377 part 2 did not reach, and for the 2024-25 pages of the same clubs.
 2. Trabzonspor/Sturm/YB/Sparta: look for a 2025-26 squad on a source that prints the season (club site is not a source we fetched).
+
+## Fold (R-380, 2026-12-03)
+- `incoming/R-380/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/dedupe.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 744 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
