@@ -11,6 +11,8 @@ from collections import Counter, defaultdict
 
 SEASON_ID = re.compile(r"^(\d{4})-(\d{2}|\d{4})$")
 LEAGUE_COMPETITION = "football-league"
+SECOND_COMPETITION = "football-league-second"  # SJ-91: the Second Division from 1892-93
+LEAGUE_COMPETITIONS = (LEAGUE_COMPETITION, SECOND_COMPETITION)
 ONE_POINT_ZERO = range(1888, 1893)       # start years of the 1.0 seasons (1888-89 .. 1892-93)
 WEEKDAY = {"monday": 0, "tuesday": 1, "wednesday": 2, "thursday": 3, "friday": 4, "saturday": 5, "sunday": 6}
 # SEASON_PACKS §7 rule 9: a man in two squads of one season is an error once the 1889-92 packs are in core
@@ -187,6 +189,20 @@ def check_season_packs(rep, seasons: dict, manifests: list, squads_by_season: di
             if isinstance(parts, list) and isinstance(want, (int, float)) and len(parts) != want:
                 rep.error(f"{w} edition `{ed.get('id')}`",
                           f"{len(parts)} participants, but era `league.topDivisionClubs` is {want:g} on {day}")
+        # 3b (SJ-91): a Second Division edition needs the era to run two divisions that day, and its size follows
+        # `league.secondDivisionClubs` where the era defines it (LG-1892a); the era does not know it yet, so no size check then
+        for ed in season.get("editions") or []:
+            if not isinstance(ed, dict) or ed.get("competition") != SECOND_COMPETITION:
+                continue
+            parts = ed.get("participants")
+            day = first_league_day(sid, seasons)
+            want = era_param("league.secondDivisionClubs", day, baselines, events) if day else None
+            if isinstance(parts, list) and isinstance(want, (int, float)) and want > 0 and len(parts) != want:
+                rep.error(f"{w} edition `{ed.get('id')}`",
+                          f"{len(parts)} participants, but era `league.secondDivisionClubs` is {want:g} on {day}")
+            first = [e for e in season.get("editions") or [] if isinstance(e, dict) and e.get("competition") == LEAGUE_COMPETITION]
+            if isinstance(parts, list) and first and set(parts) & set(first[0].get("participants") or []):
+                rep.error(f"{w} edition `{ed.get('id')}`", "a club sits in both divisions")
     # 1: `pack.json` `seasons` contiguous (each one starts the year after the one before)
     for pack, man in manifests:
         if not isinstance(man, dict):
@@ -221,7 +237,7 @@ def check_season_packs(rep, seasons: dict, manifests: list, squads_by_season: di
                     rep.error(f"{where}[{i}]", f"{side} `{r.get(side)}` is not a participant of `{r['edition']}`")
         for eid, n in per_edition.items():
             ed = editions[eid]
-            if ed.get("competition") == LEAGUE_COMPETITION and isinstance(ed.get("participants"), list):
+            if ed.get("competition") in LEAGUE_COMPETITIONS and isinstance(ed.get("participants"), list):
                 k = len(ed["participants"])
                 if n != k * (k - 1):
                     rep.error(where, f"League edition `{eid}` has {n} results, {k} clubs play {k * (k - 1)}")

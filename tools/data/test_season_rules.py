@@ -320,3 +320,32 @@ def test_table_from_results():
     t = pack_ready.table_from_results([{"home_id": "a", "away_id": "b", "home_goals": "3", "away_goals": "1"},
                                        {"home_id": "b", "away_id": "a", "home_goals": "", "away_goals": ""}])
     assert t["a"] == [1, 1, 0, 0, 3, 1, 2] and t["b"] == [1, 0, 0, 1, 1, 3, 0]
+
+
+# SJ-91: the Second Division (football-league-second) is a League edition too
+def _two_divisions(first, second, results=None):
+    ed1 = {"id": "football-league-1892-93", "competition": "football-league", "participants": first}
+    ed2 = {"id": "football-league-second-1892-93", "competition": "football-league-second", "participants": second}
+    seasons = {"1892-93": {"id": "1892-93", "start": "1892-04-01T04:00:00", "editions": [ed1, ed2]}}
+    base = [({"parameters": {"league": {"topDivisionClubs": len(first)}}}, "baseline")]
+    rep = Rep()
+    sr.check_season_packs(rep, seasons, [], {}, results or [], base, [])
+    return "\n".join(rep.errors)
+
+
+def test_second_division_edition_is_complete_and_disjoint():
+    a, b = ["a1", "a2", "a3"], ["b1", "b2", "b3"]
+    assert _two_divisions(a, b) == ""
+    assert "a club sits in both divisions" in _two_divisions(a, ["a1", "b1"])
+    res = [{"edition": "football-league-second-1892-93", "home": "b1", "away": "b2"}]
+    out = _two_divisions(a, b, [(res, "results.json", "1892-93")])
+    assert "League edition `football-league-second-1892-93` has 1 results, 3 clubs play 6" in out
+
+
+def test_second_division_size_follows_the_era_when_it_defines_it():
+    seasons = {"1892-93": {"id": "1892-93", "start": "1892-04-01T04:00:00", "editions": [
+        {"id": "football-league-second-1892-93", "competition": "football-league-second", "participants": ["b1", "b2"]}]}}
+    base = [({"parameters": {"league": {"topDivisionClubs": 16, "secondDivisionClubs": 12}}}, "baseline")]
+    rep = Rep()
+    sr.check_season_packs(rep, seasons, [], {}, [], base, [])
+    assert "2 participants, but era `league.secondDivisionClubs` is 12" in "\n".join(rep.errors)
