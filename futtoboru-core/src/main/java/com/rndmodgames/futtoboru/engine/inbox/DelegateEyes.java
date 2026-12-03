@@ -184,6 +184,22 @@ public final class DelegateEyes {
         return Perception.seen(l, h, (float) (centre / n));
     }
 
+    /**
+     * DEL-01b: the delegate's range on an applicant trainer's craft (the trainer's skill, {@code truth} on the 3..23
+     * judgement scale), read from his letter and an interview of {@code minutes}: his physical eye judges it
+     * ({@link Perception#sigma}), his fixed error on that man from its own fork
+     * ({@code perceive-staff:<observer>:<person>}, a new stream that moves no other draw).
+     */
+    public static Range trainerSkill(RandomSource root, Observer delegate, Person man, float truth, float minutes) {
+        if (man == null || man.getId() == null || delegate == null || delegate.judgement() == null || root == null) {
+            return Perception.UNSEEN;
+        }
+        double sigma = Perception.sigma(delegate.judgement().getPhysical(), Perception.Group.PHYSICAL, false, minutes);
+        RandomSource r = root.fork("perceive-staff:" + delegate.key() + ":" + man.getId());
+        double z = (r.nextDouble() + r.nextDouble() + r.nextDouble() - 1.5) / 1.5;
+        return Perception.range(truth, sigma, z, 0);
+    }
+
     private static boolean isOwn(Club club, Player p) {
         if (club == null || club.getPlayers() == null) {
             return false;
