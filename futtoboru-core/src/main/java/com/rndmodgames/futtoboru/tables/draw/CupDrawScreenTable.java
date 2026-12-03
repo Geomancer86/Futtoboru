@@ -22,7 +22,6 @@ import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.ui.UiTheme;
-import com.rndmodgames.futtoboru.system.Log;
 
 /**
  * Cup Draw Screen Table v1.0
@@ -145,26 +144,19 @@ public class CupDrawScreenTable extends VisTable {
         roundFixtures = new ArrayList<>();
         drawOrder = new ArrayList<>();
         if (currentEdition == null) {
-            Log.info(Log.UI_DRAW, "CupDrawScreenTable: currentEdition is null!");
             return;
         }
-        
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Collecting fixtures for edition: " + currentEdition.getName() + " (ID: " + currentEdition.getId() + ")");
-        
+
         // Find all matches for this edition that haven't been played
         List<Match> editionMatches = new ArrayList<>();
-        int totalClubsChecked = 0;
-        int matchesFoundForEdition = 0;
-        
+
         for (Club club : currentGame.getAllClubs()) {
-            totalClubsChecked++;
             if (club != null && club.getScheduledMatches() != null) {
                 for (Match match : club.getScheduledMatches()) {
-                    if (match != null && 
-                        match.getCompetitionEditionId() != null && 
+                    if (match != null &&
+                        match.getCompetitionEditionId() != null &&
                         match.getCompetitionEditionId().equals(currentEdition.getId())) {
-                        
-                        matchesFoundForEdition++;
+
                         if (!match.getIsPlayed() && !editionMatches.contains(match)) {
                             editionMatches.add(match);
                         }
@@ -172,13 +164,10 @@ public class CupDrawScreenTable extends VisTable {
                 }
             }
         }
-        
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Checked " + totalClubsChecked + " clubs, found " + matchesFoundForEdition + " total matches for edition, " + editionMatches.size() + " are unplayed.");
-        
+
         // BUG-07b: opening the screen only reads; the draw is made by the engine (AuthorityManager) or the button
 
         if (editionMatches.isEmpty()) {
-            Log.info(Log.UI_DRAW, "CupDrawScreenTable: Still no matches after generation attempt!");
             return;
         }
         
@@ -196,10 +185,7 @@ public class CupDrawScreenTable extends VisTable {
         // If no round found, default to round 1 (first round)
         if (maxRound == 0) {
             maxRound = 1;
-            Log.info(Log.UI_DRAW, "CupDrawScreenTable: No round found in matches, defaulting to round 1");
         }
-
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Round drawn: " + maxRound);
 
         // Collect the ties of that round (for the draw screen)
         for (Match m : editionMatches) {
@@ -208,9 +194,7 @@ public class CupDrawScreenTable extends VisTable {
                 roundFixtures.add(m);
             }
         }
-        
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Collected " + roundFixtures.size() + " matches for round " + maxRound);
-        
+
         // Build draw order: teams in the order they were drawn (team1, team2, team3, team4...)
         // This allows revealing teams one by one like Football Manager
         // Extract teams from matches in order: home1, away1, home2, away2, etc.
@@ -224,9 +208,7 @@ public class CupDrawScreenTable extends VisTable {
                 drawOrder.add(match.getAwayClubId());
             }
         }
-        
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Built drawOrder with " + drawOrder.size() + " teams");
-        
+
         // Sort matches for deterministic display (e.g. by home club name)
         Collections.sort(roundFixtures, (m1, m2) -> {
             Club c1 = currentGame.getClubById(m1.getHomeClubId());
@@ -317,11 +299,6 @@ public class CupDrawScreenTable extends VisTable {
 
         // Buttons
         VisTable buttonTable = new VisTable();
-
-        // Debug: Log button state
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Button state - allRevealed: " + allRevealed +
-            ", drawOrder: " + (drawOrder != null ? drawOrder.size() + " teams" : "null") +
-            ", currentRevealedIndex: " + currentRevealedIndex);
 
         // Show draw buttons if draw is not complete and we have teams to reveal
         if (!allRevealed && drawOrder != null && drawOrder.size() > 0 && currentRevealedIndex < drawOrder.size()) {

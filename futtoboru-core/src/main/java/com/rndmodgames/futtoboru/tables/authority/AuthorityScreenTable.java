@@ -28,7 +28,6 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.history.HistoryProvider;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
-import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
@@ -351,7 +350,6 @@ public class AuthorityScreenTable extends VisTable {
     /** The clubs of the current season ({@link #seasonClubs}), each with its year and source link. */
     private void listActiveTeams(VisTable teamsListTable) {
         List<Club> clubs = seasonClubs(currentGame, () -> ((Futtoboru) game).getSession().database().getSeasons());
-        Log.info(Log.UI_COMPETITIONS, "LISTING SEASON " + clubs.size() + " ACTIVE TEAMS");
         float gap = UiTheme.space("xxs");
         for (Club club : clubs) {
             teamsListTable.add(new VisLabel(club.getFullName())).width(UiTheme.size("col.xwide")).left().padTop(gap);

@@ -24,7 +24,6 @@ import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
-import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.tables.match.preview.MatchPreviewScreenTable;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -309,7 +308,6 @@ public class LeagueDetailScreenTable extends VisTable {
                 @Override
                 public void clicked(InputEvent event, float x, float y) {
                     if (menuManager != null) {
-                        Log.info(Log.UI_MENU, "LeagueDetail", "Club detail from the table: " + club.getName());
                         menuManager.setSelectedClubForDetail(club);
                         menuManager.setActiveMainScreen(GameScreenId.CLUB_DETAIL);
                     }

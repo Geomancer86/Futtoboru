@@ -23,7 +23,6 @@ import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
-import com.rndmodgames.futtoboru.system.Log;
 
 /**
  * Inbox Screen Table v2
@@ -245,12 +244,9 @@ public class InboxScreenTable extends VisTable {
      */
     public void selectMessageByType(String messageType) {
         if (messageType == null || currentGame == null || currentGame.getAllMessages() == null) {
-            Log.info(Log.UI_INBOX, "InboxScreenTable: Cannot select message - messageType or currentGame is null");
             return;
         }
-        
-        Log.info(Log.UI_INBOX, "InboxScreenTable: Selecting message by type: " + messageType);
-        
+
         // Find the first unread message of this type
         for (Message message : currentGame.getAllMessages()) {
             if (message != null && 
@@ -260,8 +256,6 @@ public class InboxScreenTable extends VisTable {
                 (message.getIsDeleted() == null || !message.getIsDeleted()) &&
                 isMessageRelevantToPlayer(message)) {
                 
-                Log.info(Log.UI_INBOX, "InboxScreenTable: Selected message: " + message.getTitle() + " (ID: " + message.getId() + ")");
-
                 // U-21: the letter opens full width (it is not marked read until the player opens it)
                 selectedMessage = message;
                 reading = true;
@@ -270,8 +264,6 @@ public class InboxScreenTable extends VisTable {
                 return;
             }
         }
-        
-        Log.info(Log.UI_INBOX, "InboxScreenTable: No unread message found with type: " + messageType);
     }
 
     /** BUG-01: opens {@code message} full width (the letter that stopped a "Continue to next event" run). */
@@ -333,7 +325,6 @@ public class InboxScreenTable extends VisTable {
                     filedView = false; // QOL-14: a tab is the tray again
                     backNumbers = null; // NP-02
                     desk = null; // DEL-01c
-                    Log.info(Log.UI_INBOX, "InboxScreenTable: Tab changed to " + t.name());
                     updateDynamicComponents();
                 }
             });
@@ -389,7 +380,6 @@ public class InboxScreenTable extends VisTable {
             @Override
             public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                 int n = InboxData.markAllRead(relevantMessages(), tab);
-                Log.info(Log.UI_INBOX, "InboxScreenTable: Marked " + n + " messages read in " + tab.name());
                 updateDynamicComponents();
             }
         });
@@ -500,9 +490,11 @@ public class InboxScreenTable extends VisTable {
                 if (button.isDisabled()) {
                     return;
                 }
-                boolean done = filed ? InboxData.unfile(message) : InboxData.file(currentGame, message, today());
-                Log.info(Log.UI_INBOX, "InboxScreenTable: '" + message.getTitle() + "' " + (filed ? "put back" : "filed")
-                        + (done ? "" : " refused"));
+                if (filed) {
+                    InboxData.unfile(message);
+                } else {
+                    InboxData.file(currentGame, message, today());
+                }
                 showList();
                 updateDynamicComponents();
                 if (menuManager != null) {
@@ -661,24 +653,16 @@ public class InboxScreenTable extends VisTable {
             // Method 1: Try to get league from actionData (preferred method)
             if (message.getActionData() instanceof Long) {
                 Long leagueId = (Long) message.getActionData();
-                Log.info(Log.UI_INBOX, "InboxScreenTable: Attempting to find league by ID from actionData: " + leagueId);
-                
-                if (currentGame != null && currentGame.getMainAuthority() != null && 
+
+                if (currentGame != null && currentGame.getMainAuthority() != null &&
                     currentGame.getMainAuthority().getLeagues() != null) {
                     for (com.rndmodgames.futtoboru.data.League l : currentGame.getMainAuthority().getLeagues()) {
                         if (l != null && l.getId() != null && l.getId().equals(leagueId)) {
                             league = l;
-                            Log.info(Log.UI_INBOX, "InboxScreenTable: Found league by ID: " + league.getName());
                             break;
                         }
                     }
                 }
-                
-                if (league == null) {
-                    Log.info(Log.UI_INBOX, "InboxScreenTable: WARNING - Could not find league with ID: " + leagueId);
-                }
-            } else {
-                Log.info(Log.UI_INBOX, "InboxScreenTable: actionData is not a Long, trying to extract league name from title/content");
             }
             
             // Method 2: Extract league name from message title (fallback)
@@ -687,25 +671,21 @@ public class InboxScreenTable extends VisTable {
                 String title = message.getTitle();
                 if (title.contains(" - ")) {
                     String leagueName = title.substring(title.lastIndexOf(" - ") + 3).trim();
-                    Log.info(Log.UI_INBOX, "InboxScreenTable: Attempting to find league by name from title: " + leagueName);
-                    
+
                     if (currentGame != null && currentGame.getMainAuthority() != null && 
                         currentGame.getMainAuthority().getLeagues() != null) {
                         for (com.rndmodgames.futtoboru.data.League l : currentGame.getMainAuthority().getLeagues()) {
                             if (l != null && l.getName() != null && l.getName().equals(leagueName)) {
                                 league = l;
-                                Log.info(Log.UI_INBOX, "InboxScreenTable: Found league by name from title: " + league.getName() + " (ID: " + league.getId() + ")");
                                 break;
                             }
                         }
                         
                         // If exact match failed, try partial match
                         if (league == null) {
-                            Log.info(Log.UI_INBOX, "InboxScreenTable: Exact name match failed, trying partial match");
                             for (com.rndmodgames.futtoboru.data.League l : currentGame.getMainAuthority().getLeagues()) {
                                 if (l != null && l.getName() != null && l.getName().contains(leagueName)) {
                                     league = l;
-                                    Log.info(Log.UI_INBOX, "InboxScreenTable: Found league by partial name match: " + league.getName() + " (ID: " + league.getId() + ")");
                                     break;
                                 }
                             }
@@ -723,14 +703,12 @@ public class InboxScreenTable extends VisTable {
                     int endIdx = content.indexOf(" is", startIdx);
                     if (endIdx > startIdx) {
                         String leagueName = content.substring(startIdx, endIdx).trim();
-                        Log.info(Log.UI_INBOX, "InboxScreenTable: Attempting to find league by name from content: " + leagueName);
-                        
+
                         if (currentGame != null && currentGame.getMainAuthority() != null && 
                             currentGame.getMainAuthority().getLeagues() != null) {
                             for (com.rndmodgames.futtoboru.data.League l : currentGame.getMainAuthority().getLeagues()) {
                                 if (l != null && l.getName() != null && l.getName().equals(leagueName)) {
                                     league = l;
-                                    Log.info(Log.UI_INBOX, "InboxScreenTable: Found league by name from content: " + league.getName() + " (ID: " + league.getId() + ")");
                                     break;
                                 }
                             }
@@ -742,9 +720,6 @@ public class InboxScreenTable extends VisTable {
             // Set the league if found
             if (league != null) {
                 menuManager.setSelectedLeague(league);
-            } else {
-                Log.info(Log.UI_INBOX, "InboxScreenTable: ERROR - Could not recover league from message (title: " + 
-                                 (message.getTitle() != null ? message.getTitle() : "null") + ")");
             }
         }
     }
@@ -945,7 +920,6 @@ public class InboxScreenTable extends VisTable {
                 // Toggle read status
                 boolean currentReadStatus = (message.getIsRead() != null && message.getIsRead());
                 message.setIsRead(!currentReadStatus);
-                Log.info(Log.UI_INBOX, "InboxScreenTable: Message '" + message.getTitle() + "' marked as " + (!currentReadStatus ? "read" : "unread"));
                 updateDynamicComponents();
             }
         });
@@ -979,23 +953,19 @@ public class InboxScreenTable extends VisTable {
     /** Every live message that concerns the player (all tabs). */
     private List<Message> relevantMessages() {
         if (currentGame == null) {
-            Log.info(Log.UI_INBOX, "InboxScreenTable: currentGame is null");
             return new ArrayList<>();
         }
-        
+
         if (currentGame.getAllMessages() == null) {
-            Log.info(Log.UI_INBOX, "InboxScreenTable: getAllMessages() is null");
             return new ArrayList<>();
         }
-        
+
         List<Message> allMessages = currentGame.getAllMessages();
-        Log.info(Log.UI_INBOX, "InboxScreenTable: Total messages in SaveGame: " + allMessages.size());
-        
+
         List<Message> filtered = new ArrayList<>();
         
         for (Message message : allMessages) {
             if (message == null) {
-                Log.info(Log.UI_INBOX, "InboxScreenTable: Found null message in list");
                 continue;
             }
             if (message.getIsDeleted() != null && message.getIsDeleted()) {
@@ -1009,8 +979,7 @@ public class InboxScreenTable extends VisTable {
             
             filtered.add(message);
         }
-        
-        Log.info(Log.UI_INBOX, "InboxScreenTable: Filtered messages count: " + filtered.size());
+
         return filtered;
     }
     
@@ -1144,24 +1113,16 @@ public class InboxScreenTable extends VisTable {
 
     /** Opens the screen a letter links to (its action screen). */
     void openAction(Message message) {
-        Log.info(Log.UI_INBOX, "InboxScreenTable: Action button clicked for message: " + message.getTitle());
-        Log.info(Log.UI_INBOX, "Action Screen: " + message.getActionScreen());
-        Log.info(Log.UI_INBOX, "Action Data: " + message.getActionData());
-
         // Navigate to action screen
         if (message.getActionScreen() != null) {
             // Handle LEAGUE_DRAW messages specifically
             if (message.getMessageType() != null && message.getMessageType().equals("LEAGUE_DRAW")) {
-                Log.info(Log.UI_INBOX, "InboxScreenTable: Handling LEAGUE_DRAW message action");
-
                 // Use the helper method to set selected league (handles actionData, title, and content extraction)
                 setSelectedLeagueFromMessageIfNeeded(message);
 
                 // Navigate to draw screen
                 if (menuManager != null) {
                     menuManager.setActiveMainScreen(message.getActionScreen());
-                } else {
-                    Log.info(Log.UI_INBOX, "InboxScreenTable: ERROR - menuManager is null");
                 }
             } else if ("MATCH_RESULT".equals(message.getMessageType())) {
                 // G-03: the report of this message's match (actionData = match id)
@@ -1176,14 +1137,11 @@ public class InboxScreenTable extends VisTable {
                 }
             } else {
                 // Generic action for other message types
-                Log.info(Log.UI_INBOX, "InboxScreenTable: Generic action screen navigation");
                 if (menuManager != null) {
                     setSelectedLeagueFromMessageIfNeeded(message);
                     menuManager.setActiveMainScreen(message.getActionScreen());
                 }
             }
-        } else {
-            Log.info(Log.UI_INBOX, "InboxScreenTable: ERROR - message.getActionScreen() is null");
         }
     }
 }
