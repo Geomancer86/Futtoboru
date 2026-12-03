@@ -36,9 +36,10 @@
       "jimmy-millar-1871",
       "james-gillespie-1865",
       "john-scott-1865",
-      "john-harvey-1865"
+      "john-harvey-1865",
+      "john-oliver-1865"
     ],
-    "notes": "First League season. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season. Gaps: William Kirkley, John Oliver, John Murray, Will Gibson, John Spence, John Harvey, John Smith, Jimmy Millar (two birth dates conflict), James Gillespie, John Scott. core john-campbell-1869 matched by name/nationality (Celtic and Sunderland man), unverified. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1890/Sunderland_Afc.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): James Gillespie; John Harvey; John Scott. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players"
+    "notes": "First League season. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Sunderland_A.F.C._season. Gaps: William Kirkley, John Oliver, John Murray, Will Gibson, John Spence, John Harvey, John Smith, Jimmy Millar (two birth dates conflict), James Gillespie, John Scott. core john-campbell-1869 matched by name/nationality (Celtic and Sunderland man), unverified. SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/688/1890/Sunderland_Afc.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): James Gillespie; John Harvey; John Scott. Sources: https://en.wikipedia.org/wiki/List_of_Sunderland_A.F.C._players Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): John Oliver 1887-92 (Q6251234, born 1867; staged john-oliver-1865 is the Wikipedia 'John Oliver (footballer, born 1867)' man). Year span only, unverified."
   },
   {
     "club": "burnley",
@@ -150,9 +151,13 @@
       "harry-gardiner-1865",
       "jimmy-munro-1865",
       "john-somerville-1865",
-      "jim-cassidy-1865"
+      "jim-cassidy-1865",
+      "alex-paton-1865",
+      "bethel-robinson-1861",
+      "james-brogan-1864",
+      "peter-bullough-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/662/1890/Bolton_Wanderers.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Harry Gardiner; James McNee; James Parkinson; Jim Cassidy; Jimmy Munro; John Somerville. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players ; https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances)"
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/662/1890/Bolton_Wanderers.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Harry Gardiner; James McNee; James Parkinson; Jim Cassidy; Jimmy Munro; John Somerville. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players ; https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances) Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Alex Paton 1890-99 (Q16197985); Bethell Robinson 1889-91 (Q4897928); James Brogan 1884-92 (Q6130266); Peter Bullough 1888-92 (Q7173053). Year spans only, unverified."
   },
   {
     "club": "wolverhampton-wanderers",
@@ -230,9 +235,12 @@
       "nick-ross-1863",
       "jack-gordon-1861",
       "george-drummond-1865",
-      "jimmy-ross-1866"
+      "jimmy-ross-1866",
+      "hugh-gallacher-1865",
+      "william-mckennie-1865",
+      "john-drummond-1865"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1890_1/Preston_North_End.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-90: both are on Wikipedia's List of Preston North End F.C. players with career spans (Drummond 1883-1899, Ross 1883-1894) that include 1890-91, and both are in the 1889-90 squad. No 1890-91 season page exists, so the squad row is inferred from the span (unverified); no appearances are known."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/695/1890_1/Preston_North_End.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Gordon; Nick Ross. Sources: https://en.wikipedia.org/wiki/List_of_Preston_North_End_F.C._players RS-90: both are on Wikipedia's List of Preston North End F.C. players with career spans (Drummond 1883-1899, Ross 1883-1894) that include 1890-91, and both are in the 1889-90 squad. No 1890-91 season page exists, so the squad row is inferred from the span (unverified); no appearances are known. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Hugh Gallacher 1890-92 (Q10551136, birth 1870-05-11 matches staged hugh-gallacher-1865); William McKennie 1890-91 (Q10551137, the item the staged William McKennie record cites); John Drummond 1890-91 (Q6230188, birth 1869-03-15 matches staged john-drummond-1865). Year spans only, unverified."
   },
   {
     "club": "derby-county",
@@ -244,9 +252,14 @@
       "john-goodall-1863",
       "walter-roulstone-1864",
       "johnny-mcmillan-1871",
-      "archibald-ferguson-1863"
+      "archibald-ferguson-1863",
+      "charles-bunyan-1869",
+      "ernest-hickinbottom-1864",
+      "arthur-latham-1863",
+      "jimmy-mclachlan-1865",
+      "lewis-cooper-1864"
     ],
-    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/683/1890/Derby_County.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-90b, unverified: Wikipedia 'Archibald Ferguson' gives Derby County 1888-91, then Ardwick 1892-94."
+    "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/683/1890/Derby_County.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-90b, unverified: Wikipedia 'Archibald Ferguson' gives Derby County 1888-91, then Ardwick 1892-94. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Charles Bunyan Sr. 1889-92 (Q2958643); Ernest Hickinbottom 1888-93 (Q5393258); Arthur Latham 1888-92 (Q4799453); Jimmy McLachlan 1890-93 (Q6200798, id jimmy-mclachlan-1865 chosen of three McLachlan ids, see RESEARCH); Lewis Cooper 1888-91 (Q10528038). Year spans only, unverified; no appearances known. Wikipedia 'Charles Bunyan Sr.' confirms Derby 1889-1892."
   },
   {
     "club": "accrington",

@@ -29,7 +29,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | QOL-CANDIDATES-HELP (playtest, producer ASAP): candidates screen contextual help + committee/coach suggestions (what to do / who to pick) via the D46 word+stars judgement | WORKSTATION | `ws/QOL-CANDIDATES` | 2026-12-02 |
 | ENG-FIX1: FUT-03 carry-overs (result-changing): GOAP one-twos complete + cut-backs planned, aerial duels real | WORKSTATION | `ws/ENG-FIX1` | 2026-12-03 |
 | PERF-1: FUT-03 engine perf toward 1.0 s CPU/match (bit-identical, no result change) | WORKSTATION | `ws/PERF-1` | 2026-12-03 |
-| ENG-PERF: FUT-03 carry-over: ECS CPU/match 1.67 s → ≤1.5 s before E-06 (DecisionSystem/GOAP hot path, no outcome change: goldens identical) | WORKSTATION | `ws/ENG-PERF` | 2026-12-03 |
 
 ## Files in use (lock: don't edit these while the claim is open; ask in the log)
 | Machine | Item | Paths |

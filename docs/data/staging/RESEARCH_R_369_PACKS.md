@@ -37,3 +37,18 @@ Wikipedia season-list page print no players. No 1890-91 or 1891-92 Wikipedia sea
 1. Contemporary-press transcriptions (Preston/Bolton/Derby XIs for 1890-91) via Welsh Newspapers/British Newspaper Archive free pages, only if fetchable.
 2. Darwen and Accrington club histories for 1891-92 squads.
 3. Tool fix lane: deduction-aware `pack_ready` reproduce check, `season.json` for 1890-91 and 1891-92.
+
+## Fold (R-369-packs, 2026-12-03)
+- `incoming/R-369-packs/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1890-91/squads.json`: 0 new, 0 identical, 4 differing, 4 squads unioned
+- `seasons/1891-92/squads.json`: 0 new, 0 identical, 4 differing, 4 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1890-91/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `preston-north-end` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1890-91/squads.json: `sunderland` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `preston-north-end` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1891-92/squads.json: `sunderland` differs from the top-level record (top-level kept, sources/notes merged)
