@@ -1,0 +1,78 @@
+[
+ {
+  "kind": "club",
+  "id": "quilmes-cricket-club",
+  "field": "nameHistory",
+  "old": null,
+  "new": [
+   {
+    "name": "Quilmes Athletic Club",
+    "from": 1901,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+    ]
+   },
+   {
+    "name": "Quilmes Atlético Club",
+    "from": 1945,
+    "sources": [
+     "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+    ]
+   }
+  ],
+  "sources": [
+   "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+  ],
+  "notes": "R-328: the es page Quilmes Atlético Club prints one chain: Quilmes Rover's Polo Club and Quilmes Athletic Club (ex Quilmes Football Club) merged in 1892 into Quilmes Club; Quilmes Rover's Athletic Club played the 1895 league and in 1897 dissolved and joined the Quilmes Cricket Club (reorganised 5 November 1897, 6 November in another place); renamed Quilmes Athletic Club 14 October 1901 (president Alexander Mackill); castellanised as Quilmes Atlético Club (assembly ended 4 February 1945; the page also dates the change 17 April 1950). So the Quilmes of the 2011-25 tables = this id, and Quilmes Atlético Club is not a second id.",
+  "applied": false
+ },
+ {
+  "kind": "club",
+  "id": "quilmes-cricket-club",
+  "field": "notes",
+  "old": "Founded at a meeting of 5 Nov 1897 (The Standard 7 and 14 Nov 1897 via CIHF bulletin 41) as a cricket club by Pembroke-Jones, W. Morgan, F. A. Williams and others; committee elected: president William Morgan, treasurer F. Cobby, secretary F. A. Williams, captain J. Pembroke Jones, vocales A. J. Simmons, A. T. Lovett, G. Earle; opened its own field against Belgrano Athletic on 6 Jan 1898; football section added Mar 1898 (captain D. W. Pollock; F. Cobby, R. N. Clark, A. J. Symons in charge); affiliated to the Argentine Association in 1900 and finished third in its first league season; colours dark blue and crimson (carmesi); renamed Quilmes Athletic Club on 14 Oct 1901. Not a continuation of Rover's A.C. (liquidation meeting called for 8 Nov 1897), though it took over a small balance left by the extinct Quilmes Rovers (La Nacion, 9 Jul 1916, quoted in the same bulletin). Takes over the 1897-onward parts of the staged quilmes-rovers (see RESEARCH_R_30.md). | R-51 grounds: ground id quilmes-old-ground (The Old Ground, possessed from Jan 1898).",
+  "new": "Founded at a meeting of 5 Nov 1897 (The Standard 7 and 14 Nov 1897 via CIHF bulletin 41) as a cricket club by Pembroke-Jones, W. Morgan, F. A. Williams and others; committee elected: president William Morgan, treasurer F. Cobby, secretary F. A. Williams, captain J. Pembroke Jones, vocales A. J. Simmons, A. T. Lovett, G. Earle; opened its own field against Belgrano Athletic on 6 Jan 1898; football section added Mar 1898 (captain D. W. Pollock; F. Cobby, R. N. Clark, A. J. Symons in charge); affiliated to the Argentine Association in 1900 and finished third in its first league season; colours dark blue and crimson (carmesi); renamed Quilmes Athletic Club on 14 Oct 1901. Not a continuation of Rover's A.C. (liquidation meeting called for 8 Nov 1897), though it took over a small balance left by the extinct Quilmes Rovers (La Nacion, 9 Jul 1916, quoted in the same bulletin). Takes over the 1897-onward parts of the staged quilmes-rovers (see RESEARCH_R_30.md). | R-51 grounds: ground id quilmes-old-ground (The Old Ground, possessed from Jan 1898). | R-328: es Quilmes Atlético Club prints 27 November 1887 as the official founding date (no minutes survive; the oldest are from 1907) and says the club itself counts 1898, after the 1897 revival, as its true start; founders not printed. 'founded' stays 1897 here (the Cricket Club's own founding per CIHF bulletin 41) because the two dates conflict; the official 1887 date goes to the Quilmes Football Club / Athletic line. Name chain: Quilmes Athletic Club from 14 Oct 1901 (staged), Quilmes Atlético Club from 1945 (4 Feb) or 1950 (17 Apr). Ground in the tables' years: Estadio Centenario - Ciudad de Quilmes, capacity 32,500, opened 25 April 1995; colours blue and red at first, white shirt and blue trousers from 1901; El Cervecero, Decano. First 100,000 of 319,457 characters read.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+  ],
+  "notes": "R-328 Quilmes: founding date conflict recorded, nameHistory in the row above.",
+  "applied": false
+ },
+ {
+  "kind": "club",
+  "id": "aguilas-doradas-rionegro",
+  "field": "notes",
+  "old": "R-325: es Wikipedia: founded 16 July 2008 (place and founders not printed; the page says it began in Itagüí and is based in Medellín); the franchise was bought by the Salazar Olano family (José Fernando Salazar Olano). Names printed: Corporación Deportiva Itagüí Ditaires, Itagüí Fútbol Club, Águilas Doradas Pereira, Rionegro Águilas, Águilas Doradas Rionegro (from 22 January 2016). So the table names Águilas Pereira, Rionegro Águilas and the 2011-14 Itagüí of the Colombian tables are read as this one club (the page lists Itagüí Ditaires as its early name; no page read ties the later Itagüí Leones to it). Gold shirt, black shorts and socks (red main colour from 2016). Ground Estadio Cincuentenario, Medellín, capacity 4,000, opened 1979; from 23 July 2024 home games at Estadio Arturo Cumplido Sierra, Sincelejo. Primera B 2010 champion; Copa Colombia 2010 runner-up (lost to Deportivo Cali); first Copa Sudamericana place through the 2012 Finalización; 2023 first in the reclassification (93 points), first Copa Libertadores place. First 100,000 of 241,233 characters read. 21 table appearances in the 2011-25 Colombian tables (Águilas Doradas, Rionegro Águilas, Águilas Pereira).",
+  "new": "R-325: es Wikipedia: founded 16 July 2008 (place and founders not printed; the page says it began in Itagüí and is based in Medellín); the franchise was bought by the Salazar Olano family (José Fernando Salazar Olano). Names printed: Corporación Deportiva Itagüí Ditaires, Itagüí Fútbol Club, Águilas Doradas Pereira, Rionegro Águilas, Águilas Doradas Rionegro (from 22 January 2016). So the table names Águilas Pereira, Rionegro Águilas and the 2011-14 Itagüí of the Colombian tables are read as this one club (the page lists Itagüí Ditaires as its early name; no page read ties the later Itagüí Leones to it). Gold shirt, black shorts and socks (red main colour from 2016). Ground Estadio Cincuentenario, Medellín, capacity 4,000, opened 1979; from 23 July 2024 home games at Estadio Arturo Cumplido Sierra, Sincelejo. Primera B 2010 champion; Copa Colombia 2010 runner-up (lost to Deportivo Cali); first Copa Sudamericana place through the 2012 Finalización; 2023 first in the reclassification (93 points), first Copa Libertadores place. First 100,000 of 241,233 characters read. 21 table appearances in the 2011-25 Colombian tables (Águilas Doradas, Rionegro Águilas, Águilas Pereira). | R-328: Itagüí decision by season (table pages of the 2011-25 Colombian events): the 7 appearances of the name 'Itagüí' are Apertura 2011 (11th, 24 points), Finalización 2011 (2nd, 30), Apertura 2012 (3rd, 29), Finalización 2012 (4th, 32), Apertura 2013 (3rd, 31), Finalización 2013 (8th, 27) and Apertura 2014 (7th, 28). All 7 are this club (Itagüí Ditaires / Itagüí Fútbol Club): the Apertura 2014 page itself says 'Itagüí was expelled from its home city in May 2014 and relocated to Pereira, competing as Águilas Doradas and later Águilas Pereira' and the Finalización 2014 page says 'Águilas Pereira is the former Itagüí'. The Finalización 2011 page also notes the 3-0 award to Itagüí over Independiente Medellín for an unauthorised player.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/%C3%81guilas_Doradas_Rionegro"
+  ],
+  "notes": "R-328 Itagüí: per-season decision from the table pages.",
+  "applied": false
+ },
+ {
+  "kind": "club",
+  "id": "itagui-leones",
+  "field": "notes",
+  "old": "R-325: es Wikipedia: founded 15 February 1944 (place and founders not printed), originally known as Deportivo Rionegro; refounded 1 January 2015 as Itagüí Leones Fútbol Club (also Leones F.C. from 2015; Leones Urabá appears in the club data). Green and yellow; El Equipo Felino, Los Felinos, Auriverdes. Ground Metropolitano Ciudad de Itagüí, Itagüí, Antioquia, capacity 12,000, opened 1994. Won the first Primera B 2008 tournament as Deportivo Rionegro; Primera B Finalización 2017 and runner-up 2017; Primera A 2018 (relegated, 0-2 v La Equidad); Copa Colombia 2018 semi-final. Rivals Envigado, Rionegro Águilas, Atlético Nacional, Independiente Medellín. The tables print the short name Itagüí for 7 seasons in 2011-25; the page does not mention Itagüí Ditaires; the Águilas Doradas page (aguilas-doradas-rionegro) prints Itagüí Ditaires and Itagüí Fútbol Club among its early names, so the table name Itagüí may be either club by season and is not decided here. First 100,000 of 109,199 characters read.",
+  "new": "R-325: es Wikipedia: founded 15 February 1944 (place and founders not printed), originally known as Deportivo Rionegro; refounded 1 January 2015 as Itagüí Leones Fútbol Club (also Leones F.C. from 2015; Leones Urabá appears in the club data). Green and yellow; El Equipo Felino, Los Felinos, Auriverdes. Ground Metropolitano Ciudad de Itagüí, Itagüí, Antioquia, capacity 12,000, opened 1994. Won the first Primera B 2008 tournament as Deportivo Rionegro; Primera B Finalización 2017 and runner-up 2017; Primera A 2018 (relegated, 0-2 v La Equidad); Copa Colombia 2018 semi-final. Rivals Envigado, Rionegro Águilas, Atlético Nacional, Independiente Medellín. The tables print the short name Itagüí for 7 seasons in 2011-25; the page does not mention Itagüí Ditaires; the Águilas Doradas page (aguilas-doradas-rionegro) prints Itagüí Ditaires and Itagüí Fútbol Club among its early names, so the table name Itagüí may be either club by season and is not decided here. First 100,000 of 109,199 characters read. | R-328: Itagüí decision: none of the 7 table appearances of the name 'Itagüí' (Apertura 2011 to Apertura 2014) is this club. It was Deportivo Rionegro in Primera B until it was refounded on 1 January 2015, so it appears in no 2011-14 Primera A table; the tables' Itagüí of those seasons is aguilas-doradas-rionegro. The 2018 Primera A season, in which this club played, prints no row named Itagüí among the staged tables.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Itag%C3%BC%C3%AD_Leones_F%C3%BAtbol_Club"
+  ],
+  "notes": "R-328 Itagüí: per-season decision from the table pages.",
+  "applied": false
+ },
+ {
+  "kind": "club",
+  "id": "real-garcilaso",
+  "field": "notes",
+  "old": "R-291: Page title Cusco Fútbol Club; founded 16 July 2009 in Cusco as Asociación Civil Real Atlético Garcilaso (known as Real Garcilaso), the page names only Julio Vásquez Granilla as leading the initiative; renamed Cusco Fútbol Club to avoid confusion with Deportivo Garcilaso (the page gives 23 December 2019 for the decision in one section and 19 January 2020 for the name and crest change in another). Won the 2011 Copa Perú and the district, provincial and departmental titles of Cusco in 2010; national runner-up (Descentralizado) in 2012, 2013 and 2017, and of the Liga1 in 2025 per the chronology; Liga2 champion 2022. In 2013 it reached the Libertadores quarter-finals, beating Nacional of Montevideo on penalties in the round of 16 and losing to Independiente Santa Fe. Home ground Estadio Inca Garcilaso de la Vega (42,000 infobox, 42,056 text); the Estadio Municipal de Urcos was used in 2013-2014. Gold and black; nicknames Guerreros dorados, La máquina dorada, El Imperio dorado, Los cusqueños, Los dorados. The honours section was cut off (first 100,000 of 183,979 characters). The page prints no 2013 Copa Sudamericana result.",
+  "new": "R-291: Page title Cusco Fútbol Club; founded 16 July 2009 in Cusco as Asociación Civil Real Atlético Garcilaso (known as Real Garcilaso), the page names only Julio Vásquez Granilla as leading the initiative; renamed Cusco Fútbol Club to avoid confusion with Deportivo Garcilaso (the page gives 23 December 2019 for the decision in one section and 19 January 2020 for the name and crest change in another). Won the 2011 Copa Perú and the district, provincial and departmental titles of Cusco in 2010; national runner-up (Descentralizado) in 2012, 2013 and 2017, and of the Liga1 in 2025 per the chronology; Liga2 champion 2022. In 2013 it reached the Libertadores quarter-finals, beating Nacional of Montevideo on penalties in the round of 16 and losing to Independiente Santa Fe. Home ground Estadio Inca Garcilaso de la Vega (42,000 infobox, 42,056 text); the Estadio Municipal de Urcos was used in 2013-2014. Gold and black; nicknames Guerreros dorados, La máquina dorada, El Imperio dorado, Los cusqueños, Los dorados. The honours section was cut off (first 100,000 of 183,979 characters). The page prints no 2013 Copa Sudamericana result. | R-328: Cusco Fútbol Club of the tables (Cusco FC, 5 seasons) = this id. The Cusco club Club Deportivo Garcilaso (founded 13 April 1957 as Club Deportivo Lucre; Liga 1 from 2023) is a different club, staged as deportivo-garcilaso; the 'Deportivo Garcilaso' of the 2011-25 tables is that one.",
+  "sources": [
+   "https://es.wikipedia.org/wiki/Cusco_F%C3%BAtbol_Club",
+   "https://es.wikipedia.org/wiki/Club_Deportivo_Garcilaso"
+  ],
+  "notes": "R-328: Cusco FC and Deportivo Garcilaso are two clubs.",
+  "applied": false
+ }
+]
