@@ -131,8 +131,8 @@ class SpriteSelectionTest {
         assertEquals("player/charge", IndexActorSprites.animationName(Motion.CHARGE, false, false, 4));
         assertEquals("keeper/run", IndexActorSprites.animationName(Motion.RUN, false, true, 0));
         assertEquals("keeper/run", IndexActorSprites.animationName(Motion.CHARGE, false, true, 0), "no keeper charge");
-        assertEquals("keeper/fall", IndexActorSprites.animationName(Motion.INJURED, false, true, 0),
-                "no keeper injured frames: the fall");
+        assertEquals("keeper/injured", IndexActorSprites.animationName(Motion.INJURED, false, true, 0),
+                "D-08: the keeper lies injured");
         assertEquals("keeper/idle", IndexActorSprites.animationName(Motion.IDLE, false, true, 0));
         assertEquals("referee/walk", IndexActorSprites.animationName(Motion.WALK, true, false, 0));
         assertEquals("umpire-a/idle", IndexActorSprites.animationName(Motion.IDLE, true, false, 1));

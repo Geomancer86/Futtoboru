@@ -51,7 +51,8 @@ public final class ReplayBuffer {
     public static final int VX = 0, VY = 1, VZ = 2, FACING = 3, SPIN = 4, SATURATION = 5, FLAGS = 6, INJURY = 7,
             CUE = 8, CUE_AGE = 9, CUE_HEADING = 10;
     public static final int F_BODY = 1, F_DOWN = 2, F_CHARGE = 4, F_STUMBLE = 8, F_WINDUP = 16, F_CELEBRATE = 32,
-            F_BALL = 64, F_DEJECTED = 128, F_HOLD = 256;
+            F_BALL = 64, F_DEJECTED = 128, F_HOLD = 256,
+            F_ARMS = 512, F_HANDSHAKE = 1024;
 
     public ReplayBuffer(int capacity) {
         if (capacity < 2) {
@@ -165,6 +166,12 @@ public final class ReplayBuffer {
                     if (frame.moment().celebrating(body.team, body.slot, now)) {
                         flags |= F_CELEBRATE;
                     }
+                    if (frame.celebration().celebrating(body.team, body.slot, now)) {
+                        flags |= F_ARMS;
+                    }
+                    if (frame.celebration().handshaking(key)) {
+                        flags |= F_HANDSHAKE;
+                    }
                     if (frame.moment().dejected(body.team, body.slot, now)) {
                         flags |= F_DEJECTED;
                     }
@@ -217,6 +224,8 @@ public final class ReplayBuffer {
             p.stumble = (flags & F_STUMBLE) != 0;
             p.windup = (flags & F_WINDUP) != 0;
             p.celebrate = (flags & F_CELEBRATE) != 0;
+            p.arms = (flags & F_ARMS) != 0;
+            p.handshake = (flags & F_HANDSHAKE) != 0;
             p.dejected = (flags & F_DEJECTED) != 0;
             p.holding = (flags & F_HOLD) != 0;
             p.cue = CUES[(int) view[o + CUE]];
