@@ -663,6 +663,7 @@ public final class Signings {
                     || WatchTrips.trainerWatches(game, club, best, now, root, judges)) {
                 continue; // SCT-02/SCT-01 (D31): a trial in a friendly, else the trainer goes; the offer follows
             }
+            TrialDays.aiDay(game, club, best, now, root, judges); // R-06b (D31): a trial day on its ground, then the offer
             Offer o = new Offer(club.getId(), best.getId(), pro ? Offer.PROFESSIONAL : Offer.AMATEUR);
             if (pro) {
                 o.setWeeklyPence(s * 12);

@@ -1509,6 +1509,32 @@ public class MainMenuManager {
     }
 
     private java.util.function.Consumer<com.rndmodgames.futtoboru.engine.FuttoboruGameEngine.WatchSession> watchLauncher;
+
+    /** R-06c: opens a trial day in the scene viewer (the game screen sets it; null in headless runs). */
+    private java.util.function.Consumer<com.rndmodgames.futtoboru.engine.recruitment.TrialDays.Session> sceneLauncher;
+
+    public void setSceneLauncher(
+            java.util.function.Consumer<com.rndmodgames.futtoboru.engine.recruitment.TrialDays.Session> launcher) {
+        this.sceneLauncher = launcher;
+    }
+
+    /** R-06c: true when a trial day can be shown in the viewer here. */
+    public boolean canWatchScenes() {
+        return sceneLauncher != null;
+    }
+
+    /**
+     * R-06c: shows a trial day's scenes in the viewer.
+     *
+     * @return false when there is no viewer to show them in
+     */
+    public boolean watchTrialDay(com.rndmodgames.futtoboru.engine.recruitment.TrialDays.Session session) {
+        if (sceneLauncher == null || session == null || session.scenes().isEmpty()) {
+            return false;
+        }
+        sceneLauncher.accept(session);
+        return true;
+    }
     private Game gameRef;
 
     /** True when the player's match can be watched (ECS engine, a match to play, a screen to show it on). */

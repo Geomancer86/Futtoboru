@@ -301,7 +301,7 @@ public class ShortlistScreenTable extends VisTable {
                 updateDynamicComponents();
             })).left().row();
             end.add(watchControl(p, today)).left().colspan(2).row();
-            end.add(TrialControl.build(save, currentClub, p, today, this::updateDynamicComponents)).left().colspan(2);
+            end.add(TrialControl.build(game, save, currentClub, p, today, this::updateDynamicComponents)).left().colspan(2);
             rows.add(end).left();
             rows.row();
         }

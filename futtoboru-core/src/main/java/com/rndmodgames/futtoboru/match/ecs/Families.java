@@ -17,6 +17,11 @@ public final class Families {
     private Families() {
     }
 
+    /** R-06a: the same lock, for worlds built outside this package (trial scenes, {@code match.ecs.scene}). */
+    public static Object lock() {
+        return LOCK;
+    }
+
     /** The family of entities with all of {@code types}. */
     @SafeVarargs
     public static Family all(Class<? extends Component>... types) {

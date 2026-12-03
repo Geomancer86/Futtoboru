@@ -40,7 +40,15 @@ public final class CameraPass extends EntitySystem implements DrawPass {
             ball = findBall();
         }
         double viewDt = view.paused() ? 0 : frame.frameSeconds();
-        if (ball != null) {
+        double focus = view.cameraFocusX(); // R-06c: a trial scene frames its drill, not the ball
+        if (!Double.isNaN(focus)) {
+            if (!placed) {
+                camera.snapTo(focus);
+                placed = true;
+            } else {
+                camera.follow(focus, frame.frameSeconds());
+            }
+        } else if (ball != null) {
             double vx = (ball.currX() - ball.prevX()) / view.tickSeconds();
             double target = director.update(ball.x, vx, viewDt, camera.halfLength());
             camera.setLens(director.zoom());

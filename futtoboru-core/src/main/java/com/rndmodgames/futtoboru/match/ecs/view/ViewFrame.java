@@ -554,6 +554,18 @@ public final class ViewFrame implements FrameContext {
         this.names = names;
     }
 
+    /** R-06c: a scene's camera preset: the x the camera frames instead of the ball (null or NaN: the ball). */
+    private java.util.function.DoubleSupplier cameraFocus;
+
+    public void setCameraFocus(java.util.function.DoubleSupplier focus) {
+        this.cameraFocus = focus;
+    }
+
+    /** R-06c: the preset's x now, or NaN to follow the ball. View only. */
+    public double cameraFocusX() {
+        return cameraFocus == null ? Double.NaN : cameraFocus.getAsDouble();
+    }
+
     /** MD-02b: which surname labels show (the ball carrier by default). */
     public LabelPass.Mode labelMode() {
         return labelMode;
