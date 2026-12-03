@@ -28,3 +28,12 @@ None added; no club name matched an existing staged or core id (checked by name 
 1. Remaining Gulf and Levant club pages (Al-Hilal deepen, Al-Nassr deepen, Al-Sadd, Al-Arabi Qatar, Al-Gharafa, Sharjah, Al-Wahda, Riffa, Homenetmen, Ansar, Al-Ittihad Aleppo) and Iran 1979-88 leagues plus Takht Jamshid season pages.
 2. Malaysia Premier League 1982-2003 season pages, Singapore FAS league 1975-95, Hong Kong Senior Shield/FA Cup, Vietnam champions by season, Thailand Kor Royal Cup winners.
 3. India: Mohun Bagan 1912-2002 (Federation Cup, Santosh Trophy winners), Durand Cup 1951-2002, Trades Cup, Cooch Behar Cup.
+
+## Fold (R-277, 2026-12-02)
+- `incoming/R-277/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- `era/events.json`: 77 new, 0 identical, 0 differing, 0 squads unioned
+- `grounds.json`: 14 new, 0 identical, 0 differing, 0 squads unioned
+- `text/en/history.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- `text/es/history.json`: 22 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
