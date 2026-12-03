@@ -211,12 +211,6 @@ public class MenuScreen implements Screen {
         column.add(item(new VisTextButton(text("menu_credits")), () -> game.changeScreen(Futtoboru.CREDITS_SCREEN)))
                 .width(width).padBottom(group).row();
 
-        // dev tool only (U-04a): -Dfuttoboru.dev=true, set by the run-game-debug scripts
-        if (Futtoboru.isDevMode()) {
-            column.add(item(skin.quiet(new VisTextButton(text("menu_match_engine_debug"))),
-                    () -> game.changeScreen(Futtoboru.MATCH_ENGINE_DEBUG_SCREEN))).width(width).padBottom(group).row();
-        }
-
         // group 3: Quit to desktop (asks first)
         column.add(item(skin.quiet(new VisTextButton(text("menu_quit"))), this::confirmQuit)).width(width).row();
 

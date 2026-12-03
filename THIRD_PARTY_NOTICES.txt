@@ -4,7 +4,7 @@ Futtoboru third-party notices
 Futtoboru is licensed under the GNU GPL v3 (see LICENSE). It bundles or depends on:
 
 libGDX 1.12 - Apache License 2.0 - https://www.apache.org/licenses/LICENSE-2.0
-  com.badlogicgames.gdx:* (core, backends, box2d, ai, ashley, freetype)
+  com.badlogicgames.gdx:* (core, backends, ashley, freetype)
 
 FreeType (bundled in gdx-freetype's natives) - The FreeType Project License (FTL)
   - https://freetype.org/license.html
