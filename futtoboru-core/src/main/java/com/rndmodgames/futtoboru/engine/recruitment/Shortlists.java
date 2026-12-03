@@ -147,8 +147,12 @@ public final class Shortlists {
             return null;
         }
         ShortlistEntry e = new ShortlistEntry(club.getId(), man.getId(), source, status, now);
+        Candidate c = Perception.candidateOf(game, man); // DEL-RIV: where he came from, kept past his signing
+        e.setRegion(c != null ? c.getRegion() : null);
         game.getShortlist().add(e);
         if (ShortlistEntry.LISTED.equals(status) && !isHuman(game, club)) {
+            // DEL-RIV: an AI club's recruitment letter is answered at once, by its desk's man (the data default)
+            e.setListedBy(com.rndmodgames.futtoboru.engine.inbox.RivalDesk.recruiterKey(game, club));
             capAi(game, club);
         }
         return e;

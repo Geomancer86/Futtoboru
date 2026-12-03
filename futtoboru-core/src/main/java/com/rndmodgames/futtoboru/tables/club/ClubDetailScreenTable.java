@@ -369,6 +369,9 @@ public class ClubDetailScreenTable extends VisTable {
             page.add(clubCard).colspan(2).top().left().growX().pad(gap).row();
         }
         page.add(details).colspan(2).top().left().growX().pad(gap).row();
+        // DEL-RIV: who answers the club's letters and how good his eye is (the player's own: a link to the Desk)
+        VisTable deskCard = RivalDeskCard.build(game.getSession().getGame(), club, game.random(), menuManager);
+        page.add(deskCard).colspan(2).top().left().growX().pad(gap).row();
         if (story != null) {
             page.add(story).colspan(2).top().left().growX().pad(gap).row();
         }
