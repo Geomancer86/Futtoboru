@@ -1,0 +1,33 @@
+[
+  {
+    "club": "burton-swifts",
+    "players": [
+      "arthur-chadwick-1865-2",
+      "richard-gray-1877",
+      "tommy-leigh-1875",
+      "jim-mckenzie-1877",
+      "harry-ashby-1875"
+    ],
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+  },
+  {
+    "club": "burton-wanderers",
+    "players": [
+      "bob-brown-1869",
+      "tommy-arkesden-1878",
+      "arthur-archer-1865",
+      "ted-devey-1871"
+    ],
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article."
+  },
+  {
+    "club": "loughborough",
+    "players": [
+      "hugh-monteith-1865",
+      "jock-hamilton-1872",
+      "alf-shelton-1865",
+      "william-jones-1876"
+    ],
+    "notes": "R-414: men a source places at the club in this season: Wikidata P54 spans (year resolution, not appearance records) with an English Wikipedia article, or a page that names the man at the club that season. Not a full squad, no appearance data. Sources: https://query.wikidata.org/, each man's Wikipedia article, https://leicestershirefootballarchive.com/1895-96-season-summary/."
+  }
+]
