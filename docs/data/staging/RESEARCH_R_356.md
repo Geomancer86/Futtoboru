@@ -32,3 +32,18 @@ Capacity and founding-year conflicts are written in the club or ground notes (Es
 ## Next
 1. R-356b: the 55 names above (other page titles for the dead ones; Serbia, Romania, Cyprus and Greek lower clubs first).
 2. Alias check of the Bulgarian/Slovenian second-tier clubs staged in R-353 against this part.
+
+## Fold (R-356, 2026-12-03)
+- `incoming/R-356/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 92 new, 0 identical, 2 differing, 0 squads unioned
+- `grounds.json`: 85 new, 0 identical, 3 differing, 0 squads unioned
+- `text/en/history.json`: 93 new, 0 identical, 1 differing, 0 squads unioned
+- `text/es/history.json`: 93 new, 0 identical, 1 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - clubs.json: `floridsdorfer-ac` differs from the top-level record (top-level kept, sources/notes merged)
+  - clubs.json: `polonia-warszawa` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `perivolia-municipal-stadium` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `green-stadium-nof-hagalil` differs from the top-level record (top-level kept, sources/notes merged)
+  - grounds.json: `markets-field` differs from the top-level record (top-level kept, sources/notes merged)
+  - text/en/history.json: club `polonia-warszawa` differs (the longer text kept, sources unioned)
+  - text/es/history.json: club `polonia-warszawa` differs (the longer text kept, sources unioned)
