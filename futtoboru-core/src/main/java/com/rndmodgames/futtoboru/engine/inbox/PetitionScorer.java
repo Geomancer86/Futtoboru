@@ -67,6 +67,29 @@ final class PetitionScorer implements InboxDelegate.OptionScorer {
         return new InboxDelegate.Choice(OPTIONS[best], score, "inbox_deleg_choice_" + OPTIONS[best], why);
     }
 
+    /** DEL-01c: the three answers, each rated by the mood it would earn over his doubt about the eleven */
+    @Override
+    public java.util.List<InboxDelegate.Weighed> weigh(SaveGame game, Club club, Observer delegate, Message letter,
+            RandomSource root, InboxDelegate.Choice choice) {
+        java.util.List<InboxDelegate.Weighed> out = new java.util.ArrayList<>();
+        Range side = DelegateEyes.sideStrength(game, club, delegate, root, ClubJudges.of(game, club, root),
+                (float) DelegationCatalog.weight(RULE, "ownMinutes", Perception.HEARD_MINUTES));
+        double league = DelegateEyes.leagueStrength(game);
+        double sc = side.seen() ? SupportersPetitions.standing(side.centre(), league) : 0;
+        double slo = side.seen() ? SupportersPetitions.standing(side.lo(), league) : -1;
+        double shi = side.seen() ? SupportersPetitions.standing(side.hi(), league) : 1;
+        for (int i = 0; i < ANSWERS.length; i++) {
+            double gc = SupportersPetitions.gain(ANSWERS[i], sc);
+            double ga = SupportersPetitions.gain(ANSWERS[i], slo);
+            double gb = SupportersPetitions.gain(ANSWERS[i], shi);
+            PerceptionStars.Rating r = PerceptionStars.onScale(Perception.seen((float) Math.min(ga, Math.min(gb, gc)),
+                    (float) Math.max(ga, Math.max(gb, gc)), (float) gc), GAIN_CUTS);
+            out.add(new InboxDelegate.Weighed(WhyLine.of("inbox_deleg_choice_" + OPTIONS[i]), r,
+                    choice != null && OPTIONS[i].equals(choice.optionId())));
+        }
+        return out;
+    }
+
     @Override
     public void apply(SaveGame game, Club club, Message letter, InboxDelegate.Choice choice, RandomSource root,
             MessageManager messages) {

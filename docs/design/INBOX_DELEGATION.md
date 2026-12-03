@@ -270,7 +270,13 @@ playtest — without needing a new judgement model for discipline or unrest.
    category standing policy no longer sweeps up a letter that has its own message-type rule (the trainer letter sits in
    RECRUITMENT). AI clubs get neither letter (`UnrestRequests.settle`, `TrainerHiring.aiChoose` answer at once).
 7. The full **secretary's-desk overview** page, the undo window everywhere the engine allows, and per-letter "why he
-   chose" expandable reasoning.
+   chose" expandable reasoning. **DEL-01c built** all three: the Inbox **Desk** view (`DeskRows` → `DeskOverview`: per
+   category who answers, his judging stars for that kind as the secretary sees them, the standing order, this month's
+   letters by him / by you, Hand to / Answer them myself); **"Answer it myself instead"** (`DelegateUndo`) until the
+   next day step (placeholder) where the engine can truly undo it (recruitment while the men are to be had; trainer
+   applicants declined while a man is free), else the reason (friendly answered, discipline entered, petition read,
+   unrest answered, trainer engaged); and **"Why he chose"** (the options he weighed in words + stars, stored on the
+   letter as optional `handledWeighed`/`handledOn`/`delegationTakenBack`, no save bump). AI clubs keep no desk.
 8. A **`negotiator` role / committee delegate** for contract and approach haggling (needs the role to exist first).
 9. **Rival-club desks** as a scouting surface (who runs a rival's recruitment, how good his eye is) — `PerceptionStars`
    spread already widens with distance.
