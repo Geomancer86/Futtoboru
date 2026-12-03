@@ -25,6 +25,16 @@ public class TrainingWeekReport implements Serializable {
     /** TR-2t: the plan template id the week was trained to, or null. */
     private String template;
 
+    /** TR-5a: sessions the captain took, his name and whether the men took to him (optional in saves). */
+    private Integer captainSessions;
+    private String captainName;
+    private Boolean captainRespected;
+    /** TR-5a: days a committee man watched the walks, his name, days he soured the men or overruled the trainer. */
+    private Integer visits;
+    private String visitor;
+    private Integer souredDays;
+    private Integer overruledDays;
+
     public TrainingWeekReport() {
     }
 
@@ -107,6 +117,53 @@ public class TrainingWeekReport implements Serializable {
             gains = getGains() + change;
         } else if (change < 0) {
             losses = getLosses() - change;
+        }
+    }
+
+    public int getCaptainSessions() {
+        return captainSessions != null ? captainSessions : 0;
+    }
+
+    public String getCaptainName() {
+        return captainName;
+    }
+
+    public boolean isCaptainRespected() {
+        return Boolean.TRUE.equals(captainRespected);
+    }
+
+    /** TR-5a: the captain took a session. */
+    public void addCaptainSession(String name, boolean respected) {
+        captainSessions = getCaptainSessions() + 1;
+        captainName = name;
+        captainRespected = respected;
+    }
+
+    public int getVisits() {
+        return visits != null ? visits : 0;
+    }
+
+    public String getVisitor() {
+        return visitor;
+    }
+
+    public int getSouredDays() {
+        return souredDays != null ? souredDays : 0;
+    }
+
+    public int getOverruledDays() {
+        return overruledDays != null ? overruledDays : 0;
+    }
+
+    /** TR-5a: a committee man watched the day's session; it went well, soured the men or overruled the trainer. */
+    public void addVisit(String name, boolean soured, boolean overruled) {
+        visits = getVisits() + 1;
+        visitor = name;
+        if (soured) {
+            souredDays = getSouredDays() + 1;
+        }
+        if (overruled) {
+            overruledDays = getOverruledDays() + 1;
         }
     }
 }

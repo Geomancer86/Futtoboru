@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.data;
 
 import java.io.Serializable;
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -32,6 +33,11 @@ public class ClubTraining implements Serializable {
     private java.util.Map<String, String> regime;
     /** TRN-03a: true when the club could not pay its regime on a Monday and dropped back to the plain methods. */
     private Boolean regimeLapsed;
+    /** TR-5a: the weekdays (0 = Monday .. 5 = Saturday) whose session the secretary handed to the captain (optional). */
+    private List<Integer> captainDays;
+    /** TR-5a: the committee man invited to the walks (his full name) and the Monday of the week he was asked for. */
+    private String guest;
+    private LocalDateTime guestWeek;
     /** The week being trained (closed every Monday into {@link #reports}). */
     private TrainingWeekReport current;
     /** The last weeks, oldest first. */
@@ -111,5 +117,44 @@ public class ClubTraining implements Serializable {
 
     public void setRegimeLapsed(boolean regimeLapsed) {
         this.regimeLapsed = regimeLapsed ? Boolean.TRUE : null;
+    }
+
+    /** @return the weekdays (0 = Monday) handed to the captain (never null) */
+    public List<Integer> getCaptainDays() {
+        if (captainDays == null) {
+            captainDays = new ArrayList<>();
+        }
+        return captainDays;
+    }
+
+    public boolean isCaptainDay(int weekday) {
+        return captainDays != null && captainDays.contains(weekday);
+    }
+
+    /** Hands that weekday's session to the captain (or takes it back). */
+    public void setCaptainDay(int weekday, boolean captain) {
+        List<Integer> d = getCaptainDays();
+        d.remove(Integer.valueOf(weekday));
+        if (captain) {
+            d.add(weekday);
+        }
+        if (d.isEmpty()) {
+            captainDays = null;
+        }
+    }
+
+    /** @return the committee man asked to this week's walks (his full name), or null */
+    public String getGuest() {
+        return guest;
+    }
+
+    public LocalDateTime getGuestWeek() {
+        return guestWeek;
+    }
+
+    /** Asks that committee man to the walks of the week starting {@code weekStart} (null name: withdraws). */
+    public void setGuest(String guest, LocalDateTime weekStart) {
+        this.guest = guest;
+        this.guestWeek = guest != null ? weekStart : null;
     }
 }

@@ -7,11 +7,14 @@ import java.util.List;
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.kotcrab.vis.ui.widget.VisCheckBox;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.CommitteeMember;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.ClubTraining;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Person;
@@ -24,6 +27,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.engine.committee.Motions;
 import com.rndmodgames.futtoboru.engine.training.AwayVenues;
+import com.rndmodgames.futtoboru.engine.training.SessionLead;
 import com.rndmodgames.futtoboru.engine.training.Training;
 import com.rndmodgames.futtoboru.engine.training.TrainingMethods;
 import com.rndmodgames.futtoboru.engine.training.TrainingRules;
@@ -47,6 +51,7 @@ public class TrainingScreenTable extends VisTable {
     private static final String[] DAY_KEYS = { "training_day_mon", "training_day_tue", "training_day_wed",
             "training_day_thu", "training_day_fri", "training_day_sat" };
     /** Bundle key prefixes of the data ids (keys in all four bundles, checked by TrainingTests). */
+    private static final String CAPTAIN_WORD = "training_captain_";
     private static final String ACTIVITY = "training_activity_";
     private static final String INTENSITY = "training_intensity_";
     private static final String TEMPLATE = "training_template_";
@@ -124,6 +129,7 @@ public class TrainingScreenTable extends VisTable {
         market(body, current);
 
         plan(body, club, training, rules, year);
+        lead(body, current, club, training, rules);
         regime(body, current, club, rules, year);
         weekAway(body, current, club, rules);
         note(body, current, club);
@@ -221,6 +227,94 @@ public class TrainingScreenTable extends VisTable {
             templates.add(button).left();
         }
         body.add(templates).colspan(3).left();
+        body.row();
+    }
+
+    // ------------------------------------------------------------------------------- the captain, the walks
+
+    /** TR-5a: hand a day's session to the captain; ask a committee man to the walks; today's line. */
+    private void lead(VisTable body, SaveGame current, Club club, ClubTraining training, TrainingRules rules) {
+        section(body, text("training_lead_title"));
+        Player captain = SessionLead.captainOf(club);
+        if (captain == null) {
+            row(body, text("training_lead_captain"), text("training_lead_captain_none"));
+        } else {
+            double lead = SessionLead.leadershipOf(captain);
+            int word = lead >= 18 ? 4 : lead >= 14 ? 3 : lead >= 9 ? 2 : 1;
+            row(body, text("training_lead_captain"), Training.nameOf(captain) + ": " + text(CAPTAIN_WORD + word),
+                    PerceptionStars.onScale(lead, Training.TRAINER_STAR_CUTS));
+        }
+        VisTable days = new VisTable(true);
+        for (int d = 0; d < ClubTraining.DAYS; d++) {
+            final int weekday = d;
+            VisCheckBox box = new VisCheckBox(text(DAY_KEYS[d]));
+            box.setName("captainDay" + d);
+            box.setChecked(training.isCaptainDay(d));
+            box.setDisabled(captain == null);
+            box.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    training.setCaptainDay(weekday, box.isChecked());
+                    updateDynamicComponents();
+                }
+            });
+            days.add(box).left();
+        }
+        body.add(Cards.dim(text("training_lead_hand"))).left().minWidth(UiTheme.size("col.wide"));
+        body.add(days).colspan(3).left();
+        body.row();
+
+        List<CommitteeMember> members = club.getCommittee() != null ? club.getCommittee().getMembers()
+                : new ArrayList<>();
+        if (!members.isEmpty()) {
+            String[] names = new String[members.size()];
+            int asked = -1;
+            LocalDateTime week = Training.weekStartOf(current.getGameDate());
+            for (int i = 0; i < names.length; i++) {
+                names[i] = members.get(i).getFullName();
+                if (names[i].equals(training.getGuest()) && week.equals(training.getGuestWeek())) {
+                    asked = i;
+                }
+            }
+            VisSelectBox<String> who = new VisSelectBox<>();
+            who.setName("guestBox");
+            who.setItems(names);
+            who.setSelectedIndex(Math.max(0, asked));
+            VisTextButton ask = new VisTextButton(text("training_guest_invite"));
+            ask.setName("guestAsk");
+            ask.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    training.setGuest(names[Math.max(0, who.getSelectedIndex())], week);
+                    updateDynamicComponents();
+                }
+            });
+            VisTextButton withdraw = new VisTextButton(text("training_guest_withdraw"));
+            withdraw.setName("guestWithdraw");
+            withdraw.setDisabled(asked < 0);
+            withdraw.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    training.setGuest(null, null);
+                    updateDynamicComponents();
+                }
+            });
+            VisTable asking = new VisTable(true);
+            asking.add(who).left();
+            asking.add(ask).left();
+            asking.add(withdraw).left();
+            body.add(Cards.dim(text("training_guest_title"))).left().minWidth(UiTheme.size("col.wide"));
+            body.add(asking).colspan(3).left();
+            body.row();
+            wrap(body, asked >= 0 ? LanguageModLoader.format("training_guest_asked", names[asked])
+                    : text("training_guest_none"));
+        }
+        String today = SessionLead.line(current, club, current.getGameDate().toLocalDate(), rules);
+        VisLabel line = new VisLabel(today != null ? today : text("training_lead_plain"));
+        line.setName("leadToday");
+        line.setWrap(true);
+        line.setColor(UiTheme.color("text.secondary"));
+        body.add(line).colspan(4).left().width(UiTheme.size("text.wrap"));
         body.row();
     }
 
