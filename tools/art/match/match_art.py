@@ -181,17 +181,9 @@ def player_colour(key: tuple, tone: int, kit: dict, keeper: bool, S: int):
     elif m == "skin":
         c = kit["skin"]
     elif m == "head":
-        cap, base = key[1], key[2]
-        wears = keeper or kit["caps"]
-        capc = KEEPER_CAP if keeper else kit["cap"]
-        if wears and cap:
-            c = capc if cap == "cap" else mul(capc, 0.8)
-        elif base == "hair":
-            c = kit["hair"]
-        elif base == "tache":
-            c = kit["hair"] if kit["tache"] else kit["skin"]
-        else:
-            c = kit["skin"]
+        # SPR-01: kit sheets show a bare head (hair, clean-shaven, no cap); the man's own hair colour, moustache,
+        # beard and cap come from the look overlays (look_sheet), drawn over the body
+        c = kit["hair"] if key[2] == "hair" else kit["skin"]
     else:
         raise ValueError(f"unknown player material {key}")
     return ramp(c)[tone]
@@ -217,7 +209,7 @@ def people_colour(key: tuple, tone: int, look: dict):
     if m == "out":
         return OUT
     c = {"jacket": look["jacket"], "front": CREAM, "trousers": look["trousers"], "boot": BOOT, "foot": BOOT,
-         "skin": look["skin"], "hair": look["hair"], "tache": look["hair"] if look["tache"] else look["skin"],
+         "skin": look["skin"], "beard": look["skin"], "hair": look["hair"], "tache": look["hair"] if look["tache"] else look["skin"],
          "hat": look.get("hatc", (30, 30, 30)), "cap": look.get("hatc", (30, 30, 30)),
          "peak": mul(look.get("hatc", (30, 30, 30)), 0.8), "bucket": PAL["iron"], "sponge": PAL["sponge"]}.get(m)
     if c is None:
@@ -369,6 +361,61 @@ def mud_sheet(lay: Layout) -> list:
     return paint(lay, colour)
 
 
+# ---------------------------------------------------------------- SPR-01: per-man look overlays
+LOOK_PARTS = ("hair", "tache", "beard", "cap")
+# grey masks tinted at draw time by the batch colour (tone 0 dark .. 2 light); peak darker than crown
+LOOK_TONE = (163, 230, 255)
+
+
+def look_part(key: tuple, part: str):
+    """Mask level (0..1 of LOOK_TONE) of a head material for one overlay part, or None when it is not in it."""
+    if key[0] != "head":
+        return None
+    cap, base = key[1], key[2]
+    if part == "hair":
+        return 1.0 if base == "hair" else None
+    if part == "tache":
+        return 1.0 if base == "tache" else None
+    if part == "beard":
+        return 1.0 if base in ("tache", "beard") else None
+    return (1.0 if cap == "cap" else 0.8) if cap else None
+
+
+def look_geo(g, part: str):
+    """The part of a doll frame as its own frame (same size and pivot), pixels (level, tone) or None."""
+    out = doll.Geo(g.w, g.h, g.ox, g.oy)
+    for i, p in enumerate(g.px):
+        if p is not None:
+            lv = look_part(p[0], part)
+            if lv is not None:
+                out.px[i] = (lv, p[1])
+    return out
+
+
+def look_layout(part: str, scale: int) -> Layout:
+    """Frames trimmed to the head part, same animations and region names as the doll; one row per pose."""
+    g = geos(scale)
+    rows = []
+    for actor, states in (("player", PLAYER_STATES), ("keeper", KEEPER_STATES)):
+        for st in states:
+            for f in range(doll.FRAMES[st]):
+                rows.append([(f"{actor}/{st}/{doll.DIRS[d]}/{f}", look_geo(g[(st, f, d)], part)) for d in range(8)])
+    lay = packed_layout(f"look_{part}_{scale}x", rows)
+    for actor, states in (("player", PLAYER_STATES), ("keeper", KEEPER_STATES)):
+        for st in states:
+            fps, loop = ANIM[st]
+            lay.animations[f"{actor}/{st}"] = {"frames": doll.FRAMES[st], "fps": fps, "loop": loop, "dirs": 8}
+    return lay
+
+
+def look_sheet(lay: Layout) -> list:
+    def colour(n, f, p, x, y):
+        level, tone = p
+        v = rnd(LOOK_TONE[max(0, tone)] * level)
+        return (v, v, v, 255)
+    return paint(lay, colour)
+
+
 def officials_layout(scale: int) -> Layout:
     rows, aliases = [], {}
     lay_anims = {}
@@ -507,8 +554,12 @@ def outputs() -> dict[str, bytes]:
                 raw = clubs[club]
                 add(lay, f"kits/{season}/{club}_{scale}x.png", kit_sheet(lay, kit_look(club, raw), scale), "kit",
                     scale, club=club, season=season, uncertain=bool(raw.get("uncertain")),
-                    pattern=raw["pattern"], colours=[c.lower() for c in raw["colours"]])
+                    pattern=raw["pattern"], colours=[c.lower() for c in raw["colours"]],
+                    **({"caps": True, "cap": (raw.get("cap") or raw["colours"][0]).lower()} if raw.get("caps") else {}))
         add(lay, f"mud_{scale}x.png", mud_sheet(lay), "overlay", scale, overlayFor="kit")
+        for part in LOOK_PARTS:
+            ll = look_layout(part, scale)
+            add(ll, f"look_{part}_{scale}x.png", look_sheet(ll), "look", scale, part=part)
         ol = officials_layout(scale)
         add(ol, f"officials_{scale}x.png", img_sheet(ol), "officials", scale)
         pl = people_layout(scale)

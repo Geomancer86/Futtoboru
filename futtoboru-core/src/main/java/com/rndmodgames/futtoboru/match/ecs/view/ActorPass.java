@@ -516,10 +516,26 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     /** A chosen frame (and its overlay) with the feet pivot at (sx, sy), texels on whole screen pixels. */
     static void drawFrame(Batch batch, ActorSprites.Frame f, double sx, double sy, int magnification) {
         ViewColors.white(batch);
-        SpriteScale.draw(batch, f.sprite, sx, sy, f.texel, magnification);
+        SpriteScale.draw(batch, f.sprite, sx, sy, f.texel, f.widthScale, magnification);
         if (f.overlay != null && f.overlayAlpha > 0) {
             ViewColors.white(batch, f.overlayAlpha);
-            SpriteScale.draw(batch, f.overlay, sx, sy, f.texel, magnification);
+            SpriteScale.draw(batch, f.overlay, sx, sy, f.texel, f.widthScale, magnification);
+            ViewColors.white(batch);
+        }
+        // SPR-01: this man's own hair, moustache or beard and cap, grey masks tinted over the bare head
+        if (f.hair != null) {
+            ViewColors.set(batch, f.hairRgb, 1f);
+            SpriteScale.draw(batch, f.hair, sx, sy, f.texel, f.widthScale, magnification);
+        }
+        if (f.facial != null) {
+            ViewColors.set(batch, f.hairRgb, 1f);
+            SpriteScale.draw(batch, f.facial, sx, sy, f.texel, f.widthScale, magnification);
+        }
+        if (f.cap != null) {
+            ViewColors.set(batch, f.capRgb, 1f);
+            SpriteScale.draw(batch, f.cap, sx, sy, f.texel, f.widthScale, magnification);
+        }
+        if (f.hair != null || f.facial != null || f.cap != null) {
             ViewColors.white(batch);
         }
     }
