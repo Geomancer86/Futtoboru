@@ -34,3 +34,8 @@ Matched to staged ids by name/alias check: Belgrano `club-atletico-belgrano` (ch
 1. The missing Club World Cup 2025 matches (quarter-finals Real Madrid-Dortmund, PSG-Bayern, semi-finals Fluminense-Chelsea, Real Madrid-PSG, groups) via the group-stage pages (`2025_FIFA_Club_World_Cup_Group_A` ...) and the knockout page from character 200,000.
 2. Domestic cups and 2026 leagues finished by July 2026: Copa Uruguay, J1 2026 East/West, K League 1 2026 to date, Emperor's Cup 2025, Saudi King Cup 2026, Egyptian/Moroccan/South African league champions 2025-26.
 3. Club records for Machida Zelvia and General Caballero JLM, then people for the line-ups staged here (names are in the event notes).
+
+## Fold (R-333, 2026-12-03)
+- `incoming/R-333/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 34 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
