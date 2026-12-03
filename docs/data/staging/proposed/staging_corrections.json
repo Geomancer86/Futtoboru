@@ -101269,5 +101269,17 @@
     ],
     "notes": "R-316 nationality pass: Wikidata Q313083 gives one citizenship (P27): South Korea; matched by its English Wikipedia article title (the exact label found no row) and birth date 1989-01-24 equal to the staged one (SPARQL on query.wikidata.org read through the fetch tool, a small model copied the result rows; the club list was not part of the query, the birth date carries the identity); the staged country was the club's country (nationality not read).",
     "applied": true
+  },
+  {
+    "kind": "person",
+    "id": "david-luiz-1987",
+    "field": "country",
+    "old": "england",
+    "new": "brazil",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q193706"
+    ],
+    "notes": "R-320 nationality: Wikidata Q193706 gives one citizenship (P27): Brazil; matched by exact English label, birth date 1987-04-22 equal to the staged one and a club list that holds Clube de Regatas do Flamengo (SPARQL on query.wikidata.org read through the fetch tool, a small model copied the result rows).",
+    "applied": true
   }
 ]

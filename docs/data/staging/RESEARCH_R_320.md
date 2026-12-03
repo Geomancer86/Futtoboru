@@ -22,3 +22,13 @@ Paulista, Carioca, Uruguay 2024-25, Chile, Colombia, Ecuador, Paraguay, Peru, Bo
 1. R-320b: the remaining countries and years above (Paulista, Carioca, Uruguay 2024-25, Chile, Colombia, Ecuador, Paraguay, Peru, Bolivia, Venezuela), 100,000-character windows (the table sits in the second window on most pages).
 2. Wikidata births for the 228 placeholders by Wikipedia article pages of the finals clubs (squad lists) instead of label lookups.
 3. Dedupe pass for the unsure pairs above.
+
+## Fold (R-320, 2026-12-03)
+- `incoming/R-320/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 10 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 270 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/staging_corrections.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2023/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2024/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2025/squads.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -569854,5 +569854,235 @@
       "https://en.wikipedia.org/wiki/2024%E2%80%9325_Ukrainian_Premier_League"
     ],
     "notes": "R-317: Ukrainian Premier League 2024-25 final table as printed (16 clubs; club P W D L GF GA Pts): Dynamo Kyiv 30 20 10 0 61 19 70 ; Oleksandriya 30 20 7 3 46 22 67 ; Shakhtar Donetsk 30 18 8 4 69 26 62 ; Polissya Zhytomyr 30 12 12 6 38 28 48 ; Kryvbas Kryvyi Rih 30 13 8 9 34 26 47 ; Karpaty Lviv 30 13 7 10 42 36 46 ; Zorya Luhansk 30 12 4 14 34 39 40 ; Rukh Lviv 30 9 11 10 30 27 38 ; Veres Rivne 30 9 9 12 33 44 36 ; Kolos Kovalivka 30 8 12 10 27 25 36 ; Obolon Kyiv 30 8 8 14 19 43 32 ; LNZ Cherkasy 30 7 10 13 25 37 31 ; Vorskla Poltava 30 6 9 15 24 38 27 ; Livyi Bereh Kyiv 30 7 5 18 18 39 26 ; Inhulets Petrove 30 5 9 16 21 47 24 ; Chornomorets Odesa 30 6 5 19 20 45 23. Champions: Dynamo Kyiv. Checked in code: P = W+D+L, Pts = 3W+D less printed deductions, sum GF = sum GA, sum W = sum L, points in order: all equal. Dynamo Kyiv's 17th title, unbeaten (20 wins, 10 draws). Veres Rivne ahead of Kolos on head-to-head points (6 to 0). Vorskla Poltava went to the relegation play-off; Inhulets Petrove and Chornomorets Odesa relegated. Last matchday 25 May 2025 as printed. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20230715-river-plate-champions-primera-division-2023-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-15",
+    "effective": "2023-07-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230715-river-plate-champions-primera-division-2023-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-320: Argentine Primera División 2023 (single round robin, 28 clubs, 27 matches each): champion River Plate (38th national league title), second Talleres (C) 50 points (the page marks Talleres (C) too; no runner-up label printed). River Plate won the title with two matches to spare after beating Estudiantes (LP) 3-1 on 15 July 2023 (venue not printed). No point deductions printed. Classification rules as printed: points, goal difference, goals scored, fair play, drawing of lots. Table(s) (checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sum GF = sum GA, sum W = sum L, points in printed order): arg2023_liga: 1 River Plate 19-4-4 50-20 61; 2 Talleres (C) 14-8-5 42-23 50; 3 San Lorenzo 12-10-5 23-13 46; 4 Lanús 12-9-6 38-27 45; 5 Estudiantes (LP) 12-9-6 35-24 45; 6 Defensa y Justicia 12-8-7 36-23 44; 7 Boca Juniors 13-5-9 33-24 44; 8 Rosario Central 10-12-5 36-29 42; 9 Godoy Cruz 11-8-8 37-32 41; 10 Argentinos Juniors 11-7-9 31-22 40; 11 Atlético Tucumán 9-10-8 25-27 37; 12 Racing 9-9-9 36-35 36; 13 Belgrano 10-6-11 20-26 36; 14 Newell's Old Boys 8-11-8 24-24 35; 15 Barracas Central 8-11-8 25-30 35; 16 Tigre 9-7-11 27-29 34; 17 Platense 9-7-11 26-29 34; 18 Instituto 8-8-11 24-35 32; 19 Sarmiento (J) 7-9-11 23-26 30; 20 Unión 6-12-9 19-25 30; 21 Banfield 7-9-11 21-32 30; 22 Gimnasia y Esgrima (LP) 7-9-11 24-38 30; 23 Central Córdoba (SdE) 7-8-12 20-30 29; 24 Independiente 6-10-11 23-32 28; 25 Vélez Sarsfield 5-12-10 24-27 27; 26 Huracán 6-7-14 18-29 25; 27 Colón 4-13-10 20-33 25; 28 Arsenal 6-4-17 18-34 22 [flags: none] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
+  },
+  {
+    "id": "press-20231216-rosario-central-champions-copa-de-la-liga-profesional-2023-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-16",
+    "effective": "2023-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231216-rosario-central-champions-copa-de-la-liga-profesional-2023-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Copa_de_la_Liga_Profesional"
+    ],
+    "notes": "R-320: Copa de la Liga Profesional 2023 (Argentina): champion Rosario Central (first title) beat Platense 1-0 in the final on 16 December 2023, 21:00, Estadio Único Madre de Ciudades, Santiago del Estero (Lovera 39'). Quarter-finals as printed: Huracán 1-1 Platense (Platense won 4-2 on penalties); Racing 2-2 Rosario Central (Rosario Central won 7-6 on penalties); River Plate 2-1 Belgrano; Godoy Cruz 0-0 Banfield (Godoy Cruz won 5-3 on penalties). Semi-finals: Godoy Cruz 1-1 Platense (Platense won 6-5 on penalties); River Plate 0-0 Rosario Central (Rosario Central won 2-0 on penalties). Top four of each zone advanced; no deductions printed. Zone A then Zone B: Table(s) (checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sum GF = sum GA, sum W = sum L, points in printed order): arg2023_copa_A: 1 Huracán 8-2-4 19-11 26; 2 River Plate 7-3-4 24-16 24; 3 Banfield 6-5-3 11-6 23; 4 Rosario Central 6-5-3 17-13 23; 5 Independiente 6-5-3 15-11 23; 6 Vélez Sarsfield 6-4-4 17-14 22; 7 Instituto 4-8-2 11-7 20; 8 Colón 6-2-6 19-17 20; 9 Talleres (C) 4-5-5 15-15 17; 10 Atlético Tucumán 4-5-5 9-12 17; 11 Gimnasia y Esgrima (LP) 4-3-7 13-21 15; 12 Argentinos Juniors 3-5-6 19-23 14; 13 Barracas Central 3-5-6 10-21 14; 14 Arsenal 3-4-7 10-15 13 | arg2023_copa_B: 1 Racing 6-6-2 22-16 24; 2 Godoy Cruz 5-7-2 14-9 22; 3 Belgrano 5-6-3 20-18 21; 4 Platense 5-5-4 13-16 20; 5 Central Córdoba (SdE) 5-4-5 11-14 19; 6 Newell's Old Boys 5-3-6 14-10 18; 7 Boca Juniors 5-3-6 17-16 18; 8 San Lorenzo 3-9-2 11-11 18; 9 Estudiantes (LP) 4-5-5 11-13 17; 10 Sarmiento (J) 3-7-4 8-8 16; 11 Unión 3-7-4 10-13 16; 12 Defensa y Justicia 3-5-6 12-16 14; 13 Tigre 3-4-7 8-13 13; 14 Lanús 2-6-6 9-14 12 [flags: zone tables: per-zone GF v GA and W v L differ (interzonal matches), summed over both zones they balance (GF=GA, W=L: True)] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
+  },
+  {
+    "id": "press-20240505-estudiantes-lp-champions-copa-de-la-liga-profesional-2024-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-05",
+    "effective": "2024-05-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240505-estudiantes-lp-champions-copa-de-la-liga-profesional-2024-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Copa_de_la_Liga_Profesional"
+    ],
+    "notes": "R-320: Copa de la Liga Profesional 2024 (Argentina): champion Estudiantes (LP) (first title), runner-up Vélez Sarsfield; final 5 May 2024, 15:30, Estadio Único Madre de Ciudades, Santiago del Estero: 1-1 after extra time, Estudiantes won 4-3 on penalties. Quarter-finals: River Plate 2-3 Boca Juniors (21 April, Córdoba); Godoy Cruz 1-2 Vélez Sarsfield (20 April, Villa Mercedes); Argentinos Juniors 1-1 Defensa y Justicia (Argentinos won 3-2 on penalties, 20 April); Estudiantes (LP) 3-0 Barracas Central (20 April). Semi-finals: Estudiantes 1-1 Boca Juniors (Estudiantes won 3-1 on penalties, 30 April, Córdoba); Argentinos Juniors 0-0 Vélez Sarsfield (Vélez won 4-2 on penalties, 28 April). No deductions printed. Zone A then Zone B: Table(s) (checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sum GF = sum GA, sum W = sum L, points in printed order): arg2024_copa_A: 1 River Plate 7-6-1 26-10 27; 2 Argentinos Juniors 7-5-2 25-14 26; 3 Barracas Central 7-5-2 20-15 26; 4 Vélez Sarsfield 7-4-3 14-13 25; 5 Talleres (C) 6-6-2 24-16 24; 6 Independiente 6-5-3 14-10 23; 7 Instituto 5-2-7 18-17 17; 8 Banfield 4-5-5 14-15 17; 9 Huracán 4-4-6 12-12 16; 10 Gimnasia y Esgrima (LP) 5-1-8 18-23 16; 11 Rosario Central 4-3-7 10-18 15; 12 Deportivo Riestra 3-4-7 8-16 13; 13 Atlético Tucumán 1-7-6 8-23 10; 14 Independiente Rivadavia 2-2-10 13-25 8 | arg2024_copa_B: 1 Godoy Cruz 9-2-3 16-6 29; 2 Estudiantes (LP) 8-3-3 19-9 27; 3 Defensa y Justicia 7-5-2 17-13 26; 4 Boca Juniors 7-4-3 20-12 25; 5 Racing 7-3-4 24-11 24; 6 Lanús 7-2-5 20-14 23; 7 Newell's Old Boys 6-3-5 13-15 21; 8 Unión 5-5-4 16-14 20; 9 Platense 4-6-4 10-14 18; 10 San Lorenzo 3-7-4 10-14 16; 11 Belgrano 3-5-6 19-21 14; 12 Central Córdoba (SdE) 2-5-7 10-20 11; 13 Sarmiento (J) 2-3-9 9-19 9; 14 Tigre 1-2-11 7-25 5 [flags: zone tables: per-zone GF v GA and W v L differ (interzonal matches), summed over both zones they balance (GF=GA, W=L: True)] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
+  },
+  {
+    "id": "press-20241215-velez-sarsfield-champions-primera-division-2024-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-15",
+    "effective": "2024-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241215-velez-sarsfield-champions-primera-division-2024-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-320: Argentine Primera División 2024 (single round robin, 28 clubs, 27 matches): champion Vélez Sarsfield (11th title), second Talleres (C) 48 points (the page marks Talleres (C) too); Vélez clinched the title in the final round on 15 December 2024 by beating Huracán 2-0 (venue not printed). No point deductions printed. The aggregate (41 matches) table prints Vélez 76 points first, Talleres 72, River Plate 70; the AFA decided on 17 October 2024 that no team would be relegated; this aggregate table was not staged (relegation-coefficient table not staged either). Table(s) (checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sum GF = sum GA, sum W = sum L, points in printed order): arg2024_liga: 1 Vélez Sarsfield (C) 14-9-4 38-16 51; 2 Talleres (C) 13-9-5 34-27 48; 3 Racing 14-4-9 42-30 46; 4 Huracán 12-10-5 28-18 46; 5 River Plate 11-10-6 38-21 43; 6 Boca Juniors 11-9-7 30-23 42; 7 Independiente 9-13-5 25-17 40; 8 Atlético Tucumán 11-7-9 28-27 40; 9 Unión 11-7-9 27-26 40; 10 Platense 10-9-8 20-18 39; 11 Independiente Rivadavia 10-8-9 23-25 38; 12 Estudiantes (LP) 8-12-7 36-34 36; 13 Instituto 10-6-11 32-31 36; 14 Lanús 8-12-7 28-31 36; 15 Godoy Cruz 8-11-8 31-28 35; 16 Belgrano 8-11-8 33-32 35; 17 Deportivo Riestra 8-11-8 26-27 35; 18 Tigre 8-10-9 27-30 34; 19 Gimnasia y Esgrima (LP) 8-8-11 21-23 32; 20 Rosario Central 8-8-11 27-30 32; 21 Defensa y Justicia 7-11-9 27-33 32; 22 Central Córdoba (SdE) 8-7-12 29-36 31; 23 Argentinos Juniors 8-6-13 22-28 30; 24 San Lorenzo 7-8-12 20-26 29; 25 Newell's Old Boys 7-7-13 22-35 28; 26 Sarmiento (J) 5-11-11 18-28 26; 27 Banfield 5-9-13 22-36 24; 28 Barracas Central 4-11-12 15-33 23 [flags: none] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
+  },
+  {
+    "id": "press-20250601-platense-champions-torneo-apertura-2025-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-01",
+    "effective": "2025-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250601-platense-champions-torneo-apertura-2025-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-320: Argentine Primera División 2025, Torneo Apertura: champion Platense (first title) beat Huracán 1-0 in the final on 1 June 2025 (venue and scorer not printed in the text read). Zone tables not read (they fall beyond the 100,000-character window read). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
+  },
+  {
+    "id": "press-20251213-estudiantes-lp-champions-torneo-clausura-2025-argentina",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-13",
+    "effective": "2025-12-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251213-estudiantes-lp-champions-torneo-clausura-2025-argentina",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-320: Argentine Primera División 2025, Torneo Clausura: champion Estudiantes (LP) (7th title as printed) over Racing; final 13 December 2025: 1-1 after extra time, Estudiantes won 5-4 on penalties (venue and scorers not printed in the text read). Zone tables not read (beyond the 100,000-character window read). Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
+  },
+  {
+    "id": "press-2023-palmeiras-champions-campeonato-brasileiro-serie-a-2023-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-31",
+    "effective": "2023-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2023-palmeiras-champions-campeonato-brasileiro-serie-a-2023-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Campeonato_Brasileiro_S%C3%A9rie_A"
+    ],
+    "notes": "R-320: Campeonato Brasileiro Série A 2023 (20 clubs, 38 matches): champion Palmeiras (12th title), second Grêmio 68 points. Palmeiras clinched the title on the final day with a 1-1 draw against Cruzeiro (the page text read prints no match date; the event is dated to the year end). Relegated: Santos, Goiás, Coritiba, América Mineiro. Top scorer Paulinho 20 goals. Fluminense (Libertadores 2023 winners) and São Paulo (Copa do Brasil winners) qualified for the Libertadores group stage. No deductions printed; tiebreaks: points, wins, goal difference, goals scored, head-to-head (two teams), fewest red cards, fewest yellow cards, drawing of lots. Table(s) (checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sum GF = sum GA, sum W = sum L, points in printed order): bra2023: 1 Palmeiras (C) 20-10-8 64-33 70; 2 Grêmio 21-5-12 63-56 68; 3 Atlético Mineiro 19-9-10 52-32 66; 4 Flamengo 19-9-10 56-42 66; 5 Botafogo 18-10-10 58-37 64; 6 Red Bull Bragantino 17-11-10 49-35 62; 7 Fluminense 16-8-14 51-47 56; 8 Athletico Paranaense 14-14-10 51-43 56; 9 Internacional 15-10-13 46-45 55; 10 Fortaleza 15-9-14 45-44 54; 11 São Paulo 14-11-13 40-38 53; 12 Cuiabá 14-9-15 40-39 51; 13 Corinthians 12-14-12 47-48 50; 14 Cruzeiro 11-14-13 35-32 47; 15 Vasco da Gama 12-9-17 41-51 45; 16 Bahia 12-8-18 50-53 44; 17 Santos (R) 11-10-17 39-64 43; 18 Goiás (R) 9-11-18 36-53 38; 19 Coritiba (R) 8-6-24 41-73 30; 20 América Mineiro (R) 5-9-24 42-81 24 [flags: none] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
+  },
+  {
+    "id": "press-2024-botafogo-champions-campeonato-brasileiro-serie-a-2024-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-31",
+    "effective": "2024-12-31",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-2024-botafogo-champions-campeonato-brasileiro-serie-a-2024-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Campeonato_Brasileiro_S%C3%A9rie_A"
+    ],
+    "notes": "R-320: Campeonato Brasileiro Série A 2024: champion Botafogo (3rd title), runner-up Palmeiras (73 points). Botafogo clinched the title by beating São Paulo 2-1 on the final day (match date not printed in the text read; event dated to the year end). Relegated: Athletico Paranaense, Criciúma, Atlético Goianiense, Cuiabá. Botafogo (Libertadores) and Flamengo (Copa do Brasil) qualified for the Libertadores group stage. No deductions printed. Table(s) (checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sum GF = sum GA, sum W = sum L, points in printed order): bra2024: 1 Botafogo (C) 23-10-5 59-29 79; 2 Palmeiras 22-7-9 60-33 73; 3 Flamengo 20-10-8 61-42 70; 4 Fortaleza 19-11-8 53-39 68; 5 Internacional 18-11-9 53-36 65; 6 São Paulo 17-8-13 53-43 59; 7 Corinthians 15-11-12 54-45 56; 8 Bahia 15-8-15 49-49 53; 9 Cruzeiro 14-10-14 43-41 52; 10 Vasco da Gama 14-8-16 43-56 50; 11 Vitória 13-8-17 45-52 47; 12 Atlético Mineiro 11-14-13 47-54 47; 13 Fluminense 12-10-16 33-39 46; 14 Grêmio 12-9-17 44-50 45; 15 Juventude 11-12-15 48-59 45; 16 Red Bull Bragantino 10-14-14 44-48 44; 17 Athletico Paranaense (R) 11-9-18 40-46 42; 18 Criciúma (R) 9-11-18 42-61 38; 19 Atlético Goianiense (R) 7-9-22 29-58 30; 20 Cuiabá (R) 6-12-20 29-49 30 [flags: none] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
+  },
+  {
+    "id": "press-20251203-flamengo-champions-campeonato-brasileiro-serie-a-2025-brazil",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-03",
+    "effective": "2025-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "brazil"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251203-flamengo-champions-campeonato-brasileiro-serie-a-2025-brazil",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Campeonato_Brasileiro_S%C3%A9rie_A"
+    ],
+    "notes": "R-320: Campeonato Brasileiro Série A 2025: champion Flamengo (marked (C)), second Palmeiras 76 points (no runner-up label printed). Title match: Flamengo 1-0 Ceará on 3 December 2025 (date from the cited ge.globo article title as read: \"É campeão! Flamengo vence o Ceará\"; the page results grid shows 1-0). Relegated: Ceará, Fortaleza, Juventude, Sport. Flamengo (Libertadores) and Corinthians (Copa do Brasil) qualified for the Libertadores group stage. No deductions printed. Ceará and Fortaleza are level on 43 points as printed. Table(s) (checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sum GF = sum GA, sum W = sum L, points in printed order): bra2025: 1 Flamengo (C) 23-10-5 78-27 79; 2 Palmeiras 23-7-8 66-33 76; 3 Cruzeiro 19-13-6 55-31 70; 4 Mirassol 18-13-7 63-39 67; 5 Fluminense 19-7-12 50-39 64; 6 Botafogo 17-12-9 58-38 63; 7 Bahia 17-9-12 50-47 60; 8 São Paulo 14-9-15 43-47 51; 9 Grêmio 13-10-15 47-50 49; 10 Red Bull Bragantino 14-6-18 45-57 48; 11 Atlético Mineiro 12-12-14 43-44 48; 12 Santos 12-11-15 45-50 47; 13 Corinthians 12-11-15 42-47 47; 14 Vasco da Gama 13-6-19 55-60 45; 15 Vitória 11-12-15 35-52 45; 16 Internacional 11-11-16 44-57 44; 17 Ceará (R) 11-10-17 34-40 43; 18 Fortaleza (R) 11-10-17 44-58 43; 19 Juventude (R) 9-8-21 35-69 35; 20 Sport (R) 2-11-25 28-75 17 [flags: none] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
+  },
+  {
+    "id": "press-20231216-liverpool-uru-champions-primera-division-uruguay-2023-uruguay",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-16",
+    "effective": "2023-12-16",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "uruguay"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231216-liverpool-uru-champions-primera-division-uruguay-2023-uruguay",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Uruguayan_Primera_Divisi%C3%B3n_season"
+    ],
+    "notes": "R-320: Uruguayan Primera División 2023: champion Liverpool (first title) beat Peñarol in the championship final: Liverpool 2-0 Peñarol (13 December 2023) and Peñarol 0-1 Liverpool (16 December 2023), 3-0 on aggregate (the page also lists a semi-final on 9 December 2023: Liverpool 0-1 Peñarol after extra time, Hernández 119'). Torneo Intermedio final 30 July 2023: Defensor Sporting 0-1 Liverpool (the Intermedio group tables were not staged). Apertura champion Peñarol (34 points), Clausura champion Liverpool (35 points). Printed adjustments (Apertura and aggregate): La Luz one point deducted and Montevideo City Torque two points awarded for La Luz fielding an ineligible player (Álvaro González). Tables in order: Apertura, Clausura, aggregate. Table(s) (checked in code before writing: W+D+L = played, points = 3W+D with printed adjustments, sum GF = sum GA, sum W = sum L, points in printed order): uru2023_apertura: 1 Peñarol 10-4-1 25-11 34; 2 Nacional 8-5-2 28-11 29; 3 Defensor Sporting 6-7-2 27-14 25; 4 Cerro Largo 6-7-2 13-10 25; 5 Liverpool 6-5-4 24-19 23; 6 Montevideo Wanderers 6-5-4 16-12 23; 7 River Plate 5-5-5 17-19 20; 8 Deportivo Maldonado 5-5-5 18-23 20; 9 La Luz 5-4-6 23-27 18; 10 Cerro 3-7-5 12-15 16; 11 Montevideo City Torque 3-5-7 15-24 16; 12 Plaza Colonia 4-4-7 15-25 16; 13 Danubio 3-6-6 20-19 15; 14 Racing 3-6-6 13-17 15; 15 Boston River 2-6-7 15-23 12; 16 Fénix 3-3-9 11-23 12 | uru2023_clausura: 1 Liverpool 11-2-2 23-8 35; 2 Peñarol 6-7-2 19-13 25; 3 Racing 7-4-4 16-13 25; 4 Nacional 6-6-3 20-17 24; 5 Danubio 6-4-5 15-14 22; 6 Defensor Sporting 6-3-6 19-13 21; 7 Montevideo City Torque 6-3-6 21-20 21; 8 Boston River 6-2-7 17-16 20; 9 Plaza Colonia 4-7-4 13-15 19; 10 River Plate 5-4-6 9-14 19; 11 Deportivo Maldonado 5-3-7 14-19 18; 12 Cerro Largo 4-5-6 14-17 17; 13 Fénix 3-7-5 11-15 16; 14 Cerro 3-6-6 12-15 15; 15 Montevideo Wanderers 4-3-8 13-21 15; 16 La Luz 3-4-8 13-19 13 | uru2023_aggregate: 1 Liverpool (C) 22-8-7 62-35 74; 2 Peñarol 19-12-6 53-33 69; 3 Nacional 17-13-7 60-36 64; 4 Defensor Sporting 16-12-9 56-31 60; 5 Montevideo Wanderers 13-11-13 39-39 50; 6 Racing 13-11-13 41-42 50; 7 Cerro Largo 12-14-11 35-36 50; 8 Danubio 12-12-13 41-37 48; 9 River Plate 12-12-13 31-40 48; 10 Montevideo City Torque 11-10-16 44-52 45; 11 Cerro 9-16-12 30-34 43; 12 Deportivo Maldonado 11-10-16 39-55 43; 13 Boston River 11-8-18 40-46 41; 14 Plaza Colonia 8-15-14 37-57 39; 15 Fénix 8-13-16 29-43 37; 16 La Luz 9-9-19 42-63 35 [flags: none] Source: the page(s) named in sources, read through the fetch tool (a small model summarised each page), so scores, scorers and figures are unverified. Table columns: team, W-D-L, GF-GA, points; printed order; as printed; (C) champions and (R) relegated as printed."
   }
 ]
