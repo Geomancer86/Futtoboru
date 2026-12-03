@@ -34,3 +34,10 @@ Model: Sonnet. About 100 minutes. Sources through the fetch tool only (every pag
 1. Scottish, Welsh, Irish, Northern Irish clubs in Europe 2025-26 (season pages read at offset 100000 and beyond) and English clubs' league-phase and qualifying ties.
 2. Births for the 73 placeholders through a per-man page (Wikipedia player infobox), then `placeholder_born_dupes.py`; FA Cup and EFL Cup semi-finals 2025-26 with line-ups; the BetMcLean Cup and Scottish Cup semi-finals.
 3. England, Scotland, Wales, Northern Ireland and Republic of Ireland internationals after June 2026 (the Nations League 2026-27 starts on englandstats mid 1091).
+
+## Fold (R-331, 2026-12-03)
+- `incoming/R-331/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `era/events.json`: 60 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 113 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/2025-26/squads.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
