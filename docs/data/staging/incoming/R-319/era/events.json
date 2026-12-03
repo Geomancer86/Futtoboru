@@ -1,5 +1,1294 @@
 [
   {
+    "id": "press-20231209-table-mls-2023-eastern-conference-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-09",
+    "effective": "2023-12-09",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "canada",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231209-table-mls-2023-eastern-conference-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Major_League_Soccer_season"
+    ],
+    "notes": "R-319: MLS 2023 Eastern Conference final table (34 matches each; columns as printed W-L-T) as printed (rows: pos team played W-D-L, GF GA, pts): 1 FC Cincinnati P34 20-9-5 (W-D-L), GF 57 GA 39, 69 pts; 2 Orlando City SC P34 18-9-7 (W-D-L), GF 55 GA 39, 63 pts; 3 Columbus Crew P34 16-9-9 (W-D-L), GF 67 GA 46, 57 pts; 4 Philadelphia Union P34 15-10-9 (W-D-L), GF 57 GA 41, 55 pts; 5 New England Revolution P34 15-10-9 (W-D-L), GF 58 GA 46, 55 pts; 6 Atlanta United FC P34 13-12-9 (W-D-L), GF 66 GA 53, 51 pts; 7 Nashville SC P34 13-10-11 (W-D-L), GF 39 GA 32, 49 pts; 8 New York Red Bulls P34 11-10-13 (W-D-L), GF 36 GA 39, 43 pts; 9 Charlotte FC P34 10-13-11 (W-D-L), GF 45 GA 52, 43 pts; 10 CF Montréal P34 12-5-17 (W-D-L), GF 36 GA 52, 41 pts; 11 New York City FC P34 9-14-11 (W-D-L), GF 35 GA 39, 41 pts; 12 D.C. United P34 10-10-14 (W-D-L), GF 45 GA 49, 40 pts; 13 Chicago Fire FC P34 10-10-14 (W-D-L), GF 39 GA 51, 40 pts; 14 Inter Miami CF P34 9-7-18 (W-D-L), GF 41 GA 54, 34 pts; 15 Toronto FC P34 4-10-20 (W-D-L), GF 26 GA 59, 22 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Supporters' Shield winner FC Cincinnati (1st shield); MLS Cup 2023 winner Columbus Crew."
+  },
+  {
+    "id": "press-20231209-table-mls-2023-western-conference-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-09",
+    "effective": "2023-12-09",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "canada",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231209-table-mls-2023-western-conference-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Major_League_Soccer_season"
+    ],
+    "notes": "R-319: MLS 2023 Western Conference final table (34 matches each; columns as printed W-L-T) as printed (rows: pos team played W-D-L, GF GA, pts): 1 St. Louis City SC P34 17-5-12 (W-D-L), GF 62 GA 45, 56 pts; 2 Seattle Sounders FC P34 14-11-9 (W-D-L), GF 41 GA 32, 53 pts; 3 Los Angeles FC P34 14-10-10 (W-D-L), GF 54 GA 39, 52 pts; 4 Houston Dynamo FC P34 14-9-11 (W-D-L), GF 51 GA 38, 51 pts; 5 Real Salt Lake P34 14-8-12 (W-D-L), GF 48 GA 50, 50 pts; 6 Vancouver Whitecaps FC P34 12-12-10 (W-D-L), GF 55 GA 48, 48 pts; 7 FC Dallas P34 11-13-10 (W-D-L), GF 41 GA 37, 46 pts; 8 Sporting Kansas City P34 12-8-14 (W-D-L), GF 48 GA 51, 44 pts; 9 San Jose Earthquakes P34 10-14-10 (W-D-L), GF 39 GA 43, 44 pts; 10 Portland Timbers P34 11-10-13 (W-D-L), GF 46 GA 58, 43 pts; 11 Minnesota United FC P34 10-11-13 (W-D-L), GF 46 GA 51, 41 pts; 12 Austin FC P34 10-9-15 (W-D-L), GF 49 GA 55, 39 pts; 13 LA Galaxy P34 8-12-14 (W-D-L), GF 51 GA 67, 36 pts; 14 Colorado Rapids P34 5-12-17 (W-D-L), GF 26 GA 54, 27 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences."
+  },
+  {
+    "id": "press-20241207-table-mls-2024-eastern-conference-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-07",
+    "effective": "2024-12-07",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "canada",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241207-table-mls-2024-eastern-conference-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Major_League_Soccer_season"
+    ],
+    "notes": "R-319: MLS 2024 Eastern Conference final table (34 matches each; columns as printed W-L-T) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Inter Miami CF P34 22-8-4 (W-D-L), GF 79 GA 49, 74 pts; 2 Columbus Crew P34 19-9-6 (W-D-L), GF 72 GA 40, 66 pts; 3 FC Cincinnati P34 18-5-11 (W-D-L), GF 58 GA 48, 59 pts; 4 Orlando City SC P34 15-7-12 (W-D-L), GF 59 GA 50, 52 pts; 5 Charlotte FC P34 14-9-11 (W-D-L), GF 46 GA 37, 51 pts; 6 New York City FC P34 14-8-12 (W-D-L), GF 54 GA 49, 50 pts; 7 New York Red Bulls P34 11-14-9 (W-D-L), GF 55 GA 50, 47 pts; 8 CF Montréal P34 11-10-13 (W-D-L), GF 48 GA 64, 43 pts; 9 Atlanta United FC P34 10-10-14 (W-D-L), GF 46 GA 49, 40 pts; 10 D.C. United P34 10-10-14 (W-D-L), GF 52 GA 70, 40 pts; 11 Toronto FC P34 11-4-19 (W-D-L), GF 40 GA 61, 37 pts; 12 Philadelphia Union P34 9-10-15 (W-D-L), GF 62 GA 55, 37 pts; 13 Nashville SC P34 9-9-16 (W-D-L), GF 38 GA 54, 36 pts; 14 New England Revolution P34 9-4-21 (W-D-L), GF 37 GA 74, 31 pts; 15 Chicago Fire FC P34 7-9-18 (W-D-L), GF 40 GA 62, 30 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Supporters' Shield winner Inter Miami CF; MLS Cup 2024 winner LA Galaxy."
+  },
+  {
+    "id": "press-20241207-table-mls-2024-western-conference-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-07",
+    "effective": "2024-12-07",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "canada",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241207-table-mls-2024-western-conference-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Major_League_Soccer_season"
+    ],
+    "notes": "R-319: MLS 2024 Western Conference final table (34 matches each; columns as printed W-L-T) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Los Angeles FC P34 19-7-8 (W-D-L), GF 63 GA 43, 64 pts; 2 LA Galaxy P34 19-7-8 (W-D-L), GF 69 GA 50, 64 pts; 3 Real Salt Lake P34 16-11-7 (W-D-L), GF 65 GA 48, 59 pts; 4 Seattle Sounders FC P34 16-9-9 (W-D-L), GF 51 GA 35, 57 pts; 5 Houston Dynamo FC P34 15-9-10 (W-D-L), GF 47 GA 39, 54 pts; 6 Minnesota United FC P34 15-7-12 (W-D-L), GF 58 GA 49, 52 pts; 7 Colorado Rapids P34 15-5-14 (W-D-L), GF 61 GA 60, 50 pts; 8 Vancouver Whitecaps FC P34 13-8-13 (W-D-L), GF 52 GA 49, 47 pts; 9 Portland Timbers P34 12-11-11 (W-D-L), GF 65 GA 56, 47 pts; 10 Austin FC P34 11-9-14 (W-D-L), GF 39 GA 48, 42 pts; 11 FC Dallas P34 11-8-15 (W-D-L), GF 54 GA 56, 41 pts; 12 St. Louis City SC P34 8-13-13 (W-D-L), GF 50 GA 63, 37 pts; 13 Sporting Kansas City P34 8-7-19 (W-D-L), GF 51 GA 66, 31 pts; 14 San Jose Earthquakes P34 6-3-25 (W-D-L), GF 41 GA 78, 21 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences."
+  },
+  {
+    "id": "press-20251206-table-mls-2025-eastern-conference-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-06",
+    "effective": "2025-12-06",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "canada",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251206-table-mls-2025-eastern-conference-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Major_League_Soccer_season"
+    ],
+    "notes": "R-319: MLS 2025 Eastern Conference final table (34 matches each; columns as printed W-L-T) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Philadelphia Union P34 20-6-8 (W-D-L), GF 57 GA 35, 66 pts; 2 FC Cincinnati P34 20-5-9 (W-D-L), GF 52 GA 40, 65 pts; 3 Inter Miami CF P34 19-8-7 (W-D-L), GF 81 GA 55, 65 pts; 4 Charlotte FC P34 19-2-13 (W-D-L), GF 55 GA 46, 59 pts; 5 New York City FC P34 17-5-12 (W-D-L), GF 50 GA 44, 56 pts; 6 Nashville SC P34 16-6-12 (W-D-L), GF 58 GA 45, 54 pts; 7 Columbus Crew P34 14-12-8 (W-D-L), GF 55 GA 51, 54 pts; 8 Chicago Fire FC P34 15-8-11 (W-D-L), GF 68 GA 60, 53 pts; 9 Orlando City SC P34 14-11-9 (W-D-L), GF 63 GA 51, 53 pts; 10 New York Red Bulls P34 12-7-15 (W-D-L), GF 48 GA 47, 43 pts; 11 New England Revolution P34 9-9-16 (W-D-L), GF 44 GA 51, 36 pts; 12 Toronto FC P34 6-14-14 (W-D-L), GF 37 GA 44, 32 pts; 13 CF Montréal P34 6-10-18 (W-D-L), GF 34 GA 60, 28 pts; 14 Atlanta United FC P34 5-13-16 (W-D-L), GF 38 GA 63, 28 pts; 15 D.C. United P34 5-11-18 (W-D-L), GF 30 GA 66, 26 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Supporters' Shield winner Philadelphia Union (2nd shield); MLS Cup 2025 winner Inter Miami CF (1st title)."
+  },
+  {
+    "id": "press-20251206-table-mls-2025-western-conference-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-06",
+    "effective": "2025-12-06",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "canada",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251206-table-mls-2025-western-conference-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Major_League_Soccer_season"
+    ],
+    "notes": "R-319: MLS 2025 Western Conference final table (34 matches each; columns as printed W-L-T) as printed (rows: pos team played W-D-L, GF GA, pts): 1 San Diego FC P34 19-6-9 (W-D-L), GF 64 GA 41, 63 pts; 2 Vancouver Whitecaps FC P34 18-9-7 (W-D-L), GF 66 GA 38, 63 pts; 3 Los Angeles FC P34 17-9-8 (W-D-L), GF 65 GA 40, 60 pts; 4 Minnesota United FC P34 16-10-8 (W-D-L), GF 56 GA 39, 58 pts; 5 Seattle Sounders FC P34 15-10-9 (W-D-L), GF 58 GA 48, 55 pts; 6 Austin FC P34 13-8-13 (W-D-L), GF 37 GA 45, 47 pts; 7 FC Dallas P34 11-11-12 (W-D-L), GF 52 GA 55, 44 pts; 8 Portland Timbers P34 11-11-12 (W-D-L), GF 41 GA 48, 44 pts; 9 Real Salt Lake P34 12-5-17 (W-D-L), GF 38 GA 49, 41 pts; 10 San Jose Earthquakes P34 11-8-15 (W-D-L), GF 60 GA 63, 41 pts; 11 Colorado Rapids P34 11-8-15 (W-D-L), GF 44 GA 56, 41 pts; 12 Houston Dynamo FC P34 9-10-15 (W-D-L), GF 43 GA 56, 37 pts; 13 St. Louis City SC P34 8-8-18 (W-D-L), GF 44 GA 58, 32 pts; 14 LA Galaxy P34 7-9-18 (W-D-L), GF 46 GA 66, 30 pts; 15 Sporting Kansas City P34 7-7-20 (W-D-L), GF 46 GA 70, 28 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences."
+  },
+  {
+    "id": "press-20221231-table-liga-mx-apertura-2022-regular-season-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2022-12-31",
+    "effective": "2022-12-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20221231-table-liga-mx-apertura-2022-regular-season-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Liga_MX_season"
+    ],
+    "notes": "R-319: Liga MX Apertura 2022 final regular-season table (17 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 América P17 12-2-3 (W-D-L), GF 37 GA 16, 38 pts; 2 Monterrey P17 10-5-2 (W-D-L), GF 29 GA 13, 35 pts; 3 Santos Laguna P17 10-3-4 (W-D-L), GF 38 GA 21, 33 pts; 4 Pachuca P17 9-5-3 (W-D-L), GF 28 GA 15, 32 pts; 5 UANL P17 9-3-5 (W-D-L), GF 24 GA 14, 30 pts; 6 Toluca P17 7-6-4 (W-D-L), GF 27 GA 23, 27 pts; 7 Cruz Azul P17 7-3-7 (W-D-L), GF 26 GA 34, 24 pts; 8 Puebla P17 4-10-3 (W-D-L), GF 24 GA 22, 22 pts; 9 Guadalajara P17 5-7-5 (W-D-L), GF 19 GA 17, 22 pts; 10 León P17 6-4-7 (W-D-L), GF 25 GA 29, 22 pts; 11 Juárez P17 4-7-6 (W-D-L), GF 17 GA 18, 19 pts; 12 Necaxa P17 5-4-8 (W-D-L), GF 19 GA 26, 19 pts; 13 Atlético San Luis P17 4-6-7 (W-D-L), GF 15 GA 23, 18 pts; 14 Mazatlán P17 3-8-6 (W-D-L), GF 17 GA 24, 17 pts; 15 Tijuana P17 4-5-8 (W-D-L), GF 18 GA 30, 17 pts; 16 UNAM P17 2-8-7 (W-D-L), GF 21 GA 31, 14 pts; 17 Atlas P17 3-4-10 (W-D-L), GF 16 GA 27, 13 pts; 18 Querétaro P17 1-6-10 (W-D-L), GF 18 GA 35, 9 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Pachuca (7th title as printed); the liguilla quarter-finals onward were not legible in the read."
+  },
+  {
+    "id": "press-20230528-table-liga-mx-clausura-2023-regular-season-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-05-28",
+    "effective": "2023-05-28",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230528-table-liga-mx-clausura-2023-regular-season-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Liga_MX_season"
+    ],
+    "notes": "R-319: Liga MX Clausura 2023 final regular-season table (17 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Monterrey P17 13-1-3 (W-D-L), GF 35 GA 14, 40 pts; 2 América P17 9-7-1 (W-D-L), GF 36 GA 21, 34 pts; 3 Guadalajara P17 10-4-3 (W-D-L), GF 28 GA 18, 34 pts; 4 Toluca P17 9-5-3 (W-D-L), GF 34 GA 19, 32 pts; 5 Pachuca P17 10-1-6 (W-D-L), GF 32 GA 22, 31 pts; 6 León P17 8-6-3 (W-D-L), GF 23 GA 13, 30 pts; 7 UANL P17 7-4-6 (W-D-L), GF 20 GA 17, 25 pts; 8 Cruz Azul P17 7-3-7 (W-D-L), GF 21 GA 22, 24 pts; 9 Atlas P17 4-9-4 (W-D-L), GF 27 GA 22, 21 pts; 10 Querétaro P17 4-8-5 (W-D-L), GF 16 GA 21, 20 pts; 11 Puebla P17 6-2-9 (W-D-L), GF 26 GA 34, 20 pts; 12 Atlético San Luis P17 5-4-8 (W-D-L), GF 16 GA 21, 19 pts; 13 Santos Laguna P17 5-4-8 (W-D-L), GF 23 GA 37, 19 pts; 14 UNAM P17 5-3-9 (W-D-L), GF 24 GA 32, 18 pts; 15 Tijuana P17 3-7-7 (W-D-L), GF 19 GA 29, 16 pts; 16 Juárez P17 3-6-8 (W-D-L), GF 17 GA 25, 15 pts; 17 Necaxa P17 3-5-9 (W-D-L), GF 16 GA 24, 14 pts; 18 Mazatlán P17 2-1-14 (W-D-L), GF 19 GA 41, 7 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion UANL."
+  },
+  {
+    "id": "press-20231217-table-liga-mx-apertura-2023-regular-season-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-17",
+    "effective": "2023-12-17",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231217-table-liga-mx-apertura-2023-regular-season-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Liga_MX_season"
+    ],
+    "notes": "R-319: Liga MX Apertura 2023 final regular-season table (17 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 América P17 12-4-1 (W-D-L), GF 37 GA 14, 40 pts; 2 Monterrey P17 10-3-4 (W-D-L), GF 27 GA 15, 33 pts; 3 Tigres P17 8-6-3 (W-D-L), GF 32 GA 18, 30 pts; 4 Pumas P17 8-4-5 (W-D-L), GF 27 GA 18, 28 pts; 5 Guadalajara P17 8-3-6 (W-D-L), GF 22 GA 22, 27 pts; 6 Puebla P17 7-4-6 (W-D-L), GF 24 GA 25, 25 pts; 7 Atlético San Luis P17 7-2-8 (W-D-L), GF 31 GA 26, 23 pts; 8 León P17 6-5-6 (W-D-L), GF 23 GA 22, 23 pts; 9 Santos Laguna P17 7-2-8 (W-D-L), GF 31 GA 34, 23 pts; 10 Mazatlán P17 6-4-7 (W-D-L), GF 25 GA 27, 22 pts; 11 Pachuca P17 5-7-5 (W-D-L), GF 16 GA 27, 22 pts; 12 Toluca P17 5-6-6 (W-D-L), GF 23 GA 19, 21 pts; 13 Tijuana P17 6-2-9 (W-D-L), GF 23 GA 26, 20 pts; 14 Querétaro P17 5-4-8 (W-D-L), GF 18 GA 29, 19 pts; 15 Juárez P17 5-3-9 (W-D-L), GF 24 GA 34, 18 pts; 16 Cruz Azul P17 5-2-10 (W-D-L), GF 21 GA 29, 17 pts; 17 Atlas P17 4-5-8 (W-D-L), GF 14 GA 24, 17 pts; 18 Necaxa P17 3-6-8 (W-D-L), GF 18 GA 27, 15 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion América (14th title as printed); the page footnotes Puebla and Tijuana: Puebla was penalised for an unregistered assistant coach and the Court of Arbitration for Sport later reversed the ruling."
+  },
+  {
+    "id": "press-20240526-table-liga-mx-clausura-2024-regular-season-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-26",
+    "effective": "2024-05-26",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240526-table-liga-mx-clausura-2024-regular-season-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Liga_MX_season"
+    ],
+    "notes": "R-319: Liga MX Clausura 2024 final regular-season table (17 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 América P17 10-5-2 (W-D-L), GF 30 GA 12, 35 pts; 2 Cruz Azul P17 10-3-4 (W-D-L), GF 23 GA 14, 33 pts; 3 Toluca P17 9-5-3 (W-D-L), GF 38 GA 23, 32 pts; 4 Monterrey P17 9-5-3 (W-D-L), GF 32 GA 19, 32 pts; 5 Tigres P17 9-4-4 (W-D-L), GF 34 GA 23, 31 pts; 6 Guadalajara P17 9-4-4 (W-D-L), GF 24 GA 17, 31 pts; 7 Pachuca P17 9-2-6 (W-D-L), GF 34 GA 27, 29 pts; 8 Pumas P17 7-6-4 (W-D-L), GF 27 GA 22, 27 pts; 9 Necaxa P17 7-6-4 (W-D-L), GF 30 GA 29, 27 pts; 10 Querétaro P17 6-6-5 (W-D-L), GF 22 GA 21, 24 pts; 11 León P17 7-3-7 (W-D-L), GF 23 GA 25, 24 pts; 12 Juárez P17 4-4-9 (W-D-L), GF 19 GA 26, 16 pts; 13 Atlético San Luis P17 5-1-11 (W-D-L), GF 25 GA 35, 16 pts; 14 Mazatlán P17 4-4-9 (W-D-L), GF 21 GA 32, 16 pts; 15 Santos Laguna P17 4-3-10 (W-D-L), GF 15 GA 28, 15 pts; 16 Tijuana P17 2-8-7 (W-D-L), GF 21 GA 30, 14 pts; 17 Atlas P17 3-5-9 (W-D-L), GF 21 GA 31, 14 pts; 18 Puebla P17 1-2-14 (W-D-L), GF 18 GA 43, 5 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion América (15th title as printed)."
+  },
+  {
+    "id": "press-20241215-table-liga-mx-apertura-2024-regular-season-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-15",
+    "effective": "2024-12-15",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241215-table-liga-mx-apertura-2024-regular-season-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Liga_MX_season"
+    ],
+    "notes": "R-319: Liga MX Apertura 2024 final regular-season table (17 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Cruz Azul P17 13-3-1 (W-D-L), GF 39 GA 12, 42 pts; 2 Toluca P17 10-5-2 (W-D-L), GF 38 GA 16, 35 pts; 3 Tigres UANL P17 10-4-3 (W-D-L), GF 25 GA 15, 34 pts; 4 Pumas UNAM P17 9-4-4 (W-D-L), GF 21 GA 13, 31 pts; 5 Monterrey P17 9-4-4 (W-D-L), GF 26 GA 19, 31 pts; 6 Atlético San Luis P17 9-3-5 (W-D-L), GF 27 GA 19, 30 pts; 7 Tijuana P17 8-5-4 (W-D-L), GF 24 GA 25, 29 pts; 8 América P17 8-3-6 (W-D-L), GF 27 GA 21, 27 pts; 9 Guadalajara P17 7-4-6 (W-D-L), GF 24 GA 15, 25 pts; 10 Atlas P17 5-7-5 (W-D-L), GF 17 GA 23, 22 pts; 11 León P17 3-9-5 (W-D-L), GF 21 GA 23, 18 pts; 12 Juárez P17 5-2-10 (W-D-L), GF 22 GA 36, 17 pts; 13 Necaxa P17 3-6-8 (W-D-L), GF 20 GA 26, 15 pts; 14 Mazatlán P17 2-8-7 (W-D-L), GF 10 GA 19, 14 pts; 15 Puebla P17 4-2-11 (W-D-L), GF 17 GA 31, 14 pts; 16 Pachuca P17 3-4-10 (W-D-L), GF 20 GA 29, 13 pts; 17 Querétaro P17 3-3-11 (W-D-L), GF 13 GA 31, 12 pts; 18 Santos Laguna P17 2-4-11 (W-D-L), GF 12 GA 30, 10 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion América (16th title as printed)."
+  },
+  {
+    "id": "press-20250525-table-liga-mx-clausura-2025-regular-season-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-25",
+    "effective": "2025-05-25",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250525-table-liga-mx-clausura-2025-regular-season-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Liga_MX_season"
+    ],
+    "notes": "R-319: Liga MX Clausura 2025 final regular-season table (17 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Toluca P17 11-4-2 (W-D-L), GF 41 GA 22, 37 pts; 2 América P17 10-4-3 (W-D-L), GF 34 GA 10, 34 pts; 3 Cruz Azul P17 9-6-2 (W-D-L), GF 26 GA 16, 33 pts; 4 Tigres UANL P17 10-3-4 (W-D-L), GF 24 GA 14, 33 pts; 5 Necaxa P17 10-1-6 (W-D-L), GF 36 GA 29, 31 pts; 6 León P17 9-3-5 (W-D-L), GF 24 GA 21, 30 pts; 7 Monterrey P17 8-4-5 (W-D-L), GF 32 GA 23, 28 pts; 8 Pachuca P17 8-4-5 (W-D-L), GF 29 GA 23, 28 pts; 9 Juárez P17 6-6-5 (W-D-L), GF 16 GA 21, 24 pts; 10 Pumas UNAM P17 6-3-8 (W-D-L), GF 23 GA 26, 21 pts; 11 Guadalajara P17 5-6-6 (W-D-L), GF 18 GA 21, 21 pts; 12 Querétaro P17 6-2-9 (W-D-L), GF 17 GA 24, 20 pts; 13 Tijuana P17 6-1-10 (W-D-L), GF 29 GA 35, 19 pts; 14 Atlas P17 4-6-7 (W-D-L), GF 25 GA 32, 18 pts; 15 Atlético San Luis P17 6-0-11 (W-D-L), GF 20 GA 33, 18 pts; 16 Mazatlán P17 4-5-8 (W-D-L), GF 16 GA 26, 17 pts; 17 Puebla P17 2-3-12 (W-D-L), GF 12 GA 25, 9 pts; 18 Santos Laguna P17 2-1-14 (W-D-L), GF 15 GA 36, 7 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Toluca (11th title as printed)."
+  },
+  {
+    "id": "press-20231203-table-j1-league-2023-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-03",
+    "effective": "2023-12-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231203-table-j1-league-2023-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_J1_League"
+    ],
+    "notes": "R-319: J1 League 2023 final table (34 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Vissel Kobe P34 21-8-5 (W-D-L), GF 60 GA 29, 71 pts; 2 Yokohama F. Marinos P34 19-7-8 (W-D-L), GF 63 GA 40, 64 pts; 3 Sanfrecce Hiroshima P34 17-7-10 (W-D-L), GF 42 GA 28, 58 pts; 4 Urawa Red Diamonds P34 15-12-7 (W-D-L), GF 42 GA 27, 57 pts; 5 Kashima Antlers P34 14-10-10 (W-D-L), GF 43 GA 34, 52 pts; 6 Nagoya Grampus P34 14-10-10 (W-D-L), GF 41 GA 36, 52 pts; 7 Avispa Fukuoka P34 15-6-13 (W-D-L), GF 37 GA 43, 51 pts; 8 Kawasaki Frontale P34 14-8-12 (W-D-L), GF 51 GA 45, 50 pts; 9 Cerezo Osaka P34 15-4-15 (W-D-L), GF 39 GA 34, 49 pts; 10 Albirex Niigata P34 11-12-11 (W-D-L), GF 36 GA 40, 45 pts; 11 FC Tokyo P34 12-7-15 (W-D-L), GF 42 GA 46, 43 pts; 12 Hokkaido Consadole Sapporo P34 10-10-14 (W-D-L), GF 56 GA 61, 40 pts; 13 Kyoto Sanga P34 12-4-18 (W-D-L), GF 40 GA 45, 40 pts; 14 Sagan Tosu P34 9-11-14 (W-D-L), GF 43 GA 47, 38 pts; 15 Shonan Bellmare P34 8-10-16 (W-D-L), GF 40 GA 56, 34 pts; 16 Gamba Osaka P34 9-7-18 (W-D-L), GF 38 GA 61, 34 pts; 17 Kashiwa Reysol P34 6-15-13 (W-D-L), GF 33 GA 47, 33 pts; 18 Yokohama FC P34 7-8-19 (W-D-L), GF 31 GA 58, 29 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Vissel Kobe; the page prints the season as 17 February - 3 December 2023 and no separate last-matchday date."
+  },
+  {
+    "id": "press-20241208-table-j1-league-2024-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-08",
+    "effective": "2024-12-08",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241208-table-j1-league-2024-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_J1_League"
+    ],
+    "notes": "R-319: J1 League 2024 final table (38 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Vissel Kobe P38 21-9-8 (W-D-L), GF 61 GA 36, 72 pts; 2 Sanfrecce Hiroshima P38 19-11-8 (W-D-L), GF 72 GA 43, 68 pts; 3 Machida Zelvia P38 19-9-10 (W-D-L), GF 54 GA 34, 66 pts; 4 Gamba Osaka P38 18-12-8 (W-D-L), GF 49 GA 35, 66 pts; 5 Kashima Antlers P38 18-11-9 (W-D-L), GF 60 GA 41, 65 pts; 6 Tokyo Verdy P38 14-14-10 (W-D-L), GF 51 GA 51, 56 pts; 7 FC Tokyo P38 15-9-14 (W-D-L), GF 53 GA 51, 54 pts; 8 Kawasaki Frontale P38 13-13-12 (W-D-L), GF 66 GA 57, 52 pts; 9 Yokohama F. Marinos P38 15-7-16 (W-D-L), GF 61 GA 62, 52 pts; 10 Cerezo Osaka P38 13-13-12 (W-D-L), GF 43 GA 48, 52 pts; 11 Nagoya Grampus P38 15-5-18 (W-D-L), GF 44 GA 47, 50 pts; 12 Avispa Fukuoka P38 12-14-12 (W-D-L), GF 33 GA 38, 50 pts; 13 Urawa Red Diamonds P38 12-12-14 (W-D-L), GF 49 GA 45, 48 pts; 14 Kyoto Sanga P38 12-11-15 (W-D-L), GF 43 GA 55, 47 pts; 15 Shonan Bellmare P38 12-9-17 (W-D-L), GF 53 GA 58, 45 pts; 16 Albirex Niigata P38 10-12-16 (W-D-L), GF 44 GA 59, 42 pts; 17 Kashiwa Reysol P38 9-14-15 (W-D-L), GF 39 GA 51, 41 pts; 18 Júbilo Iwata P38 10-8-20 (W-D-L), GF 47 GA 68, 38 pts; 19 Hokkaido Consadole Sapporo P38 9-10-19 (W-D-L), GF 43 GA 66, 37 pts; 20 Sagan Tosu P38 10-5-23 (W-D-L), GF 48 GA 68, 35 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Vissel Kobe (second J1 title); the page prints the season as 23 February - 8 December."
+  },
+  {
+    "id": "press-20251206-table-j1-league-2025-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-06",
+    "effective": "2025-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251206-table-j1-league-2025-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_J1_League"
+    ],
+    "notes": "R-319: J1 League 2025 final table (38 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Kashima Antlers P38 23-7-8 (W-D-L), GF 58 GA 31, 76 pts; 2 Kashiwa Reysol P38 21-12-5 (W-D-L), GF 60 GA 34, 75 pts; 3 Kyoto Sanga P38 19-11-8 (W-D-L), GF 62 GA 40, 68 pts; 4 Sanfrecce Hiroshima P38 20-8-10 (W-D-L), GF 46 GA 28, 68 pts; 5 Vissel Kobe P38 18-10-10 (W-D-L), GF 46 GA 33, 64 pts; 6 Machida Zelvia P38 17-9-12 (W-D-L), GF 52 GA 38, 60 pts; 7 Urawa Red Diamonds P38 16-11-11 (W-D-L), GF 45 GA 39, 59 pts; 8 Kawasaki Frontale P38 15-12-11 (W-D-L), GF 66 GA 56, 57 pts; 9 Gamba Osaka P38 17-6-15 (W-D-L), GF 53 GA 55, 57 pts; 10 Cerezo Osaka P38 14-10-14 (W-D-L), GF 60 GA 57, 52 pts; 11 FC Tokyo P38 13-11-14 (W-D-L), GF 41 GA 48, 50 pts; 12 Avispa Fukuoka P38 12-12-14 (W-D-L), GF 34 GA 38, 48 pts; 13 Fagiano Okayama P38 12-9-17 (W-D-L), GF 33 GA 42, 45 pts; 14 Shimizu S-Pulse P38 11-11-16 (W-D-L), GF 41 GA 51, 44 pts; 15 Yokohama F. Marinos P38 12-7-19 (W-D-L), GF 46 GA 47, 43 pts; 16 Nagoya Grampus P38 11-10-17 (W-D-L), GF 44 GA 56, 43 pts; 17 Tokyo Verdy P38 11-10-17 (W-D-L), GF 23 GA 41, 43 pts; 18 Yokohama FC P38 9-8-21 (W-D-L), GF 27 GA 45, 35 pts; 19 Shonan Bellmare P38 8-8-22 (W-D-L), GF 36 GA 63, 32 pts; 20 Albirex Niigata P38 4-12-22 (W-D-L), GF 36 GA 67, 24 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Kashima Antlers (ninth J.League title, won on the last matchday as printed); the page prints the season as 14 February - 6 December."
+  },
+  {
+    "id": "press-20231203-table-k-league-1-2023-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-03",
+    "effective": "2023-12-03",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231203-table-k-league-1-2023-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_K_League_1"
+    ],
+    "notes": "R-319: K League 1 2023 final table (38 matches each; the order is as printed, FC Seoul 55 pts is printed below Daegu 53 pts) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Ulsan Hyundai P38 23-7-8 (W-D-L), GF 63 GA 42, 76 pts; 2 Pohang Steelers P38 16-16-6 (W-D-L), GF 53 GA 40, 64 pts; 3 Gwangju FC P38 16-11-11 (W-D-L), GF 47 GA 35, 59 pts; 4 Jeonbuk Hyundai Motors P38 16-9-13 (W-D-L), GF 45 GA 35, 57 pts; 5 Incheon United P38 14-14-10 (W-D-L), GF 46 GA 42, 56 pts; 6 Daegu FC P38 13-14-11 (W-D-L), GF 42 GA 43, 53 pts; 7 FC Seoul P38 14-13-11 (W-D-L), GF 63 GA 49, 55 pts; 8 Daejeon Hana Citizen P38 12-15-11 (W-D-L), GF 56 GA 58, 51 pts; 9 Jeju United P38 10-11-17 (W-D-L), GF 43 GA 49, 41 pts; 10 Gangwon FC P38 6-16-16 (W-D-L), GF 30 GA 41, 34 pts; 11 Suwon FC P38 8-9-21 (W-D-L), GF 44 GA 76, 33 pts; 12 Suwon Samsung Bluewings P38 8-9-21 (W-D-L), GF 35 GA 57, 33 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Ulsan Hyundai (4th title as printed); season 25 February - 3 December 2023 as printed."
+  },
+  {
+    "id": "press-20241124-table-k-league-1-2024-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-11-24",
+    "effective": "2024-11-24",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241124-table-k-league-1-2024-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_K_League_1"
+    ],
+    "notes": "R-319: K League 1 2024 final table (38 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Ulsan HD P38 21-9-8 (W-D-L), GF 62 GA 40, 72 pts; 2 Gangwon FC P38 19-7-12 (W-D-L), GF 62 GA 56, 64 pts; 3 Gimcheon Sangmu P38 18-9-11 (W-D-L), GF 55 GA 41, 63 pts; 4 FC Seoul P38 16-10-12 (W-D-L), GF 55 GA 42, 58 pts; 5 Suwon FC P38 15-8-15 (W-D-L), GF 54 GA 57, 53 pts; 6 Pohang Steelers P38 14-11-13 (W-D-L), GF 53 GA 50, 53 pts; 7 Jeju United P38 15-4-19 (W-D-L), GF 38 GA 54, 49 pts; 8 Daejeon Hana Citizen P38 12-12-14 (W-D-L), GF 43 GA 47, 48 pts; 9 Gwangju FC P38 14-5-19 (W-D-L), GF 42 GA 49, 47 pts; 10 Jeonbuk Hyundai Motors P38 10-12-16 (W-D-L), GF 49 GA 59, 42 pts; 11 Daegu FC P38 9-13-16 (W-D-L), GF 45 GA 52, 40 pts; 12 Incheon United P38 9-12-17 (W-D-L), GF 38 GA 49, 39 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Ulsan HD (5th title as printed); season 1 March - 24 November 2024 as printed."
+  },
+  {
+    "id": "press-20251130-table-k-league-1-2025-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-30",
+    "effective": "2025-11-30",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "south-korea"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251130-table-k-league-1-2025-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_K_League_1"
+    ],
+    "notes": "R-319: K League 1 2025 final table (38 matches each; the order is as printed, Gwangju 54 pts is printed seventh) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Jeonbuk Hyundai Motors P38 23-10-5 (W-D-L), GF 64 GA 32, 79 pts; 2 Daejeon Hana Citizen P38 18-11-9 (W-D-L), GF 58 GA 46, 65 pts; 3 Gimcheon Sangmu P38 18-7-13 (W-D-L), GF 59 GA 45, 61 pts; 4 Pohang Steelers P38 16-8-14 (W-D-L), GF 41 GA 46, 56 pts; 5 Gangwon FC P38 13-13-12 (W-D-L), GF 37 GA 41, 52 pts; 6 FC Seoul P38 12-13-13 (W-D-L), GF 50 GA 52, 49 pts; 7 Gwangju FC P38 15-9-14 (W-D-L), GF 40 GA 41, 54 pts; 8 FC Anyang P38 14-7-17 (W-D-L), GF 49 GA 47, 49 pts; 9 Ulsan HD P38 11-11-16 (W-D-L), GF 42 GA 50, 44 pts; 10 Suwon FC P38 11-9-18 (W-D-L), GF 51 GA 58, 42 pts; 11 Jeju SK P38 10-9-19 (W-D-L), GF 40 GA 53, 39 pts; 12 Daegu FC P38 7-13-18 (W-D-L), GF 47 GA 67, 34 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Jeonbuk Hyundai Motors (10th title as printed); season 15 February - 30 November as printed."
+  },
+  {
+    "id": "press-20231104-table-chinese-super-league-2023-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-11-04",
+    "effective": "2023-11-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231104-table-chinese-super-league-2023-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_Chinese_Super_League"
+    ],
+    "notes": "R-319: Chinese Super League 2023 final table (30 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Shanghai Port P30 19-6-5 (W-D-L), GF 61 GA 30, 63 pts; 2 Shandong Taishan P30 16-10-4 (W-D-L), GF 59 GA 25, 58 pts; 3 Zhejiang P30 16-7-7 (W-D-L), GF 57 GA 34, 55 pts; 4 Chengdu Rongcheng P30 15-8-7 (W-D-L), GF 51 GA 32, 53 pts; 5 Shanghai Shenhua P30 15-7-8 (W-D-L), GF 34 GA 31, 52 pts; 6 Beijing Guoan P30 14-9-7 (W-D-L), GF 53 GA 35, 51 pts; 7 Wuhan Three Towns P30 14-9-7 (W-D-L), GF 51 GA 35, 51 pts; 8 Tianjin Jinmen Tiger P30 11-15-4 (W-D-L), GF 40 GA 29, 48 pts; 9 Changchun Yatai P30 10-9-11 (W-D-L), GF 44 GA 48, 39 pts; 10 Henan P30 9-9-12 (W-D-L), GF 38 GA 40, 36 pts; 11 Meizhou Hakka P30 9-7-14 (W-D-L), GF 42 GA 54, 34 pts; 12 Cangzhou Mighty Lions P30 8-7-15 (W-D-L), GF 29 GA 60, 31 pts; 13 Qingdao Hainiu P30 7-7-16 (W-D-L), GF 34 GA 45, 28 pts; 14 Nantong Zhiyun P30 4-10-16 (W-D-L), GF 26 GA 42, 22 pts; 15 Dalian Pro P30 3-11-16 (W-D-L), GF 25 GA 47, 20 pts; 16 Shenzhen P30 3-3-24 (W-D-L), GF 22 GA 79, 12 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Shanghai Port; season 15 April - 4 November as printed; no point deductions printed in the table."
+  },
+  {
+    "id": "press-20241102-table-chinese-super-league-2024-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-11-02",
+    "effective": "2024-11-02",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241102-table-chinese-super-league-2024-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_Chinese_Super_League"
+    ],
+    "notes": "R-319: Chinese Super League 2024 final table (30 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Shanghai Port P30 25-3-2 (W-D-L), GF 96 GA 30, 78 pts; 2 Shanghai Shenhua P30 24-5-1 (W-D-L), GF 73 GA 20, 77 pts; 3 Chengdu Rongcheng P30 18-5-7 (W-D-L), GF 65 GA 31, 59 pts; 4 Beijing Guoan P30 16-8-6 (W-D-L), GF 65 GA 35, 56 pts; 5 Shandong Taishan P30 13-9-8 (W-D-L), GF 49 GA 40, 48 pts; 6 Tianjin Jinmen Tiger P30 12-6-12 (W-D-L), GF 44 GA 47, 42 pts; 7 Zhejiang P30 11-5-14 (W-D-L), GF 55 GA 60, 38 pts; 8 Henan P30 9-9-12 (W-D-L), GF 34 GA 39, 36 pts; 9 Changchun Yatai P30 8-8-14 (W-D-L), GF 46 GA 58, 32 pts; 10 Qingdao West Coast P30 8-8-14 (W-D-L), GF 41 GA 58, 32 pts; 11 Wuhan Three Towns P30 8-7-15 (W-D-L), GF 31 GA 44, 31 pts; 12 Qingdao Hainiu P30 8-5-17 (W-D-L), GF 28 GA 55, 29 pts; 13 Cangzhou Mighty Lions P30 7-8-15 (W-D-L), GF 33 GA 57, 29 pts; 14 Shenzhen Peng City P30 7-8-15 (W-D-L), GF 29 GA 55, 29 pts; 15 Meizhou Hakka P30 6-9-15 (W-D-L), GF 29 GA 55, 27 pts; 16 Nantong Zhiyun P30 5-7-18 (W-D-L), GF 32 GA 66, 22 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Shanghai Port; season 1 March - 2 November as printed; rows 1-7 from one read and rows 8-16 from a second read (the second read's first row, Henan, began mid-row)."
+  },
+  {
+    "id": "press-20251122-table-chinese-super-league-2025-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-11-22",
+    "effective": "2025-11-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "china"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251122-table-chinese-super-league-2025-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_Chinese_Super_League"
+    ],
+    "notes": "R-319: Chinese Super League 2025 final table (30 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Shanghai Port P30 20-6-4 (W-D-L), GF 72 GA 44, 66 pts; 2 Shanghai Shenhua P30 19-7-4 (W-D-L), GF 67 GA 35, 64 pts; 3 Chengdu Rongcheng P30 17-9-4 (W-D-L), GF 60 GA 28, 60 pts; 4 Beijing Guoan P30 17-6-7 (W-D-L), GF 69 GA 46, 57 pts; 5 Shandong Taishan P30 15-8-7 (W-D-L), GF 69 GA 46, 53 pts; 6 Tianjin Jinmen Tiger P30 12-8-10 (W-D-L), GF 40 GA 41, 44 pts; 7 Zhejiang P30 10-12-8 (W-D-L), GF 60 GA 51, 42 pts; 8 Yunnan Yukun P30 11-9-10 (W-D-L), GF 47 GA 52, 42 pts; 9 Qingdao West Coast P30 10-10-10 (W-D-L), GF 39 GA 43, 40 pts; 10 Henan P30 10-7-13 (W-D-L), GF 52 GA 48, 37 pts; 11 Dalian Yingbo P30 9-9-12 (W-D-L), GF 30 GA 45, 36 pts; 12 Shenzhen Peng City P30 8-3-19 (W-D-L), GF 35 GA 59, 27 pts; 13 Wuhan Three Towns P30 6-7-17 (W-D-L), GF 34 GA 62, 25 pts; 14 Qingdao Hainiu P30 5-10-15 (W-D-L), GF 35 GA 48, 25 pts; 15 Meizhou Hakka P30 5-6-19 (W-D-L), GF 36 GA 71, 21 pts; 16 Changchun Yatai P30 4-7-19 (W-D-L), GF 26 GA 52, 19 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Shanghai Port (4th title as printed); season 22 February - 22 November as printed; no point deductions shown."
+  },
+  {
+    "id": "press-20230531-table-saudi-pro-league-2022-23-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-05-31",
+    "effective": "2023-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230531-table-saudi-pro-league-2022-23-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Saudi_Pro_League"
+    ],
+    "notes": "R-319: Saudi Pro League 2022-23 final table (30 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Al-Ittihad P30 22-6-2 (W-D-L), GF 60 GA 13, 72 pts; 2 Al-Nassr P30 20-7-3 (W-D-L), GF 63 GA 18, 67 pts; 3 Al-Hilal P30 17-8-5 (W-D-L), GF 54 GA 29, 59 pts; 4 Al-Shabab P30 17-5-8 (W-D-L), GF 57 GA 33, 56 pts; 5 Al-Taawoun P30 16-7-7 (W-D-L), GF 46 GA 34, 55 pts; 6 Al-Fateh P30 13-4-13 (W-D-L), GF 48 GA 43, 43 pts; 7 Al-Ettifaq P30 10-7-13 (W-D-L), GF 28 GA 36, 37 pts; 8 Damac P30 9-9-12 (W-D-L), GF 33 GA 43, 36 pts; 9 Al-Tai P30 10-4-16 (W-D-L), GF 41 GA 49, 34 pts; 10 Al-Raed P30 9-7-14 (W-D-L), GF 41 GA 49, 34 pts; 11 Al-Fayha P30 8-9-13 (W-D-L), GF 31 GA 43, 33 pts; 12 Abha P30 10-3-17 (W-D-L), GF 33 GA 52, 33 pts; 13 Al-Wehda P30 8-8-14 (W-D-L), GF 26 GA 43, 32 pts; 14 Al-Khaleej P30 9-4-17 (W-D-L), GF 30 GA 44, 31 pts; 15 Al-Adalah P30 7-7-16 (W-D-L), GF 30 GA 56, 28 pts; 16 Al-Batin P30 5-5-20 (W-D-L), GF 27 GA 63, 20 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Al-Ittihad (9th title as printed); season 25 August 2022 - 31 May 2023 as printed; the page footnotes Al-Tai (b) and Al-Fayha and Abha (d) on tied points."
+  },
+  {
+    "id": "press-20240527-table-saudi-pro-league-2023-24-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-27",
+    "effective": "2024-05-27",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240527-table-saudi-pro-league-2023-24-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Saudi_Pro_League"
+    ],
+    "notes": "R-319: Saudi Pro League 2023-24 final table (34 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Al-Hilal P34 31-3-0 (W-D-L), GF 101 GA 23, 96 pts; 2 Al-Nassr P34 26-4-4 (W-D-L), GF 100 GA 42, 82 pts; 3 Al-Ahli P34 19-8-7 (W-D-L), GF 67 GA 35, 65 pts; 4 Al-Taawoun P34 16-11-7 (W-D-L), GF 51 GA 35, 59 pts; 5 Al-Ittihad P34 16-6-12 (W-D-L), GF 63 GA 54, 54 pts; 6 Al-Ettifaq P34 12-12-10 (W-D-L), GF 43 GA 34, 48 pts; 7 Al-Fateh P34 12-9-13 (W-D-L), GF 57 GA 55, 45 pts; 8 Al-Shabab P34 12-8-14 (W-D-L), GF 45 GA 42, 44 pts; 9 Al-Fayha P34 11-11-12 (W-D-L), GF 44 GA 52, 44 pts; 10 Damac P34 10-11-13 (W-D-L), GF 44 GA 45, 41 pts; 11 Al-Khaleej P34 9-10-15 (W-D-L), GF 36 GA 47, 37 pts; 12 Al-Raed P34 9-10-15 (W-D-L), GF 41 GA 49, 37 pts; 13 Al-Wehda P34 10-6-18 (W-D-L), GF 45 GA 60, 36 pts; 14 Al-Riyadh P34 8-11-15 (W-D-L), GF 33 GA 57, 35 pts; 15 Al-Okhdood P34 9-6-19 (W-D-L), GF 33 GA 52, 33 pts; 16 Abha P34 9-5-20 (W-D-L), GF 38 GA 87, 32 pts; 17 Al-Tai P34 8-7-19 (W-D-L), GF 34 GA 64, 31 pts; 18 Al-Hazem P34 4-12-18 (W-D-L), GF 34 GA 76, 24 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Al-Hilal (19th title as printed); season 11 August 2023 - 27 May 2024 as printed; the page prints no prose about the summer 2023 signings (only a foreign-players table)."
+  },
+  {
+    "id": "press-20250526-table-saudi-pro-league-2024-25-final-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-26",
+    "effective": "2025-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250526-table-saudi-pro-league-2024-25-final-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Saudi_Pro_League"
+    ],
+    "notes": "R-319: Saudi Pro League 2024-25 final table (34 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Al-Ittihad P34 26-5-3 (W-D-L), GF 79 GA 35, 83 pts; 2 Al-Hilal P34 23-6-5 (W-D-L), GF 95 GA 41, 75 pts; 3 Al-Nassr P34 21-7-6 (W-D-L), GF 80 GA 38, 70 pts; 4 Al-Qadsiah P34 21-5-8 (W-D-L), GF 53 GA 31, 68 pts; 5 Al-Ahli P34 21-4-9 (W-D-L), GF 69 GA 36, 67 pts; 6 Al-Shabab P34 18-6-10 (W-D-L), GF 65 GA 41, 60 pts; 7 Al-Ettifaq P34 14-8-12 (W-D-L), GF 44 GA 45, 50 pts; 8 Al-Taawoun P34 12-9-13 (W-D-L), GF 40 GA 39, 45 pts; 9 Al-Kholood P34 12-4-18 (W-D-L), GF 42 GA 64, 40 pts; 10 Al-Fateh P34 11-6-17 (W-D-L), GF 47 GA 61, 39 pts; 11 Al-Riyadh P34 10-8-16 (W-D-L), GF 37 GA 52, 38 pts; 12 Al-Khaleej P34 10-7-17 (W-D-L), GF 40 GA 57, 37 pts; 13 Al-Fayha P34 8-12-14 (W-D-L), GF 27 GA 49, 36 pts; 14 Damac P34 9-8-17 (W-D-L), GF 37 GA 50, 35 pts; 15 Al-Okhdood P34 9-7-18 (W-D-L), GF 33 GA 56, 34 pts; 16 Al-Wehda P34 9-6-19 (W-D-L), GF 42 GA 67, 33 pts; 17 Al-Orobah P34 9-3-22 (W-D-L), GF 31 GA 74, 30 pts; 18 Al-Raed P34 6-3-25 (W-D-L), GF 41 GA 66, 21 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Al-Ittihad (14th title as printed); season 22 August 2024 - 26 May 2025 as printed."
+  },
+  {
+    "id": "press-20230520-table-israeli-premier-league-2022-23-regular-season-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-05-20",
+    "effective": "2023-05-20",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230520-table-israeli-premier-league-2022-23-regular-season-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Israeli_Premier_League"
+    ],
+    "notes": "R-319: Israeli Premier League 2022-23 regular-season table (26 matches each, before the split) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Maccabi Haifa P26 20-2-4 (W-D-L), GF 51 GA 24, 62 pts; 2 Hapoel Be'er Sheva P26 18-4-4 (W-D-L), GF 52 GA 19, 58 pts; 3 Maccabi Tel Aviv P26 15-7-4 (W-D-L), GF 53 GA 15, 52 pts; 4 Maccabi Netanya P26 10-7-9 (W-D-L), GF 33 GA 38, 37 pts; 5 Hapoel Jerusalem P26 9-9-8 (W-D-L), GF 30 GA 26, 36 pts; 6 Ashdod P26 9-9-8 (W-D-L), GF 32 GA 30, 36 pts; 7 Beitar Jerusalem P26 9-4-13 (W-D-L), GF 38 GA 47, 31 pts; 8 Hapoel Haifa P26 6-12-8 (W-D-L), GF 25 GA 28, 30 pts; 9 Bnei Sakhnin P26 7-9-10 (W-D-L), GF 26 GA 30, 30 pts; 10 Hapoel Hadera P26 6-11-9 (W-D-L), GF 26 GA 41, 29 pts; 11 Hapoel Tel Aviv P26 6-9-11 (W-D-L), GF 28 GA 42, 27 pts; 12 Maccabi Bnei Reineh P26 5-9-12 (W-D-L), GF 23 GA 42, 24 pts; 13 Ironi Kiryat Shmona P26 3-12-11 (W-D-L), GF 27 GA 39, 21 pts; 14 Sektzia Ness Ziona P26 3-8-15 (W-D-L), GF 23 GA 46, 17 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Champion Maccabi Haifa; season 20 August 2022 - 20 May 2023 as printed; the relegation round table was cut off in the read."
+  },
+  {
+    "id": "press-20230520-table-israeli-premier-league-2022-23-championship-round-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-05-20",
+    "effective": "2023-05-20",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230520-table-israeli-premier-league-2022-23-championship-round-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_Israeli_Premier_League"
+    ],
+    "notes": "R-319: Israeli Premier League 2022-23 championship round table (36 matches each, points carried from the regular season) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Maccabi Haifa P36 27-3-6 (W-D-L), GF 76 GA 34, 81 pts; 2 Hapoel Be'er Sheva P36 24-5-7 (W-D-L), GF 65 GA 29, 74 pts; 3 Maccabi Tel Aviv P36 21-10-5 (W-D-L), GF 69 GA 23, 73 pts; 4 Hapoel Jerusalem P36 12-9-15 (W-D-L), GF 38 GA 44, 45 pts; 5 Maccabi Netanya P36 12-9-15 (W-D-L), GF 44 GA 58, 45 pts; 6 Ashdod P36 11-10-15 (W-D-L), GF 41 GA 46, 43 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): Maccabi Haifa printed 81 pts vs 3W+D = 84; Hapoel Be'er Sheva printed 74 pts vs 3W+D = 77. Champion Maccabi Haifa."
+  },
+  {
+    "id": "press-20240525-table-israeli-premier-league-2023-24-regular-season-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-25",
+    "effective": "2024-05-25",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240525-table-israeli-premier-league-2023-24-regular-season-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Israeli_Premier_League"
+    ],
+    "notes": "R-319: Israeli Premier League 2023-24 regular-season table (26 matches each, before the split) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Maccabi Tel Aviv P26 19-5-2 (W-D-L), GF 55 GA 20, 62 pts; 2 Maccabi Haifa P26 17-6-3 (W-D-L), GF 55 GA 18, 55 pts; 3 Hapoel Be'er Sheva P26 15-4-7 (W-D-L), GF 45 GA 19, 49 pts; 4 Hapoel Haifa P26 14-5-7 (W-D-L), GF 38 GA 32, 47 pts; 5 Maccabi Bnei Reineh P26 8-10-8 (W-D-L), GF 27 GA 26, 34 pts; 6 Bnei Sakhnin P26 7-13-6 (W-D-L), GF 26 GA 31, 33 pts; 7 Hapoel Jerusalem P26 8-7-11 (W-D-L), GF 28 GA 33, 31 pts; 8 Maccabi Petah Tikva P26 8-6-12 (W-D-L), GF 31 GA 48, 30 pts; 9 Maccabi Netanya P26 8-4-14 (W-D-L), GF 29 GA 41, 28 pts; 10 Hapoel Hadera P26 8-4-14 (W-D-L), GF 21 GA 38, 28 pts; 11 Hapoel Tel Aviv P26 6-9-11 (W-D-L), GF 29 GA 37, 26 pts; 12 Beitar Jerusalem P26 8-6-12 (W-D-L), GF 34 GA 34, 25 pts; 13 F.C. Ashdod P26 5-7-14 (W-D-L), GF 20 GA 42, 22 pts; 14 Hapoel Petah Tikva P26 3-10-13 (W-D-L), GF 20 GA 39, 19 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): Maccabi Haifa printed 55 pts vs 3W+D = 57; Bnei Sakhnin printed 33 pts vs 3W+D = 34; Hapoel Tel Aviv printed 26 pts vs 3W+D = 27; Beitar Jerusalem printed 25 pts vs 3W+D = 30. Champion Maccabi Tel Aviv; season 26 August 2023 - 25 May 2024 as printed; the relegation round table was cut off in the read."
+  },
+  {
+    "id": "press-20240525-table-israeli-premier-league-2023-24-championship-round-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-25",
+    "effective": "2024-05-25",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240525-table-israeli-premier-league-2023-24-championship-round-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_Israeli_Premier_League"
+    ],
+    "notes": "R-319: Israeli Premier League 2023-24 championship round table (36 matches each, points carried from the regular season) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Maccabi Tel Aviv P36 26-7-3 (W-D-L), GF 75 GA 25, 85 pts; 2 Maccabi Haifa P36 23-7-6 (W-D-L), GF 75 GA 28, 74 pts; 3 Hapoel Be'er Sheva P36 19-4-13 (W-D-L), GF 55 GA 40, 61 pts; 4 Hapoel Haifa P36 18-5-13 (W-D-L), GF 48 GA 47, 59 pts; 5 Maccabi Bnei Reineh P36 11-11-14 (W-D-L), GF 38 GA 44, 44 pts; 6 Bnei Sakhnin P36 10-15-11 (W-D-L), GF 39 GA 46, 44 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): Maccabi Haifa printed 74 pts vs 3W+D = 76; Bnei Sakhnin printed 44 pts vs 3W+D = 45. Champion Maccabi Tel Aviv."
+  },
+  {
+    "id": "press-20250524-table-israeli-premier-league-2024-25-regular-season-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-24",
+    "effective": "2025-05-24",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250524-table-israeli-premier-league-2024-25-regular-season-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Israeli_Premier_League"
+    ],
+    "notes": "R-319: Israeli Premier League 2024-25 regular-season table (26 matches each, before the split; the page footnotes Hapoel Be'er Sheva [a], Maccabi Haifa [b], Bnei Sakhnin [c] on points) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Hapoel Be'er Sheva P26 18-6-2 (W-D-L), GF 52 GA 18, 58 pts; 2 Maccabi Tel Aviv P26 17-6-3 (W-D-L), GF 56 GA 27, 57 pts; 3 Maccabi Haifa P26 14-6-6 (W-D-L), GF 54 GA 32, 47 pts; 4 Beitar Jerusalem P26 13-7-6 (W-D-L), GF 48 GA 34, 46 pts; 5 Hapoel Haifa P26 12-5-9 (W-D-L), GF 39 GA 31, 41 pts; 6 Maccabi Netanya P26 11-4-11 (W-D-L), GF 39 GA 37, 37 pts; 7 Ironi Kiryat Shmona P26 10-4-12 (W-D-L), GF 28 GA 38, 34 pts; 8 Maccabi Bnei Reineh P26 9-4-13 (W-D-L), GF 27 GA 35, 31 pts; 9 Hapoel Jerusalem P26 7-9-10 (W-D-L), GF 32 GA 35, 30 pts; 10 Ironi Tiberias P26 6-9-11 (W-D-L), GF 20 GA 36, 27 pts; 11 Maccabi Petah Tikva P26 6-6-14 (W-D-L), GF 22 GA 44, 24 pts; 12 Bnei Sakhnin P26 6-6-14 (W-D-L), GF 19 GA 37, 23 pts; 13 F.C. Ashdod P26 5-7-14 (W-D-L), GF 35 GA 48, 22 pts; 14 Hapoel Hadera P26 3-11-12 (W-D-L), GF 23 GA 42, 20 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): Hapoel Be'er Sheva printed 58 pts vs 3W+D = 60; Maccabi Haifa printed 47 pts vs 3W+D = 48; Bnei Sakhnin printed 23 pts vs 3W+D = 24. Champion Maccabi Tel Aviv (26th title as printed); season 24 August 2024 - 24 May 2025 as printed."
+  },
+  {
+    "id": "press-20250524-table-israeli-premier-league-2024-25-championship-round-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-24",
+    "effective": "2025-05-24",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250524-table-israeli-premier-league-2024-25-championship-round-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Israeli_Premier_League"
+    ],
+    "notes": "R-319: Israeli Premier League 2024-25 championship round table (36 matches each; the page footnotes Hapoel Be'er Sheva [a], Maccabi Haifa [c], Beitar Jerusalem [d] on points) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Maccabi Tel Aviv P36 24-8-4 (W-D-L), GF 86 GA 36, 80 pts; 2 Hapoel Be'er Sheva P36 24-8-4 (W-D-L), GF 75 GA 28, 78 pts; 3 Maccabi Haifa P36 18-8-10 (W-D-L), GF 68 GA 54, 61 pts; 4 Beitar Jerusalem P36 15-9-12 (W-D-L), GF 58 GA 54, 53 pts; 5 Hapoel Haifa P36 15-7-14 (W-D-L), GF 51 GA 50, 52 pts; 6 Maccabi Netanya P36 13-6-17 (W-D-L), GF 51 GA 58, 45 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): Hapoel Be'er Sheva printed 78 pts vs 3W+D = 80; Maccabi Haifa printed 61 pts vs 3W+D = 62; Beitar Jerusalem printed 53 pts vs 3W+D = 54. Champion Maccabi Tel Aviv."
+  },
+  {
+    "id": "press-20250524-table-israeli-premier-league-2024-25-relegation-round-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-24",
+    "effective": "2025-05-24",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "israel"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250524-table-israeli-premier-league-2024-25-relegation-round-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Israeli_Premier_League"
+    ],
+    "notes": "R-319: Israeli Premier League 2024-25 relegation round table (33 matches each; the page footnotes Bnei Sakhnin [a]) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Hapoel Jerusalem P33 11-11-11 (W-D-L), GF 47 GA 42, 44 pts; 2 Maccabi Bnei Reineh P33 12-5-16 (W-D-L), GF 36 GA 43, 41 pts; 3 Ironi Kiryat Shmona P33 11-4-18 (W-D-L), GF 32 GA 52, 37 pts; 4 Bnei Sakhnin P33 10-7-16 (W-D-L), GF 26 GA 44, 36 pts; 5 F.C. Ashdod P33 8-11-14 (W-D-L), GF 48 GA 55, 35 pts; 6 Ironi Tiberias P33 8-11-14 (W-D-L), GF 28 GA 45, 35 pts; 7 Maccabi Petah Tikva P33 8-9-16 (W-D-L), GF 31 GA 50, 33 pts; 8 Hapoel Hadera P33 5-12-16 (W-D-L), GF 31 GA 57, 27 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): Bnei Sakhnin printed 36 pts vs 3W+D = 37. Maccabi Petah Tikva and Hapoel Hadera relegated as printed."
+  },
+  {
+    "id": "press-20230603-table-a-league-men-2022-23-regular-season-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-03",
+    "effective": "2023-06-03",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "australia",
+        "new-zealand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230603-table-a-league-men-2022-23-regular-season-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022%E2%80%9323_A-League_Men"
+    ],
+    "notes": "R-319: A-League Men 2022-23 final regular-season table (26 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Melbourne City P26 16-7-3 (W-D-L), GF 61 GA 32, 55 pts; 2 Central Coast Mariners P26 13-5-8 (W-D-L), GF 55 GA 35, 44 pts; 3 Adelaide United P26 11-9-6 (W-D-L), GF 53 GA 46, 42 pts; 4 Western Sydney Wanderers P26 11-8-7 (W-D-L), GF 43 GA 27, 41 pts; 5 Sydney FC P26 11-5-10 (W-D-L), GF 40 GA 39, 38 pts; 6 Wellington Phoenix P26 9-8-9 (W-D-L), GF 39 GA 45, 35 pts; 7 Western United P26 9-5-12 (W-D-L), GF 34 GA 47, 32 pts; 8 Brisbane Roar P26 7-9-10 (W-D-L), GF 26 GA 33, 30 pts; 9 Perth Glory P26 7-8-11 (W-D-L), GF 36 GA 46, 29 pts; 10 Newcastle Jets P26 8-5-13 (W-D-L), GF 30 GA 45, 29 pts; 11 Melbourne Victory P26 8-4-14 (W-D-L), GF 29 GA 34, 28 pts; 12 Macarthur FC P26 7-5-14 (W-D-L), GF 31 GA 48, 26 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Premiers Melbourne City (3rd title); champions Central Coast Mariners (2nd title)."
+  },
+  {
+    "id": "press-20240525-table-a-league-men-2023-24-regular-season-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-25",
+    "effective": "2024-05-25",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "australia",
+        "new-zealand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240525-table-a-league-men-2023-24-regular-season-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%9324_A-League_Men"
+    ],
+    "notes": "R-319: A-League Men 2023-24 final regular-season table (27 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Central Coast Mariners P27 17-4-6 (W-D-L), GF 49 GA 27, 55 pts; 2 Wellington Phoenix P27 15-8-4 (W-D-L), GF 42 GA 26, 53 pts; 3 Melbourne Victory P27 10-12-5 (W-D-L), GF 43 GA 33, 42 pts; 4 Sydney FC P27 12-5-10 (W-D-L), GF 52 GA 41, 41 pts; 5 Macarthur FC P27 11-8-8 (W-D-L), GF 45 GA 48, 41 pts; 6 Melbourne City P27 11-6-10 (W-D-L), GF 50 GA 38, 39 pts; 7 Western Sydney Wanderers P27 11-4-12 (W-D-L), GF 44 GA 48, 37 pts; 8 Adelaide United P27 9-5-13 (W-D-L), GF 52 GA 53, 32 pts; 9 Brisbane Roar P27 8-6-13 (W-D-L), GF 42 GA 55, 30 pts; 10 Newcastle Jets P27 6-10-11 (W-D-L), GF 39 GA 47, 28 pts; 11 Western United P27 7-5-15 (W-D-L), GF 36 GA 55, 26 pts; 12 Perth Glory P27 5-7-15 (W-D-L), GF 46 GA 69, 22 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Premiers Central Coast Mariners (3rd title); champions Central Coast Mariners (grand final 3-1 a.e.t. v Melbourne Victory)."
+  },
+  {
+    "id": "press-20250531-table-a-league-men-2024-25-regular-season-table",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-31",
+    "effective": "2025-05-31",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "australia",
+        "new-zealand"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250531-table-a-league-men-2024-25-regular-season-table",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_A-League_Men"
+    ],
+    "notes": "R-319: A-League Men 2024-25 final regular-season table (26 matches each) as printed (rows: pos team played W-D-L, GF GA, pts): 1 Auckland FC P26 15-8-3 (W-D-L), GF 49 GA 27, 53 pts; 2 Melbourne City P26 14-6-6 (W-D-L), GF 41 GA 25, 48 pts; 3 Western United P26 14-5-7 (W-D-L), GF 55 GA 37, 47 pts; 4 Western Sydney Wanderers P26 13-7-6 (W-D-L), GF 58 GA 40, 46 pts; 5 Melbourne Victory P26 12-7-7 (W-D-L), GF 44 GA 36, 43 pts; 6 Adelaide United P26 10-8-8 (W-D-L), GF 53 GA 55, 38 pts; 7 Sydney FC P26 10-7-9 (W-D-L), GF 53 GA 46, 37 pts; 8 Macarthur FC P26 9-6-11 (W-D-L), GF 50 GA 45, 33 pts; 9 Newcastle Jets P26 8-6-12 (W-D-L), GF 43 GA 44, 30 pts; 10 Central Coast Mariners P26 5-11-10 (W-D-L), GF 29 GA 51, 26 pts; 11 Wellington Phoenix P26 6-6-14 (W-D-L), GF 27 GA 43, 24 pts; 12 Brisbane Roar P26 5-6-15 (W-D-L), GF 32 GA 51, 21 pts; 13 Perth Glory P26 4-5-17 (W-D-L), GF 22 GA 56, 17 pts. Points and played checked in code (3 x W + D, W+D+L; goals for = goals against): no differences. Premiers Auckland FC (1st title); champions Melbourne City."
+  },
+  {
+    "id": "press-20230506-afc-champions-league-2022-final-urawa-red-diamonds-al-hilal",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-05-06",
+    "effective": "2023-05-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230506-afc-champions-league-2022-final-urawa-red-diamonds-al-hilal",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022–23_AFC_Champions_League"
+    ],
+    "notes": "R-319: AFC Champions League 2022 final (played April-May 2023, two legs): Al-Hilal 1-1 Urawa Red Diamonds, 2023-04-29, King Fahd International Stadium, Riyadh, 20:30 (UTC+3), attendance 50,881, referee Ahmed Al-Kaf (Oman); S. Al-Dawsari 13' (Al-Hilal), Koroki 53' (Urawa). Second leg 2023-05-06, Urawa Red Diamonds 1-0 Al-Hilal, Saitama Stadium 2002, Saitama, 18:00 (UTC+9), attendance 53,574, referee Ma Ning (China); Carrillo 48' (own goal). Urawa Red Diamonds won 2-1 on aggregate (their third title as printed). The page was moved from an October 2022 schedule to 29 April and 6 May 2023. Starting XIs, cards and managers are not printed on the season page."
+  },
+  {
+    "id": "press-20240525-afc-champions-league-2023-24-final-yokohama-f-marinos-al-ain",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-25",
+    "effective": "2024-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "united-arab-emirates"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240525-afc-champions-league-2023-24-final-yokohama-f-marinos-al-ain",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023–24_AFC_Champions_League"
+    ],
+    "notes": "R-319: AFC Champions League 2023-24 final (two legs): first leg 2024-05-11, Yokohama F. Marinos 2-1 Al Ain, Nissan Stadium, Yokohama, 19:00 (UTC+9), attendance 53,704, referee Salman Falahi (Qatar); Uenaka 72', Watanabe 84' (Yokohama), Abbas 12' (Al Ain). Second leg 2024-05-25, Al Ain 5-1 Yokohama F. Marinos, Hazza bin Zayed Stadium, Al Ain, 20:00 (UTC+4), attendance 24,826, referee Ilgiz Tantashev (Uzbekistan); Rahimi 8', 67', Kaku 33' (pen.), Laba 90+1', 90+5' (Al Ain), Yan Matheus 40' (Yokohama). Al Ain won 6-3 on aggregate (their second title as printed). Starting XIs, cards and managers are not printed on the season page."
+  },
+  {
+    "id": "press-20250503-afc-champions-league-elite-2024-25-final-al-ahli-kawasaki-frontale",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-03",
+    "effective": "2025-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "japan",
+        "saudi-arabia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250503-afc-champions-league-elite-2024-25-final-al-ahli-kawasaki-frontale",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024–25_AFC_Champions_League_Elite"
+    ],
+    "notes": "R-319: AFC Champions League Elite 2024-25 final (single match): Al-Ahli 2-0 Kawasaki Frontale, 2025-05-03, King Abdullah Sports City Stadium, Jeddah, 19:30 (UTC+3), attendance 58,281, referee Abdulrahman Al-Jassim (Qatar); Galeno 35', Kessie 42'. Al-Ahli's first title as printed. Starting XIs, cards and managers are not printed on the season page (the text links a separate final article that was not read)."
+  },
+  {
+    "id": "press-20230611-caf-champions-league-2022-23-final-wydad-al-ahly",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-11",
+    "effective": "2023-06-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "morocco"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230611-caf-champions-league-2022-23-final-wydad-al-ahly",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022–23_CAF_Champions_League"
+    ],
+    "notes": "R-319: CAF Champions League 2022-23 final (two legs): first leg 2023-06-04, Al Ahly 2-1 Wydad AC, Cairo International Stadium, 21:00 (UTC+3), attendance 80,000 as printed, referee Mutaz Ibrahim (Libya); Tau 45+4', Kahraba 59' (Al Ahly), Bouhra 86' (Wydad). Second leg 2023-06-11, Wydad AC 1-1 Al Ahly, Stade Mohammed V, Casablanca, 20:00 (UTC+1), attendance 45,000 as printed, referee Bamlak Tessema Weyesa (Ethiopia); Attiyat Allah 27' (Wydad), Abdelmonem 78' (Al Ahly). Al Ahly won 3-2 on aggregate (their 11th title as printed). The page says CAF made the final two-legged after Al Ahly complained about the 2022 final venue (decided at the executive committee meeting of 3 July). Starting XIs, cards and managers are not printed."
+  },
+  {
+    "id": "press-20240525-caf-champions-league-2023-24-final-al-ahly-esperance",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-25",
+    "effective": "2024-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "tunisia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240525-caf-champions-league-2023-24-final-al-ahly-esperance",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023–24_CAF_Champions_League"
+    ],
+    "notes": "R-319: CAF Champions League 2023-24 final (two legs): first leg 2024-05-18, Espérance de Tunis 0-0 Al Ahly, Stade Hammadi Agrebi, Tunis, 20:00 (UTC+1), attendance 35,000, referee Mustapha Ghorbal (Algeria). Second leg 2024-05-25, Al Ahly 1-0 Espérance de Tunis, Cairo International Stadium, 20:00 (UTC+3), attendance 52,000, referee Jean-Jacques Ndala (DR Congo); Aholou 4' (own goal). Al Ahly won 1-0 on aggregate (their 12th title as printed). Starting XIs, cards and managers are not printed."
+  },
+  {
+    "id": "press-20250601-caf-champions-league-2024-25-final-pyramids-mamelodi-sundowns",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-01",
+    "effective": "2025-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "egypt",
+        "south-africa"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250601-caf-champions-league-2024-25-final-pyramids-mamelodi-sundowns",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024–25_CAF_Champions_League"
+    ],
+    "notes": "R-319: CAF Champions League 2024-25 final (two legs): first leg 2025-05-24, Mamelodi Sundowns 1-1 Pyramids, Loftus Versfeld Stadium, Pretoria, 15:00 (UTC+2), attendance 50,000, referee Mahmood Ismail (Sudan); Ribeiro 54' (Sundowns), El Karti 90+4' (Pyramids). Second leg 2025-06-01, Pyramids 2-1 Mamelodi Sundowns, 30 June Stadium, Cairo, 20:00 (UTC+3), attendance 25,000, referee Omar Artan (Somalia); Mayele 23', Samy 56' (Pyramids), Rayners 75' (Sundowns). Pyramids won 3-2 on aggregate (their first title as printed). Starting XIs, cards and managers are not printed."
+  },
+  {
+    "id": "press-20230604-concacaf-champions-league-2023-final-leon-los-angeles-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-04",
+    "effective": "2023-06-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230604-concacaf-champions-league-2023-final-leon-los-angeles-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023_CONCACAF_Champions_League"
+    ],
+    "notes": "R-319: CONCACAF Champions League 2023 final (two legs): first leg 2023-05-31, León 2-1 Los Angeles FC, Estadio León, 22:00 local as printed, attendance 20,517, referee Walter López (Guatemala); William Tesillo 8', Ángel Mena 45+5' (pen.) (León), Denis Bouanga 90+6' (LAFC). Second leg 2023-06-04, Los Angeles FC 0-1 León, BMO Stadium, Los Angeles, attendance 22,413, referee Iván Barton (El Salvador); Lucas Di Yorio 20' (León). León won 3-1 on aggregate. Starting XIs, cards and managers are not printed on the season page."
+  },
+  {
+    "id": "press-20240601-concacaf-champions-cup-2024-final-pachuca-columbus-crew",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-06-01",
+    "effective": "2024-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240601-concacaf-champions-cup-2024-final-pachuca-columbus-crew",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024_CONCACAF_Champions_Cup"
+    ],
+    "notes": "R-319: CONCACAF Champions Cup 2024 final (single match, the competition renamed from Champions League): Pachuca 3-0 Columbus Crew, 2024-06-01, Estadio Hidalgo, Pachuca, 21:15 (19:15 UTC-6), attendance not printed, referee Iván Barton (El Salvador); Rondon 12', E. Rodríguez 32', Rondon 67' (all Pachuca). The page notes the final, originally set for 2 June 2024, was moved to 1 June because of the 2024 Mexican general election. Starting XIs, cards and managers are not printed."
+  },
+  {
+    "id": "press-20250601-concacaf-champions-cup-2025-final-cruz-azul-vancouver-whitecaps",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-06-01",
+    "effective": "2025-06-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250601-concacaf-champions-cup-2025-final-cruz-azul-vancouver-whitecaps",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2025_CONCACAF_Champions_Cup"
+    ],
+    "notes": "R-319: CONCACAF Champions Cup 2025 final (single match): Cruz Azul 5-0 Vancouver Whitecaps FC, 2025-06-01, Estadio Olímpico Universitario, Mexico City, 21:00 (19:00 UTC-6), attendance 33,046, referee Walter López (Guatemala); Ignacio Rivero 8', Lorenzo Faravelli 28', Ángel Sepúlveda 37', 50', Mateusz Bogusz 45' (all Cruz Azul). Starting XIs, cards and managers are not printed."
+  },
+  {
+    "id": "press-20231209-mls-2023-mls-cup-2023-columbus-crew-los-angeles-fc",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-09",
+    "effective": "2023-12-09",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231209-mls-2023-mls-cup-2023-columbus-crew-los-angeles-fc",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MLS_Cup_2023",
+      "https://en.wikipedia.org/wiki/2023_Major_League_Soccer_season"
+    ],
+    "notes": "R-319: MLS Cup 2023, 2023-12-09 (4:00 p.m. EST): Columbus Crew 2-1 Los Angeles FC at Lower.com Field, Columbus, Ohio. Att. 20,802. Rainy, 54 F. Referee Armando Villarreal (assistants Cameron Blanchard, Ian McKay; fourth official Jon Freemon; VAR Kevin Stott). Goals: Cucho Hernández 33' (pen.), Yaw Yeboah 37' (Columbus); Denis Bouanga 74' (LAFC). No shoot-out. MVP Cucho Hernández. Columbus Crew (manager Wilfried Nancy) XI as printed: GK 28 Patrick Schulte; DF 18 Malte Amundsen (yellow 61'), 4 Rudy Camacho, 31 Steven Moreira; MF 14 Yaw Yeboah (off 83'), 8 Aidan Morris (yellow 90+3'), 6 Darlington Nagbe (captain, off 84'), 23 Mohamed Farsi (off 86'), 10 Diego Rossi (yellow 90', off 90+1'); FW 20 Alexandru Mățan, 9 Cucho Hernández (off 85'); substitutes on: 21 Yevhen Cheberko 83', 25 Sean Zawadzki 84', 7 Julian Gressel 85', 17 Christian Ramírez 86', 13 Kevin Molino 90+1' (unused or no minute printed: 24 Evan Bush, 94 Jimmy Medranda, 19 Jacen Russell-Rowe, 27 Maximilian Arfsten). Los Angeles FC (manager Steve Cherundolo) XI as printed: GK 16 Maxime Crépeau; DF 12 Diego Palacios (yellow 85', off 87'), 14 Giorgio Chiellini, 3 Jesus David Murillo, 24 Ryan Hollingshead; MF 23 Kellyn Acosta (off 76'), 6 Ilie Sánchez (yellow 67', off 87'), 11 Timothy Tillman (yellow 53', off 60'); FW 99 Denis Bouanga, 10 Carlos Vela (captain, yellow 49'), 25 Cristian Olivera; substitutes on: 19 Mateusz Bogusz 60', 50 Filip Krastev 76', 30 Sergi Palencia 87', 9 Mario González 87' (others unused as printed: 77 John McCarthy, 2 Denil Maldonado, 33 Aaron Long, 27 Nathan Ordaz, 7 Stipe Biuk). The page's two line-up blocks were not clearly labelled; assigned by managers and scorers (unsure)."
+  },
+  {
+    "id": "press-20241207-mls-2024-mls-cup-2024-la-galaxy-new-york-red-bulls",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-07",
+    "effective": "2024-12-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241207-mls-2024-mls-cup-2024-la-galaxy-new-york-red-bulls",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MLS_Cup_2024",
+      "https://en.wikipedia.org/wiki/2024_Major_League_Soccer_season"
+    ],
+    "notes": "R-319: MLS Cup 2024, 2024-12-07 (1:10 p.m. PST): LA Galaxy 2-1 New York Red Bulls at Dignity Health Sports Park, Carson, California. Att. 26,812. Sunny, 81 F. Referee Guido Gonzales Jr. (assistants Kyle Atkins, Logan Brown; fourth official Ismir Pekmic; VAR Younes Marrakchi). Goals: Joseph Paintsil 9', Dejan Joveljić 13' (Galaxy); Sean Nealis 28' (Red Bulls). MVP Gastón Brugman. LA Galaxy (manager Greg Vanney) XI as printed: GK 77 John McCarthy; RB 2 Miki Yamane; CB 25 Carlos Emiro Garces, 4 Maya Yoshida (captain); LB 14 John Nelson; CM 8 Mark Delgado (yellow 38'), 20 Edwin Cerrillo, 5 Gastón Brugman (off 75'); FW 28 Joseph Paintsil (off 90+4'), 9 Dejan Joveljić (off 78'), 11 Gabriel Pec; substitutes on: 18 Marco Reus 75', 7 Diego Fagúndez 78', 24 Jalen Neal 90+4'. New York Red Bulls (manager Sandro Schwarz) XI as printed: GK 31 Carlos Coronel; RB 12 Dylan Nealis (off 84'); CB 3 Noah Eile (yellow 35'), 15 Sean Nealis; RM 17 Cameron Harper (yellow 71'); CM 75 Daniel Edelman (off 84'), 5 Peter Stroud (off 65'); LM 47 John Tolkin; AM 10 Emil Forsberg (captain); CF 13 Dante Vanzeir (off 65'), 9 Lewis Morgan; substitutes on: 48 Ronald Donkor 65', 11 Elias Manoel 65', 19 Wikelman Carmona 84', 7 Cory Burke 84'. The page's line-up headings were reversed; blocks assigned by managers (unsure)."
+  },
+  {
+    "id": "press-20251206-mls-2025-mls-cup-2025-inter-miami-vancouver-whitecaps",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-12-06",
+    "effective": "2025-12-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "canada",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20251206-mls-2025-mls-cup-2025-inter-miami-vancouver-whitecaps",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MLS_Cup_2025",
+      "https://en.wikipedia.org/wiki/2025_Major_League_Soccer_season"
+    ],
+    "notes": "R-319: MLS Cup 2025, 2025-12-06 (2:30 p.m. EST): Inter Miami CF 3-1 Vancouver Whitecaps FC at Chase Stadium, Fort Lauderdale, Florida. Att. 21,556. Sunny, 84 F. Referee Drew Fischer (assistants Cory Richardson, Nick Uranga; fourth official Pierre-Luc Lauzière; VAR Carol Anne Chénard). Goals: Ocampo 8' (own goal), De Paul 71', Allende 90+6' (Inter Miami); Ahmed 60' (Vancouver). MVP Lionel Messi (Inter Miami's first title as printed). Inter Miami (manager Javier Mascherano) XI as printed: GK 34 Rocco Ríos Novo (yellow 90+9'); RB 17 Ian Fray (off 90+1'); CB 37 Maximiliano Falcón (yellow 48'), 32 Noah Allen; LB 18 Jordi Alba; CM 7 Rodrigo De Paul (yellow 86'), 5 Sergio Busquets, 11 Baltasar Rodríguez (yellow 13', off 57'); RF 21 Tadeo Allende; CF 10 Lionel Messi (captain); LF 24 Mateo Silvetti (off 78'); substitutes on: 57 Marcelo Weigandt 90+1', 8 Telasco Segovia 57', 42 Yannick Bright 78'. Vancouver Whitecaps (manager Jesper Sørensen) XI as printed: GK 1 Yohei Takaoka; RB 18 Édier Ocampo (yellow 45'); CB 33 Tristan Blackmon (yellow 66'), 6 Ralph Priso (off 68'); LB 2 Mathías Laborda (yellow 86'); CM 16 Sebastian Berhalter (yellow 90+4'), 20 Andrés Cubas (yellow 74', off 82'); RW 11 Emmanuel Sabbi (off 90+1'); AM 13 Thomas Müller (captain); LW 22 Ali Ahmed (off 68'); CF 24 Brian White (yellow 17'); substitutes on: 23 Joedrick Pupe 68', 25 Ryan Gauld 68', 17 Kenji Cabrera 82', 7 Jayden Nelson 90+1'. The page's team headings sat above the wrong blocks; assigned by players and managers (unsure)."
+  },
+  {
+    "id": "press-20230715-lionel-messi-signs-for-inter-miami",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-07-15",
+    "effective": "2023-07-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina",
+        "united-states"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230715-lionel-messi-signs-for-inter-miami",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inter_Miami_CF",
+      "https://en.wikipedia.org/wiki/2023_Major_League_Soccer_season"
+    ],
+    "notes": "R-319: Lionel Messi joins Inter Miami CF (2023), as printed: after Inter Miami's 1 June 2023 announcement that it was parting ways with its coach, Messi said (four days later) he intended to join the club as a free agent, having left Paris Saint-Germain and turned down an offer from Al Hilal. He signed his Designated Player contract on 15 July 2023 (a deal running through the 2023 MLS season), was presented at an unveiling ceremony on 16 July, and made his debut on 21 July 2023 (as did Sergio Busquets) in a 2-1 home win over Cruz Azul in the 2023 Leagues Cup, scoring the winner from a free kick in stoppage time. He made his first MLS appearance on 26 August (with Busquets and Jordi Alba) in a 2-0 win over the New York Red Bulls. The 2023 season page prints only 'during the summer' for the signing and gives the Leagues Cup pause as 20 July - 19 August (introduction) and 21 July - 19 August (format section)."
+  },
+  {
+    "id": "press-20230528-liga-mx-clausura-2023-final-uanl-guadalajara",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-05-28",
+    "effective": "2023-05-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230528-liga-mx-clausura-2023-final-uanl-guadalajara",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022–23_Liga_MX_season"
+    ],
+    "notes": "R-319: Liga MX Clausura 2023 final (two legs): first leg 2023-05-25, 20:00 CST, UANL 0-0 Guadalajara, Estadio Universitario, San Nicolas de los Garza, attendance 41,615, referee Fernando Guerrero. Second leg 2023-05-28, 19:35 CST, Guadalajara 2-3 UANL a.e.t., Estadio Akron, Zapopan, attendance 42,182, referee César Arturo Ramos; Alvarado 11', Guzmán 20' (Guadalajara); Gignac 65' (pen.), Córdova 71', Pizarro 110' (UANL). UANL won 3-2 on aggregate (8th title as printed). Quarter-finals: Santos Laguna 0-2 Monterrey, Atlético San Luis 3-4 América, Atlas 1-1 Guadalajara (Guadalajara through on seeding), UANL 5-4 Toluca; semi-finals: UANL 2-1 Monterrey, Guadalajara 3-2 América (aggregates as printed; legs without dates or scorers)."
+  },
+  {
+    "id": "press-20231217-liga-mx-apertura-2023-final-america-uanl",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-12-17",
+    "effective": "2023-12-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20231217-liga-mx-apertura-2023-final-america-uanl",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023–24_Liga_MX_season"
+    ],
+    "notes": "R-319: Liga MX Apertura 2023 final (two legs): first leg 2023-12-14, 21:00 CST, UANL 1-1 América, Estadio Universitario, San Nicolas de los Garza, attendance 41,615; Herrera 71' (UANL), Martín 51' (pen.) (América). Second leg 2023-12-17, 19:30 CST, América 3-0 UANL a.e.t., Estadio Azteca, Mexico City, attendance 74,957; Quiñones 91', Sánchez 104', J. Rodríguez 120' as printed. América won 4-1 on aggregate (14th title as printed). Earlier rounds as printed (scores only): play-in Atlético San Luis 3-2 León, Santos Laguna 2-1 Mazatlán, León 3-2 Santos Laguna; quarter-finals León 2-4 América, Atlético San Luis 2-1 Monterrey, Puebla 2-5 UANL, Guadalajara 1-3 UNAM; semi-finals Atlético San Luis 2-5 América, UNAM 1-2 UANL."
+  },
+  {
+    "id": "press-20240526-liga-mx-clausura-2024-final-america-cruz-azul",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-26",
+    "effective": "2024-05-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240526-liga-mx-clausura-2024-final-america-cruz-azul",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023–24_Liga_MX_season"
+    ],
+    "notes": "R-319: Liga MX Clausura 2024 final (two legs): first leg 2024-05-23, 20:00 CST, Cruz Azul 1-1 América, Estadio Ciudad de los Deportes, Mexico City, attendance 27,224; Antuna 9' (pen.) (Cruz Azul), Quiñones 16' (América). Second leg 2024-05-26, 19:00 CST, América 1-0 Cruz Azul, Estadio Azteca, Mexico City, attendance 73,604; Martín 78' (pen.). América won 2-1 on aggregate (15th title as printed). Earlier rounds as printed (scores only): play-in Pachuca 0-0 UNAM (UNAM through 5-3 on penalties), Necaxa 1-1 Querétaro (Necaxa through 3-2 on penalties), Pachuca 2-1 Necaxa; quarter-finals Pachuca 2-2 América (América on seeding), UNAM 2-4 Cruz Azul, Guadalajara 1-0 Toluca, UANL 2-3 Monterrey; semi-finals Guadalajara 0-1 América, Monterrey 2-2 Cruz Azul (Cruz Azul on seeding)."
+  },
+  {
+    "id": "press-20241215-liga-mx-apertura-2024-final-america-monterrey",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-12-15",
+    "effective": "2024-12-15",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20241215-liga-mx-apertura-2024-final-america-monterrey",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024–25_Liga_MX_season"
+    ],
+    "notes": "R-319: Liga MX Apertura 2024 final (two legs): first leg 2024-12-12, América 2-1 Monterrey, Estadio Cuauhtémoc, Puebla, attendance 36,933; Álvarez 39', Zendejas 49' (América), Canales 35' (Monterrey). Second leg 2024-12-15, Monterrey 1-1 América, Estadio BBVA, Guadalupe, attendance 52,127; Rojas 85' (Monterrey), R. Sánchez 24' (América). América won 3-2 on aggregate (16th title as printed). Earlier rounds as printed (scores only): play-in Tijuana 2-2 América (América 3-2 on penalties), Guadalajara 1-2 Atlas, Tijuana 3-0 Atlas; quarter-finals Tijuana 3-3 Cruz Azul (Cruz Azul on seeding), América 4-0 Toluca, Atlético San Luis 3-0 UANL, Monterrey 6-3 UNAM; semi-finals América 4-3 Cruz Azul, Atlético San Luis 3-6 Monterrey."
+  },
+  {
+    "id": "press-20250525-liga-mx-clausura-2025-final-toluca-america",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-25",
+    "effective": "2025-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "mexico"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250525-liga-mx-clausura-2025-final-toluca-america",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024–25_Liga_MX_season"
+    ],
+    "notes": "R-319: Liga MX Clausura 2025 final (two legs): first leg 2025-05-22, América 0-0 Toluca, Estadio Ciudad de los Deportes, Mexico City, attendance 30,406. Second leg 2025-05-25, Toluca 2-0 América, Estadio Nemesio Díez, Toluca, attendance 27,273; Luan 65', Vega 82' (pen.). Toluca won 2-0 on aggregate (11th title as printed). Earlier rounds as printed (scores only): play-in Monterrey 1-2 Pachuca, Juárez 1-1 Pumas UNAM (Pumas 2-1 on penalties), Monterrey 2-0 Pumas UNAM; quarter-finals Monterrey 4-4 Toluca (Toluca on seeding), Pachuca 0-2 América, León 3-5 Cruz Azul, Necaxa 2-2 Tigres UANL (Tigres on seeding); semi-finals Tigres UANL 1-4 Toluca, Cruz Azul 2-2 América (América on seeding)."
+  },
+  {
+    "id": "press-20230603-a-league-men-2022-23-grand-final-melbourne-city-central-coast-mariners",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2023-06-03",
+    "effective": "2023-06-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20230603-a-league-men-2022-23-grand-final-melbourne-city-central-coast-mariners",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2022–23_A-League_Men"
+    ],
+    "notes": "R-319: A-League Men 2022-23 grand final, 2023-06-03, 19:45 AEST, CommBank Stadium, Sydney: Melbourne City 1-6 Central Coast Mariners. Att. 26,523. Scorers as printed: Richard van der Venne 40' (City); Jason Cummings 20', 65' (pen.), 73' (pen.), Samuel Silvera 34', Béni Nkololo 83', Moresche 90+1' (Mariners). The Mariners' second title. Finals series as printed: elimination finals 2023-05-05 Adelaide United 2-0 Wellington Phoenix (Goodwin 19', 67' pen.; att. 10,231), 2023-05-06 Western Sydney Wanderers 1-2 Sydney FC (Schneiderlin 39' pen.; Mak 69', Le Fondre 80'; att. 27,288); semi-finals (two legs) Melbourne City beat Sydney FC 5-1 on aggregate (1-1 on 2023-05-12, 4-0 on 2023-05-19; att. 15,322 and 9,223), Central Coast Mariners beat Adelaide United 4-1 on aggregate (2-1 on 2023-05-13, 2-0 on 2023-05-20; att. 15,771 and 20,059)."
+  },
+  {
+    "id": "press-20240525-a-league-men-2023-24-grand-final-central-coast-mariners-melbourne-victory",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2024-05-25",
+    "effective": "2024-05-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20240525-a-league-men-2023-24-grand-final-central-coast-mariners-melbourne-victory",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2023–24_A-League_Men"
+    ],
+    "notes": "R-319: A-League Men 2023-24 grand final, 2024-05-25, 19:45 AEST: Central Coast Mariners 3-1 Melbourne Victory a.e.t. The read was cut off at the scorer list, so the venue, attendance and scorers are not printed here. Finals series as printed: elimination finals 2024-05-04 Sydney FC 4-0 Macarthur FC (Mak 8', 78', Lolley 50', Kucharski 67'; att. 11,792; referee Alireza Faghani) and 2024-05-05 Melbourne Victory 1-1 Melbourne City a.e.t. (Victory through on penalties 3-2; att. 21,358); semi-finals Central Coast Mariners beat Sydney FC 2-1 on aggregate (2-1 on 2024-05-10, King 25', Nisbet 45+3', Doka 56' pen.; 0-0 on 2024-05-18) and Melbourne Victory beat Wellington Phoenix 2-1 on aggregate (0-0 on 2024-05-12; 1-2 a.e.t. on 2024-05-18 at Sky Stadium, Wellington, att. 33,297, Zawada 90+9' for Wellington, Traoré 82' and Ikonomidis 102' for Victory)."
+  },
+  {
+    "id": "press-20250531-a-league-men-2024-25-grand-final-melbourne-city-melbourne-victory",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2025-05-31",
+    "effective": "2025-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "australia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20250531-a-league-men-2024-25-grand-final-melbourne-city-melbourne-victory",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2024–25_A-League_Men"
+    ],
+    "notes": "R-319: A-League Men 2024-25 grand final, 2025-05-31, AAMI Park, Melbourne: Melbourne City 1-0 Melbourne Victory. Att. 29,902. Cohen 10'. Finals series as printed: elimination finals 2025-05-09 Western United 3-2 Adelaide United (Botic 20', 31', 62'; Jovanovic 3', Mauk 79'; att. 3,078) and 2025-05-10 Western Sydney Wanderers 1-2 Melbourne Victory (Sapsford 23'; Bos 7', Machach 42'; att. 16,399); semi-finals Melbourne Victory beat Auckland FC 2-1 on aggregate (0-1 on 2025-05-17, Rogerson 64'; 2-0 on 2025-05-24, Machach 55', Fornaroli 60', att. 29,148) and Melbourne City beat Western United 4-1 on aggregate (3-0 on 2025-05-16, Ferreyra 16', Cohen 54', Leckie 72'; 1-1 on 2025-05-24, Behich 20', Botic 66')."
+  },
+  {
     "id": "press-20240113-afcon-2023-group-a-ivory-coast-v-guinea-bissau",
     "kind": "authority",
     "authority": "press",
