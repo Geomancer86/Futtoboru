@@ -127,6 +127,10 @@ Screen sweep (TEST-01, slow tier): `ScreenSweepTest` opens every in-game screen 
 - Differences from DarkBlade, and why: Maven profiles instead of Gradle `fastTest`/`slowTest` tasks; tag `slow`, not
   `lento` (the repo is in English); smoke is a failsafe IT against the jar, not an autotest script (we have none yet).
 
+## Release checklist (tags)
+1. Run `python tools/data/validate.py`; it rewrites `docs/data/PLACEHOLDERS.md` and prints the unsourced total. Commit the file.
+2. Copy that total into the tag message (e.g. `v0.7.0-alpha: 317 unsourced data numbers`) and into the `Placeholders` line of `docs/STATUS.md`.
+
 ## Parallel agents on one machine
 ```
 git worktree add .worktrees/<item> -b b3/<item> origin/develop
