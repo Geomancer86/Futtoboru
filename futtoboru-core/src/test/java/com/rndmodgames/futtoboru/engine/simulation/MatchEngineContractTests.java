@@ -143,7 +143,7 @@ class MatchEngineContractTests {
     }
 
     @Test
-    void hurtMenStartTheEcsMatchWeakened() {
+    void ecsHurtMenComeFromInjuryEventsAndCarriedInMenStayOut() {
         MatchFixture plain = fixture(MatchWeather.DRY);
         TeamSheet sheet = plain.homeSheet();
         Club home = plain.home();
@@ -175,24 +175,66 @@ class MatchEngineContractTests {
                 new MatchInjury(offId, InjuryKind.CARRIED_OFF, 30, null, 10));
         MatchFixture injured = new MatchFixture(plain.matchKey(), home, plain.away(), plain.kickOff(),
                 plain.weather(), false, sheet, plain.awaySheet(), hurt, List.of(), InjuryRules.DEFAULTS);
+        // ECS-INJ2 (FUT-03): the per-match roll on the fixture is not played: nobody starts weakened by it
         EcsMatchEngineAdapter.Eleven fit = EcsMatchEngineAdapter.Eleven.of(sheet, home, plain);
-        EcsMatchEngineAdapter.Eleven weak = EcsMatchEngineAdapter.Eleven.of(sheet, home, injured);
-        AthleteInputs fitPassenger = fit.sheet.players().get(passengerSlot);
-        AthleteInputs passenger = weak.sheet.players().get(passengerSlot);
-        assertTrue(passenger.speed() < fitPassenger.speed() && passenger.strength() < fitPassenger.strength(),
-                passenger + " vs " + fitPassenger);
-        assertEquals(fitPassenger.kicking(), passenger.kicking(), "ball skills kept");
-        assertEquals(fit.sheet.players().get(knockSlot), weak.sheet.players().get(knockSlot), "a knock costs nothing");
-        AthleteInputs off = weak.sheet.players().get(offSlot);
-        assertTrue(off.speed() < fit.sheet.players().get(offSlot).speed());
-        assertTrue(off.speed() >= EcsMatchEngineAdapter.STAND_IN_RATING);
-        assertEquals(fit.sheet.players().get(0), weak.sheet.players().get(0), "the keeper was not hurt");
+        EcsMatchEngineAdapter.Eleven rolled = EcsMatchEngineAdapter.Eleven.of(sheet, home, injured);
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            assertEquals(fit.sheet.players().get(s), rolled.sheet.players().get(s), "slot " + s + " not weakened");
+        }
 
-        double s = InjuryRules.DEFAULTS.get(InjuryKind.PASSENGER).strengthWhileHurt;
-        assertEquals((1 - s) * 89 / 90.0, EcsMatchEngineAdapter.hurtShare(hurt.get(0), InjuryRules.DEFAULTS), 1e-9);
-        assertEquals(0, EcsMatchEngineAdapter.hurtShare(hurt.get(1), InjuryRules.DEFAULTS));
-        assertEquals(60 / 90.0, EcsMatchEngineAdapter.hurtShare(hurt.get(2), InjuryRules.DEFAULTS), 1e-9);
-        assertEquals(0, EcsMatchEngineAdapter.hurtShare(null, InjuryRules.DEFAULTS));
+        // ... and the men hurt are the engine's INJURY events alone, each once, none of the rolled men unless the
+        // engine hurt him itself
+        MatchOutcome o = new EcsMatchEngineAdapter().play(injured, RandomSource.seeded(1888).fork("match:x"));
+        com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog log =
+                com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog.decode(o.eventLog());
+        for (com.rndmodgames.futtoboru.match.ecs.pitch.Team t : com.rndmodgames.futtoboru.match.ecs.pitch.Team.values()) {
+            List<MatchInjury> list = t == com.rndmodgames.futtoboru.match.ecs.pitch.Team.HOME ? o.homeInjuries()
+                    : o.awayInjuries();
+            List<Long> ids = t == com.rndmodgames.futtoboru.match.ecs.pitch.Team.HOME ? fit.personIds
+                    : EcsMatchEngineAdapter.Eleven.of(injured.awaySheet(), injured.away(), injured).personIds;
+            Set<Integer> actors = new HashSet<>();
+            Set<Long> eventMen = new HashSet<>();
+            for (com.rndmodgames.futtoboru.match.ecs.events.MatchEvent e : log
+                    .of(com.rndmodgames.futtoboru.match.ecs.events.MatchEventType.INJURY)) {
+                if (e.side() == t) {
+                    actors.add(e.actor());
+                    int slot = com.rndmodgames.futtoboru.match.ecs.events.MatchEvent.refSlot(e.actor());
+                    eventMen.add(slot >= 0 && slot < ids.size() ? ids.get(slot) : null);
+                }
+            }
+            assertEquals(actors.size(), list.size(), t + ": one record per man the engine hurt");
+            for (MatchInjury i : list) {
+                assertTrue(i.isInPlay(), t + ": " + i.getPersonId() + " was hurt in play");
+                assertTrue(eventMen.contains(i.getPersonId()), t + ": " + i.getPersonId() + " has an INJURY event");
+            }
+        }
+        for (Long id : new Long[] { passengerId, knockId, offId }) {
+            assertTrue(o.homeInjuries().stream().noneMatch(i -> id.equals(i.getPersonId()) && !i.isInPlay()),
+                    id + ": a rolled man is not listed");
+        }
+
+        // A man carried in hurt from an earlier match is still out (availability), a tired man still starts weakened
+        Club carried = club(3, 300, 15);
+        Player out = carried.getPlayers().get(1);
+        out.setInjury(new com.rndmodgames.futtoboru.data.PlayerInjury(InjuryKind.CARRIED_OFF, KICK_OFF.minusDays(3),
+                20, null));
+        TeamSheet carriedSheet = sheet(carried);
+        assertTrue(!carriedSheet.isSelected(out.getId()), "out injured: not picked");
+        assertTrue(!EcsMatchEngineAdapter.Eleven.of(carriedSheet, carried, plain).personIds
+                .contains(out.getPerson().getId()), "not among the ECS side's men");
+        Player tired = null;
+        int tiredSlot = -1;
+        for (int s = 0; s < TeamShape.SLOTS && tired == null; s++) {
+            for (Player p : home.getPlayers()) {
+                if (p.getId().equals(sheet.getPlayerId(s))) {
+                    tired = p;
+                    tiredSlot = s;
+                }
+            }
+        }
+        tired.setCondition(40.0);
+        AthleteInputs weak = EcsMatchEngineAdapter.Eleven.of(sheet, home, plain).sheet.players().get(tiredSlot);
+        assertTrue(weak.condition() < fit.sheet.players().get(tiredSlot).condition(), "his own condition counts");
     }
 
     @Test

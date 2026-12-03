@@ -103,8 +103,8 @@ class EcsParityMatchTest extends BaseTest {
     }
 
     /**
-     * ECS-INJ: the stored list of men hurt (days out, letters, the result screen) is the engine's INJURY events plus
-     * the rolled men it played weakened, each man once, and the players' days out follow it; the same every time.
+     * ECS-INJ / ECS-INJ2: the stored list of men hurt (days out, letters, the result screen) is the engine's INJURY
+     * events alone, each man once, and the players' days out follow it; the same every time.
      */
     @Test
     void anEcsMatchsInjuredListIsItsInjuryEvents() {
@@ -150,12 +150,14 @@ class EcsParityMatchTest extends BaseTest {
                 assertEquals(refs.size(), list.stream().filter(com.rndmodgames.futtoboru.data.MatchInjury::isInPlay)
                         .count(), t + " one in-play record per man the engine hurt, stand-ins too");
             }
+            // ECS-INJ2: the pre-match roll is not played: none of its records is listed, the stats count the list
             for (com.rndmodgames.futtoboru.data.MatchInjury r : rolledHome) {
-                if (EcsMatchEngineAdapter.hurtShare(r, com.rndmodgames.futtoboru.engine.injuries.InjuryRules.current()) > 0) {
-                    assertTrue(match.getHomeInjuries().stream().anyMatch(i -> r.getPersonId().equals(i.getPersonId())),
-                            "a man played weakened stays on the list");
-                }
+                assertTrue(match.getHomeInjuries().stream().noneMatch(i -> i == r || !i.isInPlay()),
+                        "a rolled man is not on the list: " + r.getPersonId());
             }
+            MatchStats stats = MatchStats.of(match);
+            assertEquals(match.getHomeInjuries().size(), stats.value(MatchStats.Row.INJURIES, true));
+            assertEquals(match.getAwayInjuries().size(), stats.value(MatchStats.Row.INJURIES, false));
             assertEquals(first.homeInjuries().size(), again.homeInjuries().size());
             for (int k = 0; k < first.homeInjuries().size(); k++) {
                 assertEquals(first.homeInjuries().get(k).getPersonId(), again.homeInjuries().get(k).getPersonId());
