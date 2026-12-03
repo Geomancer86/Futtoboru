@@ -25,3 +25,31 @@ Wikipedia 1893-94 and 1894-95 Football League, FA Cup and test-match pages; Stev
 1. Club-history pass for Darwen, Burton Swifts, Rotherham Town, Northwich, Ironopolis, Grimsby, Crewe, Walsall (Wikipedia club pages and local histories).
 2. Reference CSVs for 1893-94 and 1894-95 (results, tables, FA Cup) so `--pack-ready` can reproduce the tables.
 3. 1894-95 squads and the May 1894 AGM from newspaper transcripts.
+
+## Fold (R-405, 2026-12-03)
+- `incoming/R-405/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 42 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/era_events_R-405.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893-94/history.json`: 8 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893-94/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1893-94/squads.json`: 6 new, 0 identical, 17 differing, 16 squads unioned
+- `seasons/1894-95/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1894-95/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1893-94/squads.json: `blackburn-rovers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `burnley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `everton` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `preston-north-end` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `sheffield-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `sheffield-wednesday` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `stoke` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `derby-county` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `nottingham-forest` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `west-bromwich-albion` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `wolverhampton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1893-94/squads.json: `middlesbrough-ironopolis` differs from the top-level record (top-level kept, sources/notes merged)

@@ -46,3 +46,17 @@ All needed League events already exist as staged `era/events.json` records with 
 1. Squads for the 1895-98 First Division clubs from club history sites (Villa, Derby, Sheffield United, Preston, Burnley, Bolton, Sunderland, Blackburn, Forest, WBA, Bury): Wikipedia has no season squad tables for them.
 2. League dates: a results source (Wikipedia club season pages with fixture lists such as Liverpool's) to derive the last League day and midweek days for 1895-98.
 3. 1895-98 AGM votes from newspaper transcriptions (playupliverpool has 1892-93 pages; none found for 1895-98 yet).
+
+## Fold (R-406, 2026-12-03)
+- `incoming/R-406/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/newcomers_1895-96.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/newcomers_1896-97.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/newcomers_1897-98.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1895-96/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1895-96/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1896-97/history.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1896-97/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1897-98/history.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1897-98/season.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

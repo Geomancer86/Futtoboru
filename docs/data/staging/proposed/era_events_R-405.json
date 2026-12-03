@@ -3,8 +3,14 @@
   "found": {
     "league.topDivisionClubs": "stays 16 for both seasons (staged event league-1892-first-division-sixteen); the 1893-94 and 1894-95 First Division tables each list 16 clubs, so no event is missing",
     "existing events read": [
-      "league-1893-second-division-expanded-to-15", "league-1893-darwen-sheffield-united-elected", "league-1893-woolwich-arsenal-elected",
-      "league-1893-first-test-matches", "league-1894-agm-elections", "league-1894-ironopolis-dissolved", "press-1894-test-match-*", "press-1895-test-match-*",
+      "league-1893-second-division-expanded-to-15",
+      "league-1893-darwen-sheffield-united-elected",
+      "league-1893-woolwich-arsenal-elected",
+      "league-1893-first-test-matches",
+      "league-1894-agm-elections",
+      "league-1894-ironopolis-dissolved",
+      "press-1894-test-match-*",
+      "press-1895-test-match-*",
       "press-1893-sfa-professionalism-legalised (Scottish professionalism 1893, news only; its own notes say the exact day is not stated)"
     ]
   },
@@ -17,7 +23,9 @@
       "announced": "1893-05-31",
       "effective": "1893-09-01",
       "confidence": "unverified",
-      "sources": ["https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League"],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League"
+      ],
       "notes": "The Second Division of 1893-94 has 15 members on the Wikipedia page. The parameter league.secondDivisionClubs (baseline 0, 12 from 1892) is proposed in league_1892_reference.json and not in core; the existing news event league-1893-second-division-expanded-to-15 has empty effects. Dates follow that event (31 May 1893 election of Woolwich Arsenal; effective at the start of the season is a placeholder)."
     },
     {
@@ -28,7 +36,9 @@
       "announced": "1894-05-01",
       "effective": "1894-09-01",
       "confidence": "unverified",
-      "sources": ["https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+      ],
       "notes": "The Second Division of 1894-95 has 16 members (Bury, Burton Wanderers and Leicester Fosse elected; Darwen and Newton Heath relegated; Liverpool and Small Heath promoted; Ironopolis and Northwich gone). Announced date is a month placeholder as in league-1894-agm-elections."
     },
     {
@@ -39,7 +49,9 @@
       "announced": "1894-05-01",
       "effective": "1894-09-01",
       "confidence": "unverified",
-      "sources": ["https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+      ],
       "notes": "Wikipedia 1894-95 Football League: 'the re-election requirement was reduced to the last three clubs in Division Two from this season' (Lincoln City and Walsall level on 20 points both faced it). The 1893 value of 4 is the placeholder in league_1892_reference.json (the staged event league-1893-second-division-expanded-to-15 says the eight clubs below the top four stood; the 1893-94 count of clubs facing re-election was not read)."
     },
     {
@@ -52,7 +64,9 @@
       "effects": [],
       "newsOnly": true,
       "confidence": "unverified",
-      "sources": ["https://playupliverpool.com/1893/05/26/liverpool-again-rejected-for-the-first-division-of-the-football-league/"],
+      "sources": [
+        "https://playupliverpool.com/1893/05/26/liverpool-again-rejected-for-the-first-division-of-the-football-league/"
+      ],
       "notes": "Annual meeting, Crosby Hotel, Manchester, 26 May 1893 (Preston Chronicle report of 27 May): a motion to enlarge the First Division from 16 to 20 clubs, proposed by Sheffield United and seconded by Small Heath, opposed by Everton and supported by Bootle, lost 14 votes to 13; Liverpool and Middlesbrough Ironopolis were refused First Division places (a club had to play in the Second first). Same facts as incoming/R-405 history-agm-1893."
     }
   ],
