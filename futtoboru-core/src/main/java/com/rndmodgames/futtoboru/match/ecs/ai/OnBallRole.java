@@ -274,7 +274,7 @@ final class OnBallRole {
         double ux = gx - pc.ballX;
         double uy = -pc.ballY;
         double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
-        double back = Math.min(p.coverBehindM, n * 0.5);
+        double back = Math.min(p.coverBehindM(c.world.params().rules.seasonStartYear()), n * 0.5); // CAL-E
         double tx = c.clampX(pc.ballX + ux / n * back);
         double ty = c.clampY(pc.ballY + uy / n * back);
         BodyComponent b = c.body[i];

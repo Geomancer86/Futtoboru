@@ -225,6 +225,8 @@ public final class PhysicsParams {
         p.body.shinPadInjuryScale = era.getDouble("kit.shinPadInjuryScale");
         p.voice = shallow(voice, new com.rndmodgames.futtoboru.match.ecs.voice.VoiceParams());
         p.voice.benchOrders = era.getInt("rules.benchOrders"); // B-19 V9: what the bench may order in play
+        p.laws = laws.copy();
+        p.laws.penaltyAwardShare = era.getDouble("rules.penaltyAwardShare"); // CAL-E: intentional fouls only (1891)
         return p.validate();
     }
 

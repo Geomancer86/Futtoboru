@@ -479,9 +479,17 @@ class EcsCalibrationHarness extends BaseTest {
     }
 
     static List<Pairing> readPairings() throws IOException {
-        Path csv = Path.of("../docs/data/results_1888-89.csv");
+        return readPairings("1888-89");
+    }
+
+    /**
+     * CAL-E: the real pairings of one season's results file {@code docs/data/results_<season>.csv} (for example
+     * {@code 1891-92} or {@code 1892-93_first}); reference data, test code only (D17).
+     */
+    static List<Pairing> readPairings(String season) throws IOException {
+        Path csv = Path.of("../docs/data/results_" + season + ".csv");
         if (!Files.exists(csv)) {
-            csv = Path.of("docs/data/results_1888-89.csv");
+            csv = Path.of("docs/data/results_" + season + ".csv");
         }
         List<Pairing> out = new ArrayList<>();
         List<String> lines = Files.readAllLines(csv, StandardCharsets.UTF_8);
