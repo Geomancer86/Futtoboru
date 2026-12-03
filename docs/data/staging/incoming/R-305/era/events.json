@@ -1218,5 +1218,244 @@
       "https://en.wikipedia.org/wiki/2021_UEFA_Nations_League_final"
     ],
     "notes": "R-305: UEFA Nations League 2021 final: Spain 1-2 France (Milan). 10 Oct 2021, kick-off 20:45 (UTC+2), San Siro, Milan, attendance 31,511, referee Anthony Taylor (England), half-time 0-0. Goals: Mikel Oyarzabal 64' (Spain), Karim Benzema 66' (France), Kylian Mbappé 80' (France). Yellow cards: Aymeric Laporte 86' (Spain); Paul Pogba 46', Jules Koundé 55', Kylian Mbappé 90' (France); no red card printed. Man of the match: Karim Benzema. Semi-finals: Spain 2-1 Italy, France 3-2 Belgium; the third-place match is not printed on the page. Spain XI (manager Luis Enrique; captain Sergio Busquets): Unai Simón, César Azpilicueta, Aymeric Laporte, Eric García, Marcos Alonso, Gavi, Sergio Busquets, Rodri, Ferran Torres, Pablo Sarabia, Mikel Oyarzabal. Substitutes used: Yeremy Pino (61'), Koke (75'), Mikel Merino (84'), Pablo Fornals (84'); off (matched by minute only): Pablo Sarabia 61', Gavi 75', Rodri and Ferran Torres 84' (which replaced which is not printed). Unused substitutes: not printed on the page. France XI (manager Didier Deschamps; captain Hugo Lloris): Hugo Lloris, Jules Koundé, Raphaël Varane, Presnel Kimpembe, Benjamin Pavard, Théo Hernandez, Paul Pogba, Aurélien Tchouaméni, Antoine Griezmann, Karim Benzema, Kylian Mbappé. Substitutes used: Dayot Upamecano (43'), Léo Dubois (79'), Jordan Veretout (90+2'); off (matched by minute only): Raphaël Varane 43', Benjamin Pavard 79', Antoine Griezmann 90+2'. Unused substitutes: not printed on the page. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so figures are unverified."
+  },
+  {
+    "id": "press-20210620-euro-2020-group-a",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-20",
+    "effective": "2021-06-20",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "switzerland",
+        "turkey"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210620-euro-2020-group-a",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_A"
+    ],
+    "notes": "R-305: UEFA Euro 2020 finals (played June-July 2021, one year late), group A. Group A (a group with Wales: only the 3 matches without England, Scotland and Wales are staged, no table): 11 Jun 2021: Turkey 0-3 Italy | 16 Jun 2021: Italy 3-0 Switzerland | 20 Jun 2021: Switzerland 3-1 Turkey. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20210621-euro-2020-group-b",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-21",
+    "effective": "2021-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "denmark",
+        "finland",
+        "russia"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210621-euro-2020-group-b",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_B"
+    ],
+    "notes": "R-305: UEFA Euro 2020 finals (played June-July 2021, one year late), group B. Group B, all six matches, no British side in the group: 12 Jun 2021: Denmark 0-1 Finland | 12 Jun 2021: Belgium 3-0 Russia | 16 Jun 2021: Finland 0-1 Russia | 17 Jun 2021: Denmark 1-2 Belgium | 21 Jun 2021: Russia 1-4 Denmark | 21 Jun 2021: Finland 0-2 Belgium. Table recomputed in code (pts = 3W+D; order by points, goal difference, goals scored): 1 Belgium P3 W3 D0 L0 GF7 GA1 Pts9; 2 Denmark P3 W1 D0 L2 GF5 GA4 Pts3; 3 Finland P3 W1 D0 L2 GF1 GA3 Pts3; 4 Russia P3 W1 D0 L2 GF2 GA7 Pts3. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20210621-euro-2020-group-c",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-21",
+    "effective": "2021-06-21",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "netherlands",
+        "north-macedonia",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210621-euro-2020-group-c",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_C"
+    ],
+    "notes": "R-305: UEFA Euro 2020 finals (played June-July 2021, one year late), group C. Group C, all six matches, no British side in the group: 13 Jun 2021: Austria 3-1 North Macedonia | 13 Jun 2021: Netherlands 3-2 Ukraine | 17 Jun 2021: Ukraine 2-1 North Macedonia | 17 Jun 2021: Netherlands 2-0 Austria | 21 Jun 2021: North Macedonia 0-3 Netherlands | 21 Jun 2021: Ukraine 0-1 Austria. Table recomputed in code (pts = 3W+D; order by points, goal difference, goals scored): 1 Netherlands P3 W3 D0 L0 GF8 GA2 Pts9; 2 Austria P3 W2 D0 L1 GF4 GA3 Pts6; 3 Ukraine P3 W1 D0 L2 GF4 GA5 Pts3; 4 North Macedonia P3 W0 D0 L3 GF2 GA8 Pts0. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20210622-euro-2020-group-d",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-22",
+    "effective": "2021-06-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "croatia",
+        "czech-republic"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210622-euro-2020-group-d",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_D"
+    ],
+    "notes": "R-305: UEFA Euro 2020 finals (played June-July 2021, one year late), group D. Group D (a group with England, Scotland: only the 1 matches without England, Scotland and Wales are staged, no table): 18 Jun 2021: Croatia 1-1 Czech Republic. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20210623-euro-2020-group-e",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-23",
+    "effective": "2021-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "poland",
+        "slovakia",
+        "spain",
+        "sweden"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210623-euro-2020-group-e",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_E"
+    ],
+    "notes": "R-305: UEFA Euro 2020 finals (played June-July 2021, one year late), group E. Group E, all six matches, no British side in the group: 14 Jun 2021: Poland 1-2 Slovakia | 14 Jun 2021: Spain 0-0 Sweden | 18 Jun 2021: Sweden 1-0 Slovakia | 19 Jun 2021: Spain 1-1 Poland | 23 Jun 2021: Slovakia 0-5 Spain | 23 Jun 2021: Sweden 3-2 Poland. Table recomputed in code (pts = 3W+D; order by points, goal difference, goals scored): 1 Sweden P3 W2 D1 L0 GF4 GA2 Pts7; 2 Spain P3 W1 D2 L0 GF6 GA1 Pts5; 3 Slovakia P3 W1 D0 L2 GF2 GA7 Pts3; 4 Poland P3 W0 D1 L2 GF4 GA6 Pts1. The table is equal to the printed table for every row. Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20210623-euro-2020-group-f",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-23",
+    "effective": "2021-06-23",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "france",
+        "germany",
+        "hungary",
+        "portugal"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210623-euro-2020-group-f",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_Group_F"
+    ],
+    "notes": "R-305: UEFA Euro 2020 finals (played June-July 2021, one year late), group F. Group F, all six matches, no British side in the group: 15 Jun 2021: Hungary 0-3 Portugal | 15 Jun 2021: France 1-0 Germany | 19 Jun 2021: Hungary 1-1 France | 19 Jun 2021: Portugal 2-4 Germany | 23 Jun 2021: Portugal 2-2 France | 23 Jun 2021: Germany 2-2 Hungary. Table recomputed in code (pts = 3W+D; order by points, goal difference, goals scored): 1 France P3 W1 D2 L0 GF4 GA3 Pts5; 2 Portugal P3 W1 D1 L1 GF7 GA6 Pts4; 3 Germany P3 W1 D1 L1 GF6 GA5 Pts4; 4 Hungary P3 W0 D2 L1 GF3 GA6 Pts2. The table is equal to the printed table for every row (order differs from the recomputed order: the page orders by head-to-head). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified."
+  },
+  {
+    "id": "press-20210629-euro-2020-round-of-16",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-06-29",
+    "effective": "2021-06-29",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "austria",
+        "belgium",
+        "croatia",
+        "czech-republic",
+        "france",
+        "italy",
+        "netherlands",
+        "portugal",
+        "spain",
+        "sweden",
+        "switzerland",
+        "ukraine"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210629-euro-2020-round-of-16",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_knockout_phase"
+    ],
+    "notes": "R-305: UEFA Euro 2020 round of 16 (6 matches staged; matches involving England, Scotland or Wales are skipped, as are the Wales v Denmark round of 16 tie, England v Germany, Ukraine v England, England v Denmark and the final Italy v England). Scores home first: 27 Jun 2021: Netherlands 0-2 Czech Republic (none; Budapest) | 26 Jun 2021: Italy 2-1 Austria (after extra time; London) | 27 Jun 2021: Belgium 1-0 Portugal (none; Seville) | 28 Jun 2021: Croatia 3-5 Spain (after extra time; Copenhagen) | 28 Jun 2021: France 3-3 Switzerland (after extra time; Switzerland won 5-4 on penalties; Bucharest) | 29 Jun 2021: Sweden 1-2 Ukraine (after extra time; Glasgow). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified. Match dates and venues as read; the bracket graphic of the page was garbled and not used."
+  },
+  {
+    "id": "press-20210703-euro-2020-quarter-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-07-03",
+    "effective": "2021-07-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "belgium",
+        "czech-republic",
+        "denmark",
+        "italy",
+        "spain",
+        "switzerland"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210703-euro-2020-quarter-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_knockout_phase"
+    ],
+    "notes": "R-305: UEFA Euro 2020 quarter-final (3 matches staged; matches involving England, Scotland or Wales are skipped, as are the Wales v Denmark round of 16 tie, England v Germany, Ukraine v England, England v Denmark and the final Italy v England). Scores home first: 2 Jul 2021: Switzerland 1-1 Spain (after extra time; Spain won 3-1 on penalties; Saint Petersburg) | 2 Jul 2021: Belgium 1-2 Italy (none; Munich) | 3 Jul 2021: Czech Republic 1-2 Denmark (none; Baku). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified. Match dates and venues as read; the bracket graphic of the page was garbled and not used."
+  },
+  {
+    "id": "press-20210706-euro-2020-semi-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "2021-07-06",
+    "effective": "2021-07-06",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy",
+        "spain"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-20210706-euro-2020-semi-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_2020_knockout_phase"
+    ],
+    "notes": "R-305: UEFA Euro 2020 semi-final (1 matches staged; matches involving England, Scotland or Wales are skipped, as are the Wales v Denmark round of 16 tie, England v Germany, Ukraine v England, England v Denmark and the final Italy v England). Scores home first: 6 Jul 2021: Italy 1-1 Spain (after extra time; Italy won 4-2 on penalties; London). Source: the page named in sources, read through the fetch tool (a small model summarised the page), so scores are unverified. Match dates and venues as read; the bracket graphic of the page was garbled and not used."
   }
 ]
