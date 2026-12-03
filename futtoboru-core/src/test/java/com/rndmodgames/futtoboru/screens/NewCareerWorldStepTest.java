@@ -27,6 +27,9 @@ import com.badlogic.gdx.scenes.scene2d.utils.Layout;
 import com.badlogic.gdx.utils.viewport.ScreenViewport;
 import com.kotcrab.vis.ui.VisUI;
 import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.system.newgame.Inflation;
+import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
+import com.rndmodgames.futtoboru.ui.shell.ShellChoice;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -143,6 +146,57 @@ class NewCareerWorldStepTest extends BaseTest {
         } finally {
             screen.dispose();
         }
+    }
+
+    /** SET-PRESET: one dial, Historical picked with its why line; a preset moves the inflation row, a hand change is Custom */
+    @Test
+    void theRealismPresetDialSetsTheRowsBelowIt() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+                screen.buildStepNow(NewCareerScreen.WORLD, false);
+                layout(screen.stage(), size[0], size[1]);
+                ShellChoice dial = screen.stage().getRoot().findActor("preset-dial");
+                assertNotNull(dial, "the preset dial");
+                float right = dial.localToStageCoordinates(new Vector2(dial.getWidth(), 0)).x;
+                assertTrue(right <= size[0] + EPS, size[0] + ": the dial ends at " + right);
+            }
+            ShellChoice dial = screen.stage().getRoot().findActor("preset-dial");
+            ShellChoice inflation = screen.stage().getRoot().findActor("inflation-choice");
+            Label why = screen.stage().getRoot().findActor("preset-why");
+            assertEquals(RealismPreset.HISTORICAL.ordinal(), dial.selected(), "Historical, already picked");
+            assertEquals(LanguageModLoader.getValue("newgame_preset_historical_why"), why.getText().toString());
+            assertEquals(indexOf(Inflation.HISTORICAL), inflation.selected());
+            assertNull(screen.stage().getRoot().findActor("preset-badge"), "the default is not badged");
+
+            // Balanced: the inflation row below moves to Reduced, the why line follows, the summary badges it
+            dial.button(RealismPreset.BALANCED.ordinal()).setChecked(true);
+            dial.button(RealismPreset.BALANCED.ordinal()).fire(new ChangeEvent());
+            assertEquals(RealismPreset.BALANCED, screen.choices().preset());
+            assertEquals(indexOf(Inflation.REDUCED), inflation.selected());
+            assertEquals(Inflation.REDUCED, Inflation.selectedId());
+            assertEquals(LanguageModLoader.getValue("newgame_preset_balanced_why"), why.getText().toString());
+            assertNotNull(screen.stage().getRoot().findActor("preset-badge"), "Balanced is badged");
+
+            // a hand change of the inflation row: the dial turns to Custom
+            inflation.button(indexOf(Inflation.OFF)).setChecked(true);
+            inflation.button(indexOf(Inflation.OFF)).fire(new ChangeEvent());
+            assertEquals(RealismPreset.CUSTOM, screen.choices().preset());
+            assertEquals(RealismPreset.CUSTOM.ordinal(), dial.selected());
+            assertEquals(Inflation.OFF, Inflation.selectedId());
+
+            // back to Historical
+            screen.pickPreset(RealismPreset.HISTORICAL.ordinal());
+            assertEquals(indexOf(Inflation.HISTORICAL), inflation.selected());
+            assertNull(screen.stage().getRoot().findActor("preset-badge"));
+        } finally {
+            Inflation.select(Inflation.DEFAULT);
+            screen.dispose();
+        }
+    }
+
+    private static int indexOf(String mode) {
+        return java.util.Arrays.asList(Inflation.MODES).indexOf(mode);
     }
 
     private static void layout(Stage stage, int w, int h) {

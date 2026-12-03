@@ -32,6 +32,7 @@ import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
+import com.rndmodgames.futtoboru.system.newgame.RealismPreset;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
@@ -542,6 +543,10 @@ public class SettingsScreen implements Screen {
         String help = LanguageModLoader.format("settings_world_set", began);
         Map<String, String> world = current.getWorld();
 
+        // SET-PRESET: the Realism preset the world was made with
+        RealismPreset preset = WorldOptions.preset(current);
+        worldRow(pane, text("newgame_preset"), preset == null ? text("settings_world_unknown")
+                : text(preset.labelKey()), help);
         String year = world.get(WorldOptions.START_SEASON);
         worldRow(pane, text("newcareer_sum_season"),
                 year != null ? Season.label(Integer.parseInt(year)) : text("settings_world_unknown"), help);
